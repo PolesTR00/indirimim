@@ -69,7 +69,20 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const tl = (n) => n == null ? '—' : Number(n).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL';
 
+const FAVS_KEY = 'indirimim_favs';
+const favs = () => JSON.parse(localStorage.getItem(FAVS_KEY) || '{}');
+function histLine(d) {
+  const h = d.history || [];
+  if (h.length < 2) return '';
+  const low = Math.min(...h.map((x) => x.price));
+  const high = Math.max(...h.map((x) => x.price));
+  const since = new Date(h[0].at).toLocaleDateString('tr-TR');
+  return `<small>Takip: ${since} · En düşük ${tl(low)} · En yüksek ${tl(high)}</small>`;
+}
 function dealCard(d) {
+  const f = favs()[d.url];
+  const drop = f && d.price != null && d.price < f.price ? `<span class="badge hot">Kaydettiğin fiyattan düştü: ${tl(f.price)} → ${tl(d.price)}</span>` : '';
+  const fav = `<button class="fav" type="button" data-url="${esc(d.url)}">${f ? '★ Kayıtlı' : '☆ Kaydet'}</button>`;
   const left = d.stock_left ? `<span class="badge hot">Son ${esc(d.stock_left)} adet</span>` : '';
   const old = d.old_price ? `<div class="market">Önceki: ${tl(d.old_price)}</div>` : '';
   const coupon = d.coupon ? `<div class="coupon-strip"><span>${d.coupon.code ? `Kod: <b>${esc(d.coupon.code)}</b>` : 'Kupon'}${d.coupon.text ? ' — ' + esc(d.coupon.text) : ''}</span>${d.coupon.code ? `<button class="copy" type="button" data-code="${esc(d.coupon.code)}">Kopyala</button>` : ''}</div>` : '';
@@ -79,7 +92,9 @@ function dealCard(d) {
     <h3>${esc(d.title)}</h3>
     ${coupon}
     <div class="price">${tl(d.price)}</div>
-    ${old}${left}
+    ${old}${left}${drop}
+    ${histLine(d)}
+    ${fav}
     <a class="cta" href="${esc(d.url)}" target="_blank" rel="noopener">Fırsata Git</a>
   </article>`;
 }
@@ -125,6 +140,19 @@ async function load() {
 $('infoBtn').addEventListener('click', () => $('info').showModal());
 $('closeInfo').addEventListener('click', () => $('info').close());
 document.addEventListener('click', (e) => {
+  const fb = e.target.closest('.fav');
+  if (fb) {
+    const all = favs();
+    const url = fb.dataset.url;
+    if (all[url]) delete all[url];
+    else {
+      const p = (fb.closest('.card')?.querySelector('.price')?.textContent || '').replace(/[^0-9,]/g, '').replace(',', '.');
+      all[url] = { price: Number(p) || 0 };
+    }
+    localStorage.setItem(FAVS_KEY, JSON.stringify(all));
+    load();
+    return;
+  }
   const b = e.target.closest('.copy');
   if (!b) return;
   navigator.clipboard?.writeText(b.dataset.code);

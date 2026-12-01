@@ -12,6 +12,7 @@ export interface FlashDeal {
   image_url: string | null; posted_at: string | null; source: string;
   coupon?: { code: string | null; text: string } | null;
   added_at: string;
+  history?: { at: string; price: number }[];
 }
 export interface FlashCoupon {
   store: string; code: string | null; text: string; url: string | null; source: string; added_at: string;
@@ -167,7 +168,12 @@ export async function runFlashScan(): Promise<string> {
   const byUrl = new Map<string, FlashDeal>();
   for (const d of [...prev.deals, ...newDeals]) {
     const old = byUrl.get(d.url);
-    byUrl.set(d.url, { ...d, added_at: old?.added_at ?? d.added_at });
+    // Fiyat geçmişi: sadece fiyat değiştiğinde yeni nokta eklenir. Geçmiş taramanın başladığı andan itibarendir.
+    const hist = [...(old?.history ?? (d as FlashDeal).history ?? [])];
+    if (d.price != null && (hist.length === 0 || hist[hist.length - 1].price !== d.price)) {
+      hist.push({ at: new Date().toISOString(), price: d.price });
+    }
+    byUrl.set(d.url, { ...d, added_at: old?.added_at ?? d.added_at, history: hist.slice(-60) });
   }
   const deals = [...byUrl.values()].filter((d) => fresh(d.added_at)).sort((a, b) => b.added_at.localeCompare(a.added_at)).slice(0, 200);
   const cKey = (c: FlashCoupon) => `${c.store}|${c.code ?? c.text}`;

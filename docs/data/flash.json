@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:28:29.726Z",
+  "updated_at": "2026-12-01T22:45:21.823Z",
   "deals": [
     {
       "store": "Amazon",
@@ -10,7 +10,13 @@
       "posted_at": "2026-12-01T17:28:49+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 4999
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -21,7 +27,13 @@
       "posted_at": "2026-12-01T17:47:58+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 76000
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -32,7 +44,8 @@
       "posted_at": "2026-12-01T17:48:24+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "Amazon",
@@ -43,7 +56,8 @@
       "posted_at": "2026-12-01T17:51:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "Amazon",
@@ -54,7 +68,13 @@
       "posted_at": "2026-12-01T17:54:36+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 57949.05
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -65,7 +85,13 @@
       "posted_at": "2026-12-01T17:54:48+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 47309.05
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -76,7 +102,8 @@
       "posted_at": "2026-12-01T17:55:49+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "Amazon",
@@ -87,7 +114,8 @@
       "posted_at": "2026-12-01T18:00:49+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "Amazon",
@@ -98,7 +126,13 @@
       "posted_at": "2026-12-01T18:09:29+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 89.69
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -109,7 +143,13 @@
       "posted_at": "2026-12-01T18:20:13+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 9999
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -120,7 +160,13 @@
       "posted_at": "2026-12-01T18:38:04+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 89.69
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -131,7 +177,13 @@
       "posted_at": "2026-12-01T18:42:20+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 1077.12
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -142,7 +194,13 @@
       "posted_at": "2026-12-01T18:51:05+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 1150.99
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -153,7 +211,13 @@
       "posted_at": "2026-12-01T18:57:33+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 11799
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -164,7 +228,13 @@
       "posted_at": "2026-12-01T19:14:30+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 89.69
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -175,7 +245,13 @@
       "posted_at": "2026-12-01T19:15:18+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 1106.62
+        }
+      ]
     },
     {
       "store": "n11",
@@ -189,7 +265,13 @@
       "coupon": {
         "code": null,
         "text": "300 tl ındırım kuponunu kullanın"
-      }
+      },
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 656
+        }
+      ]
     },
     {
       "store": "n11",
@@ -200,7 +282,13 @@
       "posted_at": "2026-12-01T19:30:22+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 350
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -211,7 +299,13 @@
       "posted_at": "2026-12-01T19:37:36+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 13999
+        }
+      ]
     },
     {
       "store": "n11",
@@ -222,7 +316,13 @@
       "posted_at": "2026-12-01T21:16:37+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 3849
+        }
+      ]
     },
     {
       "store": "N11",
@@ -236,7 +336,13 @@
       "coupon": {
         "code": null,
         "text": "Sepette çıkan kuponu kullanın"
-      }
+      },
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 902
+        }
+      ]
     },
     {
       "store": "N11",
@@ -247,7 +353,13 @@
       "posted_at": "2026-11-30T17:58:07+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 658
+        }
+      ]
     },
     {
       "store": "N11",
@@ -258,7 +370,13 @@
       "posted_at": "2026-11-30T17:59:11+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 725
+        }
+      ]
     },
     {
       "store": "N11",
@@ -269,7 +387,13 @@
       "posted_at": "2026-11-30T18:01:24+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 138
+        }
+      ]
     },
     {
       "store": "n11",
@@ -280,7 +404,8 @@
       "posted_at": "2026-11-30T18:02:21+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "N11",
@@ -291,7 +416,13 @@
       "posted_at": "2026-11-30T18:04:03+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 216
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -302,7 +433,13 @@
       "posted_at": "2026-11-30T18:12:22+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 349
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -313,7 +450,13 @@
       "posted_at": "2026-11-30T19:38:32+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 229
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -324,7 +467,13 @@
       "posted_at": "2026-11-30T21:01:28+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 67
+        }
+      ]
     },
     {
       "store": "N11",
@@ -335,7 +484,13 @@
       "posted_at": "2026-11-30T21:07:24+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 313
+        }
+      ]
     },
     {
       "store": "N11",
@@ -346,7 +501,13 @@
       "posted_at": "2026-11-30T21:09:50+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 429
+        }
+      ]
     },
     {
       "store": "N11",
@@ -357,7 +518,13 @@
       "posted_at": "2026-11-30T21:10:20+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 252
+        }
+      ]
     },
     {
       "store": "N11",
@@ -368,7 +535,13 @@
       "posted_at": "2026-11-30T21:10:25+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 210
+        }
+      ]
     },
     {
       "store": "n11",
@@ -379,7 +552,8 @@
       "posted_at": "2026-11-30T21:11:26+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "Hepsiburada",
@@ -393,7 +567,13 @@
       "coupon": {
         "code": "ENERJİ150",
         "text": "sepette kullanın"
-      }
+      },
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 284
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -407,7 +587,13 @@
       "coupon": {
         "code": "ENERJİ150",
         "text": "sepette kullanın"
-      }
+      },
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 500
+        }
+      ]
     },
     {
       "store": "N11",
@@ -418,7 +604,13 @@
       "posted_at": "2026-12-01T10:25:01+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 1044
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -429,7 +621,13 @@
       "posted_at": "2026-12-01T16:51:20+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 33
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -440,7 +638,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 132
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -451,7 +655,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 131
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -462,7 +672,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 59
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -473,7 +689,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 91
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -484,7 +706,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 34
+        }
+      ]
     },
     {
       "store": "n11",
@@ -495,7 +723,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 350
+        }
+      ]
     },
     {
       "store": "n11",
@@ -506,7 +740,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 656
+        }
+      ]
     },
     {
       "store": "n11",
@@ -517,7 +757,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 1699
+        }
+      ]
     },
     {
       "store": "n11",
@@ -528,7 +774,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 749
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -539,7 +791,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 133
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -550,7 +808,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 947
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -561,7 +825,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 199
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -572,7 +842,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 899
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -583,7 +859,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 449
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -594,7 +876,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 999
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -605,7 +893,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 309
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -616,7 +910,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 2330
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -627,7 +927,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 384
+        }
+      ]
     },
     {
       "store": "n11",
@@ -638,7 +944,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 1044
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -649,7 +961,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 160
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -660,7 +978,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.815Z",
+          "price": 44
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -671,7 +995,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 49
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -682,7 +1012,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 263
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -693,7 +1029,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 319
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -704,7 +1046,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 2443
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -715,7 +1063,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 1289
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -726,7 +1080,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 284
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -737,7 +1097,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 749
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -748,7 +1114,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 105
+        }
+      ]
     },
     {
       "store": "n11",
@@ -759,7 +1131,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 349
+        }
+      ]
     },
     {
       "store": "n11",
@@ -770,7 +1148,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 168
+        }
+      ]
     },
     {
       "store": "n11",
@@ -781,7 +1165,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 357
+        }
+      ]
     },
     {
       "store": "n11",
@@ -792,7 +1182,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 282
+        }
+      ]
     },
     {
       "store": "n11",
@@ -803,7 +1199,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 391
+        }
+      ]
     },
     {
       "store": "n11",
@@ -814,7 +1216,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 168
+        }
+      ]
     },
     {
       "store": "n11",
@@ -825,7 +1233,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 286
+        }
+      ]
     },
     {
       "store": "n11",
@@ -836,7 +1250,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 313
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -847,7 +1267,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 67
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -858,7 +1284,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 79
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -869,7 +1301,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 59
+        }
+      ]
     },
     {
       "store": "Trendyol",
@@ -880,7 +1318,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 191
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -891,7 +1335,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 52
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -902,7 +1352,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 229
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -913,7 +1369,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 297
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -924,7 +1386,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 119
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -935,7 +1403,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 349
+        }
+      ]
     },
     {
       "store": "n11",
@@ -946,7 +1420,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 297
+        }
+      ]
     },
     {
       "store": "n11",
@@ -957,7 +1437,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 1281
+        }
+      ]
     },
     {
       "store": "n11",
@@ -968,7 +1454,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 1097
+        }
+      ]
     },
     {
       "store": "n11",
@@ -979,7 +1471,13 @@
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 205
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -990,7 +1488,13 @@
       "posted_at": "2026-12-01T17:01:25+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 54972
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1001,7 +1505,13 @@
       "posted_at": "2026-12-01T11:32:20+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 6999
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1012,7 +1522,13 @@
       "posted_at": "2026-12-01T09:51:50+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 284
+        }
+      ]
     },
     {
       "store": "N11",
@@ -1023,7 +1539,13 @@
       "posted_at": "2026-11-30T21:04:48+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 1281
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1034,7 +1556,13 @@
       "posted_at": "2026-11-29T14:50:57+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 2159
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -1045,7 +1573,13 @@
       "posted_at": "2026-11-29T14:46:12+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 2667
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1056,7 +1590,13 @@
       "posted_at": "2026-11-28T22:54:10+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 1354
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1067,7 +1607,13 @@
       "posted_at": "2026-11-27T22:24:43+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 82
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1078,7 +1624,13 @@
       "posted_at": "2026-11-27T20:42:06+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 44998
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1089,7 +1641,13 @@
       "posted_at": "2026-11-27T19:56:58+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 1285
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1100,7 +1658,13 @@
       "posted_at": "2026-11-27T16:57:28+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 689
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1111,7 +1675,8 @@
       "posted_at": "2026-11-27T14:10:54+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "Hepsiburada",
@@ -1122,7 +1687,13 @@
       "posted_at": "2026-11-27T11:58:12+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 11999
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1133,7 +1704,13 @@
       "posted_at": "2026-11-27T11:58:11+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 11499
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1144,7 +1721,13 @@
       "posted_at": "2026-11-27T11:58:10+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 698
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1155,7 +1738,13 @@
       "posted_at": "2026-11-27T11:58:08+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 668
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1166,7 +1755,13 @@
       "posted_at": "2026-11-27T11:57:52+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 2799
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1177,7 +1772,13 @@
       "posted_at": "2026-11-27T11:57:50+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 1599
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1188,7 +1789,13 @@
       "posted_at": "2026-11-26T19:48:56+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 500
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1199,7 +1806,13 @@
       "posted_at": "2026-11-26T19:48:55+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 38999
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1210,7 +1823,13 @@
       "posted_at": "2026-11-26T19:48:54+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 32999
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -1221,7 +1840,13 @@
       "posted_at": "2026-11-26T19:48:38+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 2990
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1232,7 +1857,13 @@
       "posted_at": "2026-11-26T19:48:37+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 507
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1243,7 +1874,13 @@
       "posted_at": "2026-11-26T19:48:36+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 507
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1254,7 +1891,13 @@
       "posted_at": "2026-11-26T19:48:34+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 500
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1265,7 +1908,13 @@
       "posted_at": "2026-11-26T19:48:33+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 484
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1276,7 +1925,13 @@
       "posted_at": "2026-11-26T19:48:33+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 275
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1287,7 +1942,13 @@
       "posted_at": "2026-11-26T19:48:16+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 980
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1298,7 +1959,13 @@
       "posted_at": "2026-11-26T19:48:15+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 393
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1309,7 +1976,13 @@
       "posted_at": "2026-11-26T19:48:14+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 389
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -1320,7 +1993,13 @@
       "posted_at": "2026-11-26T14:12:00+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 7289
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -1331,7 +2010,13 @@
       "posted_at": "2026-11-26T13:30:39+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 369
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1342,7 +2027,8 @@
       "posted_at": "2026-11-26T13:26:22+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": []
     },
     {
       "store": "Hepsiburada",
@@ -1353,7 +2039,13 @@
       "posted_at": "2026-11-25T13:34:27+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 44
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1364,7 +2056,13 @@
       "posted_at": "2026-11-25T13:32:32+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 19499
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -1375,7 +2073,13 @@
       "posted_at": "2026-11-25T12:25:59+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 845
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1386,7 +2090,13 @@
       "posted_at": "2026-11-24T20:56:43+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 233
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1397,7 +2107,13 @@
       "posted_at": "2026-11-24T20:56:42+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 649
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1408,7 +2124,13 @@
       "posted_at": "2026-11-24T20:56:25+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 150
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1419,7 +2141,13 @@
       "posted_at": "2026-11-24T20:56:24+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 699
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1430,7 +2158,13 @@
       "posted_at": "2026-11-24T20:56:23+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 760
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1441,7 +2175,13 @@
       "posted_at": "2026-11-24T20:56:21+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 582
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1452,7 +2192,13 @@
       "posted_at": "2026-11-24T16:40:12+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 699
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1463,7 +2209,13 @@
       "posted_at": "2026-11-24T16:40:08+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 699
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1474,7 +2226,13 @@
       "posted_at": "2026-11-24T16:40:05+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 526
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1485,7 +2243,13 @@
       "posted_at": "2026-11-24T16:39:46+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 515
+        }
+      ]
     },
     {
       "store": "Amazon",
@@ -1496,7 +2260,13 @@
       "posted_at": "2026-11-24T16:39:42+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 4019
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1507,7 +2277,13 @@
       "posted_at": "2026-11-23T16:44:14+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 3153
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1518,7 +2294,13 @@
       "posted_at": "2026-11-22T21:19:23+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 628
+        }
+      ]
     },
     {
       "store": "Hepsiburada",
@@ -1529,7 +2311,13 @@
       "posted_at": "2026-11-22T21:19:22+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-01T22:45:21.816Z",
+          "price": 20999
+        }
+      ]
     }
   ],
   "coupons": []
