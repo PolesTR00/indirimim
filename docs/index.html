@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İndirimim – Anlık Fırsatlar</title>
+<style>
+  :root { --bg:#f4f6f9; --card:#fff; --text:#1f2937; --muted:#6b7280; --head:#374151; --blue:#dbeafe; --accent:#f97316; --hot:#dc2626; --coupon:#ecfdf5; --coupon-b:#15803d; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); }
+  header { background:var(--head); color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; position:sticky; top:0; z-index:2; }
+  header h1 { font-size:20px; margin:0; }
+  .info-btn { background:#fff; color:var(--head); border:0; border-radius:8px; padding:7px 12px; font-weight:600; cursor:pointer; font-size:13px; }
+  .hright { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  #status { font-size:13px; opacity:.85; }
+  .section-title { font-size:16px; margin:20px 20px 8px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; padding:0 20px; align-content:start; }
+  .card { background:var(--card); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:6px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .card img { width:100%; height:150px; object-fit:contain; background:#fafafa; border-radius:8px; }
+  .store { font-size:11px; background:var(--head); color:#fff; padding:2px 8px; border-radius:999px; align-self:flex-start; }
+  .card h3 { font-size:14px; margin:0; line-height:1.3; min-height:36px; }
+  .price { font-size:19px; font-weight:700; }
+  .market { color:var(--muted); text-decoration:line-through; font-size:13px; }
+  .badge { background:#fee2e2; color:#991b1b; font-size:12px; font-weight:600; padding:3px 8px; border-radius:6px; align-self:flex-start; }
+  .badge.hot { background:var(--hot); color:#fff; }
+  small { color:var(--muted); }
+  .cta { margin-top:auto; background:var(--accent); color:#fff; text-align:center; padding:9px; border-radius:8px; text-decoration:none; font-weight:700; }
+  .deal { border-top:4px solid var(--accent); }
+  .coupon-strip { display:flex; justify-content:space-between; align-items:center; gap:6px; background:var(--coupon); border:1px dashed var(--coupon-b); border-radius:8px; padding:6px 8px; font-size:13px; }
+  .copy { background:var(--coupon-b); color:#fff; border:0; border-radius:6px; padding:5px 10px; cursor:pointer; font-size:12px; font-weight:600; white-space:nowrap; }
+  .coupon { background:var(--coupon); border:2px dashed var(--coupon-b); }
+  .coupon .code { font-family:ui-monospace,monospace; font-size:18px; font-weight:700; color:var(--coupon-b); letter-spacing:1px; }
+  dialog { border:0; border-radius:12px; padding:20px; max-width:520px; width:calc(100% - 40px); box-shadow:0 10px 30px rgba(0,0,0,.25); }
+  dialog::backdrop { background:rgba(0,0,0,.4); }
+  dialog h2 { margin:0 0 10px; font-size:18px; }
+  dialog p { line-height:1.5; font-size:14px; margin:0 0 10px; }
+  dialog button { background:var(--head); color:#fff; border:0; border-radius:8px; padding:8px 16px; cursor:pointer; font-weight:600; }
+  footer { padding:20px; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>İndirimim</h1>
+  <div class="hright">
+    <button id="infoBtn" class="info-btn" type="button">Outlet ve teşhir ürün ne demek?</button>
+    <button id="notifyBtn" class="info-btn" type="button">🔔 Yeni fırsat bildirimi</button>
+    <span id="status">Yükleniyor…</span>
+  </div>
+</header>
+
+<h2 class="section-title">Anlık fırsatlar</h2>
+<section id="deals" class="grid"></section>
+<p id="dealsEmpty" hidden style="margin:0 20px;">Şu an anlık fırsat yok.</p>
+<h2 class="section-title">İndirim kodları ve kuponlar</h2>
+<section id="coupons" class="grid"></section>
+<p id="couponsEmpty" hidden style="margin:0 20px;">Şu an kupon yok.</p>
+<footer>Fırsatlar kaynak sitelerden ve açık Telegram kanallarından otomatik toplanır. Fiyat ve stok değişebilir; satın almadan önce mağazada kontrol et.</footer>
+
+<dialog id="info">
+  <h2>Outlet ve teşhir ürün nedir?</h2>
+  <p>Mağazada sergilenmiş (teşhir) ya da müşteriye satılıp iade edilmiş ürünlerdir. Çoğu outlet ürününde yalnızca kutusu yırtıktır veya ürün yanlış sipariş edilip iade edilmiştir. Ürün genelde yeni ve çalışır durumdadır.</p>
+  <p>Garanti ve iade koşulları mağazaya göre değişebilir. Satın almadan önce ürün sayfasındaki açıklamayı ve durumu kontrol et.</p>
+  <button type="button" id="closeInfo">Kapat</button>
+</dialog>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const tl = (n) => n == null ? '—' : Number(n).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL';
+
+function dealCard(d) {
+  const left = d.stock_left ? `<span class="badge hot">Son ${esc(d.stock_left)} adet</span>` : '';
+  const old = d.old_price ? `<div class="market">Önceki: ${tl(d.old_price)}</div>` : '';
+  const coupon = d.coupon ? `<div class="coupon-strip"><span>${d.coupon.code ? `Kod: <b>${esc(d.coupon.code)}</b>` : 'Kupon'}${d.coupon.text ? ' — ' + esc(d.coupon.text) : ''}</span>${d.coupon.code ? `<button class="copy" type="button" data-code="${esc(d.coupon.code)}">Kopyala</button>` : ''}</div>` : '';
+  return `<article class="card deal">
+    <span class="store">${esc(d.store)}</span>
+    ${d.image_url ? `<img loading="lazy" src="${esc(d.image_url)}" alt="">` : ''}
+    <h3>${esc(d.title)}</h3>
+    ${coupon}
+    <div class="price">${tl(d.price)}</div>
+    ${old}${left}
+    <a class="cta" href="${esc(d.url)}" target="_blank" rel="noopener">Fırsata Git</a>
+  </article>`;
+}
+function couponCard(c) {
+  return `<article class="card coupon">
+    <span class="store">${esc(c.store)}</span>
+    <div class="code">${esc(c.code || 'Kupon')}</div>
+    <div>${esc(c.text)}</div>
+    ${c.code ? `<button class="copy" type="button" data-code="${esc(c.code)}">Kodu kopyala</button>` : ''}
+    ${c.url ? `<a class="cta" href="${esc(c.url)}" target="_blank" rel="noopener">Mağazaya Git</a>` : ''}
+  </article>`;
+}
+
+// Yeni fırsat bildirimi: ilk açılışta mevcutlar sessizce "görüldü" olur.
+const SEEN_KEY = 'indirimim_seen_deals';
+const seenSet = () => new Set(JSON.parse(localStorage.getItem(SEEN_KEY) || '[]'));
+function notifyNew(deals) {
+  const seen = seenSet();
+  const fresh = deals.filter((d) => !seen.has(d.url));
+  if (seen.size > 0 && fresh.length && localStorage.getItem('indirimim_notify') === '1' && Notification.permission === 'granted') {
+    new Notification(`${fresh.length} yeni fırsat`, { body: `${fresh[0].store}: ${fresh[0].title}` });
+  }
+  deals.forEach((d) => seen.add(d.url));
+  localStorage.setItem(SEEN_KEY, JSON.stringify([...seen].slice(-1000)));
+}
+$('notifyBtn').addEventListener('click', async () => {
+  if (!('Notification' in window)) { alert('Bu tarayıcı bildirimleri desteklemiyor.'); return; }
+  const p = await Notification.requestPermission();
+  if (p === 'granted') { localStorage.setItem('indirimim_notify', '1'); new Notification('İndirimim', { body: 'Bildirimler açık.' }); }
+  else alert('Bildirim izni verilmedi.');
+});
+
+async function load() {
+  // Önbelleği atlamak için zaman damgası; GitHub Pages dosyası her çalıştırmada güncellenir
+  const data = await (await fetch('data/flash.json?t=' + Date.now(), { cache: 'no-store' })).json();
+  notifyNew(data.deals || []);
+  $('deals').innerHTML = (data.deals || []).map(dealCard).join('');
+  $('dealsEmpty').hidden = (data.deals || []).length > 0;
+  $('coupons').innerHTML = (data.coupons || []).map(couponCard).join('');
+  $('couponsEmpty').hidden = (data.coupons || []).length > 0;
+  $('status').textContent = `${(data.deals || []).length} fırsat · ${new Date().toLocaleTimeString('tr-TR')}`;
+}
+$('infoBtn').addEventListener('click', () => $('info').showModal());
+$('closeInfo').addEventListener('click', () => $('info').close());
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('.copy');
+  if (!b) return;
+  navigator.clipboard?.writeText(b.dataset.code);
+  b.textContent = 'Kopyalandı';
+});
+load().catch(() => { $('status').textContent = 'Veri alınamadı'; });
+setInterval(() => load().catch(() => {}), 60000);
+</script>
+</body>
+</html>
