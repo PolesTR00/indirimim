@@ -15,6 +15,11 @@
   .hright { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
   #status { font-size:13px; opacity:.85; }
   .section-title { font-size:16px; margin:20px 20px 8px; }
+  .toolbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; padding:0 20px 12px; }
+  .chips { display:flex; gap:8px; overflow-x:auto; flex:1; padding-bottom:4px; }
+  .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); }
+  .chip.on { background:var(--head); border-color:var(--head); color:#fff; }
+  .toolbar select { padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; padding:0 20px; align-content:start; }
   .card { background:var(--card); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:6px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
   .card img { width:100%; height:150px; object-fit:contain; background:#fafafa; border-radius:8px; }
@@ -50,6 +55,7 @@
 </header>
 
 <h2 class="section-title">Anlık fırsatlar</h2>
+<div class="toolbar"><div id="chips" class="chips"></div><select id="sortSel"><option value="new">En yeni</option><option value="discount">İndirim oranı</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select></div>
 <section id="deals" class="grid"></section>
 <p id="dealsEmpty" hidden style="margin:0 20px;">Şu an anlık fırsat yok.</p>
 <h2 class="section-title">İndirim kodları ve kuponlar</h2>
@@ -69,6 +75,37 @@
 
 <script>
 const $ = (id) => document.getElementById(id);
+// Kategori ve sıralama (ortak). Kategoriler başlıktaki anahtar kelimeden bulunur; ilk eşleşen kazanır.
+const CATS = [
+  ['Drone & Kamera', /drone|kamera|gimbal/],
+  ['Telefon', /iphone|galaxy|xiaomi|redmi|poco|telefon|akıllı saat/],
+  ['Bilgisayar', /laptop|dizüstü|bilgisayar|notebook|monitör|ekran kartı|tablet|ipad|ssd|klavye|mouse/],
+  ['TV & Ses', /televizyon|\btv\b|hoparlör|soundbar|kulaklık/],
+  ['Ev & Mutfak', /süpürge|robot|ütü|fırın|buzdolabı|çamaşır|bulaşık|mutfak|airfryer|tencere|blender|kahve|çaydanlık|ocak|tost/],
+  ['Kişisel Bakım', /saç|tıraş|diş fırçası|parfüm|kozmetik|epilasyon/],
+  ['Giyim & Ayakkabı', /tişört|sweatshirt|mont|elbise|pantolon|ayakkabı|sneaker|polo|gömlek|kazak|\bbot\b/],
+  ['Saat & Aksesuar', /\bsaat\b|çanta|cüzdan|gözlük|kemer|şapka/],
+  ['Spor & Outdoor', /kamp|sandalye|bisiklet|koşu|fitness|spor|çadır|scooter/],
+  ['Oyun', /oyun|playstation|xbox|\bps5\b|konsol/],
+  ['Bebek & Oyuncak', /bebek|oyuncak|mama|bez\b/],
+  ['Market & Gıda', /fıstık|ezme|çikolata|gıda|\bsüt\b|atıştırmalık|bisküvi/],
+];
+const catOf = (title) => { const t = String(title).toLocaleLowerCase('tr'); const f = CATS.find(([, re]) => re.test(t)); return f ? f[0] : 'Diğer'; };
+// mode: new | discount | price_asc | price_desc. pctOf: indirim yüzdesi fonksiyonu.
+function sortItems(items, mode, pctOf) {
+  const a = [...items];
+  if (mode === 'price_asc') return a.sort((x, y) => (x.price ?? Infinity) - (y.price ?? Infinity));
+  if (mode === 'price_desc') return a.sort((x, y) => (y.price ?? -1) - (x.price ?? -1));
+  if (mode === 'discount') return a.sort((x, y) => pctOf(y) - pctOf(x));
+  return a;
+}
+function renderChipBar(el, items, active) {
+  const counts = {};
+  items.forEach((d) => { const c = catOf(d.title); counts[c] = (counts[c] || 0) + 1; });
+  const names = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'tr'));
+  el.innerHTML = ['Tümü', ...names].map((n) => `<button class="chip${n === active ? ' on' : ''}" type="button" data-cat="${n}">${n}${n === 'Tümü' ? '' : ' (' + counts[n] + ')'}</button>`).join('');
+}
+
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const tl = (n) => n == null ? '—' : Number(n).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL';
 
@@ -130,12 +167,22 @@ $('notifyBtn').addEventListener('click', async () => {
   else alert('Bildirim izni verilmedi.');
 });
 
+let LAST = [], CAT = 'Tümü', SORT = 'new';
+const pct = (d) => { const h = d.history || []; if (h.length < 2 || !d.price) return 0; const hi = Math.max(...h.map((x) => x.price)); return Math.round((hi - d.price) * 100 / hi); };
+function renderDeals() {
+  const items = sortItems(LAST.filter((d) => CAT === 'Tümü' || catOf(d.title) === CAT), SORT, pct);
+  $('deals').innerHTML = items.map(dealCard).join('');
+  $('dealsEmpty').hidden = items.length > 0;
+  renderChipBar($('chips'), LAST, CAT);
+}
+$('chips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { CAT = b.dataset.cat; renderDeals(); } });
+$('sortSel').addEventListener('change', (e) => { SORT = e.target.value; renderDeals(); });
 async function load() {
   // Önbelleği atlamak için zaman damgası; GitHub Pages dosyası her çalıştırmada güncellenir
   const data = await (await fetch('data/flash.json?t=' + Date.now(), { cache: 'no-store' })).json();
   notifyNew(data.deals || []);
-  $('deals').innerHTML = (data.deals || []).map(dealCard).join('');
-  $('dealsEmpty').hidden = (data.deals || []).length > 0;
+  LAST = data.deals || [];
+  renderDeals();
   $('coupons').innerHTML = (data.coupons || []).map(couponCard).join('');
   $('couponsEmpty').hidden = (data.coupons || []).length > 0;
   $('status').textContent = `${(data.deals || []).length} fırsat · ${new Date().toLocaleTimeString('tr-TR')}`;
