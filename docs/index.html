@@ -99,7 +99,7 @@ const seenSet = () => new Set(JSON.parse(localStorage.getItem(SEEN_KEY) || '[]')
 function notifyNew(deals) {
   const seen = seenSet();
   const fresh = deals.filter((d) => !seen.has(d.url));
-  if (seen.size > 0 && fresh.length && localStorage.getItem('indirimim_notify') === '1' && Notification.permission === 'granted') {
+  if (seen.size > 0 && fresh.length && localStorage.getItem('indirimim_notify') === '1' && 'Notification' in window && Notification.permission === 'granted') {
     new Notification(`${fresh.length} yeni fırsat`, { body: `${fresh[0].store}: ${fresh[0].title}` });
   }
   deals.forEach((d) => seen.add(d.url));
