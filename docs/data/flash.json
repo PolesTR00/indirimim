@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-02T19:46:04.389Z",
+  "updated_at": "2026-12-02T19:50:56.783Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Uni Baby Şampuan Sensitive 200 ml",
+      "url": "https://www.amazon.com.tr/dp/B0HC3T5RYV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 49.9,
+      "image_url": "https://cdn4.telesco.pe/file/bLLcfRsVo6BVyjxdtfCpJBV3UkK4NUbJySMSak3Do0yMyax6ePd3WUFzmrLwciyTKMXTo7v-yHuL7VSH2HTQq3tDkzqTgQ6uaAAaul38w19OnaRD9sVTCSMRAoVRtV8uUvJ5UYFBygD4EMSSQKgPIpdUNl2C-icWsYOaf0AxrAtQE9YRGkUODFWXURp_zmVNvfaq3ctxXYSqmSVSk7qcAO_CaE2Nz7r8kKLNMvlKC1RkMI8nXi2oE8YDx_OO91UtbyxxGbJd2q5MlrKYjlZIiOiMMQvsWXBjMfN2y_gA_NA8Cb0KpWwbYj113vSf-cNAvbh188UGWTqz0Lho3dDaag.jpg",
+      "posted_at": "2026-12-02T19:48:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-02T19:50:53.765Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-02T19:50:56.776Z",
+          "price": 49.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Xiaomi 17T Pro 5G 256GB 12GB RAM",
