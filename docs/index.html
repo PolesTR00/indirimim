@@ -98,6 +98,7 @@
 </div>
 <div id="favView" hidden>
   <h2 class="section-title">Favorilediklerim</h2>
+  <div style="padding:0 20px 12px;"><button id="favClear" class="fav" type="button">Tümünü temizle</button></div>
   <section id="favs" class="grid"></section>
   <p id="favEmpty" hidden style="margin:0 20px;">Henüz favori yok. Ürün kartlarındaki "Kaydet" düğmesiyle ekleyebilirsin.</p>
 </div>
@@ -254,6 +255,7 @@ function findItem(url) { return LAST.find((d) => d.url === url) || OUT.find((p) 
 function storeName(x) { return x.store_name || x.store; }
 function updateFavCount() { $('favCount').textContent = Object.keys(favs()).length; }
 function favCard(f) {
+  if (!f || !f.url) return '';
   const cur = findItem(f.url);
   const now = cur && cur.price != null ? cur.price : f.price;
   const drop = now != null && f.savedPrice != null && now < f.savedPrice
@@ -269,7 +271,12 @@ function favCard(f) {
   </article>`;
 }
 function renderFavs() {
-  const items = Object.values(favs());
+  // Eski sürümden kalan (başlıksız, sadece fiyatlı) kayıtları temizle
+  const all = favs();
+  let changed = false;
+  for (const k of Object.keys(all)) if (!k || !all[k] || !all[k].title || !all[k].url) { delete all[k]; changed = true; }
+  if (changed) localStorage.setItem(FAVS_KEY, JSON.stringify(all));
+  const items = Object.values(all);
   $('favs').innerHTML = items.map(favCard).join('');
   $('favEmpty').hidden = items.length > 0;
   updateFavCount();
@@ -287,6 +294,7 @@ function refresh() {
   return TAB === 'outlet' ? loadOutlet() : load();
 }
 $('favBtn').addEventListener('click', () => show('fav'));
+$('favClear').addEventListener('click', () => { if (confirm('Tüm favoriler silinsin mi?')) { localStorage.removeItem(FAVS_KEY); updateFavCount(); renderFavs(); refresh(); } });
 document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
 
 async function load() {
