@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap&subset=latin-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap&subset=latin-ext" rel="stylesheet">
 <title>İndirimim – Anlık Fırsatlar</title>
 <style>
   :root { --bg:#f4f6f9; --card:#fff; --text:#1f2937; --muted:#6b7280; --head:#374151; --blue:#dbeafe; --accent:#f97316; --hot:#dc2626; --coupon:#ecfdf5; --coupon-b:#15803d; }
@@ -74,6 +74,8 @@
   .brand { font-family:Montserrat,Inter,system-ui,sans-serif; margin:0; cursor:pointer; display:flex; flex-direction:column; line-height:1.1; }
   .brand-main { font-size:22px; font-weight:800; letter-spacing:.08em; }
   .brand-slogan { font-size:12px; font-weight:500; font-style:italic; letter-spacing:.14em; opacity:.85; margin-top:3px; }
+  .brand-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .brand-credit { font-family:"Segoe Script","Segoe Print",Allura,cursive; font-style:italic; font-size:14px; font-weight:400; letter-spacing:.02em; color:var(--accent); white-space:nowrap; margin-left:30px; }
   .hero { margin:14px 20px 0; padding:22px 24px; border-radius:18px; background:linear-gradient(120deg,#f97316,#ef4444 50%,#db2777); color:#fff; box-shadow:0 10px 30px rgba(239,68,68,.3); }
   .hero h2 { margin:0 0 6px; font-size:22px; }
   .hero p { margin:0; opacity:.95; font-size:14px; }
@@ -112,6 +114,7 @@
     input, select, textarea, button { font-size:16px; } /* iOS, 16px altında alanlara dokununca sayfayı zoomlar */
     header { padding:10px 12px; padding-top:calc(10px + env(safe-area-inset-top)); gap:8px; }
     .brand-main { font-size:18px; }
+    .brand-credit { font-size:12px; }
     .brand-slogan { font-size:11px; }
     .hright { width:100%; justify-content:space-between; gap:6px; }
     .info-btn, .fav-head { padding:9px 10px; min-height:40px; font-size:13px; }
@@ -148,7 +151,7 @@
 </head>
 <body>
 <header>
-  <h1 id="home" class="brand" title="Ana sayfa"><span class="brand-main">İNDİRİM TECH</span><span class="brand-slogan">Sadece Technology</span></h1>
+  <h1 id="home" class="brand" title="Ana sayfa"><span class="brand-row"><span class="brand-main">İNDİRİM TECH</span><span class="brand-credit">Coding by PolesTR</span></span><span class="brand-slogan">Sadece Technology</span></h1>
   <div class="hright">
     <button id="favBtn" class="fav-head" type="button" aria-label="Favorilediklerim">&#9825; Favorilediklerim <span id="favCount" class="fav-count">0</span></button>
     <button id="infoBtn" class="info-btn" type="button">Outlet ve teşhir ürün ne demek?</button>
