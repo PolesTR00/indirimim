@@ -25,7 +25,17 @@ export interface OutletItem {
 const here = dirname(fileURLToPath(import.meta.url));
 const FILE = process.env.OUTLET_FILE ?? join(here, '..', 'docs', 'data', 'outlet.json');
 const MAX_PAGES = 3;
-const ENRICH_MAX = 40;
+const ENRICH_MAX = 120;
+
+// Troy ürün sayfası: fiyat data-price, stok "Sepete Ekle" (aktif) / "Stok Tükendi" (tükendi) ile anlaşılır.
+export function troyDetail(html: string): { price: number | null; availability: Availability; cartActive: boolean } {
+  const pm = html.match(/data-price="([\d.]+(?:,\d+)?)"/);
+  const price = pm ? Number(pm[1].replace(/\./g, '').replace(',', '.')) : null;
+  const addBtn = html.match(/<button[^>]*data-js="btn-add-basket"[^>]*>/);
+  if (addBtn && !/\bdisabled\b/.test(addBtn[0])) return { price: price || null, availability: 'IN_STOCK', cartActive: true };
+  if (/Stok\s*T[üu]kendi/i.test(html)) return { price: price || null, availability: 'SOLD_OUT', cartActive: false };
+  return { price: price || null, availability: 'UNKNOWN', cartActive: false };
+}
 
 async function readPrevious(): Promise<OutletItem[]> {
   try { return JSON.parse(await readFile(FILE, 'utf8')).products ?? []; } catch { return []; }
@@ -74,14 +84,15 @@ export async function runOutletScan(): Promise<string> {
     if (old?.added_at) p.added_at = old.added_at;
     if (old) { if (!p.image_url && old.image_url) p.image_url = old.image_url; if (p.availability === "UNKNOWN" && old.availability !== "UNKNOWN" && p.store !== "evofone") { p.availability = old.availability; p.cart_active = old.cart_active; } }
   }
-  const todo = [...fresh].sort((a, b) => Number(!!a.image_url) - Number(!!b.image_url));
+  // Troy ürünleri her taramada yeniden kontrol edilir (fiyat ve stok anlık takip edilsin diye).
+  const todo = [...fresh].sort((a, b) => Number(b.store === 'troy') - Number(a.store === 'troy') || Number(!!a.image_url) - Number(!!b.image_url));
   let enriched = 0;
   for (const p of todo) {
     if (enriched >= ENRICH_MAX) break;
-    if (p.availability !== "UNKNOWN" && p.image_url) continue;
+    if (p.store !== 'troy' && p.availability !== "UNKNOWN" && p.image_url) continue;
     try {
       const html = await getHtml(p.url);
-      const d = parseDetail(html);
+      const d = p.store === 'troy' ? troyDetail(html) : parseDetail(html);
       enriched++;
       if (!p.image_url) p.image_url = pageImage(html, p.url);
       // Evofone sayfalarında "Sepete Ekle" her üründe var; stok sinyali değil, bu yüzden güvenmiyoruz.
