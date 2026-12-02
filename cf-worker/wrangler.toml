@@ -1,0 +1,7 @@
+name = "indirimim-onual"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+# Her 5 dakikada bir çalışır (Cloudflare ücretsiz katmanında yeterli)
+[triggers]
+crons = ["*/5 * * * *"]
