@@ -108,18 +108,18 @@
 const $ = (id) => document.getElementById(id);
 // Kategori ve sıralama (ortak). Kategoriler başlıktaki anahtar kelimeden bulunur; ilk eşleşen kazanır.
 const CATS = [
-  ['Drone & Kamera', /drone|kamera|gimbal/],
-  ['Telefon', /iphone|galaxy|xiaomi|redmi|poco|telefon|akıllı saat/],
-  ['Bilgisayar', /laptop|dizüstü|bilgisayar|notebook|monitör|ekran kartı|tablet|ipad|ssd|klavye|mouse/],
-  ['TV & Ses', /televizyon|\btv\b|hoparlör|soundbar|kulaklık/],
-  ['Ev & Mutfak', /süpürge|robot|ütü|fırın|buzdolabı|çamaşır|bulaşık|mutfak|airfryer|tencere|blender|kahve|çaydanlık|ocak|tost/],
-  ['Kişisel Bakım', /saç|tıraş|diş fırçası|parfüm|kozmetik|epilasyon/],
-  ['Giyim & Ayakkabı', /tişört|sweatshirt|mont|elbise|pantolon|ayakkabı|sneaker|polo|gömlek|kazak|\bbot\b/],
-  ['Saat & Aksesuar', /\bsaat\b|çanta|cüzdan|gözlük|kemer|şapka/],
-  ['Spor & Outdoor', /kamp|sandalye|bisiklet|koşu|fitness|spor|çadır|scooter/],
+  ['Drone & Kamera', /drone|kamera|gimbal|action cam/],
+  ['TV & Ses', /televizyon|\btv\b|hoparlör|soundbar|kulaklık|projeksiyon|projektör|projeksiyon cihazı/],
+  ['Telefon & Aksesuar', /iphone|galaxy|xiaomi|redmi|poco|telefon|akıllı saat|powerbank|şarj|kılıf|magsafe/],
+  ['Bilgisayar', /laptop|dizüstü|notebook|bilgisayar|monitör|monitor|ekran kartı|tablet|ipad|ssd|harici hdd|klavye|mouse|ideapad|omnibook|tuf gaming|gaming a\d/],
+  ['Ev & Mutfak', /süpürge|robot|ütü|fırın|buzdolabı|çamaşır|bulaşık|mutfak|airfryer|tencere|blender|kahve|çaydanlık|ocak|tost|çay makinesi|kettle|rende|doğrayıcı|sıkma|sürahi|filtre|sebili|hava temizleme|arıtıcı|temizlik|havlu|mendil|priz|led|lavabo|kasa|nevresim|yatak/],
+  ['Kişisel Bakım', /saç|tıraş|diş fırçası|parfüm|kozmetik|epilasyon|deodorant|krem|şampuan|venus|gillette|sabun/],
+  ['Giyim & Ayakkabı', /tişört|sweatshirt|mont|elbise|pantolon|ayakkabı|sneaker|polo|gömlek|kazak|\bbot\b|çizme|bağcık|cırtlı|ortopedik|scrunch|slim fit|kürklü|çorap|basic/],
+  ['Saat & Aksesuar', /saat|çanta|cüzdan|gözlük|kemer|şapka/],
+  ['Spor & Outdoor', /kamp|sandalye|bisiklet|koşu|fitness|spor|çadır|scooter|termos|termosu|matara|tumbler|pipetli/],
   ['Oyun', /oyun|playstation|xbox|\bps5\b|konsol/],
-  ['Bebek & Oyuncak', /bebek|oyuncak|mama|bez\b/],
-  ['Market & Gıda', /fıstık|ezme|çikolata|gıda|\bsüt\b|atıştırmalık|bisküvi/],
+  ['Bebek & Oyuncak', /bebek|oyuncak|mama|\bbez\b|miababy/],
+  ['Market & Gıda', /fıstık|ezme|çikolata|gıda|\bsüt\b|atıştırmalık|bisküvi|sirkesi|sirke|mercimek|yağı|tahıl|gevreği|patlağı|glutensiz|kolajen|hidrolize|çekirdek/],
 ];
 const catOf = (title) => { const t = String(title).toLocaleLowerCase('tr'); const f = CATS.find(([, re]) => re.test(t)); return f ? f[0] : 'Diğer'; };
 // mode: new | discount | price_asc | price_desc. pctOf: indirim yüzdesi fonksiyonu.
