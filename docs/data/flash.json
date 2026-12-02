@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-02T16:51:04.276Z",
+  "updated_at": "2026-12-02T16:55:47.248Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Gourmet Çelebi Çilek Kreması",
+      "url": "https://www.amazon.com.tr/dp/B0H6K64TZS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 80,
+      "image_url": "https://cdn4.telesco.pe/file/LINq4-xrv4C8Z_heOK_1sVhL9lCfEJv8NoFvkob-m-IWcThxJ5ePof01Xw_GkcDrKfmuXj0VNpfkYjblY_ZR1N3-7MWUkqTMM33v6lHra30ewLZo0Ggqmno7_EaPrZtZchNlR6qr0qQ-ppU_tT6HSx-C5Tl_JpTLPJmRNjM_ouXEetLE9ear021f7Ov3pyH1WXLeSPwBGlDQraCAmkzF11am3DynV6qiG9wUeZW-Jq2RQ1hIEUe_vqmq1KYN2N89Gs8YfoVcwD-gOrnr-a_caDu13znWqAur3uKsX6zjwz8A2pv3ODSXTRpzqAMWYRGCJCn6cEvA7hy9aSRgTa1qtA.jpg",
+      "posted_at": "2026-12-02T16:55:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-02T16:55:40.960Z",
+      "coupon": {
+        "code": null,
+        "text": "Ürün sayfasındaki kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-02T16:55:47.242Z",
+          "price": 80
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Wanbo Vali 1 Projeksiyon Cihazı",
