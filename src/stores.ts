@@ -24,7 +24,6 @@ export const STORES: StoreConfig[] = [
     outletUrls: ['https://www.gurgencler.com.tr/teklifler-firsatlar/outlet-urunler'],
     productUrl: /\/urun\//,
     // Ürünler JS ile yüklendiği için tarayıcıyla açılır. Bekleme seçicisi DUMP çıktısına göre girilecek.
-    render: { waitFor: undefined },
     embedded: 'insider',
   },
   {

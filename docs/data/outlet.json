@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:03:21.122Z",
+  "updated_at": "2026-12-02T01:09:46.428Z",
   "products": [
     {
       "store": "mediamarkt",
@@ -8,8 +8,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_koenic-outlet-ktf-1026100-kule-tipi-vantilator-45-watt-3114146.html",
       "price": 1749,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158745835",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -18,8 +18,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_koenic-outlet-ktf-1026100-kule-tipi-vantilator-45-watt-3115172.html",
       "price": 1749,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158745835",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -28,8 +28,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_gree-outlet-fandesk-masaustu-vantilator-lacivert-3116208.html",
       "price": 1499,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_154100399",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -38,8 +38,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_apple-outlet-v18232639-md3h4tua-24-imacm4-10cpu10gpu-3115884.html",
       "price": 89997,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146696240",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -48,8 +48,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_gree-kszwk-6001dbgl-aquawind-60-lt-evaporatif-sogutucu-outlet-1237004-3078338.html",
       "price": 7499,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_140440532",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -58,8 +58,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_apple-outlet-mwuy3tua-24-inc-retina-45k-ekranli-imac-apple-m4-cip-10-cekirdekli-cpu-10-cekirdekli-gpu-16-gb-ram-256-gb-ssd-yesil-3120063.html",
       "price": 93599,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146700013",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -68,8 +68,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_goldmaster-outlet-serin-gm-7936-vantilator-v11304619-1215029-3057873.html",
       "price": 1749,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_82780011",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -78,8 +78,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_cvs-outlet-dn-91018-16-5-pervane-vantilator-v10937405-3054756.html",
       "price": 999,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_82979094",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -88,8 +88,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_altus-al-16-ayakli-vantilator-siyah-beyaz-outlet-1229499-3056632.html",
       "price": 959,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143767071",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -98,8 +98,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_altus-al-16-ayakli-vantilator-siyah-beyaz-outlet-1229499-3058353.html",
       "price": 959,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143767071",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -108,8 +108,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_altus-al-16-ayakli-vantilator-siyah-beyaz-outlet-1229499-3058656.html",
       "price": 959,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_143767071",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -118,8 +118,8 @@
       "url": "https://www.mediamarkt.com.tr/tr/product/_altus-al-5030-hava-serinletici-outlet-1245820-3082073.html",
       "price": 1799,
       "image_url": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152206311",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "mediamarkt",
@@ -372,14 +372,44 @@
       "cart_active": true
     },
     {
+      "store": "gurgencler",
+      "store_name": "Gürgençler",
+      "title": "Apple Watch 41 mm Sport Band",
+      "url": "https://www.gurgencler.com.tr/apple-watch-41-mm-sport-band-teshir-beyaz-i1akzj",
+      "price": 999,
+      "image_url": "https://gurgencler.sm.mncdn.com/mnpadding/100/100/FFFFFF/media/catalog/product/e/d/edf5dedfaa5a9f20304c950d192d77d8eab1a5719bc1ae70a7d389e5d8e6fc72.jpeg",
+      "availability": "IN_STOCK",
+      "cart_active": true
+    },
+    {
+      "store": "gurgencler",
+      "store_name": "Gürgençler",
+      "title": "11 inç iPad Pro Wi-Fi 256 GB Standart Cam",
+      "url": "https://www.gurgencler.com.tr/11-inc-ipad-pro-wi-fi-256-gb-standart-cam-gumus-rengi-outlet-195950391343",
+      "price": 62599,
+      "image_url": "https://gurgencler.sm.mncdn.com/mnpadding/100/100/FFFFFF/media/catalog/product/2/b/2bce7c6fe53e150d485ffb8ffd9faecd0a590dd1dd00dd631c1325d5ecf6f81d.jpeg",
+      "availability": "IN_STOCK",
+      "cart_active": true
+    },
+    {
+      "store": "gurgencler",
+      "store_name": "Gürgençler",
+      "title": "11 inç iPad Pro Wi-Fi 256 GB Standart Cam",
+      "url": "https://www.gurgencler.com.tr/11-inc-ipad-pro-wi-fi-256-gb-standart-cam-uzay-siyahi-outlet-195950391152",
+      "price": 62599,
+      "image_url": "https://gurgencler.sm.mncdn.com/mnpadding/100/100/FFFFFF/media/catalog/product/f/f/ff27e2a78185de62cdc713429772f2df77eaccd1a24898048b6596c08de81f8f.jpeg",
+      "availability": "IN_STOCK",
+      "cart_active": true
+    },
+    {
       "store": "evofone",
       "store_name": "Evofone",
       "title": "Midea Kule Tipi Vantilatör",
       "url": "https://evofone.com/midea-kule-tipi-vantilator-outlet",
       "price": 2499,
       "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-kule-tipi-vantilator-6-40722dbe.png",
-      "availability": "UNKNOWN",
-      "cart_active": false
+      "availability": "IN_STOCK",
+      "cart_active": true
     },
     {
       "store": "evofone",

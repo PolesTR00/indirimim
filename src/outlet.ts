@@ -2,8 +2,8 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { STORES } from './stores.ts';
-import { getHtml, sleep } from './http.ts';
-import { parseOutletList } from './parse.ts';
+import { getHtml, sleep, BlockedError } from './http.ts';
+import { parseOutletList, parseDetail } from './parse.ts';
 import { shortTitle } from './flash.ts';
 import type { Availability } from './types.ts';
 
@@ -17,6 +17,7 @@ export interface OutletItem {
 const here = dirname(fileURLToPath(import.meta.url));
 const FILE = process.env.OUTLET_FILE ?? join(here, '..', 'docs', 'data', 'outlet.json');
 const MAX_PAGES = 3;
+const ENRICH_MAX = 40;
 
 async function readPrevious(): Promise<OutletItem[]> {
   try { return JSON.parse(await readFile(FILE, 'utf8')).products ?? []; } catch { return []; }
@@ -54,6 +55,24 @@ export async function runOutletScan(): Promise<string> {
     }
     await sleep(3000);
   }
+
+  // Stok durumu bilinmeyen ürünlerde ürün sayfasına bak (en fazla ENRICH_MAX, aralarda 3 sn).
+  let enriched = 0;
+  for (const p of fresh) {
+    if (enriched >= ENRICH_MAX) break;
+    if (p.availability !== "UNKNOWN") continue;
+    try {
+      const d = parseDetail(await getHtml(p.url));
+      enriched++;
+      if (d.availability && d.availability !== "UNKNOWN") { p.availability = d.availability; p.cart_active = !!d.cartActive; }
+      if (d.price != null) p.price = d.price;
+    } catch (e) {
+      if (e instanceof BlockedError) { messages.push("ürün sayfaları: engel algılandı, durduruldu"); break; }
+      enriched++;
+    }
+    await sleep(3000);
+  }
+  if (enriched) messages.push(`${enriched} ürün sayfası kontrol edildi`);
 
   // Başarısız mağazanın eski verisi korunur; boş kalmasın.
   const keep = previous.filter((p) => failedStores.has(p.store) || !STORES.some((s) => s.slug === p.store && !s.render));
