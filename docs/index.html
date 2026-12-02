@@ -95,7 +95,9 @@
   .topbtn { position:fixed; right:16px; bottom:20px; width:46px; height:46px; border-radius:50%; border:0; background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; font-size:22px; box-shadow:0 6px 16px rgba(0,0,0,.25); cursor:pointer; z-index:10; }
   body.dark { --bg:#0b1020; --card:#161d33; --text:#e5e7eb; --muted:#9aa4b8; --head:#1e293b; }
   body.dark .chip, body.dark .tab, body.dark .catbtn, body.dark .back-btn, body.dark .search-in, body.dark .chk, body.dark .toolbar select, body.dark .ofilters input, body.dark .ofilters select, body.dark .catpanel, body.dark .fav, body.dark dialog { background:#161d33; color:#e5e7eb; border-color:#334155; }
-  body.dark .tab.active, body.dark .chip.on { color:#fff; }
+  /* Koyu modda seçili sekme ve kategori turuncu kalsın (genel koyu kurallar bunları ezmesin) */
+  body.dark .tab.active, body.dark .chip.on, body.dark .catpanel .chip.on { color:#fff; border-color:transparent; }
+  body.dark .tab.active, body.dark .catpanel .chip.on, body.dark .chip.on { background:linear-gradient(90deg,#f97316,#ef4444); }
   body.dark .card img { background:#0f1526; }
   body.dark .coupon, body.dark .coupon-strip { background:#052e1d; }
   body.dark .card { box-shadow:0 1px 3px rgba(0,0,0,.5); }
