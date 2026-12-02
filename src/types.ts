@@ -17,6 +17,8 @@ export interface StoreConfig {
   name: string;
   baseUrl: string;
   outletUrls: string[];
+  // Sayfalama parametresi (ör. "p" → ?p=2). Verilmezse "sayfa" kullanılır.
+  pageParam?: string;
   // Ürün detay linklerini ayırt eden kalıp (her mağaza için doğrulanmalı)
   productUrl: RegExp;
   // Kart tabanlı sayfalar için (JSON-LD yoksa) seçiciler

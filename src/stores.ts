@@ -27,6 +27,16 @@ export const STORES: StoreConfig[] = [
     embedded: 'insider',
   },
   {
+    // Troy eStore outlet. Sunucuda hazır HTML geliyor (tarayıcı gerekmez). Sayfalama ?p=2 ile.
+    slug: 'troy',
+    name: 'Troy eStore',
+    baseUrl: 'https://www.troyestore.com',
+    outletUrls: ['https://www.troyestore.com/outlet'],
+    pageParam: 'p',
+    productUrl: /troyestore\.com\/[^/?#]+_\d+$/,
+    cards: { card: 'div.product-card', name: '.detail-title', price: '.new-price' },
+  },
+  {
     // Xiaomi/Midea/Petkit vb. resmi distribütör. Ticimax altyapısı. Stok seçicisi ham HTML ile doğrulanmadı.
     slug: 'evofone',
     name: 'Evofone',

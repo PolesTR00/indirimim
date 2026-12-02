@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>İndirimim – Anlık Fırsatlar</title>
 <style>
   :root { --bg:#f4f6f9; --card:#fff; --text:#1f2937; --muted:#6b7280; --head:#374151; --blue:#dbeafe; --accent:#f97316; --hot:#dc2626; --coupon:#ecfdf5; --coupon-b:#15803d; }
@@ -66,6 +66,46 @@
   dialog p { line-height:1.5; font-size:14px; margin:0 0 10px; }
   dialog button { background:var(--head); color:#fff; border:0; border-radius:8px; padding:8px 16px; cursor:pointer; font-weight:600; }
   footer { padding:20px; font-size:12px; color:var(--muted); }
+  /* Mobil uyum: iPhone (Safari) ve Android (Chrome) için. Masaüstü görünümünü etkilemez. */
+  html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  img { max-width:100%; height:auto; }
+  h1, h2, h3, p, a, small, div, span { overflow-wrap:anywhere; }
+  @media (max-width:640px) {
+    body { overflow-x:hidden; }
+    input, select, textarea, button { font-size:16px; } /* iOS, 16px altında alanlara dokununca sayfayı zoomlar */
+    header { padding:10px 12px; padding-top:calc(10px + env(safe-area-inset-top)); gap:8px; }
+    header h1 { font-size:18px; }
+    .hright { width:100%; justify-content:space-between; gap:6px; }
+    .info-btn, .fav-head { padding:9px 10px; min-height:40px; font-size:13px; }
+    #status { font-size:12px; width:100%; text-align:center; }
+    .slogan { font-size:16px; letter-spacing:.18em; padding:10px 8px; }
+    .tabs { padding:10px 12px 0; }
+    .tab { padding:10px 14px; min-height:40px; }
+    .section-title { margin:16px 12px 8px; font-size:16px; }
+    .toolbar { padding:6px 12px 18px; gap:8px; }
+    .toolbar .search-in { min-width:0; flex:1 1 100%; min-height:44px; }
+    .toolbar select { flex:1 1 100%; min-height:44px; }
+    .catdd { flex:1 1 100%; }
+    .catbtn { width:100%; justify-content:space-between; min-height:44px; }
+    .catpanel { min-width:0; width:calc(100vw - 24px); max-width:none; max-height:65vh; }
+    .chips { flex-wrap:wrap; overflow-x:visible; }
+    .ofilters { padding:10px 12px 0; }
+    .ofilters input, .ofilters select, .ofilters .chk { flex:1 1 100%; min-height:44px; }
+    .ofilters .chk { box-sizing:border-box; }
+    .back-btn { margin:12px 12px 4px; min-height:44px; }
+    .grid { grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:10px; padding:0 12px; }
+    .card { padding:9px; min-width:0; }
+    .card img { height:120px; }
+    .card h3 { font-size:13px; min-height:0; }
+    .price { font-size:17px; }
+    .badge, .coupon-strip { font-size:12px; }
+    .coupon-strip { flex-wrap:wrap; }
+    .coupon .code { font-size:15px; }
+    .cta, .fav, .copy { min-height:40px; display:flex; align-items:center; justify-content:center; text-align:center; }
+    p[style], div[style*="padding:0 20px"] { margin-left:12px !important; margin-right:12px !important; padding-left:12px !important; padding-right:12px !important; }
+    footer { padding:16px 12px calc(16px + env(safe-area-inset-bottom)); }
+    dialog { width:calc(100% - 24px); padding:16px; }
+  }
 </style>
 </head>
 <body>
@@ -95,6 +135,8 @@
       <option value="pt">PT Teknoloji</option>
       <option value="evofone">Evofone</option>
       <option value="ecovacs">Ecovacs</option>
+      <option value="gurgencler">Gürgençler</option>
+      <option value="troy">Troy eStore</option>
     </select>
     <label class="chk"><input id="ocart" type="checkbox"> Sadece sepete ekle aktif</label>
     <select id="osort"><option value="new" selected>En yeni eklenen</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select>
@@ -216,16 +258,20 @@ function notifyNew(deals) {
   const seen = seenSet();
   const fresh = deals.filter((d) => !seen.has(d.url));
   if (seen.size > 0 && fresh.length && localStorage.getItem('indirimim_notify') === '1' && 'Notification' in window && Notification.permission === 'granted') {
-    new Notification(`${fresh.length} yeni fırsat`, { body: `${fresh[0].store}: ${fresh[0].title}` });
+    try { new Notification(`${fresh.length} yeni fırsat`, { body: `${fresh[0].store}: ${fresh[0].title}` }); } catch (_) { /* iOS/Android tarayıcı sekmesi bildirimi desteklemeyebilir */ }
   }
   deals.forEach((d) => seen.add(d.url));
   localStorage.setItem(SEEN_KEY, JSON.stringify([...seen].slice(-1000)));
 }
+// Bildirim desteklenmeyen tarayıcılarda (çoğu iPhone Safari) düğmeyi hiç gösterme
+$('notifyBtn').hidden = !('Notification' in window);
 $('notifyBtn').addEventListener('click', async () => {
-  if (!('Notification' in window)) { alert('Bu tarayıcı bildirimleri desteklemiyor.'); return; }
-  const p = await Notification.requestPermission();
-  if (p === 'granted') { localStorage.setItem('indirimim_notify', '1'); new Notification('İndirimim', { body: 'Bildirimler açık.' }); }
-  else alert('Bildirim izni verilmedi.');
+  try {
+    if (!('Notification' in window)) { alert('Bu tarayıcı bildirimleri desteklemiyor.'); return; }
+    const p = await Notification.requestPermission();
+    if (p === 'granted') { localStorage.setItem('indirimim_notify', '1'); try { new Notification('İndirimim', { body: 'Bildirimler açık.' }); } catch (_) {} }
+    else alert('Bildirim izni verilmedi.');
+  } catch (_) { alert('Bildirim açılamadı.'); }
 });
 
 let LAST = [], CAT = 'Tümü', SORT = 'new';
@@ -356,8 +402,9 @@ document.addEventListener('click', (e) => {
   }
   const b = e.target.closest('.copy');
   if (!b) return;
-  navigator.clipboard?.writeText(b.dataset.code);
-  b.textContent = 'Kopyalandı';
+  const done = () => { b.textContent = 'Kopyalandı'; };
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(b.dataset.code).then(done, () => { b.textContent = b.dataset.code; });
+  else done();
 });
 updateFavCount();
 refresh().catch(() => { $('status').textContent = 'Veri alınamadı'; });

@@ -42,18 +42,20 @@ export async function runOutletScan(): Promise<string> {
     try {
       for (const base of store.outletUrls) {
         for (let page = 1; page <= MAX_PAGES; page++) {
-          const url = page === 1 ? base : `${base}${base.includes('?') ? '&' : '?'}sayfa=${page}`;
+          const param = store.pageParam ?? 'sayfa';
+          const url = page === 1 ? base : `${base}${base.includes('?') ? '&' : '?'}${param}=${page}`;
           if (page > 1) await sleep(3000);
           const html = await getHtml(url);
           const items = parseOutletList(html, store).filter((l) => !/ikinci\s*el/i.test(l.name));
           if (items.length === 0) break;
           for (const l of items) {
             fresh.push({
-              store: store.slug, store_name: store.name, title: shortTitle(l.name), url: l.url,
+              store: store.slug, store_name: store.name, title: shortTitle(l.name.replace(/^(outlet|teşhir)\s*[-–|]\s*/i, '')), url: l.url,
               price: l.price, image_url: l.imageUrl, availability: l.availability, cart_active: l.cartActive, added_at: new Date().toISOString(),
             });
           }
-          if (!/rel=["']next["']/.test(html)) break;
+          const more = store.pageParam ? html.includes(`${store.pageParam}=${page + 1}"`) : /rel=["']next["']/.test(html);
+          if (!more) break;
         }
       }
       messages.push(`${store.name}: tamam`);
