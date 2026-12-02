@@ -274,6 +274,12 @@ $('notifyBtn').addEventListener('click', async () => {
   } catch (_) { alert('Bildirim açılamadı.'); }
 });
 
+// Üst çubuktaki sayaç: aktif sekmeye ve seçili kategoriye/filtreye göre güncellenir
+const CNT = { flash: 0, outlet: 0 }, STAMP = { flash: '' };
+function updateStatus() {
+  if (TAB === 'outlet') $('status').textContent = `${CNT.outlet} ürün`;
+  else if (TAB === 'flash') $('status').textContent = `${CNT.flash} anlık fırsat · ${STAMP.flash}`;
+}
 let LAST = [], CAT = 'Tümü', SORT = 'new';
 const pct = (d) => { const h = d.history || []; if (h.length < 2 || !d.price) return 0; const hi = Math.max(...h.map((x) => x.price)); return Math.round((hi - d.price) * 100 / hi); };
 function renderDeals() {
@@ -281,6 +287,7 @@ function renderDeals() {
   const items = sortItems(LAST.filter((d) => (CAT === 'Tümü' || catOf(d.title) === CAT) && (!q || d.title.toLocaleLowerCase('tr').includes(q) || String(d.store).toLocaleLowerCase('tr').includes(q))), SORT, pct);
   $('deals').innerHTML = items.map(dealCard).join('');
   $('dealsEmpty').hidden = items.length > 0;
+  CNT.flash = items.length; updateStatus();
   renderChipBar($('chips'), LAST, CAT);
 }
 $('chips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { CAT = b.dataset.cat; renderDeals(); } });
@@ -313,6 +320,7 @@ function renderOutlet() {
     (!st || p.store === st) && (OCAT === 'Tümü' || catOf(p.title) === OCAT) && (!$('ocart').checked || p.cart_active)), $('osort').value, () => 0);
   $('ogrid').innerHTML = items.map(outCard).join('');
   $('oempty').hidden = items.length > 0;
+  CNT.outlet = items.length; updateStatus();
   renderChipBar($('ochips'), OUT, OCAT);
 }
 async function loadOutlet() {
@@ -357,6 +365,7 @@ const HIST = [];
 function show(t, push = true) {
   if (push && TAB !== t) HIST.push(TAB);
   TAB = t;
+  updateStatus();
   document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === t));
   $('outletView').hidden = t !== 'outlet';
   $('flashView').hidden = t !== 'flash';
@@ -381,7 +390,8 @@ async function load() {
   renderDeals();
   $('coupons').innerHTML = (data.coupons || []).map(couponCard).join('');
   $('couponsEmpty').hidden = (data.coupons || []).length > 0;
-  $('status').textContent = `${(data.deals || []).length} fırsat · ${new Date().toLocaleTimeString('tr-TR')}`;
+  STAMP.flash = new Date().toLocaleTimeString('tr-TR');
+  updateStatus();
 }
 $('infoBtn').addEventListener('click', () => $('info').showModal());
 $('closeInfo').addEventListener('click', () => $('info').close());
