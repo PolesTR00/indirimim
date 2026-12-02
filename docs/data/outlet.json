@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-02T12:16:59.336Z",
+  "updated_at": "2026-12-02T12:26:58.280Z",
   "products": [
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
-      "url": "https://www.troyestore.com/outlet-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
-      "price": 139999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.872Z"
-    },
     {
       "store": "troy",
       "store_name": "Troy eStore",
@@ -22,6 +11,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
+      "url": "https://www.troyestore.com/outlet-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
+      "price": 139999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.872Z"
     },
     {
       "store": "troy",
@@ -159,9 +159,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-zirve-tasi_216349",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfm4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-zirve-tasi-638621739901725090.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -170,9 +170,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-zirve-tasi_216349",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfm4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-zirve-tasi-638621739901725090.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -406,17 +406,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt473zma-iphone-15-plus-finewoven-magsafe-taupe-638309895032040022.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
-      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
-      "price": 1299,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
@@ -693,6 +682,17 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:58:14.072Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
+      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
+      "price": 1299,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
       "store": "troy",
