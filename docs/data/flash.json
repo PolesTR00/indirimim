@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-02T18:56:01.606Z",
+  "updated_at": "2026-12-02T19:01:48.617Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 5000 Serisi Buharlı Düzleştirici",
+      "url": "https://www.amazon.com.tr/dp/B0D4ZJ8GFB?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1862.96,
+      "image_url": "https://cdn4.telesco.pe/file/VVzBq77-KjWq9DQGjNqzX3hmIwlWiQDQdlpLJTXIkFBqeOAQGPHs90EqxvxK58bRGwZExU7Pb9JPzhksumL9OpgPHKI5ACE_MzZm6p1kPi0Y6THJ0nz-PLmA84LqibHX3awh-1xIk4n7CB8tGMkle4vB34MNaBzQXUWQ8nkKkv4hbEUO7Oy0tQsCajRX9wge8WcX59VKYoT5Ve6nvpmEFkrDIKQY1UD0RgqXC6hl_eX_74oXkTU9bDm1Lg2F2XDnuGpFLxkErs7ZViuZsDjT031zWcPbchq74ATcHviM1FZKnpChgo2y59tpwsRycPqG5IUkfgGF3eqU54ZpF3eKKA.jpg",
+      "posted_at": "2026-12-02T18:59:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-02T19:01:45.593Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-02T19:01:48.609Z",
+          "price": 1862.96
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple M5 çipli 13 inç MacBook Air Laptop: 13.6 inç…",
