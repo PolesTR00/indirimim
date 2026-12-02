@@ -69,13 +69,13 @@
   dialog button { background:var(--head); color:#fff; border:0; border-radius:8px; padding:8px 16px; cursor:pointer; font-weight:600; }
   footer { padding:20px; font-size:12px; color:var(--muted); }
   /* Görünüm: gradyan tema, koyu mod, hareketli kartlar, rozetler */
-  header { background:linear-gradient(120deg,#0f172a 0%,#1e3a8a 55%,#7c3aed 100%); box-shadow:0 4px 18px rgba(30,58,138,.25); }
+  header { position:relative; background:linear-gradient(120deg,#0f172a 0%,#1e3a8a 55%,#7c3aed 100%); box-shadow:0 4px 18px rgba(30,58,138,.25); }
   /* Marka: büyük "İNDİRİM TECH", altında küçük slogan. Tıklayınca ana sayfaya döner. */
   .brand { font-family:Montserrat,Inter,system-ui,sans-serif; margin:0; cursor:pointer; display:flex; flex-direction:column; line-height:1.1; }
   .brand-main { font-size:22px; font-weight:800; letter-spacing:.08em; }
   .brand-slogan { font-size:12px; font-weight:500; font-style:italic; letter-spacing:.14em; opacity:.85; margin-top:3px; }
   .brand-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
-  .brand-credit { font-family:"Segoe Script","Segoe Print",Allura,cursive; font-style:italic; font-size:14px; font-weight:400; letter-spacing:.02em; color:var(--accent); white-space:nowrap; margin-left:70px; }
+  .brand-credit { position:absolute; left:50%; top:22px; transform:translateX(-50%); font-family:"Segoe Script","Segoe Print",Allura,cursive; font-style:italic; font-size:14px; font-weight:400; letter-spacing:.02em; color:var(--accent); white-space:nowrap; pointer-events:none; }
   .hero { margin:14px 20px 0; padding:22px 24px; border-radius:18px; background:linear-gradient(120deg,#f97316,#ef4444 50%,#db2777); color:#fff; box-shadow:0 10px 30px rgba(239,68,68,.3); }
   .hero h2 { margin:0 0 6px; font-size:22px; }
   .hero p { margin:0; opacity:.95; font-size:14px; }
@@ -114,7 +114,7 @@
     input, select, textarea, button { font-size:16px; } /* iOS, 16px altında alanlara dokununca sayfayı zoomlar */
     header { padding:10px 12px; padding-top:calc(10px + env(safe-area-inset-top)); gap:8px; }
     .brand-main { font-size:18px; }
-    .brand-credit { font-size:12px; }
+    .brand-credit { font-size:12px; position:static; transform:none; margin-left:10px; }
     .brand-slogan { font-size:11px; }
     .hright { width:100%; justify-content:space-between; gap:6px; }
     .info-btn, .fav-head { padding:9px 10px; min-height:40px; font-size:13px; }
