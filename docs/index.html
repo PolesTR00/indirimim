@@ -20,6 +20,7 @@
   .chips { display:flex; gap:8px; overflow-x:auto; flex:1; padding-bottom:4px; }
   .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); }
   .chip.on { background:var(--head); border-color:var(--head); color:#fff; }
+  .search-in { padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; min-width:180px; }
   .toolbar select { padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; }
   .tabs { display:flex; gap:8px; padding:12px 20px 0; flex-wrap:wrap; }
   .tab { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:8px 16px; font-size:14px; font-weight:600; cursor:pointer; color:var(--head); }
@@ -81,7 +82,7 @@
       <option value="evofone">Evofone</option>
       <option value="ecovacs">Ecovacs</option>
     </select>
-    <select id="osort"><option value="new">Varsayılan</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select>
+    <select id="osort"><option value="new" selected>En yeni eklenen</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select>
     <small id="oupd"></small>
   </div>
   <section id="ogrid" class="grid" style="margin-top:12px"></section>
@@ -89,7 +90,7 @@
 </div>
 <div id="flashView">
 <h2 class="section-title">Anlık fırsatlar</h2>
-<div class="toolbar"><div id="chips" class="chips"></div><select id="sortSel"><option value="new">En yeni</option><option value="discount">İndirim oranı</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select></div>
+<div class="toolbar"><input id="fq" type="search" placeholder="Fırsat ara…" class="search-in"><div id="chips" class="chips"></div><select id="sortSel"><option value="new" selected>En yeni eklenen</option><option value="discount">İndirim oranı</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select></div>
 <section id="deals" class="grid"></section>
 <p id="dealsEmpty" hidden style="margin:0 20px;">Şu an anlık fırsat yok.</p>
 <h2 class="section-title">İndirim kodları ve kuponlar</h2>
@@ -135,6 +136,7 @@ const catOf = (title) => { const t = String(title).toLocaleLowerCase('tr'); cons
 // mode: new | discount | price_asc | price_desc. pctOf: indirim yüzdesi fonksiyonu.
 function sortItems(items, mode, pctOf) {
   const a = [...items];
+  if (mode === 'new') return a.sort((x, y) => String(y.added_at || '').localeCompare(String(x.added_at || '')));
   if (mode === 'price_asc') return a.sort((x, y) => (x.price ?? Infinity) - (y.price ?? Infinity));
   if (mode === 'price_desc') return a.sort((x, y) => (y.price ?? -1) - (x.price ?? -1));
   if (mode === 'discount') return a.sort((x, y) => pctOf(y) - pctOf(x));
@@ -211,13 +213,15 @@ $('notifyBtn').addEventListener('click', async () => {
 let LAST = [], CAT = 'Tümü', SORT = 'new';
 const pct = (d) => { const h = d.history || []; if (h.length < 2 || !d.price) return 0; const hi = Math.max(...h.map((x) => x.price)); return Math.round((hi - d.price) * 100 / hi); };
 function renderDeals() {
-  const items = sortItems(LAST.filter((d) => CAT === 'Tümü' || catOf(d.title) === CAT), SORT, pct);
+  const q = $('fq').value.trim().toLocaleLowerCase('tr');
+  const items = sortItems(LAST.filter((d) => (CAT === 'Tümü' || catOf(d.title) === CAT) && (!q || d.title.toLocaleLowerCase('tr').includes(q) || String(d.store).toLocaleLowerCase('tr').includes(q))), SORT, pct);
   $('deals').innerHTML = items.map(dealCard).join('');
   $('dealsEmpty').hidden = items.length > 0;
   renderChipBar($('chips'), LAST, CAT);
 }
 $('chips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { CAT = b.dataset.cat; renderDeals(); } });
 $('sortSel').addEventListener('change', (e) => { SORT = e.target.value; renderDeals(); });
+$('fq').addEventListener('input', renderDeals);
 function outCard(p) {
   const st = p.cart_active ? '<div class="stock ok">● Sepete Ekle aktif</div>'
     : p.availability === 'SOLD_OUT' ? '<div class="stock no">Tükendi</div>'

@@ -19,7 +19,7 @@ function pageImage(html: string, base: string): string | null {
 // Gürgençler tarayıcı (Playwright) gerektirdiği için buradan atlanır.
 export interface OutletItem {
   store: string; store_name: string; title: string; url: string; price: number | null;
-  image_url: string | null; availability: Availability; cart_active: boolean;
+  image_url: string | null; availability: Availability; cart_active: boolean; added_at?: string;
 }
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -50,7 +50,7 @@ export async function runOutletScan(): Promise<string> {
           for (const l of items) {
             fresh.push({
               store: store.slug, store_name: store.name, title: shortTitle(l.name), url: l.url,
-              price: l.price, image_url: l.imageUrl, availability: l.availability, cart_active: l.cartActive,
+              price: l.price, image_url: l.imageUrl, availability: l.availability, cart_active: l.cartActive, added_at: new Date().toISOString(),
             });
           }
           if (!/rel=["']next["']/.test(html)) break;
@@ -69,6 +69,7 @@ export async function runOutletScan(): Promise<string> {
   const prevByUrl = new Map(previous.map((p) => [p.url, p]));
   for (const p of fresh) {
     const old = prevByUrl.get(p.url);
+    if (old?.added_at) p.added_at = old.added_at;
     if (old) { if (!p.image_url && old.image_url) p.image_url = old.image_url; if (p.availability === "UNKNOWN" && old.availability !== "UNKNOWN") { p.availability = old.availability; p.cart_active = old.cart_active; } }
   }
   const todo = [...fresh].sort((a, b) => Number(!!a.image_url) - Number(!!b.image_url));
