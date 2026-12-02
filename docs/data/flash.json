@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-02T11:06:04.065Z",
+  "updated_at": "2026-12-02T11:10:56.722Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Toshiba Canvio Slim 2.5\" 2TB USB 3.2 Gen-1 Silver",
+      "url": "https://www.amazon.com.tr/dp/B07PBJSRFD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7272.55,
+      "image_url": "https://cdn4.telesco.pe/file/pTwDzTsKpC3caDGsNuxafUeWp98meqSfnYibotIMAjL1ZddJr8Tl_O9BQBgZul0rJpPW0x4lmy5Rp1W3CwZAo9t_sOJmXD-Sx0qlxjEGb9Eltf8zG6hSv5s5DP96IR-OguyXVYPkydhLIEykoy2UgQKzuBaEGRpAh75GvvJKat6vOmnZ21vUlTz4gPIGV9hQ7eSL23fp9SDfP_Nix_sscqc74lR5FUnF3v9jvZUdFxU5b5hD2x_7glnkeGgleGuOwYNSvm_WjE0w1tc38PZYIQtMPk-uemm3scF1xdbekNffh6apU7xXjoHEBvw_Hbc7GdTiMu_naomYFhqk1P7Sng.jpg",
+      "posted_at": "2026-12-02T11:06:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-02T11:10:53.706Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-02T11:10:56.716Z",
+          "price": 7272.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Toshiba Canvio Advance 2.5\" 4TB USB 3.2 Gen-1 Yeşil",
