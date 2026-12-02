@@ -66,6 +66,36 @@
   dialog p { line-height:1.5; font-size:14px; margin:0 0 10px; }
   dialog button { background:var(--head); color:#fff; border:0; border-radius:8px; padding:8px 16px; cursor:pointer; font-weight:600; }
   footer { padding:20px; font-size:12px; color:var(--muted); }
+  /* Görünüm: gradyan tema, koyu mod, hareketli kartlar, rozetler */
+  header { background:linear-gradient(120deg,#0f172a 0%,#1e3a8a 55%,#7c3aed 100%); box-shadow:0 4px 18px rgba(30,58,138,.25); }
+  .brand { font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:22px; letter-spacing:.2em; margin:0; }
+  .hero { margin:14px 20px 0; padding:22px 24px; border-radius:18px; background:linear-gradient(120deg,#f97316,#ef4444 50%,#db2777); color:#fff; box-shadow:0 10px 30px rgba(239,68,68,.3); }
+  .hero h2 { margin:0 0 6px; font-size:22px; }
+  .hero p { margin:0; opacity:.95; font-size:14px; }
+  .tab.active { background:linear-gradient(90deg,#f97316,#ef4444); border-color:transparent; }
+  .card { border-radius:16px; transition:transform .2s ease, box-shadow .2s ease; }
+  .card:hover { transform:translateY(-4px); box-shadow:0 14px 28px rgba(15,23,42,.16); }
+  .card img { transition:transform .3s ease; }
+  .card:hover img { transform:scale(1.04); }
+  .price { color:#b91c1c; }
+  .cta { background:linear-gradient(90deg,#f97316,#ef4444); box-shadow:0 4px 12px rgba(239,68,68,.3); transition:filter .2s; }
+  .cta:hover { filter:brightness(1.08); }
+  .deal { border-top:4px solid #f97316; }
+  .badge.disc { background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; }
+  .badge.new { background:#22c55e; color:#fff; }
+  .badge.hot { animation:pulse 1.8s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { transform:scale(1); } 50% { transform:scale(1.06); } }
+  .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#111827; color:#fff; padding:10px 18px; border-radius:999px; font-size:14px; box-shadow:0 8px 20px rgba(0,0,0,.3); z-index:50; animation:toastIn .3s ease; }
+  @keyframes toastIn { from { opacity:0; transform:translate(-50%,12px); } to { opacity:1; transform:translate(-50%,0); } }
+  .topbtn { position:fixed; right:16px; bottom:20px; width:46px; height:46px; border-radius:50%; border:0; background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; font-size:22px; box-shadow:0 6px 16px rgba(0,0,0,.25); cursor:pointer; z-index:10; }
+  body.dark { --bg:#0b1020; --card:#161d33; --text:#e5e7eb; --muted:#9aa4b8; --head:#1e293b; }
+  body.dark .chip, body.dark .tab, body.dark .catbtn, body.dark .back-btn, body.dark .search-in, body.dark .chk, body.dark .toolbar select, body.dark .ofilters input, body.dark .ofilters select, body.dark .catpanel, body.dark .fav, body.dark dialog { background:#161d33; color:#e5e7eb; border-color:#334155; }
+  body.dark .tab.active, body.dark .chip.on { color:#fff; }
+  body.dark .card img { background:#0f1526; }
+  body.dark .coupon, body.dark .coupon-strip { background:#052e1d; }
+  body.dark .card { box-shadow:0 1px 3px rgba(0,0,0,.5); }
+  body.dark .slogan, body.dark footer { color:#9aa4b8; }
+  body.dark .back-btn:hover { background:var(--accent); border-color:var(--accent); color:#fff; }
   /* Mobil uyum: iPhone (Safari) ve Android (Chrome) için. Masaüstü görünümünü etkilemez. */
   html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   img { max-width:100%; height:auto; }
@@ -109,17 +139,21 @@
 </style>
 </head>
 <body>
-<div class="slogan">Sadece Technology</div>
 <header>
-  <h1 id="home" title="Ana sayfa">İndirimim</h1>
+  <h1 id="home" class="brand" title="Ana sayfa">Sadece Technology</h1>
   <div class="hright">
     <button id="favBtn" class="fav-head" type="button" aria-label="Favorilediklerim">&#9825; Favorilediklerim <span id="favCount" class="fav-count">0</span></button>
     <button id="infoBtn" class="info-btn" type="button">Outlet ve teşhir ürün ne demek?</button>
     <button id="notifyBtn" class="info-btn" type="button">🔔 Yeni fırsat bildirimi</button>
+    <button id="themeBtn" class="info-btn" type="button" aria-label="Tema değiştir">🌙 Koyu</button>
     <span id="status">Yükleniyor…</span>
   </div>
 </header>
 
+<section class="hero" id="hero">
+  <h2>Bugünün en iyi fırsatları</h2>
+  <p id="heroLine">Mağazaları tek ekranda karşılaştır, fiyat düşünce yakala.</p>
+</section>
 <nav class="tabs">
   <button class="tab" data-tab="outlet" type="button">Outlet ve Teşhir Ürünler</button>
   <button class="tab active" data-tab="flash" type="button">Anlık Fırsatlar</button>
@@ -166,6 +200,7 @@
   <div style="margin-top:8px;">Built by PolesTR</div>
 </footer>
 
+<button id="topBtn" class="topbtn" type="button" aria-label="Sayfanın başına dön" hidden>↑</button>
 <dialog id="info">
   <h2>Outlet ve teşhir ürün nedir?</h2>
   <p>Mağazada sergilenmiş (teşhir) ya da müşteriye satılıp iade edilmiş ürünlerdir. Çoğu outlet ürününde yalnızca kutusu yırtıktır veya ürün yanlış sipariş edilip iade edilmiştir. Ürün genelde yeni ve çalışır durumdadır.</p>
@@ -209,6 +244,14 @@ function renderChipBar(el, items, active) {
   el.innerHTML = ['Tümü', ...names].map((n) => `<button class="chip${n === active ? ' on' : ''}" type="button" data-cat="${n}">${n}${n === 'Tümü' ? '' : ' (' + counts[n] + ')'}</button>`).join('');
 }
 
+function toast(msg) {
+  document.querySelectorAll('.toast').forEach((t) => t.remove());
+  const t = document.createElement('div');
+  t.className = 'toast';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  setTimeout(() => t.remove(), 1800);
+}
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const tl = (n) => n == null ? '—' : Number(n).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL';
 
@@ -222,6 +265,8 @@ function histLine(d) {
   const since = new Date(h[0].at).toLocaleDateString('tr-TR');
   return `<small>Takip: ${since} · En düşük ${tl(low)} · En yüksek ${tl(high)}</small>`;
 }
+function discBadge(d) { const p = pct(d); return p > 0 ? `<span class="badge disc">%${p} indirim</span>` : ''; }
+function newBadge(d) { return d.added_at && Date.now() - new Date(d.added_at).getTime() < 864e5 ? '<span class="badge new">Yeni</span>' : ''; }
 function dealCard(d) {
   const f = favs()[d.url];
   const drop = f && d.price != null && d.price < f.price ? `<span class="badge hot">Kaydettiğin fiyattan düştü: ${tl(f.price)} → ${tl(d.price)}</span>` : '';
@@ -230,7 +275,7 @@ function dealCard(d) {
   const old = d.old_price ? `<div class="market">Önceki: ${tl(d.old_price)}</div>` : '';
   const coupon = d.coupon ? `<div class="coupon-strip"><span>${d.coupon.code ? `Kod: <b>${esc(d.coupon.code)}</b>` : 'Kupon'}${d.coupon.text ? ' — ' + esc(d.coupon.text) : ''}</span>${d.coupon.code ? `<button class="copy" type="button" data-code="${esc(d.coupon.code)}">Kopyala</button>` : ''}</div>` : '';
   return `<article class="card deal">
-    <span class="store">${esc(d.store)}</span>
+    <span class="store">${esc(d.store)}</span>${discBadge(d)}${newBadge(d)}
     ${d.image_url ? `<img loading="lazy" src="${esc(d.image_url)}" alt="">` : ''}
     <h3>${esc(d.title)}</h3>
     ${coupon}
@@ -407,6 +452,7 @@ document.addEventListener('click', (e) => {
     }
     localStorage.setItem(FAVS_KEY, JSON.stringify(all));
     updateFavCount();
+    toast(all[url] ? 'Favorilere eklendi ★' : 'Favorilerden çıkarıldı');
     if (TAB === 'fav') renderFavs(); else refresh();
     return;
   }
@@ -416,6 +462,31 @@ document.addEventListener('click', (e) => {
   if (navigator.clipboard?.writeText) navigator.clipboard.writeText(b.dataset.code).then(done, () => { b.textContent = b.dataset.code; });
   else done();
 });
+// Koyu/açık tema (tercih tarayıcıda saklanır)
+const THEME_KEY = 'indirimim_theme';
+function applyTheme() {
+  const dark = localStorage.getItem(THEME_KEY) === 'dark';
+  document.body.classList.toggle('dark', dark);
+  $('themeBtn').textContent = dark ? '☀ Açık' : '🌙 Koyu';
+}
+$('themeBtn').addEventListener('click', () => {
+  localStorage.setItem(THEME_KEY, document.body.classList.contains('dark') ? 'light' : 'dark');
+  applyTheme();
+});
+applyTheme();
+// Üstte kayan "yukarı çık" düğmesi
+const topBtn = $('topBtn');
+window.addEventListener('scroll', () => { topBtn.hidden = window.scrollY < 400; }, { passive: true });
+topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+// Hero altındaki dönen mesajlar (sayfada kalmayı teşvik eder)
+const HERO_LINES = [
+  'Mağazaları tek ekranda karşılaştır, fiyat düşünce yakala.',
+  'Beğendiğin ürünü ❤ ile kaydet, fiyatı düşerse haberin olsun.',
+  'Son adetler tükenmeden kapı kapında olan fırsatları kaçırma.',
+  'Outlet ve teşhir ürünlerde büyük indirimler seni bekliyor.',
+];
+let heroIdx = 0;
+setInterval(() => { heroIdx = (heroIdx + 1) % HERO_LINES.length; $('heroLine').textContent = HERO_LINES[heroIdx]; }, 6000);
 updateFavCount();
 refresh().catch(() => { $('status').textContent = 'Veri alınamadı'; });
 setInterval(() => refresh().catch(() => {}), 60000);
