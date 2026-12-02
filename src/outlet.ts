@@ -6,6 +6,14 @@ import { getHtml, sleep, BlockedError } from './http.ts';
 import { parseOutletList, parseDetail } from './parse.ts';
 import { shortTitle } from './flash.ts';
 import type { Availability } from './types.ts';
+import * as cheerio from 'cheerio';
+
+// Ürün sayfasındaki kendi görseli (og:image veya ana img).
+function pageImage(html: string, base: string): string | null {
+  const $ = cheerio.load(html);
+  const src = $('meta[property="og:image"]').attr('content') || $('main img, .product img, img').first().attr('src');
+  try { return src ? new URL(src, base).toString() : null; } catch { return null; }
+}
 
 // Outlet/teşhir taraması: kazıma yalnızca izinli mağazalarda, robots.txt'e uyarak.
 // Gürgençler tarayıcı (Playwright) gerektirdiği için buradan atlanır.
@@ -57,13 +65,22 @@ export async function runOutletScan(): Promise<string> {
   }
 
   // Stok durumu bilinmeyen ürünlerde ürün sayfasına bak (en fazla ENRICH_MAX, aralarda 3 sn).
-  let enriched = 0;
+  // Önceki taramadan bilinen görsel/stok bilgisini taşı; eksik görseli olanlar öncelikli.
+  const prevByUrl = new Map(previous.map((p) => [p.url, p]));
   for (const p of fresh) {
+    const old = prevByUrl.get(p.url);
+    if (old) { if (!p.image_url && old.image_url) p.image_url = old.image_url; if (p.availability === "UNKNOWN" && old.availability !== "UNKNOWN") { p.availability = old.availability; p.cart_active = old.cart_active; } }
+  }
+  const todo = [...fresh].sort((a, b) => Number(!!a.image_url) - Number(!!b.image_url));
+  let enriched = 0;
+  for (const p of todo) {
     if (enriched >= ENRICH_MAX) break;
-    if (p.availability !== "UNKNOWN") continue;
+    if (p.availability !== "UNKNOWN" && p.image_url) continue;
     try {
-      const d = parseDetail(await getHtml(p.url));
+      const html = await getHtml(p.url);
+      const d = parseDetail(html);
       enriched++;
+      if (!p.image_url) p.image_url = pageImage(html, p.url);
       if (d.availability && d.availability !== "UNKNOWN") { p.availability = d.availability; p.cart_active = !!d.cartActive; }
       if (d.price != null) p.price = d.price;
     } catch (e) {
