@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap&subset=latin-ext" rel="stylesheet">
 <title>İndirimim – Anlık Fırsatlar</title>
 <style>
   :root { --bg:#f4f6f9; --card:#fff; --text:#1f2937; --muted:#6b7280; --head:#374151; --blue:#dbeafe; --accent:#f97316; --hot:#dc2626; --coupon:#ecfdf5; --coupon-b:#15803d; }
   * { box-sizing:border-box; }
   [hidden] { display:none !important; }
-  body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); }
+  body { margin:0; font-family:Inter,system-ui,sans-serif; background:var(--bg); color:var(--text); }
   header { background:var(--head); color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; position:sticky; top:0; z-index:2; }
   header h1 { font-size:20px; margin:0; }
   .info-btn { background:#fff; color:var(--head); border:0; border-radius:8px; padding:7px 12px; font-weight:600; cursor:pointer; font-size:13px; }
@@ -68,7 +70,10 @@
   footer { padding:20px; font-size:12px; color:var(--muted); }
   /* Görünüm: gradyan tema, koyu mod, hareketli kartlar, rozetler */
   header { background:linear-gradient(120deg,#0f172a 0%,#1e3a8a 55%,#7c3aed 100%); box-shadow:0 4px 18px rgba(30,58,138,.25); }
-  .brand { font-family:Georgia,'Times New Roman',serif; font-style:italic; font-size:22px; letter-spacing:.2em; margin:0; }
+  /* Marka: büyük "İNDİRİM TECH", altında küçük slogan. Tıklayınca ana sayfaya döner. */
+  .brand { font-family:Montserrat,Inter,system-ui,sans-serif; margin:0; cursor:pointer; display:flex; flex-direction:column; line-height:1.1; }
+  .brand-main { font-size:22px; font-weight:800; letter-spacing:.08em; }
+  .brand-slogan { font-size:12px; font-weight:500; font-style:italic; letter-spacing:.14em; opacity:.85; margin-top:3px; }
   .hero { margin:14px 20px 0; padding:22px 24px; border-radius:18px; background:linear-gradient(120deg,#f97316,#ef4444 50%,#db2777); color:#fff; box-shadow:0 10px 30px rgba(239,68,68,.3); }
   .hero h2 { margin:0 0 6px; font-size:22px; }
   .hero p { margin:0; opacity:.95; font-size:14px; }
@@ -104,7 +109,8 @@
     body { overflow-x:hidden; }
     input, select, textarea, button { font-size:16px; } /* iOS, 16px altında alanlara dokununca sayfayı zoomlar */
     header { padding:10px 12px; padding-top:calc(10px + env(safe-area-inset-top)); gap:8px; }
-    header h1 { font-size:18px; }
+    .brand-main { font-size:18px; }
+    .brand-slogan { font-size:11px; }
     .hright { width:100%; justify-content:space-between; gap:6px; }
     .info-btn, .fav-head { padding:9px 10px; min-height:40px; font-size:13px; }
     #status { font-size:12px; width:100%; text-align:center; }
@@ -140,7 +146,7 @@
 </head>
 <body>
 <header>
-  <h1 id="home" class="brand" title="Ana sayfa">Sadece Technology</h1>
+  <h1 id="home" class="brand" title="Ana sayfa"><span class="brand-main">İNDİRİM TECH</span><span class="brand-slogan">Sadece Technology</span></h1>
   <div class="hright">
     <button id="favBtn" class="fav-head" type="button" aria-label="Favorilediklerim">&#9825; Favorilediklerim <span id="favCount" class="fav-count">0</span></button>
     <button id="infoBtn" class="info-btn" type="button">Outlet ve teşhir ürün ne demek?</button>
