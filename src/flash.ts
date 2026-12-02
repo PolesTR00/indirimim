@@ -116,6 +116,8 @@ export function parseTelegram(html: string, channel: string): { deals: FlashDeal
       .find((h) => /^https?:\/\//.test(h) && !/t\.me\//.test(h))
       ?.replace(/&amp;/g, '&');
     const postedAt = msg.find('time').attr('datetime') ?? null;
+    // Kanal gönderisinin kendi fotoğrafı (t.me önizlemesinde zaten açık)
+    const photo = msg.find('.tgme_widget_message_photo_wrap').attr('style')?.match(/url\('([^']+)'\)/)?.[1] ?? null;
     const title = shortTitle(body.find('b').first().text() || text.slice(0, 90));
     const storeMatch = text.match(/\b(Amazon|Trendyol|Hepsiburada|N11|Teknosa|MediaMarkt|Decathlon|Vatan)\b/i);
     const store = storeMatch ? storeMatch[1] : channel;
@@ -123,7 +125,7 @@ export function parseTelegram(html: string, channel: string): { deals: FlashDeal
 
     if (link) {
       deals.push({
-        store, title, url: link, price: parsePrice(text), image_url: null,
+        store, title, url: link, price: parsePrice(text), image_url: photo,
         posted_at: postedAt, source: `telegram:${channel}`, added_at: now, coupon,
       });
     } else if (coupon) {
