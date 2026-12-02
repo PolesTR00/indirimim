@@ -407,6 +407,8 @@ function renderFavs() {
   updateFavCount();
 }
 const HIST = [];
+// "Geri" düğmesi yalnızca geri dönecek bir geçmiş varsa görünür (sekme geçişlerinde gizli kalır)
+function syncBack() { document.querySelectorAll('[data-back]').forEach((b) => { b.hidden = HIST.length === 0; }); }
 function show(t, push = true) {
   if (push && TAB !== t) HIST.push(TAB);
   TAB = t;
@@ -415,6 +417,7 @@ function show(t, push = true) {
   $('outletView').hidden = t !== 'outlet';
   $('flashView').hidden = t !== 'flash';
   $('favView').hidden = t !== 'fav';
+  syncBack();
   refresh();
 }
 function refresh() {
@@ -425,7 +428,8 @@ $('favBtn').addEventListener('click', () => show('fav'));
 document.querySelectorAll('[data-back]').forEach((b) => b.addEventListener('click', () => show(HIST.pop() || 'flash', false)));
 $('home').addEventListener('click', () => { HIST.length = 0; show('flash', false); });
 $('favClear').addEventListener('click', () => { if (confirm('Tüm favoriler silinsin mi?')) { localStorage.removeItem(FAVS_KEY); updateFavCount(); renderFavs(); refresh(); } });
-document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
+// Sekmeye tıklamak yeni bir gezinti başlatır: geçmiş sıfırlanır, geri düğmesi çıkmaz
+document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => { HIST.length = 0; show(b.dataset.tab, false); }));
 
 async function load() {
   // Önbelleği atlamak için zaman damgası; GitHub Pages dosyası her çalıştırmada güncellenir
@@ -474,6 +478,7 @@ $('themeBtn').addEventListener('click', () => {
   applyTheme();
 });
 applyTheme();
+syncBack();
 // Üstte kayan "yukarı çık" düğmesi
 const topBtn = $('topBtn');
 window.addEventListener('scroll', () => { topBtn.hidden = window.scrollY < 400; }, { passive: true });
