@@ -27,6 +27,9 @@
   .ofilters { display:flex; gap:8px; flex-wrap:wrap; padding:10px 20px 0; align-items:center; }
   .ofilters input, .ofilters select { padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; }
   [hidden] { display:none !important; }
+  .fav-head { background:#fff; color:var(--head); border:0; border-radius:999px; padding:7px 14px; font-weight:600; cursor:pointer; font-size:13px; display:inline-flex; align-items:center; gap:6px; }
+  .fav-count { background:var(--accent); color:#fff; border-radius:999px; padding:1px 7px; font-size:12px; }
+  .fav { background:#fff; color:var(--head); border:1px solid #cbd5e1; border-radius:8px; padding:7px; cursor:pointer; font-size:13px; font-weight:600; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; padding:0 20px; align-content:start; }
   .card { background:var(--card); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:6px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
   .card img { width:100%; height:150px; object-fit:contain; background:#fafafa; border-radius:8px; }
@@ -56,6 +59,7 @@
 <header>
   <h1>İndirimim</h1>
   <div class="hright">
+    <button id="favBtn" class="fav-head" type="button" aria-label="Favorilediklerim">&#9825; Favorilediklerim <span id="favCount" class="fav-count">0</span></button>
     <button id="infoBtn" class="info-btn" type="button">Outlet ve teşhir ürün ne demek?</button>
     <button id="notifyBtn" class="info-btn" type="button">🔔 Yeni fırsat bildirimi</button>
     <span id="status">Yükleniyor…</span>
@@ -91,6 +95,11 @@
 <h2 class="section-title">İndirim kodları ve kuponlar</h2>
 <section id="coupons" class="grid"></section>
 <p id="couponsEmpty" hidden style="margin:0 20px;">Şu an kupon yok.</p>
+</div>
+<div id="favView" hidden>
+  <h2 class="section-title">Favorilediklerim</h2>
+  <section id="favs" class="grid"></section>
+  <p id="favEmpty" hidden style="margin:0 20px;">Henüz favori yok. Ürün kartlarındaki "Kaydet" düğmesiyle ekleyebilirsin.</p>
 </div>
 <footer>
   Deals are collected automatically from public sources. Prices and stock may change; always check the store before buying.
@@ -218,6 +227,7 @@ function outCard(p) {
     <h3>${esc(p.title)}</h3>
     <div class="price">${tl(p.price)}</div>
     ${st}
+    <button class="fav" type="button" data-url="${esc(p.url)}">${favs()[p.url] ? '★ Kayıtlı' : '☆ Kaydet'}</button>
     <a class="cta" href="${esc(p.url)}" target="_blank" rel="noopener">Fırsata Git</a>
   </article>`;
 }
@@ -240,14 +250,43 @@ async function loadOutlet() {
 }
 $('ochips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { OCAT = b.dataset.cat; renderOutlet(); } });
 ['oq', 'ostore', 'osort'].forEach((id) => $(id).addEventListener(id === 'oq' ? 'input' : 'change', renderOutlet));
+function findItem(url) { return LAST.find((d) => d.url === url) || OUT.find((p) => p.url === url) || null; }
+function storeName(x) { return x.store_name || x.store; }
+function updateFavCount() { $('favCount').textContent = Object.keys(favs()).length; }
+function favCard(f) {
+  const cur = findItem(f.url);
+  const now = cur && cur.price != null ? cur.price : f.price;
+  const drop = now != null && f.savedPrice != null && now < f.savedPrice
+    ? `<span class="badge hot">Kaydettiğin fiyattan düştü: ${tl(f.savedPrice)} → ${tl(now)}</span>` : '';
+  return `<article class="card">
+    <span class="store">${esc(f.store)}</span>
+    ${f.image_url ? `<img loading="lazy" src="${esc(f.image_url)}" alt="">` : ''}
+    <h3>${esc(f.title)}</h3>
+    <div class="price">${tl(now)}</div>
+    ${drop}
+    <button class="fav" type="button" data-url="${esc(f.url)}">★ Kaldır</button>
+    <a class="cta" href="${esc(f.url)}" target="_blank" rel="noopener">Fırsata Git</a>
+  </article>`;
+}
+function renderFavs() {
+  const items = Object.values(favs());
+  $('favs').innerHTML = items.map(favCard).join('');
+  $('favEmpty').hidden = items.length > 0;
+  updateFavCount();
+}
 function show(t) {
   TAB = t;
   document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === t));
   $('outletView').hidden = t !== 'outlet';
   $('flashView').hidden = t !== 'flash';
+  $('favView').hidden = t !== 'fav';
   refresh();
 }
-function refresh() { return TAB === 'outlet' ? loadOutlet() : load(); }
+function refresh() {
+  if (TAB === 'fav') return Promise.all([load(), loadOutlet()]).then(renderFavs);
+  return TAB === 'outlet' ? loadOutlet() : load();
+}
+$('favBtn').addEventListener('click', () => show('fav'));
 document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
 
 async function load() {
@@ -269,11 +308,12 @@ document.addEventListener('click', (e) => {
     const url = fb.dataset.url;
     if (all[url]) delete all[url];
     else {
-      const p = (fb.closest('.card')?.querySelector('.price')?.textContent || '').replace(/[^0-9,]/g, '').replace(',', '.');
-      all[url] = { price: Number(p) || 0 };
+      const it = findItem(url);
+      if (it) all[url] = { title: it.title, store: storeName(it), url, price: it.price, image_url: it.image_url || null, savedPrice: it.price };
     }
     localStorage.setItem(FAVS_KEY, JSON.stringify(all));
-    load();
+    updateFavCount();
+    if (TAB === 'fav') renderFavs(); else refresh();
     return;
   }
   const b = e.target.closest('.copy');
@@ -281,6 +321,7 @@ document.addEventListener('click', (e) => {
   navigator.clipboard?.writeText(b.dataset.code);
   b.textContent = 'Kopyalandı';
 });
+updateFavCount();
 refresh().catch(() => { $('status').textContent = 'Veri alınamadı'; });
 setInterval(() => refresh().catch(() => {}), 60000);
 </script>
