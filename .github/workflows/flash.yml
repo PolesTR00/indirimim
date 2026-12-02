@@ -23,5 +23,14 @@ jobs:
         run: |
           git config user.name "indirimim-bot"
           git config user.email "indirimim-bot@users.noreply.github.com"
-          git add docs/data/flash.json
-          git diff --cached --quiet || (git commit -m "fırsatlar güncellendi" && git pull --rebase && git push)
+          # Yerel Onual taraması aynı dosyaya yazabildiği için çakışmaya karşı yeniden dener:
+          # çakışırsa güncel veriyle taramayı tekrar yapar.
+          for i in 1 2 3; do
+            git add docs/data/flash.json
+            git diff --cached --quiet && break
+            git commit -q -m "fırsatlar güncellendi"
+            if git pull -q --rebase && git push -q; then break; fi
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin && git reset -q --hard origin/main
+            FLASH_FILE=docs/data/flash.json node src/flash-once.ts
+          done
