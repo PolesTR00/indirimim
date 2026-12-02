@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-02T09:41:10.442Z",
+  "updated_at": "2026-12-02T09:45:54.617Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tapo RV20 Max",
+      "url": "https://www.amazon.com.tr/dp/B0DQV76SR6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 9499,
+      "image_url": "https://cdn4.telesco.pe/file/ZueTlCd0RTKWa-kgMzV-dzJ4LFvxkaQOk7bMKIB5TloH-efBmyJtlnzh0zOLvCHLBnJjnqBygOguNdcMGG23kpXk5VDhViu73bx46q7HqkmjblAc2A_Q_9Xp7FtufQEvlOj9Ggo8f4Uo24wRk47YvE9KR-w31-5e138hr0aWsLwHoClOIJ7a00fSoaPgCEAtsArSuNYrO2NWUdnTx4GIBZSuE6_FVhz9PZN0b-9a-aH4Mctxm6lUnnQo32mLi0MTzNm-f446Sn4kNKjY537vedfDd26SDkxMM93hQRO_TZBjtp03042nrNJnowlFXqgZbZJVuFUnX4POG6rH63ZpuQ.jpg",
+      "posted_at": "2026-12-02T09:43:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-02T09:45:51.603Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-02T09:45:54.611Z",
+          "price": 9499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Taupe Bloom Nordıc Yemek Takımı 24 Parça 6 Kişilik…",
