@@ -21,6 +21,12 @@
   .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); }
   .chip.on { background:var(--head); border-color:var(--head); color:#fff; }
   .toolbar select { padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; }
+  .tabs { display:flex; gap:8px; padding:12px 20px 0; flex-wrap:wrap; }
+  .tab { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:8px 16px; font-size:14px; font-weight:600; cursor:pointer; color:var(--head); }
+  .tab.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .ofilters { display:flex; gap:8px; flex-wrap:wrap; padding:10px 20px 0; align-items:center; }
+  .ofilters input, .ofilters select { padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; }
+  [hidden] { display:none !important; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; padding:0 20px; align-content:start; }
   .card { background:var(--card); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:6px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
   .card img { width:100%; height:150px; object-fit:contain; background:#fafafa; border-radius:8px; }
@@ -56,6 +62,28 @@
   </div>
 </header>
 
+<nav class="tabs">
+  <button class="tab" data-tab="outlet" type="button">Outlet ve Teşhir Ürünler</button>
+  <button class="tab active" data-tab="flash" type="button">Anlık Fırsatlar</button>
+</nav>
+<div id="outletView" hidden>
+  <div class="toolbar" style="padding-top:14px"><div id="ochips" class="chips"></div></div>
+  <div class="ofilters">
+    <input id="oq" type="search" placeholder="Ürün ara…">
+    <select id="ostore">
+      <option value="">Tüm mağazalar</option>
+      <option value="mediamarkt">MediaMarkt</option>
+      <option value="pt">PT Teknoloji</option>
+      <option value="evofone">Evofone</option>
+      <option value="ecovacs">Ecovacs</option>
+    </select>
+    <select id="osort"><option value="new">Varsayılan</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select>
+    <small id="oupd"></small>
+  </div>
+  <section id="ogrid" class="grid" style="margin-top:12px"></section>
+  <p id="oempty" hidden style="margin:0 20px;">Şu an outlet ürünü yok.</p>
+</div>
+<div id="flashView">
 <h2 class="section-title">Anlık fırsatlar</h2>
 <div class="toolbar"><div id="chips" class="chips"></div><select id="sortSel"><option value="new">En yeni</option><option value="discount">İndirim oranı</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select></div>
 <section id="deals" class="grid"></section>
@@ -63,6 +91,7 @@
 <h2 class="section-title">İndirim kodları ve kuponlar</h2>
 <section id="coupons" class="grid"></section>
 <p id="couponsEmpty" hidden style="margin:0 20px;">Şu an kupon yok.</p>
+</div>
 <footer>
   Deals are collected automatically from public sources. Prices and stock may change; always check the store before buying.
   <div style="margin-top:8px;">Built by PolesTR</div>
@@ -179,6 +208,48 @@ function renderDeals() {
 }
 $('chips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { CAT = b.dataset.cat; renderDeals(); } });
 $('sortSel').addEventListener('change', (e) => { SORT = e.target.value; renderDeals(); });
+function outCard(p) {
+  const st = p.cart_active ? '<div class="stock ok">● Sepete Ekle aktif</div>'
+    : p.availability === 'SOLD_OUT' ? '<div class="stock no">Tükendi</div>'
+    : '<div class="stock">Durum bilinmiyor</div>';
+  return `<article class="card">
+    <span class="store">${esc(p.store_name)}</span>
+    ${p.image_url ? `<img loading="lazy" src="${esc(p.image_url)}" alt="">` : ''}
+    <h3>${esc(p.title)}</h3>
+    <div class="price">${tl(p.price)}</div>
+    ${st}
+    <a class="cta" href="${esc(p.url)}" target="_blank" rel="noopener">Fırsata Git</a>
+  </article>`;
+}
+let OUT = [], OCAT = 'Tümü', TAB = 'flash';
+function renderOutlet() {
+  const q = $('oq').value.trim().toLocaleLowerCase('tr');
+  const st = $('ostore').value;
+  const items = sortItems(OUT.filter((p) =>
+    (!q || p.title.toLocaleLowerCase('tr').includes(q) || p.store_name.toLocaleLowerCase('tr').includes(q)) &&
+    (!st || p.store === st) && (OCAT === 'Tümü' || catOf(p.title) === OCAT)), $('osort').value, () => 0);
+  $('ogrid').innerHTML = items.map(outCard).join('');
+  $('oempty').hidden = items.length > 0;
+  renderChipBar($('ochips'), OUT, OCAT);
+}
+async function loadOutlet() {
+  const data = await (await fetch('data/outlet.json?t=' + Date.now(), { cache: 'no-store' })).json();
+  OUT = data.products || [];
+  $('oupd').textContent = data.updated_at ? 'Son güncelleme: ' + new Date(data.updated_at).toLocaleTimeString('tr-TR') : '';
+  renderOutlet();
+}
+$('ochips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { OCAT = b.dataset.cat; renderOutlet(); } });
+['oq', 'ostore', 'osort'].forEach((id) => $(id).addEventListener(id === 'oq' ? 'input' : 'change', renderOutlet));
+function show(t) {
+  TAB = t;
+  document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === t));
+  $('outletView').hidden = t !== 'outlet';
+  $('flashView').hidden = t !== 'flash';
+  refresh();
+}
+function refresh() { return TAB === 'outlet' ? loadOutlet() : load(); }
+document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
+
 async function load() {
   // Önbelleği atlamak için zaman damgası; GitHub Pages dosyası her çalıştırmada güncellenir
   const data = await (await fetch('data/flash.json?t=' + Date.now(), { cache: 'no-store' })).json();
@@ -210,8 +281,8 @@ document.addEventListener('click', (e) => {
   navigator.clipboard?.writeText(b.dataset.code);
   b.textContent = 'Kopyalandı';
 });
-load().catch(() => { $('status').textContent = 'Veri alınamadı'; });
-setInterval(() => load().catch(() => {}), 60000);
+refresh().catch(() => { $('status').textContent = 'Veri alınamadı'; });
+setInterval(() => refresh().catch(() => {}), 60000);
 </script>
 </body>
 </html>

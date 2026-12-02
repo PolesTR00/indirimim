@@ -24,4 +24,4 @@ jobs:
           git config user.name "indirimim-bot"
           git config user.email "indirimim-bot@users.noreply.github.com"
           git add docs/data/flash.json
-          git diff --cached --quiet || (git commit -m "fırsatlar güncellendi" && git push)
+          git diff --cached --quiet || (git commit -m "fırsatlar güncellendi" && git pull --rebase && git push)
