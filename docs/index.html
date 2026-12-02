@@ -31,6 +31,10 @@
   .fav-head { background:#fff; color:var(--head); border:0; border-radius:999px; padding:7px 14px; font-weight:600; cursor:pointer; font-size:13px; display:inline-flex; align-items:center; gap:6px; }
   .fav-count { background:var(--accent); color:#fff; border-radius:999px; padding:1px 7px; font-size:12px; }
   .fav { background:#fff; color:var(--head); border:1px solid #cbd5e1; border-radius:8px; padding:7px; cursor:pointer; font-size:13px; font-weight:600; }
+  .back-btn { display:inline-flex; align-items:center; gap:10px; margin:16px 20px 4px; padding:10px 18px; font-size:16px; font-weight:700; color:var(--head); background:#fff; border:2px solid var(--head); border-radius:999px; cursor:pointer; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .back-btn .arrow { font-size:20px; line-height:1; }
+  .back-btn:hover { background:var(--head); color:#fff; }
+  #home { cursor:pointer; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:14px; padding:0 20px; align-content:start; }
   .card { background:var(--card); border-radius:12px; padding:12px; display:flex; flex-direction:column; gap:6px; box-shadow:0 1px 3px rgba(0,0,0,.08); }
   .card img { width:100%; height:150px; object-fit:contain; background:#fafafa; border-radius:8px; }
@@ -58,7 +62,7 @@
 <body>
 <div class="slogan">Sadece Technology</div>
 <header>
-  <h1>İndirimim</h1>
+  <h1 id="home" title="Ana sayfa">İndirimim</h1>
   <div class="hright">
     <button id="favBtn" class="fav-head" type="button" aria-label="Favorilediklerim">&#9825; Favorilediklerim <span id="favCount" class="fav-count">0</span></button>
     <button id="infoBtn" class="info-btn" type="button">Outlet ve teşhir ürün ne demek?</button>
@@ -72,6 +76,7 @@
   <button class="tab active" data-tab="flash" type="button">Anlık Fırsatlar</button>
 </nav>
 <div id="outletView" hidden>
+  <button class="back-btn" data-back type="button"><span class="arrow" aria-hidden="true">&#8592;</span> Geri</button>
   <div class="toolbar" style="padding-top:14px"><div id="ochips" class="chips"></div></div>
   <div class="ofilters">
     <input id="oq" type="search" placeholder="Ürün ara…">
@@ -98,6 +103,7 @@
 <p id="couponsEmpty" hidden style="margin:0 20px;">Şu an kupon yok.</p>
 </div>
 <div id="favView" hidden>
+  <button class="back-btn" data-back type="button"><span class="arrow" aria-hidden="true">&#8592;</span> Geri</button>
   <h2 class="section-title">Favorilediklerim</h2>
   <div style="padding:0 20px 12px;"><button id="favClear" class="fav" type="button">Tümünü temizle</button></div>
   <section id="favs" class="grid"></section>
@@ -285,7 +291,9 @@ function renderFavs() {
   $('favEmpty').hidden = items.length > 0;
   updateFavCount();
 }
-function show(t) {
+const HIST = [];
+function show(t, push = true) {
+  if (push && TAB !== t) HIST.push(TAB);
   TAB = t;
   document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === t));
   $('outletView').hidden = t !== 'outlet';
@@ -298,6 +306,8 @@ function refresh() {
   return TAB === 'outlet' ? loadOutlet() : load();
 }
 $('favBtn').addEventListener('click', () => show('fav'));
+document.querySelectorAll('[data-back]').forEach((b) => b.addEventListener('click', () => show(HIST.pop() || 'flash', false)));
+$('home').addEventListener('click', () => { HIST.length = 0; show('flash', false); });
 $('favClear').addEventListener('click', () => { if (confirm('Tüm favoriler silinsin mi?')) { localStorage.removeItem(FAVS_KEY); updateFavCount(); renderFavs(); refresh(); } });
 document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
 
