@@ -70,7 +70,7 @@ export async function runOutletScan(): Promise<string> {
   for (const p of fresh) {
     const old = prevByUrl.get(p.url);
     if (old?.added_at) p.added_at = old.added_at;
-    if (old) { if (!p.image_url && old.image_url) p.image_url = old.image_url; if (p.availability === "UNKNOWN" && old.availability !== "UNKNOWN") { p.availability = old.availability; p.cart_active = old.cart_active; } }
+    if (old) { if (!p.image_url && old.image_url) p.image_url = old.image_url; if (p.availability === "UNKNOWN" && old.availability !== "UNKNOWN" && p.store !== "evofone") { p.availability = old.availability; p.cart_active = old.cart_active; } }
   }
   const todo = [...fresh].sort((a, b) => Number(!!a.image_url) - Number(!!b.image_url));
   let enriched = 0;
@@ -82,7 +82,8 @@ export async function runOutletScan(): Promise<string> {
       const d = parseDetail(html);
       enriched++;
       if (!p.image_url) p.image_url = pageImage(html, p.url);
-      if (d.availability && d.availability !== "UNKNOWN") { p.availability = d.availability; p.cart_active = !!d.cartActive; }
+      // Evofone sayfalarında "Sepete Ekle" her üründe var; stok sinyali değil, bu yüzden güvenmiyoruz.
+      if (d.availability && d.availability !== "UNKNOWN" && p.store !== "evofone") { p.availability = d.availability; p.cart_active = !!d.cartActive; }
       if (d.price != null) p.price = d.price;
     } catch (e) {
       if (e instanceof BlockedError) { messages.push("ürün sayfaları: engel algılandı, durduruldu"); break; }

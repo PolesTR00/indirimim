@@ -20,6 +20,7 @@
   .chips { display:flex; gap:8px; overflow-x:auto; flex:1; padding-bottom:4px; }
   .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); }
   .chip.on { background:var(--head); border-color:var(--head); color:#fff; }
+  .chk { display:inline-flex; align-items:center; gap:6px; font-size:14px; background:#fff; border:1px solid #cbd5e1; border-radius:8px; padding:7px 10px; }
   .search-in { padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; min-width:180px; }
   .toolbar select { padding:7px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; }
   .tabs { display:flex; gap:8px; padding:12px 20px 0; flex-wrap:wrap; }
@@ -87,6 +88,7 @@
       <option value="evofone">Evofone</option>
       <option value="ecovacs">Ecovacs</option>
     </select>
+    <label class="chk"><input id="ocart" type="checkbox"> Sadece sepete ekle aktif</label>
     <select id="osort"><option value="new" selected>En yeni eklenen</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select>
     <small id="oupd"></small>
   </div>
@@ -248,7 +250,7 @@ function renderOutlet() {
   const st = $('ostore').value;
   const items = sortItems(OUT.filter((p) =>
     (!q || p.title.toLocaleLowerCase('tr').includes(q) || p.store_name.toLocaleLowerCase('tr').includes(q)) &&
-    (!st || p.store === st) && (OCAT === 'Tümü' || catOf(p.title) === OCAT)), $('osort').value, () => 0);
+    (!st || p.store === st) && (OCAT === 'Tümü' || catOf(p.title) === OCAT) && (!$('ocart').checked || p.cart_active)), $('osort').value, () => 0);
   $('ogrid').innerHTML = items.map(outCard).join('');
   $('oempty').hidden = items.length > 0;
   renderChipBar($('ochips'), OUT, OCAT);
@@ -260,7 +262,7 @@ async function loadOutlet() {
   renderOutlet();
 }
 $('ochips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { OCAT = b.dataset.cat; renderOutlet(); } });
-['oq', 'ostore', 'osort'].forEach((id) => $(id).addEventListener(id === 'oq' ? 'input' : 'change', renderOutlet));
+['oq', 'ostore', 'osort', 'ocart'].forEach((id) => $(id).addEventListener(id === 'oq' ? 'input' : 'change', renderOutlet));
 function findItem(url) { return LAST.find((d) => d.url === url) || OUT.find((p) => p.url === url) || null; }
 function storeName(x) { return x.store_name || x.store; }
 function updateFavCount() { $('favCount').textContent = Object.keys(favs()).length; }
