@@ -18,6 +18,14 @@
   .toolbar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; padding:6px 20px 26px; }
   .slogan { text-align:center; padding:12px 10px; background:#fff; border-bottom:1px solid #e5e7eb; font-family:Georgia,'Times New Roman',serif; font-size:24px; font-style:italic; letter-spacing:.35em; color:#111827; }
   .chips { display:flex; gap:8px; overflow-x:auto; flex:1; padding-bottom:4px; }
+  .catdd { position:relative; }
+  .catbtn { display:inline-flex; align-items:center; gap:8px; padding:9px 16px; font-size:15px; font-weight:600; color:var(--head); background:#fff; border:2px solid var(--head); border-radius:999px; cursor:pointer; }
+  .catbtn .caret { transition:transform .25s; display:inline-block; }
+  .catdd.open .catbtn .caret { transform:rotate(180deg); }
+  .catpanel { position:absolute; top:calc(100% + 8px); left:0; z-index:20; display:grid !important; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:8px; min-width:320px; max-width:min(92vw,720px); max-height:70vh; overflow:auto; background:#fff; border:1px solid #e5e7eb; border-radius:16px; box-shadow:0 14px 40px rgba(0,0,0,.18); padding:12px; opacity:0; transform:translateY(-8px) scale(.97); transform-origin:top left; pointer-events:none; transition:opacity .22s ease, transform .22s ease; }
+  .catdd.open .catpanel { opacity:1; transform:none; pointer-events:auto; }
+  .catpanel .chip { text-align:left; border-radius:10px; padding:9px 12px; }
+  .catpanel .chip.on { background:var(--accent); border-color:var(--accent); color:#fff; }
   .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); }
   .chip.on { background:var(--head); border-color:var(--head); color:#fff; }
   .chk { display:inline-flex; align-items:center; gap:6px; font-size:14px; background:#fff; border:1px solid #cbd5e1; border-radius:8px; padding:7px 10px; }
@@ -78,7 +86,7 @@
 </nav>
 <div id="outletView" hidden>
   <button class="back-btn" data-back type="button"><span class="arrow" aria-hidden="true">&#8592;</span> Geri</button>
-  <div class="toolbar" style="padding-top:14px"><div id="ochips" class="chips"></div></div>
+  <div class="toolbar" style="padding-top:14px"><div class="catdd"><button class="catbtn" id="ocatBtn" type="button" aria-haspopup="true">Kategori: <b id="ocatName">Tümü</b> <span class="caret">▾</span></button><div id="ochips" class="chips catpanel" role="menu"></div></div></div>
   <div class="ofilters">
     <input id="oq" type="search" placeholder="Ürün ara…">
     <select id="ostore">
@@ -97,7 +105,7 @@
 </div>
 <div id="flashView">
 <h2 class="section-title">Anlık fırsatlar</h2>
-<div class="toolbar"><input id="fq" type="search" placeholder="Fırsat ara…" class="search-in"><div id="chips" class="chips"></div><select id="sortSel"><option value="new" selected>En yeni eklenen</option><option value="discount">İndirim oranı</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select></div>
+<div class="toolbar"><input id="fq" type="search" placeholder="Fırsat ara…" class="search-in"><div class="catdd"><button class="catbtn" id="catBtn" type="button" aria-haspopup="true">Kategori: <b id="catName">Tümü</b> <span class="caret">▾</span></button><div id="chips" class="chips catpanel" role="menu"></div></div><select id="sortSel"><option value="new" selected>En yeni eklenen</option><option value="discount">İndirim oranı</option><option value="price_asc">Fiyat (artan)</option><option value="price_desc">Fiyat (azalan)</option></select></div>
 <section id="deals" class="grid"></section>
 <p id="dealsEmpty" hidden style="margin:0 20px;">Şu an anlık fırsat yok.</p>
 <h2 class="section-title">İndirim kodları ve kuponlar</h2>
@@ -151,6 +159,8 @@ function sortItems(items, mode, pctOf) {
   return a;
 }
 function renderChipBar(el, items, active) {
+  const btn = el.parentElement.querySelector('.catbtn b');
+  if (btn) btn.textContent = active;
   const counts = {};
   items.forEach((d) => { const c = catOf(d.title); counts[c] = (counts[c] || 0) + 1; });
   const names = Object.keys(counts).sort((a, b) => a.localeCompare(b, 'tr'));
@@ -230,6 +240,10 @@ function renderDeals() {
 $('chips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { CAT = b.dataset.cat; renderDeals(); } });
 $('sortSel').addEventListener('change', (e) => { SORT = e.target.value; renderDeals(); });
 $('fq').addEventListener('input', renderDeals);
+// Kategori açılır paneli: düğmeye basınca açılır, seçince kapanır, dışarı tıklanınca kapanır
+document.querySelectorAll('.catbtn').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); const dd = b.parentElement; const open = !dd.classList.contains('open'); document.querySelectorAll('.catdd.open').forEach((x) => x.classList.remove('open')); if (open) dd.classList.add('open'); }));
+document.addEventListener('click', (e) => { if (!e.target.closest('.catdd')) document.querySelectorAll('.catdd.open').forEach((x) => x.classList.remove('open')); });
+document.querySelectorAll('.catpanel').forEach((p) => p.addEventListener('click', (e) => { if (e.target.closest('.chip')) p.parentElement.classList.remove('open'); }));
 function outCard(p) {
   const st = p.cart_active ? '<div class="stock ok">● Sepete Ekle aktif</div>'
     : p.availability === 'SOLD_OUT' ? '<div class="stock no">Tükendi</div>'
