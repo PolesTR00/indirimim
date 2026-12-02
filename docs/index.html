@@ -272,7 +272,9 @@ function histLine(d) {
   return `<small>Takip: ${since} · En düşük ${tl(low)} · En yüksek ${tl(high)}</small>`;
 }
 function discBadge(d) { const p = pct(d); return p > 0 ? `<span class="badge disc">%${p} indirim</span>` : ''; }
-function newBadge(d) { return d.added_at && Date.now() - new Date(d.added_at).getTime() < 864e5 ? '<span class="badge new">Yeni</span>' : ''; }
+// "Yeni" rozeti: yalnızca tüm fırsatlar arasında en son eklenen 5 ürün (kategoriden bağımsız)
+let NEW5 = new Set();
+function newBadge(d) { return NEW5.has(d.url) ? '<span class="badge new">Yeni</span>' : ''; }
 function dealCard(d) {
   const f = favs()[d.url];
   const drop = f && d.price != null && d.price < f.price ? `<span class="badge hot">Kaydettiğin fiyattan düştü: ${tl(f.price)} → ${tl(d.price)}</span>` : '';
@@ -442,6 +444,7 @@ async function load() {
   const data = await (await fetch('data/flash.json?t=' + Date.now(), { cache: 'no-store' })).json();
   notifyNew(data.deals || []);
   LAST = data.deals || [];
+  NEW5 = new Set([...LAST].sort((a, b) => String(b.added_at || '').localeCompare(String(a.added_at || ''))).slice(0, 5).map((d) => d.url));
   renderDeals();
   $('coupons').innerHTML = (data.coupons || []).map(couponCard).join('');
   $('couponsEmpty').hidden = (data.coupons || []).length > 0;

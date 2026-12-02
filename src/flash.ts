@@ -154,9 +154,12 @@ export async function runFlashScan(): Promise<string> {
   const newDeals: FlashDeal[] = [];
   const newCoupons: FlashCoupon[] = [];
   const failed: string[] = [];
+  const prevUrls = new Set(prev.deals.map((d) => d.url));
+  const counts: string[] = [];
   for (const s of SOURCES) {
     try {
       const { deals, coupons } = s.parse(await getHtml(s.url));
+      counts.push(`${new URL(s.url).host}=${deals.length}`);
       newDeals.push(...deals);
       newCoupons.push(...coupons);
     } catch (e) {
@@ -185,6 +188,6 @@ export async function runFlashScan(): Promise<string> {
 
   await mkdir(dirname(FILE), { recursive: true });
   await writeFile(FILE, JSON.stringify({ updated_at: new Date().toISOString(), deals, coupons }, null, 2), 'utf8');
-  const msg = `flash: ${deals.length} fırsat, ${coupons.length} kupon${failed.length ? ` · hata: ${failed.join(' | ')}` : ''}`;
+  const msg = `flash: ${deals.length} fırsat, ${coupons.length} kupon · kaynaklar: ${counts.join(', ')} · yeni: ${deals.filter((d) => !prevUrls.has(d.url)).length}${failed.length ? ` · hata: ${failed.join(' | ')}` : ''}`;
   return msg;
 }
