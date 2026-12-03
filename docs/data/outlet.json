@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:17:50.674Z",
+  "updated_at": "2026-12-03T15:32:30.107Z",
   "products": [
     {
       "store": "troy",
@@ -81,17 +81,6 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
-      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-buyuk-boy_218653",
-      "price": 41999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0e4tua-638933981985955755jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-03T11:40:51.182Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
       "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
       "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-ocean-kordon_218654",
       "price": 39999,
@@ -104,12 +93,12 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
-      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-kucuk-boy_218651",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-buyuk-boy_218653",
       "price": 41999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/meww4tua-638933981655642564jpg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0e4tua-638933981985955755jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
-      "added_at": "2026-12-03T11:40:51.183Z"
+      "added_at": "2026-12-03T11:40:51.182Z"
     },
     {
       "store": "troy",
@@ -118,6 +107,17 @@
       "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-orta-boy_218652",
       "price": 39999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mewy4tua-638933981822049188jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.183Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-kucuk-boy_218651",
+      "price": 41999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/meww4tua-638933981655642564jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T11:40:51.183Z"
@@ -269,9 +269,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi_216351",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfp4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi-638621741459323990.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -280,9 +280,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi_216351",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfp4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi-638621741459323990.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -378,10 +378,10 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple HomePod Mini Turuncu",
-      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-turuncu_215282",
+      "title": "Apple HomePod Mini Sarı",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-sari_215283",
       "price": 5499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2d3da-apple-homepod-mini-turuncu-mj2d3da-638533571987560989.jpg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2e3da-apple-homepod-mini-sari-mj2e3da-638533586939112132.jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T14:20:52.064Z"
@@ -389,10 +389,10 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple HomePod Mini Sarı",
-      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-sari_215283",
+      "title": "Apple HomePod Mini Turuncu",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-turuncu_215282",
       "price": 5499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2e3da-apple-homepod-mini-sari-mj2e3da-638533586939112132.jpg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2d3da-apple-homepod-mini-turuncu-mj2d3da-638533571987560989.jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T14:20:52.064Z"
