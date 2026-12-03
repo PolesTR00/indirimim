@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T11:50:56.176Z",
+  "updated_at": "2026-12-03T11:55:49.283Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125122559-76601e6e",
+      "price": 845,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125122559-76601e6e.jpg",
+      "posted_at": "2026-11-25T12:25:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T11:55:35.790Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T11:55:49.278Z",
+          "price": 845
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bargello Erkek-Kadın Parfümler",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 44
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
-      "price": 19499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
-      "posted_at": "2026-11-25T13:32:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 19499
         }
       ]
     }
