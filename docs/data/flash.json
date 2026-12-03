@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T19:31:08.887Z",
+  "updated_at": "2026-12-03T19:31:57.753Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Bulaşık Deterjanı Power 685 Gr",
+      "url": "https://www.amazon.com.tr/dp/B0CD29HHPZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 33,
+      "image_url": "https://cdn4.telesco.pe/file/nouJvLVyrQyjgu77VmGgChp3xn3rELAEzMCyTSQMG1CFaM85HVw-oNVUEJ8N_9awmWyWOUBJbw7eRKsVL3NBx-hPxmv3ufz6dg_dfSmL60Ah_C1n0qfmUtQAXJyYl0dcFG0CrILvH4lkQh4yEomFsyjUt82k5KDJrLYmTE8Lc0cUmK2zu_4sGJ1DyE98izZhQlh2j2hO8OmLJreGMxiP9ynkNt_8q-aoDbMOxCaru0lwbU5JEb51y_0aZYWdRJHt1Ep-rtrOSp6B_B9QHHG01md64YNs1lbcGfN6kkRIVzGAUqVSh0au900KiAglCuPRzL26r1WLI4pjk6grU8jBhQ.jpg",
+      "posted_at": "2026-12-01T16:51:20+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T19:31:51.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:31:57.747Z",
+          "price": 33
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Avşar Karamix Maden Suyu 200 ml 6'lı 2li paket",
@@ -2198,9 +2215,9 @@
       "store": "Amazon",
       "title": "Apple M5 çipli 13 inç MacBook Air Laptop: 13.6 inç…",
       "url": "https://www.amazon.com.tr/dp/B0GR1KVLC2?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 56210,
-      "image_url": "https://cdn4.telesco.pe/file/YkEfHs15ekIULvJe-no6gHIbC03hzi_3pNtrOLv65M4BxG2X-YPv6iGvwznUzelqGtzI522yidfLqrhCBUmJt6aiya2_lBgHW-aAGzQnnMrfd0raej3IBiWrZEDiAal8hGDtbzzEb60zbK77LGREfyVwoPhR2_XxO_vQ_3Lekn2Uz6_YmuED7dLENqJTsuotcXBU7XdQi3lHxdoqLQcPXPJk4AYVQjDRD3YM1RIRIUKnMwV9ChDMwxPw8c4mdeNBIRUYsOwSe5BWWO7dRpUaNSn70il1xwzl5SQPzQ11PfzEVhQ5NKnNzUbxJTimtvE8tqlBFNQJ9_wqT6f2D-7i_w.jpg",
-      "posted_at": "2026-12-02T18:55:04+00:00",
+      "price": 56210.49,
+      "image_url": "https://cdn4.telesco.pe/file/dOW0kT4WfaO4lEdh9hpITsAbywHg3qXxazTS0czG-jAHYcugUp2JEEPEOmu98fc23C7c8ivgZxM8vISLq1azIT6VFIXoZzLf9oNFhxRSgCrZ1tT0NbDTH9WGDzA3JV9YruA7pD08X_TPkvEMgLXlHFn_YOZDRRfpkwI2jkgoYI_FHixG7LRh7w9urqtzvJYPA5gEd8zj2HO9zp2vWfn7x5FMRFJuumzVEcopV2FIz3zv5b2gIsKFuMnISw9eZAvWPgM9CSNw5iX7lmGWvBWSu_s_eOhGcGgLt40iXymhRUCtZ_dda-nKo7j9JEqUXdJErR3zzvbnxH2-HldVzSI21w.jpg",
+      "posted_at": "2026-12-03T19:31:10+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-02T18:55:58.589Z",
       "coupon": null,
@@ -2208,6 +2225,10 @@
         {
           "at": "2026-12-02T18:56:01.601Z",
           "price": 56210
+        },
+        {
+          "at": "2026-12-03T19:31:57.747Z",
+          "price": 56210.49
         }
       ]
     },
@@ -3319,23 +3340,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 500
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Purmed Pure Flat Hava Temizleme",
-      "url": "https://sl.n11.com/n/vCxRls5",
-      "price": 1044,
-      "image_url": "https://cdn4.telesco.pe/file/LBvloyfZULrzRjxHWPEeyRU6KPrjnW1hBpGNvR6oThoh1Ca8SJP9VGAobNxMlOK8Le6xl4yeHgRZp_cx1kfotbDqiBi-1h9LVRoO7RMiuLNvXdxZ9GeOBROaQvFl4YESm3Z0kLvP3ksUd4QFVesys1O466mBml_PnuNmWhd-PZxh5gMyr8tBDEYDAAIIZxgFF-4qCzbTgO6PZTWyNR04Rh-Tap_9mxQLu4dYCTNVPuRsO83EHjQRYrMy5AwNHSDCN9lqC4WHHweut4yu9Yg0RM-2fSFjQ4iEK2F476N-Z-jgyKAuL76bO5IciSTyY73EaWqeXUtSYjSRmf3E9Ob8dw.jpg",
-      "posted_at": "2026-12-01T10:25:01+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 1044
         }
       ]
     }
