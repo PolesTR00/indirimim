@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T11:55:49.283Z",
+  "updated_at": "2026-12-03T12:01:19.814Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
+      "price": 19499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
+      "posted_at": "2026-11-25T13:32:32+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T12:01:06.528Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T12:01:19.809Z",
+          "price": 19499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
@@ -3340,23 +3357,6 @@
       "added_at": "2026-12-01T22:12:25.366Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
-      "price": 44,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
-      "posted_at": "2026-11-25T13:34:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 44
-        }
-      ]
     }
   ],
   "coupons": []
