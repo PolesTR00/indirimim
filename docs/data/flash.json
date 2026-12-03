@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-03T16:31:08.596Z",
+  "updated_at": "2026-12-03T16:36:02.265Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Next Cine800S GoogleTV Projeksiyon",
+      "url": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13999,
+      "image_url": "https://cdn4.telesco.pe/file/sMZPS4tzDfyk2lp_0hIoNn5uGsXAyYPatxCamSFY-imjtbOI-QUzOqntthRjVqNYhOdxckFELp1VxDnm1KdlGq9gODL4mNxWRBqm2WShBGXtOGkeOJOYmhAHgtQ2BT6MQMx03MG-PUc0kefQcxgK60PyWvBOIpms47-x-lIJmMhKNnk5K_YiFydtM_A0M44NN6PLCYMyqJ16nFeLordfV4lB0BjzyHIL6ipE9B_ak3dltXh2HgNTtzOaQno64e3joGff6iA3A5KuZ8KvdormPh3IAhernsTHOD3RiyJS2QQEmJKTLnXFuwYSOQtDy1hPAw5IeOtevBYsHU4AhdCAVQ.jpg",
+      "posted_at": "2026-12-03T16:31:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T16:35:59.248Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:36:02.260Z",
+          "price": 13999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "KARACA ANTIQUE 24 PARÇA 6 KİŞİLİK PORSELEN YEMEK TAKIMI",
+      "url": "https://www.amazon.com.tr/dp/B0CNXVX83R?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3609.1,
+      "image_url": "https://cdn4.telesco.pe/file/eUuTwv6s1G2pufgOG6cSoOv-AIfxw4zvsas0Jkit3RYEWFTyoGoXkx5UAZGrRoS8ZioCL4zU1qLhg3BglVnTT8qD9L4Ow2gwJlP9C_TFZFpELH_JtZRDD55J6QH6Vm6CmHBXw0nCvJOVfuESOQjFPC6WY99CM8eF7hm26TpOXoBnYSROLsTvcUzG1zbKe-YGjk9EHizdfI9_y9kfKOj_4QkCoLDhFOi5Hu7XCM8ioxAHIxnWzFxTlTdiJjO0j0guOewySv8-tx2tF3tOe4LA7IifsormMrWyNl_yVPolirUOYm7M43L3ATh5TedCuxfbE7dFCAKEqU-3I4yNPKY2VA.jpg",
+      "posted_at": "2026-12-03T16:32:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T16:35:59.248Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:36:02.260Z",
+          "price": 3609.1
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Çaykur Rize Turist Çay 1000 gr",
+      "url": "https://app.hb.biz/7qWrFTJ6S4tO",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/H1PwNdAE1bx64dDZ398cSNYloFHcqQwsccmJMrxRVn7R67UCAMX7I4Xwq_sJAYwwiMOCdyXO8p4uI9gqVk29--1brUWIqY_Bvb-ECyeLuvME4ABG4fKSjsvA2INlOeR_0eHYxaXSO9b0T3hCu4fMREtiauk1m_jZm4aNOYkeRJJZ4rl6aTxCWKw1LNsaJT1H03pBPsmlrI2VMzMR9fQxPhsEaPksbcwSnerSZfA0s8VK_KLABENTEMSuXbzo5y1lHuBn70atAykyxbA-vUkO2JJh_-j3Qh3cbetHqa30xkGofOrzRDlQi5vqMCRJ9PRVqhLb5HuXRtmHE947CYdiXQ.jpg",
+      "posted_at": "2026-12-03T16:33:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T16:35:59.248Z",
+      "coupon": {
+        "code": "AFİYET100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-03T16:36:02.260Z",
+          "price": 330
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Solo Ultra Tuvalet Kağıdı 16'lı",
@@ -3302,57 +3356,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 286
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Cigit Basic Karyoka Detaylı Sweatshirt Takım 3-8 Yaş…",
-      "url": "https://onual.com/urun/cigit-basic-karyoka-detayli-sweatshirt-takim-3-8-yas-antrasit-antrasit-p-3333995",
-      "price": 313,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/04/81/39/50/IMG-3184201813679077118.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 313
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sleepy Meyve Serisi Yüzey Temizlik Havlusu Mendili…",
-      "url": "https://onual.com/urun/sleepy-meyve-serisi-yuzey-temizlik-havlusu-mendili-portakal-100-yaprak-p-3475751",
-      "price": 67,
-      "image_url": "https://m.media-amazon.com/images/I/61ezKtoQm3L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sleepy Easy Clean Premium Arap Sabunu Katkılı Yüzey…",
-      "url": "https://onual.com/urun/sleepy-easy-clean-premium-arap-sabunu-katkili-yuzey-temizlik-havlusu-mendili-100-yaprak-p-3476808",
-      "price": 79,
-      "image_url": "https://m.media-amazon.com/images/I/61tUA9WIH4L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 79
         }
       ]
     }
