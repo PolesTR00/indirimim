@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T18:35:46.592Z",
+  "updated_at": "2026-12-03T18:40:54.973Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T18:40:41.768Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T18:40:54.965Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Luxell LXF-316 S Siyah Vantilatör",
@@ -3319,23 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 263
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Miababy Cozy Nakış Baskılı 3Lü Takım",
-      "url": "https://onual.com/urun/miababy-cozy-nakis-baskili-3lu-takim-p-3488717",
-      "price": 319,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000833356237.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 319
         }
       ]
     }
