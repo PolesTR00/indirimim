@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T17:55:48.693Z",
+  "updated_at": "2026-12-03T18:01:22.551Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Maisto Fresh Metal 25 Parça Oyuncak Araba Seti",
+      "url": "https://www.amazon.com.tr/dp/B0006GWSOO?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1317.25,
+      "image_url": "https://cdn4.telesco.pe/file/uVYj_jbEHmbRyDi9zsOJhiQZBVpufhj2aZR7MbLhN4YwqP_8wL73jj88mfMSnPrzYEfGaPYmSjNrZhhCcfvahHDuNronAaHI6pVsFPmJiHU1T7TO5p15AzOPN0SSUGnvb85OnPmLtrk27_jYUTi4LludjCrH1T6eMUzsQSwijWUXsbBSyqO2z9n5826uitvfIMMUFie6vivt5L7eIldrYPmgCoTmqv1VMtGWehzZqdJSPfxbMhIx8HrPSnp9_0rR33LaEpXyWwx9BmstfQP5GRYWVJEaq2EYjQe5JHurFWEL0GhazZvP9M-xmnhYYip4CbBfYvM6ib42NWuKYFIJIw.jpg",
+      "posted_at": "2026-12-03T17:59:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T18:01:19.530Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T18:01:22.544Z",
+          "price": 1317.25
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Hatır Perfetto Espresso ve 5 Fincan Kapasiteli…",
@@ -3319,23 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 749
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Harsfıt Kadın Yüksek Bel Scrunch Toparlayıcı Siyah…",
-      "url": "https://onual.com/urun/harsfit-kadin-yuksek-bel-scrunch-toparlayici-siyah-kisa-sort-tayt-13-cm-siyah-push-up-fitness-spor-p-3241610",
-      "price": 105,
-      "image_url": "https://cdn.dsmcdn.com/ty1916/prod/QC_ENRICHMENT/20260724/17/c50c0c76-a76b-3a69-bdd3-a952640b611b/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 105
         }
       ]
     }
