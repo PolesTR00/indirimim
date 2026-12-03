@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-03T14:17:40.697Z",
+  "updated_at": "2026-12-03T14:27:55.495Z",
   "products": [
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple iMac 24inc Retina 4.5K,Nano-texture ekran",
-      "url": "https://www.troyestore.com/outlet-apple-imac-24inc-retina-45k-nano-texture-ekran-m4-10-core-cpu-10-core-gpu-16gb-bellek-256gb-ssd-gumus_221099",
-      "price": 69999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/md3h4tua-639305164117952896jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
-    },
     {
       "store": "troy",
       "store_name": "Troy eStore",
@@ -22,6 +11,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.872Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple iMac 24inc Retina 4.5K,Nano-texture ekran",
+      "url": "https://www.troyestore.com/outlet-apple-imac-24inc-retina-45k-nano-texture-ekran-m4-10-core-cpu-10-core-gpu-16gb-bellek-256gb-ssd-gumus_221099",
+      "price": 69999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/md3h4tua-639305164117952896jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
       "store": "troy",
@@ -81,6 +81,17 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-buyuk-boy_218653",
+      "price": 41999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0e4tua-638933981985955755jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.182Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
       "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-ocean-kordon_218654",
       "price": 39999,
@@ -93,20 +104,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
-      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-buyuk-boy_218653",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-kucuk-boy_218651",
       "price": 41999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0e4tua-638933981985955755jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-03T11:40:51.182Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
-      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-orta-boy_218652",
-      "price": 39999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mewy4tua-638933981822049188jpg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/meww4tua-638933981655642564jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T11:40:51.183Z"
@@ -115,9 +115,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
-      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-kucuk-boy_218651",
-      "price": 41999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/meww4tua-638933981655642564jpg",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-orta-boy_218652",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mewy4tua-638933981822049188jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T11:40:51.183Z"
@@ -192,6 +192,17 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "iPhone 16 Plus için MagSafe özellikli Silikon Kılıf",
+      "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-karambola_216706",
+      "price": 1399,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myyg3zma-iphone-16-plus-silicone-case-with-magsafe-star-f-638618454034608163.jpeg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "iPhone 16 Plus için MagSafe özellikli Silikon Kılıf",
       "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-gol-yesili_216707",
       "price": 1399,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myyh3zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-gol-yesili-638621793558723500.jpeg",
@@ -206,17 +217,6 @@
       "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-laciverttas_216705",
       "price": 1399,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myyf3zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-laciverttas-638621792074160072.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "iPhone 16 Plus için MagSafe özellikli Silikon Kılıf",
-      "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-karambola_216706",
-      "price": 1399,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myyg3zma-iphone-16-plus-silicone-case-with-magsafe-star-f-638618454034608163.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -269,9 +269,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi_216351",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfp4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi-638621741459323990.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -280,9 +280,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi_216351",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfp4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi-638621741459323990.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -357,12 +357,45 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "Apple HomePod Mini Beyaz",
-      "url": "https://www.troyestore.com/",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-beyaz_215287",
       "price": 4499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/my5h2da-apple-homepod-mini-beyaz-my5h2da-638501266893193248.jpg",
-      "availability": "UNKNOWN",
-      "cart_active": false,
-      "added_at": "2026-12-03T13:20:53.735Z"
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple HomePod Gece Yarısı",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-gece-yarisi_215284",
+      "price": 10999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqj73da-apple-homepod-gece-yarisi-mqj73da-638545022628930197.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple HomePod Mini Turuncu",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-turuncu_215282",
+      "price": 5499,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2d3da-apple-homepod-mini-turuncu-mj2d3da-638533571987560989.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple HomePod Mini Sarı",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-sari_215283",
+      "price": 5499,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2e3da-apple-homepod-mini-sari-mj2e3da-638533586939112132.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T14:20:52.064Z"
     },
     {
       "store": "troy",
@@ -803,6 +836,17 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:58:14.072Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple HomePod Mini Uzay Grisi",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-uzay-grisi_215286",
+      "price": 5999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/my5g2da-apple-homepod-mini-uzay-grisi-my5g2da-638501262546718219.jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-03T14:20:55.617Z"
     },
     {
       "store": "troy",
