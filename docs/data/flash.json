@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T11:40:56.609Z",
+  "updated_at": "2026-12-03T11:45:56.526Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Biogranit Dide 2’li Tava Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205642-59428e62",
+      "price": 649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205642-59428e62.jpg",
+      "posted_at": "2026-11-24T20:56:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T11:45:42.996Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T11:45:56.520Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası Lavi Sütlü Fındık Dolgulu Çikolata 300 g",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 845
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello Erkek-Kadın Parfümler",
-      "url": "https://yakaladin.com/firsat.php?id=20261124205643-6de023be",
-      "price": 233,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205643-6de023be.jpg",
-      "posted_at": "2026-11-24T20:56:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 233
         }
       ]
     }
