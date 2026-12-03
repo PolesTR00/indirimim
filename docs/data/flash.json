@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T18:21:00.400Z",
+  "updated_at": "2026-12-03T18:25:46.113Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tribit QuietPlus 71 ANC Gürültü Engelleme 30 Saat…",
+      "url": "https://www.amazon.com.tr/dp/B0CWS74R9M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 940.57,
+      "image_url": "https://cdn4.telesco.pe/file/A937f9iXbmpps3Jz8VaCe3Z4Qo6qELbUFOfSsZPyD4UY8tcl2wH-HZPCKjdXOWv9KuAM02H3Rjnr667pBcICZlF320qgcrESX43UZ-8XUfquPYrMUuKSKk_zMMPYqdCsgfd0i0MFWMK5xgnisK6DHxZ6XQxessEmUs8EsP3_tiHECNW-vNz4yTJFeWZv1KPStRP1cq6mGKlsRAwUCA1UXKx5pnZKyH5VAtFAgNume_5Z5dH587AKlzASaum3Mi3T5sRyiScc2Re0Gu7Qin5Z6R6mvZd3mPqVM0Yj9ySn-xcTUMhy6gRKEXIa2LRRaWtO_fSRD-JK3tEMzYd5mDElvA.jpg",
+      "posted_at": "2026-12-03T18:25:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T18:25:43.092Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T18:25:46.105Z",
+          "price": 940.57
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Melitta Caffeo Solo & Perfect Tam Otomatik Kahve…",
@@ -3319,23 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 1289
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Eco Pratik Portatif Katlanır Kamp Sandalyesi",
-      "url": "https://onual.com/urun/uniqamp-eco-pratik-portatif-katlanir-kamp-sandalyesi-p-2425516",
-      "price": 284,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001028084767.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 284
         }
       ]
     }
