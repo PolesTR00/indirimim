@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T08:41:03.445Z",
+  "updated_at": "2026-12-03T08:45:56.838Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Marshall Major V Bluetooth",
+      "url": "https://www.amazon.com.tr/dp/B0D1VN2VB7?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3609,
+      "image_url": "https://cdn4.telesco.pe/file/C-YzA8yQNaUDYp0iTAI29FMhC75tGgABk_G12V6jj-Jl-uGML0aHB2WDnJfAo_A7K0Fj6rwclz9fW0xZ17LFHqg_5OpwmudHoiUjZqO90_-W8HR7vfJ1mWC3VO3AxwsJUn2mcvQazRvvIdYTTfZYxR1iogpNB306y5J3MMEEGfN0I08Ns0XE8oit4mQMvB_EFUCJmkein9R1FHWkqcN3PBk3aDyGORYcH6RenTVE9p9Zg1pzszTcfnssWjrljId-HoVS0ekCfpcRKAJNd5M5KjHF-z-GNPtnIBuNq0PDNk73NhupQzSVuemvl86FJgiZsyrCN77D150fBz77-uKh7Q.jpg",
+      "posted_at": "2026-12-03T08:45:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T08:45:53.819Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T08:45:56.830Z",
+          "price": 3609
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI MODERN AM242P 1M-1223EU 23.8 FHD 16:9",
