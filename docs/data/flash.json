@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T11:10:59.020Z",
+  "updated_at": "2026-12-03T11:15:56.908Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca Home Breeze Soft Çift Kişilik Yatak Örtüsü Gri",
+      "url": "https://yakaladin.com/firsat.php?id=20261124164008-9972bf30",
+      "price": 699,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124164008-9972bf30.jpg",
+      "posted_at": "2026-11-24T16:40:08+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T11:15:43.833Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T11:15:56.902Z",
+          "price": 699
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar JLB26…",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 582
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Home Breeze Soft Çift Kişilik Yatak Örtüsü…",
-      "url": "https://yakaladin.com/firsat.php?id=20261124164012-ce6d0e4d",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124164012-ce6d0e4d.jpg",
-      "posted_at": "2026-11-24T16:40:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 699
         }
       ]
     }
