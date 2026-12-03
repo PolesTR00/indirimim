@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-03T12:25:45.486Z",
+  "updated_at": "2026-12-03T12:31:13.946Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo LOQ 15IRX10 Notebook",
+      "url": "https://www.amazon.com.tr/dp/B0GLNZGLY3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/bUPh5wz3oQIyM82pz0Sq8ZN0o2FzlXiWgbS0G6pYzbhnelRiiNhxTiWfAPcLzeh8Dr9ktqp7yea2mQEVji4wjDYYKkbf9x5whQQtNTJ0XVXd5kdRFzwJjpJWLI1KL4wfI2B9pnNZF3JN6DlwjOtkrgiMjpKvyooNc1o-JLjEiSbX2qRyFCxf2q9O9OFraGyguTkIfBCgjN55jDTE8bB4nRqAaMILIL0r2EEkIWPEkDz2XROtyKoUS-tgxYfDqCc1hovUGz3nSTdVtxrwZolbzhQhq0_IQVpgfeWAP_bX7JmZY3eErBBkkDByFyES6ukPqOCdXVFz-MsjGoApaFVLuQ.jpg",
+      "posted_at": "2026-12-03T12:25:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T12:31:10.930Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194854-22863f0d",
+      "price": 32999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194854-22863f0d.jpg",
+      "posted_at": "2026-11-26T19:48:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T12:31:00.996Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T12:31:13.941Z",
+          "price": 32999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Dynamıc Walk Mini Koşu Bandı 34X79 Cm Minimal Yürüyüş…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194838-124fc9c7",
+      "price": 2990,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194838-124fc9c7.jpg",
+      "posted_at": "2026-11-26T19:48:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T12:31:00.996Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T12:31:13.941Z",
+          "price": 2990
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194837-e8cee6b1",
+      "price": 507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
+      "posted_at": "2026-11-26T19:48:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T12:31:00.996Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T12:31:13.941Z",
+          "price": 507
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194836-d537e52f",
+      "price": 507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194836-d537e52f.jpg",
+      "posted_at": "2026-11-26T19:48:36+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T12:31:00.996Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T12:31:13.941Z",
+          "price": 507
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics 2'li Paket Pamuklu Standart Fit…",
@@ -3273,91 +3353,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 698
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Prime Granit 3 Parça Tava Seti Kapaksız…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115808-efa10b97",
-      "price": 668,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115808-efa10b97.jpg",
-      "posted_at": "2026-11-27T11:58:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 668
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lydsto Kitchen Helper PV-4700 1500W 5.2 Litre Krem…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115752-1c403de8",
-      "price": 2799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115752-1c403de8.jpg",
-      "posted_at": "2026-11-27T11:57:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 2799
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig Sı 6050 Buharlı Ütü",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115750-81073c6e",
-      "price": 1599,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115750-81073c6e.jpg",
-      "posted_at": "2026-11-27T11:57:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194856-b127ce6a",
-      "price": 500,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194856-b127ce6a.jpg",
-      "posted_at": "2026-11-26T19:48:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo 2 Pro Akıllı Robot Süpürge Siyah",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194855-826725db",
-      "price": 38999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194855-826725db.jpg",
-      "posted_at": "2026-11-26T19:48:55+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 38999
         }
       ]
     }
