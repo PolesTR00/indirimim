@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T16:36:02.265Z",
+  "updated_at": "2026-12-03T16:40:54.818Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal Titanyum 6X UnlimitedOne İndüksiyon Tabanlı…",
+      "url": "https://www.amazon.com.tr/dp/B08GHCJ3S6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3986.82,
+      "image_url": "https://cdn4.telesco.pe/file/dnToX5NM8XJqc-cpSsUWPWVzmzelgS3-fgBBxQEp8pUtb47qqtLfCGKHQE6paJsSkqHThRuGspKKjxMvZC5rnkWMGeAWn-BwWUfwuE3pASsSr-rxERpSJyW__d3LNSD9a8v2YTAIDWW-ZRtMcQ7Ggo7YVJy1KJOOblXQyWbmxWTaD213Ip86q6sLKGfSVrOltbutZjLZCVX5kHWehgXP1IChO1INSC7zhYnO_ZmeDBdvXcLf56yKS0EVA5_oz0zjjyd4NKofYaqQTej_aF8FptEL6sZyVbEB6UypQjSkgjHpe33gV2RhRrIi4_VtM1murD0NLs4Lu2uRuWaOAPQFmA.jpg",
+      "posted_at": "2026-12-03T16:38:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T16:40:51.802Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:40:54.812Z",
+          "price": 3986.82
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Next Cine800S GoogleTV Projeksiyon",
@@ -1653,7 +1670,7 @@
       "title": "Gourmet Çelebi Çilek Kreması",
       "url": "https://www.amazon.com.tr/dp/B0H6K64TZS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 80,
-      "image_url": "https://cdn4.telesco.pe/file/LINq4-xrv4C8Z_heOK_1sVhL9lCfEJv8NoFvkob-m-IWcThxJ5ePof01Xw_GkcDrKfmuXj0VNpfkYjblY_ZR1N3-7MWUkqTMM33v6lHra30ewLZo0Ggqmno7_EaPrZtZchNlR6qr0qQ-ppU_tT6HSx-C5Tl_JpTLPJmRNjM_ouXEetLE9ear021f7Ov3pyH1WXLeSPwBGlDQraCAmkzF11am3DynV6qiG9wUeZW-Jq2RQ1hIEUe_vqmq1KYN2N89Gs8YfoVcwD-gOrnr-a_caDu13znWqAur3uKsX6zjwz8A2pv3ODSXTRpzqAMWYRGCJCn6cEvA7hy9aSRgTa1qtA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/jgA2uRYN_hSpmPYLc7R7pGVLZBt9XmXP2zy0bm_ux-aK8YMk4R4Vp9kP4acQbe-yPW5OD7-VcM2MM9MCgqkGsumz_GN-JhMmEBYKKm2qdN3kyy4YPkWw2Ao4cohdEptFlBMp9LStUYPUcdlgfnOOupTZRfxYNDx1gdjFGpjSu0mH5NPovXn140bNPS8ngZrhycUW71fTCxj3DPwd-ZdsqZ9F8ZlcMCIOFoqi80n4vS1dq54ujzejVJlQC_75NsYtwOGNelp9QrCE65eSEA-1DllmC_-645E2Uo91r2owfrborA5ltf6x34bzyYKbopLv6tfQU5TNNwzSuLauNjcxZg.jpg",
       "posted_at": "2026-12-02T16:55:10+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-02T16:55:40.960Z",
@@ -3339,23 +3356,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 168
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Muggo M7702 Garantili Erkek Günlük Klasik Casual…",
-      "url": "https://onual.com/urun/muggo-m7702-garantili-erkek-gunluk-klasik-casual-ayakkabi-001-p-2793084",
-      "price": 286,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/09/04/91/58/IMG-1460456289368223727.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 286
         }
       ]
     }
