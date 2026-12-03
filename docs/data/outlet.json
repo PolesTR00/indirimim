@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:37:04.589Z",
+  "updated_at": "2026-12-03T11:47:34.688Z",
   "products": [
     {
       "store": "troy",
@@ -38,12 +38,122 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
-      "url": "https://www.troyestore.com/",
-      "price": null,
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-titanyum-milano-loop-buyuk-boy_218662",
+      "price": 41999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf1t4tua-638933983709709496jpg",
-      "availability": "UNKNOWN",
-      "cart_active": false,
-      "added_at": "2026-12-03T11:20:56.593Z"
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.182Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-titanyum-milano-loop-kucuk-boy_218660",
+      "price": 41999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf1n4tua-638931419207895752jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.182Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyahkomur-trail-loop-ml_218659",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf1h4tua-638933983240489800jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.182Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyahkomur-trail-loop-sm_218658",
+      "price": 41999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf1d4tua-638933982962989185jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.182Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-ocean-kordon_218654",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0j4tua-638944871341882911jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.182Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-buyuk-boy_218653",
+      "price": 41999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0e4tua-638933981985955755jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.182Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-orta-boy_218652",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mewy4tua-638933981822049188jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.183Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-naturel-titanyum-milano-loop-kucuk-boy_218651",
+      "price": 41999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/meww4tua-638933981655642564jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.183Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-maviparlak-mavi-trail-loop-sm_218649",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mewr4tua-638933981290173065jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.183Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-acik-mavi-alpine-loop-buyuk-boy_218648",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mewp4tua-638933981016266475jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.183Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Natürel…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-naturel-titanyum-kasa-ve-acik-mavi-alpine-loop-kucuk-boy_218646",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mewk4tua-638933980477671399jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T11:40:51.183Z"
     },
     {
       "store": "troy",
@@ -159,9 +269,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi_216351",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfp4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi-638621741459323990.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -170,9 +280,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi_216350",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi_216351",
       "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfn4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-girdap-mavisi-638621740672053265.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfp4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-mor-gun-batimi-638621741459323990.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -642,6 +752,28 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-alpine-loop-buyuk-boy_218657",
+      "price": 39999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0x4tua-638944866099981861jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-03T11:40:54.603Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
+      "url": "https://www.troyestore.com/teshir-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-alpine-loop-buyuk-boy_218595",
+      "price": 32999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p340tua-639319037063168978jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-03T11:40:54.603Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Max Kılıfı",
       "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-max-kilifi-gece-siyahi_216352",
       "price": 1799,
@@ -744,7 +876,7 @@
       "title": "Midea Kule Tipi Vantilatör",
       "url": "https://evofone.com/midea-kule-tipi-vantilator-outlet",
       "price": 2499,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-kule-tipi-vantilator-6-40722dbe.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-kule-tipi-vantilator-6-40722dbe.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -755,7 +887,7 @@
       "title": "Xiaomi Watch S4 Silver",
       "url": "https://evofone.com/xiaomi-watch-s4-silver-outlet",
       "price": 7499,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/xiaomi-watch-s4-0d3f4843e2.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/xiaomi-watch-s4-0d3f4843e2.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -766,7 +898,7 @@
       "title": "Petkit Fresh Element 3 5L Akıllı Besleme Ünitesi",
       "url": "https://evofone.com/petkit-fresh-element-3-5l-akilli-besleme-unitesi-outlet",
       "price": 3999,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/petkit-fresh-element-3-5l-akilli-besle-1c552.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/petkit-fresh-element-3-5l-akilli-besle-1c552.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -777,7 +909,7 @@
       "title": "Midea Buharlı Serinletici Vantilatör",
       "url": "https://evofone.com/midea-buharli-serinletici-vantilator-outlet",
       "price": 4599,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-buharli-serinletici-vantilator-e-41875.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-buharli-serinletici-vantilator-e-41875.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -788,7 +920,7 @@
       "title": "Black Shark Pad SE Mavi 4G 4 GB 128 GB 10.1\" Tablet",
       "url": "https://evofone.com/black-shark-pad-se-mavi-4g-4-gb-128-gb-10.1-tablet-outlet",
       "price": 5999,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-17dfb.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-17dfb.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -799,7 +931,7 @@
       "title": "Black Shark Pad SE Siyah 4G 4 GB 128 GB 10.1\" Tablet",
       "url": "https://evofone.com/black-shark-pad-se-siyah-4g-4-gb-128-gb-10.1-tablet-outlet",
       "price": 5499,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-f6a00.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-f6a00.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
