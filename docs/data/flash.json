@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T11:15:56.908Z",
+  "updated_at": "2026-12-03T11:20:55.032Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca Home Breeze Soft Çift Kişilik Yatak Örtüsü…",
+      "url": "https://yakaladin.com/firsat.php?id=20261124164012-ce6d0e4d",
+      "price": 699,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124164012-ce6d0e4d.jpg",
+      "posted_at": "2026-11-24T16:40:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T11:20:41.859Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T11:20:55.027Z",
+          "price": 699
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Karaca Home Breeze Soft Çift Kişilik Yatak Örtüsü Gri",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 760
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Nehir Modern 4 Parça Standlı Paslanmaz Çelik Cezve Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261124205621-3b5be83d",
-      "price": 582,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205621-3b5be83d.jpg",
-      "posted_at": "2026-11-24T20:56:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 582
         }
       ]
     }
