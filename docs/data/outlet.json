@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-03T10:16:51.682Z",
+  "updated_at": "2026-12-03T10:26:53.856Z",
   "products": [
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
-      "url": "https://www.troyestore.com/outlet-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
-      "price": 135999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.872Z"
-    },
     {
       "store": "troy",
       "store_name": "Troy eStore",
@@ -22,6 +11,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
+      "url": "https://www.troyestore.com/outlet-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
+      "price": 135999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.872Z"
     },
     {
       "store": "troy",
@@ -93,9 +93,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "iPhone 16 Plus için MagSafe özellikli Silikon Kılıf",
-      "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-laciverttas_216705",
+      "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-fusya_216704",
       "price": 1399,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myyf3zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-laciverttas-638621792074160072.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myye3zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-fusya-638621790147906091.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -104,9 +104,9 @@
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "iPhone 16 Plus için MagSafe özellikli Silikon Kılıf",
-      "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-fusya_216704",
+      "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-laciverttas_216705",
       "price": 1399,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myye3zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-fusya-638621790147906091.jpeg",
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myyf3zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-laciverttas-638621792074160072.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
