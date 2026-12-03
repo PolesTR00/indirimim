@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T19:05:45.665Z",
+  "updated_at": "2026-12-03T19:10:57.567Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Puma Unisex Yetişkin Men's Baseball Tricot Suit…",
+      "url": "https://www.amazon.com.tr/dp/B0BWK3D639?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1593.25,
+      "image_url": "https://cdn4.telesco.pe/file/OpPxv-lqUZ9qxerCLc-L8N_WNeP4ACmn5VZm4VAgmqAHYrOqRbaSQbm1RJhF9vlgLNbod7Pov8CFm8b3RrrQ9W4BTaqv6t8dNqOD-2mDKW6W6Wz5dJEnTdq0NqEOPkvYwgT-ibqsbNY5mVcmvQG3NO-o76ti8SFVPC6dD7Qa_SFOh9w8rixG1cSMLathjocG7YBr_ISwD0n2A90mfjvTXIUPwFhc9oJRbH2IxqmkFfywNhPsHVPyJOUwLOAjNxdwqM4oSixSiGrOBPi-UXGsheD9xRgPTTe5D00-Uk4rsSUEXLSfY4MxLiNE1hpP56O8f2o3a1vtrYY4ZTjtZRG4sA.jpg",
+      "posted_at": "2026-12-03T19:07:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T19:10:54.552Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:10:57.562Z",
+          "price": 1593.25
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIMIKE JJORIGINAL SBD 131 Jean Erkek",
@@ -3319,23 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 59
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Shizen Kozmetik Shizen Care Cleanx 40’Lı Bulaşık…",
-      "url": "https://onual.com/urun/shizen-kozmetik-shizen-care-cleanx-40-li-bulasik-makinesi-tableti-40tablet-hepsi-bir-arada-guclu-p-3685252",
-      "price": 91,
-      "image_url": "https://cdn.dsmcdn.com/ty2021/prod/QC_ENRICHMENT/20261115/15/1de53b8e-e03b-3ddf-9b70-1ec7dfb0d21e/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 91
         }
       ]
     }
