@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-03T19:35:47.712Z",
+  "updated_at": "2026-12-03T19:40:55.001Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp Pro XL Portatif Katlanır Kamp Sandalyesi",
+      "url": "https://app.hb.biz/HXJwbUGp1tRc",
+      "price": 500,
+      "image_url": "https://cdn4.telesco.pe/file/nTrAX0IezpZ0HGRV6j3HQKeIjtRKYy-POZS1L7Hs6XBjA3FKPIH3598jkyhwRuQjsoMaEvgfOnpI04P8lesjA4Go_wOHidnpORSQbaf7BSfdmx4LADeRACGQ92kvgYcgJ_TCjukQ9OgVuvRAja0e-S3o3IM_A0UBKRcS8mMzYQ71no_zEcwhLPHaKBX1AJegfXvIM8QZoE5cRmAsvzeQU4Ed3BZk06vc2-4ntIyxrQvSfriH-VpiYiXE3yX9Wo0WsyqFcPXzotGEuatbrUcPDMtb1VMvlqQpP11s7wgt2BqjSO1q6UWebR_949zVR4YG0PBIaHbzG8oIf7zxYCNTNg.jpg",
+      "posted_at": "2026-12-01T05:57:02+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T19:40:48.760Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-03T19:40:54.993Z",
+          "price": 500
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Purmed Pure Flat Hava Temizleme",
@@ -3319,26 +3339,6 @@
       "added_at": "2026-12-01T22:12:33.632Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Eco Pratik Portatif Katlanır Kamp Sandalyesi",
-      "url": "https://app.hb.biz/1XUz4kXX5SS4",
-      "price": 284,
-      "image_url": "https://cdn4.telesco.pe/file/it65XVinrKeHdKllDt0-YH1buVzngHKb5ChPOscCYL-dqILDUpf1f0qcasxLwMh9aEmYEbEEGw2HxUorgPVH2Xaf_TGegbkW4D9hY75__2y4Ap_DgLd1l74Y5yt0w2ona104jId6o3918_AAlOVbZCAs3IMt4eqx7Eh80p-yvnLc8SOpCgA5CiJJaw5vqlqOIzewAu3ol2Ww4-WuL-q7lDKbwPseCWt8jXDDlvqwB_otGF2qtoOhEz8tsCEwZxd7HFztjlrbKwkylyJIf6bU75KchWOPSqToBhWTgQkZl4vkr4xcSETolgGHNiHoBSIG1-wpstzq85C-rn97uYMnoA.jpg",
-      "posted_at": "2026-12-01T05:54:16+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": {
-        "code": "ENERJİ150",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 284
-        }
-      ]
     }
   ],
   "coupons": []
