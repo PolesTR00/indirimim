@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-03T10:06:08.145Z",
+  "updated_at": "2026-12-03T10:10:57.272Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home and Garden 06039D8005 EasyDrill 18V-40…",
+      "url": "https://www.amazon.com.tr/dp/B09PLLHS2P?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3539,
+      "image_url": "https://cdn4.telesco.pe/file/hxEc6CNSGqsHhI63Gg6SEbucddf8OisAhEF1X1LWxiMF7Whu7MFq1GFJKQDOHttRzQUChOCNij2ln9-k37RVeTC1tmHoAbQVtj1mp7NfXcvEpaHbsxyzkdthfFtVpsxId2h1PLOQ9cxcT5sPyNzuMMkI_fVLnwIYY8M--C9-Q5WSOC7ZUlXSoapVt2i6X_Q2Mhg1vXDKpKK3RB05xEpomjIIyy8IE0TxfBJlQjG7h5uuUlIVT9fOZ572-QSta-cXV0_m6YN5Lys3Zo3j3CENBPh4rKMeF0fJNcrPTFfB4fv9NHtGw8ORj3z5tjhlDMA_P36UwyAYw7Y0roqJckWd8w.jpg",
+      "posted_at": "2026-12-03T10:06:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T10:10:54.261Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T10:10:57.268Z",
+          "price": 3539
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 7500 Serisi Buharlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B0BXM27M5X?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2279.99,
+      "image_url": "https://cdn4.telesco.pe/file/P3eYxdTYY7nvpTBVRXyheNF_1Baz82CNzlbbPAba3z1TEJgelLMnraJJdunU8Ip6bfU1I55pB1LEX42xw-CJqJ-qoD4fY4jsTssyg263lv2sUJSG4Z06YlIIMAfbieNKu4G8ge-wX7t1SP6BdjuJA0hkKN5bDJT3nFvi5EWRTE-DFORs_tw3_dXL5eoHKJaLaPJfff9Lnpa0T6LAZup3dS1AhCxBQr-mD12cTEvJjmmqofCnmU6C-csemjSJwLxJwUpis4KTf1z1_UpuHrd98pc-Dx07Nhv350ojoK_d99xXQfYYvSJ0P0YttgMPnQya--HBxGr6FrMqjdy11XfTpA.jpg",
+      "posted_at": "2026-12-03T10:09:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T10:10:54.261Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T10:10:57.268Z",
+          "price": 2279.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fropie Elma & Badem Granola 360g",
