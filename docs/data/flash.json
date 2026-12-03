@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-03T19:25:47.313Z",
+  "updated_at": "2026-12-03T19:31:08.887Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Avşar Karamix Maden Suyu 200 ml 6'lı 2li paket",
+      "url": "https://www.amazon.com.tr/dp/B0FNX2MVLP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 101.04,
+      "image_url": "https://cdn4.telesco.pe/file/CsAInmbTLhRU8RhB4LHGPk42IHSLsRySOhc-ufGiD04CdKGJqPSXYddmawG1VAE_zA4wgWeACMNwBC7tEAvBvch2trDpPNeYmEWuwnVt0OjQK9nSPpsAihFmRABEVtsdNUq3lVC2X_Iu3T-_FgeaB0Nkn_MuU11hEt0VbBc4ejQSqdbs9JMFljfykpy76nZR849Zmo-ySVlMQ4-2cNWtbHnbc3RsfpIDv_fDCF-BiF3ttv0MWJ0ih5J4PVfES_VkteTLfIfsRtGwaF9ZmZyIXdk9qXWGS05OuaqekCUKvb0IPyPpKm12O1wg3NEUnzFP9sI3oPumrXs7xtL8rHHz_g.jpg",
+      "posted_at": "2026-12-03T19:28:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T19:31:05.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:31:08.880Z",
+          "price": 101.04
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Avşar Karamix Maden Suyu 200 ml 6'lı 2li paket",
+      "url": "https://www.amazon.com.tr/dp/B0FNX2MVLP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 101,
+      "image_url": "https://cdn4.telesco.pe/file/jGVESmMSrc9ayoGYrrpgaH0-67o8ri1YTzQc8nvfigtS4CZkYjEeIFBY1kPrHNwPD9G5QQx2s-9woCeSRX9vD20eyxbIAAv66Q5ARfkfvfL3MHc58htq9hNv95TIo1u-yfKVVjysqJZ0-8lMVbcPgGTcbu7Gwne2hAbgbbKGiwtlFqhBsY4Pdj-igVGJO4LLVxTs2b-Zp0uYm3LoZqsYGGPvP4CVDvEasq8T90sdZTdGWD4_3Ih4Hwn1DrWQffdMhZI8rUdifG5kVbTh9oHVKRTGBVCsigQE5RRmGJFh2tGz148NfE8WhKspsiFgswgRPlhuSp4x4fMMpeSw8pLyIw.jpg",
+      "posted_at": "2026-12-03T19:27:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T19:31:02.651Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:31:08.880Z",
+          "price": 101
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Eti Burçak Fesleğenli Tahıl Cipsi 40 g x 14 Adet",
@@ -3302,40 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 1044
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Bulaşık Deterjanı Power 685 Gr",
-      "url": "https://www.amazon.com.tr/dp/B0CD29HHPZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 33,
-      "image_url": "https://cdn4.telesco.pe/file/nouJvLVyrQyjgu77VmGgChp3xn3rELAEzMCyTSQMG1CFaM85HVw-oNVUEJ8N_9awmWyWOUBJbw7eRKsVL3NBx-hPxmv3ufz6dg_dfSmL60Ah_C1n0qfmUtQAXJyYl0dcFG0CrILvH4lkQh4yEomFsyjUt82k5KDJrLYmTE8Lc0cUmK2zu_4sGJ1DyE98izZhQlh2j2hO8OmLJreGMxiP9ynkNt_8q-aoDbMOxCaru0lwbU5JEb51y_0aZYWdRJHt1Ep-rtrOSp6B_B9QHHG01md64YNs1lbcGfN6kkRIVzGAUqVSh0au900KiAglCuPRzL26r1WLI4pjk6grU8jBhQ.jpg",
-      "posted_at": "2026-12-01T16:51:20+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 33
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Wefood Süt Karamelli Fıstık Ezmesi 300 Gr",
-      "url": "https://onual.com/urun/wefood-sut-karamelli-fistik-ezmesi-300-gr-p-3105551",
-      "price": 132,
-      "image_url": "https://cdn.dsmcdn.com/ty1957/prod/QC_ENRICHMENT/20260911/14/77a2c285-13db-34f5-b23f-225f5425cd19/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 132
         }
       ]
     }
