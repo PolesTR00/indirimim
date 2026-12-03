@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T16:51:02.569Z",
+  "updated_at": "2026-12-03T16:55:56.089Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Epilatör Serisi 8000",
+      "url": "https://www.amazon.com.tr/dp/B0GWN36PV8?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1999,
+      "image_url": "https://cdn4.telesco.pe/file/fy7qBc65Zvq7fxqHNQ4fJ947-6hNRfxO1zNN6qlRtuTjs7GQJ2K2vpVwz1pQQT9-v7LWItMyw4PI90J7779CjsrwmBd1dlsJOPTGOggqWn4YIFvMjqY8_wU1jj0RbFQvSr-TLy6j2DUSM6g5rQQSil7A7Gu5tCF4zfIg0F_Ea6jIl2E0oRX2xLPHuab8BxfRaw3TWtDEbYFMeZTAU4eSeRofhMlc_JE1C3u1JaHok_R3wgKcppMbDwMNw2B9lh44kt3p-xU4iStfhbhbYbgvZCfA88SDxkfknBySPIJUllY64y9pp4moZpeBfZ4SEXbbsyunWc_8WTyUXkrU3uQIKg.jpg",
+      "posted_at": "2026-12-03T16:55:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T16:55:49.861Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:55:56.084Z",
+          "price": 1999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Marathon Ultimate Toz Torbasız Elektrikli…",
@@ -3339,23 +3356,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 282
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Muggo Maxwell Garantili Fermuarlı Bağcıklı Rahat Hafif…",
-      "url": "https://onual.com/urun/muggo-maxwell-garantili-fermuarli-bagcikli-rahat-hafif-taban-erkek-bot-001-p-3319218",
-      "price": 391,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/11/09/61/86/IMG-2160117025041043744.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 391
         }
       ]
     }
