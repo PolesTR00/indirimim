@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T12:01:19.814Z",
+  "updated_at": "2026-12-03T12:05:46.052Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
+      "price": 44,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
+      "posted_at": "2026-11-25T13:34:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T12:05:32.884Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T12:05:46.044Z",
+          "price": 44
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
@@ -3345,18 +3362,6 @@
           "price": 369
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karcher SC 3 Upright EasyFix 1600 W Dikey Buharlı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126132622-a4062acd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126132622-a4062acd.jpg",
-      "posted_at": "2026-11-26T13:26:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
