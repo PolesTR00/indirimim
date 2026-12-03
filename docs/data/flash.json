@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T19:15:54.504Z",
+  "updated_at": "2026-12-03T19:20:55.188Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Burçak Fesleğenli Tahıl Cipsi 40 g x 14 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0G2XQFVXH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 172,
+      "image_url": "https://cdn4.telesco.pe/file/Pz_VojcbY32EgyOOZEZlVf6cK1IwR1VlgKf4sixRTf5DBqSASTa0Yffq1mG71AeLjUmgjnLBvREuCBqrY9Xfy2pXrZBfcSRwLTDK0SWIohb1w79gn1NTuUqd0qESPAtRC8-zwy84CqZhgavJnO493QT9V03qzdsIUAHxs5rRHW8dIux-HqdhPcDMOffnfTI_lFmG2ex_GKgqDGKgYOIO1iDlBAQy3EHivIRwq2TL7gIBycLmO-EXZA7My_sALY_jSzc_pqIOXVEEbIFdxrSJ5XDQg9Zlob-c8myN1TEcMlnuLUVYzfOsWfRLUodvWGPt2nP_QPaNrp_YKsj5qeEnqg.jpg",
+      "posted_at": "2026-12-03T19:17:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T19:20:52.167Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:20:55.180Z",
+          "price": 172
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Calvin Klein PLUNGE NECKLINE ONE PIECE Mayo Kadın",
@@ -3319,23 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 132
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Wefood Ananas Sirkesi 500 Ml",
-      "url": "https://onual.com/urun/wefood-ananas-sirkesi-500-ml-dogal-fermantasyon-p-2537646",
-      "price": 131,
-      "image_url": "https://cdn.dsmcdn.com/ty1000403/product/media/images/prod/PIM/20260604/08/c4d87f95-a66b-44a9-ac4a-c088ff067f50/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 131
         }
       ]
     }
