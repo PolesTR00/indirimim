@@ -1,12 +1,29 @@
 {
-  "updated_at": "2026-12-03T20:20:57.074Z",
+  "updated_at": "2026-12-03T20:25:46.976Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Addis Ababa Lemmu Blend Çekirdek 1kg",
+      "url": "https://www.amazon.com.tr/dp/B0DWM213W1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 568.96,
+      "image_url": "https://cdn4.telesco.pe/file/hdQMXNyB8VdhBfnMpzqUSXKzos7fgUbj8EEGUiBVW5YlV1-IPAlCn6pN-CovhuSam4T7lFFAoIp7ebhYSltZ3AdyIrKEsFeca3FlGXgMlZzDC0Lj5MJA-gC1b979V3jrwgCios3BXnrbwtQaenk9pCSOeEr8LohhJdBz2LVhFztVDIcdxbU5snfwFvUJ06lwbtLw4f0sXfRVME3TBpCa2O7S0ZfkMorltT7PoOK4_mVLjDmUIuY3QMHdVZ1Q9lwUoilXu36xU32P2Y4k1R4zdRKTBV8_ptRIykAgEYeYs5RraeywMKHi1P8y7z3MEy-H_0yu6U8MdcNQP7Jgxa_xLA.jpg",
+      "posted_at": "2026-12-03T20:22:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T20:25:43.966Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T20:25:46.971Z",
+          "price": 568.96
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Muggo Tigger İçi Kürklü Bağcıklı Ve Cırtlı Kız Çocuk…",
       "url": "https://sl.n11.com/n/vCuD66U",
       "price": 429,
-      "image_url": "https://cdn4.telesco.pe/file/plin5cyhBA-ENlxKh1z8Y9zsIulMqG08rEjHtxK817UKTkuSxFgs07EYtAqOQdJHdwUIjN6DIst3iKyBfmH1r9mJ0VukPdpMD_qJXXQ4nj51HvNDGwKzYZkaStexVtaOwUTGV9YmDqsc7wpK69MhezF8mGul00uRXZo_tVE4HFw5lGotlOmh_JEd3Y5IUkFXDznxXMLaGshIspnL973O-6cOu0k-YL_iQAxVqwqrsRrOiN12prZI8WsQ9vmL9Rm6qr6GH3qDRdYESG9AtI16WBIOEg5umXKo-hhZ0g9U71qoVlgc_EH2x0HfCoupOftTtB33wczGR0IJWRZOo7MiYQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/WhInMwOd_vPCQ4kl-rFpDhsOhWlnX8I5kWB3qNAlQ32bSk55qTwjlfOmDRYjwt1T2UHttfA9VqH6YEb9KMGvJp5nph5SNITpNGR8v7pWdvttsBCh71W64JUb5q36JJf5Tnu9qDOU82YZycAEhreQAm2bYyYExMcx5nqgQ3cAD_gW5fQDsVghslzEjI19q_RPXvxVSC0Mg1wH2AwWujb344beh6Y3RaiqS4NSpKll9wWcCzXoanws8PsWdKswXGiiWRvih94g0K1myhhzzyKkqu1Kn4HtgqSh6Kb7bRchCnFuAnpkdoxAV57jodOdsEjP3-aZhF4zE6mB_2afatR7Vw.jpg",
       "posted_at": "2026-11-30T21:09:50+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-03T20:01:22.132Z",
@@ -23,7 +40,7 @@
       "title": "Muggo Bubble Garantili Kaymaz Taban İçi Kürklü Yandan…",
       "url": "https://sl.n11.com/n/vCuDijP",
       "price": 252,
-      "image_url": "https://cdn4.telesco.pe/file/efSZDQTsG6CUoEemjX60J-E4MPJGkE_VJ8h6NUbyzgdobUbrYfrTUHnQ-OBOfCMjPzTFE1NgaieztSOkFLpxAjjpLIwdyTcW6GNpB41dyffyS8HAD4_59ns6cEvo-btyLnu3io5emE1WkA1eex8w4UwyW6ebMYobjwGZRETw75pqFliqCCesn8hiFy7x3kVXqBR1NkS5HcL23uVdzn23ulPnMQUOZILyEOAh_Va2jZc18T7erKZNeEW_N1BofWVAwW3Fgc37QTA5fd8LrVMNm0ZX_K4prfMZJiQzE8QoWvztjZxPgh2kv7JzPxg4ST8i_u-WIMP420GuDvBnzdkm-A.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/SJmgJ-INAXrshQcebpWRfFaYIEhS0cdd9uvlwOPLZxJ8IgCN1Dp1JbMa5W39F8VmeCDzcn6w416u-Tpjcb4Dcr2Ln18dNXjrh-LcKwyKgu0mxkN6cwOThznXcMdlftYQcCUCSfsDlCIl9Qj08X0tCTdWtZt7zp0AG01uvGdJB5WtLAuZWgvem46hBHoA4ZacW3TmyQYn5FEWU9LJbjB0SDixFQSm0oRoFQxmcY1KeIAc3f8yXZZhnQRsUL4Aa-gizPq2zfro2j6kOlHkS7mFoN8Za97or0Zf4cyfjOj4rI8pspzl3gy2d0TGiQs12ItngW6BD14KnxqRqhDx8T8aqw.jpg",
       "posted_at": "2026-11-30T21:10:20+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-03T20:01:22.132Z",
@@ -57,7 +74,7 @@
       "title": "Muggo Jabbar Unisex Ortopedik Günlük Garantili…",
       "url": "https://sl.n11.com/n/vCuDlm7",
       "price": 210,
-      "image_url": "https://cdn4.telesco.pe/file/K8dcdlFWya7tzGvvd2a_zl-xKVT7SKdp1F9531Z1CM4MqG0YSbiubCuY0d-zgjH4deOHvDKCdBY_HZERPwcePRIe1ew33E9aj33wIYUHTwqzgktQ_ik5vc_3dbOIzliKHvM5odSXqn7Ct6I844sfRRhGFJsJC5AoSPik0-ZdWU9M8HRshQ4156MxjOvvMkxwyzHvoQqJNYTUBdjufEFORzqVyo-oUYzkouDR2X0nwk5M2BvPDkq_TzPSjN27YxMvPvZ6iBsc7jVDgdfdVTnu5wuxzngB95vDAMWLayPXHzDARJafOkbKpIb7PB7SXD9ihD6ImZA3_5JXtaYsH_ZH1g.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Af24VxOVXqbEiCZIdr7zYoodVwH4RDnXUuzttbTtg53oGLo3IvcAliRhIPpE237PPAS4U237DAEbYRRRn_mAmmqtAZfY77IzILuW22zPOAMUgJQWbhfVOE3IjLugMRAR1ynJ6NTL2IjFSdWpPIPO8GjdO7aaMQNV_GlYfADDVwn3aXLekMBfULNQQJT-YNXxo0_PcBl6QJgUN5qkEoOpxbCK2aEg3b0KvBcTEy9DmkxYUT1_dMk0I3fCwhaAnW-iOvkmoPAcm8MDHSzTBpAJviHDpskXod6_8hF7HKm0cu6UTv6KTHUrUCJnQhL5Tw-hQse4_YMz9fTMEtyLSe3CAg.jpg",
       "posted_at": "2026-11-30T21:10:25+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-03T19:55:47.794Z",
@@ -3323,23 +3340,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 349
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Alo 7 kg Kar Çiçeği Ferahlğı Beyazlar ve Renkliler…",
-      "url": "https://www.amazon.com.tr/dp/B07JLJD3RN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 229,
-      "image_url": "https://cdn4.telesco.pe/file/Buhctf_u26Y9dvtAQ8hUTDWcJpMYD4sTZKobO3EjeiL5k4vH77ITolDkjRDi2Uc3vYbGCyxBSQJmqfz6AQeguznXhrnc3_JXoPvL2bjF5gIDNj-g1DZfeUD5ICKRhLVMns3TwdJ7tjN5hLd3npcldaELWktrqHiCRsZYK0-SwD3a6IF1lbXZImvThqYOywy7a8GEw9irs7AQStJo_J8o6qyhKnRzMfggUE1q63LHtzl5UMEDmzNM0RVd7ynmHzKIA1A00XGrFQdNl7CrQrzsm3Z-VV1icDlzst2wbdl40P0-cQxNYLUjI73BVkBcVbvKAuT9NOyqFcZtd363Rmv3nQ.jpg",
-      "posted_at": "2026-11-30T19:38:32+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 229
         }
       ]
     }
