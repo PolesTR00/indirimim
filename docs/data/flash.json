@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T19:31:57.753Z",
+  "updated_at": "2026-12-03T19:35:47.712Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Purmed Pure Flat Hava Temizleme",
+      "url": "https://sl.n11.com/n/vCxRls5",
+      "price": 1044,
+      "image_url": "https://cdn4.telesco.pe/file/LBvloyfZULrzRjxHWPEeyRU6KPrjnW1hBpGNvR6oThoh1Ca8SJP9VGAobNxMlOK8Le6xl4yeHgRZp_cx1kfotbDqiBi-1h9LVRoO7RMiuLNvXdxZ9GeOBROaQvFl4YESm3Z0kLvP3ksUd4QFVesys1O466mBml_PnuNmWhd-PZxh5gMyr8tBDEYDAAIIZxgFF-4qCzbTgO6PZTWyNR04Rh-Tap_9mxQLu4dYCTNVPuRsO83EHjQRYrMy5AwNHSDCN9lqC4WHHweut4yu9Yg0RM-2fSFjQ4iEK2F476N-Z-jgyKAuL76bO5IciSTyY73EaWqeXUtSYjSRmf3E9Ob8dw.jpg",
+      "posted_at": "2026-12-01T10:25:01+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T19:35:41.376Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:35:47.705Z",
+          "price": 1044
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Bulaşık Deterjanı Power 685 Gr",
@@ -3320,26 +3337,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 284
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Pro XL Portatif Katlanır Kamp Sandalyesi",
-      "url": "https://app.hb.biz/HXJwbUGp1tRc",
-      "price": 500,
-      "image_url": "https://cdn4.telesco.pe/file/nTrAX0IezpZ0HGRV6j3HQKeIjtRKYy-POZS1L7Hs6XBjA3FKPIH3598jkyhwRuQjsoMaEvgfOnpI04P8lesjA4Go_wOHidnpORSQbaf7BSfdmx4LADeRACGQ92kvgYcgJ_TCjukQ9OgVuvRAja0e-S3o3IM_A0UBKRcS8mMzYQ71no_zEcwhLPHaKBX1AJegfXvIM8QZoE5cRmAsvzeQU4Ed3BZk06vc2-4ntIyxrQvSfriH-VpiYiXE3yX9Wo0WsyqFcPXzotGEuatbrUcPDMtb1VMvlqQpP11s7wgt2BqjSO1q6UWebR_949zVR4YG0PBIaHbzG8oIf7zxYCNTNg.jpg",
-      "posted_at": "2026-12-01T05:57:02+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": {
-        "code": "ENERJİ150",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 500
         }
       ]
     }
