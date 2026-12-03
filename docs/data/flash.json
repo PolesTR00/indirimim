@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T13:46:01.793Z",
+  "updated_at": "2026-12-03T13:50:58.013Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203165034-7c1e5616",
+      "price": 1279,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203165034-7c1e5616.jpg",
+      "posted_at": "2026-12-03T16:50:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T13:50:44.299Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T13:50:58.007Z",
+          "price": 1279
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "DJI Mini 5 Pro Fly More Combo RC 2 Kumandalı Drone",
@@ -3336,23 +3353,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 229
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Elart Frezya Pike Çift Kişilik Çok Renkli",
-      "url": "https://onual.com/urun/elart-frezya-pike-cift-kisilik-cok-renkli-p-3517357",
-      "price": 297,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001871397621.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 297
         }
       ]
     }
