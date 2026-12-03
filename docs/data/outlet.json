@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:46:42.862Z",
+  "updated_at": "2026-12-03T08:56:51.708Z",
   "products": [
     {
       "store": "troy",
@@ -349,8 +349,8 @@
       "url": "https://www.troyestore.com/apple-smart-folio-for-ipad-10th-generation-wat_212071",
       "price": 2499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqdt3zma-ipad-10-nesil-icin-smart-folio-karpuz-mqdt3zma-638036806067547641.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
