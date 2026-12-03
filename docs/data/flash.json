@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T15:01:23.771Z",
+  "updated_at": "2026-12-03T15:05:48.935Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Home Pd40 Dijital Göstergeli Mikrodalga Fırın",
+      "url": "https://www.amazon.com.tr/dp/B0HDSXMCN3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1999,
+      "image_url": "https://cdn4.telesco.pe/file/FwK0M4qlPjLdrAWVs1FoXCQSOtN5lly5t8oZEKsAPmYUEyoAQWtwnbKQQLeaPJfm71z40_OXXjDIZ94TKewQav_0kDEyfWLVlo8bx0NafkpOdIxvNLs-t1TPJ65Z4RNJtELvz9sJmie4tPn-fCuBFSjajx6E4xbunt_rKEIkdT-Yf9Hq8b4WznlCjZccp0AlCWLz2UuWoDkydX-UuhrQhfNExI3i03NxsBMKnKlXOxxU_vcfos2CwCpfZif5IQcg4ZJSC5Oyus65o9_UYRB3nXrvMtNOZC0tk-cmDc4ZNCXMMxJVXRipMmfjMIYB5A_0djNp-JZ5bTvMatViE9jtSA.jpg",
+      "posted_at": "2026-12-03T15:02:51+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T15:05:42.573Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T15:05:48.928Z",
+          "price": 1999
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
@@ -3336,23 +3353,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 52
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Alo 7 Kg Kar Çiçeği Ferahlğı Beyazlar Ve Renkliler…",
-      "url": "https://onual.com/urun/alo-7-kg-kar-cicegi-ferahlgi-beyazlar-ve-renkliler-hizli-cozulme-toz-deterjan-p-4927",
-      "price": 229,
-      "image_url": "https://m.media-amazon.com/images/I/71n0LS2PHuL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 229
         }
       ]
     }
