@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T10:55:47.724Z",
+  "updated_at": "2026-12-03T11:01:23.531Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SONGMICS ofis koltuğu",
+      "url": "https://yakaladin.com/firsat.php?id=20261124163942-9114f4d2",
+      "price": 4019,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124163942-9114f4d2.jpg",
+      "posted_at": "2026-11-24T16:39:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T11:01:10.405Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T11:01:23.524Z",
+          "price": 4019
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Adidas Terrex Anylander Rain.Rdy JQ9961 Yürüyüş…",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 526
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar JLB26…",
-      "url": "https://yakaladin.com/firsat.php?id=20261124163946-111869fb",
-      "price": 515,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124163946-111869fb.jpg",
-      "posted_at": "2026-11-24T16:39:46+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 515
         }
       ]
     }
