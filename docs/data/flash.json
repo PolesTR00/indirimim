@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-03T19:51:12.143Z",
+  "updated_at": "2026-12-03T19:55:54.108Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bestway Su Topu Yüzme Havuzu Oyun Seti",
+      "url": "https://www.amazon.com.tr/dp/B0737RMY5Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 401.35,
+      "image_url": "https://cdn4.telesco.pe/file/FZNoY_gdmp4_uCGNJ7jBFb-0GtlObZU-6i12xNfkMLIajIFqzATFlA1E-1tjH6osftcJG8yjv7CB1WmuRCTHKRbzg69VM9w5mpX7tnStpW5ihNnng89pOVKF3wNjRUmOIMAWq3yULsAqftPiwRCnqgnQws_DbFw3TkYgRumbktUcruaQJeRCwt-LdnIPcIOX50r0X8UP7UPCO71mMIjwy0Y3EAR_UTA3EfmXeSlnd7bCokRnBQYxkdenFN5jiVlUEeMGYlt_iLPYtw5di2ZUGcRuLeyNY3IRrFx02ba6ODOELSZt2sbADDGHCzsjAQLkoPyO6cPxUfBLrU-7y2DZ3Q.jpg",
+      "posted_at": "2026-12-03T19:52:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T19:55:51.087Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:55:54.101Z",
+          "price": 401.35
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Muggo Jabbar Unisex Ortopedik Günlük Garantili…",
+      "url": "https://sl.n11.com/n/vCuDlm7",
+      "price": 210,
+      "image_url": "https://cdn4.telesco.pe/file/K8dcdlFWya7tzGvvd2a_zl-xKVT7SKdp1F9531Z1CM4MqG0YSbiubCuY0d-zgjH4deOHvDKCdBY_HZERPwcePRIe1ew33E9aj33wIYUHTwqzgktQ_ik5vc_3dbOIzliKHvM5odSXqn7Ct6I844sfRRhGFJsJC5AoSPik0-ZdWU9M8HRshQ4156MxjOvvMkxwyzHvoQqJNYTUBdjufEFORzqVyo-oUYzkouDR2X0nwk5M2BvPDkq_TzPSjN27YxMvPvZ6iBsc7jVDgdfdVTnu5wuxzngB95vDAMWLayPXHzDARJafOkbKpIb7PB7SXD9ihD6ImZA3_5JXtaYsH_ZH1g.jpg",
+      "posted_at": "2026-11-30T21:10:25+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T19:55:47.794Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:55:54.101Z",
+          "price": 210
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "📣 Muggo mağazasında genel bir indirim var Kampanyalı…",
@@ -3306,40 +3340,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 313
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Muggo Tigger İçi Kürklü Bağcıklı Ve Cırtlı Kız Çocuk…",
-      "url": "https://sl.n11.com/n/vCuD66U",
-      "price": 429,
-      "image_url": "https://cdn4.telesco.pe/file/plin5cyhBA-ENlxKh1z8Y9zsIulMqG08rEjHtxK817UKTkuSxFgs07EYtAqOQdJHdwUIjN6DIst3iKyBfmH1r9mJ0VukPdpMD_qJXXQ4nj51HvNDGwKzYZkaStexVtaOwUTGV9YmDqsc7wpK69MhezF8mGul00uRXZo_tVE4HFw5lGotlOmh_JEd3Y5IUkFXDznxXMLaGshIspnL973O-6cOu0k-YL_iQAxVqwqrsRrOiN12prZI8WsQ9vmL9Rm6qr6GH3qDRdYESG9AtI16WBIOEg5umXKo-hhZ0g9U71qoVlgc_EH2x0HfCoupOftTtB33wczGR0IJWRZOo7MiYQ.jpg",
-      "posted_at": "2026-11-30T21:09:50+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 429
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Muggo Bubble Garantili Kaymaz Taban İçi Kürklü Yandan…",
-      "url": "https://sl.n11.com/n/vCuDijP",
-      "price": 252,
-      "image_url": "https://cdn4.telesco.pe/file/efSZDQTsG6CUoEemjX60J-E4MPJGkE_VJ8h6NUbyzgdobUbrYfrTUHnQ-OBOfCMjPzTFE1NgaieztSOkFLpxAjjpLIwdyTcW6GNpB41dyffyS8HAD4_59ns6cEvo-btyLnu3io5emE1WkA1eex8w4UwyW6ebMYobjwGZRETw75pqFliqCCesn8hiFy7x3kVXqBR1NkS5HcL23uVdzn23ulPnMQUOZILyEOAh_Va2jZc18T7erKZNeEW_N1BofWVAwW3Fgc37QTA5fd8LrVMNm0ZX_K4prfMZJiQzE8QoWvztjZxPgh2kv7JzPxg4ST8i_u-WIMP420GuDvBnzdkm-A.jpg",
-      "posted_at": "2026-11-30T21:10:20+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-01T22:12:33.632Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 252
         }
       ]
     }
