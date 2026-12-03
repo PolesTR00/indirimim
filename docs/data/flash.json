@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T10:45:54.654Z",
+  "updated_at": "2026-12-03T10:50:56.420Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 18 Pro",
+      "url": "https://www.amazon.com.tr/dp/B0HJ9VGMD2?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 137464.05,
+      "image_url": "https://cdn4.telesco.pe/file/eltuVHp6NmWcN0-5Fw1F4KRWgDNw9rrCEvgV6_hYe0yv-rkx9lpXCXJVfocFn5gs3sKATvk1ftkwznu_MNFxAY82YW1kACbNxAWn7zUQO9lKZbMJum6i20w2xwSOiaif_S-_px8T3XD2JBoZ4mNEmr6NoHLqT8KrWolZzzWsNyp5GB_8koML4FCX3nJOd-9tvP1M0WuuNvoOhqp8iwU_p3R4oZD3Yz52QMQPOGntPwzxnLqO-D1tI2G1X81jbfjGOZhkpzwduEjL4yHev3Pj1wYpkyTOPh5I6nytYCZNZj1Z84QdJPCY3HMhaz8nN-ghjSDzP_y_u8hL58EPzMx-AQ.jpg",
+      "posted_at": "2026-12-03T10:49:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T10:50:53.401Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T10:50:56.413Z",
+          "price": 137464.05
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple M5 çipli 15 inç MacBook Air Laptop: 15.3 inç…",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 4019
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Adidas Terrex Anylander Rain.Rdy JQ9961 Yürüyüş…",
-      "url": "https://yakaladin.com/firsat.php?id=20261123164414-9e64e671",
-      "price": 3153,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261123164414-9e64e671.jpg",
-      "posted_at": "2026-11-23T16:44:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 3153
         }
       ]
     }
