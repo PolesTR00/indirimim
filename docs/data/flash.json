@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-03T18:25:46.113Z",
+  "updated_at": "2026-12-03T18:31:15.276Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Luxell LXF-316 S Siyah Vantilatör",
+      "url": "https://www.amazon.com.tr/dp/B0B1N2M4BL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 591.35,
+      "image_url": "https://cdn4.telesco.pe/file/Q3LlOZDd_-Xy7lnzGlBzqn3COMgph096LkUEj6zmz3Ug5iC0u-f3J_yylFBl_KVPiE4QJaUB-vv2PW__xzVgfdxUZOq755ekrsZmhxEuAxGbWJt1cGt0uTwoYslcpOTm12MwQIvUP06MFG72ucTiWHBIJw6Eo27fixsGMsElqZcyGagcmEv7IwWf_WGCq3cZY2TsiSuiDOIqTJcBlAzbd71RPMVxBs75JTgTQSqOuLTVuTQspHzso8QPPmInhoIKscvKn7hfAB0b3pU5j4vrGaYH4Gxbrx2dtsjVZBCOYT2hsMcV9vp0GrhUsTtlrJVIITG-1P39Tfe_USE8IcFSVw.jpg",
+      "posted_at": "2026-12-03T18:27:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T18:31:12.254Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T18:31:15.267Z",
+          "price": 591.35
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger Adaptive TH 2184/S ERKEK GÜNEŞ GÖZLÜĞÜ…",
+      "url": "https://www.amazon.com.tr/dp/B0DVH493QS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2876,
+      "image_url": "https://cdn4.telesco.pe/file/o8UQJREdHXwvvxTQsGCdHmMwZhWDA9Pt6WFzshK5vYmSuDsjau3k3jRtNFdgDSXjkx1dvGtfBZVO42kkZu7PGEJQP8yQkKI1EZ86rkIpAazEF69jduk0oMMhhPKHvmDdHTer8OaRBlg1f3n-Ure_jCoqpskKnNmug8qBOLyzOV1E_p1Uo-GToMHsYY6dwf3-M5x6bpjLBFJaNFkfdvyqNb3PgTwBTRNslXPxWpuZmwu3jmQ_rtuMns_fqIWmPIjrVtOpfa1zmTDewi1GVoaLC63zU7Ay7DzlRF4J3akd3ZG-p_Nix07yP901gSIRFb4KHYUyITV4nkAdOWIUl0qQzQ.jpg",
+      "posted_at": "2026-12-03T18:28:30+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T18:31:09.036Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T18:31:15.267Z",
+          "price": 2876
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tribit QuietPlus 71 ANC Gürültü Engelleme 30 Saat…",
@@ -3302,40 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 319
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Emsan Glass Tea Xl 2 İn 1 Cam Çay Makinesi Ve Kettle…",
-      "url": "https://onual.com/urun/emsan-glass-tea-xl-2-in-1-cam-cay-makinesi-ve-kettle-starlight-p-2942243",
-      "price": 2443,
-      "image_url": "https://m.media-amazon.com/images/I/71Rs0sxikvL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 2443
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
-      "url": "https://onual.com/urun/uniqamp-quatro-canta-tipi-4-tabureli-katlanir-kamp-masa-seti-p-2253326",
-      "price": 1289,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000740155136.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 1289
         }
       ]
     }
