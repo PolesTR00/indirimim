@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-03T17:46:16.376Z",
+  "updated_at": "2026-12-03T17:50:55.965Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "WD 4TB My Passport Taşınabilir Harici Hard Disk",
+      "url": "https://www.amazon.com.tr/dp/B07VTW2LPX?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/mKvuWTYfOzoy11JykuZVrXO6YCsldY0N8A-tFgpj2lZTVeQXK9WLqonH2fiHWp46Sr9UqkKPRDBxABSDIRMEuiLNPfmSKxAhRCC642FdRpA_vuGknsSjJK7BvaNPyCpRwv5RadyGaHNI4xXjfUAGK3Q0LDYayZWlrc-EULzj2-ZsyPgfvQ2afaxKE55OvT0HRPamO66mwROOTRFYHYFc2HMGSZ3kihvpPfqstLtDDjWYddsS-Er1Xw8slRzv0ZT66mLHKY04ztRkWY_GOpI8Ys1KdhHxN_IU4Vy03Ddv2QZ_NdQ59TEsy_ZahFTuaXsNcUtTdVdeU5txF3MTOsNh6g.jpg",
+      "posted_at": "2026-12-03T17:46:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T17:50:52.946Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Philips Epilatör Serisi 8000",
@@ -3339,23 +3351,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 357
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Muggo M702 Ortopedik Günlük Erkek Ayakkabı",
-      "url": "https://onual.com/urun/muggo-m702-ortopedik-gunluk-erkek-ayakkabi-412167284-p-1204068",
-      "price": 282,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/12/17/00/93/IMG-7583513026880687550.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 282
         }
       ]
     }
