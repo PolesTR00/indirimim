@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T11:25:46.087Z",
+  "updated_at": "2026-12-03T11:31:08.178Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pirge Ecco Şef Baba Bıçak Seti Çelik Malzemeden 3…",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205623-9447db61",
+      "price": 760,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205623-9447db61.jpg",
+      "posted_at": "2026-11-24T20:56:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T11:30:55.108Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T11:31:08.170Z",
+          "price": 760
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Nehir Modern 4 Parça Standlı Paslanmaz Çelik Cezve Seti",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 150
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tefal Titanyum 1X Simplecook 28 Cm Difüzyon Tabanlı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261124205624-db2ed33e",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205624-db2ed33e.jpg",
-      "posted_at": "2026-11-24T20:56:24+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 699
         }
       ]
     }
