@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T16:45:57.246Z",
+  "updated_at": "2026-12-03T16:51:02.569Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Marathon Ultimate Toz Torbasız Elektrikli…",
+      "url": "https://www.amazon.com.tr/dp/B07YNZ6HPV?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 13570.2,
+      "image_url": "https://cdn4.telesco.pe/file/H5o5V0T9rbU_oXooLE-FYO33Cl9ssFfDv9uzozln6nmP8dTcIsjEdN-Xf4sdUCEE5rHD_b770av8z6OHNERXRZukSMLoLDB0XkAIPa9dGqEusXQNPfQ2hSljHyWCgkEF3O-CLWKO7AyzcbeZxt_goBuVM7_iI7FMd-_w2yCpfDcpqKdW4veYBMW2bdJokJtLQN42SlqKjXjkms_ZHM1em5GOXtHTo6Gr4Wf2Zeum1TEpOBjpF-r3-6S6nVRoN3QyLPDk6scwGCkgHb8jHTIIyN74VyRRwNWPZX92NZkDVCyDOgfkRiV8nCDslFGrU0gFtX6Zyzsyt5i-yaJl2AC3sA.jpg",
+      "posted_at": "2026-12-03T16:50:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T16:50:59.548Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:51:02.561Z",
+          "price": 13570.2
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tefal Titanyum 6X UnlimitedOne İndüksiyon Tabanlı…",
@@ -3339,23 +3356,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 391
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Muggo Mgpogba Unisex Sneaker Günlük Spor Ayakkabı Siyah",
-      "url": "https://onual.com/urun/muggo-mgpogba-unisex-sneaker-gunluk-spor-ayakkabi-siyah-beyaz-p-2793147",
-      "price": 168,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/07/79/38/74/IMG-4297679895436262529.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 168
         }
       ]
     }
