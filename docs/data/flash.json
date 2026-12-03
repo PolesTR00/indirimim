@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-03T16:01:21.465Z",
+  "updated_at": "2026-12-03T16:06:08.991Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
+      "url": "https://www.amazon.com.tr/dp/B09M7PQ82X?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3431.59,
+      "image_url": "https://cdn4.telesco.pe/file/c9CnQBsNCKL_mUDKYtxPamXC3L7NAnA4D5Z2GA-GZACqzDdWCWDR_gFH2VH2JMw2izhmUjfr-kZdEtcspGO_vrGwjiMRWUO6W1lo0EZNsJa2_FNR4_oi2UWImgEMJlNkSu5u3o8mAEIeTKfGjXA0Xn1D5dNVmZXnh7vw4IGcd1uiHxnGvDI4KFc3HHB2IpVzFHxVGbOkVVCB9G33RMhuUJg7GEypLns6cepSS4Wdc3AjB6xTO1IqFOiNDBVQBir2-WcxZ1fZYxph1Im74J-Edv4wXcojDoqNfP3_8B6uPU8ag4UGwG52uUN5-RufmaomuIn4X_Yey-gmThwsJw-Vaw.jpg",
+      "posted_at": "2026-12-03T16:03:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T16:06:05.974Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:06:08.986Z",
+          "price": 3431.59
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
+      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
+      "price": 405,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4.jpg",
+      "posted_at": "2026-12-03T19:03:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T16:05:55.377Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:06:08.986Z",
+          "price": 405
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Home Pd40 Dijital Göstergeli Mikrodalga Fırın",
@@ -3319,40 +3353,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 59
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Tudors Erkek 4 Cm Spor Siyah Kemer",
-      "url": "https://onual.com/urun/tudors-erkek-4-cm-spor-siyah-kemer-p-2616623",
-      "price": 191,
-      "image_url": "https://cdn.dsmcdn.com/ty1752/prod/QC_ENRICHMENT/20250912/17/da3241c7-9030-3994-a8bf-af7ce3412344/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 191
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gillette Venus Simply Venus 2 Basic Kullan At Kadın…",
-      "url": "https://onual.com/urun/gillette-venus-simply-venus-2-basic-kullan-at-kadin-tiras-bicagi-5-adet-p-3476294",
-      "price": 52,
-      "image_url": "https://m.media-amazon.com/images/I/61iqydT4yGS._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 52
         }
       ]
     }
