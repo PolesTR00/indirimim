@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T16:25:49.961Z",
+  "updated_at": "2026-12-03T16:31:08.596Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Solo Ultra Tuvalet Kağıdı 16'lı",
+      "url": "https://www.amazon.com.tr/dp/B0H4NTJQ43?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 124.95,
+      "image_url": "https://cdn4.telesco.pe/file/sAA5CB4siFkA_-My0AUcQsVkG00rRh0K9K-XKEgpXlX9np7nDiLuCMn8r8a6KMR7oI_X9ryiju5KYtFuAYJ0tKZtXbpgUlFBmRlAWQOFsYb0M0xL5YwrHKKhiJfq5E9v-e75mBH_gJxj5Mkmro3xhVz_8r6AjG5QEIeZNj-d1uT-5YQv5m2lXn57P2d-jNndikHT2dE8qS7-g6-2UL5lW2lASuLti8VcBfKuvjhK6n1iRYEhEUshwpl30bEOPa8pJibOA2w3W03cOgdU-n5V2Wk0jxKnSOjG0L27dwpdJ7nFfH1WM4dUd2guux7423DOdRtZxB-55XZ-g8pz-asEog.jpg",
+      "posted_at": "2026-12-03T16:30:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T16:31:05.581Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T16:31:08.591Z",
+          "price": 124.95
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
@@ -3336,23 +3353,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 79
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dimes Sıkma Portakal 250Ml",
-      "url": "https://onual.com/urun/dimes-sikma-portakal-250ml-p-2836259",
-      "price": 59,
-      "image_url": "https://m.media-amazon.com/images/I/61JAbrzAIrL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 59
         }
       ]
     }
