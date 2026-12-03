@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T10:50:56.420Z",
+  "updated_at": "2026-12-03T10:55:47.724Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Adidas Terrex Anylander Rain.Rdy JQ9961 Yürüyüş…",
+      "url": "https://yakaladin.com/firsat.php?id=20261123164414-9e64e671",
+      "price": 3153,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261123164414-9e64e671.jpg",
+      "posted_at": "2026-11-23T16:44:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T10:55:34.450Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T10:55:47.716Z",
+          "price": 3153
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 18 Pro",
@@ -3338,23 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 515
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SONGMICS ofis koltuğu",
-      "url": "https://yakaladin.com/firsat.php?id=20261124163942-9114f4d2",
-      "price": 4019,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124163942-9114f4d2.jpg",
-      "posted_at": "2026-11-24T16:39:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 4019
         }
       ]
     }
