@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-03T08:45:56.838Z",
+  "updated_at": "2026-12-03T08:51:00.923Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Ibanez GSR200B-WK GSR Serisi Bas Gitar",
+      "url": "https://www.amazon.com.tr/dp/B01453BSRG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 15867.64,
+      "image_url": "https://cdn4.telesco.pe/file/lHw4-5W2eOYYcyW4bNqiWBzkFZIk6V2fg7Epfokx6MLuhzoJzEiWjKtZYqu0doFdpwoiQuUDw3wbsqqaywyk2_htysaoUJZBU_6GJTT5Qnrj6Sx1n-LqSwUddTJAvpPMK_rpN1c9zj1LAiiewVUua6AEKa6ljpGzJZ7yk-76iSbb_3jtvvq6uxsHQ1jgj82Z6OazFo91rQWVxyEN4aXlbi11ZbCNH6S62Mt2d2iapMZnBryt5bj4jVZDQrj4a5U3H9TLkHuJsDh6XgU6JNu4akanCaXUITNDuBrTvT1I7pzD_dk_ePl92O3UFxgQqxP51rmXnyXWCCGQICR039Fx3w.jpg",
+      "posted_at": "2026-12-03T08:50:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T08:50:57.900Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T08:51:00.916Z",
+          "price": 15867.64
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nerf N Serisi Agility Dart Tabancası",
+      "url": "https://www.amazon.com.tr/dp/B0CP42Y66Z?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 423,
+      "image_url": "https://cdn4.telesco.pe/file/e3skfsqFOKUNIzN1I7_BVOnBEkjyVPR8wKv_qGrGs2LEEyqqGDIEjIrYjiKf3FcGvIawekwNOO3SKIF-MDPtqBwhKoxfEsnB0aB6TduGmWu3_Qq91r0EgmIK7fugiFJW1bEZNMAi9qPQGnN3NbCf4fOm-OS-r_LOkGilbkOOBoMBkHbyEyjXyJpJFlGHG0Atp8rbiXTyd-7FUAnTjCR80lB5cEIv0NE2SvXpF-LRbBklTGuB89mFd2-ETB6Z231WxUa4esc563Y5waUpWJtY0jquGUQUwjuZCPmhH2c5NQkFx_lEKicC9_QrgzlT6eMXuujVcO8L2xNa4V3DbyIzLw.jpg",
+      "posted_at": "2026-12-03T08:47:15+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T08:50:54.597Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T08:51:00.916Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Marshall Major V Bluetooth",
