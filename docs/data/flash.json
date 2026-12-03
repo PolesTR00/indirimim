@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T09:10:59.652Z",
+  "updated_at": "2026-12-03T09:15:58.872Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fropie Elma & Badem Granola 360g",
+      "url": "https://www.amazon.com.tr/dp/B0F9TRKGP1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 64,
+      "image_url": "https://cdn4.telesco.pe/file/TkE8l_fMEvxR1zp4Q7GpqoW_9IABFshQNQY8pXX3Okee2RgkkF0kvC9sv3TEwLbIPRAK-IiI8OX8b6gJswp7E9aK2txMkKJxNFgn1HMLONfHofRpaWcgI7W87JwmrkXcb0wTc-Rer0f9-MVEhFi1Lnr4-SZY-TMAgCxnScDQSsYNVgPbIfnKqBGgxnywS6UOze25bBlZErPQ7wE_0E96TBhRSi2CoGdp1UgwRXeohNBiHCzNVSjo_WIY7QQLtNDB0pWG95ZOBLxPSiUnXA_A_oNJXhmxb7RPAQ538K-dTDGiwUcH56FIiZbDP8kT7XRJMOCyDByWH2rXWUdTo58dhA.jpg",
+      "posted_at": "2026-12-03T09:11:00+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-03T09:15:52.628Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T09:15:58.865Z",
+          "price": 64
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ibanez GSR200B-WK GSR Serisi Bas Gitar",
