@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T19:10:57.567Z",
+  "updated_at": "2026-12-03T19:15:54.504Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Calvin Klein PLUNGE NECKLINE ONE PIECE Mayo Kadın",
+      "url": "https://www.amazon.com.tr/dp/B0DLH6HNCC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 405.79,
+      "image_url": "https://cdn4.telesco.pe/file/JNcWq0TebBYcqLJ5GvMp05bLEiXxG7DJaNihOzQzdqVYWSsn8_ewSxkM8q8SrQ4h1ZJMNH6aOCEAyC5g0CGHMmputBmKukjXYb_qb8JjVu3xJBj3ey3V3c8xTB-AitJfvOMg7GVaxvvve5kYNsOsFEp8g-mW-6u5NEQYVpj-TxrcqLHUs2F71tia_1pdhEMfsWLpHFvMYm1w840eimmjBpQfzb1Nd5ja7f0szVSH8GuJWUqr_IMPGzSIkRXQ1jp6SQxTtxGvddgRLDe1gCKPtPS4wlvcGZCDyKogur01F4D-UiN3Ae31nV1-JXW95AL_zme2aunhha8LBEX4iNsiUg.jpg",
+      "posted_at": "2026-12-03T19:13:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T19:15:51.491Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T19:15:54.498Z",
+          "price": 405.79
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Puma Unisex Yetişkin Men's Baseball Tricot Suit…",
@@ -3319,23 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 131
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "The Good Wild Filizlendirilmiş Çıtır Mercimek",
-      "url": "https://onual.com/urun/the-good-wild-filizlendirilmis-citir-mercimek-glutensiz-vegan-atistirmalik-yuksek-lif-protein-150-gr-p-3260917",
-      "price": 59,
-      "image_url": "https://productimages.hepsiburada.net/s/559/424-600/110000622055472.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 59
         }
       ]
     }
