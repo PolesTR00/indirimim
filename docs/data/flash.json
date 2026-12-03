@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-03T12:05:46.052Z",
+  "updated_at": "2026-12-03T12:10:54.031Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Herkesemoda Kadın Grimelanj Kapüşonlu Süs Dikiş…",
+      "url": "https://sl.n11.com/n/vCJXC2w",
+      "price": 499,
+      "image_url": "https://cdn4.telesco.pe/file/UIwFdtPk2LmWQFrHNIe4eoRTUl8IxaJbYEQkZYDmrtkTgLi4E6f5TKfIPC0ZBQKwBJZ4RYHajXRS5xSE5VXkc_DuIZB8H2pW01EAJwMjkB_yChMxmGsEHGxIaBu-NntcCKooVyWtVm25-e6dbjf_KMGAz_-nbjkl7_N1aYfHJAEfqmpEhAD95L0S6ad7ADiilWo_m54fcMzJ-baOXr7gKiZSEMGE925TCF_hYJENlPM01UlFMxQTS9bExS3HfPVx3-mTvWd2Vt9gK6ar2WBiYL_UJyyhBWYOsMHbPglq8TTMeMUqJPV76APuMh7QaclGld7P0fP8eUij_8E_lBGGGA.jpg",
+      "posted_at": "2026-12-03T12:04:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T12:10:51.017Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T12:10:54.026Z",
+          "price": 499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Karcher SC 3 Upright EasyFix 1600 W Dikey Buharlı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126132622-a4062acd",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126132622-a4062acd.jpg",
+      "posted_at": "2026-11-26T13:26:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-03T12:10:40.524Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
@@ -3326,40 +3355,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 389
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nespresso C62 Pixie Kahve Makinesi,Titan",
-      "url": "https://yakaladin.com/firsat.php?id=20261126141200-1771fb66",
-      "price": 7289,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126141200-1771fb66.jpg",
-      "posted_at": "2026-11-26T14:12:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 7289
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126133039-9eda6f9e",
-      "price": 369,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126133039-9eda6f9e.jpg",
-      "posted_at": "2026-11-26T13:30:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-01T22:12:25.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 369
         }
       ]
     }
