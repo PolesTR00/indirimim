@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-03T18:16:01.923Z",
+  "updated_at": "2026-12-03T18:21:00.400Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Melitta Caffeo Solo & Perfect Tam Otomatik Kahve…",
+      "url": "https://www.amazon.com.tr/dp/B00B20KPG6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 23220.55,
+      "image_url": "https://cdn4.telesco.pe/file/lo4iKoDNFREgL4AlpEu0yQ7GvfYGk9wVaVhu9QZIEten-1Px2iIznK3fcwN9ofvK2P56OU5HhFrtbiH3HFgBIp_PCn9G88LDlTagzdRi_bWvzI0lQhtJw2CyguTtI_By7IPb7Odk8_4_caSK0m3dJO_3staomMxNZT1If2LgEHoz9lQxNydIAecYCY619airMrOV_Z0D0AZpouUMLyjoDTN_9uimeUS4ATd364mVbJD1F7U_wT2k3j97nNGJlAhrT3-d4uRAw5mogh9G50C1-is8aG-AjGOI5rEwCWWM2wwR8o1Ytw651KpauDv4ZJJnMnbjWEYB5OM783rIO-bW1w.jpg",
+      "posted_at": "2026-12-03T18:16:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-03T18:20:57.389Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-03T18:21:00.395Z",
+          "price": 23220.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Maisto Fresh Metal 25 Parça Oyuncak Araba Seti",
@@ -3319,23 +3336,6 @@
         {
           "at": "2026-12-01T22:45:21.816Z",
           "price": 284
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Krono 4 Kişilik Aluminyum Katlanır Piknik Kamp…",
-      "url": "https://onual.com/urun/uniqamp-krono-4-kisilik-aluminyum-katlanir-piknik-kamp-masasi-70x70x55-cm-p-3085190",
-      "price": 749,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000740155983.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-01T22:12:29.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.816Z",
-          "price": 749
         }
       ]
     }
