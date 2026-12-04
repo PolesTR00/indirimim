@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T14:22:42.609Z",
+  "updated_at": "2026-12-04T14:25:55.769Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
+      "url": "https://app.hb.biz/wzuAA0skGv5F",
+      "price": 126,
+      "image_url": "https://cdn4.telesco.pe/file/Kt9Qg2sqroYNvQZJp7ocqk6vL0_FM19CJ7Oh42ii2Ppx6SSIXnrfFhgoyIWZXcQJGz-IM-kupIW1DAwiw70LN7UsewNOPzqNTSpCcvolHUehYEmpSRpbXJBxg94ty3S9i3Je_8OqhxHIR_TU1izyrH4YnfrEubzcOWElcpdIS5R66BLMCAeFlOicXmWHy25kMBqZPbGvBoyuRip0di_Ye3ZG1MLAAUjz5FeaOhTTtVgRYUuOI5oZ_6yClMUm4jFDjYLtWhIai3zca128vU2MGAc3LTSQflA2vdSZ8Skto88Mlgzf-xfSalwrxi-TbD-Gw7W-rtINEM_Js49Qgbx8sg.jpg",
+      "posted_at": "2026-12-04T13:37:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T14:25:49.550Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T14:25:55.763Z",
+          "price": 126
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Peros Pratik Renkliler 26'lı Çamaşır Kapsülü Güçlü…",
@@ -3391,23 +3408,6 @@
         {
           "at": "2026-12-02T16:55:47.242Z",
           "price": 80
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Wanbo Vali 1 Projeksiyon Cihazı",
-      "url": "https://www.amazon.com.tr/dp/B0F674JWLJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 14999,
-      "image_url": "https://cdn4.telesco.pe/file/VFKOg-A85blQXJ5T5I6NiQwUX66EpR5N0k9rP7cr2iDP-r_OAB5QITrgtCeqc8Kn4Bt_H-nhXxYwSEcr89iOg9LJumo0ABU3TlaESJ6HHmx4oRp7Ik_3_FkFHVRCKp9MNCqS16YxuG3ikaOlCachuVSrtOPPlqBSqWK7HS-NQ4kXS8njg4WQjUvkC9_HT8mx2j2IYTeb5-sUWChX2IqvfyVY8m0yUUBoVyEdhU27ILRyvjyq1XU9dyXm3u2yeaZdE8Bw_SNLrXVCMQnBmt8E-ROU8HzkR82lTV4R3CqScLJVj-mnfGK2T9FSqg3j_CVUtzF5lb2qpaEooVffz09McA.jpg",
-      "posted_at": "2026-12-02T16:16:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T16:20:51.849Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T16:20:54.857Z",
-          "price": 14999
         }
       ]
     }
