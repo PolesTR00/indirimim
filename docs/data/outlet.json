@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:17:35.604Z",
+  "updated_at": "2026-12-04T10:27:41.950Z",
   "products": [
     {
       "store": "troy",
@@ -374,6 +374,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple HomePod Mini Uzay Grisi",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-uzay-grisi_215286",
+      "price": 5999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/my5g2da-apple-homepod-mini-uzay-grisi-my5g2da-638501262546718219.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T14:20:55.617Z"
     },
     {
       "store": "troy",
@@ -836,17 +847,6 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:58:14.072Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple HomePod Mini Uzay Grisi",
-      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-uzay-grisi_215286",
-      "price": 5999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/my5g2da-apple-homepod-mini-uzay-grisi-my5g2da-638501262546718219.jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-03T14:20:55.617Z"
     },
     {
       "store": "troy",
