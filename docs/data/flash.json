@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T12:41:05.017Z",
+  "updated_at": "2026-12-04T12:45:53.299Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0G5QPFJZY?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1076.73,
+      "image_url": "https://cdn4.telesco.pe/file/dXmOOOy4jYLGXf-E0o8GmFMcCVkhar9sgYlw5Ow21zeb9vnYE6xVr9hdhb9nNrbfPocb8Qb-c1NqzcT-NoJdpf9iWxw4lNtXUSJYd4k00v-RenLCO0maaVPN-VYB-OX8AcbQA8DtFPhMyDL9IHIhhjjjvwqKfC0zr_p_Ij95aV0aH1CDopaIyAbHpegxDqJrAM-GvP0dQs9n7qX9A6WmJz32HNgvkIfMsaHSagnDQiZAiivcRnyQ8l_2KJg0R67djfU2geuyoYBp_8DBkmTQclWCfrBs5OgLlQLk98_PhZLyeRijM09dNUOBr7d7x2IKvusOZERo7m6oyAy5fhyjNw.jpg",
+      "posted_at": "2026-12-04T12:41:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T12:45:50.284Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T12:45:53.293Z",
+          "price": 1076.73
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SONGMICS bambudan yapılmış çamaşır sepeti",
@@ -3377,23 +3394,6 @@
         {
           "at": "2026-12-02T14:25:50.759Z",
           "price": 47
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pınar Kahveli Laktozsuz Protein Süt 500 ml 26g Protein",
-      "url": "https://www.amazon.com.tr/dp/B08QRHKG33?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 72.71,
-      "image_url": "https://cdn4.telesco.pe/file/HIA1Ib29kQrzrWF1eL5rgjkql2PCTIrqCR_TnnrpswGoUBPpZpDziSikrv3v5CAthkUsXHW5dp-LVwJY8ktYrdZv0FiF5OQ6YUUSsATG-SglOEK32NFW1X1grnDvqCwORUDiurYuHgJPzGFIv_QzEt7BPO086n7jQLt4ll7oLqppI8iAyBdQviJWELX_X-cP3yJ7k4aqRUyvwBxlifrgI2tfaYUGNoYqm0lncQ_nK4FCGCknHOvHQo1Tw4fO-bf9mS_OSMQhHQJlzTPJyZ718KNMgvYtA_xVDBiSe15Wdf0kfdZZYAyGqt6WJ1zyGy78f2B6n5kZ3x5DRV2yfUjawg.jpg",
-      "posted_at": "2026-12-02T13:40:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T13:45:54.385Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T13:45:57.395Z",
-          "price": 72.71
         }
       ]
     }
