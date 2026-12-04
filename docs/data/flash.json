@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T18:06:00.811Z",
+  "updated_at": "2026-12-04T18:10:53.867Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nerf N Serisi Agility Dart Tabancası",
+      "url": "https://www.amazon.com.tr/dp/B0CP42Y66Z?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 423,
+      "image_url": "https://cdn4.telesco.pe/file/XTaKylmbv52hyRmGlhOZnlPIxoh92YsRIK5K_B-J0aaMeIGsvAXYBvOqecrFxkHtNOzvR0DV5ClBvhA40Tt4pnc8uP1wxWXAJ4yG5yzDsbSBXpw1NQIN3HxAlHSHYdZtKClk6XEVM1mIHJ7rvTPd-vUYNaKBzI_mKn_Hkzc9hDGPUH8X6TnXMEdyIodi-cb_TiN--B2a_l7gPgyqNa2QtgzBL3nloLthgQiN9y7RrQeaPPf__f91QKi_L7n8BiRq63LpyLtNslxjPK1OSzH0c-L9uSP1V3jn8wlQveXoxriMkH_H-j_m_UPLkqGpyooDrOy82I825MlPKV8DJXej5g.jpg",
+      "posted_at": "2026-12-03T08:47:15+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T18:10:47.576Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T18:10:53.860Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "AMAZON",
       "title": "🎟️",
@@ -3395,23 +3412,6 @@
         {
           "at": "2026-12-03T10:10:57.268Z",
           "price": 2279.99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fropie Elma & Badem Granola 360g",
-      "url": "https://www.amazon.com.tr/dp/B0F9TRKGP1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 64,
-      "image_url": "https://cdn4.telesco.pe/file/C--jVwxsdEmOTnOS1Q8ILqGnTvrp6aLZ5RIiL5t1etPImlXaMIRP2qOkB1RpYj5pc9fGcNvJjE_DkGh0X6wpeHHGX_eER-zg2ZdyA2MEl8TbT55sKR0BhcSZ0MspF9u0yn2_hayOdQdGM-QPCrttGrSxUhqefB1e_dvA8q2dz8KqdidmoTAoC-pTVl3Y5ahkqpkiDPJSG2lVej7mFFcdMYLc8Tl7lmfcDrX7H8KPu2KfmtBYkm_Zh6EmLyyCbL7z0ieaJADmoZMIDNKThGe-JsYXK3zieYCz2QP19QCyGU5etdJUifr7fWV1z0ulKiZgE2uA-iTRfOoCf2Ynxz60Rg.jpg",
-      "posted_at": "2026-12-03T09:11:00+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-03T09:15:52.628Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T09:15:58.865Z",
-          "price": 64
         }
       ]
     }
