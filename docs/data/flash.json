@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-04T14:25:55.769Z",
+  "updated_at": "2026-12-04T14:31:10.270Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sony ZV-E10 II Vlog Kamerası 16-50 mm Motorlu Zum Lens",
+      "url": "https://www.amazon.com.tr/dp/B0D8QRHQNL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6999,
+      "image_url": "https://cdn4.telesco.pe/file/f3pllnjTKBoTtwfONOuME5-GW8Spiw9C19DfecjF0hbjpoMJ18dTAZe3ryiRkLrD3H6PovSXoBOW_IQmZL_QBbL14PhAkQtDYMGe-0bgbRr-le3RDUMKRsnzPUbygrAxFpH0p9rRBjDV2pG4iCkZDyrGgYcaXDGtPy-VxgI6RBWA03FS4euoku2aQOjvQcsoeHVo4aIEwESJzZr9GWRyD5XOXWUebjFDvWT42fLrTXi8IU-3dHmknfk9eHOmRISZQ8_diw3TbkdDBOJBqNl0z9uxDaYeB4sxCGTiGPcD-0IU_t1MbrYKIbKqBpNWEjG-uMzOgoeqvZsafH6ldkPwRQ.jpg",
+      "posted_at": "2026-12-04T14:28:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T14:31:07.257Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T14:31:10.265Z",
+          "price": 6999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
+      "url": "https://app.hb.biz/SNvxIUxSP326",
+      "price": 333,
+      "image_url": "https://cdn4.telesco.pe/file/amyLI7MWbE7MEeFejNyLplwtVlHz3TbJFd9P_g7BX9F-bDLBYpDJYSfY2m5JqxTIeBGF_Wum5Rd4MPtA_yk5ns_i5VsCAzMJ1JGgf6K4RpRYBC1jE2ZQ2bMK2tQmq2QAypMdolcxY1oIXeWBQ69SLy54T01loNy4S0s3WVCuWfmXhspCKKQk1YMwCMmXH7I08hWCFUz84PLrGzuh1ZcDTnGI_EDnoJtyzhtluZqJhz28QV1J7kKqsYjLl3N9UgO56IqrntfPRkOStQLqQfxacHTnHQkyzabZgkG3k4DOOu1DvbzIabme4dBh-Ahg-5cQJBpTtIaPAXXFbqYXe_ti5Q.jpg",
+      "posted_at": "2026-12-04T14:30:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T14:31:07.257Z",
+      "coupon": {
+        "code": "HAYAT100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T14:31:10.265Z",
+          "price": 333
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
@@ -3373,43 +3410,6 @@
       "added_at": "2026-12-02T18:50:55.829Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Papia Platinum Pratik Mendil 125'li",
-      "url": "https://app.hb.biz/782w9GAMhvhA",
-      "price": 27,
-      "image_url": "https://cdn4.telesco.pe/file/uV-eSAZ01gC1Xp67KJRsmPbEjW1up7OYmlDWn1yYi-S4pAIS75HBCMU37sXJh4vnDI5ZVwRBNKDahs0PCw1gMI7P74srWU6Ak8mga3iDNwxs0wsx-uqL-PsagIXtTgvlynodS5L0yc1opoL3P_M1sUfbVTi77f4BqxMr3sgnYoJOsYJbmWPRFHY3C-4XGF_P47dNVdifrs4alIcdCTaDwFj3qD_PzlmwS1fZDghLFVh2XpSr8LdgsZJVUQur95tEKw6fUDuzyvT-4IKFxSqiQtbAcPapwrRQ5ep-sfJqhlZUBci86W47UurkTyq3c2l8nmc0-S1h74hsCQf74Pp99w.jpg",
-      "posted_at": "2026-12-02T17:58:44+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-02T18:05:42.352Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T18:05:48.659Z",
-          "price": 27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gourmet Çelebi Çilek Kreması",
-      "url": "https://www.amazon.com.tr/dp/B0H6K64TZS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 80,
-      "image_url": "https://cdn4.telesco.pe/file/jgA2uRYN_hSpmPYLc7R7pGVLZBt9XmXP2zy0bm_ux-aK8YMk4R4Vp9kP4acQbe-yPW5OD7-VcM2MM9MCgqkGsumz_GN-JhMmEBYKKm2qdN3kyy4YPkWw2Ao4cohdEptFlBMp9LStUYPUcdlgfnOOupTZRfxYNDx1gdjFGpjSu0mH5NPovXn140bNPS8ngZrhycUW71fTCxj3DPwd-ZdsqZ9F8ZlcMCIOFoqi80n4vS1dq54ujzejVJlQC_75NsYtwOGNelp9QrCE65eSEA-1DllmC_-645E2Uo91r2owfrborA5ltf6x34bzyYKbopLv6tfQU5TNNwzSuLauNjcxZg.jpg",
-      "posted_at": "2026-12-02T16:55:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-02T16:55:40.960Z",
-      "coupon": {
-        "code": null,
-        "text": "Ürün sayfasındaki kuponu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-02T16:55:47.242Z",
-          "price": 80
-        }
-      ]
     }
   ],
   "coupons": []
