@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T07:01:16.311Z",
+  "updated_at": "2026-12-04T07:05:51.967Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lee Jogger Non Denim Pantolon Pantolon Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0D3ZL2DV2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1005,
+      "image_url": "https://cdn4.telesco.pe/file/csBM81If6PTmEobQ4Ex6Ikd-ANk95dWBMTuIiSd4Bh1W79RQneGyAy82Sh8i5SAGBX-tVkRr13qkVSMEafPZ2QUFMAZgdpAo3JLkFfpOXwCBuM0XTGNgtiF0Z89P1FDHMxTdBmGddl6LqTchMVrLyMWLoveofVPJLFF_VAgHf97kqYV5xM82DzgFrqvDf6clcpVdVkS3mCmrDF06buga4UDrbyN5c7hH2ze46jPrUna0PpNMWTBjmnZ_O4xKbEZJtHUAtdppZfYtAclMdsoRolJZTF17MsFiypvnkrj7gjwXA4QoLW8qLYWDcmH4oNmAkIMJolTmSTGFTsUZm3igQw.jpg",
+      "posted_at": "2026-12-04T07:05:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T07:05:48.950Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T07:05:51.961Z",
+          "price": 1005
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35…",
@@ -3323,23 +3340,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 89.69
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Star Oyun Aletleri Lüks Plastik Okey Takımı Koyu Bej",
-      "url": "https://www.amazon.com.tr/dp/B0FRSSLKY9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1077.12,
-      "image_url": "https://cdn4.telesco.pe/file/F5U4O-ldCNP6GjDTrRtGQzAu79bquZMIJu0wFmoQg5U8fkp6H-LMdbJ_oChW7M_1HmZxat2oi5j4LDYauuFlK5lxG6Sg6bYlWnOKWCiRE1ixmfGMmKICHfXB1lKGNhamkzSkCZGVY3sMBzDrceu3n-AkPgWIoAv9FZC__P6GAhepIt4WtP-FEX21MPZRrNJB7nqC52YHlaoK2aGaQwV6YBIZ27q6N1fjrEAuvwZTVNjYGNx8f0A-fjBSEXVIZi8Jl1WjdabpcF352fmQJ5RLPC213SFKe6V-Voq1A9oakdLCj3lIDFApExZSKbbgA61EYSqbLaenBPE2UciD5X4laA.jpg",
-      "posted_at": "2026-12-01T18:42:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 1077.12
         }
       ]
     }
