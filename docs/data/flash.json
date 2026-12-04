@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-04T17:25:47.408Z",
+  "updated_at": "2026-12-04T17:31:10.164Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Tefal TY6T88TR X-Force Flex 8.60 Max Animal Care…",
+      "url": "https://sl.n11.com/n/vCR82o0",
+      "price": 7499,
+      "image_url": "https://cdn4.telesco.pe/file/N51KY_SYzihqGzHs_XskMw_J1Xni2PToCl6NumYSU_quc9c02XKz5z-PKb35JOkwo7jpxnq76CBJuBxWj5wrROnJdwstFkr5BkUhr2MV_INf7XtrnEoC8esS7D_XkYFmV0QFclhFOaAiQAJ9CBFIoWzh9JNn6W08zba-_xOZOKd8_-ecfeg-7kWFLlLhuzsRpqmJWT83ZWVay76wi-nuf8ws-Jm8Ytgf2xTNXBxsArUqNI6T4s-OjlNVIT3teS--MQp9aYwHKGh6l8Oew_GasKavfBBwc_N6stWKXaOwiU6CfOTdD_8LJqWKK1-um0swlBOV3g9FfcjfjYuRS8-6tA.jpg",
+      "posted_at": "2026-12-04T17:30:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T17:31:07.147Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T17:31:10.157Z",
+          "price": 7499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Baby Me Bebek Şampuan 750 ml",
+      "url": "https://app.hb.biz/slODhRQ9cn71",
+      "price": 45,
+      "image_url": "https://cdn4.telesco.pe/file/F9KvA5TDnJQGP6eNkrcs2omgzh-rwl0acEkrkJHyyRki57KpXx0NPrUvnYOWDUfpGFdkuF4hkRQmpA1IK_y-sg4wF83VraZDV8zhxMu1FUtMqHs121hobzORAIodp0Z6sIBcG5eMAZdyhVLAISqxmEC-8rerZ7TPUd0bjwu9h1oWbPNQSvdYU8TOf2bksQcJSokIRpMlPtE_oF0V3vTfrSLM5BD5_msUgZkDqOAlP3jZ3_APEA2TW-Oi_ig97DY7L9bU-ADj6IoKsfPOLkjT_fkENx4re4MPqU5kHqPJn148HBdQsS1RdWBKfPmcLUXE_HGD3gbhUaRuN0bxYuQXPg.jpg",
+      "posted_at": "2026-12-04T17:28:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T17:31:03.880Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T17:31:10.156Z",
+          "price": 45
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Sony Playstation Dualsense/Starl Blue V2",
@@ -3370,40 +3407,6 @@
         {
           "at": "2026-12-03T08:01:20.376Z",
           "price": 76499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
-      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
-      "price": 423,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
-      "posted_at": "2026-12-03T11:00:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T08:01:06.696Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T08:01:20.375Z",
-          "price": 423
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Mac mini Masaüstü Bilgisayar M4 çip",
-      "url": "https://www.amazon.com.tr/dp/B0DLBY3T8F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 65999,
-      "image_url": "https://cdn4.telesco.pe/file/p64ioHZvCjvNbjo9U0YPC5brhrqT7QltNLtzNETCl0pYzltF5ytqE5o3cng-lcnG3WzoRlvXLbIdIsJ1u8GeocQ3eo9xUUS0apu7P8uwWtSfx5eg4Qto7xbA4LHeoxD_72EOHKxwjFSfpCw2IT_7zeJoVFmu6Vtl4ayncnWMio2YUqzUoQD3zhDPGNrbfz0f2p5307MtTbZSy94bbYKohUkLTJczNVB3dKaL9tCSszlANjl3u-4mUfeQyII2kI7qQ8O69BQTSWBI16xnzhKhAtXQcpVi5YUu73iTdE-hvzlM9XTubd2qXU2fpcaXM00y-jrLAEuLkbA7l8Z-UPxX_A.jpg",
-      "posted_at": "2026-12-03T07:55:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T07:55:48.526Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T07:55:51.537Z",
-          "price": 65999
         }
       ]
     }
