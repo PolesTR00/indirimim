@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T07:21:02.167Z",
+  "updated_at": "2026-12-04T07:25:52.711Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Naturagen Life Assist Beauty Kolajen 1000 mg 60 Tablet…",
+      "url": "https://app.hb.biz/PHUcg1aqgNwR",
+      "price": 135,
+      "image_url": "https://cdn4.telesco.pe/file/Rv2FFOVAicaVJVQVZQxOTaSqAB5-crrWRJ5BjqzKETyNp6b5U-yC6krU-D96fZET_hY43-k3O_V-b45WgN3UysJLSBPKYK04lm-UxYLlNe97_r9unEHDsDYrA199JXCe-pxzGPOD8jVNlxSsEjJbtHvgQj_uWZ_qVArIogcODQDXdpj7PgQwU9cgoLVZO-oHDyIa7zf25SrO8SpLCoFHcxdGulD6hjPjGo1BCmhpFr84bWwjhIxA3Dx_Utwr5keavtHMmRxcJv42zaro1-czgEaSUUl6ZMl0nusKFNsQmN_wtggF-yofqYJ04Uzx3HkNl496-HxrWNGXKPDg_yLT9Q.jpg",
+      "posted_at": "2026-12-04T07:23:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T07:25:49.696Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T07:25:52.705Z",
+          "price": 135
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
@@ -3323,23 +3343,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 89.69
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE M27QS 27\" SS IPS Smart Gaming Monitor",
-      "url": "https://www.amazon.com.tr/dp/B0FV6Z32TM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 9999,
-      "image_url": "https://cdn4.telesco.pe/file/YirxQ9xdyjFEJbWYtf5nJAaZVRj4_GMoktMimZ4-KQ-dCya5PSeZGS08rkwjNAWfNPW5fWn4dy1YLJYtHMf7RGWJjDnJSltc63PsEf3hTQ1edIkjfKBckoeCFPvqlumaXELH4_4WfUkRZ8tIDWMGt49anUN3CoSBJX3dCX_1HYtuXMhvIfBvMcdy_0ppU7b7tNXuoBh7aSk4c8UAYpVaDEGIDKJ714CvO68ev0n4n0PuIw20_7jDAy6O3zZm9EaN_mLEdTxDlKhpz_nNXnEzZMLQ5634ayCx1aySf6S747B2mF7znA7o8bP63G4VMz1Dks2CDDguxEfSEuOCyWhdSw.jpg",
-      "posted_at": "2026-12-01T18:20:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 9999
         }
       ]
     }
