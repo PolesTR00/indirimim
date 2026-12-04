@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-04T05:20:54.341Z",
+  "updated_at": "2026-12-04T05:25:50.500Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Multi Magnezyum Complex 60 Tablet- Klinik Onaylı…",
+      "url": "https://www.amazon.com.tr/dp/B0CVS5BLK4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 664.05,
+      "image_url": "https://cdn4.telesco.pe/file/IS1Hs-dRVDK58n_P968C1e_x8N7tfA2kW14yR1d2LOKDsLT-YRy_Fsa-xXJ-kcP0wYP-NmMGm1pM8KDXLnlE75RipFdCiPYVfjQpWaUxUMzTDHVkNUg6tYoa6GgR3CjmGc2_pgadccHo0zeG7e48RRWP6aZ-4a1IDE6OMX8hNQhjXPOCCGypyAEJeNhwafqhLKWadPlMJamgUBhEuRCoCOkqO1ouAJ3MNn0d6_5ALjElWZQrgDMRbiq2rWHtglTt86r8nbPnOcxSHRkE5sk4Wt4zVHtlpxZBrsDc9WVv-0xuUNT_U-O7wxFoUca3tV13uSxB_WflT6LKm8swlj59NA.jpg",
+      "posted_at": "2026-12-04T05:20:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T05:25:47.490Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T05:25:50.495Z",
+          "price": 664.05
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Snippy Poura",
+      "url": "https://sl.n11.com/n/vCOas2k",
+      "price": 99,
+      "image_url": "https://cdn4.telesco.pe/file/GGo2BQR8kIfQ_FrCvv7xtsXlYDbbFNVwYMzHrFFH6g3QSS2gtCZkEwXVasD_skVJCC4WjNioxgY-T9nkBns6NB3c72hRprniWrsjOSNvbM0BZH6tYOSXAonMg8jbmvOT00mnZpEhVXj5whjN8CDYmTT7weWbfExh89ctWSK1dgZN_-wovawerx0X_QZn6zSAKru_tKMO8ykrAMG_SLupOz4F5aXq6Q6Xpdjfcq-EKdIHIgu_OtBvLEj5yHMgYlPATK0IXix6S8H2b42li-SckGuR0I7WawFJMK2FG4SlH3N585_gPulNGgxj_Q7rV0s9bAoid89WKld06N8lfTfrcQ.jpg",
+      "posted_at": "2026-12-04T05:21:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T05:25:47.490Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T05:25:50.495Z",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Ac&Co / Altınyıldız Classics Erkek Boxer 7'li Paket",
+      "url": "https://sl.n11.com/n/vCObq1Z",
+      "price": 649,
+      "image_url": "https://cdn4.telesco.pe/file/NAwQIJki1wMW3yzhvqzjjxBVuvPjGQbYM8z8mRgZiE_vGcDywbwlQZJx0dmz9pjeMaQGxtGWR6CwbkvtBNebmEtbhQgoVtLAUFmpizL4PqBxIz1MsvS75-PbstHSPIzNv1Gsy6jlN-H6V6yFNvvq5hb-Tf4PHVw_d8FSKldl_avRtXOei36HMetqMrC32ylOAbbwV263Q6xTuhsBueAiNUgXCjOkSHzaksLGOV6Zq5spX3dvtytnVXuoY2KOsRaY6jsdlVL-WOxOtu1UBYQKszRjrTKQEBOWtjdDJmrvBY51eLZ2B0kxvk1I5r8dY1MqUC33APWQGPMPj2Vl-5BoDw.jpg",
+      "posted_at": "2026-12-04T05:25:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T05:25:47.490Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T05:25:50.495Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MERRELL HYDRO MOC Su AyakkabısıErkek",
@@ -3288,60 +3342,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 1106.62
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "U.s. Polo Assn. Erkek Siyah Sweatshirt 50293361-vr046…",
-      "url": "https://www.n11.com/urun/us-polo-assn-erkek-siyah-sweatshirt-50293361-vr046-siyah-63680129",
-      "price": 656,
-      "image_url": "https://cdn4.telesco.pe/file/Jh0JQWx91TbL6MD45lRoQwMTht_WhBvIQtJEtrdDOMCkXo7_wPr4oT9gS_z9iPfrRzsdK2o8MaZdL-GH-ZADtpro0GT17NO3_O9sy2FnlwrMQIbK9Rf55xQ3DZRjFLfKr8-RpU74mAwQjrt0a_0bbGRYSse2ivz2BmktWtC76A4Z5tb168cgkuNwAPMR1TXB_Y3dYVKCQtz-P6YjaJqkKuSByb-Dus_heuBfSIGSoH_wYKGXy4XI8uIOZqkNtkI8ufRV8qXE2_uWBWpMWqRxH7vK7inIAEszXVtbNwPhQRrZhEFHf03ov6yUPqpFd6s5PBVnbgF20U1spqpMkYEeJA.jpg",
-      "posted_at": "2026-12-01T19:29:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": {
-        "code": null,
-        "text": "300 tl ındırım kuponunu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 656
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Defacto Slim Fit Dar Kesim Balıkçı Yaka Basic Düz…",
-      "url": "https://www.n11.com/urun/defacto-slim-fit-dar-kesim-balikci-yaka-basic-duz-triko-kazak-r1124az25wnbk27-siyah-95842630",
-      "price": 350,
-      "image_url": "https://cdn4.telesco.pe/file/jKA-2e-UTrr02quEyPvFRkbID57qz1cmFgGc1lTKywdqHhYx1q0BowSpFJ1M2idbD7l9KLFmMz6nb72Jg9hpgCn532xywZcgF6kF3x4b9Eq7-VSBXhIGjnJArccEmI-GCNtkOHKrbicEK0roFJ7pjVmKZy8cOrCQD7l0s0g74R7Pz-tNaglD7gPc6fLUU3C827eCLHnSfRU_yIkpBhnvBNX-paSybL6tJnln9TOtQ_oMNqIwuM6IYO7mpY_Qj88bRU6wtE5AQvHjj-nLWfrAwGHOwR4TtdO_lRPFs7Jk4DajjVBfsi54jrmP7_ZV6XNLMaPIF9ByU20sQWv3_wrDsg.jpg",
-      "posted_at": "2026-12-01T19:30:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 350
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Formovie Xming Page One Projeksiyon Cihazı",
-      "url": "https://www.amazon.com.tr/dp/B0CS6TSSDK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 13999,
-      "image_url": "https://cdn4.telesco.pe/file/OqteKe-e42xVXDe3nasEf-sA_-9H7Na3guTT-Mu5TBAMdjB03tkzDPtoNCwcO91Kk7K90m6Y1W12PmJDRABe3JdhqKIJYpeS_f3ieq_WqOSnwgM6j9MlsfnYCVMFg3k6q0wmxK475Gy1iEGIhF0XqJu9dE-PtZEpVl3PyVRqWdIkRDz_Z2OZnT3vHfxddvv679_GMJh8kzwc54ThzHMCjbMx8kpy5kUJxgD_No_4K5nfSDx2s6e1GaDyUhxU8QIzplyQfDxfCGrCfHarD3ZFq3sou8voelftL54U9B6ZuamNE3QWxYVyAAaLEET2dw3iu90VVC3BISp7eWZv58TD4A.jpg",
-      "posted_at": "2026-12-01T19:37:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 13999
         }
       ]
     }
