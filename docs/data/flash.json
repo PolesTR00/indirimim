@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:50:54.243Z",
+  "updated_at": "2026-12-04T14:55:48.758Z",
   "deals": [
     {
       "store": "Amazon",
@@ -154,7 +154,7 @@
       "title": "Espressolab Guatemala La Candelaria Single Origin…",
       "url": "https://ty.gl/b3lhp20ho5iob",
       "price": 247,
-      "image_url": "https://cdn4.telesco.pe/file/P_A2VXJPCK3CSmgHrTdfZiNoTCqasp2C43o-gIrboJCAnYCAf_RfcMBXsGR02xKLhuXMn2gkBGavyY6sCTbbmi4dNI9nMuPFI6HSxST0Nbw4WdURvRdb-feKMJZ6AqMsrw98BfutqDVIHMO4dtz4425R1l44wVhSrVtsgHsRwGLnM-qQHPDbgiDCrU9BVdtzAq8RWWkxQaH4GjHcZ8oB-qj2CQBR4B6CB3zQA3_qTEeMzRlG6-AnNUBuV3CEcnkm3WAM9fJDNQqVRhwYOfpsIc9cXiBvwrwqBgtAOW3Cpjxvcd-iBQExa7eXPUGBeniOJEpKh3IJZhNQtS0kQdxP2g.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/o_X-Y0kmvKnWzfZuu2S4QKc4qNLkIMm27efztvYtJRWLAc6GxRkFOuG__sc4kVVKTL-YQB5aL9EQ9ZwGSHfxjFtPbBaQPlbulrtzzm__5jrn-Bm9RcLoMF2WVSpFqWWjsmjEidLIeGKrZwH9z3PWeImqzHJs9ZaQTIFdTOpozlMdkF0DLLenx5OahY7ogSGWlSJDvcT_ilxyBZPBYXjQ7r1WO21TkrUrxW6JWE3mbdGusPmpANQS0PVFJUNAqqLtiHjcSPBNwUM_kYv8Eg8bI0Ay2vNVpoqjGIRN0aJtoyWj0oka5Q64jYHLyij4RP109NCkoVW2tKWtOZwtm2QqmA.jpg",
       "posted_at": "2026-12-02T15:22:40+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-04T14:20:56.835Z",
@@ -3069,9 +3069,9 @@
       "store": "Amazon",
       "title": "MSI MODERN AM242P 1M-1223EU 23.8 FHD 16:9",
       "url": "https://www.amazon.com.tr/dp/B0BSLK5V4Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43899,
-      "image_url": "https://cdn4.telesco.pe/file/WsXQ7F25CC15JQEIdVBtcaCFDJpqjiibW-3GqEjsysgkBCMxpNXUdmWuNNohe3YPN5OpMkg79kDXHDAJuu6z7193PgrpVcGE_vdkE0kIriPPk2IO7RIMcquz9p2A5hNQWdk2YM9TIdYDRAHiLAaxiFJLjNfeP2kqACjhqZDg1liO-wZsU0kUmipgTJGRL7IoDKIYXrYlP2AodwKNBn9A3E4azJluWana9FNSBTQndvSFOmD5kNRZOzmBQISxjdSecudF8tSGf5UH1YXgnJ-BXA-kzwtbbt5wiycGaWy7qIFPeFYinJjuYvToy7tRtO6XhbhqxyRH9f3xeuMxiezNLw.jpg",
-      "posted_at": "2026-12-03T08:18:45+00:00",
+      "price": 28614.45,
+      "image_url": "https://cdn4.telesco.pe/file/AfNKDb_3V753QGAgIP7x7inMzB1kWgbNpFci0_kPuEvNh3fD3fkVczZp-kjOSpqPbrsBTRf-RTJdchDEbpk1t-5JVu08JlRGbI2LKHJ1za38MnPuD24OIrLVPwj-LrDM21dU2UA15dzTDUiOlVq6WSJJxvO_ev5vcYj2Ch92lw9ClwTP_Xb9FB8u5adyv1YCg3F5cYH3f-bArHtP6BYEHwBfSQnaX9DwNAaNBZkkD-JVz7Wdg4z2ZFJ7zRW3gLqAF-23bBOBP_DBHv3r93_q20ye6N8HAfjV8srL_jo_Y1ajKJd0HffCvgX-sqnuhsM5_InHByzGqRcRJY2VVjL_jw.jpg",
+      "posted_at": "2026-12-04T14:53:21+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-03T08:20:51.481Z",
       "coupon": null,
@@ -3079,6 +3079,10 @@
         {
           "at": "2026-12-03T08:20:54.490Z",
           "price": 43899
+        },
+        {
+          "at": "2026-12-04T14:55:48.751Z",
+          "price": 28614.45
         }
       ]
     },
