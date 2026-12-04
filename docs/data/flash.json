@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-04T14:55:48.758Z",
+  "updated_at": "2026-12-04T15:01:28.859Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo IdeaPad Slim 3 15AMN8 │ AMD Ryzen 3 7320U │…",
+      "url": "https://www.amazon.com.tr/dp/B0DW93RHH8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/Y8TGCXoZ2UceYVtr56fgPszmvCG249K1oWZ9LEHDMRY_wnic-vnJgALhOfVgXAAyaz18ODdHDlqk8slgsjT14BCy1gCpJ9G4B71qd_QNSOlPcGN3RetBbANVoFvAmaTlfXQWzGdAUMDKZUh-yI4t1GnjyjF_QORc8TZ8DsjQBq921Ssrpop3fbgW64VYJ02pBE9ZKmBcrH3nTG992c8sjCBqctne00Jmcp5MFA1sy66tlUTAZvm8n6UjF77MKLiWxMLA-fDdittc_QwDRjQ5j81THqbXj2S3GH8wiidaQFoa8spabAcNq88AL5EKFw0hIDc93iIVIvM-a-a_cDbs-Q.jpg",
+      "posted_at": "2026-12-04T14:56:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T15:01:25.843Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS ROG Strix 1000W Platinum White Edition PSU ATX 3.1",
+      "url": "https://www.amazon.com.tr/dp/B0H5CS9FMH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 10599,
+      "image_url": "https://cdn4.telesco.pe/file/lXMJxYle_GMz3zC58w1l9O62aSMiEoAiwYlfjKdhjG-BauZnaGZmW9uMkhm8_GcCqPJuBS_wZ9uOeY8_-AkWZnN8PHjmY286l2yGe4kSlzlNoW1xkBe8960OGSlkh-vjv0MHJkvPQ7KfkIRDp3EOkz5BAM4G3MV6X6lnIS8UhDKltp41tXUza2-gpcCHzWcAQD3ebz89Sxsv6fiZCaRzO24HCfS7XbUs4i3vOcAzF_p_GnQ6VzqZ9kt6vc29o-pj7xQAZ1sXEH4eTjPla5A7XAI5KdV5MEQUxulZYwFOClRIquM4stVY6UbGCeet6uOk1__dAU8btNmQf35OvnADBQ.jpg",
+      "posted_at": "2026-12-04T15:00:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T15:01:25.843Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T15:01:28.853Z",
+          "price": 10599
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS AS6704T 4-Yuvalı Intel N5105 NAS",
+      "url": "https://www.amazon.com.tr/dp/B09VX5RB6N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 45999,
+      "image_url": "https://cdn4.telesco.pe/file/LwFdz6dYI8S1dZy00dFyZPtLVG3YoNGPNI_NmB0coij0hTqsmGQqhQY20MqFRcVQGE84LnJ5VMKsjG2ohHVixOvDjCm5dsLl56qvyPpGkDXnSLxVpsmUTfMX_kHT7EatpLsYsBGRQUOd0xfuowqceLgrYf6QOaNQkGG85-zqkpW39_2CxTYoCCsZdCs2c4kC-AErkm7rOiBG9uuGUumWYkR1HxJ2kIGujWPyxojDr3rKTsn3ovFhw3LfIgzZGBebUIPQnEL3RFTmkdVYCi4DmqaSmBXwgfbV0RTVI2xVy0aakJ0ea53OnCAyTWjkj5P0sfkQWV8ykiVPY9JFa-jk8w.jpg",
+      "posted_at": "2026-12-04T15:00:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T15:01:25.843Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T15:01:28.853Z",
+          "price": 45999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Listerine Total Care Diş Koruması 6 Etki 1 Arada Ağız…",
@@ -3365,57 +3411,6 @@
         {
           "at": "2026-12-02T19:55:47.672Z",
           "price": 47499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Uni Baby Şampuan Sensitive 200 ml",
-      "url": "https://www.amazon.com.tr/dp/B0HC3T5RYV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49.9,
-      "image_url": "https://cdn4.telesco.pe/file/bLLcfRsVo6BVyjxdtfCpJBV3UkK4NUbJySMSak3Do0yMyax6ePd3WUFzmrLwciyTKMXTo7v-yHuL7VSH2HTQq3tDkzqTgQ6uaAAaul38w19OnaRD9sVTCSMRAoVRtV8uUvJ5UYFBygD4EMSSQKgPIpdUNl2C-icWsYOaf0AxrAtQE9YRGkUODFWXURp_zmVNvfaq3ctxXYSqmSVSk7qcAO_CaE2Nz7r8kKLNMvlKC1RkMI8nXi2oE8YDx_OO91UtbyxxGbJd2q5MlrKYjlZIiOiMMQvsWXBjMfN2y_gA_NA8Cb0KpWwbYj113vSf-cNAvbh188UGWTqz0Lho3dDaag.jpg",
-      "posted_at": "2026-12-02T19:48:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T19:50:53.765Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T19:50:56.776Z",
-          "price": 49.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Xiaomi 17T Pro 5G 256GB 12GB RAM",
-      "url": "https://www.amazon.com.tr/dp/B0GZKH4M8B?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 46484.17,
-      "image_url": "https://cdn4.telesco.pe/file/hExwqySSuQEZrzU62EJSwPcabTBN4mMwESRWBJv1w6mqXwBNcIJkf5lA0zQ7eVwGaOdvJthYi61pJvqU7fTAlDPvEdzSirJMZse7SheKhcBcOlPaRc8ZV1_UpnAIw5eo8usCDpPNq8VFMOr6Ejdnw6YtutUHDs_4O7n9dEHnsQxqL_WTL6DsCXtXBhwaJ9luyMiwx39JiEkXPL8Kpq9HufI5FcD7sJKzmFIro-f-IrpSw4lZW7HJtVByjBd4-ZcB0owLe7i8KTzjOuCMOP5pWR9QSftvMhPmDoWaD25mPPihG0iUAi0T5ystm-KE6ahVR9C8ssu5bgXo2FSSXwQRHQ.jpg",
-      "posted_at": "2026-12-02T19:02:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T19:05:53.154Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T19:05:56.168Z",
-          "price": 46484.17
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5000 Serisi Buharlı Düzleştirici",
-      "url": "https://www.amazon.com.tr/dp/B0D4ZJ8GFB?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1862.96,
-      "image_url": "https://cdn4.telesco.pe/file/VVzBq77-KjWq9DQGjNqzX3hmIwlWiQDQdlpLJTXIkFBqeOAQGPHs90EqxvxK58bRGwZExU7Pb9JPzhksumL9OpgPHKI5ACE_MzZm6p1kPi0Y6THJ0nz-PLmA84LqibHX3awh-1xIk4n7CB8tGMkle4vB34MNaBzQXUWQ8nkKkv4hbEUO7Oy0tQsCajRX9wge8WcX59VKYoT5Ve6nvpmEFkrDIKQY1UD0RgqXC6hl_eX_74oXkTU9bDm1Lg2F2XDnuGpFLxkErs7ZViuZsDjT031zWcPbchq74ATcHviM1FZKnpChgo2y59tpwsRycPqG5IUkfgGF3eqU54ZpF3eKKA.jpg",
-      "posted_at": "2026-12-02T18:59:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T19:01:45.593Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T19:01:48.609Z",
-          "price": 1862.96
         }
       ]
     }
