@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T17:46:00.988Z",
+  "updated_at": "2026-12-04T17:50:52.813Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "COLGATE PLAX AĞIZ BAKIM SUYU 100ML",
+      "url": "https://www.amazon.com.tr/dp/B07ZY81XM4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 58.98,
+      "image_url": "https://cdn4.telesco.pe/file/jAuvrS9Hpd9qja-NnsHtMPE_rFlyq2SuDpdH_Rl7d7DdiLJZfO_0ORfUKt9Uc5JiYOdg-9zIzK7gbEXEDPRxC4J80Vd-V4ITa0c1NiaKZQgspKW5LACUItE3lPmf0sWbAg4XlScwXecTYF0pq-oqT3m480bnqHqiUme5reTHUXw61Q7rFNyO--z8R2WN4XLkb55jwWXhFjW1fOIYAF88URso9wLInsTyefs3AsZ7kDe-gOnVT9E-u55yBC0iDqXH168SDftwSNggESWV9BjDgstTFB-Rk_gt8C3Dvj4nj4WGWQ2JY75Aq0BCwv2hPUj9qTJDsbtNpdC6xVsvlOno5g.jpg",
+      "posted_at": "2026-12-04T17:50:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T17:50:49.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T17:50:52.808Z",
+          "price": 58.98
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "OGX Renewing+ Argan Oil of Morocco Onarıcı Şampuan 385…",
@@ -3389,27 +3406,6 @@
         {
           "at": "2026-12-03T08:45:56.830Z",
           "price": 3609
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI MODERN AM242P 1M-1223EU 23.8 FHD 16:9",
-      "url": "https://www.amazon.com.tr/dp/B0BSLK5V4Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 28614.45,
-      "image_url": "https://cdn4.telesco.pe/file/AfNKDb_3V753QGAgIP7x7inMzB1kWgbNpFci0_kPuEvNh3fD3fkVczZp-kjOSpqPbrsBTRf-RTJdchDEbpk1t-5JVu08JlRGbI2LKHJ1za38MnPuD24OIrLVPwj-LrDM21dU2UA15dzTDUiOlVq6WSJJxvO_ev5vcYj2Ch92lw9ClwTP_Xb9FB8u5adyv1YCg3F5cYH3f-bArHtP6BYEHwBfSQnaX9DwNAaNBZkkD-JVz7Wdg4z2ZFJ7zRW3gLqAF-23bBOBP_DBHv3r93_q20ye6N8HAfjV8srL_jo_Y1ajKJd0HffCvgX-sqnuhsM5_InHByzGqRcRJY2VVjL_jw.jpg",
-      "posted_at": "2026-12-04T14:53:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T08:20:51.481Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T08:20:54.490Z",
-          "price": 43899
-        },
-        {
-          "at": "2026-12-04T14:55:48.751Z",
-          "price": 28614.45
         }
       ]
     }
