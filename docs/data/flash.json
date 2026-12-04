@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T17:50:52.813Z",
+  "updated_at": "2026-12-04T17:55:44.747Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI MODERN AM242P 1M-1223EU 23.8 FHD 16:9",
+      "url": "https://www.amazon.com.tr/dp/B0BSLK5V4Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 28614.45,
+      "image_url": "https://cdn4.telesco.pe/file/AfNKDb_3V753QGAgIP7x7inMzB1kWgbNpFci0_kPuEvNh3fD3fkVczZp-kjOSpqPbrsBTRf-RTJdchDEbpk1t-5JVu08JlRGbI2LKHJ1za38MnPuD24OIrLVPwj-LrDM21dU2UA15dzTDUiOlVq6WSJJxvO_ev5vcYj2Ch92lw9ClwTP_Xb9FB8u5adyv1YCg3F5cYH3f-bArHtP6BYEHwBfSQnaX9DwNAaNBZkkD-JVz7Wdg4z2ZFJ7zRW3gLqAF-23bBOBP_DBHv3r93_q20ye6N8HAfjV8srL_jo_Y1ajKJd0HffCvgX-sqnuhsM5_InHByzGqRcRJY2VVjL_jw.jpg",
+      "posted_at": "2026-12-04T14:53:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T17:55:41.728Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T17:55:44.741Z",
+          "price": 28614.45
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "COLGATE PLAX AĞIZ BAKIM SUYU 100ML",
@@ -3389,23 +3406,6 @@
         {
           "at": "2026-12-03T08:51:00.916Z",
           "price": 423
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Marshall Major V Bluetooth",
-      "url": "https://www.amazon.com.tr/dp/B0D1VN2VB7?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 3609,
-      "image_url": "https://cdn4.telesco.pe/file/C-YzA8yQNaUDYp0iTAI29FMhC75tGgABk_G12V6jj-Jl-uGML0aHB2WDnJfAo_A7K0Fj6rwclz9fW0xZ17LFHqg_5OpwmudHoiUjZqO90_-W8HR7vfJ1mWC3VO3AxwsJUn2mcvQazRvvIdYTTfZYxR1iogpNB306y5J3MMEEGfN0I08Ns0XE8oit4mQMvB_EFUCJmkein9R1FHWkqcN3PBk3aDyGORYcH6RenTVE9p9Zg1pzszTcfnssWjrljId-HoVS0ekCfpcRKAJNd5M5KjHF-z-GNPtnIBuNq0PDNk73NhupQzSVuemvl86FJgiZsyrCN77D150fBz77-uKh7Q.jpg",
-      "posted_at": "2026-12-03T08:45:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T08:45:53.819Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T08:45:56.830Z",
-          "price": 3609
         }
       ]
     }
