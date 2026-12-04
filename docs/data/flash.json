@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T14:10:55.421Z",
+  "updated_at": "2026-12-04T14:15:54.564Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
+      "url": "https://app.hb.biz/6ciTXDnrg2Qp",
+      "price": 100,
+      "image_url": "https://cdn4.telesco.pe/file/cn2Kf1N4KHKk7IjFitzsVJgMy9vdCBH24pP0LRSD6pdPxyGGjkme4Q9hDVAtZmqzbuTkNwiNI_777fpwTpxtQwdH4j0-XtYhO_2DV1GEgT4a-T-Dmrtp8zIoaqIOLE57X8dP5ckneiaxLSgduLpvKB7Bv97JjSvSxb7zXr4n4hnbsOM_sK68tA40Ju9SJboRscMaUlWuw9baHUQ1Vw-wxFS0586Tsr4o9MMZeuLZhCBUYoLqh6AWIfzpNhpve7gQ_CeiN_Ae9VeYgjqU8vwnJ9V5RUhHKggDaz-fjhrd28-wa2UOPO6mG-XRdOcepyzLy_D_PVyRXE2dmlHZnP-W3g.jpg",
+      "posted_at": "2026-12-04T14:15:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T14:15:51.552Z",
+      "coupon": {
+        "code": "HAYAT100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T14:15:54.559Z",
+          "price": 100
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
@@ -3382,23 +3402,6 @@
         {
           "at": "2026-12-02T15:40:56.294Z",
           "price": 314.99
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Espressolab Guatemala La Candelaria Single Origin…",
-      "url": "https://ty.gl/b3lhp20ho5iob",
-      "price": 247,
-      "image_url": "https://cdn4.telesco.pe/file/P_A2VXJPCK3CSmgHrTdfZiNoTCqasp2C43o-gIrboJCAnYCAf_RfcMBXsGR02xKLhuXMn2gkBGavyY6sCTbbmi4dNI9nMuPFI6HSxST0Nbw4WdURvRdb-feKMJZ6AqMsrw98BfutqDVIHMO4dtz4425R1l44wVhSrVtsgHsRwGLnM-qQHPDbgiDCrU9BVdtzAq8RWWkxQaH4GjHcZ8oB-qj2CQBR4B6CB3zQA3_qTEeMzRlG6-AnNUBuV3CEcnkm3WAM9fJDNQqVRhwYOfpsIc9cXiBvwrwqBgtAOW3Cpjxvcd-iBQExa7eXPUGBeniOJEpKh3IJZhNQtS0kQdxP2g.jpg",
-      "posted_at": "2026-12-02T15:22:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-02T15:25:48.432Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T15:25:54.638Z",
-          "price": 247
         }
       ]
     }
