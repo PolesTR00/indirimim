@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T19:25:44.067Z",
+  "updated_at": "2026-12-04T19:31:14.593Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LENOVO IdeaPad Slim 3 15IRH10",
+      "url": "https://www.amazon.com.tr/dp/B0DWXXNMBB?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 17165.55,
+      "image_url": "https://cdn4.telesco.pe/file/nilG8NxY6I_Tf6SUqNymKLHle0wD2fhEJ3mg4R0UInSP3rDIPwTRQvbhj6NLT_hMNC5f70ow009R2CkMuRf_6HlWMqcOedTfu5TJdB9gbVGEJs-tRfpHbyOoHRBMH-0GSBfUhPwD8Kluh-ll1netZBCGCgeQG2n3lBLXwDQLnNrbFni2ag1nWJEgoEw8X9ERYaRRKjAFN6TGWPR9vSL5ffjAyJzNf0KduCkMfJ6gyy0CXY-pVemDLuVvakmZVqFyxj9Ib7C3YrP-q6AyvLV4Nm8WHiG63_v0XXLVD1PHAwH-QvUa4aw_iWE01NcFHmRgIbGgseThu4Om_GWJa6DTHg.jpg",
+      "posted_at": "2026-12-04T19:29:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T19:31:11.580Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T19:31:14.587Z",
+          "price": 17165.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karcher SE 3 Compact Halı Ve Koltuk Yıkama Makinesi",
@@ -3392,26 +3409,6 @@
         {
           "at": "2026-12-03T10:20:59.131Z",
           "price": 617
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Yataş Bedding Dacron ExtraSoft Çift Kişilik Yorgan 250…",
-      "url": "https://sl.n11.com/n/vCJwvTH",
-      "price": 879,
-      "image_url": "https://cdn4.telesco.pe/file/R3M3M5jmC28O2iJ9kf3AQM3SHCZXT6KvKGBSxJ2Ny65TEPoBcZjCnTuHiZswlAt8FqP4O_k_4ZP-ztNCwYybbR5ARR1cRAW1tdKfNMyk3f48XKyxq6c3XPD7pPFIaHtwExkSTqy0WM_gRqdEWqedIZVFHqiBynLR0SHUok10Mblep4Dg8UuPbv9SZ18T-0S-ar2KaMwzuodaBJthQhaZb2ITzyL7xFgktFAywST5aGVRRzF0XRQkZh1K5E1AK0hrxzZRIO4RvRiie-gun5Da1PwVqVFs216GCgS0YVJQdcNWKcSF8AjV_7jdvAx6KmanwTJYEeIQ219ey8ayvfQihw.jpg",
-      "posted_at": "2026-12-03T10:17:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T10:20:56.121Z",
-      "coupon": {
-        "code": null,
-        "text": "SAYFASINDAKİ % 12 KUPON KULLANIMIYLA"
-      },
-      "history": [
-        {
-          "at": "2026-12-03T10:20:59.131Z",
-          "price": 879
         }
       ]
     }
