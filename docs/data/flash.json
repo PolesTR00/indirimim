@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T11:35:44.611Z",
+  "updated_at": "2026-12-04T11:40:51.413Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Yataş Bedding Cool&Wool Pocket Yaylı Yatak Tek Kişilik…",
+      "url": "https://sl.n11.com/n/vCPGNWj",
+      "price": 8800,
+      "image_url": "https://cdn4.telesco.pe/file/XcjcBeQR4xXPnR8YPo6qAbul9EXLy_Cm26BDmg259TP_ZI7YZwgt5ks27lQJoa6EytI3j0hTyCUWgN63CoSIteouO7iFCLZLmTeVdUjfZKoRw_ZMN-k2eennfsi61XJuaV6BbaBEEr8C44RfJBzoB6VPJPspURoSIWICby7bRhW3P_QyRjHRnl3S4UyWK8ghZpRKj-RrAlGt4RwsL2iX8gpApFg_a1O3-l70X27Di_dGNZ0M-JhK2lnhihULPz-TloSLeefysCKGaiW61zsHo-DAiOmSWa1tba6qEUgm8SHQwy48_HbO9Dhh4EaOJa1x7sQiAv2-ovTB8MmUoxGiTQ.jpg",
+      "posted_at": "2026-12-04T11:36:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T11:40:48.400Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T11:40:51.409Z",
+          "price": 8800
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Remington Erkek Elektrikli Tıraş Makinesi R8",
@@ -3374,23 +3394,6 @@
         {
           "at": "2026-12-02T12:01:25.972Z",
           "price": 18499
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Fyk Kids 3 İplik Kapüşonlu Kanguru Cepli Kışlık…",
-      "url": "https://sl.n11.com/n/vCDWT2V",
-      "price": 487.99,
-      "image_url": "https://cdn4.telesco.pe/file/g3VRy1aRLC0grkwicy4aPTOZ86xAnRnm1i1QeKfweUIROnEOWF3h7A7xS1FmNtSDJLXg4lBcnejSy7P5iIwL1F298uHX7T5QrwiJbhcrF4ul9unQJFU-4bgkPW4jInHWJ_u0V86ubbG8-yR5-QmKG4t7ts-wXdZXnT07pvpQzqWp6mv01E2tlV0oVwNztugKinayWALs0XqGoYpyWmQ3PMB8drWnHySZ-je2p83R8_Aaxjv1eE8U-WZccmswBxP_MgFWXjdn9X1ay_4Owmcr45vnB-MAC8GcqzQceW5_v_s4bs6KPhw7djz2D6WxxiSzw5Fuv40Xq7utqtdZI6UvQA.jpg",
-      "posted_at": "2026-12-02T11:24:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T11:25:43.802Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T11:25:46.811Z",
-          "price": 487.99
         }
       ]
     }
