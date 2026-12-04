@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:17:58.659Z",
+  "updated_at": "2026-12-04T13:27:51.558Z",
   "products": [
     {
       "store": "troy",
@@ -389,17 +389,6 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple HomePod Gece Yarısı",
-      "url": "https://www.troyestore.com/teshir-apple-homepod-gece-yarisi_215284",
-      "price": 10999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqj73da-apple-homepod-gece-yarisi-mqj73da-638545022628930197.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-03T14:20:52.064Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
       "title": "Apple HomePod Mini Sarı",
       "url": "https://www.troyestore.com/teshir-apple-homepod-mini-sari_215283",
       "price": 5499,
@@ -582,17 +571,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt473zma-iphone-15-plus-finewoven-magsafe-taupe-638309895032040022.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
-      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
-      "price": 1299,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
@@ -851,6 +829,17 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple HomePod Gece Yarısı",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-gece-yarisi_215284",
+      "price": 10999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqj73da-apple-homepod-gece-yarisi-mqj73da-638545022628930197.jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "Apple 11 inç iPad Pro",
       "url": "https://www.troyestore.com/teshir-apple-11-inc-ipad-pro-4-nesil-ve-ipad-air-5-nesil-icin-magic-keyboard-turkce-q-klavye-beyaz_209628",
       "price": 12599,
@@ -891,6 +880,17 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:58:14.072Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
+      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
+      "price": 1299,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
       "store": "troy",
