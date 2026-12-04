@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T09:05:46.143Z",
+  "updated_at": "2026-12-04T09:10:53.161Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Juo 60W USB Type-C to Type-C Silikon Hızlı Şarj ve…",
+      "url": "https://www.amazon.com.tr/dp/B0HMXCS32R?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 159,
+      "image_url": "https://cdn4.telesco.pe/file/Txchnw4kdDcXLB-N7JoAIXl2Loi0ONX9DEP0gKPx7HVvVuydgnzUf5sHpMOEAuMLlndTh-WN59RwDh2tT9VcEraHx7s2tyHb_kB5P3SCYsWXiwX-_omYDckP6QSQ5Uhzk9ixHgxNeXqZ7PQinLMk8Wh32T5XMHkoV0_KPV0guXwn-0eK9NBzTQUv0lsQzPAGXTwur869l9jkGd5XxMsJeMMnON9AimGLUMcMeiYZsvXPvNwddDWeXEf6Nyo0IIK6zIewHFcxbsnmTTgpwXVLGCXyZnf_wor7vVRFzbzJT76ca2FSWPkV9AzhpZiqQZmzs4i_WqZcuJKitrAIqSEGHA.jpg",
+      "posted_at": "2026-12-02T05:11:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T09:10:46.879Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T09:10:53.154Z",
+          "price": 159
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SanDisk Ultra Slider USB-Type-C Sürücü 128 GB",
@@ -3340,23 +3357,6 @@
         {
           "at": "2026-12-02T09:45:54.611Z",
           "price": 9499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Taupe Bloom Nordıc Yemek Takımı 24 Parça 6 Kişilik…",
-      "url": "https://www.amazon.com.tr/dp/B0F2299H3W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2977.12,
-      "image_url": "https://cdn4.telesco.pe/file/Owjbbgm-t_JqbnCzUJawlp_RGgXeKSGqcr_JO_epOpXajvMQHbFwXvSwD_KvYgRTbNN5Y_WbLarpb3r9BdUTWK3LDViEpjWIO8I7DhCnMyBCX2pnuDC8NfQPK4bhX4YoQbSXJ0p3SEv1NDMWExResT92zUP4dZxVINf27rESOTUeXdVBEkTlkyFvyjBCm1yrzZI4vXVAxWQzBHrcsaeSaJOPmKiEbSZKQPqqv29cwj2YY3W4nZry2gczpPpRqNEOZuV5P_ho0QzaLG3O3kUflSAqo9I2HTsHc1ypKKBzQnZ66IVVXKfg6-oHR4cpX2FqyBxxVnqoCDDI07m0Sr2Drg.jpg",
-      "posted_at": "2026-12-02T09:37:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T09:39:33.051Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T09:39:36.061Z",
-          "price": 2977.12
         }
       ]
     }
