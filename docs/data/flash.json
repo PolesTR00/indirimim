@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T16:15:57.156Z",
+  "updated_at": "2026-12-04T16:20:54.852Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Komili Lezzetlik Yumuşak Natürel Sızma Zeytinyağı 2 L",
+      "url": "https://www.yukarikaydir.com/migros/DZYGmIL1e",
+      "price": 409,
+      "image_url": "https://cdn4.telesco.pe/file/iuOptHZdn4eL3zB6QGWbipavBI-NzRku6Rz75RYq7X8L1ocJvIXUe4p_VQOAYzMfHkLtTGc3TNGP-mW2XAF3VE1fYpP9YcLALUYSzKCfQvZZFAi5cOJrykosDebbGDLYi5GR31HSaT6tps3BO1vZKpyynG0RGNdY5rtrvrNZYcp_Au-Xr0QjG7CwScQpRrxNy4L2S149JLpuuP0yxfOkmS4ovb5W0oco7r9XGRy0DAX0JEKdsh15JDROvGX3rbPOq9NLAtV0OAoHDNH-BtkxTybDssDHDArEw85VNHgpWKdsDbH-0jVGnL1ZH8BGmh-BFgDFfViXoOA68voXrr7uRg.jpg",
+      "posted_at": "2026-12-02T21:20:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T16:20:46.967Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T16:20:54.836Z",
+          "price": 409
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "BONTEC 13-32 İnç Gazlı Amortisörlü Tekli Monitör Kolu",
@@ -3391,23 +3408,6 @@
         {
           "at": "2026-12-03T07:01:26.968Z",
           "price": 2474
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Herkesemoda Kadın Grimelanj Kapüşonlu Süs Dikiş…",
-      "url": "https://sl.n11.com/n/vCIDUEs",
-      "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/JFTX-ub7k_LWyCp2Bfgd_HlYbGHfp4wTsYa9-F36SSJgiBPR6mOr_qDwpqjOlSbl03kzaKgAj3regM0fkxIXT-ba6EA2SMIP6nyX5D1Ei8XfGTGHVBpr4yfDeNCPrR59FJPJdgORF_CydZqLF3tGL2BynP7x_1ANrfuMwY4eUgusZxd9pHvH9447LfuV55DiiEeWe4Nle3wFeQBMEA6ZCmGZaJn3rlH0USqVBE8P4OyqETJ9FcZWdIP90x7AWe-1zB_5NSqiE-XphTEjKqBvE1x1ffJOYbTi3b6MewsSeSsAed86i6-G3Eubjl4j50pHjf3-hsDrkvgmW9DoFgH2Zw.jpg",
-      "posted_at": "2026-12-03T06:40:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T06:40:57.974Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T06:41:00.983Z",
-          "price": 499
         }
       ]
     }
