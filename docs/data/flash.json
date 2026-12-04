@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-04T16:01:16.903Z",
+  "updated_at": "2026-12-04T16:05:46.657Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Azur Buharlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B0BJQK6GK4?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3639.3,
+      "image_url": "https://cdn4.telesco.pe/file/jhVEWLeOIgElJcTMSv2lyE7TnIEazjrNP8Jg5FXs0v8T7bxhBUDH9o8AaP-vWFOaV7jR0Y2878AJgkaRdnV9ySxeucq9ZPZ_q384ECqsqvgdibmRjsgVxJ8vweIleAFrHb5ljbgusr11FQckdO59pIQX-LcK5QXwc3tkmjeTlQZxl6pZdJLa5b9Eep15F2uIeCJM6M7_uUqTlFLzL4pYZsgpcWHB8gN6nZ30im8Hz9_vBU8TA-k9eooA7WQ8ljaAZixhOqAAbup29vifVRqnyeHQJ4x3-cEvIOD1Im0DSBleD06uFcOGC435YjONk5L4MINkUbull2OTHZaAgS4JLg.jpg",
+      "posted_at": "2026-12-04T16:03:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T16:05:43.643Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T16:05:46.652Z",
+          "price": 3639.3
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Jack & Jones Bot",
+      "url": "https://app.hb.biz/0lYACLLFgWR9",
+      "price": 1799.99,
+      "image_url": "https://cdn4.telesco.pe/file/uZgD27nYb2n2_MjEcnUp3pEWyS56YIc5j32ulLPMKCgNHWzcm6IG3UnyP0EcXbUZ8IWsbeagtVMGSDfrAmkmgQWjiHZvJmF24XCUT8TJmWS6B97ny8xNe_U6c7sj8kOH5iSXt_X4hU48Z03fVN2CQLpj21hacFlIgdh3NXwxoJtuPIE_XOCzltrpIf6agjSzrh5ZO3P3xsyWKgdEB41WZIVL83qj-2Lsv_68q_LO1949JVRqwFOuIs7yvP9AV82oJYuwON6IDqkF5Y_zNMp32tCZKNUSb9wsntdpvHH_ModOFNB2qCVRHyQOkCx1j3khUJIAnAXvBDc2Zq7mvQoTuw.jpg",
+      "posted_at": "2026-12-04T16:04:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T16:05:43.643Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T16:05:46.652Z",
+          "price": 1799.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SOLO Yüzey Temizleme Mendili Ultra Güç Sedir & Yasemin",
@@ -3374,43 +3408,6 @@
         {
           "at": "2026-12-02T20:11:09.482Z",
           "price": 769
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BONTEC 13-32 İnç Yüksekliği Ayarlanabilir Tekli…",
-      "url": "https://www.amazon.com.tr/dp/B01MZ70QJB?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 769,
-      "image_url": "https://cdn4.telesco.pe/file/m7dnlg1ZgSWmeHwhFd7WrFTmd6v9jZnga3AM-qH1P8DKW3E9CfnAXJOUWG7_EacobbrNWcdhGSWSWziCDgwTvSE6z84ekozkaSg1FCxQ-4mNQDTbANBSH1MFB40IK_cZmHf41n7GNYNuSnMW_jMQGVF66aEStKf_IGMdVIf9hC-dgqNvndmIkjeDRKo788qk2kn32IEZfu2xJYqkrbrRjLElZtRfIqzNF-XxNgFiqp7NiOi9zT8dBDRIuDEc4JF2mQJc_JNUC4mYPXMaXV1dfPLx7-nwAtAcn3pJjfkP9LLIOn5-TyI0c4fTZ1h_WmCb2gP3w7NPQ84bXiia3ubucg.jpg",
-      "posted_at": "2026-12-02T20:05:47+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-02T20:11:03.156Z",
-      "coupon": {
-        "code": null,
-        "text": "anında Ürün sayfasındaki Kuponu aktif edin."
-      },
-      "history": [
-        {
-          "at": "2026-12-02T20:11:09.482Z",
-          "price": 769
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI NB CYBORG 15 A13VE-1863XTR",
-      "url": "https://www.amazon.com.tr/dp/B0DZ6V7SC8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 28497.61,
-      "image_url": "https://cdn4.telesco.pe/file/sva9GeTRn2NnaCDktj8SnhKDuEn549ugStPF_xJc4yv_hjAFbShUZcR5OLcysZxAK-3EV2OgCQNoo6_9ffmloagdL4vMxyDJOWv6Q1ONmRvCBa4m1FuLZbV3GaNUhqZ3lTbuQh7x5d_xFXOYTzh6Ch1ggey1HduclNPEtiVtXwGW1Px5BJ1WqqS8zMjTq3gyU-GRV1D7ATOe61etYjGskLfu3e_3WZGKH9Wy1fEPkmBQWLdCf_6NRQQgZDXBVI_h9prfSYLHnQdMz9NVoamnKUuk79pBIP5c64JZ3Lv9K4N-Gjftk6YwV0dpXkF3Hzjh3xHBD2pLebS_9wtzFIkO6g.jpg",
-      "posted_at": "2026-12-02T19:53:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T19:55:44.665Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T19:55:47.672Z",
-          "price": 28497.61
         }
       ]
     }
