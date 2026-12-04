@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-04T06:50:57.690Z",
+  "updated_at": "2026-12-04T06:55:50.665Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35…",
+      "url": "https://www.amazon.com.tr/dp/B0FGJWK9L6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/lOzeTByv-GAvp6Po1sjoQPsEs5h6oT8v9YSdskwrKGCFZxmXr82ut8BzVoSzq1hHg3S-2WPlw30HtX5-fWR85U_Y1-9YS71HbOH5iu8wv3WOQYAJTi--hfO5dRvn_ZuTwnUpkyvzx0wMZ6LtIas0NOZWPcDSyp1zpHV2xZotsXRnm5pSCjjqeX-VzBvCuDj7gU5b3w6fjNxQWxFEis0t87Wn82eioqfezin5--Ut6hkA8dXFKSpbbS_E3v8U_gPlVoLGDG3H-aPHC4kqUsu2srrTQ23wfHCXJ5oi8OHH3M3_CZaVEXX-nFp74RAcaPOarFK_hxRMa0fUf5MQ9-MD6Q.jpg",
+      "posted_at": "2026-12-04T06:50:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T06:55:47.650Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Lenovo IdeaPad Slim 5 i7-13620H 24GB 512GB SSD 14\"…",
@@ -3328,23 +3340,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 1077.12
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY All Day Slim 20oz Soğuk Su Termosu 0.60 Litre",
-      "url": "https://www.amazon.com.tr/dp/B0HCD28NTQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1150.99,
-      "image_url": "https://cdn4.telesco.pe/file/QUBYmXzf5JWUOAz6sRyB_J8kmAfOS6wmbrjxjIiJMxy9jnag2_Hqwzdxp5m333On-BMCve2KR6HYq58ybYyX-8taocw8f93HEjomCnMqy5TWAX5XChHgn2dCGTOulpOe-EluR8q8tv2TyRgUn61rhbtlM2XbgnQgqtNcCCq84zNR7kApsXLppSUIry9mCFi1kUg9DyeHp6tQDlLK9hm5w5LdeaIFmGOTqrdqcjuxdRBF2eSzWyXHrPa_x7Dkgt9VPeBBKcOb_-kSV0ZMgTEoXw6S0H90oRkCE6ez6h4A-bncPL3FkSG1dcwAiiBFS0MmG1FnnYlX_JdrkVx0S6q4Hg.jpg",
-      "posted_at": "2026-12-01T18:51:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 1150.99
         }
       ]
     }
