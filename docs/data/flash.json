@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T07:15:57.725Z",
+  "updated_at": "2026-12-04T07:21:02.167Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1485.96,
+      "image_url": "https://cdn4.telesco.pe/file/JrkNZl0WSPBRsHcDNcrELuuJBQxFcR7PXluXXH1HWS9rbMUcxWJGwxoj1yKy20dcSl9NZhII4p2TNWl9Il8ex4eOUy9EkjcCvFskEpx3zOMFPI-fHSbgKoA8KENxnjGBzQa2UacVYwkFtGxwsgknfoedXF23Z6ytX_nCy8WcjOVi3PF9XzkGHD7xx-MG7Lo9DnBW_IgZwr6HSumH-JTaG9fODRnovAP97TydQtvdR5TKh0hUlTmZ2KJRFval9MgPfR1tvD7kNko_Nw4mi4cv5OsMKctYzPixHDO3zQYuAv5EDIUa2yYNJZbuA_iWNOJGC3BstY0b42YVnGvtWGnt9Q.jpg",
+      "posted_at": "2026-12-04T07:18:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T07:20:59.152Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T07:21:02.161Z",
+          "price": 1485.96
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lee Jogger Non Denim Pantolon Pantolon Erkek",
@@ -3323,23 +3340,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 9999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Blade Hero Selection Night Fire Deodorant 150 Mililitre",
-      "url": "https://www.amazon.com.tr/dp/B0FNR73HYL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 89.69,
-      "image_url": "https://cdn4.telesco.pe/file/pns4wf21wnFPP60WR-kQSMpqXqprxdUWBpMkA5voTDHTnJe9cBG1QIkra20m4gGw1ne9Q6SaR_zvRUZsjAk7U_MGQ_K5NGHuHNHJmz8dKJ9EQ0mdfO-qoG0fSOUN1IOhecd9i_lhH73_UuGO5kAjD3kAt9TZudQNuUx7EVti0qquPF79zrfH-5MKY3671MBXMa4Vw7g4Dh8mkTJY-CM1GX088bqLyyuhrYGgTbNRqPdiONmBAO9eMbF7ozcB9g2Fzkm3VaDTApiQMIhOpK8kI3pcgyopwR5ikbypGgGnCMGsZVTwplc7UiqnGhZ20XZiAfZTDtvaPQyoMCo_xoJTiA.jpg",
-      "posted_at": "2026-12-01T18:38:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 89.69
         }
       ]
     }
