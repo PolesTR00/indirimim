@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-04T17:15:52.624Z",
+  "updated_at": "2026-12-04T17:20:49.979Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Sony Playstation Dualsense/Starl Blue V2",
+      "url": "https://publicis.link/tek-4290-182xka9",
+      "price": 3277,
+      "image_url": "https://cdn4.telesco.pe/file/Rr0peBbtCNZVlvWa7IBjRyvFx-MpJ_QuyZn_XuDLO-DdMAWyyyWBfmJuR9ZbSORPS-9FVgGyctaFdVlaUB5_qEBeb0jXMY8FFsStaoISjraOhrLjaJ21-7g0rLnw4z5kV_ZbUupOdlmoOlYkWjrA5NQs5F6FX5LqJwoyj___DumuG_0JpNJwzAqv9k5eT7gYAsVc7XVBd_WMKWbkVg0EuX9UoaoTFHBRKTvfX12yCejQ0iV06NMyFMCFIIodQCbb49D7dyEVNls8vKmP1tYAFoIW9pzfwkXc78wqeecxSBBjMrLo3cgHE_IG2aSeIPzPdQ-oS-WsJ8rMm-_Dfyw2XQ.jpg",
+      "posted_at": "2026-12-04T17:16:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T17:20:46.967Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T17:20:49.974Z",
+          "price": 3277
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI KATANA 17 HX B14WFK-217TR Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B096Y4P85R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 120999,
+      "image_url": "https://cdn4.telesco.pe/file/kjMkAjPu05_Yi_8hA-iTTq8_Wvo3wfCbyramKr3t1wMJry51T1Hcx3jT7hRu71Ca89WR89Aaflo28XT3YFL5lmarsI0XgutsQ97VkBqoWzL_j-ZWh-6QTuOnvuThvk5rUniU5r5vTnGWiNVw9082kgpeVmNDcMI5lfL6t8lxUMrWzAzrUVp36xa30TXHqpr4LXpy3sbrj9bw8m0Ypb3hFgdMFC8LqMk0bJNNlfOkZqn4xz0bduKLztFs9RaoWE1xv8PVqPQU9J8tVix9TpXotsINDfFH2mvaRX5I1796ayBLWRrY36IRC8XfQeuM9SxSIJj7gUxCz3rwkMFcwjjC3g.jpg",
+      "posted_at": "2026-12-04T17:19:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T17:20:46.967Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T17:20:49.974Z",
+          "price": 120999
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Sony PlayStation DualSense Rhythm Blue",
@@ -3370,44 +3404,6 @@
         {
           "at": "2026-12-03T07:55:51.537Z",
           "price": 65999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal Ingenio UnlimitedOne 6X Büyük Tava Tencere Seti",
-      "url": "https://www.amazon.com.tr/dp/B0DD7KZJX3?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 272.9,
-      "image_url": "https://cdn4.telesco.pe/file/Odfdb91s19N2bNEcxolcnK2zYvQOkVz9QVIFD4dRRB_x1idCMAzZDt3JLRwFxAStvOuXMWKBAxDsnoasW0PGnBkcgsQVGG_J5rGRt4FbxogLXhKSLnr7X91u0WBiPz_eAIsTcAoQtmmQHHSprPTx_75eAOZdpss5dOlujWWUP06sUV0TP2rNudxZhy-RejlbPzeup1jZ2DhMNtol7i4WfMOxiQjZLCouqsihhnTZ6RxD3dSnofbq8XFDFM1dUi0kOt9mJnoHLSOEPHMs4OVymkEq_9mwFZIGQPvnzFLC9x5uF_ZQjOkqBRPosmSuSKozIsUNneOjlwGVHBSn-HeOAA.jpg",
-      "posted_at": "2026-12-04T08:50:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T07:45:56.266Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T07:45:59.283Z",
-          "price": 13048
-        },
-        {
-          "at": "2026-12-04T08:55:44.272Z",
-          "price": 272.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo IdeaPad Slim 3 15AMN8",
-      "url": "https://www.amazon.com.tr/dp/B0GLPGD9F9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 19311.23,
-      "image_url": "https://cdn4.telesco.pe/file/gw0OxBxi_k2n4lE4ht9gbbs5Bk3BWbn_xhElmSM-nEiy9QS9OuJb30zMCHysE3CUaG2TnzmYvqOddBKgx6TZ3nKAgNPYHWD6kF18wZxmxfpDjbTyw4Pi2tW3EgHTU5jvxlizl-aqEzluzS1aeh_wQHCLRoLOrG_FTbvRJWUH8K-ZxeEAMKAVQABMXofGRsU5OMimhT-PPbmP0OP1jD_w_lsAvmxnZwbVjDXJAKvMi-MbluWbLS80oDkayrSjkVy1BvI55lciTwcSF810jhJkKAo7uWpUAmCTcDspGrq08rv9GXJ5qk6SCiAJnPZNEFcJlDoZPm6d4djOfP-UsiFxow.jpg",
-      "posted_at": "2026-12-03T07:24:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T07:25:56.494Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T07:25:59.509Z",
-          "price": 19311.23
         }
       ]
     }
