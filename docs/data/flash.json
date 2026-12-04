@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-04T14:15:54.564Z",
+  "updated_at": "2026-12-04T14:21:03.055Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Peros Pratik Renkliler 26'lı Çamaşır Kapsülü Güçlü…",
+      "url": "https://app.hb.biz/lphzQ2UFmxpv",
+      "price": 135,
+      "image_url": "https://cdn4.telesco.pe/file/cqscBLD4n7tHxmnIMmIfFNbEibI3tR-aBQsyYgaChpeG2l8x_oR_KXom2yRAfIQ1PpBP5K8uE3Hxzm84VKN-e-JBgdqUHTxAyrZpUT61lDTI97vR4iEWezb8DbdRHUZQ7VGwCZ98R7Frrt6N5ucRO42q8IbxL6vG22xeVIhIJvaC3BPzZywwCM9GJlrwkqnHJF3MQ5yPuyo400BTXUdLUZsl2-dwdAlDcBapmLfYnvRE0U0npVVAzLwLixf3EgubPE6-c-I2VdB7nvGJnfkyW70LKbuh9FxJJv90Gp0dQoS92p1PiUMNZqU2B8A6NnFIHCEhJMwznOmmtWtkyf1TrQ.jpg",
+      "posted_at": "2026-12-04T14:17:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T14:21:00.039Z",
+      "coupon": {
+        "code": "PAK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T14:21:03.049Z",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Peros Pratik Beyazlar 26'lı Çamaşır Kapsülü Kalıcı…",
+      "url": "https://app.hb.biz/iIenyjeEeYzk",
+      "price": 135,
+      "image_url": "https://cdn4.telesco.pe/file/adp219zIN_i6fqwCXr8Vdec-YS-imvPqq4tOouJ9dIWR-AOeyPzL1fw4E9djW8mSWhUw-Db3-OomoyMUwqeMay77l2JNosQJe-15Z2LRkL9IW_H4EZQgk02prDdMGhk87bMyaudE5zxMNlSdKo2sEDDEMBAOimzRGLs6-JEWC1izUhzSD059ot5nlH88xUeVc9JF1tQRd6VW-tTIA4mUCVa4Yy_uOXkas5LVhtpzR9ZypOOQayJsTQYGOVoPt9RhSBitANlvBkZN4lh9uR8KjvU2pvJ01ieK0smytn_uWAKJqn0xWWFCo8vD1jlVJdvkCXR4N6G9DYIrkAEoiJuH9g.jpg",
+      "posted_at": "2026-12-04T14:17:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T14:21:00.039Z",
+      "coupon": {
+        "code": "PAK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T14:21:03.049Z",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Espressolab Guatemala La Candelaria Single Origin…",
+      "url": "https://ty.gl/b3lhp20ho5iob",
+      "price": 247,
+      "image_url": "https://cdn4.telesco.pe/file/P_A2VXJPCK3CSmgHrTdfZiNoTCqasp2C43o-gIrboJCAnYCAf_RfcMBXsGR02xKLhuXMn2gkBGavyY6sCTbbmi4dNI9nMuPFI6HSxST0Nbw4WdURvRdb-feKMJZ6AqMsrw98BfutqDVIHMO4dtz4425R1l44wVhSrVtsgHsRwGLnM-qQHPDbgiDCrU9BVdtzAq8RWWkxQaH4GjHcZ8oB-qj2CQBR4B6CB3zQA3_qTEeMzRlG6-AnNUBuV3CEcnkm3WAM9fJDNQqVRhwYOfpsIc9cXiBvwrwqBgtAOW3Cpjxvcd-iBQExa7eXPUGBeniOJEpKh3IJZhNQtS0kQdxP2g.jpg",
+      "posted_at": "2026-12-02T15:22:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T14:20:56.835Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T14:21:03.049Z",
+          "price": 247
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
@@ -3351,57 +3408,6 @@
         {
           "at": "2026-12-02T16:20:54.857Z",
           "price": 14999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Gastro 10 in 1 Pizza Pide Lahmacun ve Tandır…",
-      "url": "https://www.amazon.com.tr/dp/B0C27P4D9P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3303.01,
-      "image_url": "https://cdn4.telesco.pe/file/KkPjnsmxLU8ezaE1TjmeGMPQPYlSMWZGrJwpC1PxidVLtXrGUmHKdc4IPQ8cGubWlBWG08TT1ULCKTbi-AF3vH89y3ek-tWI1_Fpqkrg1_QUmKRlfzc7djAKIN3RiSsIezPy5RJcxDnHreaHUZoXVi1FG4vv8RsDWYzEGfew5yW7OQazDxVVTKDf3PmZe3QAnnSzzKwyDHIsfhxYu2m3-akHJcTFheZ7WaosVnXnTeJGE9U8x01vwPlwwhJ9UsoT2AQC43I-BZfpPXU10lwwbpA1wXoziEqx4rZ9HpsFS78pgHY-mtCnZDoibQOUWLsI_S-3BS8TqUeolBHf5kvmSA.jpg",
-      "posted_at": "2026-12-02T16:00:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T16:01:18.333Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T16:01:21.341Z",
-          "price": 3303.01
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BLX Jungle Orman ve Göl Macerası 29430",
-      "url": "https://www.amazon.com.tr/dp/B0D4645LGQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 277.49,
-      "image_url": "https://cdn4.telesco.pe/file/dPRiA9sCHkCNpoFQTEhkX3Bl0SKucX3WpZsZzesTSKg2ccQAy2I_jG1o85oRniksg11tJJ1trbvbX0upAvEpdvESEuhxc0MoVAGlLz6_ywSE9W00V8thXVBVcyhf-U07-Y1wiI2bwwhrcDHig7Lg1umeBzWMHATatDigj8QYGbpCFF-Y3I_res0UjJO_YdLunDyiEW-Fj3kIDksLROTKQdpdvyzUE_jaJbKPoq0DLlR5W1JL7drHwiT2N1RFe2_l9kSIAC0UE7L3x_tfQOUHPz62qGOZiJ28sbA6VysLvCF1tYZzEqDdAo8JhnJR-b_v2i27Fc_yCK6zHTTz7huVWw.jpg",
-      "posted_at": "2026-12-02T15:43:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T15:46:08.294Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T15:46:11.304Z",
-          "price": 277.49
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Glacier Adventure Set 2Fgr.168Prç.",
-      "url": "https://www.amazon.com.tr/dp/B0DDQGMS6G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 314.99,
-      "image_url": "https://cdn4.telesco.pe/file/RwyL7h2Z8Rh5WYvyYF4i1rpsH3DW4wMz8_AxBYWYgwDnec3-5Pa_Lg-Jk30Sv50Dw21nm0yDlyMYG6g-wj7BDLIsCZp2suylcpYm4L5iyZkaH4HyN1rppjx7A-3xhxLa1jRiOiZ6o1yapyGwWIRt8pBHI44xBcvNXRxW4hgL89y2wpfVQYbZDSA9sO-66uhuBNgRmc3RxzLSAYVelqmw496VI6vXnNOC2YPKMQOdnBxU02kM0DCbPZ5n3l882-pKXrugc2FkfVcKwVbv21RWOhzJjeD2aqbZCNcDYyczOEx1hpaYtrJRqRV_0WX3UkMUWkMTA8ct8MGMTcOGpnXTlQ.jpg",
-      "posted_at": "2026-12-02T15:36:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T15:40:53.287Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T15:40:56.294Z",
-          "price": 314.99
         }
       ]
     }
