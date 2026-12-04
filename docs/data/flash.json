@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T13:31:08.064Z",
+  "updated_at": "2026-12-04T13:35:47.413Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lexar 128GB 633x MicroSDXC UHS-I U3 100/45 MB/sn…",
+      "url": "https://www.amazon.com.tr/dp/B082T4174M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1199,
+      "image_url": "https://cdn4.telesco.pe/file/HVb4BdO8cFxYo74CCuL0wT9nS634E9_6gpOy9RucmcHjA1lmUXCakMg0h3BznACIwiLL05FKRFDpilQ5i9OBUg16Asn0aI9bA7QKC-Wb_Oo7oE0wsQ0lmIhQyMUwU-ezPiUAj75hPPt-7p50149Z1VXH-YeSpC4_CcNxFc7xZfvCVuoewSTfDrC0eHe-LCeivelxoQkNDKgobHIkftNCfOD_zgwSjdDb2E0rarfAeh3QCzHXX-RyH47x98F-uYGDyd6HZGgt9YTUYerIuLQLybZfpst5-SjsegWMYDVGTLFwfTq9Yl8_ETjgTrTWaqmYCXxVwe3XbOiNAboyUZTlAw.jpg",
+      "posted_at": "2026-12-04T13:33:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T13:35:41.107Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T13:35:47.404Z",
+          "price": 1199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour UA M SPORTSTYLE LC SS Tişört Erkek",
@@ -3377,23 +3394,6 @@
         {
           "at": "2026-12-02T14:40:57.930Z",
           "price": 87500
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lee Cooper James Erkek Şişme Mont Koyu Yeşil",
-      "url": "https://app.hb.biz/rN9nU1phI2As",
-      "price": 1999,
-      "image_url": "https://cdn4.telesco.pe/file/Rp3Axr0o9xkm1p64BR5X9-q-2eM8wfmlulonXuX074iq--Y3mYXatPC278s0XWlEctAwqa7Jny3ftJUQEZdyYbKWwsUxwn4znY9IdGRakRxMstRczDx73aednLMCW7t1-3UnEEdy44SAQ0mxCkdSV3IXyHkqogRTLT8lA4dDUMh0MJQgWf4SacARydw9cr6XF1zayZDRnxlq-8yoXY6C4uyWj_W2zxCGShqaXsLyzJPpwGcH2cBA5qCAdt4eAgL75y2YIoSuQdT6_6Q1fw3dvctFO5oEqb8i6c9A1osPjpV85o32Wrq7D-HCnwn30QqmzQNGA7dxXF4tYKgi42b-6w.jpg",
-      "posted_at": "2026-12-02T14:23:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T14:25:47.750Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T14:25:50.760Z",
-          "price": 1999
         }
       ]
     }
