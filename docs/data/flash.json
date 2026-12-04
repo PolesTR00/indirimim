@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T05:25:50.500Z",
+  "updated_at": "2026-12-04T05:31:10.183Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Rampage SMX-R65 TRIUMPH Usb Siyah RGB Işıklı 12400dpi…",
+      "url": "https://www.amazon.com.tr/dp/B08N53W89V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 909,
+      "image_url": "https://cdn4.telesco.pe/file/kqdHd-UT74vI1PcGasRIWqC1k-9pA6jjOqzfEWkKEd0XTl6ZCl-0kws6FsNaanQyQiJu1H4i0RJD4vbAkYNDUrhpSHefSJC1zOKJwGEVHC8aiEOco7-Swqz9FFOS5X2DAE7lDYBFDZVDViTQVr-SGM-sOjduEAcTet10LVlhN5_D0ywyN2S5Qnqr817PigZ2oAZ95d4QZgZiWMmK380UvSSq5fPwkunkS85mRSyq23K3RkWBKejM2yYpn8P-A7KFNmrQf5Q3ETsnX7j48jpMZZJFQk6ja29il64DwzDlLeAetjLSk6yXIXvf5hygdTs1DCT2cvGUemhPubsBr8YIiQ.jpg",
+      "posted_at": "2026-12-04T05:28:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T05:31:07.170Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T05:31:10.177Z",
+          "price": 909
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Multi Magnezyum Complex 60 Tablet- Klinik Onaylı…",
@@ -3325,23 +3342,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 89.69
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0CNTV815Y?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1106.62,
-      "image_url": "https://cdn4.telesco.pe/file/A0OQopihzE0YIpAkPBuWs_X9giZLTIcma7v0ZXIf33S_qVU0K1vzxjdD6rQZtzIzomQ0ITemrog_Kx7r2fpebwoo94NI5RbuvCox2xCABZQkIZm7A8wGjK7jjsrsX9GF1P6vmMag-wD2b4NpmSPzlhwqD2JXgithPinKEhpGDSBLciTUrzNnGrpV3evUsHGthd-NeORR3_hoXWeZpAWtCrx9sSOpIjp6qUUwEWA5w2fxwvOql7PoyVDcPc2Mnd3REW8n2s3fzUMCsNju9EeA6BbDHbwxmgKqRLdj30Vas02m452UifA9ok9I1gLWQT3YWtfj70D0-dPCRqOr3imU3g.jpg",
-      "posted_at": "2026-12-01T19:15:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 1106.62
         }
       ]
     }
