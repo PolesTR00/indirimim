@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T06:31:08.989Z",
+  "updated_at": "2026-12-04T06:35:45.330Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo IdeaPad Slim 5 i7-13620H 24GB 512GB SSD 14\"…",
+      "url": "https://www.amazon.com.tr/dp/B0F2N491WJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 50492.59,
+      "image_url": "https://cdn4.telesco.pe/file/qdOKdpV_dfwFjaL8IpGjZgk-ztd-AVUwXNLPeQi12ifGDQXZPLut5PxwQRp9b65iA6wSfTQaRgdCvJekzzSAwsVORTcSJwhilhFFks9bA4l62b2zehuQUDCmeJ-lt5HCNINwl_1t5qgQxXyRq34ferOgHwFU0TT7ann8iZ4viHWBxB5pRX6wr8eB_bPWQmk9UYDioVpXC4-EtC0TWzGYOBpliRGQ_YzuvIbQp8pFsnxKKR5Z6ZoertRRBfaPdKQcQm5tbmFi2yZMl0__kQ3N9c6bdg1NiCoEPE6VWkU1O3Yd07SUj_JZfeFYCx8WsxkODWsqfdscWrPNf7K1QtLKUg.jpg",
+      "posted_at": "2026-12-04T06:32:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T06:35:42.313Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T06:35:45.323Z",
+          "price": 50492.59
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "AC&Co / Altınyıldız Classics Erkek Siyah 2'li Paket…",
@@ -3328,23 +3345,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 1150.99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "AKG N9 Hybrid ANC Wireless Kulaklık",
-      "url": "https://www.amazon.com.tr/dp/B0DHKHZ9Q7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 11799,
-      "image_url": "https://cdn4.telesco.pe/file/QNkWQxYrRQpqu-UkdoyeyTTJtUfaKrbdSDYh9WCtrjcvwOEMkKL0-iOh55KbvBgnNvsk8w3XZNsXPPtrksZIbAgD5LyXBY1Osj4SBYdvKxGTUy__pPD_rSCs2xtorAT3F2xQiBsWH-TWxQq7gHgZPhzs4RQXe14wsfgSa1gW1AxMR5YhNlSc6IxZqv4RQXv6b3mg0GmeAzjst2_mZSbsqeK1w97LBcIMNsG374P3qNnUAcnDg1RG_hbDfO4SOXyRuuUpoFnJhBxrF4rhjd5dJ0a4NZBJeSxMbOC0bg4nS4IIArvBJha-dHVlUBNBvqDCu77l4h9i33HVFnr67Fid0w.jpg",
-      "posted_at": "2026-12-01T18:57:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 11799
         }
       ]
     }
