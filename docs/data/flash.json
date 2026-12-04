@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T10:40:55.180Z",
+  "updated_at": "2026-12-04T10:46:01.127Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS PRIME A520M-A II/CSM AMD A520 AM4 DDR4 4866 DP…",
+      "url": "https://www.amazon.com.tr/dp/B0BZLRZ694?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3639,
+      "image_url": "https://cdn4.telesco.pe/file/ggCV4tCdRvTQaCk0kZtOMYr0kr0IYAR0DxwtezuejA2ub3GpiL_Y-z9V1xpSKHhg9SEmZ6au1n-nTh4K0i6UaXhtVBC5jbVk-fv3KQTY-crfggGnXvMvY3ntPtZzkc-yUS9XEKFsLiPnEPG7ywhFQT9M3JBe4iNL4YxrPzArgguh1dLmQ1Qj2zXu3usnC0S9AqCdOEJBqwrOUMVDd_6mqHcIyQp_Y1ikohWjgFg1NquXyFiuowz5ITsgGdF514nBLQ7MlzslHRbGvJlvive-7uRhJtyfH2RCwDpo4aFrS67BhNFY_AssF_VhsrGcO_70vF6H75fnl-k-rdCXpDxjRQ.jpg",
+      "posted_at": "2026-12-04T10:40:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T10:45:58.103Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T10:46:01.120Z",
+          "price": 3639
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson V12S Detect Slim Submarine + Detaylı Temizlik…",
@@ -3350,18 +3367,6 @@
           "price": 11507
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Daily Collection Filtre Kahve Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B00R04CAH0?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/ktjvEPUdbJO-zT6Sj6P7WB1ark-C3gOvPRsn8Iu4TIndOVAbiMn4Sbw7wJVlwxAg2Npdd4J-gxmi9bxbaUDCFfkLCvjC89hqRMw_yrRZwMmXWilZ5FHWZwus1L_kueeC5y1W0PGubbOARhRA8DN6O5XnvXs5dmV3nd3gX17FoH_A6IG8yg_6NEO0SNLDYulRE64WRJqC-RCiRsNQgixB2RLktCp8O59GFWME-iFOoh7JTai1JoGnqk5DQZC9wbesqYUVK_i69gz6-RCEH9tK_6sxamymxG5hjVCx3WKPmcElXcExuUGXzeQ5vX9lB4YDioYOOny1gsN8GsqxUzmR5w.jpg",
-      "posted_at": "2026-12-02T09:57:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T10:01:17.885Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
