@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-04T11:31:10.244Z",
+  "updated_at": "2026-12-04T11:35:44.611Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Remington Erkek Elektrikli Tıraş Makinesi R8",
+      "url": "https://www.amazon.com.tr/dp/B07G72QCYK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2265,
+      "image_url": "https://cdn4.telesco.pe/file/aiY-fEFCwaAFEPa5HUn1ePoqBzvtXGN8ySdxIoRWdSrkr5G0AA1ol7KlXUGu7I3PlE33TymJh8OgtMUZMEeQnQGXfSHSajuxHy9jwbHeUgOBJXE_stjT08F1AOtz4PhnBMDNDqrrR44a-o2Ha_G1Lo7ugwY_yQczzk7O61sN_R5k_CyMJsAc5nN1YFAdLJ09UBh8MoUU74Yzb3-ZMmbeInHQJstxDDQvk1Le2ryBOtKPvXTahbP06jbxJlN9nWaB8JLMcl9sYY1VDF7cmEZqpyE-oMz2dgr6tAWQOLW_p3p4rQDbuBxfdPGGnFjAPWw9KVWovEyXpH9uwwq9vAGk2w.jpg",
+      "posted_at": "2026-12-04T11:31:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T11:35:41.600Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T11:35:44.606Z",
+          "price": 2265
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Yataş Five-Z Hybrid Seri Roll Pack Ortopedik Yatak…",
+      "url": "https://sl.n11.com/n/vCPEBLX",
+      "price": 5600,
+      "image_url": "https://cdn4.telesco.pe/file/aSCnWPb7ahQhNX1MRFcX8LMSc1lkIiIpl7SZp4Q8LYOr2dnIIaIIrYvWmgJk_PQuJdV3epwHMS9KDBbtCL8akLTlkqQ67j9lbZay9iGLSLZWaQUtOlQjYKceDiobvf7cfjb6THQC2xc_fzhFRfi4JswMw4Bmkp8jRh0-peAgNlZRNOdt6977hjrBPMxwWvGK9uDr30lckrbISMCkGmlrRiOLmn2ES77H5VQvlv4rRbbIjLvVRnRAiQJcruwIYGPRrlRCAZLM1BMer4IPsX4EWAa4lKrp1hFPtOBNES9yXiN2vePiYVk3_k-9nA25ZsZ2du9qfaTmbELySGusmQx_nQ.jpg",
+      "posted_at": "2026-12-04T11:30:21+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T11:35:38.315Z",
+      "coupon": {
+        "code": null,
+        "text": "sayfasındaki %12 lik kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-04T11:35:44.606Z",
+          "price": 5600
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "adidas M BL FT PT Eşofman Altı Erkek",
@@ -3356,35 +3393,6 @@
           "price": 487.99
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Toshiba Canvio Slim 2.5\" 2TB USB 3.2 Gen-1 Silver",
-      "url": "https://www.amazon.com.tr/dp/B07PBJSRFD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7272.55,
-      "image_url": "https://cdn4.telesco.pe/file/pTwDzTsKpC3caDGsNuxafUeWp98meqSfnYibotIMAjL1ZddJr8Tl_O9BQBgZul0rJpPW0x4lmy5Rp1W3CwZAo9t_sOJmXD-Sx0qlxjEGb9Eltf8zG6hSv5s5DP96IR-OguyXVYPkydhLIEykoy2UgQKzuBaEGRpAh75GvvJKat6vOmnZ21vUlTz4gPIGV9hQ7eSL23fp9SDfP_Nix_sscqc74lR5FUnF3v9jvZUdFxU5b5hD2x_7glnkeGgleGuOwYNSvm_WjE0w1tc38PZYIQtMPk-uemm3scF1xdbekNffh6apU7xXjoHEBvw_Hbc7GdTiMu_naomYFhqk1P7Sng.jpg",
-      "posted_at": "2026-12-02T11:06:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T11:10:53.706Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T11:10:56.716Z",
-          "price": 7272.55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Toshiba Canvio Advance 2.5\" 4TB USB 3.2 Gen-1 Yeşil",
-      "url": "https://www.amazon.com.tr/dp/B08PPSBF3M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/XfbVXDzkfZ0-o2mSmtZuH7wA4rsXwIJ3_KhdNbnlI0LNJkSkFFtkaSut6tipg4bGedHMUIN3dEYQjgB5kUc2vLWUJ8oYv1yvTWpnfs8hh3mC50wH5YRYhLHTl1vQ-4XFJExxEyKr8xvCOvHafgGATyV1MwmxlIzYiVaBm1Ot7lJ4iGg7gzZyR87uSTZO3AvDP1KNb5EJ7LD7E0eKyB2RQLZc6RIFHSix8-zTgQu7tZLqXdC52UIrNZ-XRE3Sdx-Zc0_AVDJ6ssL0L5uTd1th49_qG33ohtb17u0NqfcKisg79CCitzCaGkZ0bUgIZT3jMR8ATbV5uC0yy_4-OYNjpQ.jpg",
-      "posted_at": "2026-12-02T11:03:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T11:06:01.048Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
