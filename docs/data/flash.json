@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-04T11:25:43.471Z",
+  "updated_at": "2026-12-04T11:31:10.244Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "adidas M BL FT PT Eşofman Altı Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0CZXR84VJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 894,
+      "image_url": "https://cdn4.telesco.pe/file/Q2l2wuK7P__H2tVxE2jk1Ylpi8dLRFG39wjopBaOOoaudKa-Cq3mRZ-2RsBbm53b3QaKtpkz2vtwCP8BP-6768n_feNZm-M5fetTCTZKmyghVtvz8t-Rsn4l9svbrd8n0lydd1Tyly0f9BOIGdqM2KTbRRDLoUycQxS9OtrIdUXde1T2aqggxokTPzTzJS5Z3k5J8zxfFEJzNNOXykM724tqXhymFXH4DCJLNgfozDIHX_ozUWxVvr_34ZZ21DeriuOCl_nipOOKED8b8XQu5J_G0kRQU43iBLYZcN7OxMoYt-h6xByYeZ4B0WnVRXnsb9EJWr5m2D83HGBSrwvqVg.jpg",
+      "posted_at": "2026-12-04T11:28:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T11:31:07.234Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T11:31:10.240Z",
+          "price": 894
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Yataş Five-Z Hybrid Seri Roll Pack Ortopedik Yatak…",
+      "url": "https://sl.n11.com/n/vCPEVCZ",
+      "price": 5600,
+      "image_url": "https://cdn4.telesco.pe/file/Kdm5teJ_9VcAxWm9Rj3gU4gwEB5AcH9fx8usM0dnSpr-wm7QDNv9-HLzz8nT1tz5vDpQKzpl30KnuqRJKTOsmYBJ9_UORjErktkvNwAkBKW7b-RwuY35WO8YsP3No0n_Qpk320BKzTAmdnnXWqGnRsaM5Do_Vs6DoIYTowyA-N024SEXbwjpYtyxioRv3sq4fkyfLKnUSNeESrvrTdrnX3MI9Pw3-hc8Frd50NloJvh5E3ToRmGSR97u4vI_SrTYFAaL0jkq4Vf2e1Gqa25t7haPj1rEql20johcggauwJ4ycvJdPV3Xab_nTVz2KaZkqY1hOWYrhc_eVlgReMtuwA.jpg",
+      "posted_at": "2026-12-04T11:28:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T11:31:07.234Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T11:31:10.240Z",
+          "price": 5600
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "HUAWEI MatePad SE 11 4GB+128GB Tablet",
+      "url": "https://www.amazon.com.tr/dp/B0FYPG2XVJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6599,
+      "image_url": "https://cdn4.telesco.pe/file/MH9iTGFmf1-VQftxyN3j6J_x_ttjLUDZHs2h0rNg96XgKMUYXEeZ9UVZXJtSEPbQ_M6dMZe-a-MskOSbJso90O1r7ywAexvl9wc0a-JYVdsl5qV81SZC5dcfUnZBMFpDSezYSjCsM1hPw6S1X76hEz1ev8pXAq3SrJw80pvrcdwCgBeenaLOon1REyWwBXatxI7-ICwXQf0Ct1TmXM7cw73AbscP13KZJaYl8cwuNwa_oul2jQn2GWoOpa-vn-iQ4dANow7_EzX7tpldPRvL8vs0PFMqegs9aqymXFBn3i3Np7we6XstKv51EIYTlQieeomGLqqPjtUUbuyap_c4Cw.jpg",
+      "posted_at": "2026-12-04T11:28:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T11:31:07.234Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T11:31:10.240Z",
+          "price": 6599
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SanDisk Ultra SDSDUNR-256G-GN3IN Class 10 UHS-I U1 256…",
@@ -3327,42 +3381,6 @@
       "price": null,
       "image_url": "https://cdn4.telesco.pe/file/XfbVXDzkfZ0-o2mSmtZuH7wA4rsXwIJ3_KhdNbnlI0LNJkSkFFtkaSut6tipg4bGedHMUIN3dEYQjgB5kUc2vLWUJ8oYv1yvTWpnfs8hh3mC50wH5YRYhLHTl1vQ-4XFJExxEyKr8xvCOvHafgGATyV1MwmxlIzYiVaBm1Ot7lJ4iGg7gzZyR87uSTZO3AvDP1KNb5EJ7LD7E0eKyB2RQLZc6RIFHSix8-zTgQu7tZLqXdC52UIrNZ-XRE3Sdx-Zc0_AVDJ6ssL0L5uTd1th49_qG33ohtb17u0NqfcKisg79CCitzCaGkZ0bUgIZT3jMR8ATbV5uC0yy_4-OYNjpQ.jpg",
       "posted_at": "2026-12-02T11:03:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T11:06:01.048Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Toshiba Canvio Advance 2.5\" 2TB USB 3.2 Gen-1 Kırmızı",
-      "url": "https://www.amazon.com.tr/dp/B08L16NM37?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/uByGvU_4SA3CTFypfsCn1cPz2yAPwgfK7YXl2irj3qmMjuO7kQp7KekOLCm_t76jxZdfSA9jqOXgdCRS0U_IYrO4BGJXyNJ0Iie2jMlEsdJb1J3c3xEIbzxj-GYS2jVD8fxXTFC6ZFpojSWxZQRs1SCwv5Aa4OG0x8se0ZZ4tWMUaKwXDzUj-RMoRWvMXhWPo-x5cXtZ6egt60ooi-fUo0o3LKmWmy4L9hCyOHdUAMaoGpl8zCz_eltNobx6al2GQT3bMRuWJUuPm4Yd_qmYdVS_756_Fcih34TuROs-B8irGobEuK4KE6i6x27BbTlenKz_XD1omPP0HlwTObp1kA.jpg",
-      "posted_at": "2026-12-02T11:03:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T11:06:01.048Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Toshiba Canvio Advance 2.5\" 1TB USB 3.2 Gen-1 Kırmızı",
-      "url": "https://www.amazon.com.tr/dp/B08L18Q97Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/eWLAVrYIzTMRiOH6uciFTjEKJcj_JsXyJk1K54FLeWB99tSXU_Efl-EO_6lGfRKOY9JLUds6BrOPHUkj1nz86w8mnkwaNOoCYJO5ZhaY8UtW3aYzt14XAZ6x-NGzpFYNY6n4oUv-V0xLS8RTWpJCbhmJBuIMA-J6JiSrzYOcv_GZ3nTtlhcLxi4gfGdHFF_aEO9RA5wUtX1SZiFZO3vDXDRuh7B0ZsDZmGd3JQDUUzEKI5N0mqL0nnJp3MVVukh1TPy-umoEf6xCVeSyYYgnvfEQobtkrWs1X4K1zAGghsYkBYUtRWE-pIWsOTrAFAqRoBS9QdP0ntDkMMzyGTN2hg.jpg",
-      "posted_at": "2026-12-02T11:04:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T11:06:01.048Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Toshiba Canvio Advance 2.5\" 1TB USB 3.2 Gen-1 Yeşil",
-      "url": "https://www.amazon.com.tr/dp/B08PPT9CYB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/o7KcIEKee_hwO_Paw4VrjdMOia5FMaWDTM3UJU1Gh6ECAV8HAxUvKbcXquZ-3A-mX6XfwGPKtpDvwfIHsI4vf1w3W6xAx_6_sugobZ5VVZlm284Zp9NfgmLpQjIdj9baM0IoLM9QIRSZMMtMfLnHkpcEruumlvVEH8g1vj5cYAYXwWWu9JXuJnav0uCngv8YHWzUYOblL2VcRuoF7VaX-pOrFRWQmxIbSoGqGpkuk5XxZ-gJmyWCAraN3YVUT2JVS58tYk0XxFYAUnjKz3r-r1rT39lUf-qKC1tN5q6aPrxylKv5tKWj2WPwh217jjJJTvPm003DRcbqvD3zWcrxqA.jpg",
-      "posted_at": "2026-12-02T11:04:18+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-02T11:06:01.048Z",
       "coupon": null,
