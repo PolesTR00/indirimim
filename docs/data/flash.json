@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T16:10:53.945Z",
+  "updated_at": "2026-12-04T16:15:57.156Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "BONTEC 13-32 İnç Gazlı Amortisörlü Tekli Monitör Kolu",
+      "url": "https://www.amazon.com.tr/dp/B0CKPC6YM3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 769,
+      "image_url": "https://cdn4.telesco.pe/file/spcwMIVVvpVQTlK8gbTodultFRluh0I6QBCsCYvFwb89wWtZmPdu4-EfeU3DicRBno3nqJR0XMg7E57aw6QdgatSYHWPjDx2dCJ2rZpy-TMIA8iM6xlKnuFgH6rFRZvI8M6a2u-VAZtvvMluWWDJxjjCRLtRnhQ9OB2hVNeM5SPCCS0BStqWRiWhDpQfKW_kSJ-q55c0E5IipWsnh1oehJ_Dic7x4YsEf8D-IZdOnErirpvKhS3iZCMQaPmJ4RIJ3MtAJDVeLrl4xRToy6EiQJt__d_2f6d_p19CItLLYtUp3Ex5wxISSYFVHOXdKnlK7tMX1hkfL-j4iqK-zn3n4Q.jpg",
+      "posted_at": "2026-12-02T20:05:22+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T16:15:50.760Z",
+      "coupon": {
+        "code": null,
+        "text": "anında Ürün sayfasındaki Kuponu aktif edin."
+      },
+      "history": [
+        {
+          "at": "2026-12-04T16:15:57.151Z",
+          "price": 769
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary Food Jar with Spork Yemek…",
@@ -3388,23 +3408,6 @@
         {
           "at": "2026-12-03T06:41:00.983Z",
           "price": 499
-        }
-      ]
-    },
-    {
-      "store": "amazonozel",
-      "title": "Komili Lezzetlik Yumuşak Natürel Sızma Zeytinyağı 2 L",
-      "url": "https://www.yukarikaydir.com/migros/DZYGmIL1e",
-      "price": 409,
-      "image_url": "https://cdn4.telesco.pe/file/iuOptHZdn4eL3zB6QGWbipavBI-NzRku6Rz75RYq7X8L1ocJvIXUe4p_VQOAYzMfHkLtTGc3TNGP-mW2XAF3VE1fYpP9YcLALUYSzKCfQvZZFAi5cOJrykosDebbGDLYi5GR31HSaT6tps3BO1vZKpyynG0RGNdY5rtrvrNZYcp_Au-Xr0QjG7CwScQpRrxNy4L2S149JLpuuP0yxfOkmS4ovb5W0oco7r9XGRy0DAX0JEKdsh15JDROvGX3rbPOq9NLAtV0OAoHDNH-BtkxTybDssDHDArEw85VNHgpWKdsDbH-0jVGnL1ZH8BGmh-BFgDFfViXoOA68voXrr7uRg.jpg",
-      "posted_at": "2026-12-02T21:20:55+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-02T21:25:45.708Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T21:25:52.002Z",
-          "price": 409
         }
       ]
     }
