@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:27:56.961Z",
+  "updated_at": "2026-12-04T12:37:12.875Z",
   "products": [
     {
       "store": "troy",
@@ -393,8 +393,8 @@
       "url": "https://www.troyestore.com/teshir-apple-homepod-gece-yarisi_215284",
       "price": 10999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqj73da-apple-homepod-gece-yarisi-mqj73da-638545022628930197.jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-03T14:20:52.064Z"
     },
     {
