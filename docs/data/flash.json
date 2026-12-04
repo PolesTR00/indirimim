@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T14:35:47.076Z",
+  "updated_at": "2026-12-04T14:40:56.466Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Listerine Total Care Diş Koruması 6 Etki 1 Arada Ağız…",
+      "url": "https://www.amazon.com.tr/dp/B07FZZW7GN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 79.95,
+      "image_url": "https://cdn4.telesco.pe/file/Y_gj25DeXtqeknKGhvhD6aA808pKiZEp2NwpyQtdS4ujHVXlBFEVVIvhRiV2mP89N4SqRM1SPsJwcL-QWQ0xYPjbexHGyMmW77d7HcTtQgtOo1e2aYlSsoGtJKn0o4rrBflxtxQiduf1ZSItt6MmiU-Yjq2gJRmZGASvz34DbQUyTE6b6hOAn5HCTcPO5N3ezmSy7it2B4m7XXXQ_3mGR7PUKRmG5Zig6X0DUV1rOrstE87JjOnc8WAiUNjzouyjXkQUYKB4yacKDRer1FROA4MsyEAsXJQyqeB_w9MKk69Z_UTa8buOa3MRywdQpQdCllPcZAzWsRYxwN4Xvpk7nQ.jpg",
+      "posted_at": "2026-12-04T14:39:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T14:40:53.453Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T14:40:56.461Z",
+          "price": 79.95
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Gourmet Çelebi Çilek Kreması",
@@ -3395,27 +3412,6 @@
         {
           "at": "2026-12-02T19:01:48.609Z",
           "price": 1862.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple M5 çipli 13 inç MacBook Air Laptop: 13.6 inç…",
-      "url": "https://www.amazon.com.tr/dp/B0GR1KVLC2?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 56210.49,
-      "image_url": "https://cdn4.telesco.pe/file/dOW0kT4WfaO4lEdh9hpITsAbywHg3qXxazTS0czG-jAHYcugUp2JEEPEOmu98fc23C7c8ivgZxM8vISLq1azIT6VFIXoZzLf9oNFhxRSgCrZ1tT0NbDTH9WGDzA3JV9YruA7pD08X_TPkvEMgLXlHFn_YOZDRRfpkwI2jkgoYI_FHixG7LRh7w9urqtzvJYPA5gEd8zj2HO9zp2vWfn7x5FMRFJuumzVEcopV2FIz3zv5b2gIsKFuMnISw9eZAvWPgM9CSNw5iX7lmGWvBWSu_s_eOhGcGgLt40iXymhRUCtZ_dda-nKo7j9JEqUXdJErR3zzvbnxH2-HldVzSI21w.jpg",
-      "posted_at": "2026-12-03T19:31:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T18:55:58.589Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T18:56:01.601Z",
-          "price": 56210
-        },
-        {
-          "at": "2026-12-03T19:31:57.747Z",
-          "price": 56210.49
         }
       ]
     }
