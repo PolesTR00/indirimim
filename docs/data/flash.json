@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T13:41:00.432Z",
+  "updated_at": "2026-12-04T13:45:53.307Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
+      "url": "https://app.hb.biz/Nu5qXAlZKy9d",
+      "price": 126,
+      "image_url": "https://cdn4.telesco.pe/file/dvp-CV4Xr2VMoEXIPvHLM4kJa0-MtybRtCnNxw549x9rpKF1S1_tYjA5a3YM95a3NvtvxkWCdJZyCUsTlcPEZ8NmVSeYH_IFGL6hyFWHQCNt8HeKnIOTBjDB-fqvESXc2ExUkcdeLUBN5DbrQxyyF9qhD4fPqbhrN1I6_LMh0tTZiJgCcgHpdhlD1ncs-F3RoF2WTFdF088n5nVklas-T1nqAuCd70YaDrSj4Per6Osa_sx_PCyZMzkyIt-wh8dOQCtNeVyl8e3CdlZIcKsIjPV3SjZrKR4gA91lj2-WaI34pbi06Atr-mGxavUUdN7pbO4Q_IK6MOVMM6K7L7mJlA.jpg",
+      "posted_at": "2026-12-04T13:40:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T13:45:50.290Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T13:45:53.300Z",
+          "price": 126
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
@@ -3384,18 +3401,6 @@
           "price": 247
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Spectrum LG Somon Hamsi Yaban Mersini Mini Irk Yavru…",
-      "url": "https://www.amazon.com.tr/dp/B0DNMQ22WR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/TQraFmBewQ279iUvyj9ZyGralMzPoKMAS1jmUi3VRsHHAEjwYDG2kKumTgnCwZE5KJRA0FrApEh9lAZWZx8jFI8wukCs9J4Or8VU9zViXFvrYy7U8an9DpqXDBr5ixJk13_WOxWnZhDBFaHE-YcxYnHxP3twJ1l2PrShR7SGhsvUPt8WNhwb63kHxqtqwJjIOCLy89SJqEnm1EEFPfNE_fS5vfR7h5RgfUZ5em03w9dsJoJTGCK38kl7A-DdbDwsGfuk2sQ2OUqGbHjXFi3DvrfR-MMWubwYNzaL2TqEONhJ2rAbiRUe-14uwG7Yr67wonlMd2apKySO6vafd50qgA.jpg",
-      "posted_at": "2026-12-02T15:07:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T15:10:52.383Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
