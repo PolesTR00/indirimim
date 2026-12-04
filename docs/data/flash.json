@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T19:01:15.943Z",
+  "updated_at": "2026-12-04T19:06:05.546Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karcher SE 3 Compact Halı Ve Koltuk Yıkama Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0DBLD211L?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 6994.6,
+      "image_url": "https://cdn4.telesco.pe/file/iY2Ayi5aTYfLo3d8ytCQ92BioOYauvYKhRWoeJHieOONvMZGH35ilpaxpT3Cjy2U3UuaMG6aM-G-qSqCEpNVjw0FJEn1zbJu_9Eq79NbgvC4iqaJsLy-1PsybIk5Atls4zYYb0lKbhMY-7vlusoPn1i7Fxas3bunsni0xkjOa713PqhRx_bI9m86p58pFu5EIGlIDNnpuBV213c0Ov7JwymSu_FV2eR-CLNc_Xo-rkF63jx-JNjRLdXE5YoxzKV1oXAzK8QfQqt9854vrs_DKgEwp5lM2EwtL_mu6DF4a5I1rfvsAJ4KyQofmU-8dYLylrubszlJG6QbdAqRRJySPw.jpg",
+      "posted_at": "2026-12-04T19:05:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T19:06:02.528Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T19:06:05.540Z",
+          "price": 6994.6
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fropie Elma & Badem Granola 360g",
@@ -3395,23 +3412,6 @@
         {
           "at": "2026-12-03T10:20:59.131Z",
           "price": 879
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home and Garden 06039D8005 EasyDrill 18V-40…",
-      "url": "https://www.amazon.com.tr/dp/B09PLLHS2P?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 3539,
-      "image_url": "https://cdn4.telesco.pe/file/hxEc6CNSGqsHhI63Gg6SEbucddf8OisAhEF1X1LWxiMF7Whu7MFq1GFJKQDOHttRzQUChOCNij2ln9-k37RVeTC1tmHoAbQVtj1mp7NfXcvEpaHbsxyzkdthfFtVpsxId2h1PLOQ9cxcT5sPyNzuMMkI_fVLnwIYY8M--C9-Q5WSOC7ZUlXSoapVt2i6X_Q2Mhg1vXDKpKK3RB05xEpomjIIyy8IE0TxfBJlQjG7h5uuUlIVT9fOZ572-QSta-cXV0_m6YN5Lys3Zo3j3CENBPh4rKMeF0fJNcrPTFfB4fv9NHtGw8ORj3z5tjhlDMA_P36UwyAYw7Y0roqJckWd8w.jpg",
-      "posted_at": "2026-12-03T10:06:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T10:10:54.261Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T10:10:57.268Z",
-          "price": 3539
         }
       ]
     }
