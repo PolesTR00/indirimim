@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-04T14:31:10.270Z",
+  "updated_at": "2026-12-04T14:35:47.076Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Gourmet Çelebi Çilek Kreması",
+      "url": "https://www.amazon.com.tr/dp/B0H6K64TZS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 80,
+      "image_url": "https://cdn4.telesco.pe/file/jgA2uRYN_hSpmPYLc7R7pGVLZBt9XmXP2zy0bm_ux-aK8YMk4R4Vp9kP4acQbe-yPW5OD7-VcM2MM9MCgqkGsumz_GN-JhMmEBYKKm2qdN3kyy4YPkWw2Ao4cohdEptFlBMp9LStUYPUcdlgfnOOupTZRfxYNDx1gdjFGpjSu0mH5NPovXn140bNPS8ngZrhycUW71fTCxj3DPwd-ZdsqZ9F8ZlcMCIOFoqi80n4vS1dq54ujzejVJlQC_75NsYtwOGNelp9QrCE65eSEA-1DllmC_-645E2Uo91r2owfrborA5ltf6x34bzyYKbopLv6tfQU5TNNwzSuLauNjcxZg.jpg",
+      "posted_at": "2026-12-02T16:55:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T14:35:40.815Z",
+      "coupon": {
+        "code": null,
+        "text": "Ürün sayfasındaki kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T14:35:47.070Z",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Papia Platinum Pratik Mendil 125'li",
+      "url": "https://app.hb.biz/782w9GAMhvhA",
+      "price": 27,
+      "image_url": "https://cdn4.telesco.pe/file/uV-eSAZ01gC1Xp67KJRsmPbEjW1up7OYmlDWn1yYi-S4pAIS75HBCMU37sXJh4vnDI5ZVwRBNKDahs0PCw1gMI7P74srWU6Ak8mga3iDNwxs0wsx-uqL-PsagIXtTgvlynodS5L0yc1opoL3P_M1sUfbVTi77f4BqxMr3sgnYoJOsYJbmWPRFHY3C-4XGF_P47dNVdifrs4alIcdCTaDwFj3qD_PzlmwS1fZDghLFVh2XpSr8LdgsZJVUQur95tEKw6fUDuzyvT-4IKFxSqiQtbAcPapwrRQ5ep-sfJqhlZUBci86W47UurkTyq3c2l8nmc0-S1h74hsCQf74Pp99w.jpg",
+      "posted_at": "2026-12-02T17:58:44+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T14:35:40.815Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T14:35:47.070Z",
+          "price": 27
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sony ZV-E10 II Vlog Kamerası 16-50 mm Motorlu Zum Lens",
@@ -3381,35 +3418,6 @@
           "price": 56210.49
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quencher H2.0 FlowState Tumbler 30oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0FPGS4TZL?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1157.54,
-      "image_url": "https://cdn4.telesco.pe/file/trrpD9zfZHuuBoL7uhfV167DR9dIzOhxy7T7aT6elLd5NjmbAM7KJhWB1O56Um58SrgMLtySX75_kO393vcKhj4xI1eGDAfoUZTLNb6WNbR04rOC63cbVyZDWyo37U3YoWSonNk7xHPD2Qcw7hQQEKDP6-5JZL-eMaJwkj7vI7tb-8ydMdWGJMGcKkObQOA0ipsZ79RNsVj8JcZg9ETh0aw506l4XPaS72Td7Z7AXeuEzIxkzuVZn_pzABuE3uzDqZBnVjUzHyXEZhAssKjjwmg1MPyg8zNdqmmvVDEi_fBYIeoRaAACzLFhbVvW0ZJkADGxSac3Ke18bWhqE552LQ.jpg",
-      "posted_at": "2026-12-02T18:50:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T18:50:55.829Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T18:50:58.836Z",
-          "price": 1157.54
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Xiaomi REDMI Pad 2 9.7 128GB 4GB RAM",
-      "url": "https://www.amazon.com.tr/dp/B0H126NMYK?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/GPWVC3tqxD-V0kYthriUhojcedWbtFbJxyNI6ZS6nIFnNM28pTMBvZrMhvNGw2Vgg9jjoVrn9wZGErym7I3BJ-IuniGV-2CZDG1IqKiWCuo-VBQuVZIPkDzuHHg0Ee_t1wW6t2ZzvXySb1XDUFu3sksNBdZbDc1hs5eDAKGrZA_VQ436vRQnnL7JUUbk9IIPHTWc8TedF8YFjEKUR1vYjgtt-Y36UFBqpdp1BUXJyRQsW4_Z_zz2RHFccSwqcsPnCwo3K6ilUaAKXbzDzSo6wTO_Yko0H9eo0jLftwyTalOPvwwIztcIJ7eov-gZVdNcWJ6Ozl8yZUaS5rs7rNrbMA.jpg",
-      "posted_at": "2026-12-02T18:50:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T18:50:55.829Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
