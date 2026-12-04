@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-04T18:01:16.165Z",
+  "updated_at": "2026-12-04T18:06:00.811Z",
   "deals": [
+    {
+      "store": "AMAZON",
+      "title": "🎟️",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "price": 5000,
+      "image_url": null,
+      "posted_at": "2026-12-04T18:01:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T18:05:57.792Z",
+      "coupon": {
+        "code": null,
+        "text": "━━━━━━━━━━━━━━ 🎟️ İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T18:06:00.805Z",
+          "price": 5000
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "📣",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "price": 5000,
+      "image_url": "https://cdn4.telesco.pe/file/qVUkO_yk4a7H3-ZrzNWxaOwD4Ub9tJ7WmvJU88ewHsSK9k2klYv9kvZ4wGEO_8Q5iE_l73wrlPsFwcvmX_KsuvodQHL81VJnsa4-oDuk7nX-BA6U9h7erntKsNPBLzQk5USGiVtjost6JTnZ5KmjDsCfp6QwCGR1n8Id_qYA_7tehcNsXNwhwz6oPGyw2kAteijH7CYLIFqivF0HpwP8VIJFAG6Hf6jKcDUHYl6kNA8pB_ai8Kzfj0e9pQPqY2iW63Ag4zoRX-dFZzBnY6QeC0dQiNHdUd30CUXUyG5c8L_lkpiR9pKe0RTUYV-BEQQG0ZMDlp7vrv_6KSBzfsR_WQ.jpg",
+      "posted_at": "2026-12-04T18:01:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-04T18:05:54.452Z",
+      "coupon": {
+        "code": "KAZANC500",
+        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T18:06:00.805Z",
+          "price": 5000
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI MODERN AM242P 1M-1223EU 23.8 FHD 16:9",
@@ -3372,40 +3412,6 @@
         {
           "at": "2026-12-03T09:15:58.865Z",
           "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ibanez GSR200B-WK GSR Serisi Bas Gitar",
-      "url": "https://www.amazon.com.tr/dp/B01453BSRG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 15867.64,
-      "image_url": "https://cdn4.telesco.pe/file/lHw4-5W2eOYYcyW4bNqiWBzkFZIk6V2fg7Epfokx6MLuhzoJzEiWjKtZYqu0doFdpwoiQuUDw3wbsqqaywyk2_htysaoUJZBU_6GJTT5Qnrj6Sx1n-LqSwUddTJAvpPMK_rpN1c9zj1LAiiewVUua6AEKa6ljpGzJZ7yk-76iSbb_3jtvvq6uxsHQ1jgj82Z6OazFo91rQWVxyEN4aXlbi11ZbCNH6S62Mt2d2iapMZnBryt5bj4jVZDQrj4a5U3H9TLkHuJsDh6XgU6JNu4akanCaXUITNDuBrTvT1I7pzD_dk_ePl92O3UFxgQqxP51rmXnyXWCCGQICR039Fx3w.jpg",
-      "posted_at": "2026-12-03T08:50:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T08:50:57.900Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T08:51:00.916Z",
-          "price": 15867.64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf N Serisi Agility Dart Tabancası",
-      "url": "https://www.amazon.com.tr/dp/B0CP42Y66Z?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 423,
-      "image_url": "https://cdn4.telesco.pe/file/XTaKylmbv52hyRmGlhOZnlPIxoh92YsRIK5K_B-J0aaMeIGsvAXYBvOqecrFxkHtNOzvR0DV5ClBvhA40Tt4pnc8uP1wxWXAJ4yG5yzDsbSBXpw1NQIN3HxAlHSHYdZtKClk6XEVM1mIHJ7rvTPd-vUYNaKBzI_mKn_Hkzc9hDGPUH8X6TnXMEdyIodi-cb_TiN--B2a_l7gPgyqNa2QtgzBL3nloLthgQiN9y7RrQeaPPf__f91QKi_L7n8BiRq63LpyLtNslxjPK1OSzH0c-L9uSP1V3jn8wlQveXoxriMkH_H-j_m_UPLkqGpyooDrOy82I825MlPKV8DJXej5g.jpg",
-      "posted_at": "2026-12-03T08:47:15+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-03T08:50:54.597Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T08:51:00.916Z",
-          "price": 423
         }
       ]
     }
