@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T05:15:53.423Z",
+  "updated_at": "2026-12-04T05:20:54.341Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MERRELL HYDRO MOC Su AyakkabısıErkek",
+      "url": "https://www.amazon.com.tr/dp/B0C599J2BW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1950,
+      "image_url": "https://cdn4.telesco.pe/file/ivba5YKNsKZK7c4cDfIDA7CzI1_rS-dkdCQ8abp2G2siDQfUlt6tyK1a3b8YPZPV1vJRAzqV9-1O92oT-K5Zu_QILvhq0QYAQm0hPRFM5se--_kjGIRIuiuZs66FuxkhxXu1kvK8b6ea2mq53nwD0XaLxgCATluSATookufavnxiVIXK6F_2V_dT8J3QJW-_PVWdsT2gJzBbfdmViggo72zvM2wPgtwSMy3V6szXepej_lNYpT4_Sb8_EW0v6GWiSITa2pE9X9jReXR4K8ZpYh8lsSq7QcBZ5QC-WotE6PjT4_wDuTWhxPxxN_81cAUsJCIFFQ-8orkgZuPgCxxK9A.jpg",
+      "posted_at": "2026-12-04T05:20:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T05:20:51.326Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T05:20:54.335Z",
+          "price": 1950
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Monster Abra A5 V21.6 Intel Core i5 13420H 16 GB RAM…",
@@ -3325,23 +3342,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 13999
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Tefal Fresh Express Rende Doğrayıcı",
-      "url": "https://sl.n11.com/n/vCAvrIk",
-      "price": 3849,
-      "image_url": "https://cdn4.telesco.pe/file/O8bWcFZqm6t80VrNPFkBNW8v80Q0BnOhXBCTciqNd8CPqNre3_QRZfdQrg5VnOwfBGVgsa489Rbf8yfNj65-fkZ6b9-k7swJJ7Pr_B5a1WP5mSxFAaLdN6e4wf7wbu6Z_fXmpFkCJnOIJN8FKaHwHjna-hwvSJKVZZMdd0-VsxvhHQksSwLuDykYzi7FkzS7mha0FKvUxoJbckZZ55d7jnaYfVQdd23K9bR9m2pGsS92B3WnC7VcAKpDnF1AGvCoGL4gowXVBgiqH9iuo9RjDHyWXi3bLTU5LWSow9Ca0QljV_WcvyGLn0IWYYPLPzTGQFfjHiEFQtcKP1rTtitMOg.jpg",
-      "posted_at": "2026-12-01T21:16:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 3849
         }
       ]
     }
