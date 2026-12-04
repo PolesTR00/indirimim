@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T08:15:52.883Z",
+  "updated_at": "2026-12-04T08:21:07.383Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
+      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
+      "price": 1649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
+      "posted_at": "2026-12-04T11:18:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-04T08:20:53.807Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T08:21:07.378Z",
+          "price": 1649
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Naturagen Omega-3 Fish Oil 1200 mg 60 Softgel Balık…",
@@ -3333,18 +3350,6 @@
           "price": 47309.05
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE GAMING A16 Gaming Notebook",
-      "url": "https://www.amazon.com.tr/dp/B0HN89CP5S?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/X5kRpphj6T8WKcYo0clQoGgdG53JQV_e1lBM0_VK_SfY4uU0yemHxk9Nmvu6fvS1BmVUT7SaCFdxZN5Jbsn6pozOA4Iu1EVZLk1Fb_gE5UVUq3xOXx4xm4_me3ZIxe_C9HdosxYGR90tmxNnzAECWWIFCKPjAA_96V-QMWeUGR3Oz_wHMIIPMljzf2Ns3xZsRuFGfW_a1F69LlHqwthlL65EO1lojnvw8q8m3kV1glYYVYEJ28nmQHInNgRDQwCdc9X1IqJJfpissKHCdCCid7d2bAopjhaWHXMDUcsPVhQ3FCCRKM_M8-MyE3A82-lLT1ZsG1izBF_WnBHvWmLUQA.jpg",
-      "posted_at": "2026-12-02T18:50:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
