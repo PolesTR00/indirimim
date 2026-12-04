@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T15:25:45.362Z",
+  "updated_at": "2026-12-04T15:31:09.249Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "REVOX Keratin & Ozone Şampuan 360 ml",
+      "url": "https://www.amazon.com.tr/dp/B0C8LPR7MG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 199.9,
+      "image_url": "https://cdn4.telesco.pe/file/l5PsJJjbjpgkPwqm7Vw_hgf3jqsUHdasBzzRnnRUkJclRovzGN2NcNGqndpiN8KfNDhoc4lWmuGGqpYGAmf0tSgsrqIFy-yYB12xXNRPxGAsMozU2i09tM5YvgmKOVJ0AfNEpzN9Zy6nctUyLDjrixYTWOC3W-H-oDPVhDpJXpcN9NDDbBNEXtZfArd2lb_tr5pnAE1dtby4gXY4O5tGKoMuXFXw1sKr8OVRcVUCBNTEX5JjMBcZPvQx797RH6unFnGDg3MkyRnnVvEEb7hAyLgCOCZko4nlyrn64WAXkUxCh5YoILYLpfIDjR_FfivPrFrE6miBfeE87W0wXJgf8g.jpg",
+      "posted_at": "2026-12-04T15:26:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T15:31:06.229Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T15:31:09.242Z",
+          "price": 199.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo IdeaPad Slim 3 15AMN8 │ AMD Ryzen 3 7320U │…",
@@ -3394,23 +3411,6 @@
         {
           "at": "2026-12-02T19:55:47.672Z",
           "price": 6152.69
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo IdeaPad 5 2-in-1 14AKP10",
-      "url": "https://www.amazon.com.tr/dp/B0GLP2FRKN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 47499,
-      "image_url": "https://cdn4.telesco.pe/file/sJbCyjD4R22Ebdweh9RHViiXR7ozLxq5c4G0rbgHPqaa-TcvsNB3lH3VnJv5BW3jP5zKy1blv-lgXxJRCOu7Af06z3g6PpyFv1Bf3fjhZz4r2ZdaKaMO2Ahm5x9leDJd1k41AbZm6p6Tm3ozR7tAiAF6mVQp212VqiZa_TJzv_FVbYDr62Ne245O_49M0SCg4f8a7HNmePIaKGFzbQoPv93Rk5NLcJBjXxz_4HwruZyDDtTf_tJX0HXPHz7v7pkMCx_UwW24UQPuTnv1m8pG8pXC7cCTXMeUor80BL5pyO19l5sqbfOlcoIDw1rniyUS-dMIniaVsEX3pmPJUZCMXA.jpg",
-      "posted_at": "2026-12-02T19:54:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T19:55:44.665Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T19:55:47.672Z",
-          "price": 47499
         }
       ]
     }
