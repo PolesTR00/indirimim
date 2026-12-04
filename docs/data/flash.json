@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T12:45:53.299Z",
+  "updated_at": "2026-12-04T12:50:52.348Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Under Armour UA M SPORTSTYLE LC SS Tişört Erkek",
+      "url": "https://www.amazon.com.tr/dp/B09WCVPHDW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 658.54,
+      "image_url": "https://cdn4.telesco.pe/file/E4zlFcFegyH0KA-213S931-i4yV1wJJ_uS6wjYUZ1LM_nUIm0t4NSVCKYelOirNZYPt3XmQDByrK_xMK6UCkA_45spCLho7XWl5yhDSoUFZgCafcSiTVUC_3izRkTJUdnDkl014WJhMU05VVeecqZKIvHprwTgHbBrAiHKZV6IPkGrFvQEAQtcRN5z-8OKoerPyXwTxjnHlLOIjs3r2Zq4K952R5rOPGIrFtkfhHFBBfYioPlnsItAaj5yQNt-mxfiSN0iYTGxuC-5ncHkXSa7AgI7CfAyIsTXA5Q8fWMDJmzwCFV-nsOn5NAacuUV0JQdb1AXWAGjSOAzrVyomBJQ.jpg",
+      "posted_at": "2026-12-04T12:47:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T12:50:49.337Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T12:50:52.343Z",
+          "price": 658.54
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -3377,23 +3394,6 @@
         {
           "at": "2026-12-02T14:25:50.760Z",
           "price": 1999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çaykur 42 No'lu Tirebolu Çayı 500 gr",
-      "url": "https://www.amazon.com.tr/dp/B00XAJTENW?tag=ozelfirsat-38063-21&smid=A9T54XC5YY63V&th=1",
-      "price": 47,
-      "image_url": "https://cdn4.telesco.pe/file/XKzAWTW6Jx3kLvln7h7rYRMTtZB_KO5z_F78HGIhfjzrUgpMvGzzohU0BsmizlvLDjnfKb9AX6cPpalUPcCAh8m7QSj6-IWwNXjYC1ldBWU9x07cZFq5qGRN4tk3iyCo5XyM1OeSDPoFWOkeqamfixJt85400NVxyFi3CcnmCPe-UT0tda18UGOsbgOsCAO_c5ojIj487PK3GQZ2lrNZH6CexoZYnkVMFcjafVzIwxjbI1jnArENBPwgbh2Fhgg_yRwyzsXjlQpusGo3-Qi-Bz4lN62UKjtzWOs0yeBWOjeEACMVDG0CB7PHaQ5CrIkr-_QLyTw3x1za_TcDnkqOqQ.jpg",
-      "posted_at": "2026-12-02T14:25:13+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-02T14:25:44.436Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T14:25:50.759Z",
-          "price": 47
         }
       ]
     }
