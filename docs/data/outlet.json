@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-04T07:17:43.391Z",
+  "updated_at": "2026-12-04T07:27:44.162Z",
   "products": [
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
-      "url": "https://www.troyestore.com/outlet-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
-      "price": 135999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.872Z"
-    },
     {
       "store": "troy",
       "store_name": "Troy eStore",
@@ -22,6 +11,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
+      "url": "https://www.troyestore.com/outlet-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
+      "price": 135999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.872Z"
     },
     {
       "store": "troy",
@@ -154,6 +154,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T11:40:51.183Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
+      "url": "https://www.troyestore.com/",
+      "price": null,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p340tua-639319037063168978jpg",
+      "availability": "UNKNOWN",
+      "cart_active": false,
+      "added_at": "2026-12-04T07:20:50.225Z"
     },
     {
       "store": "troy",
@@ -802,17 +813,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mf0x4tua-638944866099981861jpg",
       "availability": "SOLD_OUT",
       "cart_active": false,
-      "added_at": "2026-12-03T11:40:54.603Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple Watch Ultra 3 GPS + Cellular 49mm Siyah Titanyum…",
-      "url": "https://www.troyestore.com/teshir-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-alpine-loop-buyuk-boy_218595",
-      "price": 32999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p340tua-639319037063168978jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
       "added_at": "2026-12-03T11:40:54.603Z"
     },
     {
