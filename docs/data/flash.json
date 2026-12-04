@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-04T10:55:45.136Z",
+  "updated_at": "2026-12-04T11:01:19.289Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sleepy Bio Natural Premium Plus Hijyenik Ped Mega…",
+      "url": "https://www.amazon.com.tr/dp/B0DP4BBD57?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 107.9,
+      "image_url": "https://cdn4.telesco.pe/file/fIglgPGyh5OSlqFAsOAUKunuU-IVnxjgOGssaZNzbsT4N_Wj2GGam8qtSAN1zl8EDFjNzPM6pexc-5kULdhGbncOvPAW2NhtnccULsgn5wHAKfmv_JAAwKCM2kUjixtyzpBIv-S4KNp1vpv71JyP0wBwZLbBsU-0bPjFnSZ2PKss8fqv4n5UGhz5ZGEGgtodqYfB7OthyUSiv2pdkC_U3VodPbbwYTYE6zgRYsJGkq4pyQNIyxEnKCn2O7wre7pvEjjc3GOTYLQGiy34LccR_BHAhxi3Yn2-Scx9D3KoMLo0a5oi8pUoX6hAsMhKlPdlAkiUM_hNFjJWxEwa8lPQpg.jpg",
+      "posted_at": "2026-12-04T10:56:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T11:01:16.278Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-04T11:01:19.285Z",
+          "price": 107.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS PRIME A520M-A II/CSM AMD A520 AM4 DDR4 4866 DP…",
@@ -3348,23 +3365,6 @@
         {
           "at": "2026-12-02T10:55:49.131Z",
           "price": 1102
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DJI Osmo Mobile 8P Creator Combo",
-      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
-      "price": 11507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
-      "posted_at": "2026-12-02T13:30:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-02T10:30:55.092Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T10:31:08.510Z",
-          "price": 11507
         }
       ]
     }
