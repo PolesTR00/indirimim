@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T05:35:43.320Z",
+  "updated_at": "2026-12-04T05:40:51.864Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "AC&Co / Altınyıldız Classics Erkek Siyah 2'li Paket…",
+      "url": "https://sl.n11.com/n/vCOeqP0",
+      "price": 649,
+      "image_url": "https://cdn4.telesco.pe/file/Oai1hwmk7LoD0z_ZthJHh4gJy6UdDMFByYUP0d7QNmtLz0PmlWEMXwnfjvbqdeTh7AOTqYGvb6qlRVGSmwF5esjXHACTX6-dCm5TGfXAIEN3i0zPQz0F2oELOe2DgSgQFOF8NqClGImtUqkoRX4RN__LCxmDDYKNTrEQLTeL-sSQ8PxorZ9-2Jk0RK79_8y3hlOMIFlM3Xl_nfOnbYNXOTjAiXki_BGIi07wsQKtYLOxQbPF5nLpM7nYdmhBFhzAy3LGt2os2UciUN6gZBXTJZNlw-Bj7rYJ3snKSKD2OfpihNgOoTMA0tTXoS4U3Ey1Ck8H_t5ma-ooWUQpnEwgzQ.jpg",
+      "posted_at": "2026-12-04T05:37:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T05:40:48.845Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T05:40:51.856Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Rampage SMX-R65 TRIUMPH Usb Siyah RGB Işıklı 12400dpi…",
@@ -3325,23 +3345,6 @@
         {
           "at": "2026-12-01T22:45:21.815Z",
           "price": 11799
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BELLISSIMA Deodorant",
-      "url": "https://www.amazon.com.tr/dp/B076B14RCB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 89.69,
-      "image_url": "https://cdn4.telesco.pe/file/DREBiI2S3C9jpItBX5qGCbyeT_c4DwVpNyLFS7zfIfqIGTS4BIz3fM0BB9fu0Tr0XH-ldhNxmFeamrW67AXGx39RskT9U2IktpbyNIydW8mbNsrZDt08tO4_ChH1tZkB4IS0oKUMnLpEqqW5TZen4IyTOpTfuSUKp1zb-7pFufvQdrgWaDp0oCD1tNZsDVi7ZnbqJ_nMzS5-SSu6-La4Vkn5Qe8MvmRTysDMnrA2ZNJLrLiNiBCVyuoaCZ_jbfxJ-tkJ1rcq9BnYw7C7IJUsM1ZOZf0tnpzvufQ5n8qqCb9U7YvOK061o1FRrwDXGOXyRKjux9XlN92MV2HyYk0v7w.jpg",
-      "posted_at": "2026-12-01T19:14:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-01T22:12:36.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-01T22:45:21.815Z",
-          "price": 89.69
         }
       ]
     }
