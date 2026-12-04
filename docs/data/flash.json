@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T09:40:53.252Z",
+  "updated_at": "2026-12-04T09:45:57.033Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V12S Detect Slim Submarine + Detaylı Temizlik…",
+      "url": "https://app.hb.biz/DHVGQfLcCg5d",
+      "price": 27999,
+      "image_url": "https://cdn4.telesco.pe/file/fTHYLFzEKSQGcqKuf4c-e_TdXJxl8RJNDF1Cj4qV3fZjPsFRWVATZyxCP7lDw6tg156P-uNMXhN48tU1032TwrfNGqsbLbM_8FYxqvTDJbLqDRYeEVwXkpeigCXAT_fyV86QgzONkdMKDy5h5Mg3MC4x7FnwfoBU8O55Eb6iniGrw_ZC2mQjgwH4BRawTs4h1AbRw4vOjw__gow0c1yGgNgnf0q_2e_QFS9f6rQIDmRxXjE8Wpb1eCKaYj6sL2WBsWRh3HRV6QTtYg9jeq4KleeqoHbsi_LOuw8GRoV21Jj64LyFAOm5PCc9_t-wjd6lZ-5LeGZWIwJgLqmzMu38nQ.jpg",
+      "posted_at": "2026-12-04T09:42:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-04T09:45:54.018Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-04T09:45:57.027Z",
+          "price": 27999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Juo 60W USB Type-C to Type-C Silikon Hızlı Şarj ve…",
@@ -3342,23 +3362,6 @@
       "added_at": "2026-12-02T10:01:17.885Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Tapo RV20 Max",
-      "url": "https://www.amazon.com.tr/dp/B0DQV76SR6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 9499,
-      "image_url": "https://cdn4.telesco.pe/file/ZueTlCd0RTKWa-kgMzV-dzJ4LFvxkaQOk7bMKIB5TloH-efBmyJtlnzh0zOLvCHLBnJjnqBygOguNdcMGG23kpXk5VDhViu73bx46q7HqkmjblAc2A_Q_9Xp7FtufQEvlOj9Ggo8f4Uo24wRk47YvE9KR-w31-5e138hr0aWsLwHoClOIJ7a00fSoaPgCEAtsArSuNYrO2NWUdnTx4GIBZSuE6_FVhz9PZN0b-9a-aH4Mctxm6lUnnQo32mLi0MTzNm-f446Sn4kNKjY537vedfDd26SDkxMM93hQRO_TZBjtp03042nrNJnowlFXqgZbZJVuFUnX4POG6rH63ZpuQ.jpg",
-      "posted_at": "2026-12-02T09:43:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-02T09:45:51.603Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-02T09:45:54.611Z",
-          "price": 9499
-        }
-      ]
     }
   ],
   "coupons": []
