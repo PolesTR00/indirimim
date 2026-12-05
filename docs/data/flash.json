@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T06:35:48.168Z",
+  "updated_at": "2026-12-05T06:39:25.059Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Ds Damat Regular Fit Erkek Siyah Pamuk Karışımlı Triko…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194814-e85af242",
+      "price": 389,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194814-e85af242.jpg",
+      "posted_at": "2026-11-26T19:48:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:39:11.446Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:39:25.053Z",
+          "price": 389
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nespresso C62 Pixie Kahve Makinesi,Titan",
@@ -3392,23 +3409,6 @@
         {
           "at": "2026-12-03T12:20:53.777Z",
           "price": 980
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mert Helva Bayram Mert Tek Kavrulmuş Fethiye Tahini",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194815-f2f7d312",
-      "price": 393,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194815-f2f7d312.jpg",
-      "posted_at": "2026-11-26T19:48:15+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:20:40.292Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:20:53.777Z",
-          "price": 393
         }
       ]
     }
