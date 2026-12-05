@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T18:16:04.727Z",
+  "updated_at": "2026-12-05T18:20:54.872Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ONLY ONLEMILY HW ST RW CR ANK DNM MAE05 CS Jean Kadın",
+      "url": "https://www.amazon.com.tr/dp/B0CFLZBK1B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 335.68,
+      "image_url": "https://cdn4.telesco.pe/file/NEXtPw3xxzvnBTRS6ardNjz0wvSii-wFzKB12h6SsM35DSucOBesVAMBQUOyXuZWuAoiy4tWZMMzoy4siUc6FhGZ2GRGB74aFmKjVldWZb1Jh6HMnoDJH8lONz_-KRNdKcola_MMvHESocY8ysv_pptRv0j-0l5U5VRKDBMOU4Lo4Vd-2KcXC_LZODE75ORIJhMKYgtEMVN1Kv9M1u7eGSW1WxPYIJRNmNjr06qnJ3tscczMdA4NGw8Nu6SA8_MdmIk0hCY1kEiTBXNK2-_AqvfXbY2iUso3X0kVTnZe4h4v-EDqQrqOfSsOBvAY259KY9ci76ba0y9aPfmJYiaRgQ.jpg",
+      "posted_at": "2026-12-05T18:17:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T18:20:51.854Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T18:20:54.865Z",
+          "price": 335.68
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tamek Mayonez",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-04T09:01:19.114Z",
           "price": 8313.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SanDisk Ultra Slider USB-Type-C Sürücü 128 GB",
-      "url": "https://www.amazon.com.tr/dp/B0CP64F9Y1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 668.67,
-      "image_url": "https://cdn4.telesco.pe/file/HCz-XBuFTyw4V5sxpevy8TH2OYf58dujenatIv7oftItzviVQnmt8OYNybMZ7vvRNaei8R6fr17uN7M7sYXqaMadu49CRjQ90P9zzm0LiMvax-9ftp8T_nzvn7sBOHL4N1eKcmqHP5JNKI5k3CSlj-fkInmDO26pAuJa8i9JdAR2yZQ3UVzyjiyJ9_NingwgJNrlOui88xMRsbOVTKmHD2uVRiYq7mIPhMA8eXIlxHAqBXsYeSHOVfC64k7B5283LlmJGJvuOjCQyPhF8GGzH4gDxi12v5XzOIg7GnVU0ytRdB620WXEG09G8XOG-SkyTmXUpmJBt7ySQhpAX1mLOA.jpg",
-      "posted_at": "2026-12-04T09:00:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T09:01:16.108Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T09:01:19.114Z",
-          "price": 668.67
         }
       ]
     }
