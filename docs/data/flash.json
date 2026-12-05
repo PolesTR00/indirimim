@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-05T11:01:16.061Z",
+  "updated_at": "2026-12-05T11:06:00.442Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Homend Grilliant 1349H 4 Dilim Kapasiteli Gövdeli…",
+      "url": "https://www.amazon.com.tr/dp/B0C49GXH4Y?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 2365.08,
+      "image_url": "https://cdn4.telesco.pe/file/FD3euRujU6gBj9yggTEqrZ5_WofEwHW0fff2D6y7kem789uaxCfer7iDdneqRZ2FSQ27RF5C-u99pxukCHwt1LKi2BR2N35nzFdG9PeN-yScNHzVdRRv3c9AM9pxnRhz3T8SZiusb44g29CrmljpxYltdJsBw0EXdwh7t0WJDayyAvpx3Qbt__QwkOI-4T0yPeA9jcEvNjU8EjmYeU_L9mNXpFjBs8DZq8XB-kDNmFX4iB-Ckuul_ANbya-rD98y_SPzOJCS39dbQOEFV8GB8Sfll_8fv8lY3iOQwXv0NkkpExdEUuM_iS-Uhe4YfcaRPEdGc7Dby7ZRsDMZvakTcg.jpg",
+      "posted_at": "2026-12-05T11:00:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T11:05:57.424Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T11:06:00.436Z",
+          "price": 2365.08
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Karaca Inox Toastmate Grill Zaman Ayarlı Izgara ve…",
+      "url": "https://www.amazon.com.tr/dp/B0DHS88B4L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4498.51,
+      "image_url": "https://cdn4.telesco.pe/file/dK_g5PPOSo-QjRDpZzzfSYLZOW5o8LCEYI0rmSwpHxL57jKyuoqYVeZMVG2TzulvAj8IJKLfVeMPKyUqtTj42DvGwcy92vKFiVmGvLmM4clTd2YCOozKKqhQgOktmXOQDUhTovUerQCuo-Nosa436wnr80tT499-42gc5rZ4C6pn7de9BCx7nack6jHmoICGI3kTB9yauY-JLtfkOc6LOwkQ0vNuseeN2NhjZENL7NT_ylPh6pRpPWkBX733AmMUy18WQoXhnZ0TfAGf0tnNA0LpiHHJudT6OxhZpSW7l18oHc_FiIJNWiNwjL2CAN1W1_7_PHYBh4N9EXW3FaUD2w.jpg",
+      "posted_at": "2026-12-05T11:01:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T11:05:57.424Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T11:06:00.436Z",
+          "price": 4498.51
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Home Pd40 Dijital Göstergeli Mikrodalga Fırın",
@@ -1593,7 +1627,7 @@
       "title": "Papia Platinum Pratik Mendil 125'li",
       "url": "https://app.hb.biz/782w9GAMhvhA",
       "price": 27,
-      "image_url": "https://cdn4.telesco.pe/file/uV-eSAZ01gC1Xp67KJRsmPbEjW1up7OYmlDWn1yYi-S4pAIS75HBCMU37sXJh4vnDI5ZVwRBNKDahs0PCw1gMI7P74srWU6Ak8mga3iDNwxs0wsx-uqL-PsagIXtTgvlynodS5L0yc1opoL3P_M1sUfbVTi77f4BqxMr3sgnYoJOsYJbmWPRFHY3C-4XGF_P47dNVdifrs4alIcdCTaDwFj3qD_PzlmwS1fZDghLFVh2XpSr8LdgsZJVUQur95tEKw6fUDuzyvT-4IKFxSqiQtbAcPapwrRQ5ep-sfJqhlZUBci86W47UurkTyq3c2l8nmc0-S1h74hsCQf74Pp99w.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/krax8vz2NBBA-Djw12anviezUHdmFhFnBwlVMzvYPlr8omsGb7U9L7xFFBTNQ7wNO3wJMEGd8dZOd0eeRI646D7V7qhKdnxwXLHRGCzZSyEAY3hK94q5Cq0x2uleqXzRH21tVaSqbI5iIopEQbJXXxnpuNdMUvYTDfmqADOPtegdH_gCYo5kC7Mv0GsHIpNqEa8tdEbS_2AQd4i4-ElOoFjhVDozydJiraODbXmZW-xw6T-oesDJ0AFjXAQPRsZbIWdeZxJQzMqv8OHvt8NH8iK1a5wYbuLb3QCJowWez2IUnh9qdG2KPlsY5RX43Z247uxhx5fUsyb04MKTVFliSw.jpg",
       "posted_at": "2026-12-02T17:58:44+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-04T14:35:40.815Z",
@@ -3374,40 +3408,6 @@
         {
           "at": "2026-12-03T16:40:54.812Z",
           "price": 3986.82
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Next Cine800S GoogleTV Projeksiyon",
-      "url": "https://www.amazon.com.tr/dp/B0GVXX7QLH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 13999,
-      "image_url": "https://cdn4.telesco.pe/file/sMZPS4tzDfyk2lp_0hIoNn5uGsXAyYPatxCamSFY-imjtbOI-QUzOqntthRjVqNYhOdxckFELp1VxDnm1KdlGq9gODL4mNxWRBqm2WShBGXtOGkeOJOYmhAHgtQ2BT6MQMx03MG-PUc0kefQcxgK60PyWvBOIpms47-x-lIJmMhKNnk5K_YiFydtM_A0M44NN6PLCYMyqJ16nFeLordfV4lB0BjzyHIL6ipE9B_ak3dltXh2HgNTtzOaQno64e3joGff6iA3A5KuZ8KvdormPh3IAhernsTHOD3RiyJS2QQEmJKTLnXFuwYSOQtDy1hPAw5IeOtevBYsHU4AhdCAVQ.jpg",
-      "posted_at": "2026-12-03T16:31:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T16:35:59.248Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T16:36:02.260Z",
-          "price": 13999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KARACA ANTIQUE 24 PARÇA 6 KİŞİLİK PORSELEN YEMEK TAKIMI",
-      "url": "https://www.amazon.com.tr/dp/B0CNXVX83R?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3609.1,
-      "image_url": "https://cdn4.telesco.pe/file/eUuTwv6s1G2pufgOG6cSoOv-AIfxw4zvsas0Jkit3RYEWFTyoGoXkx5UAZGrRoS8ZioCL4zU1qLhg3BglVnTT8qD9L4Ow2gwJlP9C_TFZFpELH_JtZRDD55J6QH6Vm6CmHBXw0nCvJOVfuESOQjFPC6WY99CM8eF7hm26TpOXoBnYSROLsTvcUzG1zbKe-YGjk9EHizdfI9_y9kfKOj_4QkCoLDhFOi5Hu7XCM8ioxAHIxnWzFxTlTdiJjO0j0guOewySv8-tx2tF3tOe4LA7IifsormMrWyNl_yVPolirUOYm7M43L3ATh5TedCuxfbE7dFCAKEqU-3I4yNPKY2VA.jpg",
-      "posted_at": "2026-12-03T16:32:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T16:35:59.248Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T16:36:02.260Z",
-          "price": 3609.1
         }
       ]
     }
