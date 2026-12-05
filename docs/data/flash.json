@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T21:01:15.627Z",
+  "updated_at": "2026-12-05T21:05:46.250Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Selpak Professional Extra Tuvalet Kağıdı",
+      "url": "https://www.amazon.com.tr/dp/B08T8BRF4V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 182,
+      "image_url": "https://cdn4.telesco.pe/file/OY8ZQu1AZz1gAYhgjZOnD8pe4tiwdPQroxDR-B83MW2QRqJEPKL_4FVyjfP9zvLK_xNsnB_KDPhSA38yI6yBelE2GkfSzo6_LWJ7NMIe46-pS7z_sNGj5X0rK0lxRRdXCZYJJh5NzY7WxcpOfP48QSk6xKESRCM_qN-Np09IQGsrRiSlSSThgAikMqQWTOEFdkfMGPrpO7D1mg475P3gzI9qqqaMkShy88u_PwTnVf5hFAwcIUGgx4_N06dioliG5mkWbWt_cEoXcDZdnNCfTUDfq1fMUFjLuhPuFGBu0D_8rsSkg2HLJmYG_2TEyXzqZUIY6bU-RSq2VRbhLKwV1A.jpg",
+      "posted_at": "2026-12-05T21:01:43+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T21:05:39.939Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T21:05:46.245Z",
+          "price": 182
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour UA Icon Polo Tişört Erkek",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-04T09:10:53.154Z",
           "price": 159
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SanDisk Ultra Slider USB-Type-C Sürücü 128 GB",
-      "url": "https://www.amazon.com.tr/dp/B0CP64F9Y1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 668,
-      "image_url": "https://cdn4.telesco.pe/file/Z4mLAtF2bgYayAhzHXfXeXnNHUhsLnPCLpvzaBNvIr61ViiOP6KkBrvmvkNNLm5eWMxDgAdXIc_2FDf7kMKDp6lh9CX4dSXfj1dYXRN_ZtywLqxwrhUNidCrQaLouX07zuRaU1qhf0yjPm4KPqTjjSRoNakfneb_0h80mYj3T8OBBrn1L8mtjKFz7ONlgkujJZsUgPoEkUMo6DzdV-Z7MG1juiuMhPQbmqYs2YqTbBy3mwGB44fre9Pjn_FHl1H2uZVPJdJszO0Vc-jMbH6euzrnYMnlX1r_3ZxeCl2cR2cu4eN_XzKbpMkgekkd-QYnFOVhfhSLo7AUamlSnTJ1FA.jpg",
-      "posted_at": "2026-12-04T09:02:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T09:05:39.869Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T09:05:46.136Z",
-          "price": 668
         }
       ]
     }
