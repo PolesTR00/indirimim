@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-05T15:20:52.190Z",
+  "updated_at": "2026-12-05T15:25:46.486Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
+      "url": "https://www.amazon.com.tr/dp/B0GR6CL75K?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/tsIPJb4M5hNNtCryT8yHl1Kfja-y77GWFN7Y6vAe8kC2AFVnBO2P8NdbkgeG2Si7jP1VBz0NcHR1PlvNq2DKol_JnT7TaF3rtAoWJAqbG50SsAVu3eg-ugVKLharF1U5J2LtWvnpWzg7agYeRJfmUI1qN5BaddApTJRseTgBRHGGp9S2z98KYbDpClAyPOaU1paCXimdQ05scX4PZfVYci2j1bJe6en4BChAB7UFK7UDYpKroZCOQzPFgwEfxdZFA1W-D7228YIbJ2q7AVLNbH9aVcSuLg80rPrf8U9nGMV35d6Q9Swc-0OFHgPt9sZ8G5_V2LDKdKyOHiwkzG1cfw.jpg",
+      "posted_at": "2026-12-05T15:20:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T15:25:43.471Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "SanDisk Extreme PRO SDXC UHS-I Hafıza Kartı",
+      "url": "https://www.amazon.com.tr/dp/B09X7FXHVJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 887.22,
+      "image_url": "https://cdn4.telesco.pe/file/TQCTPLdaOruptOUhq33wA_djbKY2NQaRZZXpVDFGnvfelouPvuYuOtYIhsm-ioCMMwo1i_VySCr2hvDNDkhTCoVnA0uoD3zv3B06Whuly_ZDA0-FrcBFgGOpR_cLplzYHZxxfjIK-bYxhpI0Z1zJbozybl4LOo-DxImhCEgX_8jMXZUF0cLahUUB9b12yfDJncUAuH_YKRcQIB-rm6uOdIuavtzkPyWvGvl9Wqi-ZKYvYdRcjXGawvpOga63y6mNat7-ZE2Ej8yx0dy9drhaO-vDvdEm2gXTYd_8P04EaVXBU-CgyPGITpWZWNmVC4E5Fu2EdPlYAJYSAOj6KK_EyQ.jpg",
+      "posted_at": "2026-12-05T15:23:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T15:25:43.471Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T15:25:46.481Z",
+          "price": 887.22
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Proteus Tablet Çikolata Bitter Kakao Nibli",
@@ -3390,40 +3419,6 @@
         {
           "at": "2026-12-03T18:55:49.449Z",
           "price": 479.99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Calvin Klein 3 ESS VULC LOW MG CANVAS Spor…",
-      "url": "https://www.amazon.com.tr/dp/B0D7HZ721Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1289.21,
-      "image_url": "https://cdn4.telesco.pe/file/AKYsQl-CdEWZu8coCs7UpEVaeSidgpXAIRwc4_kiYBFV-J00LDtt2tRXV16oOIh_17EvphA0m9cL4wiVwJSQDs77Ouix1gh2yDeoByL9WGRBB3GXDk9qrsivZD6Z3gC0-781_X7xBhr8yQGD2kcz3pl64ZZAPm7F2eh_xBUE2lXPlibRH8SXuTu95CFYFmO7CdINzztPQHFMJ3-kqFD_YreFYbL8cpDNjwtd8brO69ibd5yBvQTazENnZpvRAWhur3ukFQHsrhlFu3XGOi-9t7oqeslawdGUOAXg6hmwZfdcLKzWE8HeLhG_p1Rui54OVtWItQiKJoao1_vuNTWzLw.jpg",
-      "posted_at": "2026-12-03T18:54:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:55:46.439Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:55:49.449Z",
-          "price": 1289.21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "UNDER ARMOUR Erkek Tech 2.0 1/2 Zip Uzun Kol Tişört",
-      "url": "https://www.amazon.com.tr/dp/B0785WS28C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 417.98,
-      "image_url": "https://cdn4.telesco.pe/file/DCqbbH8CFCAEJirfoTu51FcAP0-zvo92nZn1Kss3f-HNgdd-GI2PAbVeJUekxMsz5Tj9bDA-yrpPaVCOA-ktac-G3QDx5QIpzD7fZ5adVmFPfV03tyfPoOW6Sq-L9KnWSREXP_f7ubxbOZyVwEr3hzj-TzqzLSTky8xHWWH1yZylMO1Kbw_chWBe8BqIQLXGLT5GGWmnyNbvXp-n_JudvF_rhzpTQAkVjsP_xE7AyAg0asBA3siYZ1P0KE-BaTg6H4wZQHZHypfwWawTeH2p86cj91XHWPgL4MOidj2fAnIizf_JMXam6pOj_rLYoY7vMEXWTZZ0A4AJ-qxOGMthrw.jpg",
-      "posted_at": "2026-12-03T18:45:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:50:52.349Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:50:55.362Z",
-          "price": 417.98
         }
       ]
     }
