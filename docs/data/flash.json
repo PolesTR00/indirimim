@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T18:25:50.579Z",
+  "updated_at": "2026-12-05T18:31:05.110Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Under Armour UA Icon Polo Tişört Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0D94FT3J6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 975.04,
+      "image_url": "https://cdn4.telesco.pe/file/VfWcUjSDvpO4Dc0lPyKbajYXnUVF7DHQUjG6vxRyW1lczMIbUn-klITGgN29xa_yShhP55-mDVOgnBivzutkW9wjP_pBoW2v9bzgB-PeSbWYFrakI1P7MyREbYpAknewT8ZGEuyP3IyuSZIRvcH9EdtUPEtVGr7cn1dtmTQLkk-cyG8fxrThzN_g7-P5ZunGpSMSH16nAoa-PtrcbZXecNS4BlNofb9fPA3P1wSMBdzlo1dqHZHp3aOfu7O9YqnyEOiSyTZxnKS2wtHGJQbsPiT2job-_YcNaidObYoj59Q67HAqMREId4_5DRl1nHuYyVb1gk5M3xsQ8vc_C2_w1g.jpg",
+      "posted_at": "2026-12-05T18:28:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T18:31:02.098Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T18:31:05.105Z",
+          "price": 975.04
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ONLY ONLEMILY HW ST RW CR ANK DNM MAE05 CS Jean Kadın",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-04T09:05:46.136Z",
           "price": 668
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SanDisk 1TB Extreme Taşınabilir SSD",
-      "url": "https://www.amazon.com.tr/dp/B0C5SDQVNL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 8313.6,
-      "image_url": "https://cdn4.telesco.pe/file/OqfmMuO5jP8PvT-1G7pxB2DJHWLRIKRRF6Q--PNumTNbCMLW5RuXumVzh11Y12WLJ4emuPmBEZOmd8BLZbAGLCFeRmpTBf2w90ZleyQKevMrvPPQrSPKBdMsF6_-9nvnZO0vUwIU5ImFvXDytvD6uw6pr6eZsH_6KwoX_VhIP7d_5e034dxdZhbweaGQMAOeKsuoLsvQdJklaBcbB2N80oE8EoWKeRZQxWy_kh5Qp7jolnJ07c3lYwBVg9Ui24rKWKyjDLlo2eQl3Wu1V8dU85bGMvS4cp0mIifrCP5vrS2m9GS9DahKxLnsfs3i_rcVvlXAJDzFRIVXE6c0HKEJ5w.jpg",
-      "posted_at": "2026-12-04T09:00:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T09:01:16.108Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T09:01:19.114Z",
-          "price": 8313.6
         }
       ]
     }
