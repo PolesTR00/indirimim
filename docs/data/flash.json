@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-05T13:01:16.435Z",
+  "updated_at": "2026-12-05T13:05:45.730Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal TW7941 Silence Force Cyclonic Effitech 2,5 Litre…",
+      "url": "https://www.amazon.com.tr/dp/B0D5BP6CMH?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/sOWXdsWjoUVQU97iaG9MIfpTbR-Gk6aFzIoQJv7Z1PGXkxJtoQJwV8nV0nazD9paSQor1nUtKdskQeBIdeRrdS-WzWbstdL9MklzO-wbt1ygpZBdkxDFZWJtWoZpul60EhG2p6hHhotZ9ifnyJNpXjVF8MPiicij7JMi14UjzwpgrfBlXEX-SGdnfPhjp0K3NGjb46lx8qUa4VOm9Piv_XTn8oj13bFWtyu5ftIe8YlNkwK-IpWeUpTewd5KBjdvusu4IGI7HP-06E18Qncv9iHv0amalmpsN3vFjbhlPz2uymqTfgz9XpnzUlx3yK92aYC-_0FZk2ECVlZBDceg0g.jpg",
+      "posted_at": "2026-12-05T13:03:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T13:05:42.712Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
@@ -3412,23 +3424,6 @@
         {
           "at": "2026-12-03T18:50:55.362Z",
           "price": 375.28
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA ESS ELEVATED Relaxed Tee T-shirt Üniseks Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0F6YL52KD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 679.26,
-      "image_url": "https://cdn4.telesco.pe/file/lVIGAvM14eyzWCQzEj9rLIowVuiYVZd7fu9FRWjM8rii1qLAAyIv5M5DPDIo7l4MYUOyDvOw4u7uYQVUW1X3DKQ0hjUoyvaxK493hDzafFxsExpPRms16hka7CX25ZeQrEWHa4MG9WWPnU7qGaMPHpjjxPdZHwDBWA6zZwzBNEUaHIVxxKdV4lK5RDvTtukwdeZc-ulOu01mfd2LrkmSZEKn2O_AgXDF7LDO0g4EIyrWc45uBfle2EDAkPrcPP2ULwtyo1lTRXexkazawnvoxy4_bfoBPo6k6iBjeJ5HwInhapyDyLwQ7A4szDr6aTWzv5Mf9Ow0pNBSfslOCs4hzg.jpg",
-      "posted_at": "2026-12-03T18:49:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:50:52.349Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:50:55.362Z",
-          "price": 679.26
         }
       ]
     }
