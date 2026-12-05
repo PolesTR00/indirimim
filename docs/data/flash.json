@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-05T10:31:08.775Z",
+  "updated_at": "2026-12-05T10:35:45.081Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger TH 2200/S Güneş Gözlüğü",
+      "url": "https://yakaladin.com/firsat.php?id=20261129144612-958bff6d",
+      "price": 2667,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129144612-958bff6d.jpg",
+      "posted_at": "2026-11-29T14:46:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T10:35:31.909Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T10:35:45.073Z",
+          "price": 2667
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "adidas Urban Court Erkek Spor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261128225410-07bf0847",
+      "price": 1354,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261128225410-07bf0847.jpg",
+      "posted_at": "2026-11-28T22:54:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T10:35:31.909Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T10:35:45.073Z",
+          "price": 1354
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Servet Alâ Türk Kahvesi 100g 3'lü Paket",
+      "url": "https://yakaladin.com/firsat.php?id=20261127222443-6f3dc36f",
+      "price": 82,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127222443-6f3dc36f.jpg",
+      "posted_at": "2026-11-27T22:24:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T10:35:31.909Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T10:35:45.073Z",
+          "price": 82
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Beko 176478 EI Gardırop Tipi No Frost Buzdolabı",
@@ -3360,57 +3411,6 @@
         {
           "at": "2026-12-03T12:50:56.827Z",
           "price": 284
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Guess Guu1480l1m Kadın Kol Saati Metalik Gri",
-      "url": "https://yakaladin.com/firsat.php?id=20261130210448-74a2e032",
-      "price": 1281,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261130210448-74a2e032.jpg",
-      "posted_at": "2026-11-30T21:04:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:50:43.294Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:50:56.827Z",
-          "price": 1281
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Harley Davidson Colmar 025G100328 Kadın Deri Bot",
-      "url": "https://yakaladin.com/firsat.php?id=20261129145057-ed1a6501",
-      "price": 2159,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129145057-ed1a6501.jpg",
-      "posted_at": "2026-11-29T14:50:57+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:50:43.294Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:50:56.827Z",
-          "price": 2159
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Kare%60 Bitter Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827C1TFD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 44.9,
-      "image_url": "https://cdn4.telesco.pe/file/rHOx4iqcAPWbxDuRVCylZrgKOG9KG9cRclfgSXFpC9OArgUIpTXg5diVLArElhfGbz8r1yVU5EPLPcKD_cwrdVyoj9mThamzVbTv_mwTMhECRH5fuWvEUl33wQrl_gbF0YbQQKhElcONhFknzllH1QedMhd5GsFWx6qaRhXsoX94VRU8C2c7OeOmhmkAw9W5BlFy21Bb4BkegIkKqybeUkgQC7IALpNxvCkFrG2hiFDvtg4-jpB1K8PBRA-intjJJW2rWwkUThidSxOyS-fljPtZrIQ_YFYBLJgBVpaXPNCw6eQagqoQcDjX73cExcTFzwujWmnzLyME1yOhj1eKfQ.jpg",
-      "posted_at": "2026-12-03T12:40:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T12:45:53.687Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:45:56.699Z",
-          "price": 44.9
         }
       ]
     }
