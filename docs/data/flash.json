@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-05T15:55:47.015Z",
+  "updated_at": "2026-12-05T16:01:12.570Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Evo Next Otomatik Kahve Makinesi,13…",
+      "url": "https://www.amazon.com.tr/dp/B0D4ZNSQ6L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/BK--uahWofkqDK174gFH_FJUPdPOQDTLTSTYVDMxnnlGBFMr9UZdgn5I-zxcy7ey8c3G5jTZy-aV9bdlhiaGJIEGbeyqZCTret5WGb3fNfkLDEDER_XKijzrZhMEMNYD9-8CK6D6xgPyOXE_8WY3frlc6UVS1NLDwYBFI2TjXP67ZVxHdTfAwu_wVsTJ3kGttecFxuPpHg1STnIwXNRfKehZMxBPEkblElZO1AC04_SWfOQnh4gc3fTbB_nldWBAsBIubzg1PWaRSPfAWYQoFUSXEERHjA_uhMWxzEOEivTZ7TQt2t_bSZMiBASy1DS3aUNih0-SkC1_YNPNjXuUeQ.jpg",
+      "posted_at": "2026-12-05T15:58:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T16:01:09.548Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 7500 Serisi Buharlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B0BXM27M5X?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2296.63,
+      "image_url": "https://cdn4.telesco.pe/file/mgQw-TFax9vEsvcSAOLm3xrsQY8MrGUMTo978U2V1Ir80w-7Au3ibHEuoTR2HTSgrQrjHjPAi_1JMW5siwm7qTO82rXhhSYD_DI28zOtyfO_Loya-ipxnSbphjdYA1yTTifBKkMOxrXlVZ4cV-ii1V3VoNQi3nOy9mTRQiHQtXt09bcxISwt9tWqUoQkHuHtDKfWmQl5j-ADBKjTgL6a4LQ8UTZsxEZosPLcwPfT4efgN0Hlu-v-E49wuvmHJM6Xjy9W3U63QfEne6yC6zP5taG1v0Pdgnz_yljhhm7eDLWlZ1tjj7V9phIhdemQER9wGaT-1s_meY-6RmEtsvSRYQ.jpg",
+      "posted_at": "2026-12-05T15:59:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T16:01:09.548Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:01:12.562Z",
+          "price": 2296.63
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Evo Next Otomatik Kahve Makinesi,13…",
+      "url": "https://www.amazon.com.tr/dp/B0D4ZNSQ6L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 27599,
+      "image_url": "https://cdn4.telesco.pe/file/XxeEvV62XOlQCv1gy6lo6VXunubWebIk2JSrk1VqN2LG5OPiPSteWDwMSS_h-Hc5M8SwE6Pl1i4ZxuqW8MK8ypjCT0L5m5jMRa4Vp_fmw73WvKstmuxVhG2qcC09WF7CKq1M18QF13ID-C5_wAQOS9Nj807ugQc62nf-VkGGPy7foErI22oXFB-89Fbb4QWMI-FdfeUvzjMUa1Spi0KsEXCjzEwQzB_Vw0nW8T7nuScANixLnq7hbOnDe-xHv7JkpQ6irPZkgEqX6Nkw3ggFwlMyycoGwoVhJtB5X3nCYvuAPc9LvpZeZK_G4vGDvW6qhA8_jpukukikiiJ1g7QGzw.jpg",
+      "posted_at": "2026-12-05T16:00:11+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T16:01:06.315Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:01:12.562Z",
+          "price": 27599
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
@@ -3377,57 +3423,6 @@
         {
           "at": "2026-12-03T19:15:54.498Z",
           "price": 405.79
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Puma Unisex Yetişkin Men's Baseball Tricot Suit…",
-      "url": "https://www.amazon.com.tr/dp/B0BWK3D639?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1593.25,
-      "image_url": "https://cdn4.telesco.pe/file/OpPxv-lqUZ9qxerCLc-L8N_WNeP4ACmn5VZm4VAgmqAHYrOqRbaSQbm1RJhF9vlgLNbod7Pov8CFm8b3RrrQ9W4BTaqv6t8dNqOD-2mDKW6W6Wz5dJEnTdq0NqEOPkvYwgT-ibqsbNY5mVcmvQG3NO-o76ti8SFVPC6dD7Qa_SFOh9w8rixG1cSMLathjocG7YBr_ISwD0n2A90mfjvTXIUPwFhc9oJRbH2IxqmkFfywNhPsHVPyJOUwLOAjNxdwqM4oSixSiGrOBPi-UXGsheD9xRgPTTe5D00-Uk4rsSUEXLSfY4MxLiNE1hpP56O8f2o3a1vtrYY4ZTjtZRG4sA.jpg",
-      "posted_at": "2026-12-03T19:07:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T19:10:54.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T19:10:57.562Z",
-          "price": 1593.25
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JJIMIKE JJORIGINAL SBD 131 Jean Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CQKH3G2D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 981.63,
-      "image_url": "https://cdn4.telesco.pe/file/AB-oLzW-z895CxQWFZoO_AcJZUpXvUfiLNe_nqoV4jhmdR8Zm7fZGgAoSre-ZjN8W8fddU1ioBUA4ZVSxivFpaBzEiGWU1g2335RUM9PH3vtzZyENLTXPb56TMgRx98rlgRXh0CCSB1kqq3dS6bGqtU480yvKLnzMiCzWSIhF2gMRpZWchSvJrIjOYhFtrw4xLJZIgw6jbqjAmOu3hhZXttnkXLBpWXIbC8iaIZj7Zw5qCueGphjaRuGnFBNlboh27Am8DAJtrEgvOPqlBDokN6BI8tpUVtUJFxLfNj7ZePyvx5vHhbGxu2hXWjNGQwRLpgiWfLetH7E-NKJ-kPWfA.jpg",
-      "posted_at": "2026-12-03T18:56:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T19:01:21.986Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T19:01:24.996Z",
-          "price": 981.63
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA Carina 3.0 TDP Spor AyakkabıKadın",
-      "url": "https://www.amazon.com.tr/dp/B0GHPYD2KK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1335.73,
-      "image_url": "https://cdn4.telesco.pe/file/hAcLVJfprLcwBiRoVltg7DhbyoeXNeX_wLpTYjSqQag0-KoXm0TWtuyDic_bY4xMO59CF_F8vYiBuLXfr7x1-X2eoab0NMgXcj4Mvp25DV48Nsd_k_QPzHagTWKMvgkDPN-FsQA3-UzwyPDKSPji_wQEF1BPrvGTNX0cMS83qhwouU-_PyL5ENuq_G2Zqj7iQuE6aJPxX2J21wXniVazO2cB3xnqRNAsOcOJgjzAa27QEYSbE3knfO5pUyEZOy3PXbNvT8yqmjEFYfAnWOq3FCk3Tp9ean1XooSaVJNnaYWhSdCnXgNOdqPiYkvDxM4_5xAZvn9QGNRSSYHf29J4lQ.jpg",
-      "posted_at": "2026-12-03T18:56:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T19:01:21.986Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T19:01:24.996Z",
-          "price": 1335.73
         }
       ]
     }
