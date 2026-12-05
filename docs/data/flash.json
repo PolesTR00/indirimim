@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-05T06:11:01.565Z",
+  "updated_at": "2026-12-05T06:15:55.025Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JACK & JONES JJIGLENN JJORIGINAL CB 231 BF Jean Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0BXX6KQSX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 959.98,
+      "image_url": "https://cdn4.telesco.pe/file/Z-InBnwLMu_vuHOE6vrkPEV4TPdiLsHReUjJJ2GVshGKrz10nhQMak76ROpDIT3q9b_YZvV-QhVNvKPPfdyT76C7g-6Dhe_ibDMcd5sAEqCkMGg6eEMkmEaZ0lSJWMJ2iQ0OPoQs42zoXl4ColJVyNmpkWPli4OYrw65P6Nb36Z9GuoBhX5AQ8-R5nsGbXhOzVsZZbEeCKgv6s8uMMllAMEQt9r7Q-t-xGSgDMbZxNHRjZ6cGGUJ-sVXFYOPs-YPi9RNL8Xu-9buS0tNnhZ_JmJlgJgDyUUG2mLsKalBvKWVoiQ1JBS3RnJcQjYV1CppTZEPOxi2V1M66ax9_W_duQ.jpg",
+      "posted_at": "2026-12-05T06:11:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T06:15:52.007Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:15:55.019Z",
+          "price": 959.98
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tefal Titanyum 1X Simplecook 28 Cm Difüzyon Tabanlı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205624-db2ed33e",
+      "price": 699,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205624-db2ed33e.jpg",
+      "posted_at": "2026-11-24T20:56:24+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:15:41.428Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:15:55.019Z",
+          "price": 699
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Pirge Ecco Şef Baba Bıçak Seti Çelik Malzemeden 3…",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205623-9447db61",
+      "price": 760,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205623-9447db61.jpg",
+      "posted_at": "2026-11-24T20:56:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:15:41.428Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:15:55.019Z",
+          "price": 760
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIGLENN JJEVAN AM 577 NOOS LID Kot…",
@@ -3358,57 +3409,6 @@
         {
           "at": "2026-12-03T11:55:49.278Z",
           "price": 845
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello Erkek-Kadın Parfümler",
-      "url": "https://yakaladin.com/firsat.php?id=20261124205643-6de023be",
-      "price": 233,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205643-6de023be.jpg",
-      "posted_at": "2026-11-24T20:56:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T11:50:43.027Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T11:50:56.167Z",
-          "price": 233
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Biogranit Dide 2’li Tava Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261124205642-59428e62",
-      "price": 649,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205642-59428e62.jpg",
-      "posted_at": "2026-11-24T20:56:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T11:45:42.996Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T11:45:56.520Z",
-          "price": 649
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Sütlü Fındık Dolgulu Çikolata 300 g",
-      "url": "https://yakaladin.com/firsat.php?id=20261124205625-26dc770b",
-      "price": 150,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205625-26dc770b.jpg",
-      "posted_at": "2026-11-24T20:56:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T11:40:43.392Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T11:40:56.604Z",
-          "price": 150
         }
       ]
     }
