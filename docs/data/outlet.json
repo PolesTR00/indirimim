@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:17:02.667Z",
+  "updated_at": "2026-12-05T13:26:58.612Z",
   "products": [
     {
       "store": "troy",
@@ -257,17 +257,6 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple HomePod Mini Uzay Grisi",
-      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-uzay-grisi_215286",
-      "price": 5999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/my5g2da-apple-homepod-mini-uzay-grisi-my5g2da-638501262546718219.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-03T14:20:55.617Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
       "title": "Apple HomePod Mini Sarı",
       "url": "https://www.troyestore.com/teshir-apple-homepod-mini-sari_215283",
       "price": 5499,
@@ -448,6 +437,17 @@
       "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-vizon-grisi_214131",
       "price": 1299,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt473zma-iphone-15-plus-finewoven-magsafe-taupe-638309895032040022.jpeg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
+      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
+      "price": 1299,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
@@ -697,6 +697,17 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple HomePod Mini Uzay Grisi",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-uzay-grisi_215286",
+      "price": 5999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/my5g2da-apple-homepod-mini-uzay-grisi-my5g2da-638501262546718219.jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-03T14:20:55.617Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "Apple HomePod Gece Yarısı",
       "url": "https://www.troyestore.com/teshir-apple-homepod-gece-yarisi_215284",
       "price": 10999,
@@ -748,17 +759,6 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:58:14.072Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
-      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
-      "price": 1299,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
       "store": "troy",
