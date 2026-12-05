@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T12:10:53.089Z",
+  "updated_at": "2026-12-05T12:15:51.995Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ATTACK SHARK X1 Kablosuz Gaming Mouse",
+      "url": "https://www.amazon.com.tr/dp/B0FXBJP9X7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2999,
+      "image_url": "https://cdn4.telesco.pe/file/LEqHMQs2a41IhfjNMv1uVOmkLAp2w-Dlzx3ngLMSSgbO4hgYD1atWAQKNSBRSSKJvlW0-dfKFg8yBTPm2nQcN7iSTtvCNNm1kAcKhaclMkzBAJvDxyoqpAGz4sBNt7lbEyZfVBz_dgfcKFSJbnLMCoIlih7P6zi74dfYIxllXZmUV1qrzXwBDeDyiyiqjbvArU3zakOV9UoCl8oTWlvVuiq61oQs_89RUyGkugRpJoNysBPunBWAhr5E8oJU8gvcBLru_YMC5IIQEHa0t2ifUMVk8_8w6Bz2W82STA3773MNLzQXsnSSqsf36dowiLQwWsK2juLDGUM4y_a2sPGrHQ.jpg",
+      "posted_at": "2026-12-05T12:15:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T12:15:48.983Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T12:15:51.990Z",
+          "price": 2999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin Surge Plus 4'lü Priz",
@@ -3417,23 +3434,6 @@
         {
           "at": "2026-12-03T18:25:46.105Z",
           "price": 940.57
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Melitta Caffeo Solo & Perfect Tam Otomatik Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B00B20KPG6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 23220.55,
-      "image_url": "https://cdn4.telesco.pe/file/lo4iKoDNFREgL4AlpEu0yQ7GvfYGk9wVaVhu9QZIEten-1Px2iIznK3fcwN9ofvK2P56OU5HhFrtbiH3HFgBIp_PCn9G88LDlTagzdRi_bWvzI0lQhtJw2CyguTtI_By7IPb7Odk8_4_caSK0m3dJO_3staomMxNZT1If2LgEHoz9lQxNydIAecYCY619airMrOV_Z0D0AZpouUMLyjoDTN_9uimeUS4ATd364mVbJD1F7U_wT2k3j97nNGJlAhrT3-d4uRAw5mogh9G50C1-is8aG-AjGOI5rEwCWWM2wwR8o1Ytw651KpauDv4ZJJnMnbjWEYB5OM783rIO-bW1w.jpg",
-      "posted_at": "2026-12-03T18:16:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:20:57.389Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:21:00.395Z",
-          "price": 23220.55
         }
       ]
     }
