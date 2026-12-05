@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-05T17:50:50.116Z",
+  "updated_at": "2026-12-05T17:55:42.178Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home and Garden Easyimpact 18V-40 Akülü Darbeli…",
+      "url": "https://www.amazon.com.tr/dp/B09PLKVRT6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/a8ZCVNnDo_yJIk_LFmGgwIBqKXLVZFVrZ9V3l8DoKpQZ0e0O2hGtR5lPduv2rgvWRSQviy_Q-eoXFzfGqKgaoWRkDp-2hwjqp1Es9OIunkFW5ryAHfVLe3vYhzF2Cs6nDF6RNtS9uTKoJaqjarz0e9NphpOmSPkYMzcIEj70JXjqwxfeF0YC7LiUSkBhEE5lQbJ_F_aNgRE456ik16zCPnv5976DpL7zk_HNTFhkXyKDrA7a9qIjJMamSux23ljtqWX15ARr4cWGnxYtEUW7qha7X41jltHwrNiBq2yySfw61th4_A3oB5bBnmJHUkaWwP0-raWgLJu_CJbZqUGStg.jpg",
+      "posted_at": "2026-12-05T17:52:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T17:55:39.163Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
+      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
+      "price": 1649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
+      "posted_at": "2026-12-04T11:18:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T17:55:29.066Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T17:55:42.172Z",
+          "price": 1649
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -3373,40 +3402,6 @@
         {
           "at": "2026-12-04T08:31:22.271Z",
           "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Preo Pr01ckm 1,7 LT Cam Çay Makinesi",
-      "url": "https://ty.gl/8fcrhvdu613a8",
-      "price": 999,
-      "image_url": "https://cdn4.telesco.pe/file/G5KX4ZvI_zvRMZZDnHu7V1ODSwRio5xT8Y33a2b6xBQFJMGhexusSLNRYQsYbOcIXUI0V-G4dVHHBJIUGM6kXijQMOnbKwKu3EuvCbpWgJhiRs5RbQ68-wIPQjfWXANvMcHKnm3MBERz20A_hXql9GHzAra0aOugOYNKG3hQAvdKXkVuVdPkcFM8j7rzqTwTlAX4X7P4Dj11SRiknuezqOCy82F5GcHnjKLjCi37LJqSwQmzD3yR2NGtper-PmNcSJt7l-czyxwyAUB0PjUhk5L-_ieLLK3HD5sjn3msnr0ZP9UWEF5XTsoTpMZf8qvRWxeIBc8gAjF1QBaWsrAqrw.jpg",
-      "posted_at": "2026-12-04T08:28:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T08:31:19.259Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T08:31:22.271Z",
-          "price": 999
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Preo Bs-003 Buz Makinesi",
-      "url": "https://ty.gl/i9kioi6o6m5gh",
-      "price": 1999,
-      "image_url": "https://cdn4.telesco.pe/file/TEKBk_RjkC-K-tqS2dEUhREnFmSJyXCXK6apv2i19LXjA8pwzUrQmN2XrqV_ALhq_bzMvUjFQmuyOc5m3l20JQdlL_zHe9IfU5o5Vc_XUEF-x-CXJSFdFKeOV7U-0aG4JECwrs56m2MUkFxzx630PSVRIoDrFyYpV5-IlfPr4yGraJwz2961uWTtjh9hwJ25Z7TfwtMSLvu6dSgV2OZrpLR-UIjClrclrijskU6l7jocD2rCXmCdcOmR31AFZQHqHkvh5uYcwLNDkuQfo2xIZd9yd5kONkIVCNUzFZRLIvD4sh4BXxzwV7Ls2-IGYmZrlIQF-NchQwo5cFMnIRaaoQ.jpg",
-      "posted_at": "2026-12-04T08:28:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T08:31:19.259Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T08:31:22.271Z",
-          "price": 1999
         }
       ]
     }
