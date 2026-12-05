@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-05T06:15:55.025Z",
+  "updated_at": "2026-12-05T06:20:52.833Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bargello Erkek-Kadın Parfümler",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205643-6de023be",
+      "price": 233,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205643-6de023be.jpg",
+      "posted_at": "2026-11-24T20:56:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:20:39.544Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:20:52.828Z",
+          "price": 233
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Biogranit Dide 2’li Tava Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205642-59428e62",
+      "price": 649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205642-59428e62.jpg",
+      "posted_at": "2026-11-24T20:56:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:20:39.544Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:20:52.828Z",
+          "price": 649
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Fındık Dolgulu Çikolata 300 g",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205625-26dc770b",
+      "price": 150,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205625-26dc770b.jpg",
+      "posted_at": "2026-11-24T20:56:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:20:39.544Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:20:52.828Z",
+          "price": 150
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIGLENN JJORIGINAL CB 231 BF Jean Erkek",
@@ -3360,57 +3411,6 @@
       "added_at": "2026-12-03T12:10:40.524Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
-      "price": 44,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
-      "posted_at": "2026-11-25T13:34:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:05:32.884Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:05:46.044Z",
-          "price": 44
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
-      "price": 19499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
-      "posted_at": "2026-11-25T13:32:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:01:06.528Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:01:19.809Z",
-          "price": 19499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125122559-76601e6e",
-      "price": 845,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125122559-76601e6e.jpg",
-      "posted_at": "2026-11-25T12:25:59+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T11:55:35.790Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T11:55:49.278Z",
-          "price": 845
-        }
-      ]
     }
   ],
   "coupons": []
