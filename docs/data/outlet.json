@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:56:52.953Z",
+  "updated_at": "2026-12-05T13:07:32.683Z",
   "products": [
     {
       "store": "troy",
@@ -261,8 +261,8 @@
       "url": "https://www.troyestore.com/teshir-apple-homepod-mini-uzay-grisi_215286",
       "price": 5999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/my5g2da-apple-homepod-mini-uzay-grisi-my5g2da-638501262546718219.jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-03T14:20:55.617Z"
     },
     {
