@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-05T17:01:24.463Z",
+  "updated_at": "2026-12-05T17:05:44.214Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Calvin Klein LIGHT EVA RUNN ESS LACEUP NY-SU Spor…",
+      "url": "https://www.amazon.com.tr/dp/B0H6XSLW9F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2240.17,
+      "image_url": "https://cdn4.telesco.pe/file/WTXHUh8EGFaYB9TjdEzuK4kT9s3fdZYII4s1OB1l3chayKzJ1rLzBlwf2F2hwH4LpKO12xvB6K-E8jXGmrjCPjBNpQ8Hx0Ma_Hr_2qYn0hxd9oZ6XkldyyH2WLzY8PAKsDd519WZftXuDtYoq2AtIP4loDnNxtjam1AayJB5U-OryYfxRYhS_mEyRvm-y0srWhZpnMSgSZWfqHEaoD8ya2EDnzgfV8GF-eAgiZTa4NVGQDN8gfEc6qapAWuB2XBXPQ-XwCPM93vLfPQlZVxvBzoeUG8F5FtGnMU2E2H190ISXkZmTceeD9SgK3-MLO7fJgDANsAqqxCbhpgcVeDFoQ.jpg",
+      "posted_at": "2026-12-05T17:04:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T17:05:41.201Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T17:05:44.208Z",
+          "price": 2240.17
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Metaquartz Aksesuar Siyah-beyaz",
+      "url": "https://sl.n11.com/n/vCWS60W",
+      "price": 495,
+      "image_url": "https://cdn4.telesco.pe/file/RS3Cc8f4LrRJAQX6TLMDSP51Md3HV9BaAgn0QKHif3BNZiKKYHYX7ocEg_0-QSytI_z5jsXuNsOF_6xtlwhrYIrQWihFSpmqctMIFYqao5xqba2twPyEYrgflYuzSOlCamvcdO8pOOlXLnozH-m9yb-SH_m5cV5MvKp-cp0mTPjnEdz0vxAjIZ5A3FzVjIcv1D0gxwj-vm51DLAXChH9OGTwPXVj0_BGD36zGI73GIxrSDzyhlSbPLVraFHz_2u94u_mTZoOnJ-cF-dhD0ZlxjVQFCvTQrx8MMAdY9wIQVPrI0HSwJKDdojg8kJ3aRXYWvFxYBdE_nPLuHY18cAU-Q.jpg",
+      "posted_at": "2026-12-05T17:04:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T17:05:41.201Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T17:05:44.208Z",
+          "price": 495
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
@@ -3373,43 +3407,6 @@
         {
           "at": "2026-12-04T07:45:53.983Z",
           "price": 3778.2
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Naturagen Life Assist Beauty Kolajen 1000 mg 60 Tablet…",
-      "url": "https://app.hb.biz/PHUcg1aqgNwR",
-      "price": 135,
-      "image_url": "https://cdn4.telesco.pe/file/Rv2FFOVAicaVJVQVZQxOTaSqAB5-crrWRJ5BjqzKETyNp6b5U-yC6krU-D96fZET_hY43-k3O_V-b45WgN3UysJLSBPKYK04lm-UxYLlNe97_r9unEHDsDYrA199JXCe-pxzGPOD8jVNlxSsEjJbtHvgQj_uWZ_qVArIogcODQDXdpj7PgQwU9cgoLVZO-oHDyIa7zf25SrO8SpLCoFHcxdGulD6hjPjGo1BCmhpFr84bWwjhIxA3Dx_Utwr5keavtHMmRxcJv42zaro1-czgEaSUUl6ZMl0nusKFNsQmN_wtggF-yofqYJ04Uzx3HkNl496-HxrWNGXKPDg_yLT9Q.jpg",
-      "posted_at": "2026-12-04T07:23:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T07:25:49.696Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T07:25:52.705Z",
-          "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1485.96,
-      "image_url": "https://cdn4.telesco.pe/file/JrkNZl0WSPBRsHcDNcrELuuJBQxFcR7PXluXXH1HWS9rbMUcxWJGwxoj1yKy20dcSl9NZhII4p2TNWl9Il8ex4eOUy9EkjcCvFskEpx3zOMFPI-fHSbgKoA8KENxnjGBzQa2UacVYwkFtGxwsgknfoedXF23Z6ytX_nCy8WcjOVi3PF9XzkGHD7xx-MG7Lo9DnBW_IgZwr6HSumH-JTaG9fODRnovAP97TydQtvdR5TKh0hUlTmZ2KJRFval9MgPfR1tvD7kNko_Nw4mi4cv5OsMKctYzPixHDO3zQYuAv5EDIUa2yYNJZbuA_iWNOJGC3BstY0b42YVnGvtWGnt9Q.jpg",
-      "posted_at": "2026-12-04T07:18:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T07:20:59.152Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T07:21:02.161Z",
-          "price": 1485.96
         }
       ]
     }
