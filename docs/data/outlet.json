@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:26:23.936Z",
+  "updated_at": "2026-12-05T12:39:35.188Z",
   "products": [
     {
       "store": "troy",
@@ -756,8 +756,8 @@
       "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
       "price": 1299,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
