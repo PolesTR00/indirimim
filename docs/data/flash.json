@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-05T06:20:52.833Z",
+  "updated_at": "2026-12-05T06:25:44.836Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
+      "price": 44,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
+      "posted_at": "2026-11-25T13:34:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:25:31.418Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:25:44.831Z",
+          "price": 44
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
+      "price": 19499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
+      "posted_at": "2026-11-25T13:32:32+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:25:31.418Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:25:44.831Z",
+          "price": 19499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125122559-76601e6e",
+      "price": 845,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125122559-76601e6e.jpg",
+      "posted_at": "2026-11-25T12:25:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:25:31.418Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:25:44.831Z",
+          "price": 845
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bargello Erkek-Kadın Parfümler",
@@ -3365,52 +3416,6 @@
           "price": 7289
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126133039-9eda6f9e",
-      "price": 369,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126133039-9eda6f9e.jpg",
-      "posted_at": "2026-11-26T13:30:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:15:51.868Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:16:04.861Z",
-          "price": 369
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Herkesemoda Kadın Grimelanj Kapüşonlu Süs Dikiş…",
-      "url": "https://sl.n11.com/n/vCJXC2w",
-      "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/UIwFdtPk2LmWQFrHNIe4eoRTUl8IxaJbYEQkZYDmrtkTgLi4E6f5TKfIPC0ZBQKwBJZ4RYHajXRS5xSE5VXkc_DuIZB8H2pW01EAJwMjkB_yChMxmGsEHGxIaBu-NntcCKooVyWtVm25-e6dbjf_KMGAz_-nbjkl7_N1aYfHJAEfqmpEhAD95L0S6ad7ADiilWo_m54fcMzJ-baOXr7gKiZSEMGE925TCF_hYJENlPM01UlFMxQTS9bExS3HfPVx3-mTvWd2Vt9gK6ar2WBiYL_UJyyhBWYOsMHbPglq8TTMeMUqJPV76APuMh7QaclGld7P0fP8eUij_8E_lBGGGA.jpg",
-      "posted_at": "2026-12-03T12:04:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T12:10:51.017Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:10:54.026Z",
-          "price": 499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karcher SC 3 Upright EasyFix 1600 W Dikey Buharlı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126132622-a4062acd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126132622-a4062acd.jpg",
-      "posted_at": "2026-11-26T13:26:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:10:40.524Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
