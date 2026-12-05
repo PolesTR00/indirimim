@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T18:10:56.237Z",
+  "updated_at": "2026-12-05T18:12:21.890Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tamek Mayonez",
+      "url": "https://www.amazon.com.tr/dp/B0BGJP573C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 67.06,
+      "image_url": "https://cdn4.telesco.pe/file/a9fIgJzdjFA2_Rw8ufctaZuY9zCsJmQnhTG4VgAxwMoot0k7w6lKnb_OnKL1FuJZiEWkQXr7ObCr7sqqWYc0VmWV3APxJjzM4TTdtVVSPSR-xz0tvMAUENZ5wvpQSBiwQLKoWk6t2g2ET9FRklWRHqnQhdKw8hGOO99ZQnXpp-I4wyDXfusf-1octDEltIAnGUwd-mK1KbgHNmpD7_U-RO8TVRapGjjDCLz1qy7dnkrxcu1fMe0AooyewF3NZXAljt_Wex-f42VaSogqaRTEuHBjbiWIs9QpozC6bdnIq9bbIDaruHdYlj8uyHLSDrfaQ_j93Jqr9s6Nr3-iVMgtyw.jpg",
+      "posted_at": "2026-12-05T18:11:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T18:12:18.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T18:12:21.883Z",
+          "price": 67.06
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Rowenta Air KeraStyle 6 Fonksiyon 1 Arada Air Keratin…",
@@ -3395,18 +3412,6 @@
           "price": 668.67
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 43 İnç Crystal UHD U8000 Televizyon",
-      "url": "https://www.amazon.com.tr/dp/B0H2FD8MJL?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/N4RmSkxtf5eTSQBud6T7gzFjewRFAzUXhiWmWrPwmm9TTfxXE98bPxCVdOQL8Tg6A9hata0_elBUX1SBILTJxZuqRx3-Xa6Z2f9KpvejUs_8hcWV14jByTJVT2mjXL-s1hJzMS3uXPyRuyAMaHj9Rxc8y1S3xt48Dbjz0dg_BOdNaFjq9SGUkBQ7jsK1VpGnqJqga7Un3EgVK6yLKfmyIu_jfzYQxpPV4x9TY-SOlJEZt_qhYWvDthl_p9F4yb2KA5ORdsCAexwQFvivbVjGFemNNRRAJq7kfXB7Tp_bUv2Q5-oo1wxMNBY-jt8jnRimjs0bCytwchP4Rd6ZqwTqjw.jpg",
-      "posted_at": "2026-12-04T08:51:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T08:55:41.260Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
