@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T21:05:46.250Z",
+  "updated_at": "2026-12-05T21:09:30.088Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SanDisk Ultra Slider USB-Type-C Sürücü 128 GB",
+      "url": "https://www.amazon.com.tr/dp/B0CP64F9Y1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 668,
+      "image_url": "https://cdn4.telesco.pe/file/Z4mLAtF2bgYayAhzHXfXeXnNHUhsLnPCLpvzaBNvIr61ViiOP6KkBrvmvkNNLm5eWMxDgAdXIc_2FDf7kMKDp6lh9CX4dSXfj1dYXRN_ZtywLqxwrhUNidCrQaLouX07zuRaU1qhf0yjPm4KPqTjjSRoNakfneb_0h80mYj3T8OBBrn1L8mtjKFz7ONlgkujJZsUgPoEkUMo6DzdV-Z7MG1juiuMhPQbmqYs2YqTbBy3mwGB44fre9Pjn_FHl1H2uZVPJdJszO0Vc-jMbH6euzrnYMnlX1r_3ZxeCl2cR2cu4eN_XzKbpMkgekkd-QYnFOVhfhSLo7AUamlSnTJ1FA.jpg",
+      "posted_at": "2026-12-04T09:02:05+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T21:09:23.820Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T21:09:30.081Z",
+          "price": 668
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Selpak Professional Extra Tuvalet Kağıdı",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-04T09:45:57.027Z",
           "price": 27999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 60W USB Type-C to Type-C Silikon Hızlı Şarj ve…",
-      "url": "https://www.amazon.com.tr/dp/B0HMXCS32R?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 159,
-      "image_url": "https://cdn4.telesco.pe/file/Txchnw4kdDcXLB-N7JoAIXl2Loi0ONX9DEP0gKPx7HVvVuydgnzUf5sHpMOEAuMLlndTh-WN59RwDh2tT9VcEraHx7s2tyHb_kB5P3SCYsWXiwX-_omYDckP6QSQ5Uhzk9ixHgxNeXqZ7PQinLMk8Wh32T5XMHkoV0_KPV0guXwn-0eK9NBzTQUv0lsQzPAGXTwur869l9jkGd5XxMsJeMMnON9AimGLUMcMeiYZsvXPvNwddDWeXEf6Nyo0IIK6zIewHFcxbsnmTTgpwXVLGCXyZnf_wor7vVRFzbzJT76ca2FSWPkV9AzhpZiqQZmzs4i_WqZcuJKitrAIqSEGHA.jpg",
-      "posted_at": "2026-12-02T05:11:59+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T09:10:46.879Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T09:10:53.154Z",
-          "price": 159
         }
       ]
     }
