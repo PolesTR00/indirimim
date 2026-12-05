@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T12:20:55.480Z",
+  "updated_at": "2026-12-05T12:25:45.129Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger Adaptive TH 2184/S ERKEK GÜNEŞ GÖZLÜĞÜ…",
+      "url": "https://www.amazon.com.tr/dp/B0DVH493QS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2876,
+      "image_url": "https://cdn4.telesco.pe/file/PTGdX-3X4ZOjQeX6s5cYUCKkwHHwgg2kTQuNja0lSv38P5BB-s40VpqUb2OHHRCG-APQMrXO3D6eFR8My3WKSYmVKvDNGtrKMDgebz_GfK2RAZ5ydt2suMVAAUWpU_2Q-sXG7VCve4ZfcT2tMoNjF3tgQD7sozf0AjE4X__NMOUCMDHaiPa4OmibPzdN3KgclGwtA_N-Mlhhwsk0VagvlZFeHP_I1dsMGrKK4clqNP2i0fdduI8n2L_mHnvvf99JyQlttFgyGhFHYj04ha8v9vrYFBamt_YyDZl5mamzEOdFEYReU4H7cQOsMdkVb6a6W-yvKtibQYcBPL-CLZV__A.jpg",
+      "posted_at": "2026-12-03T18:28:30+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T12:25:38.859Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T12:25:45.124Z",
+          "price": 2876
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA Puma Club II Era Metallic Spor AyakkabıUnisex…",
@@ -3417,23 +3434,6 @@
         {
           "at": "2026-12-03T18:40:54.965Z",
           "price": 3240
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Luxell LXF-316 S Siyah Vantilatör",
-      "url": "https://www.amazon.com.tr/dp/B0B1N2M4BL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 591.35,
-      "image_url": "https://cdn4.telesco.pe/file/Q3LlOZDd_-Xy7lnzGlBzqn3COMgph096LkUEj6zmz3Ug5iC0u-f3J_yylFBl_KVPiE4QJaUB-vv2PW__xzVgfdxUZOq755ekrsZmhxEuAxGbWJt1cGt0uTwoYslcpOTm12MwQIvUP06MFG72ucTiWHBIJw6Eo27fixsGMsElqZcyGagcmEv7IwWf_WGCq3cZY2TsiSuiDOIqTJcBlAzbd71RPMVxBs75JTgTQSqOuLTVuTQspHzso8QPPmInhoIKscvKn7hfAB0b3pU5j4vrGaYH4Gxbrx2dtsjVZBCOYT2hsMcV9vp0GrhUsTtlrJVIITG-1P39Tfe_USE8IcFSVw.jpg",
-      "posted_at": "2026-12-03T18:27:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:31:12.254Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:31:15.267Z",
-          "price": 591.35
         }
       ]
     }
