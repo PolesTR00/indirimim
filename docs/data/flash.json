@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T11:41:30.425Z",
+  "updated_at": "2026-12-05T11:45:59.018Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü priz",
+      "url": "https://www.amazon.com.tr/dp/B00LHUPJLW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 949.28,
+      "image_url": "https://cdn4.telesco.pe/file/tE1DTF12FO1Wa5zGFyhUBBddf9IeepXQ-UKCLQAHvqgmwAdCJQAPIG27lb9eyhL1_XmwOgot4W7XFY1OBptxM6TEk9lvZWJn-qPUKeow8kkYhWw233aOwfkOvf5dDUMD9nUZb6gboSe8tGaAoaG2fCsYZ4yT7sOEkne_xbVoU1yuQFCBkLcnxDqK7rG-cdT0nE0KhcWkoggBsNYLsRSC7l3kredvKkbr23SKxQvKSsRlzl6LtKgkJ6TjK9ewPnwKsu1L3NSnhMiox5yOSXemvdP-DTPL050rlKagJqVcPBC7olgMvk0UOt9AUpBYPv5sGMnn-2YAo7X1b2E2_EWj4w.jpg",
+      "posted_at": "2026-12-05T11:44:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T11:45:55.998Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T11:45:59.010Z",
+          "price": 949.28
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin Surge Plus 4'lü priz",
@@ -3419,18 +3436,6 @@
           "price": 1317.25
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Hatır Perfetto Espresso ve 5 Fincan Kapasiteli…",
-      "url": "https://www.amazon.com.tr/dp/B0G6G19XGK?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/ZtK_z1WFftyKcoVsQU36ZWtPfv7RV0caiFNnkUWwo0n9Ddwa3QcTCw8-IFI202DJpxPgTV68syt2JmyeIG7Pp1aFA4lVkCRi1XHjCVMemmIF8-0hGQNlUcALKbKOHCoaBMsSb0BgCbEXtp5SZ5FJw7W4Wh5dol1wVt8k3HCuROIStp_ZESHBg3K0Rul5GPJygDqlL2JyJSbEVNRFpsop4MR5j-kaY4_lE_RtW50Yu32vjqFdbXl0OGU2VTM_aFYgxnzzEaiUMxLq7coHE11QMyNo7uXYcsopd_zdXCWolPO8ckJ0vziSRoFjSu0C9G_AXlPSnl5eY90iYQqa4lBBqw.jpg",
-      "posted_at": "2026-12-03T17:54:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T17:55:45.674Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
