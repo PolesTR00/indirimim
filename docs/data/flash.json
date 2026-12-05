@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T13:10:56.265Z",
+  "updated_at": "2026-12-05T13:15:55.953Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home And Garden Pwb 600 Çalışma Tezgahı Pwb 600",
+      "url": "https://www.amazon.com.tr/dp/B007R9WICU?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 4893.56,
+      "image_url": "https://cdn4.telesco.pe/file/tucnCKVm_dNM8b6YE1Fye5DCYv5ReJfZuvpWXy_zpSv_hD_fn64z1cUk61eKUOA6VAZNVUo_jcmrCxObSYIs_WraWWyYzIB4bwkUcPPoqjc_a6gfbmh2cCBerU_lXsq_jMNbQKa7BTv6-KukKF5T81Vk8cV6XmHgKWdHC2cwILyimvus67kU-IIipVetxKycwTBh9nS6H8RZ_WIeIoSpurdb0I88LK2ZOPGhWFgLdzN1EgabEjBNEhaW4VGl5hYT6Gm9-oRMvD2V2Z7YGKQzE2jv8tPR4ehJZNIMm3vKfEr7a5Kxis-W8XzT1d8jW4W9vhU4voXubwweQ0WODYathw.jpg",
+      "posted_at": "2026-12-05T13:11:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T13:15:52.937Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T13:15:55.947Z",
+          "price": 4893.56
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tefal TW7941 Silence Force Cyclonic Effitech 2,5 Litre…",
@@ -3407,23 +3424,6 @@
         {
           "at": "2026-12-03T18:50:55.362Z",
           "price": 1187.01
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA GRAPHIC Tee Tişört Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0FBT4HVP7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 375.28,
-      "image_url": "https://cdn4.telesco.pe/file/bgjzoFH6R-PueUtAonNRIIKfdLJ-CiGyWjCGrSCoVJyk6NDa2HA-yMYW6t_3pCN_YcWT4nvaIqxc6bR6ABWFiKUISIZ3Uec9avHJjg-w2U4ke1pRlcCYGU5KE_AX9k2uwC2c-cAJVrdkiDTRew9gey2ocuuRyx0W4FA4EMJpAgA6EloFhs3wJ6ZLKrI8TxS9tbNQuf7Nah489nlwyOCoEu21wSC449CVrdDEYXamsuxhW9OXKf-nyl4o5Rk45_Kbyysvz-oUxCFsrbIJlJFH1i5wbPDFGZzbWx-suP3atlkeLPbFfNasQ4KBcHKPCfcekmlYKMM-NGAA3okGk49ENA.jpg",
-      "posted_at": "2026-12-03T18:48:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:50:52.349Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:50:55.362Z",
-          "price": 375.28
         }
       ]
     }
