@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T16:10:54.810Z",
+  "updated_at": "2026-12-05T16:15:54.378Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Melitta Caffeo Solo & Perfect Tam Otomatik Kahve…",
+      "url": "https://www.amazon.com.tr/dp/B00B20KPG6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 23220,
+      "image_url": "https://cdn4.telesco.pe/file/ZpjLRcvjTCtefNFx8IduyVjdZvc5nRw5sfcqKdp6LtSy1IgykpzsQzVCNGIayxNz6uZjWQ27gQ6uFkEwWpFOmP2akvOmBohK4TeGeuLkqk1uwpYRwwvQD1dM0mcTDwzeMNFVHiXazsq0QYBgZH5MkUEZ9DKIwVKbAdZuZZfxgF9pu9kX7sgTBa6pp5feJ_4FuYiC1V3kb0KAqhkiqJF8t6dMzQ_46bxNBXQ6hRS9bGaH_NoSQizdJyfKiUutpMVPd6fn5FPJXvyA1-nrkPiC0oCyWhpQbHQWcQBmh_jCff0wE1lb9AVqQt11QAJhdgLwL1WKrIPi0bj81ux4P1jQwA.jpg",
+      "posted_at": "2026-12-05T16:11:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T16:15:48.057Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:15:54.372Z",
+          "price": 23220
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Delonghi Magnifica Evo Next Otomatik Kahve Makinesi,13…",
@@ -3406,23 +3423,6 @@
         {
           "at": "2026-12-03T19:20:55.180Z",
           "price": 172
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Calvin Klein PLUNGE NECKLINE ONE PIECE Mayo Kadın",
-      "url": "https://www.amazon.com.tr/dp/B0DLH6HNCC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 405.79,
-      "image_url": "https://cdn4.telesco.pe/file/JNcWq0TebBYcqLJ5GvMp05bLEiXxG7DJaNihOzQzdqVYWSsn8_ewSxkM8q8SrQ4h1ZJMNH6aOCEAyC5g0CGHMmputBmKukjXYb_qb8JjVu3xJBj3ey3V3c8xTB-AitJfvOMg7GVaxvvve5kYNsOsFEp8g-mW-6u5NEQYVpj-TxrcqLHUs2F71tia_1pdhEMfsWLpHFvMYm1w840eimmjBpQfzb1Nd5ja7f0szVSH8GuJWUqr_IMPGzSIkRXQ1jp6SQxTtxGvddgRLDe1gCKPtPS4wlvcGZCDyKogur01F4D-UiN3Ae31nV1-JXW95AL_zme2aunhha8LBEX4iNsiUg.jpg",
-      "posted_at": "2026-12-03T19:13:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T19:15:51.491Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T19:15:54.498Z",
-          "price": 405.79
         }
       ]
     }
