@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T05:50:58.014Z",
+  "updated_at": "2026-12-05T05:55:46.896Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Colgate Extra Clean Dil Temizleyicili Arka Dişlere…",
+      "url": "https://www.amazon.com.tr/dp/B00MTZ7HGE?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 79.98,
+      "image_url": "https://cdn4.telesco.pe/file/ZzWcI2NpaNJG4_RZQf0dk3Eb4bY9g-kXF66lZGXIdNVsrI31PH-9GzVx4o_VirYeTQ6myqaiFGAYKffLy0aqgErfulDKptMy2lnwE91YpgsIFaafVoXw080-QRhbcPN7TFtW1_tUNeAevu0ZInEAw4rsge2c0JPUR7-BqxExWHTv5DsOB_NwLCC1WOqbgjJjGptubjx7k6ykX9QLLGpj1uvxVA-fP0q2K0GAE4B-ubGlfyz6U9R_gzLR74vfH0htjqsv4v0PuO1_LQCuSqndUNdDXHE-ihc1vSPHH7Go0dSJz1xHmkg6lsBt0f84AFBZTMV1TA6PiZ4g7h0GwKvUlg.jpg",
+      "posted_at": "2026-12-05T05:52:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T05:55:43.875Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T05:55:46.888Z",
+          "price": 79.98
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Logitech Z906 5.1 Surround Ses Hoparlör Sistemi",
@@ -3391,23 +3408,6 @@
       "history": [
         {
           "at": "2026-12-03T11:20:55.027Z",
-          "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Home Breeze Soft Çift Kişilik Yatak Örtüsü Gri",
-      "url": "https://yakaladin.com/firsat.php?id=20261124164008-9972bf30",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124164008-9972bf30.jpg",
-      "posted_at": "2026-11-24T16:40:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T11:15:43.833Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T11:15:56.902Z",
           "price": 699
         }
       ]
