@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-05T16:20:50.708Z",
+  "updated_at": "2026-12-05T16:25:51.650Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Spigen Mag Fit MagSafe Uyumlu Araç içi Havalandırma…",
+      "url": "https://www.amazon.com.tr/dp/B094TCZFNF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 299.9,
+      "image_url": "https://cdn4.telesco.pe/file/NrAz05gfpKlWHbOUJqTc9fXcHp6beoLcF2nlQct-LUnxzF6Oa_WjWPl1Jzgy9qokSppwKoJXVXuNPKfAs6PsfMz3YIl14VB4D8u0d82gN0JxNiuGqYRE3h9YESoj6QIqRyfoKtB5FM_0yT8vwchxYoEmdfQQWi76yj4WGQPzHD4Ogh5S8qIhyTwTlnbLbT169g3w-7QVZ21kp7H_qqAJWi-euUkVOiRF1VkbV1ipA5Q66hrau_6HTm2xtB1uLb-181MsfXrpzhXNbNA2qJHt4TZmorUDEoYntd1t1YhjcgtuCU0ImjYGY8-NMnCZM6dAAe3hGiaf4DVfn_kH7nSePw.jpg",
+      "posted_at": "2026-12-05T16:24:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T16:25:48.626Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:25:51.643Z",
+          "price": 299.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Spigen MagFit Air Vent Araç içi Telefon Tutucu iPhone…",
+      "url": "https://www.amazon.com.tr/dp/B0FZ1KZYDQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/RPsFgC_9ifmSw_hgmGlU31AlKokhNALQxW5_W00Uy1yrrrs_eel73SgXWfA0WYKLCaaG_8wcdKeMplOKpO_EGP9Vjifb-WHL8rFiIVC0tQyQw-TJs9RtDxRTda_j9z4vyDew5nCOMTXezd2cllTYN_NwWBkgggHDRhpSTUUAXJPabd8hRkfQWpSAamnnfPhDWhSGJ4auvAo4h_aZfBmiOcyJHj8xKd3BTSocZINfZEIWn48Ity1mDPgU0CVqVnGVcxEVhMZ7fiYiNYJjUdsXM7XBWSVEhgCez0GzIPMwRO_lfbJNzbqrO5yrrPGVfSw-i5YdPQz8897PbKIL5iYYWg.jpg",
+      "posted_at": "2026-12-05T16:24:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T16:25:48.626Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Avşar Karamix Maden Suyu 200 ml 6'lı 2li paket",
+      "url": "https://www.amazon.com.tr/dp/B0FNX2MVLP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 101,
+      "image_url": "https://cdn4.telesco.pe/file/lf2Imeh-P9026oibu2Wy1A5K4ERWsmz1JBLIJ_cQwOCcMt9xvr6zMP0ONgOcUH6a-Amw2gdKlD1PSPLkphRrOWKb8k0mRf_GkexthOm0Izon5IZHiuVCvOBvKdyu2EO6mGGpjj39oqVaEaBNH2LtWh7mersbXLk9QgdWu-AP27h0MpAhLgdFOsAiPgfoKgnv2Oca4XC6Px34b5evPPPki3Mzu-RS2VCpt-GrHD59558_GZ0hVCMOZbl4MRHJqbP1_iSrpfvFMeSI3ePwj7UUE7dt39iiTSpnxz-J5BSY3xmiYnplhVtTuxjYQ7CX0YFXcMmn8RcRGrufuTZ-21KSNQ.jpg",
+      "posted_at": "2026-12-03T19:27:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T16:25:45.323Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:25:51.643Z",
+          "price": 101
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA M TAD ESS SOLID CAT TEE LC T-shirt Unisex Yetişkin",
@@ -539,7 +585,7 @@
       "title": "Philips Epilatör Serisi 8000",
       "url": "https://www.amazon.com.tr/dp/B0GWN36PV8?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 1999,
-      "image_url": "https://cdn4.telesco.pe/file/WlKzyzGH1GiLzj3C23YWPlGaKtRhTzyIkWLiTgYqAyFVJN1YGArK1qQL65URMjLwE1rUFVo7BQDojX8lcSh1lvCE0WRuAd_hIZfr7nJxMKF7uyRUOW7C2oUzmlmdcIUh_vxnIXdDqzF0_vVXmjyAGSdoBe-H8Wp_hnzIRFi1O3B2cVF3q7eGK1Sj9vsz_UaaVdjMi-IQ9hRw2zHcPl3HFXKYv9eWEePq_EYE2l_7anaxDmIg0GzWwLwNThKZxY8AQ5JoIbDSCQ0dZv3M5NQeFnKd-q-yij3EOY2uTXmATCU9sS_r2te1zFD1BMMOdM4FnK3nCVJvCO4QLAb2rOpkCg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/SQSKK1M6nbe6bdkksccTehiE7V0jkwOEKMkjAqWwTdfkHT2Qi14JUb1RL1kNwQC6FDHRuvAG7gexDWd5ke2HsdldvT5PpnCLheSiYoMuqaPBHBO-4N93F7LXINV5QxO-_m_6NQGAiCVjevhPZV_j_9ZkkW2m3EC7qwAj9nhroeUeqfCQGwT6J7gBdl8ik4MRDhiRNXFBKymNLCjpfF8mp7zzFiXUbvjQmE4Cdgr6zANhqs1fN8717LYcTqbIOlXGsjkvXvaULPl6fbIK2iL72X4E04VW-AUUGvWuLqHVZeFJfbGVSxt-lTwKebt92qp2T0FoavR4TnCsH1zUxXyzaQ.jpg",
       "posted_at": "2026-12-03T16:55:26+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-05T11:15:44.377Z",
@@ -3372,57 +3418,6 @@
         {
           "at": "2026-12-03T19:40:54.993Z",
           "price": 500
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Purmed Pure Flat Hava Temizleme",
-      "url": "https://sl.n11.com/n/vCxRls5",
-      "price": 1044,
-      "image_url": "https://cdn4.telesco.pe/file/CVAS9grB2pn5kcGr4etRmM9IMysoN-eG8dHJEMYoF7aatz0h-B4yYOF2O80Yb_K4WKW2EddfxRB_-6vcTiSxy4RnL0tRq1vc58JRSDefCsQZY_tPLTygC4XEl0__IzYkc-6BvtKrC8WiRy-S1cFwiPZKohIBU7UIslYi0Vao3rvgeKnGE6X1N-gh6IMK-aB1c8TD5GTeBisGwojJmnC68HGEqejs1D51y6mSh7zYXz9MGP6gzM_nGPNPu-iuQAgspKUjODwkdCK8iBk4sOoAwccMJ1X0lg-X6zkH3KNE5KHu5RF3tdswCCR30tzIVwBulzIxFC1TA9Khb4D41U5yVQ.jpg",
-      "posted_at": "2026-12-01T10:25:01+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-03T19:35:41.376Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T19:35:47.705Z",
-          "price": 1044
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Bulaşık Deterjanı Power 685 Gr",
-      "url": "https://www.amazon.com.tr/dp/B0CD29HHPZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 33,
-      "image_url": "https://cdn4.telesco.pe/file/U3TG-gGBZFG1C8-zvJ_C41EMdPfNbP4x4eTvgBH9SucsD5ZkSGn2ItP_YX7NF4sK_6AotC4YauLyelDcBUPSOqW2Xj1eQFBR7edYenCigsuQzkPaXQPnxQYH90-4MqF5VUA7ICM7gSD1y5tmNNsKUqyhqjmMa3boefWbyCZMc3GE-HJh3cggTQBLt8Ry12YGBTlzHmzDzmzyJkFTVOjArCawA31OVDv1qq5DG0ZfWoyH8xUooLcCcs_hU482qzy-EELxkjAsv0UOy8YhgBpbun39GNH1_SHu6zQWs-CM-NRAtKJKAcdVPLfJeeuuoGlahvGGlgbM7QH2JIgYI2pxjw.jpg",
-      "posted_at": "2026-12-01T16:51:20+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-03T19:31:51.345Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T19:31:57.747Z",
-          "price": 33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Avşar Karamix Maden Suyu 200 ml 6'lı 2li paket",
-      "url": "https://www.amazon.com.tr/dp/B0FNX2MVLP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 101.04,
-      "image_url": "https://cdn4.telesco.pe/file/CsAInmbTLhRU8RhB4LHGPk42IHSLsRySOhc-ufGiD04CdKGJqPSXYddmawG1VAE_zA4wgWeACMNwBC7tEAvBvch2trDpPNeYmEWuwnVt0OjQK9nSPpsAihFmRABEVtsdNUq3lVC2X_Iu3T-_FgeaB0Nkn_MuU11hEt0VbBc4ejQSqdbs9JMFljfykpy76nZR849Zmo-ySVlMQ4-2cNWtbHnbc3RsfpIDv_fDCF-BiF3ttv0MWJ0ih5J4PVfES_VkteTLfIfsRtGwaF9ZmZyIXdk9qXWGS05OuaqekCUKvb0IPyPpKm12O1wg3NEUnzFP9sI3oPumrXs7xtL8rHHz_g.jpg",
-      "posted_at": "2026-12-03T19:28:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T19:31:05.870Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T19:31:08.880Z",
-          "price": 101.04
         }
       ]
     }
