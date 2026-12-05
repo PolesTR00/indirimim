@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T11:35:44.398Z",
+  "updated_at": "2026-12-05T11:40:49.014Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü priz",
+      "url": "https://www.amazon.com.tr/dp/B00LHUPJLW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 949,
+      "image_url": "https://cdn4.telesco.pe/file/V-x-MaL2qkYGwlKUQPzIwNQtTIJUx1OHrUWAhWEXA9J0cEWVnuh27b3mzmP3nMoFDa0ANwMg2f54Z9DSkSUMPT-t-oszu5INGG_PLwRfHEEqqR-n8YKsR_403jvtSuUZahSqq7OUh52fIoH-ovTfF4gIWHGASMraFf9SMEJo4xZmWJi5U2Gsn09sH2og1lncXu56DjXpA_1qKwO1PvXFPmJbrmPkbxVaFD6Ko8kEZfwhvvXD9w9q0ig339ewz7RdT6pOIXwK3s98VjlP2Yu5_yDU18xZCKJMqb_yGXHuKx1MdoXIP1wofa8DKvRV0W-MGNXEBWhTzR4Bb4_lApw-xQ.jpg",
+      "posted_at": "2026-12-05T11:35:44+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T11:40:42.782Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T11:40:49.008Z",
+          "price": 949
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ibanez GSR180-BK GSR Serisi Bas Gitar",
@@ -3410,18 +3427,6 @@
       "price": null,
       "image_url": "https://cdn4.telesco.pe/file/ZtK_z1WFftyKcoVsQU36ZWtPfv7RV0caiFNnkUWwo0n9Ddwa3QcTCw8-IFI202DJpxPgTV68syt2JmyeIG7Pp1aFA4lVkCRi1XHjCVMemmIF8-0hGQNlUcALKbKOHCoaBMsSb0BgCbEXtp5SZ5FJw7W4Wh5dol1wVt8k3HCuROIStp_ZESHBg3K0Rul5GPJygDqlL2JyJSbEVNRFpsop4MR5j-kaY4_lE_RtW50Yu32vjqFdbXl0OGU2VTM_aFYgxnzzEaiUMxLq7coHE11QMyNo7uXYcsopd_zdXCWolPO8ckJ0vziSRoFjSu0C9G_AXlPSnl5eY90iYQqa4lBBqw.jpg",
       "posted_at": "2026-12-03T17:54:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T17:55:45.674Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher VCC 4 CycloneX",
-      "url": "https://www.amazon.com.tr/dp/B0FQG8JKW9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/YJ3vOWCr9ZyAOuWujaxkHbNVxfR-RTZQYhSlY2p1eTSFIS_1_JUQu1w6FIlyxYNPKGUoxzO-OFGFzjp3anQCy0ynZ6JhpHjbl8f85z8l-csUsponOaQtE2IpXyFQvKOSY23Du5qn73SUl83mJ5lyWiB7cxaqXb1TQ3rcCVpcDTOnXHAYVgYpeg0kjJJ9xmxaOiS6CfDE1ROGz3OhboFSVZttxkMo0uDSoJcRJXgQ5msJ6tAmJFm5iKT-BCqXevPF3wFearlABpyuLRcPoF3G_rlB2psoTUedfDDyzw08Qx2qAwCgxSsmALlGzXfxBllkgU2u9KMT7s6JdDYSvU3Clg.jpg",
-      "posted_at": "2026-12-03T17:54:37+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-03T17:55:45.674Z",
       "coupon": null,
