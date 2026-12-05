@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T06:46:00.984Z",
+  "updated_at": "2026-12-05T06:50:51.674Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
+      "price": 275,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
+      "posted_at": "2026-11-26T19:48:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T06:50:38.560Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T06:50:51.669Z",
+          "price": 275
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Özdilek Ditsy Havlu 10 Adet",
@@ -3392,23 +3409,6 @@
         {
           "at": "2026-12-03T12:25:45.479Z",
           "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
-      "price": 484,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T12:25:32.304Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T12:25:45.479Z",
-          "price": 484
         }
       ]
     }
