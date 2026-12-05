@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T13:25:43.873Z",
+  "updated_at": "2026-12-05T13:31:07.050Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Logitech Pop Icon Kablosuz Bluetooth Sessiz Türkçe Q…",
+      "url": "https://app.hb.biz/2AobTvdlhk0f",
+      "price": 2132,
+      "image_url": "https://cdn4.telesco.pe/file/oaV-wOEOF8JuVI441PcYf_BkaYTSkMASRQDbmKdNr7MjhRgAhay9uWFeJvbi1wy4wHwXHh4idgBR5e2FUFEzDs0nkiGbTRUkQPquDcK_hK9MUme6xZFFNutwYZHwUP8sHxMJbzVreN8mxhYYHgcFybd2WKlkxBOZ5x8uwiQsiYdfTgxKlI5g0LI0Y-NK0Iyd7WawvOykv1rD0OHGoLjdBCshEXQF5P_wYqShdZpB9WsBuhCBYnjEIVqzNuwI4upa2vepAbCrz8i92-kMpoxVWKVUFAMRnbqFc7VzZvnkOin-jz7bmbXrSlTVRQrORNAooylMmipuxxZM3gWy1Oqv8Q.jpg",
+      "posted_at": "2026-12-05T13:30:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T13:31:04.032Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T13:31:07.042Z",
+          "price": 2132
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HiPP Organik Pirinçli Tahıl Bazlı Ek Gıda 200 gr",
@@ -3407,23 +3424,6 @@
         {
           "at": "2026-12-03T18:50:55.362Z",
           "price": 675.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Only & Sons ONSFITZ SOLID BLACK BOXER 5-PACK Boxer…",
-      "url": "https://www.amazon.com.tr/dp/B0C7XVP7G8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 504.67,
-      "image_url": "https://cdn4.telesco.pe/file/VivpwmBzos8Bq8c05ZyWzyOMu-veFgcp1t36BrrK5thZHnAh0exMcPlXM_6G_SOe-vASnD3_sZTJ3grZ12kQbfl-LjBAQAPpgBl8agE3ffPhqpqe-mxX3LSdwnC13sartfm2wjGjR9-UL3_N8HMLCjx_5PLPUt2eO67Os5kSkHvv431tTw-UNoP5nWtAlszDi5ZKJp6q1J4cYihinHYDueh4HjF4QUUsmvj5dnoTxOGloRSnVIgyyDk6kaM8QSOq9i9ENN8mz3w4L-r6C1F05sNfehdWy9SRTRyh_iaJSCgzGaLXbh3zlZj_izuDBr0Z-il2OPbSeKeB-RA-xc6B5Q.jpg",
-      "posted_at": "2026-12-03T18:48:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:50:52.349Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:50:55.362Z",
-          "price": 504.67
         }
       ]
     }
