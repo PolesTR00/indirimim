@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-05T12:25:45.129Z",
+  "updated_at": "2026-12-05T12:31:06.064Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "HyperX Cloud III Wireless Red/Black",
+      "url": "https://www.amazon.com.tr/dp/B0CBQXGZ85?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/WVPPzaaTcnYXZ0JRiS7Rkjqt56xuvx7Lmgvc6FObCD-C1LGABJnmFlJ6loiBKK6L7RBzxevxBH7l0o_EVDxkDU3U9i5wasRPYA6U6OsBOUeaitqufE7km7p2pzOh1dnTymkQ43jA-C8HzY_UPA_jb8i6ALvm-BQHNoUNdd-6qOBn9NX1dSMbiOxGSWZZ2cCjE-3j26lIdQB9Yi9XSzl8G_hoz3KkZyNmTTPiGJ2aKOHf9Z-TB1fqzvdypPFe_pvUtrY2XnAtLhJfbxVaa0nRpxOlsMoyICJ0ie9GDFFowRVfMoDcKHOaYZTjU71q50k2gzAx2NmPpSRv_Vqc5_751A.jpg",
+      "posted_at": "2026-12-05T12:26:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T12:31:03.046Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Tommy Hilfiger Adaptive TH 2184/S ERKEK GÜNEŞ GÖZLÜĞÜ…",
@@ -3417,23 +3429,6 @@
         {
           "at": "2026-12-03T18:50:55.362Z",
           "price": 520.93
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
-      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
-      "price": 3240,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
-      "posted_at": "2026-12-03T21:38:02+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-03T18:40:41.768Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:40:54.965Z",
-          "price": 3240
         }
       ]
     }
