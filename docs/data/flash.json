@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-05T16:40:50.427Z",
+  "updated_at": "2026-12-05T16:45:58.362Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "FABER-CASTELL",
+      "url": "https://www.amazon.com.tr/dp/B0D8WB1HNJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 428.32,
+      "image_url": "https://cdn4.telesco.pe/file/NBCTKHCXXcoEX5LrXCUtk6lsUTtrVxFGc4BXztwx3nBziCPlxGJLkGODxxtQi0GhErmDzWsF9bj3g9tZrajEFYHbDykccGdJKxc8KjCqxiIXZn5vMIw5W-9CtFJ9AFsVnWkBoEPOxRQuP2niSF4AF4cuQkJvVdTHH6Nu7Smkrjynrx9YJMQz0ZVaQ1YTjrGBKU2nuxM8oRycomni1Idyw5ZqwjMstEfak1V-yLA_3fi4pfUmusd0bt7VEItKNTSiAb6im_iZIFUDW89aRX6_b4L5Gm4jId1cnjZXy0HGFnaECDtOt3gMdMkvRsbR0XUtC0yHG9WAeazu6HqzjEm21A.jpg",
+      "posted_at": "2026-12-05T16:41:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T16:45:55.348Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:45:58.356Z",
+          "price": 428.32
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "adidas ADVANTAGE 2.0 Spor AyakkabıKadın",
+      "url": "https://www.amazon.com.tr/dp/B0FBMGK3PX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1256.21,
+      "image_url": "https://cdn4.telesco.pe/file/hCWJud8u7TVJ3kODyaDB0HEn3FtcJj-fnumglatVQdhEiC8xWF6da3-O56MsV3LQREp2n7BvqjSNnyXAcsUsAByb7CrQEFg5aD51GpI8HijXcXLHjJA0031OxMsTjf05UxHoJmmVRkU-1G2blc2dVx27sByh25Hhzy28_go7ywq6xJRCkrdxep3OLjA54lV9VC22_v9GYvkbVNw1DMEokeZFNVln5wJAnr98xPb9KyGv6BVMBxBSDrvj2Ciqby-gf5cho2zyWhvF4KHHCAxZqfBZrfQa2Xk6DlmLinBKICL37TEzO6G29AbL5rV-DSE30X_r7jPfTAaolFpLQUTZUQ.jpg",
+      "posted_at": "2026-12-05T16:41:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T16:45:55.348Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:45:58.356Z",
+          "price": 1256.21
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "PUMA SOFTRIDE ST MILER Spor AyakkabıUnisex Yetişkin",
+      "url": "https://www.amazon.com.tr/dp/B0GMTGZ5GM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1635.59,
+      "image_url": "https://cdn4.telesco.pe/file/fwrNL_5xaUmuXiQy-L4E8IV_YpGx1MqH36AdSoTfYbaT3wQMxR9dejFjKB4SyZdQTPuBc1yM3HSGyRrS4VqrclIGT0hx87blb2SXu8SjsMTaXMZu-Tvoqazrzg7W81fqg9uzFazu5cNQouKQlWPG1pYNYiFHaW0ep0iKeX6DX8mkPsVAm_2e5O012PQa9ujqNWmHLT9hawxmOiYLl-ZcOZiMu3wItOABS12MVPl1ICOwyN6xXRNWDDNmGz0J1Fi9i6ZG_xM93CloufT3J9FDQRUFDpn9qT16eWyu_XvBIPVRdTuBO9U8esYQbXFP4u1NJgzYXpGxzDYJLWOGxujyqA.jpg",
+      "posted_at": "2026-12-05T16:45:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T16:45:55.348Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T16:45:58.356Z",
+          "price": 1635.59
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Only & Sons ONSFITZ SOLID BLACK BOXER 5-PACK Boxer…",
@@ -3365,57 +3416,6 @@
         {
           "at": "2026-12-04T05:25:50.495Z",
           "price": 649
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MERRELL HYDRO MOC Su AyakkabısıErkek",
-      "url": "https://www.amazon.com.tr/dp/B0C599J2BW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1950,
-      "image_url": "https://cdn4.telesco.pe/file/ivba5YKNsKZK7c4cDfIDA7CzI1_rS-dkdCQ8abp2G2siDQfUlt6tyK1a3b8YPZPV1vJRAzqV9-1O92oT-K5Zu_QILvhq0QYAQm0hPRFM5se--_kjGIRIuiuZs66FuxkhxXu1kvK8b6ea2mq53nwD0XaLxgCATluSATookufavnxiVIXK6F_2V_dT8J3QJW-_PVWdsT2gJzBbfdmViggo72zvM2wPgtwSMy3V6szXepej_lNYpT4_Sb8_EW0v6GWiSITa2pE9X9jReXR4K8ZpYh8lsSq7QcBZ5QC-WotE6PjT4_wDuTWhxPxxN_81cAUsJCIFFQ-8orkgZuPgCxxK9A.jpg",
-      "posted_at": "2026-12-04T05:20:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T05:20:51.326Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T05:20:54.335Z",
-          "price": 1950
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Monster Abra A5 V21.6 Intel Core i5 13420H 16 GB RAM…",
-      "url": "https://www.amazon.com.tr/dp/B0G3VT9ND6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 44999,
-      "image_url": "https://cdn4.telesco.pe/file/ale7ekDo-MHBwaboTuZLsLuU4ZU7AHzVcrt8_Oq_UkwqTzRV2CzQw2NX5PlrY501txazlAWdWzB2wm5S-OiPalQE8RYc1O472-X_TdAD4AF8P9loarQK_V68AavarDbVC15913xegr2Ltrqya4sAcAagYq8v6-L6d1ZDOYMT1qQfXFkL2GLLWxhCKdSpxxuV1smwSVFuJAGfOVkrDCv2gyah18F-SO3JmcMk50Ld5NZo0N_hYO5Malsm2hTIzSuT8OjVElrGIYzM9ds5k7_ylL4nSqQKimHtg0tOIQ4bN2lFYH9Ry3wwqpvO8NoFgckArngWSaD2EnXZJ5501qxPHg.jpg",
-      "posted_at": "2026-12-04T04:42:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T04:45:56.532Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T04:45:59.539Z",
-          "price": 44999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Monopoly F1 Edition Kutu Oyunu",
-      "url": "https://www.amazon.com.tr/dp/B0HC7LSXDW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1619.4,
-      "image_url": "https://cdn4.telesco.pe/file/O2HGkQhIQdIqq5Xva1CvM3DPOxaG7b0KJsDX2Nfx8_gyAk4Ir7X5WyqLiQRdIqszcznTuf8T9fPnMufXsycTn6AGfbOA_3twPvzQUsyUVKeXdpIlcAIc2bkAxr15taQMKIQTi-OMHA7ZeVZJBUiFRtTH6R92omKca3YnpkwFDH6EavPZgWLFZt4YvwIhUG1CB8QL_fgFil759tYkr2fgibvx27f9oe3FmL6QFhYTDvZial3xrqzrmSZGgERMpDlK2a0mg-J1GXeePyCeZ8oki2TX4vWrN1kQN1t1O6XT7SeeKDYeIGDZUGF7efhGatIfgWwmpP4fOn-efUe9jDzHzQ.jpg",
-      "posted_at": "2026-12-04T04:37:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T04:40:57.129Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T04:41:00.140Z",
-          "price": 1619.4
         }
       ]
     }
