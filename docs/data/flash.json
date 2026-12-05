@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T17:45:50.640Z",
+  "updated_at": "2026-12-05T17:50:50.116Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0GBXNGQT5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1177.41,
+      "image_url": "https://cdn4.telesco.pe/file/KucTcnu-ZJL3eXRzCXyhCJwvldJwIjOrHCGM2KyFX1-1yJsMrcGngSbaQuLe7-uuf7RoScCqMJGDiAH6RlZy3XUdNwiyFR3_1W76SkF67AgKKtKr5I-JFE1DOvv9HDgmraQZYNHK39JR_KgaADq8FoEi41qzV-7X8ISKpmk7r8Vx4Nr2z3mw4lwpwHaR-Gdd28qs-2K4QnaLZ5MSAw4dLbn_XJMR7rYjzFSCIriUNI0yc2Xzgq-RG3YNOjaGHGhWIbHz7w8ZbVq_08a0V-LMO4IVigrt_Y5wPeLh3XmzGTjPFreqM4JOSd_27ElCQ_d_VEfLea5QA1SjlcWHES2VtA.jpg",
+      "posted_at": "2026-12-05T17:50:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T17:50:47.100Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T17:50:50.110Z",
+          "price": 1177.41
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Puma Unisex Yetişkin Men's Baseball Tricot Suit…",
@@ -2328,7 +2345,7 @@
       "title": "📣",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "price": 5000,
-      "image_url": "https://cdn4.telesco.pe/file/qVUkO_yk4a7H3-ZrzNWxaOwD4Ub9tJ7WmvJU88ewHsSK9k2klYv9kvZ4wGEO_8Q5iE_l73wrlPsFwcvmX_KsuvodQHL81VJnsa4-oDuk7nX-BA6U9h7erntKsNPBLzQk5USGiVtjost6JTnZ5KmjDsCfp6QwCGR1n8Id_qYA_7tehcNsXNwhwz6oPGyw2kAteijH7CYLIFqivF0HpwP8VIJFAG6Hf6jKcDUHYl6kNA8pB_ai8Kzfj0e9pQPqY2iW63Ag4zoRX-dFZzBnY6QeC0dQiNHdUd30CUXUyG5c8L_lkpiR9pKe0RTUYV-BEQQG0ZMDlp7vrv_6KSBzfsR_WQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/aoG78xR6XFVl3tHX15XNBgcZZb1uibHwBaqqUXf_t74u5LM-l0qMAE6l_RVAuZ7u7jQDUfqGB1psduIJjeDgK3Ty8CPErVdacif5nVewshe7XfzP3klqoBbkoz3f-VaWNyIBxZliogO1ISKFj1lXsywjo9-PD-LAPJ2Tjb50PZlhX6pL5PWG07hKH4-H9iOca-EuUwYA_AaTtSDGx_CVVvyxX73bJuhEogdcG16FTyNVJRKD7rCZKYhA0PmiWSuPvmgt4rFmdn7QNGEny65x6gsKb29DR_eLseK85SNvEySqTRCR86NW8nw96PWJDJYOEFRAjbLJZdyL06nspFsVgQ.jpg",
       "posted_at": "2026-12-04T18:01:12+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-04T18:05:54.452Z",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-04T08:31:22.271Z",
           "price": 1999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
-      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
-      "price": 1649,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
-      "posted_at": "2026-12-04T11:18:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-04T08:20:53.807Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T08:21:07.378Z",
-          "price": 1649
         }
       ]
     }
