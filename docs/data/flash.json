@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T21:55:46.212Z",
+  "updated_at": "2026-12-05T22:00:02.355Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Molfix Kanal Teknolojisi Mega Paket 6 Beden Extra…",
+      "url": "https://ty.gl/ap86i66i3ju6t",
+      "price": 371,
+      "image_url": "https://cdn4.telesco.pe/file/O7dfG4lau0fbU09GF1Td2iCkdEhj398YhBH_OLhQhLyy_xFG5SvczZ_PqdMQxQS5baAVnDLeBodA02ioxdehC9MUVg7_znJsFuIaD3XSpNYy_B35UUN9_nAZXeclEaXDEfJlvpDjMqvm_1ZDskzX-A4HLzJeekkdg5nxvLhBz8yW2FpKWS3Pk-oRhStYaecwwtBZnYjokUcZZGWMQo3Nb8uxGkCKpcTxyTa5fnvCUNJuTVk7E0wrglV4RfeGTMWWz-O_14J9pve6u8kqq2WmyQ40bVfOw2ULeJ-GovGi4Te5ycDZgI0t6-OcodZtpfF8qHL2W0HMngFDdbd7UyrzPg.jpg",
+      "posted_at": "2026-12-05T21:57:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-05T21:59:56.040Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T22:00:02.348Z",
+          "price": 371
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SanDisk Ultra Slider USB-Type-C Sürücü 128 GB",
@@ -3390,26 +3407,6 @@
         {
           "at": "2026-12-04T10:46:01.120Z",
           "price": 3639
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson V12S Detect Slim Submarine + Detaylı Temizlik…",
-      "url": "https://app.hb.biz/DHVGQfLcCg5d",
-      "price": 27999,
-      "image_url": "https://cdn4.telesco.pe/file/fTHYLFzEKSQGcqKuf4c-e_TdXJxl8RJNDF1Cj4qV3fZjPsFRWVATZyxCP7lDw6tg156P-uNMXhN48tU1032TwrfNGqsbLbM_8FYxqvTDJbLqDRYeEVwXkpeigCXAT_fyV86QgzONkdMKDy5h5Mg3MC4x7FnwfoBU8O55Eb6iniGrw_ZC2mQjgwH4BRawTs4h1AbRw4vOjw__gow0c1yGgNgnf0q_2e_QFS9f6rQIDmRxXjE8Wpb1eCKaYj6sL2WBsWRh3HRV6QTtYg9jeq4KleeqoHbsi_LOuw8GRoV21Jj64LyFAOm5PCc9_t-wjd6lZ-5LeGZWIwJgLqmzMu38nQ.jpg",
-      "posted_at": "2026-12-04T09:42:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T09:45:54.018Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T09:45:57.027Z",
-          "price": 27999
         }
       ]
     }
