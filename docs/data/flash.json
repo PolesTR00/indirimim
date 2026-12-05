@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T11:45:59.018Z",
+  "updated_at": "2026-12-05T11:50:50.577Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
+      "price": 949,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
+      "posted_at": "2026-12-05T14:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T11:50:37.516Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T11:50:50.573Z",
+          "price": 949
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin Surge Plus 4'lü priz",
@@ -3417,23 +3434,6 @@
         {
           "at": "2026-12-03T18:21:00.395Z",
           "price": 23220.55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Maisto Fresh Metal 25 Parça Oyuncak Araba Seti",
-      "url": "https://www.amazon.com.tr/dp/B0006GWSOO?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1317.25,
-      "image_url": "https://cdn4.telesco.pe/file/uVYj_jbEHmbRyDi9zsOJhiQZBVpufhj2aZR7MbLhN4YwqP_8wL73jj88mfMSnPrzYEfGaPYmSjNrZhhCcfvahHDuNronAaHI6pVsFPmJiHU1T7TO5p15AzOPN0SSUGnvb85OnPmLtrk27_jYUTi4LludjCrH1T6eMUzsQSwijWUXsbBSyqO2z9n5826uitvfIMMUFie6vivt5L7eIldrYPmgCoTmqv1VMtGWehzZqdJSPfxbMhIx8HrPSnp9_0rR33LaEpXyWwx9BmstfQP5GRYWVJEaq2EYjQe5JHurFWEL0GhazZvP9M-xmnhYYip4CbBfYvM6ib42NWuKYFIJIw.jpg",
-      "posted_at": "2026-12-03T17:59:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:01:19.530Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:01:22.544Z",
-          "price": 1317.25
         }
       ]
     }
