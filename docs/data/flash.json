@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T12:31:06.064Z",
+  "updated_at": "2026-12-05T12:35:45.981Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-05T12:35:32.840Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T12:35:45.975Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HyperX Cloud III Wireless Red/Black",
@@ -3412,23 +3429,6 @@
         {
           "at": "2026-12-03T18:50:55.362Z",
           "price": 1060.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Under Armour Ua Tech Textured Ss Tişört Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0D3TKZJM4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 520.93,
-      "image_url": "https://cdn4.telesco.pe/file/aI2rDXz60UEw8y6stIPfCocpeZBvnHd8OXSp0h-Rf4VXAyh910dQWED2qxgADSMj96iGNeGjN9Mmp8w66dciMF94jQ8BwjOyxGblwhnh6vOEtWKttv0UJBMUPSfwke0oOkFsgb7RtBjp7YGD2DNOJ2L3jN-FEElkVFAJ2Y_cmotsiKiMFybef6ETD-nt6ymqbm1ZASbFKEOkOPze0W_pdrDdnjU7JYxe32AsusFex4nM68SyIabsaztoI5eK93AVnQg8Nyt7ObxgHJ9jk5e0rjQeTPw-Y518BDJ1tbwZPczLlVjxtzimhXU-v5_d15fIXtmn1BbhvQUbNz12G6B9hg.jpg",
-      "posted_at": "2026-12-03T18:49:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T18:50:52.349Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T18:50:55.362Z",
-          "price": 520.93
         }
       ]
     }
