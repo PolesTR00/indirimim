@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T17:31:02.552Z",
+  "updated_at": "2026-12-05T17:35:47.227Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0DPXPY6VJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1040.07,
+      "image_url": "https://cdn4.telesco.pe/file/AHeIjdPDN0bTmd8wYrgUea-rtdgJDGYBhzYiqkN_nFSpXrPVi6P2d_FQR3MgaWflM6w8u_X5_mO3Te_Oq17i7sMgpXY6kwhWOdZHKvl6ljT6WPWvxxRRmlmGhLRlquO9mLm7bcB9hxx2vwQKIFau8Xbu52ZQ2aCPsfn_qZnTA3SQj1goMV9JG6Hmi_zR6tAzeQOxChSXpjc67J81znKcT1bfF7ULYu1Jm1Y4GieZV2iDcK-sVDZvtQAjQUTwPW4onDQ_d4cfGpwssW3fvix2FHG7zKvpvnaQb8qEX6yj-fgOJjYFbWktrI0F6GpkEn6VLoL5Fi3OjD5JQDhk0ukCAg.jpg",
+      "posted_at": "2026-12-05T17:33:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T17:35:44.207Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T17:35:47.220Z",
+          "price": 1040.07
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Calvin Klein LIGHT EVA RUNN ESS LACEUP NY-SU Spor…",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-04T07:45:53.983Z",
           "price": 181.01
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Razer Kraken V4 X Minecraft Edition",
-      "url": "https://www.amazon.com.tr/dp/B0DVCDQ3YN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3778.2,
-      "image_url": "https://cdn4.telesco.pe/file/DljUZ8lZKqZKX6tvbD688WOa_DJkCBB0zpzQX_s67QcItSspOroDZSfMG8-VbYWtGtfT_580EnuCSmhG0GLLT1HqIglLgLCuSiQ2Aq1FkyKrKgOQrpTV5QDVKtrLnZP6esXGTi-Nkmmts21oMeNgTivF6Mw2o6oJsPwbm4WyH3hmIOfd_hhP7PmvaVoLoIvFShgtSgKHu8c7QzoWoG06lJqeW0_6ELdzjxq1qXq5c8T6L1M1OVnyuuHsQTKMtHhwgTGZqOchbtZ8aWXAgwddaTM1nKCWy5WMo1h0N1NQ6T7Y7bmnZUfFxK_Jv0sSzDtOlQPcbojLUWdORLelO3XXsw.jpg",
-      "posted_at": "2026-12-04T07:44:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T07:45:50.971Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T07:45:53.983Z",
-          "price": 3778.2
         }
       ]
     }
