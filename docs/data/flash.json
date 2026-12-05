@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-05T11:06:00.442Z",
+  "updated_at": "2026-12-05T11:11:01.561Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
+      "url": "https://app.hb.biz/y2Da5dDF4Rkm",
+      "price": 423,
+      "image_url": "https://cdn4.telesco.pe/file/o4MS_2FIrByliZZH-yLNaHTmacslUPDjw0AIsam1LIg4sDYNjqVtm5j3f08qFro7dGAJzGxKVl0cxRM7jB3mZ68QEXM6xxOfyRoSZw6nWwmbP_mgofs2HvIXk9V2kZuysNyIjsrg1xAR14lQXqKwcODRpiPfugk6OCiEodhgezwhf1_cdHT_ZyyrZHX1FGbyqd2rSFzLjk0zK8e73DmLTWYKLBsMv4TEW7Rws2uqRmPlMSZyX7eWE6EZ6xPeHY0e7-8rpxlRh9VZwsyQHuacb917U6TFxwisEALE6eEVcMFzUEdc9vCDvHFjislWxqzXldF_gfPMvM7utjSwMciy1Q.jpg",
+      "posted_at": "2026-12-05T11:06:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T11:10:58.538Z",
+      "coupon": {
+        "code": "GURME100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-05T11:11:01.554Z",
+          "price": 423
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Siyah Standart Fit Normal…",
+      "url": "https://app.hb.biz/eDT8sWq8lfZB",
+      "price": 625,
+      "image_url": "https://cdn4.telesco.pe/file/kHNF0GAJ8u2fblRcniyCTnnDR8nNuBTcQmJtez7WsMqcg2l-fIi_VRZ00yhvJOb-0nIJWEsBBWw8zBA8Rvvpcnb01WbaM7Qf_sVcw6fARDwmgvwTGNFJbkN8BMlGBuPZRzIFrt0MBKUBCK4kutaHTMhZCT50KrwS4EDw5z3lF56eHOlTZREAuSuq84dfYpGnxbNh9eQn-BUUrUDpC3jAvVARGonhe3q9yJgH07pHuspB4AsG_JJ2SBrq2d4qyeo--X6O0is2Bxl2YwGLk5-O5QpIgezEqr9lOBySRWNj4XKkgTro4--OSY5TWywvuF74ZoN-rp2Y2Xt1Y2Qeepnppg.jpg",
+      "posted_at": "2026-12-05T11:08:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T11:10:58.538Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-05T11:11:01.554Z",
+          "price": 625
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Skechers GO WALK FLEX-VESPİD 216507TK BBK Yürüyüş…",
+      "url": "https://www.amazon.com.tr/dp/B0F6YDM54G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2631,
+      "image_url": "https://cdn4.telesco.pe/file/WmSXw67XfQf5eQkvTa9W68L6k_VLC3t0fhb-1rRZcVP0taAkJCGqU8WqOmtT3AqjJ8UWEh5Aag0PvtPnw5H0XzfZz4K2SPCZR_YqM_k--Y7U7jVoVe6E3eH1VI1gwv76HhYsTDWsAwoRBl3Pe6sbHIM8H4im3TFrsUMEqh8ERlhi1Aevaa4yzb0T8Zdui7h7RHzZv0ArBVMftdIszHKBEJ66GnviLr75t41u1zo9mvqgRpWmz5UzmE3wNhEbhhyRPgi3CowujeGgh8GzO4ZxfxTP6_FRpbNROevZ6_x0aztQXvsIpG9dbLTj_K5Wu2cZt_YpmLmMzqG8QFwFnQudfw.jpg",
+      "posted_at": "2026-12-05T11:09:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-05T11:10:58.538Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-05T11:11:01.554Z",
+          "price": 2631
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Homend Grilliant 1349H 4 Dilim Kapasiteli Gövdeli…",
@@ -3359,57 +3416,6 @@
       "added_at": "2026-12-03T17:50:52.946Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Epilatör Serisi 8000",
-      "url": "https://www.amazon.com.tr/dp/B0GWN36PV8?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1999,
-      "image_url": "https://cdn4.telesco.pe/file/WlKzyzGH1GiLzj3C23YWPlGaKtRhTzyIkWLiTgYqAyFVJN1YGArK1qQL65URMjLwE1rUFVo7BQDojX8lcSh1lvCE0WRuAd_hIZfr7nJxMKF7uyRUOW7C2oUzmlmdcIUh_vxnIXdDqzF0_vVXmjyAGSdoBe-H8Wp_hnzIRFi1O3B2cVF3q7eGK1Sj9vsz_UaaVdjMi-IQ9hRw2zHcPl3HFXKYv9eWEePq_EYE2l_7anaxDmIg0GzWwLwNThKZxY8AQ5JoIbDSCQ0dZv3M5NQeFnKd-q-yij3EOY2uTXmATCU9sS_r2te1zFD1BMMOdM4FnK3nCVJvCO4QLAb2rOpkCg.jpg",
-      "posted_at": "2026-12-03T16:55:26+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-03T16:55:49.861Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T16:55:56.084Z",
-          "price": 1999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Marathon Ultimate Toz Torbasız Elektrikli…",
-      "url": "https://www.amazon.com.tr/dp/B07YNZ6HPV?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 13570.2,
-      "image_url": "https://cdn4.telesco.pe/file/H5o5V0T9rbU_oXooLE-FYO33Cl9ssFfDv9uzozln6nmP8dTcIsjEdN-Xf4sdUCEE5rHD_b770av8z6OHNERXRZukSMLoLDB0XkAIPa9dGqEusXQNPfQ2hSljHyWCgkEF3O-CLWKO7AyzcbeZxt_goBuVM7_iI7FMd-_w2yCpfDcpqKdW4veYBMW2bdJokJtLQN42SlqKjXjkms_ZHM1em5GOXtHTo6Gr4Wf2Zeum1TEpOBjpF-r3-6S6nVRoN3QyLPDk6scwGCkgHb8jHTIIyN74VyRRwNWPZX92NZkDVCyDOgfkRiV8nCDslFGrU0gFtX6Zyzsyt5i-yaJl2AC3sA.jpg",
-      "posted_at": "2026-12-03T16:50:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T16:50:59.548Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T16:51:02.561Z",
-          "price": 13570.2
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal Titanyum 6X UnlimitedOne İndüksiyon Tabanlı…",
-      "url": "https://www.amazon.com.tr/dp/B08GHCJ3S6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 3986.82,
-      "image_url": "https://cdn4.telesco.pe/file/dnToX5NM8XJqc-cpSsUWPWVzmzelgS3-fgBBxQEp8pUtb47qqtLfCGKHQE6paJsSkqHThRuGspKKjxMvZC5rnkWMGeAWn-BwWUfwuE3pASsSr-rxERpSJyW__d3LNSD9a8v2YTAIDWW-ZRtMcQ7Ggo7YVJy1KJOOblXQyWbmxWTaD213Ip86q6sLKGfSVrOltbutZjLZCVX5kHWehgXP1IChO1INSC7zhYnO_ZmeDBdvXcLf56yKS0EVA5_oz0zjjyd4NKofYaqQTej_aF8FptEL6sZyVbEB6UypQjSkgjHpe33gV2RhRrIi4_VtM1murD0NLs4Lu2uRuWaOAPQFmA.jpg",
-      "posted_at": "2026-12-03T16:38:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-03T16:40:51.802Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-03T16:40:54.812Z",
-          "price": 3986.82
-        }
-      ]
     }
   ],
   "coupons": []
