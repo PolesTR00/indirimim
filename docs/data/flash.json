@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-06T19:40:58.151Z",
+  "updated_at": "2026-12-06T19:46:00.583Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Seiko SBTQ043 Erkek Kol Saati",
+      "url": "https://sl.n11.com/n/vD3mHxa",
+      "price": 7263,
+      "image_url": "https://cdn4.telesco.pe/file/QyOMe5A4UxBqro0sx3wshYQlRtqiQYovFu5k6QnXqQfZWNQJ_heuEpc7drxu3WpA5WpJi0nd6pBdy6mDF4rP9XyuujjgtBrvdy592EaNPEWFZwWImQlI-R2rVCnozNvuIfhaMeaBqLR291sq-Y2Hf2-PajnGvhXvoaOMmvZ34eUse4U52l7dzHu6gYH0F2gAaFlk1DBsi1Ui4PVJFDSdvt_nftwpMasjCUcftuJ3drJSJffq_dbUKHa9ZbwtvGHnQJI6JKCFd7lVkhlhuGXh4Z0fKak9Eio5BGbRLtIpFcgU9HKq_EG3xftmT3qZTzVnO_Dnwyc4rA1MyXYcs4ecKA.jpg",
+      "posted_at": "2026-12-06T19:44:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T19:45:57.566Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T19:46:00.577Z",
+          "price": 7263
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Sony PlayStation DualSense Rhythm Blue",
@@ -3395,23 +3415,6 @@
         {
           "at": "2026-12-04T17:31:10.156Z",
           "price": 45
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Sony Playstation Dualsense/Starl Blue V2",
-      "url": "https://publicis.link/tek-4290-182xka9",
-      "price": 3277,
-      "image_url": "https://cdn4.telesco.pe/file/Rr0peBbtCNZVlvWa7IBjRyvFx-MpJ_QuyZn_XuDLO-DdMAWyyyWBfmJuR9ZbSORPS-9FVgGyctaFdVlaUB5_qEBeb0jXMY8FFsStaoISjraOhrLjaJ21-7g0rLnw4z5kV_ZbUupOdlmoOlYkWjrA5NQs5F6FX5LqJwoyj___DumuG_0JpNJwzAqv9k5eT7gYAsVc7XVBd_WMKWbkVg0EuX9UoaoTFHBRKTvfX12yCejQ0iV06NMyFMCFIIodQCbb49D7dyEVNls8vKmP1tYAFoIW9pzfwkXc78wqeecxSBBjMrLo3cgHE_IG2aSeIPzPdQ-oS-WsJ8rMm-_Dfyw2XQ.jpg",
-      "posted_at": "2026-12-04T17:16:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T17:20:46.967Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T17:20:49.974Z",
-          "price": 3277
         }
       ]
     }
