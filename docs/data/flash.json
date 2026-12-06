@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-06T14:16:01.671Z",
+  "updated_at": "2026-12-06T14:21:01.428Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Anker soundcore Pyro Mini Bluetooth Hoparlör",
+      "url": "https://app.hb.biz/BF01x6V51x3k",
+      "price": 574,
+      "image_url": "https://cdn4.telesco.pe/file/k_wGhvMMxHtIQNKHSoq0ZPWaghcEXIm3PsCnoFMtOk2r9-p9o4tVlJodA2g6M7vgZqNatJqPEwtsX04mqdulhe6VFIwmL42Lg4sU1DI4t5HhO9a1FsrGCzc9e0Pv-cbWlXjvv0yb3JutRFdwYvh_h4otJIN5Ge4OJmT2UKYDK81YcVwk5ldOGldKhVHPfgq7rJR7Df-ww0yBeiKgk5eWKsXKVKTBpCaxIW1IaJYmGG7MyktgQNdTDTNYL4wOJxADl_jQtgx3iPV5RJBJySduMo57T2z_aO9Qa50l9hi0w8s14HmIj0ef3k8V0pmo1XwqJHJLgOn-efaIlJOgHVYSJA.jpg",
+      "posted_at": "2026-12-06T14:18:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T14:20:58.406Z",
+      "coupon": {
+        "code": "YETİŞ100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T14:21:01.420Z",
+          "price": 574
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hascevher Termal Çantalı 16 cm Çelik 3'lü Saklama Kabı",
@@ -3401,23 +3421,6 @@
         {
           "at": "2026-12-04T13:41:00.423Z",
           "price": 126
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lexar 128GB 633x MicroSDXC UHS-I U3 100/45 MB/sn…",
-      "url": "https://www.amazon.com.tr/dp/B082T4174M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1199,
-      "image_url": "https://cdn4.telesco.pe/file/N-QO26s3IxI1JHsodaWBVKeMLb9LJ_tDBqk3OXTeGCM9vis_Pcluf805SCKztkIj0X4AlY8_arcQO6vyk9pgNr0wcDAEyOoekiGzTfKCxDaQyIqvmuVVsEk-OQq1YZl8JqEzZEBjS5V-TnwRIjrrYM5KFOqcn1ztjDZxnbAgfZIxhkHk7I734eTtrY6sqtNqOV7sqUK3iByVA5RNR8gl_935ih-7pMss5hYFKBVi8i6SIVNqQt8ZYD9dlbzwAPQRB0DczeqyOXwpGSS0-VmSG3CTuu8f6mZikGftAbYPMElDeniS3HKxvyTIjS_gQ3ClBTVCExcQ2ih_xViasZe_qQ.jpg",
-      "posted_at": "2026-12-04T13:33:26+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T13:35:41.107Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T13:35:47.404Z",
-          "price": 1199
         }
       ]
     }
