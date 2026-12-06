@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T15:45:56.130Z",
+  "updated_at": "2026-12-06T15:50:52.556Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
+      "price": 224,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
+      "posted_at": "2026-12-06T18:49:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-06T15:50:39.339Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T15:50:52.552Z",
+          "price": 224
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
@@ -3399,23 +3416,6 @@
         {
           "at": "2026-12-04T14:35:47.070Z",
           "price": 27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sony ZV-E10 II Vlog Kamerası 16-50 mm Motorlu Zum Lens",
-      "url": "https://www.amazon.com.tr/dp/B0D8QRHQNL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 6999,
-      "image_url": "https://cdn4.telesco.pe/file/f3pllnjTKBoTtwfONOuME5-GW8Spiw9C19DfecjF0hbjpoMJ18dTAZe3ryiRkLrD3H6PovSXoBOW_IQmZL_QBbL14PhAkQtDYMGe-0bgbRr-le3RDUMKRsnzPUbygrAxFpH0p9rRBjDV2pG4iCkZDyrGgYcaXDGtPy-VxgI6RBWA03FS4euoku2aQOjvQcsoeHVo4aIEwESJzZr9GWRyD5XOXWUebjFDvWT42fLrTXi8IU-3dHmknfk9eHOmRISZQ8_diw3TbkdDBOJBqNl0z9uxDaYeB4sxCGTiGPcD-0IU_t1MbrYKIbKqBpNWEjG-uMzOgoeqvZsafH6ldkPwRQ.jpg",
-      "posted_at": "2026-12-04T14:28:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T14:31:07.257Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T14:31:10.265Z",
-          "price": 6999
         }
       ]
     }
