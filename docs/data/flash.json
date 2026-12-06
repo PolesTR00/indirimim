@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-06T09:25:43.455Z",
+  "updated_at": "2026-12-06T09:31:05.939Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
+      "price": 664,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
+      "posted_at": "2026-12-06T12:30:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-06T09:30:52.769Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T09:31:05.932Z",
+          "price": 664
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "DJI Osmo Mobile 8P Creator Combo",
+      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
+      "price": 11507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
+      "posted_at": "2026-12-02T13:30:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-06T09:30:52.769Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T09:31:05.932Z",
+          "price": 11507
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
@@ -3373,40 +3407,6 @@
         {
           "at": "2026-12-04T11:31:10.240Z",
           "price": 5600
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HUAWEI MatePad SE 11 4GB+128GB Tablet",
-      "url": "https://www.amazon.com.tr/dp/B0FYPG2XVJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 6599,
-      "image_url": "https://cdn4.telesco.pe/file/MH9iTGFmf1-VQftxyN3j6J_x_ttjLUDZHs2h0rNg96XgKMUYXEeZ9UVZXJtSEPbQ_M6dMZe-a-MskOSbJso90O1r7ywAexvl9wc0a-JYVdsl5qV81SZC5dcfUnZBMFpDSezYSjCsM1hPw6S1X76hEz1ev8pXAq3SrJw80pvrcdwCgBeenaLOon1REyWwBXatxI7-ICwXQf0Ct1TmXM7cw73AbscP13KZJaYl8cwuNwa_oul2jQn2GWoOpa-vn-iQ4dANow7_EzX7tpldPRvL8vs0PFMqegs9aqymXFBn3i3Np7we6XstKv51EIYTlQieeomGLqqPjtUUbuyap_c4Cw.jpg",
-      "posted_at": "2026-12-04T11:28:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T11:31:07.234Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T11:31:10.240Z",
-          "price": 6599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SanDisk Ultra SDSDUNR-256G-GN3IN Class 10 UHS-I U1 256…",
-      "url": "https://www.amazon.com.tr/dp/B08KSG7BJQ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 655.86,
-      "image_url": "https://cdn4.telesco.pe/file/JOzQjmw7nhOEq50XiMFWwbhkPX1ULVNpG5WLEPdteiRvyM9NiOO4jdJbUSS06kyyoELQkM_KUmcNWTuDem_G5TfQ4gyXNnNwuH8Czel_JZf0I2Fw9oobxP_E3dlptTJIA4a8iDiark1h7wPNsF16sKO0oeqMj_WQHD5WgasTWhxtRNov71Nvfj8kNR102bGSxZw6HMAs6ZrO3NUoyIXvVu7u81RzUtcFxnftnJAH5qWPTf5r9Xx0J5Fv181cf1HSSbNAS1Gy2veUsV1in6CQA3mgfUdEVVMxueNC-g-DXuuSyEwEW556pmPjuXo-ztJtxh0IkBnz5vr0I5K35CJ1Dw.jpg",
-      "posted_at": "2026-12-04T11:18:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T11:20:54.522Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T11:20:57.536Z",
-          "price": 655.86
         }
       ]
     }
