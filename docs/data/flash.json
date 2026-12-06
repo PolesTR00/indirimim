@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T09:20:52.301Z",
+  "updated_at": "2026-12-06T09:25:43.455Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-06T09:25:30.238Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T09:25:43.451Z",
+          "price": 1290
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell Akülü Hava Kompresörü PRESSITO 18/25 4020420",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-04T11:20:57.536Z",
           "price": 655.86
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DJI Osmo Mobile 8P Creator Combo",
-      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
-      "price": 11507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
-      "posted_at": "2026-12-02T13:30:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-04T11:05:37.982Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T11:05:51.458Z",
-          "price": 11507
         }
       ]
     }
