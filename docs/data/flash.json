@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T05:20:50.478Z",
+  "updated_at": "2026-12-06T05:25:49.363Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Yudum Egemden Yumuşak Lezzet 1 lt Sızma Zeytinyağı Pet",
+      "url": "https://www.amazon.com.tr/dp/B08R9ZLVL8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 187.46,
+      "image_url": "https://cdn4.telesco.pe/file/ln3qW9cTfqt3ASeGdRtr2kU8OgNvBqVNJ-Koyt1l0F6J5RxiNQxRbZNjd16fgOEcJVzJ55gqkoxwStsHnFGcQ4OmgCTi-arbzmy3m37N9eTmnkG9hPSx87aJblXuEG84wHkeQ_Lx5ZzyKVo6xIT1fmf2586bbOQRd2F46v2HhFPN9MQej3mIdpYu35zJk0YqdVICqmLWyzPgdA-xJyDVmMlwlAfu_E9MO8Wx6AWq80-Kp2boBDFwxHJ67941wZOUd7s3ihu90ygso7hOdgCgPhpMQkix6sqzmkJRUdzox4zUDbEIcd0ajihC8IM4QZVxe82vOgWcZyhdyXxPZAsDnA.jpg",
+      "posted_at": "2026-12-06T05:24:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T05:25:46.340Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T05:25:49.355Z",
+          "price": 187.46
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Molfix Kanal Teknolojisi Mega Paket 6 Beden Extra…",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-04T11:01:19.285Z",
           "price": 107.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS PRIME A520M-A II/CSM AMD A520 AM4 DDR4 4866 DP…",
-      "url": "https://www.amazon.com.tr/dp/B0BZLRZ694?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3639,
-      "image_url": "https://cdn4.telesco.pe/file/ggCV4tCdRvTQaCk0kZtOMYr0kr0IYAR0DxwtezuejA2ub3GpiL_Y-z9V1xpSKHhg9SEmZ6au1n-nTh4K0i6UaXhtVBC5jbVk-fv3KQTY-crfggGnXvMvY3ntPtZzkc-yUS9XEKFsLiPnEPG7ywhFQT9M3JBe4iNL4YxrPzArgguh1dLmQ1Qj2zXu3usnC0S9AqCdOEJBqwrOUMVDd_6mqHcIyQp_Y1ikohWjgFg1NquXyFiuowz5ITsgGdF514nBLQ7MlzslHRbGvJlvive-7uRhJtyfH2RCwDpo4aFrS67BhNFY_AssF_VhsrGcO_70vF6H75fnl-k-rdCXpDxjRQ.jpg",
-      "posted_at": "2026-12-04T10:40:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T10:45:58.103Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T10:46:01.120Z",
-          "price": 3639
         }
       ]
     }
