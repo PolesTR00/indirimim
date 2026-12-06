@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T15:31:05.027Z",
+  "updated_at": "2026-12-06T15:35:53.221Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
+      "url": "https://app.hb.biz/wzuAA0skGv5F",
+      "price": 126,
+      "image_url": "https://cdn4.telesco.pe/file/M38peIhdEmbcLzesOZJ-DxGPEoMCVNpHGb0F5yOcZmaAdeY7d7cG-PCrqOw4hi-DDjXxBAMNYyjODirDaR6Zc6RdTYa5pAxQIrAIgOMGWD6Jm-tgLVZIT9xOUILm0BIiDjyDrOHtaucDPmu6Sc-QEbCrGMhUFOVMCUQ17VaNw2kA9swwVyyMzICaxlfQwLht6o7E3zaGAVI3qunRJPc5tZmmt11Yu6dVnj0VL6_1h7XZ4dhZ6DofLCpT1dPXD1hriKWJ03hkMz0vy2skRdnlID0MAhh3fkNuMHA7uSgSGm-_325ajlVTC-TD0fkh7Mp-JB-_ZLoo8BooQdbDG88FDQ.jpg",
+      "posted_at": "2026-12-04T13:37:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-06T15:35:47.001Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T15:35:53.215Z",
+          "price": 126
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "D'S Damat Slim Fit Bordo Rüzgar Geçirmez Elyaf Dolgulu…",
@@ -3399,26 +3416,6 @@
         {
           "at": "2026-12-04T14:31:10.265Z",
           "price": 6999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
-      "url": "https://app.hb.biz/SNvxIUxSP326",
-      "price": 333,
-      "image_url": "https://cdn4.telesco.pe/file/amyLI7MWbE7MEeFejNyLplwtVlHz3TbJFd9P_g7BX9F-bDLBYpDJYSfY2m5JqxTIeBGF_Wum5Rd4MPtA_yk5ns_i5VsCAzMJ1JGgf6K4RpRYBC1jE2ZQ2bMK2tQmq2QAypMdolcxY1oIXeWBQ69SLy54T01loNy4S0s3WVCuWfmXhspCKKQk1YMwCMmXH7I08hWCFUz84PLrGzuh1ZcDTnGI_EDnoJtyzhtluZqJhz28QV1J7kKqsYjLl3N9UgO56IqrntfPRkOStQLqQfxacHTnHQkyzabZgkG3k4DOOu1DvbzIabme4dBh-Ahg-5cQJBpTtIaPAXXFbqYXe_ti5Q.jpg",
-      "posted_at": "2026-12-04T14:30:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T14:31:07.257Z",
-      "coupon": {
-        "code": "HAYAT100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T14:31:10.265Z",
-          "price": 333
         }
       ]
     }
