@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-06T10:40:57.523Z",
+  "updated_at": "2026-12-06T10:45:58.999Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Pierre Cardin Kadın Gri Melanj Kazak /triko…",
+      "url": "https://sl.n11.com/n/vD1a4Gz",
+      "price": 619,
+      "image_url": "https://cdn4.telesco.pe/file/XNhWW_gmFZ8aJS9CXWJKTQC9Zs6pUbdQBs9EkaqZu3RJy3ipZL8uKP6UcfFqOgVqH66xAo7lkXmM1u3C-Dy-2yso013yXw9gI6MkqBsnJ4vfH-y2jnJSEbGSKCwcKRkbtei_IDuze-hz3enifm-dwUYjt4AXGSatIY5Tv4Ulw_nvwQjot_yzRD92y-SYy1jAY_UTrEyqgofNwSbo6q2ujcGO_LF9Qi0UYbVs3h7qfODAAuG3Z0-iZW42EWvkwM_cddsYoFWxWDIHlyIvzF2oEirUUXI9n9XOgq93BJNAf7SKrXK7BQz3nTTwQ8Rz2NDFqtfY8cDhq5UvNRohXOcZrg.jpg",
+      "posted_at": "2026-12-06T10:41:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T10:45:55.984Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T10:45:58.994Z",
+          "price": 619
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
@@ -3387,26 +3407,6 @@
         {
           "at": "2026-12-05T16:31:12.387Z",
           "price": 894.36
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Yataş Five-Z Hybrid Seri Roll Pack Ortopedik Yatak…",
-      "url": "https://sl.n11.com/n/vCPEVCZ",
-      "price": 5600,
-      "image_url": "https://cdn4.telesco.pe/file/Kdm5teJ_9VcAxWm9Rj3gU4gwEB5AcH9fx8usM0dnSpr-wm7QDNv9-HLzz8nT1tz5vDpQKzpl30KnuqRJKTOsmYBJ9_UORjErktkvNwAkBKW7b-RwuY35WO8YsP3No0n_Qpk320BKzTAmdnnXWqGnRsaM5Do_Vs6DoIYTowyA-N024SEXbwjpYtyxioRv3sq4fkyfLKnUSNeESrvrTdrnX3MI9Pw3-hc8Frd50NloJvh5E3ToRmGSR97u4vI_SrTYFAaL0jkq4Vf2e1Gqa25t7haPj1rEql20johcggauwJ4ycvJdPV3Xab_nTVz2KaZkqY1hOWYrhc_eVlgReMtuwA.jpg",
-      "posted_at": "2026-12-04T11:28:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T11:31:07.234Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T11:31:10.240Z",
-          "price": 5600
         }
       ]
     }
