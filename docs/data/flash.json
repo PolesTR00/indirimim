@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T17:25:47.498Z",
+  "updated_at": "2026-12-06T17:31:08.383Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Hue GO V2 Taşınabilir Akıllı Led Masa Lambası",
+      "url": "https://www.amazon.com.tr/dp/B07SQ2FZTK?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2522.7,
+      "image_url": "https://cdn4.telesco.pe/file/oIPqjNdNofjQGB0j1hKCwRLj2nQCE5KfDr6dK7GaxKfaHvQl9cXSpD74HZYnR5fN78dAPNrwuMhtDIgwthlSR40Dl0W3xCJJqGGS_vjrcNxjIUF1brxBttNS3uzh1uLaXDP-dUn8FYDbaD8w4a57EZT9E2Dh6M4-5S92zvtv3_K5aBGPjeNGno2jdgxGfKgmj23XvgxKyCO-CahWv5J338viJw5z-sWhRynzPlSTXY86tI_Lwc3frwOb9S2Bxl2yIrhkyxPUIUMrKcWpevqGKSO0rXp1EFfKb1EEBk6-SNxKDljLTRle9gezRClNPSfyFUIz9-jC-q2zvVpYuS78mw.jpg",
+      "posted_at": "2026-12-06T17:25:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T17:31:05.365Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T17:31:08.376Z",
+          "price": 2522.7
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "INCA IMG-047T EMPOUSA RGB 7200 Dpi MACRO KEYS…",
@@ -3394,23 +3411,6 @@
         {
           "at": "2026-12-04T15:01:28.853Z",
           "price": 10599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS AS6704T 4-Yuvalı Intel N5105 NAS",
-      "url": "https://www.amazon.com.tr/dp/B09VX5RB6N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 45999,
-      "image_url": "https://cdn4.telesco.pe/file/LwFdz6dYI8S1dZy00dFyZPtLVG3YoNGPNI_NmB0coij0hTqsmGQqhQY20MqFRcVQGE84LnJ5VMKsjG2ohHVixOvDjCm5dsLl56qvyPpGkDXnSLxVpsmUTfMX_kHT7EatpLsYsBGRQUOd0xfuowqceLgrYf6QOaNQkGG85-zqkpW39_2CxTYoCCsZdCs2c4kC-AErkm7rOiBG9uuGUumWYkR1HxJ2kIGujWPyxojDr3rKTsn3ovFhw3LfIgzZGBebUIPQnEL3RFTmkdVYCi4DmqaSmBXwgfbV0RTVI2xVy0aakJ0ea53OnCAyTWjkj5P0sfkQWV8ykiVPY9JFa-jk8w.jpg",
-      "posted_at": "2026-12-04T15:00:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T15:01:25.843Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T15:01:28.853Z",
-          "price": 45999
         }
       ]
     }
