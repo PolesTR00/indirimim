@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T12:55:47.205Z",
+  "updated_at": "2026-12-06T13:01:16.811Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bisan Bella Kadın Şehir Bisikleti 46Cm V 28 Jant 3…",
+      "url": "https://www.amazon.com.tr/dp/B0G7FF6Y15?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 11239.81,
+      "image_url": "https://cdn4.telesco.pe/file/pW14MtxgJONsMjoNQBftCoreRgLg6oDxNDQ4u6xug790gaFokx1h8Wff_HsyH7oufbkxd-FPfmV5wGIFYwOWtxoqY4mmhLHIP4ijdVZXOhwhHSnvhbLGfeOeck6flZAlhVakcfKFFUugqog2If00RD28Uap1gCKfLZMCjztDpYV_fB1RQAtHr4v1zI7TONjLFzLbb7V6CkkUt4T1nwzgCyIXSkU9tbpHOyE0us2m3ZknMWiHXwqyc1inUnFnK5gI_jI6NWOMSJ4mZojKLvEdqVyFyb3E5w6rSv5-p8--0ROzDS3BFJ-JxqOytnWCBBPX7BJZWwY3a_QFhIKXBpgz-w.jpg",
+      "posted_at": "2026-12-06T12:56:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T13:01:13.793Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T13:01:16.805Z",
+          "price": 11239.81
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Pierre Cardin Kadın Gri Melanj Kazak /triko…",
@@ -3386,27 +3403,6 @@
         {
           "at": "2026-12-04T11:35:44.606Z",
           "price": 5600
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "adidas M BL FT PT Eşofman Altı Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CZXR84VJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 894.36,
-      "image_url": "https://cdn4.telesco.pe/file/X_L_yWdEajJabJxP1eCrcOpVVEbl1TKAcVpPECLgxPhhRiGGDxdUel0coo7p2v5TXGOAzBcszPFCbs-htSm-dWU706kT4nmaURRg0QKSJwSBdQxRRnEojkLw9ppX0Ijb6v2FeFvrMVPGW1k7AC2FHUzpZcRqNPD9g3quDZaP4V3LLxnDpxaOXvshWhN14auNIfbAfXTfV1ZQL3ciQITQDliXyni_ukdzqFKCCoFeZzUm3GlUue3AyIddI-aGVQh3ugH0OQD-v_keiFDF8jISZTBwYsgVwCyo8v2jpLWrLXd9vlUOXZ7aS1BbWP2pT3GV_SccSy12nWNMHHwjfN8sQg.jpg",
-      "posted_at": "2026-12-05T16:28:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T11:31:07.234Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T11:31:10.240Z",
-          "price": 894
-        },
-        {
-          "at": "2026-12-05T16:31:12.387Z",
-          "price": 894.36
         }
       ]
     }
