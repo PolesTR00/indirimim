@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T20:16:08.167Z",
+  "updated_at": "2026-12-06T20:20:56.482Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Baby Me Bebek Şampuan 750 ml",
+      "url": "https://app.hb.biz/slODhRQ9cn71",
+      "price": 45,
+      "image_url": "https://cdn4.telesco.pe/file/Wcuf2D-5Lw40XXy6rb5QbEbE3R2lvX88wN1aI8Bh-GmGkSD_vGl4Sk9XCIkL5YKuuRFGvl_soUzpMayW_1Czt7q267ARWQHSg8NM3oi1F1N4rS6ZbA54s14k3bdOhyfHhHjWGPYgF0MR7DXbGlmUW3fF0AZtR5mBImunbmjn9H6LZgHh9TMtoOiG9IajC-GWbhVyMQpPvGCvicb62LoZ_1_agd9NN8yzJokR-jhk6uCHREG8r1-hUP6aUAQf5TC-h2Hp26BreuzQO4onyY4E-gE6vYmG3nWZ5mne286D2bVUg9tvjbYHbzoYh32OHOvoOH2VCN8gH38vjvA9VrkInw.jpg",
+      "posted_at": "2026-12-04T17:28:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-06T20:20:50.165Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T20:20:56.477Z",
+          "price": 45
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung Galaxy S26 FE Grafit Gri",
@@ -3395,23 +3412,6 @@
         {
           "at": "2026-12-04T17:35:44.727Z",
           "price": 649
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
-      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
-      "price": 423,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
-      "posted_at": "2026-12-03T11:00:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-04T17:35:31.301Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T17:35:44.726Z",
-          "price": 423
         }
       ]
     }
