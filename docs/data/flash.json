@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T14:21:01.428Z",
+  "updated_at": "2026-12-06T14:25:45.331Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lexar 128GB 633x MicroSDXC UHS-I U3 100/45 MB/sn…",
+      "url": "https://www.amazon.com.tr/dp/B082T4174M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1199,
+      "image_url": "https://cdn4.telesco.pe/file/N-QO26s3IxI1JHsodaWBVKeMLb9LJ_tDBqk3OXTeGCM9vis_Pcluf805SCKztkIj0X4AlY8_arcQO6vyk9pgNr0wcDAEyOoekiGzTfKCxDaQyIqvmuVVsEk-OQq1YZl8JqEzZEBjS5V-TnwRIjrrYM5KFOqcn1ztjDZxnbAgfZIxhkHk7I734eTtrY6sqtNqOV7sqUK3iByVA5RNR8gl_935ih-7pMss5hYFKBVi8i6SIVNqQt8ZYD9dlbzwAPQRB0DczeqyOXwpGSS0-VmSG3CTuu8f6mZikGftAbYPMElDeniS3HKxvyTIjS_gQ3ClBTVCExcQ2ih_xViasZe_qQ.jpg",
+      "posted_at": "2026-12-04T13:33:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-06T14:25:39.064Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T14:25:45.324Z",
+          "price": 1199
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Anker soundcore Pyro Mini Bluetooth Hoparlör",
@@ -3403,23 +3420,6 @@
       "history": [
         {
           "at": "2026-12-04T13:45:53.300Z",
-          "price": 126
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
-      "url": "https://app.hb.biz/0Z39DaeP2eCu",
-      "price": 126,
-      "image_url": "https://cdn4.telesco.pe/file/Kt9Qg2sqroYNvQZJp7ocqk6vL0_FM19CJ7Oh42ii2Ppx6SSIXnrfFhgoyIWZXcQJGz-IM-kupIW1DAwiw70LN7UsewNOPzqNTSpCcvolHUehYEmpSRpbXJBxg94ty3S9i3Je_8OqhxHIR_TU1izyrH4YnfrEubzcOWElcpdIS5R66BLMCAeFlOicXmWHy25kMBqZPbGvBoyuRip0di_Ye3ZG1MLAAUjz5FeaOhTTtVgRYUuOI5oZ_6yClMUm4jFDjYLtWhIai3zca128vU2MGAc3LTSQflA2vdSZ8Skto88Mlgzf-xfSalwrxi-TbD-Gw7W-rtINEM_Js49Qgbx8sg.jpg",
-      "posted_at": "2026-12-04T13:37:17+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T13:40:54.081Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T13:41:00.423Z",
           "price": 126
         }
       ]
