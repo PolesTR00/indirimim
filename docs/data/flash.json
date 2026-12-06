@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T19:31:07.711Z",
+  "updated_at": "2026-12-06T19:35:49.107Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Sony PlayStation DualSense Rhythm Blue",
+      "url": "https://publicis.link/tek-38063-xlh4sg7",
+      "price": 3467,
+      "image_url": "https://cdn4.telesco.pe/file/h5onXsrZxnqG4lVKQ3ih0JL6jACN6kdGBKMFv7YpOWYxJW7bjJIPyqNa5jZvWIY26B29KbXkiXQg4qOVgjRlrxnHfxQLB84fMBIQn0tx3hlWaSL6bqn_ulS6SH-IrGCMmgj8BPbVl7QooE8shlZwEoJdAzo9S4qqi8RQP630kjXXJeuOkIivcgpIPitOXWIslfcxVa163emt7l5QNfPxs0ZI0EW9DxnLfy5zfzUQS2Gh55mBfI4gW1tXfbcjaC-8d-HzwXuNZdcNd69OS0mSUPgy2I1uEreBVn3c9p73XFj38jMywa79TO5aTbDNbXgNkQVP9YzHilbufKwtvbgEhg.jpg",
+      "posted_at": "2026-12-04T17:08:27+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-06T19:35:42.801Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T19:35:49.101Z",
+          "price": 3467
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3395,23 +3412,6 @@
         {
           "at": "2026-12-04T17:20:49.974Z",
           "price": 3277
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI KATANA 17 HX B14WFK-217TR Dizüstü Bilgisayar",
-      "url": "https://www.amazon.com.tr/dp/B096Y4P85R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 120999,
-      "image_url": "https://cdn4.telesco.pe/file/kjMkAjPu05_Yi_8hA-iTTq8_Wvo3wfCbyramKr3t1wMJry51T1Hcx3jT7hRu71Ca89WR89Aaflo28XT3YFL5lmarsI0XgutsQ97VkBqoWzL_j-ZWh-6QTuOnvuThvk5rUniU5r5vTnGWiNVw9082kgpeVmNDcMI5lfL6t8lxUMrWzAzrUVp36xa30TXHqpr4LXpy3sbrj9bw8m0Ypb3hFgdMFC8LqMk0bJNNlfOkZqn4xz0bduKLztFs9RaoWE1xv8PVqPQU9J8tVix9TpXotsINDfFH2mvaRX5I1796ayBLWRrY36IRC8XfQeuM9SxSIJj7gUxCz3rwkMFcwjjC3g.jpg",
-      "posted_at": "2026-12-04T17:19:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T17:20:46.967Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T17:20:49.974Z",
-          "price": 120999
         }
       ]
     }
