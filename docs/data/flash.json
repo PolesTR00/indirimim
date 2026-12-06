@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-06T19:01:29.104Z",
+  "updated_at": "2026-12-06T19:05:54.823Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/jbwDkSbSKPEZ",
+      "price": 1000,
+      "image_url": "https://cdn4.telesco.pe/file/lG_EmH8G_B7Bd3nZFFdtQ2TUuW8ctYN3AATI9ws597WiDfLPw54Y4M6IyTlZJIRSRAuqSDUc1ikd9yp6POhEYAiov4cGleQi1TSFMHIPdUee53EIFXSUZo0PMldL6ctkV3sOdkoBfETSP3jUc--aPCy94NzN0EUMFk5dRXaZKg6L5zCZ5yk-0Y0zPfXroQp9qer91gIQKqefBg2GfoVAqHUyUa49ijuSvhJBO2Bo_koBU8E32PXVuvDTP6_9cJC5bbbMGhpoZVFJdGvg66VezfA0wwMxvhB_qutUXVBbM6Ql1GltM0eWnczx5A9Mt77YaktaTvCp-b4dRTTVj73wNQ.jpg",
+      "posted_at": "2026-12-06T19:02:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T19:05:51.804Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T19:05:54.817Z",
+          "price": 1000
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JBL Wave Beam2",
@@ -3389,23 +3409,6 @@
         {
           "at": "2026-12-04T17:10:53.192Z",
           "price": 3467
-        }
-      ]
-    },
-    {
-      "store": "amazonozel",
-      "title": "Komili Lezzetlik Yumuşak Natürel Sızma Zeytinyağı 2 L",
-      "url": "https://www.yukarikaydir.com/migros/DZYGmIL1e",
-      "price": 409,
-      "image_url": "https://cdn4.telesco.pe/file/p7TpIu_3kjo068JPQ8gaaDJD8EvFLeAkmZ7WR52z0ePFB5-iqLekwKd0O1E9OfCOYah-6zt-y7swnBbU5L7Bv-qOB3FBKk_kZLHtR7JOjQwCDrgu14L-Vgc-_JebOhf-a2-vCrzUpVSjOArP_0CslGeGEPPtPUB9_St0_joS0hOfl93XYvISN2oTipg9EDHk8FZjFr4Wibkc0Aj7aFF8JbEVhBjvt7vahwifAfCR1eochrF6OsymMEljVbc4Tw-5sUCPLCArWAgTV54Gxd7HJD-fkO4BneLe5E3T7gDpRwHOcT87I-n93Purq-_mftGc0NExt0eXEKU6qQDU06uu9A.jpg",
-      "posted_at": "2026-12-02T21:20:55+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T16:20:46.967Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T16:20:54.836Z",
-          "price": 409
         }
       ]
     }
