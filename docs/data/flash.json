@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-06T17:01:22.506Z",
+  "updated_at": "2026-12-06T17:05:50.493Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/ndOvCMuKymoe",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/vTg5b67iukSFhaIVOSX9tnBho7I6mI3a0uo7dq65UTUMen9eejk_aXkcBIas94tnDE5lqZhS9uiuAJakxpuxwqVzvzrrirgG6G1sNEjc-y6XsbCNFLYBE2TMDozsPvcx6rlRImuN-k-e41Eqeo4-pAWZDF85p76R8VP0rxIlS5R6yJ76R5-aaXChMBrMT7EVojDWmb1di5Ez99Jzo13zg44mJkGQqv18c-EHEjxLjb1Iua-pLUoqEKBIagr6oq35UhIiBli7EqTOwddasSD4oqIYUiKXUXFZGsuOUO2kc5W3ezk2o-4GwwCfHcCVXVvWTb6D5_OFTSC9qrBmoxTu7g.jpg",
+      "posted_at": "2026-12-06T17:01:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T17:05:47.470Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T17:05:50.486Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
@@ -3399,23 +3419,6 @@
         {
           "at": "2026-12-04T14:35:47.070Z",
           "price": 80
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Papia Platinum Pratik Mendil 125'li",
-      "url": "https://app.hb.biz/782w9GAMhvhA",
-      "price": 27,
-      "image_url": "https://cdn4.telesco.pe/file/krax8vz2NBBA-Djw12anviezUHdmFhFnBwlVMzvYPlr8omsGb7U9L7xFFBTNQ7wNO3wJMEGd8dZOd0eeRI646D7V7qhKdnxwXLHRGCzZSyEAY3hK94q5Cq0x2uleqXzRH21tVaSqbI5iIopEQbJXXxnpuNdMUvYTDfmqADOPtegdH_gCYo5kC7Mv0GsHIpNqEa8tdEbS_2AQd4i4-ElOoFjhVDozydJiraODbXmZW-xw6T-oesDJ0AFjXAQPRsZbIWdeZxJQzMqv8OHvt8NH8iK1a5wYbuLb3QCJowWez2IUnh9qdG2KPlsY5RX43Z247uxhx5fUsyb04MKTVFliSw.jpg",
-      "posted_at": "2026-12-02T17:58:44+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T14:35:40.815Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T14:35:47.070Z",
-          "price": 27
         }
       ]
     }
