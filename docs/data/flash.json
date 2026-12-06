@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-06T14:25:45.331Z",
+  "updated_at": "2026-12-06T14:31:05.365Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://app.hb.biz/qTvsQ05EtI1m",
+      "price": 1129,
+      "image_url": "https://cdn4.telesco.pe/file/ucEKeqZ9B4_2RASjMVbiCp3BL0r4EkFQ16tTmhCPmZcI8oNlRmhcTBwFAZZx_ZZrKUabVe-JL9D8znV_QVlHXGZFErIOUIt6vGQFD4uonuNPOQyRXrI-AD9Ci59HG8jfunjqkjcycLxn4JTHPDsncFTC77cTmd2N4bWla-vNsoF5xRQmkVPW7j3M0CRmPEJVrsaxHK7vDOP2sJWP4qTLuTdEC0W7PJFMtYAxjmvvxBiGlhmGv4gzU5gQsmZlX6iP-BUaPJHDe1URpmdQLOh4hGFd6EhnoHeyxx4GhzYrzIguCbr0DoFCq8I9vwUGAWzCoFYfBulwV4LxocYIHioHGw.jpg",
+      "posted_at": "2026-12-06T14:27:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T14:31:02.354Z",
+      "coupon": {
+        "code": "PALAMIDAS400",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T14:31:05.360Z",
+          "price": 1129
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://app.hb.biz/GfAkVlgKbwQW",
+      "price": 1129,
+      "image_url": "https://cdn4.telesco.pe/file/uVRcN4zooJnIbOZACI8Z8VPhxcVwqxyfoichqLAvDgcF1Yqh2QEcdjQwx8o7wrKPYzyG09JaygrTtcuocNqc2frU0JFzhI0c437ZiKrdKOLcQ2knGbbAmbsq-G3PTQwyDbHrWD1JN-GJ_C3b_GWphcFlH-ZkvsrnAai5Qj6wh4VPDz9qBIqPpoFJGOEBNmIcuE9tCZBazWKo5ZXHUqi1ukJw3j2EbK4gjCqeq6Np49oSV_9wGf8831zpfeffHCE0fIA7jz_OSonCePyOmO-AMAQ416ihmy1mCEb7iCi8zwNhJxpgLwJaOJJfdcLuo1sx6fFdyhco5YP4lBRpmaLFCA.jpg",
+      "posted_at": "2026-12-06T14:28:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-06T14:30:59.118Z",
+      "coupon": {
+        "code": "PALAMIDAS400",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T14:31:05.360Z",
+          "price": 1129
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lexar 128GB 633x MicroSDXC UHS-I U3 100/45 MB/sn…",
@@ -3384,43 +3424,6 @@
         {
           "at": "2026-12-04T14:21:03.049Z",
           "price": 247
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
-      "url": "https://app.hb.biz/6ciTXDnrg2Qp",
-      "price": 100,
-      "image_url": "https://cdn4.telesco.pe/file/cn2Kf1N4KHKk7IjFitzsVJgMy9vdCBH24pP0LRSD6pdPxyGGjkme4Q9hDVAtZmqzbuTkNwiNI_777fpwTpxtQwdH4j0-XtYhO_2DV1GEgT4a-T-Dmrtp8zIoaqIOLE57X8dP5ckneiaxLSgduLpvKB7Bv97JjSvSxb7zXr4n4hnbsOM_sK68tA40Ju9SJboRscMaUlWuw9baHUQ1Vw-wxFS0586Tsr4o9MMZeuLZhCBUYoLqh6AWIfzpNhpve7gQ_CeiN_Ae9VeYgjqU8vwnJ9V5RUhHKggDaz-fjhrd28-wa2UOPO6mG-XRdOcepyzLy_D_PVyRXE2dmlHZnP-W3g.jpg",
-      "posted_at": "2026-12-04T14:15:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T14:15:51.552Z",
-      "coupon": {
-        "code": "HAYAT100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T14:15:54.559Z",
-          "price": 100
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
-      "url": "https://app.hb.biz/Nu5qXAlZKy9d",
-      "price": 126,
-      "image_url": "https://cdn4.telesco.pe/file/dvp-CV4Xr2VMoEXIPvHLM4kJa0-MtybRtCnNxw549x9rpKF1S1_tYjA5a3YM95a3NvtvxkWCdJZyCUsTlcPEZ8NmVSeYH_IFGL6hyFWHQCNt8HeKnIOTBjDB-fqvESXc2ExUkcdeLUBN5DbrQxyyF9qhD4fPqbhrN1I6_LMh0tTZiJgCcgHpdhlD1ncs-F3RoF2WTFdF088n5nVklas-T1nqAuCd70YaDrSj4Per6Osa_sx_PCyZMzkyIt-wh8dOQCtNeVyl8e3CdlZIcKsIjPV3SjZrKR4gA91lj2-WaI34pbi06Atr-mGxavUUdN7pbO4Q_IK6MOVMM6K7L7mJlA.jpg",
-      "posted_at": "2026-12-04T13:40:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T13:45:50.290Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T13:45:53.300Z",
-          "price": 126
         }
       ]
     }
