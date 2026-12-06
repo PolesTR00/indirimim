@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-06T14:55:47.521Z",
+  "updated_at": "2026-12-06T15:01:17.305Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "C1 100W Taşınabilir RGB Bluetooth Hoparlör Mikrofonlu…",
+      "url": "https://www.amazon.com.tr/dp/B07SGNRGFJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5689.58,
+      "image_url": "https://cdn4.telesco.pe/file/geDx499_d_Rvf-XQn6dApDjIdRDAlPC0JLTSsHr-_tXf0eG_YxMG-nkXrnADsNT1KPd7Crv0yQ_NNthPWiLuGeyLEYQtKv95MofnjyGRtxBdSv5VFJzUi7m1GQ5HQDrhiNMI4ZRVOeggbo4_vb9Iv2pjJHpjuBJ0ZrVQy6bd3xanhIMB0m6fa7WKRIhLCdldJHm7fo7PhcqUddvUJpa6oQW9N1mMEpxlnhdJNAx_tCRPNV9JrQyBMYp_bLUliqsOVLkSdgB0axl6OqF86J-S1a2pfR48F7gKJynknaTZAY0461dWLsgw__8kHBY72z5HhoaTibV2WEHI-Ozcw18KAg.jpg",
+      "posted_at": "2026-12-06T14:56:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T15:01:14.295Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T15:01:17.301Z",
+          "price": 5689.58
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
@@ -3407,23 +3424,6 @@
         {
           "at": "2026-12-04T14:21:03.049Z",
           "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Espressolab Guatemala La Candelaria Single Origin…",
-      "url": "https://ty.gl/b3lhp20ho5iob",
-      "price": 247,
-      "image_url": "https://cdn4.telesco.pe/file/o_X-Y0kmvKnWzfZuu2S4QKc4qNLkIMm27efztvYtJRWLAc6GxRkFOuG__sc4kVVKTL-YQB5aL9EQ9ZwGSHfxjFtPbBaQPlbulrtzzm__5jrn-Bm9RcLoMF2WVSpFqWWjsmjEidLIeGKrZwH9z3PWeImqzHJs9ZaQTIFdTOpozlMdkF0DLLenx5OahY7ogSGWlSJDvcT_ilxyBZPBYXjQ7r1WO21TkrUrxW6JWE3mbdGusPmpANQS0PVFJUNAqqLtiHjcSPBNwUM_kYv8Eg8bI0Ay2vNVpoqjGIRN0aJtoyWj0oka5Q64jYHLyij4RP109NCkoVW2tKWtOZwtm2QqmA.jpg",
-      "posted_at": "2026-12-02T15:22:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T14:20:56.835Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T14:21:03.049Z",
-          "price": 247
         }
       ]
     }
