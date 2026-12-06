@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-06T15:10:57.874Z",
+  "updated_at": "2026-12-06T15:15:59.580Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Multicast Dokum Chef Stand Mikser",
+      "url": "https://www.amazon.com.tr/dp/B09S1JC2RW?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/ABHVEgqD_699KVrzbgUdarspWuyh5Yg1ivVm7EJykGynXQyvpuuUDeiH8wOKnxGwEgBKBLrSAst8F1Lg9OWGMXNTVAWhqvANa7ZjY-6J357Tv0kdMW913rlwuAiZ33awGD3aFXJWukzpEUiZlpPe8YN1gjF6xWOoMr8PAwKVc0yi-xcGS7K0zNyvRQbuaoLUHuqw-WeGSEydjso30lcaqdGtYYxXtOctx127tXSolv2JpXIoUh-qNF3dEtL3vpCU00wDY3W2USv0DFo8-_RvsF3EZxHVFcEDGcjojYVPEAJzxPuHpta_e_wBMgI3ZmuEMYTI7EfFJc4C8WSYjawpMg.jpg",
+      "posted_at": "2026-12-06T15:12:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T15:15:56.563Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Familia Plus Natural Çek Al Mendil 150'LI X 4",
@@ -3404,26 +3416,6 @@
         {
           "at": "2026-12-04T14:25:55.763Z",
           "price": 126
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Peros Pratik Renkliler 26'lı Çamaşır Kapsülü Güçlü…",
-      "url": "https://app.hb.biz/lphzQ2UFmxpv",
-      "price": 135,
-      "image_url": "https://cdn4.telesco.pe/file/cqscBLD4n7tHxmnIMmIfFNbEibI3tR-aBQsyYgaChpeG2l8x_oR_KXom2yRAfIQ1PpBP5K8uE3Hxzm84VKN-e-JBgdqUHTxAyrZpUT61lDTI97vR4iEWezb8DbdRHUZQ7VGwCZ98R7Frrt6N5ucRO42q8IbxL6vG22xeVIhIJvaC3BPzZywwCM9GJlrwkqnHJF3MQ5yPuyo400BTXUdLUZsl2-dwdAlDcBapmLfYnvRE0U0npVVAzLwLixf3EgubPE6-c-I2VdB7nvGJnfkyW70LKbuh9FxJJv90Gp0dQoS92p1PiUMNZqU2B8A6NnFIHCEhJMwznOmmtWtkyf1TrQ.jpg",
-      "posted_at": "2026-12-04T14:17:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T14:21:00.039Z",
-      "coupon": {
-        "code": "PAK100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T14:21:03.049Z",
-          "price": 135
         }
       ]
     }
