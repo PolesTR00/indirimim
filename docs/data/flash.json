@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-06T13:20:59.318Z",
+  "updated_at": "2026-12-06T13:25:47.178Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Yataş Five-Z Hybrid Seri Roll Pack Ortopedik Yatak…",
+      "url": "https://sl.n11.com/n/vCPEBLX",
+      "price": 5600,
+      "image_url": "https://cdn4.telesco.pe/file/lzSU-8ELWeY2e-yx1EiuWZ4y7FAsrfMXRao9aoETRduEdO_F2iRNp0RWBSWWh_J9aGienyLjEkIahh88hRqCygHUpa-nSJ2DoLExdGUJCzArfFZ16zMgIAoTo5zGbnGacJ67GRoPMUQMab7eP96KElYpCPD3r2n4ssvEZo2Zv6Lqzui7_Ck3P0TuvMhYT3JQBei3kZD1N1qYotLoV0m_-iEt8UatlTdQAU9g9e9p_HLtnQKFueOcQt0Z1o6ATveqw4RJOlIHUAJSBURkr6V71tEZshgRvZhteNNtC0TxOqYDZhDj2ai02eqMKE4NsreJjfW8lWjUBoVxgClWsDHtHw.jpg",
+      "posted_at": "2026-12-04T11:30:21+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-06T13:25:40.900Z",
+      "coupon": {
+        "code": null,
+        "text": "sayfasındaki %12 lik kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-06T13:25:47.172Z",
+          "price": 5600
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIGLENN JJEVAN AM 577 NOOS LID Kot…",
@@ -3380,26 +3400,6 @@
         {
           "at": "2026-12-04T12:35:45.863Z",
           "price": 1322.29
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Yataş Bedding Cool&Wool Pocket Yaylı Yatak Tek Kişilik…",
-      "url": "https://sl.n11.com/n/vCPGNWj",
-      "price": 8800,
-      "image_url": "https://cdn4.telesco.pe/file/XcjcBeQR4xXPnR8YPo6qAbul9EXLy_Cm26BDmg259TP_ZI7YZwgt5ks27lQJoa6EytI3j0hTyCUWgN63CoSIteouO7iFCLZLmTeVdUjfZKoRw_ZMN-k2eennfsi61XJuaV6BbaBEEr8C44RfJBzoB6VPJPspURoSIWICby7bRhW3P_QyRjHRnl3S4UyWK8ghZpRKj-RrAlGt4RwsL2iX8gpApFg_a1O3-l70X27Di_dGNZ0M-JhK2lnhihULPz-TloSLeefysCKGaiW61zsHo-DAiOmSWa1tba6qEUgm8SHQwy48_HbO9Dhh4EaOJa1x7sQiAv2-ovTB8MmUoxGiTQ.jpg",
-      "posted_at": "2026-12-04T11:36:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T11:40:48.400Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T11:40:51.409Z",
-          "price": 8800
         }
       ]
     }
