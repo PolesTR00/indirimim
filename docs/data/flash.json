@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-06T20:10:50.936Z",
+  "updated_at": "2026-12-06T20:16:08.167Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy S26 FE Grafit Gri",
+      "url": "https://www.amazon.com.tr/dp/B0HJGR9C5S?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 39537.02,
+      "image_url": "https://cdn4.telesco.pe/file/iK1vrccePco1lfzXKhrQiCERRtx3AAhh4Lfwxxh0TgiEC-B96DHVCCVWEb9ugEg02c4GPdxcDiUFzOQEAoWUp0Upvu4hnkvpD2CyRxBDQ8XFOzrMz4HkIEKgnuLN4Rmd3d4Z1j3-bZN9h069qkFhEVaUyVml4IG8D9pC3HnXPnIn8LGoE5VmdrBmWFVFjkkEGsnXshMj1lP1qjjXNN83Cum5gy2CK4ekPAZNmGtnawTSpbpsf58H-R0AxQ4jpVYufijyvZRZZeJUFAHg_4iyzxHoVUjhQZQXs5ylSvvI4-0FeLw4i_koo6YZZm_-x5NiyDQj-brpMdg4hgPZKxsbtg.jpg",
+      "posted_at": "2026-12-06T20:10:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T20:16:05.151Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T20:16:08.161Z",
+          "price": 39537.02
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "BenQ ZOWIE EC3-DW Küçük boy 4K Asimetrik Sağ Kablosuz…",
+      "url": "https://www.amazon.com.tr/dp/B0F6N1ZW2Z?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 4569.13,
+      "image_url": "https://cdn4.telesco.pe/file/YwVaKtGhxfScQayUkvpEwW9_G--0yJHPZ1-gCIUFXkVyUXq5fEEl4b-EZcIP58odSdY38QqBAwysScSZW46pJIB4MO5kqRMoLpvuP0qriwuH9UZlkFpDh587bgKEFzQjs-fAwVV_wSWRi_nXjMIW9l2JVPyq373xp-4MMHbizZ-Zind2M2p2_zUW1srDESQbKBnJnDyQkGXh3UBIKw1GBczb6Pt9Ul2IKu33VN46geLs6CEoFM7OPaBlBI1jWgtI9iYJrmDcL97Zw67cKnCEmQel5e3XbhbvtAWAMGXAXBiVSXFhHnrG8koh_p15v2zJm5WS5IUemy7nncdGsKBW5Q.jpg",
+      "posted_at": "2026-12-06T20:11:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T20:16:05.151Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T20:16:08.161Z",
+          "price": 4569.13
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Seiko SBTQ043 Erkek Kol Saati",
@@ -3378,43 +3412,6 @@
         {
           "at": "2026-12-04T17:35:44.726Z",
           "price": 423
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Tefal TY6T88TR X-Force Flex 8.60 Max Animal Care…",
-      "url": "https://sl.n11.com/n/vCR82o0",
-      "price": 7499,
-      "image_url": "https://cdn4.telesco.pe/file/N51KY_SYzihqGzHs_XskMw_J1Xni2PToCl6NumYSU_quc9c02XKz5z-PKb35JOkwo7jpxnq76CBJuBxWj5wrROnJdwstFkr5BkUhr2MV_INf7XtrnEoC8esS7D_XkYFmV0QFclhFOaAiQAJ9CBFIoWzh9JNn6W08zba-_xOZOKd8_-ecfeg-7kWFLlLhuzsRpqmJWT83ZWVay76wi-nuf8ws-Jm8Ytgf2xTNXBxsArUqNI6T4s-OjlNVIT3teS--MQp9aYwHKGh6l8Oew_GasKavfBBwc_N6stWKXaOwiU6CfOTdD_8LJqWKK1-um0swlBOV3g9FfcjfjYuRS8-6tA.jpg",
-      "posted_at": "2026-12-04T17:30:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T17:31:07.147Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T17:31:10.157Z",
-          "price": 7499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baby Me Bebek Şampuan 750 ml",
-      "url": "https://app.hb.biz/slODhRQ9cn71",
-      "price": 45,
-      "image_url": "https://cdn4.telesco.pe/file/Wcuf2D-5Lw40XXy6rb5QbEbE3R2lvX88wN1aI8Bh-GmGkSD_vGl4Sk9XCIkL5YKuuRFGvl_soUzpMayW_1Czt7q267ARWQHSg8NM3oi1F1N4rS6ZbA54s14k3bdOhyfHhHjWGPYgF0MR7DXbGlmUW3fF0AZtR5mBImunbmjn9H6LZgHh9TMtoOiG9IajC-GWbhVyMQpPvGCvicb62LoZ_1_agd9NN8yzJokR-jhk6uCHREG8r1-hUP6aUAQf5TC-h2Hp26BreuzQO4onyY4E-gE6vYmG3nWZ5mne286D2bVUg9tvjbYHbzoYh32OHOvoOH2VCN8gH38vjvA9VrkInw.jpg",
-      "posted_at": "2026-12-04T17:28:59+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T17:31:03.880Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T17:31:10.156Z",
-          "price": 45
         }
       ]
     }
