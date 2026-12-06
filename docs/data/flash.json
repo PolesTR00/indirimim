@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-06T17:31:08.383Z",
+  "updated_at": "2026-12-06T17:35:49.111Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/lx80kwh1rN24UCLpn7XHtMGmkFh0tZS1o7cwLZYkUwVyrxFgVEXe3xOUkxut05hd8wwXB1K_S6vPW7Fv2p1n_3EfujPdR36w1mkRLj9wRoDbsBn8gxw89x4RYMMWyK68CPks50CHG8aJsZPyjZ2AkKaOFfPt9YzYAkTBrt5M4NAgsDxggTAb1UW2V_HqwELZ-4UAIjLWGGJe-ki5FT2HMXspqFSoWE9xzop27fJKhkw2N6ZvWUSukxFGDXEcwOQD_jKOZBycXt7tyz9MvESlC01RqEn1Hbp8OCs3oMw0OMPOGFi7GyLITY-iLlYgcFnca-CGl_ZAyJTELOugxzr8bg.jpg",
+      "posted_at": "2026-12-06T17:33:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T17:35:46.090Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Kodak Friendly Zoom FZ55/5x Yakınlaştırma Dijital…",
+      "url": "https://www.amazon.com.tr/dp/B0B15LMWVN?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 8189.95,
+      "image_url": "https://cdn4.telesco.pe/file/L9QY3CZe8X21PhIDEwzMn-li3AI71hkpekCYKv0eavOjl9bzz5RgLIoyYjXt7ZABJxUFn5zltUWsYYwF2qZGTFZeiSvEFlWV8lmQutNzLIERGCPNs-HPQRkKUCm9QL6oxZkQoMfGiS6cxbRDjoXgACQzKk7cVG6p2xqp8PUiPgU3SP2I0Et_KAOnTo1g7WJM1i_WtFmY5SDI-30WsJd5pxMZbEf66eCoBlqBey22temz5SwQ0z5XR8yQNbQIEl2lSJowVGnVbJ1gkGcl_32TYHh7OgGhjUciRHA_y8p46aGOjRwz51t_7N8N-KpJ_gNFQE0mdxe6Z-yHbMh2OtmrfQ.jpg",
+      "posted_at": "2026-12-06T17:34:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T17:35:46.090Z",
+      "coupon": {
+        "code": null,
+        "text": "Kodak Friendly Zoom"
+      },
+      "history": [
+        {
+          "at": "2026-12-06T17:35:49.104Z",
+          "price": 8189.95
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MERRELL MORPHLITE Spor AyakkabıErkek",
+      "url": "https://www.amazon.com.tr/dp/B0DMTHGT3K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2866.27,
+      "image_url": "https://cdn4.telesco.pe/file/FYu_VMNXg-PwK_Jz-hc339CfHPPewNy0zhI9uJcXz66IPOLJAdmmc9n8bEJUZoc5lRuRi4YJ251_y1oTJHDOcb42t0JaGz7i4HH2vRTy-QrmhUn1VB9lfgdDBVToG8F0cjwRw6DDJoBC-TUt-EnieOuTN4uo9FIKuhh9jEwtB2StZTuX_xaaeQz5hq22xFUo35D66PyT0l2kbASSQu5m05Mg4s0yvOXCB4cG5Su5_GgRdK0Ksa4P5hD_nwHd0nOlvCM_AGmEDrHbu5xHgtTH1HY_ft5uchekBR6VFZunFz6JBQjnME3Do6bh39e4aJBfIY-cZ_iWqU1AE3RxL1kANw.jpg",
+      "posted_at": "2026-12-06T17:34:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T17:35:46.090Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T17:35:49.104Z",
+          "price": 2866.27
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Hue GO V2 Taşınabilir Akıllı Led Masa Lambası",
@@ -3365,52 +3414,6 @@
         {
           "at": "2026-12-04T16:01:16.895Z",
           "price": 57
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "REVOX Keratin & Ozone Şampuan 360 ml",
-      "url": "https://www.amazon.com.tr/dp/B0C8LPR7MG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 199.9,
-      "image_url": "https://cdn4.telesco.pe/file/l5PsJJjbjpgkPwqm7Vw_hgf3jqsUHdasBzzRnnRUkJclRovzGN2NcNGqndpiN8KfNDhoc4lWmuGGqpYGAmf0tSgsrqIFy-yYB12xXNRPxGAsMozU2i09tM5YvgmKOVJ0AfNEpzN9Zy6nctUyLDjrixYTWOC3W-H-oDPVhDpJXpcN9NDDbBNEXtZfArd2lb_tr5pnAE1dtby4gXY4O5tGKoMuXFXw1sKr8OVRcVUCBNTEX5JjMBcZPvQx797RH6unFnGDg3MkyRnnVvEEb7hAyLgCOCZko4nlyrn64WAXkUxCh5YoILYLpfIDjR_FfivPrFrE6miBfeE87W0wXJgf8g.jpg",
-      "posted_at": "2026-12-04T15:26:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T15:31:06.229Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T15:31:09.242Z",
-          "price": 199.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo IdeaPad Slim 3 15AMN8 │ AMD Ryzen 3 7320U │…",
-      "url": "https://www.amazon.com.tr/dp/B0DW93RHH8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/KIxJQ38Tzk_oaO-rbh-7cILS90LHfsLkIgV9iYTLDlLhfs3EMM6d_7fXtiG0UcYEh3hqMe7rSbnVxULwNLsSy7_bFvo5rT1aOb7EmCJPHc1So-k_IYTqW11_VO3kh1aziN_kZsBit5jFQjIq8REnurmepqk32iL8_O7VfW0xhebr7rS1GyZG2SqpmGIaYsTrifi01D6FqeOGfH9ZozBT-5QPYJ41JZLTaGlX_t--Cy_8q7uFdU8jWcXQoEdwQHi-XCtK-ZbRIM1ItoAOVRCnd4iijCs7BKOrnTLNkKqiYEmYswuFvoUNh4IDLvc5J8HI5mN9gpk39Kmm22HOVe51sw.jpg",
-      "posted_at": "2026-12-05T15:53:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T15:01:25.843Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS ROG Strix 1000W Platinum White Edition PSU ATX 3.1",
-      "url": "https://www.amazon.com.tr/dp/B0H5CS9FMH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 10599,
-      "image_url": "https://cdn4.telesco.pe/file/lXMJxYle_GMz3zC58w1l9O62aSMiEoAiwYlfjKdhjG-BauZnaGZmW9uMkhm8_GcCqPJuBS_wZ9uOeY8_-AkWZnN8PHjmY286l2yGe4kSlzlNoW1xkBe8960OGSlkh-vjv0MHJkvPQ7KfkIRDp3EOkz5BAM4G3MV6X6lnIS8UhDKltp41tXUza2-gpcCHzWcAQD3ebz89Sxsv6fiZCaRzO24HCfS7XbUs4i3vOcAzF_p_GnQ6VzqZ9kt6vc29o-pj7xQAZ1sXEH4eTjPla5A7XAI5KdV5MEQUxulZYwFOClRIquM4stVY6UbGCeet6uOk1__dAU8btNmQf35OvnADBQ.jpg",
-      "posted_at": "2026-12-04T15:00:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T15:01:25.843Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T15:01:28.853Z",
-          "price": 10599
         }
       ]
     }
