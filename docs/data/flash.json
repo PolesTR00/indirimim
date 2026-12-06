@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-06T17:10:56.590Z",
+  "updated_at": "2026-12-06T17:16:07.393Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "INCA IMG-047T EMPOUSA RGB 7200 Dpi MACRO KEYS…",
+      "url": "https://www.amazon.com.tr/dp/B09LDC26CZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 286.08,
+      "image_url": "https://cdn4.telesco.pe/file/TkC4S9c8smJHMuQ71kdajPBHYeuLoOqtjNxXan87HoyDkvt8Bng0wRT-xse7OnHK8R6lXJMm1-24Ru83KltQPot4b7MGhZ-H_Uju86bba1eZBlNTVuxCg57TgkJZL5KNAxVV_14jDSfeX1GRcRa3T7VUZLMYkpe-AXRrzzVWI_vfEdyafpl8Dm8aeYNmdqSwr9_V3PpRhOf-Y_OwVWCdCzaTPTckuoliSg4rzJTns7shfsIeLpgU7k-W9MZgXT1STywA1GUZMVobW9wYcOYXGL0Zyy525xQDSRRrdPdQSHdNzJmiOzCb0WK4fsv9WUWAbz7aBJKthEHI8HAlL1JcSQ.jpg",
+      "posted_at": "2026-12-06T17:12:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T17:16:04.375Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-06T17:16:07.387Z",
+          "price": 286.08
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Flask Cep Matarası 0.23 Litre",
+      "url": "https://www.amazon.com.tr/dp/B07PWC7X9P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/rn0y489Duq-o6F_HXYV8xVRTC6_np5GAyH71miTS4dPxUni2LjdUcYPCWUBe8z1Ul3NEEXUMfYwHn6k2JvSbGak1F2AHTpR6UhQ_Ib_7Lzlox-4EE-d6PtjzoNT8M1VtO21WQGYkhu3xqlNR58lg2xcDTqYC1fnaaXTHLybvftCUNK-7Ixl63EheHjQNcyEIqIfIM_IY6Col5RycNxx0iqX_NikOnQcyOIi8IwI5MogWkNlcOFbVAJQv4ll5jHaiLzg6Dz3Lzv6k8YkSwVAlgM9ZdPW2kURemneoySl9VrvB4-4VNn7Zhc0Y4BlI3uduvLYAgUuRfDHUmRIDsjxe0A.jpg",
+      "posted_at": "2026-12-06T17:14:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-06T17:16:04.375Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3382,43 +3411,6 @@
         {
           "at": "2026-12-04T15:01:28.853Z",
           "price": 45999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Listerine Total Care Diş Koruması 6 Etki 1 Arada Ağız…",
-      "url": "https://www.amazon.com.tr/dp/B07FZZW7GN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 79.95,
-      "image_url": "https://cdn4.telesco.pe/file/Y_gj25DeXtqeknKGhvhD6aA808pKiZEp2NwpyQtdS4ujHVXlBFEVVIvhRiV2mP89N4SqRM1SPsJwcL-QWQ0xYPjbexHGyMmW77d7HcTtQgtOo1e2aYlSsoGtJKn0o4rrBflxtxQiduf1ZSItt6MmiU-Yjq2gJRmZGASvz34DbQUyTE6b6hOAn5HCTcPO5N3ezmSy7it2B4m7XXXQ_3mGR7PUKRmG5Zig6X0DUV1rOrstE87JjOnc8WAiUNjzouyjXkQUYKB4yacKDRer1FROA4MsyEAsXJQyqeB_w9MKk69Z_UTa8buOa3MRywdQpQdCllPcZAzWsRYxwN4Xvpk7nQ.jpg",
-      "posted_at": "2026-12-04T14:39:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T14:40:53.453Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T14:40:56.461Z",
-          "price": 79.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gourmet Çelebi Çilek Kreması",
-      "url": "https://www.amazon.com.tr/dp/B0H6K64TZS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 80,
-      "image_url": "https://cdn4.telesco.pe/file/P8AShOTn0Y72jceLCbv315MbzsxyDNWB6KMqVI8yaKiHyN3sVeInDtMd4wpZXFFTgk71u4svi-FW70BZVs8pzM4CPTBjVZZqPq0xzkRMqilz2cyZCU2E2HRJCW-qZKoeBRBtAhTA74q1LYb9DcPqcF0g4P9bhDHknxTX8I2SCGwEn-BJ-t_NcAy5K1aZ17jx2q0CbhlqywydSTWxvjj1pHPfmBQlDbIZkSylgeOFZDpauROR2YqVNCzcUfkA0njtd2--i2xDBJ-EfKkwSPetD-SElhUAmtLD3Pcdjo4x-MKF00SiepYbwBN9ukKJAPmQWvN5n2rGidBMun5WtEB7jA.jpg",
-      "posted_at": "2026-12-02T16:55:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T14:35:40.815Z",
-      "coupon": {
-        "code": null,
-        "text": "Ürün sayfasındaki kuponu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T14:35:47.070Z",
-          "price": 80
         }
       ]
     }
