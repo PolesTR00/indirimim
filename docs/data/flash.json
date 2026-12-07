@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T18:10:55.339Z",
+  "updated_at": "2026-12-07T18:15:52.338Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Fast-Flow Water Jug Jug 7.5 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0F5WYGR6B?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3713.31,
+      "image_url": "https://cdn4.telesco.pe/file/hUEeGt3Xgq5_VDoSY96O2DuQglQNZQ5VGgyrvXZSlqpUAgQA84Vw3aiXyUD_uk7JbQLtpiPnSI0r5bNlnF-1aP1g6JTTzM0dPpPg1eIIsvlSOTW2UcZB59ro7-PZN3nYZGP9S26jTJzDdSoT8APQAFuc26G03Hie_lDPvGUikR9kZDYfr7mapCjfrUkTHbrHaGkVGxYMlbGLsoYzL_40W5fTFwnBintu-HHeXWKxJO1TKmRrDJGx97ZDzxtkC2PJDuc5LgjIAvV9IE4GxeNfR3G8zyoh5HQ7XCzugR-CdZugC8MDMAPWJASvaNKAa7dK7x3N-M0z0aD2Xr21HaJcPw.jpg",
+      "posted_at": "2026-12-07T18:12:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T18:15:49.320Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T18:15:52.331Z",
+          "price": 3713.31
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Danone 200 ml x3 Bitkisel Yağlı Kremsos Yemek ve…",
@@ -3407,26 +3424,6 @@
         {
           "at": "2026-12-07T06:15:57.686Z",
           "price": 7064.2
-        }
-      ]
-    },
-    {
-      "store": "AMAZON",
-      "title": "🎟️",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "price": 5000,
-      "image_url": null,
-      "posted_at": "2026-12-06T18:01:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:11:00.250Z",
-      "coupon": {
-        "code": null,
-        "text": "━━━━━━━━━━━━━━ 🎟️ İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T06:11:03.259Z",
-          "price": 5000
         }
       ]
     }
