@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-07T09:15:53.411Z",
+  "updated_at": "2026-12-07T09:20:57.056Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 15186.47,
+      "image_url": "https://cdn4.telesco.pe/file/IaOksnn8lTXUkq6VIjMQR4IBQEFyB0k8aA0o8mPt_PZdn3VnxSCa_QbdaDbN-_djkzbFioVZQuUmcxCIHsdwaZqK291PUAvv6BDJWr_F9_RJ-DnklV2iON-VB8NwxDlvXeZJ7vuKV3UzdfJw5d1JxtMSihERuXi_L6q2ert4OQmRJt969F78fmZk0KkMForMjOusMbL4AVwQsumUoK5nFZj1RBkj7Akq5Ahc5JFgZCmnhn_5lPiM_68Ua9aM9SAHdnkOR6YR7lL84W108j2YFlVuQ6dYI8Wux5wRGwv7LHYlXet4z3TdDoDXUwb8w81zUTIOaWBSNZqaPEt49p9lBQ.jpg",
+      "posted_at": "2026-12-07T09:18:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T09:20:54.035Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T09:20:57.049Z",
+          "price": 15186.47
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "YUI M-108 Easy Chef 1300 W Stand Mikser Kırmızı",
+      "url": "https://www.amazon.com.tr/dp/B0C3HWF39L?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 2175.98,
+      "image_url": "https://cdn4.telesco.pe/file/H1KGvayh7MyR4yS5lE02Yb7JEBgNc_Brb618Wa8aLNhGcDo3EuzMLAUKZG-rpxKq0IPxt3seBDTek5W__3wbLHPkazl8bOty3VKPchENEiRBfInPV6odz0d5X5focTyjUYiSmegnC-Y5totMIhNzJoNgF-WtbD0LCGFS16IOrxaHla5G02MTdH9S5a0vDycOyqQjr8w7ojZRQjyFALFNYaw1EGvZcDfqq7YvmCCWDKJAawF08OI-_VrCW_4xB92wqg2KkaxluLD5PEgFF47nqaTIL0fqGvttMhJK3Zvh_MKFUHwFiR8IQb-krkWZdqyb7GWihNiNxXEplc7Ps2qaKQ.jpg",
+      "posted_at": "2026-12-07T09:18:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T09:20:54.035Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T09:20:57.049Z",
+          "price": 2175.98
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Seduna Skagen Headrest Ofis Sandalyesi",
@@ -3409,46 +3443,6 @@
         {
           "at": "2026-12-05T15:45:54.093Z",
           "price": 213.41
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Tefal Köpüklüm Türk Kahve Makinesi Siyah",
-      "url": "https://sl.n11.com/n/vCWvCBv",
-      "price": 1999,
-      "image_url": "https://cdn4.telesco.pe/file/GdsKUcbSXP0OBIz_gnb_kKDdLNscli8bXQa-xM4bIV9yY4MjbcmlL6DUw5639zbqRneyZxUy0rDU6DTZlwHBU-tyEZ9deuOnvyj8mnzarlKuXCbPr9Qu1YwzQOniWV_aBGCSd9aIf_M_f0oj8AXptGLOdxsmBjTw3QC-_6ESQS2O8551pQtU2OScFrIjXwhgLyeqF20zHEf1ALTip072wYP0dimIRfe0M0DflNQTunYF1UiCjYg6bc_HVae2Uug0Kl07eGtu493uezE_5-CcfdDOz7mnFMiUUzr1X1tFf8NlfNAfL9gcp82I5-KrbC5gNDKD7lI7QXOPcPOROQxvuA.jpg",
-      "posted_at": "2026-12-05T15:35:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T15:40:48.137Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-05T15:40:51.143Z",
-          "price": 1999
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Karaca Home Amour Kalp Desenli %100 Pamuk Çift Kişilik…",
-      "url": "https://sl.n11.com/n/vCWvJ5C",
-      "price": 799,
-      "image_url": "https://cdn4.telesco.pe/file/ulNjg5WJYGWIWLtBRAbYC675l9i8rZTGzOVF_e9pV8gLPzssAlnq7gL6atG2_j2xRU26vNInyB2efpjtGqxgjbDliG72_fEBnKLvi7YgbKRQwKNNHVp9C8bT6_ToO2eggyQ1hY-KSkTc6fy9B7-wUO2paGJ7j_v3TOdbF1g0TxC5Qol0b5P6GiYSZFKIZ1aIYiVifuYAyBHq4rflkveLpFRjBHwT7KZlO94a238olULyM3VY8qiJNUGxMAVjdsCDndnc1Loj8GC5D3JZgV-nD_YUdSwOTE1COEyXrUjQYV7_Yuv-qgkf9h-W9NaI9033erXC_LUTXYOc9UUsR-b8FQ.jpg",
-      "posted_at": "2026-12-05T15:35:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T15:40:48.137Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-05T15:40:51.143Z",
-          "price": 799
         }
       ]
     }
