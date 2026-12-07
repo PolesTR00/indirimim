@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T17:06:01.388Z",
+  "updated_at": "2026-12-07T17:10:55.981Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1536,
+      "image_url": "https://cdn4.telesco.pe/file/oQoYxh9Bb4eE2xS4cXTH0x0j0CgcPaI5jNXNjBzDGwy995Qp1_5ZbNmQWHImlQDNs6jUMyD3PezWfeOyYLYMQ93ozoUe5PueJlyHDzQ14C3219zeZ3A82f6ReFDTshsS75ZpRAVQw46ve2FcXx3DAqnqIqb4gKXajwSminvWmMhbaQD8OPrYtlWQoEEJRF1mY2i2AzpSzfUwEV6b_jvgaPV1sT-x8yjS8okgOXMcg-RfXBhQM0dBa5e7gxVURl5Gn3XBMYV4jMwmJs3aY7_swnfZQ7_eZAl1iiO955QexctF9v6nI8crapCkoonbfd4sE4rtAHHuj2PkDvwRtL8yCg.jpg",
+      "posted_at": "2026-12-07T17:10:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T17:10:52.965Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T17:10:55.975Z",
+          "price": 1536
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
@@ -3407,23 +3424,6 @@
       "added_at": "2026-12-07T06:05:54.449Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Emsan Maestrochef Stella Mutfak Şefi",
-      "url": "https://www.amazon.com.tr/dp/B0GH9R85H1?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3014.06,
-      "image_url": "https://cdn4.telesco.pe/file/P4GwDaGmAkEY-eXBf65XUDQcF7wP1kI1Xh7gFYS064nGacRxdxStXSlZiQepHmmIIFBKb4mo0YA6nLV8afzkUWacJlnopPs0VWmIeKlPwB5U0WgZRLrfa227DcpZuzjMNrP49r-AhD4HLcLPHnsyWSlV9iSxY0z06T9zMKf2501uCRYHqzkm7AQFssTvarADPfACgbfw1UNtLN2bC7r_mqq71qqkG7Uv9JcbwrUHWE_05f_8uRIrVvj5ItnD4JyhhZ1JN2pZwlrsKPQYs7cr4gQgx7oG5woVcSV-GUKbkvIVimkSmVbU1c0YoLiZDdnWWHhWbLs_PnhJuwuK9eC-NA.jpg",
-      "posted_at": "2026-12-07T06:04:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:05:54.449Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:05:57.459Z",
-          "price": 3014.06
-        }
-      ]
     }
   ],
   "coupons": []
