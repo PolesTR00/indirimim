@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T16:45:51.891Z",
+  "updated_at": "2026-12-07T16:50:59.421Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI 23.8 PRO MP245 E14VL",
+      "url": "https://www.amazon.com.tr/dp/B0H1HW9R52?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4499,
+      "image_url": "https://cdn4.telesco.pe/file/Rkx4S7fpN6hzhznXA4PU9acannklt-lmGwDRX0vxtVSVHgFTUnid63WPECXSOiAZ7c2biZDKHZbz6Zk1wsXl3RkK4h7WJOVTJc8z4kQueld8Sq0vrM6TzX3e9fnzPo6YQkKySbY4-nPSU1CJBD3CtuojUz_anZYL0eOdLjzZXBdCOdF7Qx07DPUvUL0P_X8fgCojK7Z6tGEuWPLPy4JfWKPYb8PoBrUlpzIqW5yMXQeI9x8NoMLQNKwU9LVPdXyB1VT8doMcbd7Y17wozM18WHQRLiPqFR1cxYV6AOwMA9jNx8BuFuuqGCObCgGV0SD6FFNIFpXY1ya_gttmXj_fBA.jpg",
+      "posted_at": "2026-12-07T16:50:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T16:50:56.404Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T16:50:59.416Z",
+          "price": 4499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA Carina 3.0 TDP Spor AyakkabıKadın",
@@ -3413,23 +3430,6 @@
         {
           "at": "2026-12-06T20:16:08.161Z",
           "price": 39537.02
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BenQ ZOWIE EC3-DW Küçük boy 4K Asimetrik Sağ Kablosuz…",
-      "url": "https://www.amazon.com.tr/dp/B0F6N1ZW2Z?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 4569.13,
-      "image_url": "https://cdn4.telesco.pe/file/YwVaKtGhxfScQayUkvpEwW9_G--0yJHPZ1-gCIUFXkVyUXq5fEEl4b-EZcIP58odSdY38QqBAwysScSZW46pJIB4MO5kqRMoLpvuP0qriwuH9UZlkFpDh587bgKEFzQjs-fAwVV_wSWRi_nXjMIW9l2JVPyq373xp-4MMHbizZ-Zind2M2p2_zUW1srDESQbKBnJnDyQkGXh3UBIKw1GBczb6Pt9Ul2IKu33VN46geLs6CEoFM7OPaBlBI1jWgtI9iYJrmDcL97Zw67cKnCEmQel5e3XbhbvtAWAMGXAXBiVSXFhHnrG8koh_p15v2zJm5WS5IUemy7nncdGsKBW5Q.jpg",
-      "posted_at": "2026-12-06T20:11:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T20:16:05.151Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T20:16:08.161Z",
-          "price": 4569.13
         }
       ]
     }
