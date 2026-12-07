@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T12:25:47.875Z",
+  "updated_at": "2026-12-07T12:31:08.263Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
+      "url": "https://www.amazon.com.tr/dp/B0F79WGYQH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1768.4,
+      "image_url": "https://cdn4.telesco.pe/file/HOsQT9UkEy-18r0bXRChfZV31k8HGHDHyf5_8no9kMDDOdfVfi35C60toJrlCpn3ubsxKYEUQQgn3cFK5nFTSbufT5XdSL6nat6lfAFGcFw82yvk7ZGcxM6cDK2iu9hUSAFbJ0sng2URTyE57fa7WBuKomXhzIellhIohBdIKvnyr3kNYiJjtyxXyLw2n1HJoczIhT0IR6EttnUtYC5qKFDp3CUZISFS07A6ssjCN06pSFQAKNSzRBNAweHo6GsbTYUYSxT04Ac_eDYatR6brtVE8yzptHxK7KFigKGtvUv1UpxRHBqRFD3N_Ws5paR2dceweOS7DosV92m1hLcwKw.jpg",
+      "posted_at": "2026-12-07T12:26:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T12:31:05.247Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T12:31:08.257Z",
+          "price": 1768.4
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Cif Ultra Sprey Kireç ve Pas Sökücü 1000 ml",
@@ -3450,23 +3467,6 @@
         {
           "at": "2026-12-05T21:09:30.081Z",
           "price": 668
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Professional Extra Tuvalet Kağıdı",
-      "url": "https://www.amazon.com.tr/dp/B08T8BRF4V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 182,
-      "image_url": "https://cdn4.telesco.pe/file/WtOTYwl1MR5_b9lyVGMQxFj8v-vB5kIjOwSjsigtf9wiAFdIJc3M9Huu0aH38pNVLtCn4iBdCpCBSYw6n3Ll-YiZFKD22G2oeCCKvzgCy-pK2_7KMnPROvYWWJEmbdSGuP3qMzgM8mX5V18VdO1bQFmsdVy0UMb-u3jwG03winzpnE2Q6RNctOAQEXCIc5KPSJn_k_eW6Ae0LVfSXoPaQn4OwM2BF-A8Zk3-6Zs8hT1gP6d33HzD8Xthh_TVHdJpENSnmsHw7NHoSNWccBt-qRroMnepXHMCXgMM7RBEwj7gqnMeBvJzLTv_9Fnm-Iz4XGpz1EoGgdUzJP1GfsRjaw.jpg",
-      "posted_at": "2026-12-05T21:01:43+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-05T21:05:39.939Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T21:05:46.245Z",
-          "price": 182
         }
       ]
     }
