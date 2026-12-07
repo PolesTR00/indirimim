@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-07T07:40:53.767Z",
+  "updated_at": "2026-12-07T07:45:51.325Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Orkid Maxi Hijyenik Ped Normal",
+      "url": "https://www.amazon.com.tr/dp/B086DW1QLK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 45.56,
+      "image_url": "https://cdn4.telesco.pe/file/BXo4-9ZbfKnFS0UCBJt7qTPMyWKkqu2C8im6XZibi6aBUQC-HASJ3J5zUoERm58O3m638NSDEjFEakU9XNcIuKnqNmS-oiyYwtSwep-01uQ-kxpJxvASPfUpvasWS0en2gHCCyGqgGnpJRnCfk62G2I3FDvaI1pFtTbTB5Fc7EBvQ49mw_IxQ4KrjIr9nFUb1eUkckcAW0jBjAAz5bGiT6usddUZVaRBHp6YX_OZEtpHOMVqxDyunaMQBdmlgeu6JpMvySk2EzjvC5lzOSC8kxYTGnQWPpe0ZE5LjkBoNW4AG1uvXkUxj3U8zb-EX16yytj1Nsl-M_sKwNXdTKx1XQ.jpg",
+      "posted_at": "2026-12-07T07:41:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T07:45:48.311Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:45:51.320Z",
+          "price": 45.56
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü priz",
+      "url": "https://www.amazon.com.tr/dp/B00LHUPJLW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 949,
+      "image_url": "https://cdn4.telesco.pe/file/qMBU5DSRTTSQWwnxfdp4EeWVx24B6rmF-nERPwMFAXPHPj40BncUEh-Xhjkg16b1aH2AhysrAyQf6cczvCDD8mw1FUHTHMXQvKauD0OFNAiFV6ia3PppKbS7-L15T8jNF8RF2vOfkqiNDFSy2aV64FrKPOotaO3cyKuiu3PcVo7ZbEvdrJjFaL0aT3Gt6oOObSXjCTAkVwE3K_MXSMjzKkMaCtoM9l7C3Mo0qp5B1qHnXkktVqHnfjjV_aJDoxHmORXpZeg3e_fzUoVh8-l7ouyy2O5XUi30PbiiTE4Fzh4_URPuy2CMYloQvb3OLWnqhq3SsrdGDlgD4qodqCLO6w.jpg",
+      "posted_at": "2026-12-05T11:35:44+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T07:45:45.063Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:45:51.320Z",
+          "price": 949
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Gillette Venus Sensitive Kullan At Kadın Tıraş Bıçağı…",
@@ -3391,40 +3425,6 @@
         {
           "at": "2026-12-05T12:20:55.475Z",
           "price": 436.08
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ATTACK SHARK X1 Kablosuz Gaming Mouse",
-      "url": "https://www.amazon.com.tr/dp/B0FXBJP9X7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2999,
-      "image_url": "https://cdn4.telesco.pe/file/LEqHMQs2a41IhfjNMv1uVOmkLAp2w-Dlzx3ngLMSSgbO4hgYD1atWAQKNSBRSSKJvlW0-dfKFg8yBTPm2nQcN7iSTtvCNNm1kAcKhaclMkzBAJvDxyoqpAGz4sBNt7lbEyZfVBz_dgfcKFSJbnLMCoIlih7P6zi74dfYIxllXZmUV1qrzXwBDeDyiyiqjbvArU3zakOV9UoCl8oTWlvVuiq61oQs_89RUyGkugRpJoNysBPunBWAhr5E8oJU8gvcBLru_YMC5IIQEHa0t2ifUMVk8_8w6Bz2W82STA3773MNLzQXsnSSqsf36dowiLQwWsK2juLDGUM4y_a2sPGrHQ.jpg",
-      "posted_at": "2026-12-05T12:15:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T12:15:48.983Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T12:15:51.990Z",
-          "price": 2999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin Surge Plus 4'lü Priz",
-      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
-      "price": 949,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
-      "posted_at": "2026-12-05T14:46:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T11:50:37.516Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T11:50:50.573Z",
-          "price": 949
         }
       ]
     }
