@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T20:16:13.496Z",
+  "updated_at": "2026-12-07T20:20:57.553Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Rinso Toz Çamaşır Deterjanı Limon ve Karbonat…",
+      "url": "https://www.amazon.com.tr/dp/B08BLV927H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 229.28,
+      "image_url": "https://cdn4.telesco.pe/file/YCRDb8c67O-DK1DhMZnsoIsk2H5bnFkYIDAofnJ9SwRviNIqG-wyrWLiHkHFeo_zqwblcTdWpn5_v5EOLFsMHv86mXFSkMinaeeAbqX4b9kn2yqHhiyWRmfaGOiC9crp88niXkUc2V8M8TRl1hFC3Qf2xv5wZFSa4DhbNrUtyrhjnmGGAQVJIh0wZ5pTzcq8ai55c1bbo4OpVo9a8ST88jFNVg4j5frMjXlRPGywXZ8DxDS35b_op7JG-sLQaX_7V3Q-XJWGojwAWtiZHfwdQFVZFTqZ4F1F-oxZLIgss_b-ODkUXX7CZBk3aHQned9fokljmuESUoV1Uy-W6rvT8g.jpg",
+      "posted_at": "2026-12-07T20:17:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T20:20:54.539Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T20:20:57.548Z",
+          "price": 229.28
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Rinso Toz Çamaşır Deterjanı Limon ve Karbonat…",
@@ -3394,26 +3411,6 @@
         {
           "at": "2026-12-07T07:10:52.146Z",
           "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Tek Fısta Ultra Güçlü Yağ Çözücü Sprey 900 ml",
-      "url": "https://app.hb.biz/wKC4ZCPNPxaO",
-      "price": 67,
-      "image_url": "https://cdn4.telesco.pe/file/CNGnjnp8FOjUIzRUBqi4V28a4VABrWhJmnGypOawNU0oL5hLZz7mL_aXD0QRnAzoRxKr3rOo3a7Zb7ugShDZidMrVYXGgfc6UVBCrYVYlOuMHhqLpNi9ziJIy4UHwDvU-RWjbcGWcmULDub6w05pb7OwHCJERL2Zd8aMJd8loX07X4vyOZXAhlib6JT6MLyxLzPo-BiJHHyAA2BT9HM4TK_DTZS0ukW8ArU_nYKMsK_2-PS7Y8-uaRclquT-jQQUcE6sXwxkK-ImMMkhwrrTxADpa73NWWoi2HsZwPXRO3NWGhi6mBrbvMek8OgxSFJiojOc7g96w4dYR4U4swZDkQ.jpg",
-      "posted_at": "2026-12-07T07:08:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:10:49.136Z",
-      "coupon": {
-        "code": "TEMİZLİK100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T07:10:52.146Z",
-          "price": 67
         }
       ]
     }
