@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-07T19:10:51.222Z",
+  "updated_at": "2026-12-07T19:33:50.012Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sony PlayStation Portal",
+      "url": "https://www.amazon.com.tr/dp/B0F2GWBNKF?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 11917.72,
+      "image_url": "https://cdn4.telesco.pe/file/e7SA-QE1ouFz_L_kZT7RayBYz-hhwGKA1eNjs8x5Epi3pLZPrli1Alavoq8dl9hWsFOrx3M3MnJdY7g8eOOuxiK1wMVC88oCZzHF4pix9dnSu4Weuf6ltMOcCqshKSqd5S9_j3eCSyzp2HAmiQV88QLK6MoojzuDSWSRSCeo8bRzV4MpRVJCNX5Fa9HbdUXSLqVjJ14qzu6pVyAixsOL1H3u8CFf0mjnOd8SQeFygqrCVd7HHeGyqSFFotS-wwalHKa_YyBD0imsLQaEBvFc_4Au1XUrDDWtG2qq6m7LX_IozfvcL5mtBJDfTkGXHKKc0x675GeOGoDgUoBx9Ho2FQ.jpg",
+      "posted_at": "2026-12-07T19:11:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T19:33:46.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T19:33:50.006Z",
+          "price": 11917.72
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "SAPPHIRE PULSE AMD RADEON RX 9070 XT GAMING 16GB DUAL…",
+      "url": "https://www.amazon.com.tr/dp/B0DRPRZMK2?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 32537,
+      "image_url": "https://cdn4.telesco.pe/file/Avu8zhVa-DXyeJtCObZjwiHt6YU8Proo_d7kAwQGM9fDAqd8aIaw66SlOOUKhNa9yGSX_GZplfY-SX3OCs6of0cn3EySbFzJpaIOISJMuw56ryxcwjMwAXKkKsLJbpihjbsClrGFF234Dm_LeGb3VkwiBiwZkwPOf-cvM7G2TXLJG_yZPOfYIgxB76VhWBXjJicibnA1fq0YPPMfkfj8swf4X0fm96PUxF6Vw8CCRcvF9jCrskl8IYVK4OnFdqcinoheVCaJXApLvUG0nkuOyyrixq0ZWNY1I9aT7F3GV9-SOETzoYUpUMgnWIxRUTzvpGTsm4_DJuEAUywIjQuEbg.jpg",
+      "posted_at": "2026-12-07T19:19:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T19:33:46.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T19:33:50.006Z",
+          "price": 32537
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE ANAKART AMD AM5 ATX X870E A ELITE WF7 ICE",
+      "url": "https://www.amazon.com.tr/dp/B0F4HH4432?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 13529.91,
+      "image_url": "https://cdn4.telesco.pe/file/HhW_wzN1Ucu2BLLI8aPDNsJ7VG0ZljbOc3zZhRs9kpRhd6TnDDZiDcrgnCb6EuWRLlClimBqrXL4O2XPPHd8l3FEs4kG7F6YlV2bwgnIxw08nE3unts4kpTq4D718XflbgW3WZVs2K4QlK3OEewE2nTSZ9OQsgKOaY2yFziThWNnJ6rnbVr5aGEm2CDx_S-ewT5GfSys4135QHV_jRssuHh1cyBT4C1rZnCxugs4uvewy1A9m5mjDyNJVjRszZsli7CtaurD748r3sl9HCPgy7Af4j3JJxP8UaMq3nAJWyLzC5lFH-XOJiJ1rxBOWUjj5-53XEZSZy62a-uYPHZe_g.jpg",
+      "posted_at": "2026-12-07T19:27:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T19:33:46.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T19:33:50.006Z",
+          "price": 13529.91
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Çaykur Kamelya Dökme Siyah Çay 1000g",
+      "url": "https://www.amazon.com.tr/dp/B00RTM4T9A?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 303,
+      "image_url": "https://cdn4.telesco.pe/file/i2P_8q3Tpuq4-V0t7C-tSv4u1oKrfU3d_m2JmkId2XdOh9GwjLox7wPZK_7rqhnrIZ_7OnkyrtqYmsInjc4zBDMRI4ijbGzs8lfig_8mLvNRc5xCtkZj2SPxxFHVfzDZrj7keMSp-QN8d2OYxhA8GMvK2iE2RuFRPGJ2CoaOBGvakCiEUKeyJhlNy2PMVFAYpMHI9fsMNIKUBIeVflG9e9tCjBH4g5GKOHmLsC0sZbKaRC36IlwDlJM8BVtk3y66y8nHLqZOrV7OoRjQ2PGXIrHSkYuxZyghhYje-_9vvJsZ-npPvAa7eGDSWkzFpi9NcV9puYsIlvQn35OyvKkJRw.jpg",
+      "posted_at": "2026-12-07T19:21:05+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T19:33:43.736Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T19:33:50.006Z",
+          "price": 303
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Perwoll Geliştirilmiş Siyah Sıvı Çamaşır Detarjanı…",
@@ -3349,77 +3417,6 @@
         {
           "at": "2026-12-07T06:45:53.544Z",
           "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Merrell Cedrus Cabrio 3 Spor Sandalet",
-      "url": "https://www.amazon.com.tr/dp/B09712LNGB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1519.43,
-      "image_url": "https://cdn4.telesco.pe/file/OrlfQI9LKz4kWXhwaNQWLJPvkavn4sypr3h8ndRoKRu9voj83bgkMiBneGh6jvoZmdxHkKzpmCMox7BwOPoK_modIhZXKhq625wSfE3Y983Rz3h_G758n7_bcc7Sb6tM4Cmtj5xqZL1l8kDoNQ3ywhNa8U4qdMvFmdJIad9G0YdmmXxjTSJ2GqS3q5GN67e8YDNrURK54kGFL1pfYd8h23UBSrxO_s9u73FarScW5mbkqplydEnjFcwaf5RG1x6gyxM5FUhTtl94uzhoDsyMKPUhi6049i8WsGr1aCbSJRGrcv1BdjiyMAbknu6xG1BXK830Y8f0MC7LYvI-HgW9uw.jpg",
-      "posted_at": "2026-12-07T06:41:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:45:50.529Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:45:53.544Z",
-          "price": 1519.43
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal FV9844 Ultimate Pure 60 gr Sürekli ve 250 gr Şok…",
-      "url": "https://www.amazon.com.tr/dp/B07KSCV37M?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 2721,
-      "image_url": "https://cdn4.telesco.pe/file/Lc1uVLtN-8jyaZJLBcWD-KVLrB1mLIwC06krhswvCiQADip72B__CMJXEA7fBU-Q2QNupgSc4YPrUn-zroxBeg0Ypo8emOqQ7jit2KTR2XgHx_Ct5tRdYpe5HDy_i7xnHBt6qcCoPlNvdhF6wV4QxkRcrjfCVGFlBj0uRybrZ4OIMQ-qibTuFE-ZWGc2drm2bMOjqcJ_Fw4rUWZe8XyA-km10rfhaY4DtjWRGj8n5oBiWdpISrk_Es_WeRlNcP7r4h4ASYHXLqa9TOdFOwrIgij8Dzwld5wJwkK8KU7Vp6siYIMWojWeJw0XjhIQzJ6ls00UnmDCuXjOnH7YLEoJBA.jpg",
-      "posted_at": "2026-12-07T06:42:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:45:50.529Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:45:53.544Z",
-          "price": 2721
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tudors Erkek Standart Fit Rahat Kesim Uzun Kollu…",
-      "url": "https://app.hb.biz/qlGLLQvZcDEd",
-      "price": 301,
-      "image_url": "https://cdn4.telesco.pe/file/uM7uSqaPonJ2cJjb5FxZA_FWhZDXFv7S6hrMgzsGOP4YsF_gYPWtpz4os-KPdIg-W8yPf02Vj7IpsH_eF3I9TZDzO0gXTX7377gaIJtMdpr1ZRvQjoZ6XLTl1F8gF8LSUaeRZNi4giP2UZz8zMm_8rSOOGGPn7zCIZYxJylL8B-BxBCObBjyoBdrvFf_cvMmRZ9cS-DqoDSAwhUegx2DG3P8LTOlhAboMGjQBR38fvkLxveXrOloA7AnWCuIOOFmtXm4Bnic-s4I-WF6W-mvD8X069zThhdnn08IC2y9z2TwD8b6A2fRT2u47HxqB2tcR4vw0c-AgDMfPhGhucO8Xw.jpg",
-      "posted_at": "2026-12-07T06:38:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:40:50.508Z",
-      "coupon": {
-        "code": "TUDORS300",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T06:40:53.521Z",
-          "price": 301
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Western Digital My Book 22TB USB 3.2 Gen 1 masaüstü…",
-      "url": "https://www.amazon.com.tr/dp/B0BSFR3JCS?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 28476.62,
-      "image_url": "https://cdn4.telesco.pe/file/FqVCossTxlpt2-8DYvajgzU5YbPlkQ0185g-e6c4L8xY8ML-ylIZAEETQ4r3D_ccPVWLJ7EZZayWyEyCL6kLsJ3tzMAFF8fQB04VXe702cTX9ncjFPp8wl4fkT1caegx6kA83HvJL4JiuqkXtKfd120ZjSTOumgKDBvW997CceZMEBbF-JzQr69ef_suU6a7cEGZACk2m5BnYwvq-Li0U52xdCU0nqfesCXPmum7LfV0hlehCdHMzy43_DtqPlp-NjtaJ9Jxy1r6O8dNAVFieb6Jh3CKgEGHjEMWiHnQUORH3H7nGqwxHVSXSrqFauE6XqGo6fsTML_uPiRVnSQX6g.jpg",
-      "posted_at": "2026-12-07T06:31:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:35:53.759Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:35:56.771Z",
-          "price": 28476.62
         }
       ]
     }
