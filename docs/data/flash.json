@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-07T10:25:48.192Z",
+  "updated_at": "2026-12-07T10:31:05.059Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bioxcin Siyah Sarımsak Şampuan 3 x 300 ml",
+      "url": "https://www.amazon.com.tr/dp/B087R7ZNT9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/psvVq7nUldxnCByjMj2j7bIBcpK-qSJe9VScBj0A7aCnta1EKbEm9UyDF5CWj8koPStRmoiyYHIJUfLZ8aNO0Kp9CUPUkmFaZvtF6bAH0Z8-GVMhJQDpgIUeBgSdNs3J4L241VdBFvHm8FXsChnHgQJs3_A-y5THnTngpymIqyimDntw-wRx1yFYMjbJMsgYAiTc8U0ZvewNlHjeLlBr7McHeiiAjrfqtJfMVm-udkXCcCHNyFzRdOdWDn6v4nVMK15FJgRDqSlyHvfGfkjuzyCzW1GtLmkJm_Sdo0UxNGp9mgWiF-ul1AkSwiKvYYUJ_VdEjNhycg08m6kQPhlTHQ.jpg",
+      "posted_at": "2026-12-07T10:26:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T10:31:02.040Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Çaykur Turist Siyah Çayı 500g",
@@ -3433,23 +3445,6 @@
         {
           "at": "2026-12-05T16:35:42.606Z",
           "price": 4951.99
-        }
-      ]
-    },
-    {
-      "store": "Vatan",
-      "title": "Vatan Kireç ve Pas Temizleyici Sivi Temizleyici 1000 ml",
-      "url": "https://www.amazon.com.tr/dp/B09PC8LRBC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 71.91,
-      "image_url": "https://cdn4.telesco.pe/file/YaV5GJJKUG5qfaQ19Yt_c56uGAuljRwGZd4geq6e8i-HwUXrwI6ZuOGja4B-3EFgntRIcZ6SpRaQF3zTHKrmnZek3g4BDheWtjpLvv1-kN0-z6QF_tN3Y0bmDwXeFx3uZFzpa3lL2lkH03vh2KNkLznGvhldaQt4i1nQnBqhog5l2BvMpeUKDqbV3jVuKDBDqWCfXPpXCv82O5OkgUbeE38qe9TJXLHilaLNXeAwqDHZ_XSNqkeNSMtNqyZeQgsm-DmBNlZx_m9dODdcXSKFIswDStHT0Z_hj-lQ7WdYgzvATXA4d8SgUl-5LX-0qi2SSu0XopmQb4PGd2Z6mEODEw.jpg",
-      "posted_at": "2026-12-05T16:34:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:35:39.591Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:35:42.606Z",
-          "price": 71.91
         }
       ]
     }
