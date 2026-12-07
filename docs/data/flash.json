@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T13:15:52.800Z",
+  "updated_at": "2026-12-07T13:20:53.910Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Cif Krem Mucizesi Sakura Parfümlü Yüzey Temizleyici…",
+      "url": "https://www.amazon.com.tr/dp/B0F8JF34ZT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 40.48,
+      "image_url": "https://cdn4.telesco.pe/file/Ed33EMmHt_33VLuaA4_QoWBl8U50GZNsWP55FFKf4cBbDCSMKLOVPp1FYNUTamM8jXaCVwLBNezO35ff_gOPG1JIdc0f6XoOA_lVDUM_4Jbe1Uz1aPkwii005YcENREwH5DHPPxr29oFY-7kIoBLaPvd9hwY9ASA-b3BlHou5ZiyNDK9DRUPe_qg5vJiY1-l-PuPuYCN0eJ27dmJRIYtJbmbvIrO9I9YbAUAfGa46LhEx8ApIaL-6TxJQTjyL43bbwB85gr746KsUqmnd5TBx3C31bPKx5PSQ0mv4FII_l_thNDSNX9-58F3gA-vLbwk9vReuyPb5Q0fH1c-YZXmnw.jpg",
+      "posted_at": "2026-12-07T13:18:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T13:20:50.892Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:20:53.903Z",
+          "price": 40.48
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Faber-Castell Pastel Okul Sırt Çantası",
@@ -3441,26 +3458,6 @@
         {
           "at": "2026-12-06T14:16:01.666Z",
           "price": 799
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kip Lacivert Regular Fit Kapüşonlu Dokuma Mont",
-      "url": "https://app.hb.biz/h5ThJaOiYG3k",
-      "price": 1196,
-      "image_url": "https://cdn4.telesco.pe/file/NV5R7PRAWovycsGIbshi4zdIs-jlnLWyvE8MZcb0K7OhloCSyg6OEZWXyvqTt19als64OU-O5gI5CinklSOyd3CTKSZoOqH0xnIegR5miXHNuK_Zn1Pi5pRoSHmuv8TM1xwOhVN5Bat_1LAsdxlBPlzXkvUtOf3x5bPGF5l0vD1d6fpDXBm88c4c6F1HeRHBtdf1JQxEdxK0FXM_bcbs-ziv8sA6No7i_BFW5J_OIfXd-se6T73XlWaT_8zZP_eL1kNrSQMf7Ckojgp8_KzPNUgpL_jP3gLmdjmi5gwTbDJ93gADIWHxHBArR2e6z6GtCsG0br1asAv2kxCdWkz9_Q.jpg",
-      "posted_at": "2026-12-06T14:14:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T14:15:58.656Z",
-      "coupon": {
-        "code": "KAR500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T14:16:01.666Z",
-          "price": 1196
         }
       ]
     }
