@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T09:40:57.804Z",
+  "updated_at": "2026-12-07T09:45:53.187Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Yataş Merri Açık Yeşil Çift Kişilik Ranforce Nevresim…",
+      "url": "https://app.hb.biz/QxWhgS81FwOG",
+      "price": 879,
+      "image_url": "https://cdn4.telesco.pe/file/Xsmi4oZEEiv69UsO6EQ0rkucD1914aPZmZMjQhYB-YHb40MZxeHkJ9G0n8NCTZtYSIRB0WnGbliFUSV25YZ0vUIMoBCyyN8tVR6UQXndOWPkiWkJBz3Kx76e7F-fa2F6dA_FTjoRY6m27ozfke3TWQzFIzGg3x02jrxxYLkPg66myBJutGOBQF5E82EzTibJQqV4Q_4BHLmzbjYYjALXrnhzvyrg459iu0_aGewf2pw8X04cguDizLDhskw4sfMsJVBKX_nPZvZwhWEfW9lGjvk2LIOuC_qIAgDKSjrvGil0LkE7WmXFJN9T5LrwetKNhUoKpRxirwhYNVT_jdDuhA.jpg",
+      "posted_at": "2026-12-07T09:42:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T09:45:50.172Z",
+      "coupon": {
+        "code": "YATAŞ200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T09:45:53.181Z",
+          "price": 879
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Erkek Camel Melanj V Yaka Slim Fit…",
@@ -3429,23 +3449,6 @@
         {
           "at": "2026-12-05T15:50:48.905Z",
           "price": 2997
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Altamira Erkek Siyah Paça Lastikli Oversize Eşofman…",
-      "url": "https://sl.n11.com/n/vCWx6dJ",
-      "price": 269.99,
-      "image_url": "https://cdn4.telesco.pe/file/ec75X3hEPpPZ1LMoLlryNwqYzNBSzsLIsVV55SK0JSZ8t0_SBvs-OqFk9GGYkiK4ZDUHjDJKo28BeUPKnYDMO4NbV1SLTm5hNiINuvnclhEmN4KnUwY4AqaX9Bnrh5lybuPwsQz-rTfGT9iTL7Sa7xNrpeKHCd3sCjVBRAH-EjiRNty0fAWhcx0J-qvPPAG9djNTMtoXpfdWkgXYNUU7On0N7e3b6ntkYfmJCV2iNLiRy4aRhIG7nlUsn31JUb_qdJGBkK8bEqThgC4Eg-IN79jr2CkYbBmgPLU_fumJiO1ZLugg_E3XcfktHCeI4i0QNGkPmz1QNYpmIAdIQVp9uw.jpg",
-      "posted_at": "2026-12-05T15:41:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T15:45:51.082Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T15:45:54.093Z",
-          "price": 269.99
         }
       ]
     }
