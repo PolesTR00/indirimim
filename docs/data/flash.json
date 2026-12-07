@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-07T11:10:51.797Z",
+  "updated_at": "2026-12-07T11:15:52.633Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
+      "url": "https://www.amazon.com.tr/dp/B0DDY1BXXN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/Mg8OOyDFMda1PCqdQapYvH2HimjGC97UhqZk-EKGYFO8SIvdbXdNJmh11wkbpT4G4-Zzug2DhN7-1rUPI5P8nRHkYIv_V7_EGuvA_kFPbLG6qS5G6OxYZ8FR6zeAsbE_Zth0T0sE8LmrscRfbTpPJL7mSJsFiAtSLqvPqjpJiG7VvO3tyAIOo_a1hV3rQQPOlRXJflEtNsbk_h3EHAsuvLKOzzSakpi0DWlx05vduurydeGl1TVXZj-6t1w6PjYdv9SJWxLZEHjiRNuKXcLfnjO9ozjSUwvaAGbss6lOxwwvlVuMJcbe4nvND-yE3zu3nbjopSynabSNa_udhI3jKw.jpg",
+      "posted_at": "2026-12-07T11:13:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T11:15:49.622Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Domestos Yoğun Kıvamlı Çamaşır Suyu Maksimum Hijyen…",
+      "url": "https://www.amazon.com.tr/dp/B0FL86CJDR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 142.35,
+      "image_url": "https://cdn4.telesco.pe/file/sb48FqMEMLHlzC2teXAGih11MowNAnCMFLNfQzpFDmHp03sjEZXbjIafhHgTnZAJ-TxZYwk2PFoblHjvqVLdq-GAjoZq9e4rKSKk6Hrgjg-q3mOuP1h8ekSCAkix-G6b32e3GinkwAZ-AC9n-hZCpV6cGJ6WcYeGG5OE8j2g5pkAgLN0d_ASfVZX_HdD83qqLmet1Pykxg3N4SIFPaHmID_hQufENbjpIKW8CCwa-8J0f47dYbpMoBbfc0NqWVMkREdRMUGiHdWbhyFjcDn9KymuYtcK3EdKxH-x-E042uhwPMx0eEkxVIUZiMIy8gJRSRgRzl8Vwoha3Rs4qitCCg.jpg",
+      "posted_at": "2026-12-07T11:13:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T11:15:49.622Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T11:15:52.628Z",
+          "price": 142.35
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
+      "url": "https://www.amazon.com.tr/dp/B0DDY1BXXN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 116,
+      "image_url": "https://cdn4.telesco.pe/file/je9H3_qyaZOIa4lzU7_GtwwLD4tpH0i5dPu8VOrNSRVWRR11il3XZdvgOclHmFGQOlcjyfNTGjGl6r8TklA7Bdes2i0-L8jhfJJ1P1agyYQxK7HNISzJwkJ1Snz5q44w1N9mL563cSROCM3arfyd__8cnQCgDwFFGWurm-YvXV3txtP2BuN7hmy55HT7QxXl1sxx0xSExW7GjFYdgWd-mHINNojwPhq4Rv0vTQV0IeV6TJzygat8dUvTImF2L3eg9iRf83qEwtl9MFP04wDC-ggZtitOuzYgu1ouV_r4XD_3HLi8wcqHqitbvcYYXWT_7swQFT39XVkRm_7Yb8q1xw.jpg",
+      "posted_at": "2026-12-07T11:14:37+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T11:15:46.364Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T11:15:52.628Z",
+          "price": 116
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Rinso Toz Çamaşır Deterjanı Limon ve Karbonat…",
@@ -3411,57 +3457,6 @@
         {
           "at": "2026-12-05T16:45:58.356Z",
           "price": 1256.21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA SOFTRIDE ST MILER Spor AyakkabıUnisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0GMTGZ5GM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1635.59,
-      "image_url": "https://cdn4.telesco.pe/file/fwrNL_5xaUmuXiQy-L4E8IV_YpGx1MqH36AdSoTfYbaT3wQMxR9dejFjKB4SyZdQTPuBc1yM3HSGyRrS4VqrclIGT0hx87blb2SXu8SjsMTaXMZu-Tvoqazrzg7W81fqg9uzFazu5cNQouKQlWPG1pYNYiFHaW0ep0iKeX6DX8mkPsVAm_2e5O012PQa9ujqNWmHLT9hawxmOiYLl-ZcOZiMu3wItOABS12MVPl1ICOwyN6xXRNWDDNmGz0J1Fi9i6ZG_xM93CloufT3J9FDQRUFDpn9qT16eWyu_XvBIPVRdTuBO9U8esYQbXFP4u1NJgzYXpGxzDYJLWOGxujyqA.jpg",
-      "posted_at": "2026-12-05T16:45:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:45:55.348Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:45:58.356Z",
-          "price": 1635.59
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Only & Sons ONSFITZ SOLID BLACK BOXER 5-PACK Boxer…",
-      "url": "https://www.amazon.com.tr/dp/B0C7XVP7G8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 504.67,
-      "image_url": "https://cdn4.telesco.pe/file/DBJdaok9-Ev6LYllQD4f1koRHbM5BkCvsK6VQZGfx6ZLUEgaFWAa5KDMhytIyDuO37AQEGWDe0sXJKsE9sHOpBCAv26nk5s1SZRxiZvuiY7wyCqhVxrikbqB3Xpkbq26VpHLunV78Z5_OIJS1bo6Q8IYc_mLitQqBTUxaScCE-sdyFW5ngaT0zP9caVESf8MJM6NfHfaj1uICaJozWXsw6N1gMaURKPYl_dSVmg11xMUV3pq-JeLHzq2arMIkTrtZWtuJpReX3mnzRyVnQ159mel0VChMy5YElqwKKb-0dSXibGH5kD4Z15BWBuAUtSdorCp41gvyStB-0LBMeeWuw.jpg",
-      "posted_at": "2026-12-05T16:36:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:40:47.412Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:40:50.420Z",
-          "price": 504.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JJIGLENN JJEVAN AM 577 NOOS LID Kot…",
-      "url": "https://www.amazon.com.tr/dp/B0BRNNX57J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 774.88,
-      "image_url": "https://cdn4.telesco.pe/file/Vb3_R3dKw0J2rJN43O9q5afsgrmAtKVj5JWieu1u0xi6D9azzcoch57KTTTHjndb_B2IgIvzp3pWoZ0buic9Aa5G8Lkk10lDZAPGmlEE0pd86ZjsXVTev4CReEnQ2DTRMmUhWu2ibMVzh-EAtWuW3oFAWU4E1kt17ZnIot_4xxxVbcW8L-P-ywQ5tx9c9B2I1d433MEGuFYSu3Eck_Kf72Cycybgm6nqJtcUbFNERndiXJlPRDgxBrQTMTxfk9V933nOlY158sBDW945x_-ihiDfoBjrovhYLL5tceOodFMkTulapJTLAG_bKgrGj6G51mIYpnigfPfc9gPu56sIeA.jpg",
-      "posted_at": "2026-12-05T16:38:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:40:47.412Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:40:50.420Z",
-          "price": 774.88
         }
       ]
     }
