@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T12:40:54.047Z",
+  "updated_at": "2026-12-07T12:45:53.778Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Delly Çikolata Kaplı Yüksek Proteinli Bar",
+      "url": "https://app.hb.biz/2M0pijY853N7",
+      "price": 313,
+      "image_url": "https://cdn4.telesco.pe/file/OXDmaLgXz6A12HKNqp2E11C9-86PijrKSKRIg-AzEHQ9jXwZhit2nU9CJY0ij5nFR9EBHzf1o5u8duePwGQQz0U-vL3hOenKX0B8jK4aXfeN-TtaUEJ8nQNKXjOxhprsKEflfsXQXWqsDrnDoUNYFcqzyHxX_8CMNVEHmDZUsTBXB7hKe6BNly9iAT8ALg6YF5Zbutah5x8w9PmbcCr4XmdEoxx3tkDubk6REN4KF-4xxooCebZHLcI57D1u08yZs8RIxbVybWO904fXa7IGGA-iwL3YEXi1D18nLTDswwRK6PqU0H4zm79_Dmeihz5Vofuek6ogZz08NZibD3RYpA.jpg",
+      "posted_at": "2026-12-07T12:44:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T12:45:50.761Z",
+      "coupon": {
+        "code": null,
+        "text": "adet ekle -DELLY300 KODUNU UYGULA"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T12:45:53.770Z",
+          "price": 313
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Selpak Professional Extra Tuvalet Kağıdı",
@@ -3450,23 +3470,6 @@
         {
           "at": "2026-12-06T05:25:49.355Z",
           "price": 187.46
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Molfix Kanal Teknolojisi Mega Paket 6 Beden Extra…",
-      "url": "https://ty.gl/ap86i66i3ju6t",
-      "price": 371,
-      "image_url": "https://cdn4.telesco.pe/file/I0s43-ABrV4cHb74JsnP9k3zSOuEvFIpauyO5djio1BWU7s85eVGkDDuAeM_V7wKVmgHt2krbas8brWztguYdGKriVK-FEXzLtnlz_cix-8767HnvRKqdJhnoCFYUGT_Di1LKBlI6Eil0jhKKOSRp1sopxLGtYotLEYI6j85-5niOR3HIDz5dSrW9dtdrQOai5ooDdXh5fW3Msf5qfLNXKX3pHIqiz4vdPhb8SGt1r-vGb8OWPb8KqdStM2V0-sR3y99pP_qy2XnwLhaQ8L4wIR2AY0vy4DO6W0jEVS9xK5uTfsgqlu6fVkIrSrTnurSu2oXft9Wn8dQWABX5droow.jpg",
-      "posted_at": "2026-12-05T21:57:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-05T21:59:56.040Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T22:00:02.348Z",
-          "price": 371
         }
       ]
     }
