@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T18:06:45.393Z",
+  "updated_at": "2026-12-07T18:10:55.339Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Danone 200 ml x3 Bitkisel Yağlı Kremsos Yemek ve…",
+      "url": "https://app.hb.biz/z5jkluMkuzrQ",
+      "price": 63,
+      "image_url": "https://cdn4.telesco.pe/file/DlPbnjuVp78XWQqOcB5Gpusapb81_ScNnOS7cQOZWz8hu8KXi--mFuTchOtHBpO7DumK3A6pdhZ42BvNHs5xFrUTiQqg2Z-NWcOpiqIuadDe4hIOeIO-6PobSeypk18LXR74IeMVF22eiddFA2IYYJcYHrWFMLrOJgx3WUR5LfD48muEvWNWJJSqHJmTiJJH7HtxrQ5-HyE4Feg5T4bWJO1DA9IVQJkprSdQ4LOi5GCZhAmxEfheDQeXL2TDSfoCfzEGZKv35faKRBmoYOzoyC_ke8JlOU232n8wfWn2nOUpaceZjTTkACYx71zKSqCUcL7kkTGRacjWxoqxfXjgXQ.jpg",
+      "posted_at": "2026-12-07T18:06:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T18:10:52.322Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T18:10:55.333Z",
+          "price": 63
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "📣",
@@ -3410,23 +3427,6 @@
         {
           "at": "2026-12-07T06:11:03.259Z",
           "price": 5000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Homend Steamwork 1167H Buhar Kazanlı Ütü Siyah Beyaz",
-      "url": "https://www.amazon.com.tr/dp/B0CF1VG3S5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 2400.82,
-      "image_url": "https://cdn4.telesco.pe/file/H49UbYiHmuXI5A-xM8K71N_3JmosDTfHfbtu0wsVfXMVGPC8yMKcgmV09caO0lu7iuzpLNZBipmZxwtrwHtPnknkMzzVxKn2PeIqBiwjZOlslysfTYt3zs2l4E_1v5Ck0RvyESil5Va0q46YazmQYuMCSSc_j0xjHeixzW1gLa8yLdXcsjzSFnlzGG-o50Wg682xitXrP1cw4OZ2GNJZeURZJMHxaDs-u5eFkZ0H8miHEE76sUqZibfYfTd3P6AszTvg3xERzbaxd5Lg_541glYVdS2cbEUhSSnPC8hgHZZXun2Svu3S2rdfAIQpedCPE0DycodKctAOUjlGabSC5A.jpg",
-      "posted_at": "2026-12-07T06:05:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:11:00.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:11:03.259Z",
-          "price": 2400.82
         }
       ]
     }
