@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T10:35:43.919Z",
+  "updated_at": "2026-12-07T10:40:54.108Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Asperox Retro Serisi Beyaz Sirke & Karbonat Çok Amaçlı…",
+      "url": "https://app.hb.biz/FUhbrd9e8XGL",
+      "price": 65,
+      "image_url": "https://cdn4.telesco.pe/file/NfI6K7iiU5qB2k8jkisqLFzrlMrly5b_ixy6Xl3Th6ITqk2_HJsxRfU7S4Nsd4AzB225hrON4OOf4E29Ow7CK2WRhVAcdgBHshqBG_7THVxIiGqH9Ic3ftzrTIw-flz8A3WdqlMhWVHcvN-J3AdNEoPrU11rcJi5fpbQt77WagPgZbTy9bW_6U4IfkRdQU0n-BDpwlIFVxNBoar-1N4-vT1vDJ8ghNejCOrelGKBMLgG7OVzi9UnXY2wgMhBbQhQYfbLLqB10k6LZBIXnfV5sRW8FSz4BiRbHacjky6X-AWCApgqsQwVFSWpN5GiY9cp7GGKN2pkN_mSN13SjQ2gRg.jpg",
+      "posted_at": "2026-12-07T10:35:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T10:40:51.089Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T10:40:54.100Z",
+          "price": 65
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bioxcin Siyah Sarımsak Şampuan 3 x 300 ml",
@@ -3428,23 +3445,6 @@
         {
           "at": "2026-12-05T16:35:42.606Z",
           "price": 8499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Remta R52 160 Fincan Filtre Kahve Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B07C2ZSDRX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4951.99,
-      "image_url": "https://cdn4.telesco.pe/file/M6TrBcguGkCXCXVxEcdg5qKLPX3YqbnpJC2Cb4yLuuo-42rRdU2RcBsFJH1VSZkrFRNSD-Z8G2RUuKXgHo3f0R3GguQtzNZqR31k_a0O3D4z5vAvf2iq2uMrUzGw3ka0F8HHagz8I8xYsO24N0FppwRyw581JVnSuWkWOtaSNrJBXHn5jwwjhytxXKGET14QVHxAR57h0ZwKDaLvBp5TRhwIKOoa6L0KdraedNTrQrhjpy1ZGgIpSSYx-1ccJnB7ux9A2bgueKWAeQRwrD6GpQz8ZPMhx2M_31iQqmwB7aIcvTObGpgimpFNyJRWeUC8Q4T2UkkyS0gtz-gh9NMAfA.jpg",
-      "posted_at": "2026-12-05T16:34:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:35:39.591Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:35:42.606Z",
-          "price": 4951.99
         }
       ]
     }
