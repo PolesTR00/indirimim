@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T06:20:59.067Z",
+  "updated_at": "2026-12-07T06:26:00.838Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Refika'dan XL Cam Çay Makinesi Chrome",
+      "url": "https://www.amazon.com.tr/dp/B0DJSHQD9N?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 5364.21,
+      "image_url": "https://cdn4.telesco.pe/file/dBsgKlDKAmI6GGdM2ZfqEPAE4p2Ir7wpZ2Z7g3pY7dMn_BT5KyX-9dnLcc9w8R7X0-umYtllQc7ixx7U6G4nosoxHcXO3O2YouVVv_KL50gyP7WA6jhSkvTd6KDHGJNOjgNz5i3fmAGt-XINaiNv9jpYheaoEHeaq6AwtdQQXkoPAnWDIGXPibJTO4sk4akzFTahrphvZaaIYNrBzqoWxGgsVj6CJHWat_uN3uRLop5WUasrMt9V797jc1LZQysJPo0h0JiP94FsEASGJvr3H1JL61nCH4W8_2gAyd9f9xgnn3l0QgmSvcBig7qarnU2YLTl-6fW3xQ0E8exyo7Zkg.jpg",
+      "posted_at": "2026-12-07T06:24:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:25:57.819Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:26:00.832Z",
+          "price": 5364.21
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "TP-Link TL-PA7017 KIT",
@@ -3391,23 +3408,6 @@
         {
           "at": "2026-12-05T06:01:20.428Z",
           "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Colgate Extra Clean Dil Temizleyicili Arka Dişlere…",
-      "url": "https://www.amazon.com.tr/dp/B00MTZ7HGE?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 79.98,
-      "image_url": "https://cdn4.telesco.pe/file/ZzWcI2NpaNJG4_RZQf0dk3Eb4bY9g-kXF66lZGXIdNVsrI31PH-9GzVx4o_VirYeTQ6myqaiFGAYKffLy0aqgErfulDKptMy2lnwE91YpgsIFaafVoXw080-QRhbcPN7TFtW1_tUNeAevu0ZInEAw4rsge2c0JPUR7-BqxExWHTv5DsOB_NwLCC1WOqbgjJjGptubjx7k6ykX9QLLGpj1uvxVA-fP0q2K0GAE4B-ubGlfyz6U9R_gzLR74vfH0htjqsv4v0PuO1_LQCuSqndUNdDXHE-ihc1vSPHH7Go0dSJz1xHmkg6lsBt0f84AFBZTMV1TA6PiZ4g7h0GwKvUlg.jpg",
-      "posted_at": "2026-12-05T05:52:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T05:55:43.875Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T05:55:46.888Z",
-          "price": 79.98
         }
       ]
     }
