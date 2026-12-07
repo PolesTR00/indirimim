@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T12:31:08.263Z",
+  "updated_at": "2026-12-07T12:35:52.970Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Selpak Professional Extra Tuvalet Kağıdı",
+      "url": "https://www.amazon.com.tr/dp/B08T8BRF4V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 182,
+      "image_url": "https://cdn4.telesco.pe/file/WtOTYwl1MR5_b9lyVGMQxFj8v-vB5kIjOwSjsigtf9wiAFdIJc3M9Huu0aH38pNVLtCn4iBdCpCBSYw6n3Ll-YiZFKD22G2oeCCKvzgCy-pK2_7KMnPROvYWWJEmbdSGuP3qMzgM8mX5V18VdO1bQFmsdVy0UMb-u3jwG03winzpnE2Q6RNctOAQEXCIc5KPSJn_k_eW6Ae0LVfSXoPaQn4OwM2BF-A8Zk3-6Zs8hT1gP6d33HzD8Xthh_TVHdJpENSnmsHw7NHoSNWccBt-qRroMnepXHMCXgMM7RBEwj7gqnMeBvJzLTv_9Fnm-Iz4XGpz1EoGgdUzJP1GfsRjaw.jpg",
+      "posted_at": "2026-12-05T21:01:43+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T12:35:46.670Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T12:35:52.964Z",
+          "price": 182
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
@@ -3450,23 +3467,6 @@
         {
           "at": "2026-12-05T22:00:02.348Z",
           "price": 371
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SanDisk Ultra Slider USB-Type-C Sürücü 128 GB",
-      "url": "https://www.amazon.com.tr/dp/B0CP64F9Y1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 668,
-      "image_url": "https://cdn4.telesco.pe/file/OK885CBG2Jctd_G6ToQCtRdQwnoyDtxnu-pzP8gEKAmLEzQBkQ1X_qV4qr3rwd2KY2yC8NfyBEBNtDxIfgvvHYgjlf4v2a5f51ko8gvOiTOX6iMTc86gANnY4p5iVaULn68Ms0p4B6loKawfrVYQtjEnq1WLlUTldN-bkq4h2iQF4SBpcmOdyG2U7B-B8de9VlmeKXLktNPT8H7B2ghHKT354Te9ZZ9LfYX8GlmUTjWgRRXsUOk4_W-eUHckE7cbgvGCvxq-i_2ghB9Fs10xFr7HQRcfN5c-8Qy5Fs2jF8d-81bMqPZiW10sOZeZbJUI1LSfVmmim3P38E6sgerddg.jpg",
-      "posted_at": "2026-12-04T09:02:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-05T21:09:23.820Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T21:09:30.081Z",
-          "price": 668
         }
       ]
     }
