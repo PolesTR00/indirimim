@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T10:10:52.895Z",
+  "updated_at": "2026-12-07T10:16:00.405Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Çaykur Turist Siyah Çayı 500g",
+      "url": "https://www.amazon.com.tr/dp/B003D0YN9I?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 142,
+      "image_url": "https://cdn4.telesco.pe/file/IB6yIoaPu0nx5feiCuZhM63Hs4Wovr-yS_YBhdKfGrQr-M0S7Be160T1ahXUZaV0PvbGl6zr-QfUyZJswOIz7ryVO7wGNSW6e-nlEgducCUmQlONOw8eoXgTGPsfkWEjAVl8sREuuHXvNAb4W3LPH80a2KiXU15XTJZnTYEr5jHi218OEt3QYS_lhGSR58gn9hSUxfEqLLH_kgcy-qSQnblFI7UsdfMzQfT5HGfwxK8ejTjO-7UmphX2QxjcNeuA8ZpNHqNKzScz2pGEFtVwMV_O6wEydtQZnFCYB4g7oTscYlLelvkJy03FhUUtbGy6Iw-joiK8GDJ0VwuurCnw2g.jpg",
+      "posted_at": "2026-12-05T16:25:48+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T10:15:54.052Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T10:16:00.398Z",
+          "price": 142
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sırma C Vitaminli Limon Aromalı Doğal Maden Suyu",
@@ -3433,23 +3450,6 @@
         {
           "at": "2026-12-05T16:35:42.606Z",
           "price": 71.91
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bebem Natural Bebek Bezi Midi 3 Beden Fırsat Paketi 56…",
-      "url": "https://www.amazon.com.tr/dp/B09Y1X1R29?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 248.4,
-      "image_url": "https://cdn4.telesco.pe/file/rcqLjsKKdFVJ_IXBLJ4ACz9Pp4irj6IDLFI2b7AczG5aKKIjrWqyDyR2VPf-E8X6-YLp9enjKFl3vuIKLV77mpltzk1VQagmJa0s5q3mY-8ElYageUenx_WaOjgQ7KBIZ4HsJ9BsBw7jQqp0p-m7uj5o7hcAx-NyyXQLHmr_7bD22ViCG5MgrBQanNze7wvmbAIxZ3niVXdiC6pAnsd8Z_JzmiqhpnXOJ8XbaslE462hS_EJmt_XiYkT1aeTAow8wavkPOEnDKXnSL9RzwC0jt1JIgjvN4XaR5B9Cys9Xxx8JABTffoYu95rlIy4-Rr2auEdSZkuVJ8UJolROgJCnQ.jpg",
-      "posted_at": "2026-12-05T16:35:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:35:39.591Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:35:42.606Z",
-          "price": 248.4
         }
       ]
     }
