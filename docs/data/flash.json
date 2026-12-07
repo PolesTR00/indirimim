@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-07T14:01:22.085Z",
+  "updated_at": "2026-12-07T14:05:51.100Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Paşabahçe Sahra Sürahi Su Takımı 7 Parça 96396",
+      "url": "https://sl.n11.com/n/vD7Per3",
+      "price": 239,
+      "image_url": "https://cdn4.telesco.pe/file/ZXKfg3BCxl7iBPxcTsfXWjpTrNl9Rky7asruhGJSUmfqdmKcQ9SDCsJPV5sfw4bhvWeEylmmv9vJjbpAIB-NoJcdyaFEty4XVhDwWeXvOYtBWJ2FU517tzGeZrV4cuZ7ax0QeGJNtst71cEeSP1cIEVdkcnb1E5dJ9UUmoBfWmzx4a-tJf1wqAUX5uu0TK69AWP7N6U_EDjDdMe2CHPZ04dblRvgJUeSf1sg3DTeO6ruOzgC84tgkYfK21gqxf0VzR-IMipnx0iqfkKwecfJi9gfLRwF1EGkzhoMwOVTT_B0wYRjF7CG9ttHNszClTVbb1zmgv6VEI7IHAmMr7vDAA.jpg",
+      "posted_at": "2026-12-07T14:02:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T14:05:48.078Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T14:05:51.092Z",
+          "price": 239
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips HomeRun 2000 Robot Süpürge Ve Paspas",
+      "url": "https://www.amazon.com.tr/dp/B0FVYFD3HZ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 6636.08,
+      "image_url": "https://cdn4.telesco.pe/file/Q4qg0TzmJ7T95AVzxk_EWzPeSGrR6JTdKM0z5OQ8VLrB7H5ZLUuIm8YJJR6cg0wLpI-AYdw6ppXxmS5Y6UG-77qm3UkDOXyveebMJLgeVz4sNBpl9-mNgKbE6rf_ig90VTNg7EijhB3SwuVvmf7z-UTf1oMCTzvTi7JcG1vFZ4ARqToAyG8-Gw3rA488nQ5uxxur86Hy19AvmjmovBoVLd4L8pwHyxIujFYeTig4NRt94ytX4OS4zW893lyE0ejwZfi97JxgwmyAC5jZ5B_Hv_IkFXlOZvMaNNeuaaErlu81g5gICFoeSnRFh26eL3XbNayDO9h-6ct_77ccdHi3_Q.jpg",
+      "posted_at": "2026-12-07T14:02:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T14:05:48.078Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T14:05:51.092Z",
+          "price": 6636.08
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Silen Tuvalet Kağıdı 32'li",
@@ -3415,43 +3449,6 @@
         {
           "at": "2026-12-06T14:31:05.360Z",
           "price": 1129
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lexar 128GB 633x MicroSDXC UHS-I U3 100/45 MB/sn…",
-      "url": "https://www.amazon.com.tr/dp/B082T4174M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1199,
-      "image_url": "https://cdn4.telesco.pe/file/N-QO26s3IxI1JHsodaWBVKeMLb9LJ_tDBqk3OXTeGCM9vis_Pcluf805SCKztkIj0X4AlY8_arcQO6vyk9pgNr0wcDAEyOoekiGzTfKCxDaQyIqvmuVVsEk-OQq1YZl8JqEzZEBjS5V-TnwRIjrrYM5KFOqcn1ztjDZxnbAgfZIxhkHk7I734eTtrY6sqtNqOV7sqUK3iByVA5RNR8gl_935ih-7pMss5hYFKBVi8i6SIVNqQt8ZYD9dlbzwAPQRB0DczeqyOXwpGSS0-VmSG3CTuu8f6mZikGftAbYPMElDeniS3HKxvyTIjS_gQ3ClBTVCExcQ2ih_xViasZe_qQ.jpg",
-      "posted_at": "2026-12-04T13:33:26+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-06T14:25:39.064Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T14:25:45.324Z",
-          "price": 1199
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Anker soundcore Pyro Mini Bluetooth Hoparlör",
-      "url": "https://app.hb.biz/BF01x6V51x3k",
-      "price": 574,
-      "image_url": "https://cdn4.telesco.pe/file/k_wGhvMMxHtIQNKHSoq0ZPWaghcEXIm3PsCnoFMtOk2r9-p9o4tVlJodA2g6M7vgZqNatJqPEwtsX04mqdulhe6VFIwmL42Lg4sU1DI4t5HhO9a1FsrGCzc9e0Pv-cbWlXjvv0yb3JutRFdwYvh_h4otJIN5Ge4OJmT2UKYDK81YcVwk5ldOGldKhVHPfgq7rJR7Df-ww0yBeiKgk5eWKsXKVKTBpCaxIW1IaJYmGG7MyktgQNdTDTNYL4wOJxADl_jQtgx3iPV5RJBJySduMo57T2z_aO9Qa50l9hi0w8s14HmIj0ef3k8V0pmo1XwqJHJLgOn-efaIlJOgHVYSJA.jpg",
-      "posted_at": "2026-12-06T14:18:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T14:20:58.406Z",
-      "coupon": {
-        "code": "YETİŞ100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T14:21:01.420Z",
-          "price": 574
         }
       ]
     }
