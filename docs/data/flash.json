@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-07T08:15:55.884Z",
+  "updated_at": "2026-12-07T08:20:58.433Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/WH26i34Vb6Nd",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/Zq_JDbbzhM7hba4q_TnM8jY7ErRIWWw06VDK1_ffltckKy99ZJHsTCM2a-fM2CNy-364E4LpPtXr5Vikr-KVG33GtOIokzPos_zxj3XtLUS7vZJlCfzWFiu07qjVfZqpuKidfQ7f0R5GXJR6SLYqDosDeczCOd40PZmqcFZVwnH5OaiVgNg_SBCCjKMBrsH13iMb2AzDiKEK7bbz-cAo-FWCeDdWzq57JB19DuowvbZuv2nlbrJ7Vk5ENZzFLAI2JQY54Xlo5p6MRWCMuA0hccA_HLbVs9-GDFc2TFx4K2cqRn3syteEm9Kv2Lnqz9YLkfJl-c_VAD1cRXe3xEvukQ.jpg",
+      "posted_at": "2026-12-07T08:17:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T08:20:55.419Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T08:20:58.428Z",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Çaykur Rize Turist Çay 1000 gr",
+      "url": "https://app.hb.biz/jfdgU3d7Pmxa",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/Umi2IwiXlrpm3FkvLOj8CoX0ILYtu4UkOac_9JpNQIlFPxsl1Gi-Wm7rQLmtjoXjLeKOUzzUZPrrzcrkYCX17miQBM2wPFH5DC5y84jSyCVr6M6Fy-Ay6upDLujiXDETuWu1DJy-x1uuqYeDC0P9kECFnjsnwDjFU0mAbXF3QAshMfbsQkSQJz_1gRB3j1FlR-qgMW_TCru3UxYyr-FiB98VKQjfCTJ7w317nFHyutjiu0wbpFpZNI5c5ht21NaPj2w_ra_9tIIlcJRAMX0pOcp62SWhmhTtv9nfqRUULJOYcU-k2ZTKjv5f_oErdVgpigZNrBkQgtpI5tF1FI6GAg.jpg",
+      "posted_at": "2026-12-07T08:20:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T08:20:55.419Z",
+      "coupon": {
+        "code": "TADİM100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T08:20:58.428Z",
+          "price": 330
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Çaykur Tiryaki Çay 1000 gr",
+      "url": "https://app.hb.biz/4Xg3xbSu98l0",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/DoXb3p5nLK3XuN-Q5finfWznZAsWqNdNV1f8d3IndFebJvseG3MlUFx1aqx3OWwmwUPpTuoppgX4RUH17RSyXZGfxafuut7gQU4bJJWikibRubeQ7phtKxOT6S-Re1jSEDFMuSliHHQqsaEaq5nP5ihrd9TIkXBYR3A3Fc1ISdOlHgD5zBDECuMiXXQ4kvmn8CrdvS0wUHF22dgDwMpTcrdAhdDdt4BXbm5xy2PABB3D_vWyUZsMBfUkZ-AAvzcDs_szUrUYf5ZIPVDDBM4aNK1o9QhywzI-7vbz2hq_txyWTgxa67_ldL1jq8xr6yXBmyx0tXu0NsvpOqo-W-GL5Q.jpg",
+      "posted_at": "2026-12-07T08:20:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T08:20:55.419Z",
+      "coupon": {
+        "code": "TADİM100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T08:20:58.428Z",
+          "price": 330
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Jacobs Espresso Çekirdek Kahve 500 g",
@@ -2420,7 +2480,7 @@
       "title": "SanDisk Ultra Slider USB-Type-C Sürücü 128 GB",
       "url": "https://www.amazon.com.tr/dp/B0CP64F9Y1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 668,
-      "image_url": "https://cdn4.telesco.pe/file/dSfgP2riBuhsnH7BTtIR7SClrhQXMSrhLenepX8_Se6MKQXf1Lq002DtW1F6x7CyPPvhTMf7JpK_0JLs4jtqQjHs709UxIs1EtUNTUuxvXe8PQwylIA-c6mBEqs74t4hyGaij7dDV5Yeagupm74mojhQsyrU76k6cP5XxhkNp-_ppel0jkH2189yjFQyOOVWMb1xhqKYMyr_x61n3p6D3JLBM6KlTPSFvC_GuJi8xrQl9NP_HRjpiwV2vYlav_RivcaKiMCHxdZw5uPZohx5S1wAHDTu5XcxSevRdbhhcErpoSzTR5swnJZYgNxLLyHpk3L0qCOYrz7dQzJggLCiiw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/OK885CBG2Jctd_G6ToQCtRdQwnoyDtxnu-pzP8gEKAmLEzQBkQ1X_qV4qr3rwd2KY2yC8NfyBEBNtDxIfgvvHYgjlf4v2a5f51ko8gvOiTOX6iMTc86gANnY4p5iVaULn68Ms0p4B6loKawfrVYQtjEnq1WLlUTldN-bkq4h2iQF4SBpcmOdyG2U7B-B8de9VlmeKXLktNPT8H7B2ghHKT354Te9ZZ9LfYX8GlmUTjWgRRXsUOk4_W-eUHckE7cbgvGCvxq-i_2ghB9Fs10xFr7HQRcfN5c-8Qy5Fs2jF8d-81bMqPZiW10sOZeZbJUI1LSfVmmim3P38E6sgerddg.jpg",
       "posted_at": "2026-12-04T09:02:05+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-05T21:09:23.820Z",
@@ -3384,57 +3444,6 @@
         {
           "at": "2026-12-05T14:55:43.601Z",
           "price": 124.59
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Logitech Pop Icon Kablosuz Bluetooth Sessiz Türkçe Q…",
-      "url": "https://app.hb.biz/2AobTvdlhk0f",
-      "price": 2132,
-      "image_url": "https://cdn4.telesco.pe/file/oaV-wOEOF8JuVI441PcYf_BkaYTSkMASRQDbmKdNr7MjhRgAhay9uWFeJvbi1wy4wHwXHh4idgBR5e2FUFEzDs0nkiGbTRUkQPquDcK_hK9MUme6xZFFNutwYZHwUP8sHxMJbzVreN8mxhYYHgcFybd2WKlkxBOZ5x8uwiQsiYdfTgxKlI5g0LI0Y-NK0Iyd7WawvOykv1rD0OHGoLjdBCshEXQF5P_wYqShdZpB9WsBuhCBYnjEIVqzNuwI4upa2vepAbCrz8i92-kMpoxVWKVUFAMRnbqFc7VzZvnkOin-jz7bmbXrSlTVRQrORNAooylMmipuxxZM3gWy1Oqv8Q.jpg",
-      "posted_at": "2026-12-05T13:30:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T13:31:04.032Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T13:31:07.042Z",
-          "price": 2132
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HiPP Organik Pirinçli Tahıl Bazlı Ek Gıda 200 gr",
-      "url": "https://www.amazon.com.tr/dp/B07G9NNGWP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 139.95,
-      "image_url": "https://cdn4.telesco.pe/file/l7nZ3eoZVKipnlSph3mwsCYkBswDFN-PClTxuSY0eQEqYECm6woLB-vCysSy5Lw07MSYAgOpL3Pj4lcjDw81WVpA9Lx_XOTYjys_1hipmBbQqn7-mwWop2Xm1EVJ1tCdqtkCzpznEcVV30fvxunZsXEg0F-6YXFxehsnGp4pQgmiTOeOEGRn5mB-cFMITEnurkopDDJG2UDaAaDxAeEqKn_t44I1BIoLlINGP52jfBgkSbLxIsmplIhlIZolBpu7Ajq_PxCrs_veJxSN0r-uSXG3_yk5NCTIHzsyURQXAf4tEbdKKHJII8J_CrKbOqkEsYSIa4Cseufm7Y8y6h5WnQ.jpg",
-      "posted_at": "2026-12-05T13:15:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T13:20:50.146Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T13:20:53.158Z",
-          "price": 139.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home And Garden Pwb 600 Çalışma Tezgahı Pwb 600",
-      "url": "https://www.amazon.com.tr/dp/B007R9WICU?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 4893.56,
-      "image_url": "https://cdn4.telesco.pe/file/tucnCKVm_dNM8b6YE1Fye5DCYv5ReJfZuvpWXy_zpSv_hD_fn64z1cUk61eKUOA6VAZNVUo_jcmrCxObSYIs_WraWWyYzIB4bwkUcPPoqjc_a6gfbmh2cCBerU_lXsq_jMNbQKa7BTv6-KukKF5T81Vk8cV6XmHgKWdHC2cwILyimvus67kU-IIipVetxKycwTBh9nS6H8RZ_WIeIoSpurdb0I88LK2ZOPGhWFgLdzN1EgabEjBNEhaW4VGl5hYT6Gm9-oRMvD2V2Z7YGKQzE2jv8tPR4ehJZNIMm3vKfEr7a5Kxis-W8XzT1d8jW4W9vhU4voXubwweQ0WODYathw.jpg",
-      "posted_at": "2026-12-05T13:11:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T13:15:52.937Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T13:15:55.947Z",
-          "price": 4893.56
         }
       ]
     }
