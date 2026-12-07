@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-07T15:16:56.646Z",
+  "updated_at": "2026-12-07T15:29:53.810Z",
   "products": [
     {
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
-      "url": "https://www.troyestore.com/outlet-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
+      "url": "https://www.troyestore.com/",
       "price": 134999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.872Z"
+      "availability": "UNKNOWN",
+      "cart_active": false,
+      "added_at": "2026-12-07T15:23:46.743Z"
     },
     {
       "store": "troy",
@@ -41,17 +41,6 @@
       "url": "https://www.troyestore.com/teshir-apple-watch-ultra-3-gps-cellular-49mm-siyah-titanyum-kasa-ve-siyah-ocean-kordon_218594",
       "price": 32999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p339tua-639313049616029057jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple iMac 24inc Retina 4.5K",
-      "url": "https://www.troyestore.com/outlet-apple-imac-24inc-retina-45k-m4-10-core-cpu-10-core-gpu-16gb-bellek-256gb-ssd-mavi-mwv13tua_217147",
-      "price": 69999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mwv13tua-638659863445315635.jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
