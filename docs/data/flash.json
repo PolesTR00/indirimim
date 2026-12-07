@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T12:11:07.557Z",
+  "updated_at": "2026-12-07T12:16:02.659Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Cif Ultra Sprey Kireç ve Pas Sökücü 1000 ml",
+      "url": "https://www.amazon.com.tr/dp/B0GN92MB1Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 73.55,
+      "image_url": "https://cdn4.telesco.pe/file/H6t5iO0oOar5KMFkYwmI7NGGAFyFYm2u3-HNH4iWCoRWLLC_NxMW8k0Y0t9oGx2QwXManV1EtMIefskkvDFeZ4rshzDUaFEv9bZAcSfMsZzqnOAbhkJggABaapDSMU3yghMUkKJvhafk1RBM6zBbR0dfHqmDum6qwnZ9LIiPcYZYBAiX_nryQbhh8dGCMJug04gtP549F7GjxXmUJQg1gqrsx2dMU-1OWmIkCUrrvGnqNo5EeSXxEjjFtNnuKFZ3yKxwCeCPC7917CJmjQKCNfPuATQA1GnuHqaZiFYt7lj-xaBmEd2yXP11qJw01SF2i6d5MwoQDDeKiNDoZVHfaA.jpg",
+      "posted_at": "2026-12-07T12:14:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T12:15:59.641Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T12:16:02.651Z",
+          "price": 73.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "BINGO Jetjel Ultra Beyaz",
@@ -3450,23 +3467,6 @@
         {
           "at": "2026-12-05T21:05:46.245Z",
           "price": 182
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Under Armour UA Icon Polo Tişört Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0D94FT3J6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 975.04,
-      "image_url": "https://cdn4.telesco.pe/file/VfWcUjSDvpO4Dc0lPyKbajYXnUVF7DHQUjG6vxRyW1lczMIbUn-klITGgN29xa_yShhP55-mDVOgnBivzutkW9wjP_pBoW2v9bzgB-PeSbWYFrakI1P7MyREbYpAknewT8ZGEuyP3IyuSZIRvcH9EdtUPEtVGr7cn1dtmTQLkk-cyG8fxrThzN_g7-P5ZunGpSMSH16nAoa-PtrcbZXecNS4BlNofb9fPA3P1wSMBdzlo1dqHZHp3aOfu7O9YqnyEOiSyTZxnKS2wtHGJQbsPiT2job-_YcNaidObYoj59Q67HAqMREId4_5DRl1nHuYyVb1gk5M3xsQ8vc_C2_w1g.jpg",
-      "posted_at": "2026-12-05T18:28:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T18:31:02.098Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T18:31:05.105Z",
-          "price": 975.04
         }
       ]
     }
