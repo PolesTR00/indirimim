@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T13:11:07.273Z",
+  "updated_at": "2026-12-07T13:15:52.800Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Faber-Castell Pastel Okul Sırt Çantası",
+      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
+      "price": 478,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
+      "posted_at": "2026-12-06T16:18:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T13:15:39.399Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:15:52.792Z",
+          "price": 478
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tommy Jeans TJW CLEATED RUNNER SUEDE MIX Spor…",
@@ -3444,26 +3461,6 @@
         {
           "at": "2026-12-06T14:16:01.666Z",
           "price": 1196
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Rüzgar Geçirmez Sıcak Tutan Hafif…",
-      "url": "https://app.hb.biz/SwyG65sAoPgH",
-      "price": 1029,
-      "image_url": "https://cdn4.telesco.pe/file/heDIfTqrrIuMXppQhajF9jjFr9MPF-oujHgWY4NTXhKjVnOBlR78g1k_hnyb0TdTy610jXwnmhy2cDqqXU0odTK5qo1YU1sGibPhOQ96-pb9NX5n0AR5ZwFzMHvChpuV77a60p8wRyqiI9KDSHalb19Q9SOCarwDbEbqDq9AJM5wz17C49UCgCTHvoyvg0kzN3HPHmibtRgkZ3_sZ9D3DaEYVTepWk5VuYSIgmheO2xbzultTHhm-p6snhqdeAhmSdfmTD4qctZalBStjNa0jlKua_qfhfFvNruHyYX8Esc3YE-NvKqpXv157AU52P_jEbTlL3kaQoqtkkQRtIh-qQ.jpg",
-      "posted_at": "2026-12-06T14:14:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T14:15:58.656Z",
-      "coupon": {
-        "code": "KAR500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T14:16:01.666Z",
-          "price": 1029
         }
       ]
     }
