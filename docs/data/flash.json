@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-07T06:15:57.693Z",
+  "updated_at": "2026-12-07T06:20:59.067Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "TP-Link TL-PA7017 KIT",
+      "url": "https://www.amazon.com.tr/dp/B07WRQ9S1B?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1554.01,
+      "image_url": "https://cdn4.telesco.pe/file/eejfnN3p_mD0G78dgD9nho7dOZUr5lyrOE19VP3m2x9V452GxXsinqt8jJpNqt2xEuV0vmS6iI2nazqh40n0S9p7092-HGXMlt_YdPKEx1ly0GXsAaj9r69R6Gnpnq-W1GWraHK5XT5uMbFR1Bh3k_4u0RhO1yeAwBtll6txU_kYWXE1egOKlu3cHkMyMvJVQJOiaa-rjSiQhQOtLL1OE-Ma3QDyTYsZsd04ubUipu1sL2MMcqzkdqVyEGC7nc8aZgW1jp45KM5dGnOC5GoLkfixVDN1uWcCemzRk_i1XYbEPWJ7fUpfmUJJ2Ro4ORtSUHhlWNxVkGSLDoFCXC5kow.jpg",
+      "posted_at": "2026-12-07T06:16:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:20:56.052Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:20:59.062Z",
+          "price": 1554.01
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Marathon Ultimate Toz Torbasız Elektrikli…",
+      "url": "https://www.amazon.com.tr/dp/B07YNZ6HPV?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 13570.2,
+      "image_url": "https://cdn4.telesco.pe/file/h239LVLko4YbPTi7RJW-4V0-Jlf-mOFnUwoDk5sN9Bac7GfUFBi5x0ubv2kUiDZEHzlj2sluyzaVp21joZswwJugYMw3yPwfVtOR2HXdBayAlDec-1c1slvxF-ivW0w9ElX5iJ3zVQlUNM4t6dwDlCkDnDq22GdkciOijbGL1mAvLuJhvEJcSBNVA67kLaBgUdOH6TT6oxL65K7mYFwCAeh5yzfAVK8kpxy1diFi0iy3wucJKx0Djv1dq95Lc_n55mstx6-_l5f5QX4oj2itwBRqn4U-T72D0joD7qOtcY9MFO19oJLDS8TiD1_7nhzCN43OapFWpydM3tDPWonSHA.jpg",
+      "posted_at": "2026-12-07T06:17:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:20:56.052Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:20:59.062Z",
+          "price": 13570.2
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY The IceFlow Twist & Flip 16oz Termos Su Şişesi…",
+      "url": "https://www.amazon.com.tr/dp/B0FM8PWLXT?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 987.95,
+      "image_url": "https://cdn4.telesco.pe/file/SHwaRTOhXNeKP7UGXWdLPf42cxHtP4kr9RR2-GIqMXbwZbrhDksk0E81nyb6qYH-xV7G8YgoGfD6gjfazUKl7yfudOevB4izcZwpDuwqxszB9w1jHAPYYxtxIYnuUYA0pD-pE0rZwtO9_QhkanNVgTjevQ-7nCD2OcIew0UHh5xHllo3VbHZq0-g53JAF5TK8L-tITopw8xpXxbpvl10GTL7wRdNYzzkn2Vyw3aD_bXIsK8eNHlQaBlELFXDtMk9CKU6rLmzlp2XguufDRDMbWM1FPGmJyPB701Jym3hjW_qsmXpOjYzIvbh8QK6OQRA2pAOLY7y4ddiGnPtyDqLhg.jpg",
+      "posted_at": "2026-12-07T06:19:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:20:56.052Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:20:59.062Z",
+          "price": 987.95
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Emsan Maestrochef Stella Hamur Yoğurma Makinesi Space…",
@@ -3357,60 +3408,6 @@
         {
           "at": "2026-12-05T05:55:46.888Z",
           "price": 79.98
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Logitech Z906 5.1 Surround Ses Hoparlör Sistemi",
-      "url": "https://www.amazon.com.tr/dp/B00804FNO6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 17893.21,
-      "image_url": "https://cdn4.telesco.pe/file/QC8407dAaSAkeJuAV7n9FfLvtwipJMR-ObL-_pfI9-q5bUNdFeVFcAwr2_ljAKF536lQtNosfvgeJFjWRx8Afa2By3LxxFZLzJ1ezSAoLNs5Ao2HS2S178M1_yLnwOeSyReoHf0Gbdos1pzKx2Nhgr2wi1TEmAvRIT4eyQkdd8tdIMJzYuq5L57yC9L27P9qk17pqRzytnHiWAu5mbDQlBdlNL_7f8Sx-09ocL8cKYZA1RoM867YXIW0WreyENjVlcKBC18TaVYIx-2QkJOkNF4jHxkwQbEFU2jt9oTkJJ7CFAQkB5cZyyLR95Ae-m32E9U5H1HubFDRrlnvrACRsw.jpg",
-      "posted_at": "2026-12-04T20:05:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T20:10:50.720Z",
-      "coupon": {
-        "code": "Çözme",
-        "text": "Özellikli, Siyah"
-      },
-      "history": [
-        {
-          "at": "2026-12-04T20:10:53.731Z",
-          "price": 17893.21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE M27UP 27\" SS IPS Dual-Mode Gaming Monitor",
-      "url": "https://www.amazon.com.tr/dp/B0FMYPLXZ3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 11266,
-      "image_url": "https://cdn4.telesco.pe/file/XP0XDVdVIVZxzV8Mo8tDdq75RbRTxeKOo_lV3UXSubtC_hpu_uLpC1PvBLECf6_haNKXo9TNJzJE6rbbguw1LLlIJkd9DAdaAL6Gqf65hNEpSWyMTs4QjYDQo4BZJLe4MdasTNfV5YNg7dGosqrhcSxNerIHqYm35O_WEVCoW3ZRA5xuFv83f4-PPfrMqm_sWq-ht4-1SxAjoDuEiwYENS7AkFMFUxKlCVazAxP4ipa8DJ9PYnYohRO1dU5MWJswGaHnFwIunlZCm0lggtevsC6feu3w6XfQ4AmO_w8vBYVBXHRY7W8njSpmQH4AADL1NvuMvSjoObf3v6yaOZHavg.jpg",
-      "posted_at": "2026-12-04T20:06:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T20:10:50.720Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T20:10:53.731Z",
-          "price": 11266
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BISSELL SpotClean HydroSteam",
-      "url": "https://www.amazon.com.tr/dp/B0CLDPGTYN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 14481.75,
-      "image_url": "https://cdn4.telesco.pe/file/potZIWJqBP3tXuaatMmkc0sBtf-mO92wJyXtERhWAeXyZ-WBvLQlkxDtNoZrreEc-Jb4gG4rmuuvj20Smo4dXVQDMeDBqkuFqs0lg3YAThyM20X9ZPiu_YmUcw-NuVvI88H9N_944COazQD5a3w-vvPjCxWdagFaJR6P2MfX4YDCZnS0baCrpYA_hU2UNgCIXPLwe2mrdlVVtKqqat9_IFz8c17r0YNjpG4y9gwBNv7Xiqg8EeRYMnX2T6PJlylhTwcWAX1_WYC84JFX3gnIZ5dEBs7aX_6kPWsfgOMZNmd4oybj6TNfFLJxlPCyhhmXrYecF-J65nTdzrvvGn2vjQ.jpg",
-      "posted_at": "2026-12-04T20:07:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T20:10:50.720Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T20:10:53.731Z",
-          "price": 14481.75
         }
       ]
     }
