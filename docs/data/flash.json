@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T11:31:09.266Z",
+  "updated_at": "2026-12-07T11:35:43.269Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Puma Lite Runner TDP Sneaker",
+      "url": "https://www.amazon.com.tr/dp/B0GMS2M4TY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1378.59,
+      "image_url": "https://cdn4.telesco.pe/file/WAhCbpW5vYyuonHFLgqThPd42Pf_PEIqmB6AaUe5AuEeW1VBTjE42MGjY1viGKkzEkSoNU5ATqxxJxGbTUmrF_yg4Lj_yqHvcRb6GnznqqH4PDwmjHnH321x4E2k5XCvqOMAxYH_lZsr5jByZn0AGyYkC0hBADEduti96ku614T5YyDUoncuBbBJ_kR2cZLQdRNDHLebTrjrX6WmVyMcVqAmXug8YimxHKiYg-c6yslKByQE-spsQqcsCsKBD7Z7hZApLo7Hu9Vdu5GgpYTLNhtcz0kmJtLPs9TnwfRP1u75uslIkc7HN-86IPs8d3Q0BicflGdDAEFOEE_EBzUdAw.jpg",
+      "posted_at": "2026-12-07T11:31:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T11:35:40.251Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T11:35:43.262Z",
+          "price": 1378.59
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA Puma Rickie Classic Spor AyakkabıUnisex Yetişkin",
@@ -3440,23 +3457,6 @@
         {
           "at": "2026-12-05T16:50:56.628Z",
           "price": 1886.14
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stone M1 5W Su Geçirmez Taşınabilir Bluetooth 5.4…",
-      "url": "https://www.amazon.com.tr/dp/B07SMZTFJ5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 846,
-      "image_url": "https://cdn4.telesco.pe/file/Cfd0EEUlCtsiaiZ1AVAyq9ZTLV90Z9VnfuDwyrrrWE5RkNZeGFRlAaBe98wygtv9E2El6YukCCZTYWZwyD9db1V7HHwuAYb4q0XqKeidZlAPtX9ziGE4ty34PJBoWiNIccdXyHdtI5nYO1vVvemkeoJ8nwWleWC3EKYyBPJWEdWJxJMBecwJNljfMwtMsNA3zAfGwz1XW3Q6xXCg3UgOkNKj23660YBsiahWXBMRZP-PpzNYc6Uk94Q4iKYF-30X0vRQsa_lP6Xzxufrdi4twTf3cMovc4ICSKmDF1JNhJk6kNNfa9bFsIpoSZf5DhKVDh_fa6yklg_RtaMmBY3epg.jpg",
-      "posted_at": "2026-12-05T16:48:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:50:53.619Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:50:56.628Z",
-          "price": 846
         }
       ]
     }
