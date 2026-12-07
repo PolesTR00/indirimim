@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-07T11:01:22.077Z",
+  "updated_at": "2026-12-07T11:05:47.802Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Rinso Toz Çamaşır Deterjanı Limon ve Karbonat…",
+      "url": "https://app.hb.biz/4NBYk5E2gJfD",
+      "price": 205,
+      "image_url": "https://cdn4.telesco.pe/file/A1kC2RoTwu4gg-mFn9tsiIAOF1afiQQVI7B1Sdh-LkxjJvO3DZuQLoZL89pApmH-kfOBHMbDtQK65H9GmiVA-wOQusRGav4M3VrTND-W2NQk882NuTOY97WlQGkUx-YFSdaJBlQt6Q7Hvq58zyzjCkFAePoekvMnbVPCsnFgwkgsBIC_3aBRE9Lwx-RJiVKTzjAQyiAe2BdrTqcEqAAxjHIu5sH4RpAIUNGGoI-V7dKM0CYn7r-7j7CEQ3NpbCtbI1xqMmQQyGjep7DL7KDnIdjZ-focRXW6uyzszDbO-84ypd37OT_fMDMoOU8EeBRHJbL3JgG5hrBcg1OKXR7fWg.jpg",
+      "posted_at": "2026-12-07T11:03:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T11:05:44.786Z",
+      "coupon": {
+        "code": "TEMİZ100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T11:05:47.797Z",
+          "price": 205
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bingo Sıvı Deterjan 1755 ml",
+      "url": "https://www.amazon.com.tr/dp/B0DW99R2LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 101,
+      "image_url": "https://cdn4.telesco.pe/file/mM9FIV5GAOorSsOQIE2s8MsxLVJd4TUGLiVyPJ-02BzaTIkpjEgulQZ3RriI__42OM6Ms-vLuxT4CSMNT5KmGaGvknQ2fYpsyiJlNYJgo_jsYnG8Jpg2ILbf-mdsuuPsq5q3d9OUTm_e61rtEp3yOenbYH6l6e8fjetMGDnLjdVFqU1YnvwheZ4x3kWZ1bjvluySNb1uenqRKgz3rl7MGkkQqF7B9v4_2qLqroHc0F8fuGf40qpnrSnDItbnEu9z2NAr3SmtXWO9DuUQI1NCw90jGBzTRl4u6umuM6OP3pg6uyl-PIakdX_9GEfcByTXAciP6PMXiD3hT0o5tBYi7Q.jpg",
+      "posted_at": "2026-12-05T16:39:18+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T11:05:41.480Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T11:05:47.797Z",
+          "price": 101
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Yataş Delissa Çift Kişilik Ranforce Nevresim Seti",
@@ -3425,35 +3462,6 @@
         {
           "at": "2026-12-05T16:40:50.420Z",
           "price": 774.88
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Metabo 685212000 Combo 3.1 SB 18 LT BL Kömürsüz Akülü…",
-      "url": "https://www.amazon.com.tr/dp/B0BJPT5QYL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/JCKTnR5aLLfCqXzFRUbSfPQFy-1DCopZev7zuWWCzGeNjGxU5-dzEW2lIXjtS0ghIUfLsJ9eCU-aubty0TbE2xQe1eO2vijbivaxpsDDPO3TiibJxfu0_qflRcg9qUk9ee5dTofyqTAk2sagpYUDOSEQBI1toKB5-PHR3GcdBLMZ6EppMCzmER-gIrhjZKUn9_rc8iOYNcptOVVtcMZGxJzG67vJzwHelohcfsarU9OX6ECF235ubeffQ8FqHmAm0FX_z0pkranO77FdL_Ch5KWN7IUOzXIpCaGuQ5obwoPiZulTeSjVqtTHBXE9VCFmJNLNHJHAb15f3qp1KtJytA.jpg",
-      "posted_at": "2026-12-05T16:38:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:40:47.412Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE MO32U 32\" OLED Gaming Monitor",
-      "url": "https://www.amazon.com.tr/dp/B0DRYRGJ7P?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 47296.56,
-      "image_url": "https://cdn4.telesco.pe/file/t3Yxw-3tYaZhdmzePtj5JqutnBUONpp_5sCzPAKKo-DvfPDCWf5OP0_zR5k0K27H3VZ4WZowIowkISoM0QpnmoM1QvVel0odsdlHxHdQgRMaVR2nrepsCYGE2fQVMf7wXNDfOh5YSmqoe19FzsJwNJh71RsudCueX55HwfA5jggMWLrfbrDwM74P6jIwPc9uAzSXZcaZT66y17fB1U-byehW-0VOM9OgM2QFhI_jvTSrFHm6pdrLdXDNwwB_N4Q-Nmo2igi7PlEjzHBf_f5QBsARGOxLQWzW_UnOjchamknP2sd0_QR6ChAPOC_uOA9rwQCjfa41Ty1626rmadNmyg.jpg",
-      "posted_at": "2026-12-05T16:38:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:40:47.412Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:40:50.420Z",
-          "price": 47296.56
         }
       ]
     }
