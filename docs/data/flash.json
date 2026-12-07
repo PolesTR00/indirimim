@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T18:35:48.617Z",
+  "updated_at": "2026-12-07T18:40:55.824Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/3HaGI7rboJmT",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/guZHftOkTbEHM4jUzujjXxho660sxyLvBaKkvZZbcAPTqhhTNUj9jJP9cpTMZLvB655QdVO3ig4Xn7Ysvag94mNTdAjyr1WDd6fPhUsZiNsW4avrP5OPCTurFzsURwUk1q4WEzj1MewpN4MNgTpvHKqmnElYn2zXkiCeaBuDQiDOnjIxEno2C-QDln7EOqoG3EmBEgvTJp5AMyiMq65F5J7jxm8KSLDkbZe8XU7OpSpAV3PKy86c0dHQFrqMQb5_oJ19utAi7dD1RbWG2Y3ZMeq1_ifTd9J5OfqcwRpsKhqszXL986ngdfvlBcFaUYM1sSBZROh4_zHUHNUUQ5tB4g.jpg",
+      "posted_at": "2026-12-07T18:35:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T18:40:52.807Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T18:40:55.818Z",
+          "price": 300
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Cook Buzdolabı Poşeti 3+1 Ekonomik Paket Büyük Boy 30…",
@@ -3400,23 +3420,6 @@
         {
           "at": "2026-12-07T06:26:00.832Z",
           "price": 5364.21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "TP-Link TL-PA7017 KIT",
-      "url": "https://www.amazon.com.tr/dp/B07WRQ9S1B?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1554.01,
-      "image_url": "https://cdn4.telesco.pe/file/eejfnN3p_mD0G78dgD9nho7dOZUr5lyrOE19VP3m2x9V452GxXsinqt8jJpNqt2xEuV0vmS6iI2nazqh40n0S9p7092-HGXMlt_YdPKEx1ly0GXsAaj9r69R6Gnpnq-W1GWraHK5XT5uMbFR1Bh3k_4u0RhO1yeAwBtll6txU_kYWXE1egOKlu3cHkMyMvJVQJOiaa-rjSiQhQOtLL1OE-Ma3QDyTYsZsd04ubUipu1sL2MMcqzkdqVyEGC7nc8aZgW1jp45KM5dGnOC5GoLkfixVDN1uWcCemzRk_i1XYbEPWJ7fUpfmUJJ2Ro4ORtSUHhlWNxVkGSLDoFCXC5kow.jpg",
-      "posted_at": "2026-12-07T06:16:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:20:56.052Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:20:59.062Z",
-          "price": 1554.01
         }
       ]
     }
