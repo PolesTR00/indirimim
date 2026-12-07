@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T10:40:54.108Z",
+  "updated_at": "2026-12-07T10:45:59.576Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Asperox Sparx 400 ml Bulaşık Makinesi Partlatıcı &…",
+      "url": "https://app.hb.biz/yjud8BGiQko3",
+      "price": 54,
+      "image_url": "https://cdn4.telesco.pe/file/jx_nAwVhNzcjGG3zGaP3pq-5CdUKzCltOf-PD1uNKfadGksxGb_RxC7uqu5_QA2lBdYRfAizxGSmEsWmpfeZChi-cHR6tXoAhdEollyQlHi1zg92m5HHTowPJtxKBFIyNjH21uil8TrhDUjvZ_IZ1bcXmypOLp6_JIt-_yX9s2rwybwZtDR6Yusv8_XSbNbEVu9z_X6deuboSk0BMBqHf7v2SG79whKSetRylbi8TxsWWWQEDkA4uKu0lMC2a5aoyUgy1SrCgvtclMC6sUG-TM4nmgnMCKPcpdcSY1z4cgAxkWA4q8jrYYAIsjBtCFjelYm1RRzNwAPOOWq_ho1RYw.jpg",
+      "posted_at": "2026-12-07T10:45:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T10:45:56.561Z",
+      "coupon": {
+        "code": "ÇOKAL100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T10:45:59.570Z",
+          "price": 54
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Asperox Retro Serisi Beyaz Sirke & Karbonat Çok Amaçlı…",
@@ -3428,23 +3448,6 @@
         {
           "at": "2026-12-05T16:40:50.420Z",
           "price": 101
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Karcher Vcc 6 Cyclonex Dualcontrol 800 W Elektrikli…",
-      "url": "https://sl.n11.com/n/vCWKeAw",
-      "price": 8499,
-      "image_url": "https://cdn4.telesco.pe/file/hqkzSSICPJlh89vFdECEhqIcwi7Cqo740mtYrfmix-QLjHAux5ulsJ2iQ_G5PUfRF4AxYd5sk5uRQUfpVJ7yG0JMygJUVL8BB1A4idiAeLEgIgkdLVeeBTeFqn_U2HIt44Ir4g0c8D3DU_shTCyOwV3TFLu8MWjPy4pPyhwyFO8hjkyHq7ScBkQAMRASj_HlMSv4iazPhI2DWgtUOKSvjYLaTlHT8ySRGZuJ_02RphBn4WZDS0vKwoXDs4iLNW91qBwSL4fuQp5bv-zn0LZi_0m-tcunfbdel2gJesYCe6_owx8qWyobYRlJfhAtGG0t5rDtHj_axyTJUn8NjTwKYA.jpg",
-      "posted_at": "2026-12-05T16:33:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:35:39.591Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:35:42.606Z",
-          "price": 8499
         }
       ]
     }
