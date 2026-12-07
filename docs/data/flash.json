@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T14:55:48.037Z",
+  "updated_at": "2026-12-07T15:01:18.413Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Rinso Beyaz Sirke ve Çamaşır Sodası Beyazlar için Toz…",
+      "url": "https://www.amazon.com.tr/dp/B0DCW2RQLP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 194,
+      "image_url": "https://cdn4.telesco.pe/file/fzqpUJSxXl_HBLehJBqyqSQiOAJYeDKnU4aPoZ0M85xOJ-FQVcMN6icoQ0I1rxF0S3odrLr_r0ysUrW2-0HQ6plY3I1AYOxKCGPI5dm2WU9gSAF-xX_Wj221_a9oMLT1PRVmHiNK1QGeCSFOcj_uRVcCq09krZFHHnDhD0EKpuCtMRxzIIzDrXw7uQFTisFMni_iq_QVz7OxlGsuB8xUIQRqyxKlnxKnHu0hcI_hr2eSyBrzFSjvlzJHDsY6-uYdiKa1tocXExOWvcrYy9vEYMB460CcmgBCsbd_WENe0PZpFgfJHpEZ-CLDt8O9dRxeUaiviMnWs3rH4Pz9bn4xdA.jpg",
+      "posted_at": "2026-12-07T14:55:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T15:01:12.116Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T15:01:18.408Z",
+          "price": 194
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Selpak Kağıt Havlu 12'li",
@@ -3437,23 +3454,6 @@
         {
           "at": "2026-12-06T17:05:50.486Z",
           "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
-      "price": 224,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
-      "posted_at": "2026-12-06T18:49:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-06T15:50:39.339Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T15:50:52.552Z",
-          "price": 224
         }
       ]
     }
