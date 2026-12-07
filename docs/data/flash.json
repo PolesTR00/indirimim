@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-07T13:01:22.789Z",
+  "updated_at": "2026-12-07T13:05:46.485Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Domestos Köpük Gücü Derz Temizleyici 450 ml",
+      "url": "https://www.amazon.com.tr/dp/B0FPLVFK8T?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 71,
+      "image_url": "https://cdn4.telesco.pe/file/KhOBzMSucjJtpYs4nUYjyp4B_ns4D9vWtYwgTR5Kj3jrM38KX5wUkv4LlahifALNk8hAOUSqnsBn7PF4-CwYc51ObJymEzwCqoEU_O43fgxedI2sqc68V8Zjeruf2eb5HUyIR7klwiqpwpFPmg5D-lrY6q29WFOw2lE6abNF_SdxvjFkz4UUwcTgECcPIZ34G5g-uSW5b9GBNYAmD57MnEzoyUIlZZWzPYkVs98vLCeC9HFtMB3VO-voLpxWnJODWTMaxmJBxTP6e5Ximy79t6B18gbmdZkkOGWH5NGA07rWY3BU2Vin7JE2pKNGgJghcRCWzrE6DVZ7Jz1DTYjYWQ.jpg",
+      "posted_at": "2026-12-07T13:03:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T13:05:43.465Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:05:46.477Z",
+          "price": 71
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T13:05:33.401Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:05:46.477Z",
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "DJI Osmo Mobile 8P Creator Combo",
+      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
+      "price": 11507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
+      "posted_at": "2026-12-02T13:30:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T13:05:33.401Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:05:46.477Z",
+          "price": 11507
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Peros Yumuşatıcı Yasemin Saflığı 1440 ml",
@@ -3416,60 +3467,6 @@
         {
           "at": "2026-12-06T13:20:59.311Z",
           "price": 478
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bisan Bella Kadın Şehir Bisikleti 46Cm V 28 Jant 3…",
-      "url": "https://www.amazon.com.tr/dp/B0G7FF6Y15?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 11239.81,
-      "image_url": "https://cdn4.telesco.pe/file/pW14MtxgJONsMjoNQBftCoreRgLg6oDxNDQ4u6xug790gaFokx1h8Wff_HsyH7oufbkxd-FPfmV5wGIFYwOWtxoqY4mmhLHIP4ijdVZXOhwhHSnvhbLGfeOeck6flZAlhVakcfKFFUugqog2If00RD28Uap1gCKfLZMCjztDpYV_fB1RQAtHr4v1zI7TONjLFzLbb7V6CkkUt4T1nwzgCyIXSkU9tbpHOyE0us2m3ZknMWiHXwqyc1inUnFnK5gI_jI6NWOMSJ4mZojKLvEdqVyFyb3E5w6rSv5-p8--0ROzDS3BFJ-JxqOytnWCBBPX7BJZWwY3a_QFhIKXBpgz-w.jpg",
-      "posted_at": "2026-12-06T12:56:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T13:01:13.793Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T13:01:16.805Z",
-          "price": 11239.81
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Pierre Cardin Kadın Gri Melanj Kazak /triko…",
-      "url": "https://sl.n11.com/n/vD1a4Gz",
-      "price": 619,
-      "image_url": "https://cdn4.telesco.pe/file/XNhWW_gmFZ8aJS9CXWJKTQC9Zs6pUbdQBs9EkaqZu3RJy3ipZL8uKP6UcfFqOgVqH66xAo7lkXmM1u3C-Dy-2yso013yXw9gI6MkqBsnJ4vfH-y2jnJSEbGSKCwcKRkbtei_IDuze-hz3enifm-dwUYjt4AXGSatIY5Tv4Ulw_nvwQjot_yzRD92y-SYy1jAY_UTrEyqgofNwSbo6q2ujcGO_LF9Qi0UYbVs3h7qfODAAuG3Z0-iZW42EWvkwM_cddsYoFWxWDIHlyIvzF2oEirUUXI9n9XOgq93BJNAf7SKrXK7BQz3nTTwQ8Rz2NDFqtfY8cDhq5UvNRohXOcZrg.jpg",
-      "posted_at": "2026-12-06T10:41:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T10:45:55.984Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T10:45:58.994Z",
-          "price": 619
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
-      "posted_at": "2026-12-06T12:30:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-06T09:30:52.769Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T09:31:05.932Z",
-          "price": 664
         }
       ]
     }
