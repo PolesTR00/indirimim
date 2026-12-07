@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T13:50:57.180Z",
+  "updated_at": "2026-12-07T13:56:03.232Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Silen Tuvalet Kağıdı 32'li",
+      "url": "https://www.amazon.com.tr/dp/B0B8D1H3NF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 132.21,
+      "image_url": "https://cdn4.telesco.pe/file/TGGEs1zySJrfDMQXW3umsbCrXgdnpNnLLLnTEP05OXe08wxazxIxfL7XJdnwsAwusN3e9zZxmWXvFOUqeSj8HepaR0-VrVrmgNOG_aofpSs_Wfb8z0pYOa38f6F5yo6IKQVGcDT8_Ly2RDhcU6UeTPLPge4PsMu7TBHNZGru8_x5bz1RlL_YH2jAlOD043YljvhGiEka0MnciYjFXUPkFabW_-q2yMPZgHBBB1PdiC_FP0DSZlNEVLmMkEbs7Pfp67bm133Eo8H6HpiLNRIVFgV9_hXJMPIM35eLHEKncAL6MwCbocz-1t1OBQnavjKuBB4BctUBOYRYmEHANu_OKA.jpg",
+      "posted_at": "2026-12-07T13:52:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T13:56:00.217Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:56:03.227Z",
+          "price": 132.21
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Asperox Sparx Sıvı Bulaşık Deterjanı Losyonlu",
@@ -3435,26 +3452,6 @@
         {
           "at": "2026-12-06T14:21:01.420Z",
           "price": 574
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Termal Çantalı 16 cm Çelik 3'lü Saklama Kabı",
-      "url": "https://app.hb.biz/MotS2poHOxfz",
-      "price": 536,
-      "image_url": "https://cdn4.telesco.pe/file/RaFOoKdqx5_zNVIW-vvJPkAUkx2CSu6VT8NoSUQkX7yEtKdgWFqer5LByqE2w5RFs5RhGSD8wfSp34U37XFfOIfwNRNL3a02MIdHzyQnFaimVjOSaE-12lC7qQ6UKOCfgv6qNItKGpzYwpCfA1p7GKVSgbT_EekAUxPOPbepXbfyS25SErOHpbOlyYbrr5VR4s8wBDwKss0hGpYSoqVXw39NDrS7e7aLYBBHw5DtGTjrnfFL6DRIXtAMDinZRfHs4Sc2ratOR_aOxQCma8IXhR3IzUQvztUbMRvX89DxwvLSf74gpwE6-o9UuD2D6H28STIbLuq2qICFsOc7419EKA.jpg",
-      "posted_at": "2026-12-06T14:12:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T14:15:58.656Z",
-      "coupon": {
-        "code": "YETİŞ100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T14:16:01.666Z",
-          "price": 536
         }
       ]
     }
