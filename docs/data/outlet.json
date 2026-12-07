@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:16:58.768Z",
+  "updated_at": "2026-12-07T08:30:10.216Z",
   "products": [
     {
       "store": "troy",
@@ -1181,17 +1181,6 @@
     {
       "store": "ecovacs",
       "store_name": "Ecovacs",
-      "title": "Ecovacs Outlet Deebot X11 Pro Omni Robot Süpürge",
-      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-x11-pro-omni-robot-supurge-222",
-      "price": 29999,
-      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-x11-pro-omni-robot-supurge-1434.webp",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:20:55.457Z"
-    },
-    {
-      "store": "ecovacs",
-      "store_name": "Ecovacs",
       "title": "Ecovacs Outlet Winbot W2S Pro Omni Cam Silme Robotu",
       "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-w2s-pro-omni-cam-silme-robotu-335",
       "price": 24999,
@@ -1207,6 +1196,17 @@
       "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-w2-pro-omni-sarjli-cam-silme-robotu-214",
       "price": 15999,
       "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-winbot-w2-pro-omni-sarjli-cam-silme-robotu-1358.webp",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-02T02:20:55.457Z"
+    },
+    {
+      "store": "ecovacs",
+      "store_name": "Ecovacs",
+      "title": "Ecovacs Outlet Deebot X11 Pro Omni Robot Süpürge",
+      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-x11-pro-omni-robot-supurge-222",
+      "price": 29999,
+      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-x11-pro-omni-robot-supurge-1434.webp",
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:55.457Z"
