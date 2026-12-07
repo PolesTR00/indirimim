@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-07T08:25:44.237Z",
+  "updated_at": "2026-12-07T08:31:08.588Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dardanel Zeytinyağlı Ton Balığı 600 gr 8 Porsiyon…",
+      "url": "https://app.hb.biz/hZlJJJAbv10J",
+      "price": 459,
+      "image_url": "https://cdn4.telesco.pe/file/XCKb0wjix3nFk0b3M9Q5qryM7v9OArVq5iC5Gb_p8vpQcPawQAcKzin8mACexUyWgLYNqmpLVlR2w56TCTGvkqfKEKQzwnBH33dmiHBvvEp1E6jYKQE15eYkNaLSsE1lRo9r7omfoJLdgVkONd-Ei2YapUFCkmSHdG_6qi2ZyXUrfj5xKLG94tg7dk008wjtowYlMJV9QxZsvQLkKcaeaa4e4945A3hSc7HbGo7ov5GcUPOiIcXo-bmGGah5jZnTlk1TvVIRY6xSxxTPyAdiUKp9DfoaF_Ehs-duT-E7dyzyxogw0c3-CWCUPpdsUie_kDjSiTypOwXEoWCwzTQiaA.jpg",
+      "posted_at": "2026-12-07T08:24:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T08:31:05.571Z",
+      "coupon": {
+        "code": "TADIM100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T08:31:08.582Z",
+          "price": 459
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Jacobs Barista Editions Espresso Çekirdek Kahve 1 kg",
+      "url": "https://www.amazon.com.tr/dp/B086TSWLZV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 708.75,
+      "image_url": "https://cdn4.telesco.pe/file/VHBrsVstH4Us8Fv4jLRXD5CM8tOfK_kVl6AgPa4nJl-dLDO1TMISzFglGWLGeF6k3-dRyy2qOVvXKmw57oaHTCuY1JgGDUWeYvUyHhQlDI2mWBZcodlv3dyNkEZGqChucaeXidvtpcEq3g7WxHggZ1cFZUbTlHs8nvGDWj1oBj8WLz9WX9TBA3rnEeMs1-GK2LAnlOkv9_VzYk6hxavBVo0LLBkSGALP2CKVFGCT3U_99HQyCfVucrU0NLXwjQGkJgc7dWYL0vCzgrkXg2o1bJ1i0MVfbOz7_XkyO7bfjh-HwwgcyjT5RZeqWBbR5TAPtx6yJ1FBJywJdBBlNC1vhw.jpg",
+      "posted_at": "2026-12-07T08:30:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T08:31:05.571Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T08:31:08.582Z",
+          "price": 708.75
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3412,40 +3449,6 @@
       "added_at": "2026-12-05T15:25:43.471Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "SanDisk Extreme PRO SDXC UHS-I Hafıza Kartı",
-      "url": "https://www.amazon.com.tr/dp/B09X7FXHVJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 887.22,
-      "image_url": "https://cdn4.telesco.pe/file/TQCTPLdaOruptOUhq33wA_djbKY2NQaRZZXpVDFGnvfelouPvuYuOtYIhsm-ioCMMwo1i_VySCr2hvDNDkhTCoVnA0uoD3zv3B06Whuly_ZDA0-FrcBFgGOpR_cLplzYHZxxfjIK-bYxhpI0Z1zJbozybl4LOo-DxImhCEgX_8jMXZUF0cLahUUB9b12yfDJncUAuH_YKRcQIB-rm6uOdIuavtzkPyWvGvl9Wqi-ZKYvYdRcjXGawvpOga63y6mNat7-ZE2Ej8yx0dy9drhaO-vDvdEm2gXTYd_8P04EaVXBU-CgyPGITpWZWNmVC4E5Fu2EdPlYAJYSAOj6KK_EyQ.jpg",
-      "posted_at": "2026-12-05T15:23:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T15:25:43.471Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T15:25:46.481Z",
-          "price": 887.22
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Proteus Tablet Çikolata Bitter Kakao Nibli",
-      "url": "https://www.amazon.com.tr/dp/B0HS8187XP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 124.59,
-      "image_url": "https://cdn4.telesco.pe/file/T_7wvv8Vb4CE3-TJBkF5zhhHc76YfIFpENJ_Ni-sn3AaLw36Y1vj162UIkV9v5XfhwAw8JSrpli66qDrD8n3b3_EJIJPbG3-TDDxtOeiFoIw-ajUXoFp9X9JRr3yj06rCVHZfpGUN7KojhgLE4Pbg95JJTrK6kpbpUb-5y0X50_fgCwjbauqJBzo7EQmB7NtkftbuzLEei6u7laq_ZgKCv7sEdRTu_rjxZ6Gz3FrmKCFZCHUwZnG47mS10X1KqoJnmZ2u-XB8frcxByZmBENx8O4ciVN_fZdf3cAWa_7aTZuwkayQdpAtbtgYL9-8zRC-Q2HYo9s8u1aOM3vhGSvaQ.jpg",
-      "posted_at": "2026-12-05T14:51:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T14:55:40.589Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T14:55:43.601Z",
-          "price": 124.59
-        }
-      ]
     }
   ],
   "coupons": []
