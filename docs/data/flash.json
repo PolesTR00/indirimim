@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-07T12:55:48.757Z",
+  "updated_at": "2026-12-07T13:01:22.789Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Peros Yumuşatıcı Yasemin Saflığı 1440 ml",
+      "url": "https://www.amazon.com.tr/dp/B08L7DDL2Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 78.35,
+      "image_url": "https://cdn4.telesco.pe/file/EcoVwnKsy4d-cClCK-Tu7OXrGo6XVvFIcXIfQqac2Z4nLCdw0ThLBgCJLlukonkSUfNSkIfcgWn-u6Cqr1aq5k5C3bq044Xafd2vudyH0aLFZYJ6ve_7pBHvzRB_p-8U_WOOaZjF3GWKXIZmaXHeH6a3BowJy0NMHFhaO7WQ64xIxRBMAKZ6o5xhWfyYfFp6noDFYVG_Oxa_kK5B732iGQSi7cnya47ayVD5xTtHT6HsVoOI0-j9jgLwus2F6K-TSAIjZt8m8I4iBEXbMQPL3VDJG6QbsK9LtfQNZcXDikbx67p0sMJ4oRkG0DkgHYY2ORUP697zaUAD5BChX2-Zsw.jpg",
+      "posted_at": "2026-12-07T12:55:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T13:01:19.771Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:01:22.781Z",
+          "price": 78.35
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "BINGO Jetjel 1480ml Canlı Renkler",
+      "url": "https://www.amazon.com.tr/dp/B0HKWSBT3Y?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 138,
+      "image_url": "https://cdn4.telesco.pe/file/Ssnj04GUBChLjVZtcOiiQfIHedfELnmyIGZ0iKoAZ572VDlLu3NfoOhfz58G9yXHllxigebslSWtya853wZ0L3sU4bx0IRkVcvoeeaIgcuDjgVQ08CZoBLXRvdWTU3DR6H94jCSZioF9b0Azqu68m3SofRn6x8elTosHnkquXw1QiSEX0V7b9KMFQYpF00HXK_2ONgyi6uMTFUd_P05P8vE-YIVhuOZTthij3Mfx4CJ9wac9Ux3PoHutRWdKQ00QOFjzgyYy0Qs3QS5jlK8xOKt8qcZHxO4p_7RtcIgdWaVqMDi1JvY07ceR-7gZvzdWzgUFi35VtiTWdqrqF2Rj1w.jpg",
+      "posted_at": "2026-12-07T13:00:05+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T13:01:16.485Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T13:01:22.781Z",
+          "price": 138
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Cif Ultra Anında Etki Kir ve Yağ Sökücü 750 ml",
@@ -3436,40 +3470,6 @@
         {
           "at": "2026-12-06T09:31:05.932Z",
           "price": 664
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DJI Osmo Mobile 8P Creator Combo",
-      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
-      "price": 11507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
-      "posted_at": "2026-12-02T13:30:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-06T09:30:52.769Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T09:31:05.932Z",
-          "price": 11507
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
-      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
-      "price": 1290,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
-      "posted_at": "2026-12-06T12:22:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-06T09:25:30.238Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T09:25:43.451Z",
-          "price": 1290
         }
       ]
     }
