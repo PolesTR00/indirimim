@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-07T18:20:57.762Z",
+  "updated_at": "2026-12-07T18:25:46.259Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Finish Quantum 40 Kapsül Bulaşık Makinesi Deterjanı…",
+      "url": "https://www.amazon.com.tr/dp/B07N39Y66D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/GFeOj1CmQVQ_gnF-99Dp8wOZeyKIBcB9TeLcyVAubTeecslyhMLJBjOo4zg-X-oJwboJUWj-yqe-WQBXzt9uvMPC9rXZQx3Uk15p-R2nFiC7UhxaF2k1IxTmt8kn2dTeIVo2qoXhmykyv0nHzPaiG3uvu0VWsk5r3fV-5LRZDW61VL9X8n4EbE9Dyw1bY8J_-E7dQPuCzjA9yQtNJ3up988899BNdCvYx7QNtraDSeaDIKnzSmiWA2wSMjjNkPUPtotlk9Ugiq23ybfTmdIlYJ7KeBC3JIZTiDlcepXufNaCub9Um4W2OPbdTnBEzQFTYS8HEV4VaC_-iSiqBmLnWQ.jpg",
+      "posted_at": "2026-12-07T18:24:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T18:25:43.240Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Acefast Katlanabilir Kablosuz Masaüstü Hızlı Şarj…",
@@ -3410,23 +3422,6 @@
         {
           "at": "2026-12-07T06:20:59.062Z",
           "price": 987.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Emsan Maestrochef Stella Hamur Yoğurma Makinesi Space…",
-      "url": "https://www.amazon.com.tr/dp/B0GN2SBJKF?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3869.1,
-      "image_url": "https://cdn4.telesco.pe/file/fcloc0Hx8_-PEzJywloAW-h7nBygM7ywkvxqXUqz5nzxLpmJcD_B6Kx1l6R81nBFhTPXbjR7Oa9uJpzdec3ch8wwHmhUuzQ_lVYP3Z6SDkZIFdsCiiiDAAk63rjLDgrS1F675RXffSKHGYP5xlpiUNmPWf3fnfGVUPVtQ1wDiFmCrrxXX1gzhqy0lPwCPLRZLtTjdCDUSbvU456fBrl3LrSoJdam_qBO1hjQm2SLB-lMvjc2b_7yXwBfl-aWIuGaQ1JzQ0DFS5m-m5nM-Y3Gk4T4A2uSFOVub58PTe8lxN2NAs3YRMHbdnVE0f9yq8LkUkl3Jg_4akAlFizB27y-vA.jpg",
-      "posted_at": "2026-12-07T06:11:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:15:54.672Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:15:57.686Z",
-          "price": 3869.1
         }
       ]
     }
