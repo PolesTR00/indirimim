@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T06:31:06.333Z",
+  "updated_at": "2026-12-07T06:35:56.776Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Western Digital My Book 22TB USB 3.2 Gen 1 masaüstü…",
+      "url": "https://www.amazon.com.tr/dp/B0BSFR3JCS?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 28476.62,
+      "image_url": "https://cdn4.telesco.pe/file/FqVCossTxlpt2-8DYvajgzU5YbPlkQ0185g-e6c4L8xY8ML-ylIZAEETQ4r3D_ccPVWLJ7EZZayWyEyCL6kLsJ3tzMAFF8fQB04VXe702cTX9ncjFPp8wl4fkT1caegx6kA83HvJL4JiuqkXtKfd120ZjSTOumgKDBvW997CceZMEBbF-JzQr69ef_suU6a7cEGZACk2m5BnYwvq-Li0U52xdCU0nqfesCXPmum7LfV0hlehCdHMzy43_DtqPlp-NjtaJ9Jxy1r6O8dNAVFieb6Jh3CKgEGHjEMWiHnQUORH3H7nGqwxHVSXSrqFauE6XqGo6fsTML_uPiRVnSQX6g.jpg",
+      "posted_at": "2026-12-07T06:31:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:35:53.759Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:35:56.771Z",
+          "price": 28476.62
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Refika'dan XL Cam Çay Makinesi Chrome",
@@ -3390,23 +3407,6 @@
       "history": [
         {
           "at": "2026-12-05T06:05:49.465Z",
-          "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Home Breeze Soft Çift Kişilik Yatak Örtüsü Gri",
-      "url": "https://yakaladin.com/firsat.php?id=20261124164008-9972bf30",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124164008-9972bf30.jpg",
-      "posted_at": "2026-11-24T16:40:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T06:01:06.733Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T06:01:20.428Z",
           "price": 699
         }
       ]
