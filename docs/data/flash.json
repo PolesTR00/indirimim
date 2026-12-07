@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T14:40:53.284Z",
+  "updated_at": "2026-12-07T14:45:51.295Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kodak Astro Zoom AZ425/42x Yakınlaştırma Dijital…",
+      "url": "https://www.amazon.com.tr/dp/B0BSRN8B6T?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 12719.13,
+      "image_url": "https://cdn4.telesco.pe/file/UL0CHOVEGigZ-ZqeElMVSfCN_ffOBj9owORhfb3amlVvwDTHtF59JTI9iZQ0pz-2jg3VPGpWUT-8V0K5EZW4V3ebqfplW44PQyYgetMoNZfvxQs5ChDMxuoal3jUAatDj_NLsKFMzVtZuC7D08sKQmjFRAxqUuBDK-NTQmfY5Rjkbw_N-zUcKJMrf51b86fIRpMGSaZn8l6B0ii7wd3Tm-gccDXMHWMZ9t0o_OiBgM0Vr7k4p__vdyvzWpWatJ0y5c9-aZHbWmO0sOhfB1KAxvae9zogmIHGdYy2lNldfYKpmRwqWoggfWQVfbbe5vnBEdrCynSUqzTNCEXtRWufaA.jpg",
+      "posted_at": "2026-12-07T14:41:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T14:45:48.284Z",
+      "coupon": {
+        "code": null,
+        "text": "Kodak Astro Zoom"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T14:45:51.291Z",
+          "price": 12719.13
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Orkide 2520…",
@@ -3434,26 +3454,6 @@
         {
           "at": "2026-12-06T15:35:53.215Z",
           "price": 126
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "D'S Damat Slim Fit Bordo Rüzgar Geçirmez Elyaf Dolgulu…",
-      "url": "https://app.hb.biz/QVVRWvfDSAfY",
-      "price": 1089,
-      "image_url": "https://cdn4.telesco.pe/file/L58uhdAxD4PiKGvnSWhKUttPgrKOhbaT-VrCN_m7yi2JQASEKjrFrGRd6333VG1duW6JvvgSgFpcbTkbgA0nKe-bMlkiMsxG9Qn8Db6ALNL-NcLWUHoO3th-yLmQ6KI5ogrzA5BgVBzOBM5TBD5XDSJvVmAriwGOkmJtZid9Yk4eL4rFI6tlOQmECpX4pTMNq0qELT1dzpFmBKcAlKRiKW6WdwaDpHZ1hS421S3Ol2oEsfILKIs2vufZJaaonSJ-5OR665iIRCB3sqM-7hNh2Ohaf7hngLOflPqCygiriptHKg_fWa0TpWRh-DU_2wFdqe6PPWOMLzcyByhNjWn3Eg.jpg",
-      "posted_at": "2026-12-06T15:29:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T15:31:02.009Z",
-      "coupon": {
-        "code": "YAKİSTİ200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T15:31:05.021Z",
-          "price": 1089
         }
       ]
     }
