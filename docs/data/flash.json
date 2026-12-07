@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T08:40:56.543Z",
+  "updated_at": "2026-12-07T08:46:00.136Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Karam %54 Kakaolu Bitter Çikolata 60 g",
+      "url": "https://www.amazon.com.tr/dp/B08Q5FC7ZY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 40,
+      "image_url": "https://cdn4.telesco.pe/file/No1HSEKxYEDRcrHcu2SV0_g-Je27oiQqaCsqsp-4Jnkki8Y0vVj-ACU6XPvAyci8STJcWt0xFrdSmKyCcldcj7sV6I9Am8cwBQZXqP3otSw-_wjplGrxFVWbPVTO2nVs5W_etFfdkUT9LgwidfNu02OSOcG7wmh6KmDmCn2CaVbPkRXu2C2AklTJnE-D_4xLjsBCLEk6Ade9ttJqTyEGDxAhj3Rr74CkIivk_ROTUIIKvtO5g4rKhO01nHtL08m1avJKwGuOqpxKNHD2h4E7x4ZO1XeS6C2N8jj0I1e2QMImsGgWHrCv9GXzynamrgYcXALd1JcMZifrQHK3RzoWEg.jpg",
+      "posted_at": "2026-12-07T08:43:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T08:45:53.788Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T08:46:00.128Z",
+          "price": 40
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dardanel Zeytinyağlı Ton Balığı 600 gr 8 Porsiyon…",
@@ -3437,18 +3454,6 @@
           "price": 671
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
-      "url": "https://www.amazon.com.tr/dp/B0GR6CL75K?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/tsIPJb4M5hNNtCryT8yHl1Kfja-y77GWFN7Y6vAe8kC2AFVnBO2P8NdbkgeG2Si7jP1VBz0NcHR1PlvNq2DKol_JnT7TaF3rtAoWJAqbG50SsAVu3eg-ugVKLharF1U5J2LtWvnpWzg7agYeRJfmUI1qN5BaddApTJRseTgBRHGGp9S2z98KYbDpClAyPOaU1paCXimdQ05scX4PZfVYci2j1bJe6en4BChAB7UFK7UDYpKroZCOQzPFgwEfxdZFA1W-D7228YIbJ2q7AVLNbH9aVcSuLg80rPrf8U9nGMV35d6Q9Swc-0OFHgPt9sZ8G5_V2LDKdKyOHiwkzG1cfw.jpg",
-      "posted_at": "2026-12-05T15:20:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T15:25:43.471Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
