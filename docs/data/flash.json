@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T08:50:57.903Z",
+  "updated_at": "2026-12-07T08:55:45.224Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Seduna Skagen Headrest Ofis Sandalyesi",
+      "url": "https://www.amazon.com.tr/dp/B0B8D2YNZ1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 519,
+      "image_url": "https://cdn4.telesco.pe/file/fZwc2muVEEB139aU6pxLnHKNKumg0z5Y-S_xSo4m0vgLeMVNP56OKE5sqNd25bFjwUv5xcPc2lfaWCQXr5wBN31HF4JItXbNFI9LDCfzIa8YmyfZUH1exsYMmEip9OYOMzwytO2kacVTQ-16dxXB4NQxdhoqimgK8EwyMbOfFXDgGOrrcM_jkyJECJUJ2e0oCLG6mdETj2FnzrXIWOhWacU6nb2dGyz_NANDX8Td2f_zPTfmCT7ecdClsRcvzshGDpWBAmBKTL28V0tNpc-qFC7VJN-bpTApR4tLq1MJmQc2bAy1uFrZ4qh12ETDkIYqkc65UDQjdsV4-0fyUMwDvA.jpg",
+      "posted_at": "2026-12-07T08:52:29+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T08:55:38.988Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T08:55:45.216Z",
+          "price": 519
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Eti Karam %54 Kakaolu Bitter Çikolata 60 g",
@@ -3432,26 +3449,6 @@
         {
           "at": "2026-12-05T15:40:51.143Z",
           "price": 799
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "U.S. Polo Assn. Erkek Regular Fit Bordo Polar Örme…",
-      "url": "https://sl.n11.com/n/vCWwlFE",
-      "price": 671,
-      "image_url": "https://cdn4.telesco.pe/file/NfwJzFxkFiMYwrs4sVR1R-Gn6H8NWLrYyhWnzEizRZ6K4keeM6hMu0MOV4yRvdRY8sJhSkPlQYXmq9NWWsn9B44sC9ug7TnBMsP_XJeHhhNgtdlzW9kiF9lR9Kga9tMNvBbpP9NWvj7xl3px2NzWjZ_OilsBNPhxjhS8PrposGUO10f9EjOyelNkKZBBJiyC6i9ix9VNZFGyQ94tCUI--eIvM0RbnxRcEpGDUeTP7P2v9zvhVe9NOcbVV3ocBwz7pSZuATOCkkIXyn3rY1KZIBAjzwmQQDFhyaXryEuaaS_VlfwftjeoctriDb5pRVY_l6V8lkeL0T5BmnaMtO28-Q.jpg",
-      "posted_at": "2026-12-05T15:38:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T15:40:48.137Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-05T15:40:51.143Z",
-          "price": 671
         }
       ]
     }
