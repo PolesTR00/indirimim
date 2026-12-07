@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T14:51:44.735Z",
+  "updated_at": "2026-12-07T14:55:48.037Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Selpak Kağıt Havlu 12'li",
+      "url": "https://www.amazon.com.tr/dp/B07KCZZT35?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 158.35,
+      "image_url": "https://cdn4.telesco.pe/file/h5pS6pSSJRnCAFBfGmRGhPOzirNB_jmDdwl8uu9k9RfZtWlMCECfTB1aK7S5-O3kBAJ6aOUBJzGiRSJQ7My3E4-dcCubwfoewQX4ZabvKrmMyXFH0T2FIxqw-Gfv2zfdHUnCa7ZiWoP8PGaJlFJ2wybKuTFi1c1WlNViCgM3d9Bqd25uNWT5vboC46dpVLRWHmHRJB2a_RUlWwffWzIxnGTd0_O6XvlgDso02i142AGKBctnM_qGSR_g7Us6A506BoL3D6E8wKeqkrQv2S8skz0n9QKa4HlqZ6UpitE8F739SuWGEEHbjdGMLM-_dHPOyxCihjK5FiN-RBop2wJz_g.jpg",
+      "posted_at": "2026-12-07T14:54:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T14:55:45.021Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T14:55:48.032Z",
+          "price": 158.35
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kodak Astro Zoom AZ425/42x Yakınlaştırma Dijital…",
@@ -3437,23 +3454,6 @@
         {
           "at": "2026-12-06T15:50:52.552Z",
           "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Teno Avantaj Paket Tuvalet Kağıdı 32 Rulo",
-      "url": "https://app.hb.biz/wzuAA0skGv5F",
-      "price": 126,
-      "image_url": "https://cdn4.telesco.pe/file/M38peIhdEmbcLzesOZJ-DxGPEoMCVNpHGb0F5yOcZmaAdeY7d7cG-PCrqOw4hi-DDjXxBAMNYyjODirDaR6Zc6RdTYa5pAxQIrAIgOMGWD6Jm-tgLVZIT9xOUILm0BIiDjyDrOHtaucDPmu6Sc-QEbCrGMhUFOVMCUQ17VaNw2kA9swwVyyMzICaxlfQwLht6o7E3zaGAVI3qunRJPc5tZmmt11Yu6dVnj0VL6_1h7XZ4dhZ6DofLCpT1dPXD1hriKWJ03hkMz0vy2skRdnlID0MAhh3fkNuMHA7uSgSGm-_325ajlVTC-TD0fkh7Mp-JB-_ZLoo8BooQdbDG88FDQ.jpg",
-      "posted_at": "2026-12-04T13:37:17+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-06T15:35:47.001Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T15:35:53.215Z",
-          "price": 126
         }
       ]
     }
