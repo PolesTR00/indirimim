@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T16:11:00.690Z",
+  "updated_at": "2026-12-07T16:15:53.472Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Asperox Sparx Sıvı Bulaşık Deterjanı Elma Kokulu",
+      "url": "https://www.amazon.com.tr/dp/B08MVTMG15?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 79.95,
+      "image_url": "https://cdn4.telesco.pe/file/cyd77K76aQ9457WgdvcF3bboaNng8q4qsluArdugHj2LkSfubhC6rfpfS3YLpwuZQyXXgD31VO0mDYzEj5RhXuGRu64p30zebD4UNdVjmUMERQ0rC4Q9_4ZhK19ZCHuC-jGIVvQ8RoeNbJV2JaMU5NCs3jlRes5gaqCttjfHbU5UBCbDWiQfYa6uYt4y3Add4du1mnrc5V2zQL9cWEgM0kvnNSzTf1fLc7F65f4xHRXyMvo6mvmakkiyrm83qbWY6Yd1mH08RuvShjR7NvXuvQYC_Hi_UxCLxvolDtd7V-aRShryh6iQ6I1n6vofjKOo_IX-wzz99bW_zCFkWg3HLw.jpg",
+      "posted_at": "2026-12-07T16:15:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T16:15:50.452Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T16:15:53.464Z",
+          "price": 79.95
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Kiperin 5x Çoklu Magnezyum Taurat",
@@ -3416,23 +3433,6 @@
         {
           "at": "2026-12-06T19:46:00.577Z",
           "price": 7263
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Sony PlayStation DualSense Rhythm Blue",
-      "url": "https://publicis.link/tek-38063-xlh4sg7",
-      "price": 3467,
-      "image_url": "https://cdn4.telesco.pe/file/h5onXsrZxnqG4lVKQ3ih0JL6jACN6kdGBKMFv7YpOWYxJW7bjJIPyqNa5jZvWIY26B29KbXkiXQg4qOVgjRlrxnHfxQLB84fMBIQn0tx3hlWaSL6bqn_ulS6SH-IrGCMmgj8BPbVl7QooE8shlZwEoJdAzo9S4qqi8RQP630kjXXJeuOkIivcgpIPitOXWIslfcxVa163emt7l5QNfPxs0ZI0EW9DxnLfy5zfzUQS2Gh55mBfI4gW1tXfbcjaC-8d-HzwXuNZdcNd69OS0mSUPgy2I1uEreBVn3c9p73XFj38jMywa79TO5aTbDNbXgNkQVP9YzHilbufKwtvbgEhg.jpg",
-      "posted_at": "2026-12-04T17:08:27+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-06T19:35:42.801Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T19:35:49.101Z",
-          "price": 3467
         }
       ]
     }
