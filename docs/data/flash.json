@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T15:05:45.172Z",
+  "updated_at": "2026-12-07T15:10:56.204Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bingo Jet Jel Sıvı Çamaşır Deterjanı Renkli & Beyaz",
+      "url": "https://www.amazon.com.tr/dp/B0HKWP21KD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 138.08,
+      "image_url": "https://cdn4.telesco.pe/file/LvYdOdMCRyKOWObbvbYmewMW4iAYPwMH3Zbvo3UehLWZsCOz3QDvIseR4XzXAAn25Tpel5FQgD8GiMkOmyCKs29arQ-jgmZJf7mr2urwAr-YNZl_iL1N_UVGjjSx3F2ObsEGaIrPARIrJ2aqLMzwqwrxt4oWOknahFpWibwXsFqA72YGWU0z6_yYjn9614eAgNMYPvR6vl8EUVW3m7LsEtnCRnGt0dCa5msfL6wbWYLNoZ11qXftw4jYLfgPW6dBe-3h-MLTyZVjig5NqtrpBA3AQLDO1pVVjx7JSs6Y-326zQCc32yTQshkK3WldNMOiv-rea1NrTwLIrx-gmf2VA.jpg",
+      "posted_at": "2026-12-07T15:09:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T15:10:53.185Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T15:10:56.196Z",
+          "price": 138.08
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
@@ -3441,18 +3458,6 @@
           "price": 286.08
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Flask Cep Matarası 0.23 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07PWC7X9P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/rn0y489Duq-o6F_HXYV8xVRTC6_np5GAyH71miTS4dPxUni2LjdUcYPCWUBe8z1Ul3NEEXUMfYwHn6k2JvSbGak1F2AHTpR6UhQ_Ib_7Lzlox-4EE-d6PtjzoNT8M1VtO21WQGYkhu3xqlNR58lg2xcDTqYC1fnaaXTHLybvftCUNK-7Ixl63EheHjQNcyEIqIfIM_IY6Col5RycNxx0iqX_NikOnQcyOIi8IwI5MogWkNlcOFbVAJQv4ll5jHaiLzg6Dz3Lzv6k8YkSwVAlgM9ZdPW2kURemneoySl9VrvB4-4VNn7Zhc0Y4BlI3uduvLYAgUuRfDHUmRIDsjxe0A.jpg",
-      "posted_at": "2026-12-06T17:14:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T17:16:04.375Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
