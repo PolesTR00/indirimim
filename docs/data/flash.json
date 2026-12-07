@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T12:01:15.303Z",
+  "updated_at": "2026-12-07T12:05:55.960Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "BINGO Jetjel Ultra Beyaz",
+      "url": "https://www.amazon.com.tr/dp/B0HKWX1J3K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 138.08,
+      "image_url": "https://cdn4.telesco.pe/file/ok03TyPgDbaGFE_9IXW2rW0raeC_sPN1s1Ka-rnX_RqdK5IfjqDcGT8QV8khkeuLOPrC-wF-5-0lDrpw0qpTg5w6XP9FvyfR5cDvypvXhYW7ps6GTOgblAwpnvYAVjOqF7OZfe3cGlv70X5TR-v2cUdsT-p6nELSuCTSZ6pdwKBQjwUfKT_Q7U9jZM8q6uWSNGx6wyZLUCDh_2TFjAvHA5UoePSLVhXkl056pVTwIzsD44NMckCmZvvkhD82L-S1bulVIUI3IGNVM1DHnqEKwj4Qm3W4_q2FfRMzsEwH9cOADX_D9eQJmDAndHfzEo1_73ksg7s3Wj0Oj5sugdF1LA.jpg",
+      "posted_at": "2026-12-07T12:01:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T12:05:52.941Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T12:05:55.952Z",
+          "price": 138.08
+        }
+      ]
+    },
     {
       "store": "firsatz",
       "title": "Caykur Demlik Poset Cay 200'Lu",
@@ -3450,23 +3467,6 @@
         {
           "at": "2026-12-05T18:31:05.105Z",
           "price": 975.04
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ONLY ONLEMILY HW ST RW CR ANK DNM MAE05 CS Jean Kadın",
-      "url": "https://www.amazon.com.tr/dp/B0CFLZBK1B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 335.68,
-      "image_url": "https://cdn4.telesco.pe/file/NEXtPw3xxzvnBTRS6ardNjz0wvSii-wFzKB12h6SsM35DSucOBesVAMBQUOyXuZWuAoiy4tWZMMzoy4siUc6FhGZ2GRGB74aFmKjVldWZb1Jh6HMnoDJH8lONz_-KRNdKcola_MMvHESocY8ysv_pptRv0j-0l5U5VRKDBMOU4Lo4Vd-2KcXC_LZODE75ORIJhMKYgtEMVN1Kv9M1u7eGSW1WxPYIJRNmNjr06qnJ3tscczMdA4NGw8Nu6SA8_MdmIk0hCY1kEiTBXNK2-_AqvfXbY2iUso3X0kVTnZe4h4v-EDqQrqOfSsOBvAY259KY9ci76ba0y9aPfmJYiaRgQ.jpg",
-      "posted_at": "2026-12-05T18:17:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T18:20:51.854Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T18:20:54.865Z",
-          "price": 335.68
         }
       ]
     }
