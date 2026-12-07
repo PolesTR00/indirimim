@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T11:35:43.269Z",
+  "updated_at": "2026-12-07T11:40:53.430Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Domestos Dual Action Kötü Koku Karşıtı Çamaşır Suyu…",
+      "url": "https://www.amazon.com.tr/dp/B0H6FKHD6Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 79.97,
+      "image_url": "https://cdn4.telesco.pe/file/OJ36mmEbXPZ4fEWpITiasDnyl5KF8X6xD98ekYNnCy3Esr9Q-FzzMK8VxjtU7f8wNb8Gx8h-RRaX8WFiWLjHQ525iGzRb-1BW-8S2XZBuuRV3a86ZntLUo0QewEjzRFVJEjhjfk2JvDEUtqGzEFA8DudfsRmnZP9dOL_0c6G3jeBDy8VDgevMzfwUDWhMxZdgw7bVS0KbuOCiaij3cV0ahBNDUn2UW-hbv33xITwdQejlGKExyQvVH1YOU2kLbNsnocLrXgkeuCqwckJQpBeasEVYqK0-Vo8GrRcDkRP_u8Z23BjlsUL-3mSqdOGQPufI6KyX5a5wfsG5BlrKTuGzg.jpg",
+      "posted_at": "2026-12-07T11:37:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T11:40:50.417Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T11:40:53.425Z",
+          "price": 79.97
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Puma Lite Runner TDP Sneaker",
@@ -3440,23 +3457,6 @@
         {
           "at": "2026-12-05T16:50:56.628Z",
           "price": 2208.4
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Stream Bone Salsa 26 Parça 6 Kişilik Kahvaltı…",
-      "url": "https://www.amazon.com.tr/dp/B0C3JGS3QK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1886.14,
-      "image_url": "https://cdn4.telesco.pe/file/cln4h0MvYTppxcdyA5kxfU_iL4l9PbI5aJX62_fKd9y6x-OXhAdfim0M4545LOaG0ga1jm01766F67xHJWe8R89nbfTZwJHE80DXtErZcq83ImSlAmQmkvT0kKj7gq_KX1tjNU86FCxOcIvNZk0gpo9wBuNw7Jd8KSTQxKYCM9XVEkJmZyb5n_B_fR8QI0vO5E4oHG4zEfGpvJakg9q04bJWhDSlJrZbcb68OdYSw2Ewo6LH9GdUuykYPC-8vb8OJjyEC54u2wZ9i13wD0wwKjqJjjwYOMlmkB92RUW2H-q8xBiNsFbPC5Fr0PGnbLSOHHkvTAArcjOC4ni0G2bc3g.jpg",
-      "posted_at": "2026-12-05T16:48:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T16:50:53.619Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T16:50:56.628Z",
-          "price": 1886.14
         }
       ]
     }
