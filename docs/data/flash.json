@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-07T08:10:53.337Z",
+  "updated_at": "2026-12-07T08:15:55.884Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Jacobs Espresso Çekirdek Kahve 500 g",
+      "url": "https://www.amazon.com.tr/dp/B00RLFJF44?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/UB57jDjembJXZKWHPs57ThkDlq3tGjLV-icgyWza4LHdQgv4R96DMoazLj3-ZzgT-eypgqGx1vsdfQmKYN5PU33nb5a4p2MQY3Hh4jGB69GhpK2rGGuIHVjz01ldPJmGMbGkbMb8XXWRJac-LzUpkBd3i6lfgxyBuvpK5F8PtOGZFJ2nScF2D3xCAS1t5Z7VAcWe6UI387lWekH6JzaGsl2vo0xHh-iYut-2Tswlw2H8bwwBDFy06V2lmOHzaKKq9fa5H8Tu_HsCcT9ERE6eqWXUq1SuIgnOp6RomcMy9vHjo6zAhuTQzZuU8bObjUcLe6CMcmx9uucoC2-mXezgcw.jpg",
+      "posted_at": "2026-12-07T08:11:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T08:15:49.591Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T08:15:55.879Z",
+          "price": 330
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T08:15:42.425Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T08:15:55.879Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Razer Base Station V2 Chroma",
@@ -3401,35 +3435,6 @@
         {
           "at": "2026-12-05T13:15:55.947Z",
           "price": 4893.56
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal TW7941 Silence Force Cyclonic Effitech 2,5 Litre…",
-      "url": "https://www.amazon.com.tr/dp/B0D5BP6CMH?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/sOWXdsWjoUVQU97iaG9MIfpTbR-Gk6aFzIoQJv7Z1PGXkxJtoQJwV8nV0nazD9paSQor1nUtKdskQeBIdeRrdS-WzWbstdL9MklzO-wbt1ygpZBdkxDFZWJtWoZpul60EhG2p6hHhotZ9ifnyJNpXjVF8MPiicij7JMi14UjzwpgrfBlXEX-SGdnfPhjp0K3NGjb46lx8qUa4VOm9Piv_XTn8oj13bFWtyu5ftIe8YlNkwK-IpWeUpTewd5KBjdvusu4IGI7HP-06E18Qncv9iHv0amalmpsN3vFjbhlPz2uymqTfgz9XpnzUlx3yK92aYC-_0FZk2ECVlZBDceg0g.jpg",
-      "posted_at": "2026-12-05T13:03:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T13:05:42.712Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1536,
-      "image_url": "https://cdn4.telesco.pe/file/l30TqdN4MR9UBqKGqW6cZDBaxuWUW55ceyA3Jwsr6MI2xHCHOI9eBENNay1YpbxZV8s_6mZcS7q-mbTBNLzVY6IsCbX2BThYjz9FB_f0FZTO47jtfuDWaeD2_wldVCwWB-j5OcZbjwvSFAjrPpGtH5oE94TYHvwJlqlnfUTbxxHNCxG9zQq2hxhTKAa6ctayenAsQ2jsx0slLRhteEVw5vrN1oNfizsp1HtsEpBOwktL5Qbs5jDeUm052MkgtefainkDugRWMOJINypYIoBUVojvmIXaZkVIOp96r-lrqBCX2_r9wx5PbIoiWoPJF0imNgRTcqo7f-6ZSW09aT0JNw.jpg",
-      "posted_at": "2026-12-05T12:37:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T12:40:51.475Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T12:40:54.482Z",
-          "price": 1536
         }
       ]
     }
