@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T18:05:47.811Z",
+  "updated_at": "2026-12-07T18:06:45.393Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "📣",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "price": 5000,
+      "image_url": "https://cdn4.telesco.pe/file/AkQooROfvK9EFMeIwNpA_yofaCkkDl9KKdPB4wKXIc3gXm0WEgN6mB-MaQCi2-UkN-jR3vvzEYyAk_b-JaMgIBaVv8sLwxdcw69Hf_u7UDoq8FjuSHBJ1RjuRAdVTfMBqflQkaBj1tPQdQ-goIKBkD3sBsbZepiB6MPh4FmUapI9BhDklsfEdBEEjRvCjORVPqGO8VcfZtTAqxZTqB_ArCCZUc6inJxbv-1FD9ys9HWB1razzyXCwINeuInOGTpgq1JIpYzY3GShhJBmcKhaLxbNGjOizWQpfizKTKaHL5wm_wGgi_agskbxhx2HkYiF1bfqWP3QPlV0-TZ8eQhg1Q.jpg",
+      "posted_at": "2026-12-06T18:00:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T18:06:39.139Z",
+      "coupon": {
+        "code": "PARTİ700",
+        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T18:06:45.385Z",
+          "price": 5000
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Pınar Yer Fıstıklı ve Muz Aromalı Protein Süt 500 ml…",
@@ -3407,23 +3427,6 @@
         {
           "at": "2026-12-07T06:11:03.259Z",
           "price": 2400.82
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Viofo Tüm Kamera Serileri için BTR200 Kablosuz…",
-      "url": "https://www.amazon.com.tr/dp/B0DR2W395T?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 930.5,
-      "image_url": "https://cdn4.telesco.pe/file/juFKdFaLYBi5I3CykbtPuvELT74tsusTaOzNqo59h5AemAHE3m8FslEpiQJ_EzGnO382uEHtyTC3zo-D73MzisWgoEoVBGJF6xH3WLmuaaN4vFEwVNyStyhwkkbvJ8FrazkLxlYtChSLkTxcGfI82ADND1veKWdYvDFwc9TqnUaQD_uu9kFh9jzoVjKzXN6L32tDOUAUbAzPRZefCzQYIBUjhQMfKCedIEicdUZB2lYsIO7-2rA-1QwmnEI9RSZdsHLml0fs346WLrp8zNlzX2DavlyD6DujzWNnQWa1yRQmdxQW4xw4_nL8g_9pW33LshKrM2eeuXgXGEqzFDoOOg.jpg",
-      "posted_at": "2026-12-07T06:07:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:11:00.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T06:11:03.259Z",
-          "price": 930.5
         }
       ]
     }
