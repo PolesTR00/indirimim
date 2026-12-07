@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-07T15:15:52.306Z",
+  "updated_at": "2026-12-07T15:20:55.420Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Cif Krem Yüzey Temizleyici Altın Işıltısı Amber Kokulu…",
+      "url": "https://www.amazon.com.tr/dp/B0CWK5QS72?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/up2YmRdt5D6ro3YJwvNPWcKkWRZwveDz_WNO0sGxvRJznWXNeHYhWtLUZqoZFiVpMSTFO9YLoXoG5J06BMdo3S113MJl-oXEk3j8L2078pA_KcUgigpVEOepA603T_I97lFFrzr3Y-hNH-aibvd0eKeG9IaZzQLuWxE3gy50g9oFFT_p_X02FrOP_EXglreMVjOARcXxOkQYI3Bit6K5bWBoY4r87DjM650hQhaINZDdePxiiJcs7yLInykALukKu1M-2e1E1oqclKD1CL4l2TNDMsLCJddUlvSkpvuQGEkhraXZBiiQFuHy3CZ18iD7u-vTANpaHtwzNGRf0fgngg.jpg",
+      "posted_at": "2026-12-07T15:18:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T15:20:52.407Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
+      "url": "https://www.amazon.com.tr/dp/B0GCZGMSDT?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 16896.57,
+      "image_url": "https://cdn4.telesco.pe/file/eE_W4Owg6Nx8n6NyUh1EIVDHfWbDchSsgRykAmEJnyqWo3aDHhcjNJyzIjhRFJsvJ5XhdfjN-8Y30_lorRH7LXEpy1jjvC35D7cF-MQnwPaNZ-LATxePUAs25L_Wz0RW9xh70nOlNbmTdivrX53Y6vzRWsM0PxSbuQjZkJX3m7BHs60PmE8GvJMof5fK79eOHgbP3Bw5x_tZ74AH7BvH1Vehu0P-Xytgv7IInTIA9U8H1p5pEVyNhWHL3BuAz6_0L_3NJAgt_TD20WN5xmgzmoxeG9QuONkpuaiAW5fRcl8RZCgrbOQbC-YMD4qH1BNhWicQtZN1bA8ZtXwuV8Lupw.jpg",
+      "posted_at": "2026-12-07T15:18:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T15:20:52.407Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T15:20:55.415Z",
+          "price": 16896.57
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Kahve Dünyası Orta Kavrulmuş Türk Kahvesi 12 x 100 G",
+      "url": "https://sl.n11.com/n/vD88IPR",
+      "price": 840,
+      "image_url": "https://cdn4.telesco.pe/file/MNoI8v2yXtGX8i6hjRyJOtyt6LglcPj-r8w7G3HXhqucov0jy-1S7XnRWDCwnWaZbIjEaiAvMMZDm8sL1s1mVTAQ2QPcpX_yfu3yimByBNYzJCXgZKbYVXMtMy-2m-Ioa7lH3N7wETzxoFd2qD7DBgEtnkQRLsblg_1Kk4_PIzouybpDLT59P2uThPOUMPw-shIx-pc2jaN1PotlVhOmOMvbqR2yYTfG9RxFrK9RjPOI6LDUNoisApcR_HW_CFvE9lUdq-0_k_s1is0rfJnDFlxxuywjmEanlvuxPXC7weYG-spBn5DffGtnIKjIKKpnIoYq2Iil0GoZ6pH37Vy6eA.jpg",
+      "posted_at": "2026-12-07T15:19:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T15:20:52.407Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T15:20:55.415Z",
+          "price": 840
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bingo Jet Jel Sıvı Çamaşır Deterjanı Renkli & Beyaz",
@@ -3405,57 +3454,6 @@
         {
           "at": "2026-12-06T17:35:49.104Z",
           "price": 8189.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MERRELL MORPHLITE Spor AyakkabıErkek",
-      "url": "https://www.amazon.com.tr/dp/B0DMTHGT3K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2866.27,
-      "image_url": "https://cdn4.telesco.pe/file/FYu_VMNXg-PwK_Jz-hc339CfHPPewNy0zhI9uJcXz66IPOLJAdmmc9n8bEJUZoc5lRuRi4YJ251_y1oTJHDOcb42t0JaGz7i4HH2vRTy-QrmhUn1VB9lfgdDBVToG8F0cjwRw6DDJoBC-TUt-EnieOuTN4uo9FIKuhh9jEwtB2StZTuX_xaaeQz5hq22xFUo35D66PyT0l2kbASSQu5m05Mg4s0yvOXCB4cG5Su5_GgRdK0Ksa4P5hD_nwHd0nOlvCM_AGmEDrHbu5xHgtTH1HY_ft5uchekBR6VFZunFz6JBQjnME3Do6bh39e4aJBfIY-cZ_iWqU1AE3RxL1kANw.jpg",
-      "posted_at": "2026-12-06T17:34:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T17:35:46.090Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T17:35:49.104Z",
-          "price": 2866.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Hue GO V2 Taşınabilir Akıllı Led Masa Lambası",
-      "url": "https://www.amazon.com.tr/dp/B07SQ2FZTK?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 2522.7,
-      "image_url": "https://cdn4.telesco.pe/file/oIPqjNdNofjQGB0j1hKCwRLj2nQCE5KfDr6dK7GaxKfaHvQl9cXSpD74HZYnR5fN78dAPNrwuMhtDIgwthlSR40Dl0W3xCJJqGGS_vjrcNxjIUF1brxBttNS3uzh1uLaXDP-dUn8FYDbaD8w4a57EZT9E2Dh6M4-5S92zvtv3_K5aBGPjeNGno2jdgxGfKgmj23XvgxKyCO-CahWv5J338viJw5z-sWhRynzPlSTXY86tI_Lwc3frwOb9S2Bxl2yIrhkyxPUIUMrKcWpevqGKSO0rXp1EFfKb1EEBk6-SNxKDljLTRle9gezRClNPSfyFUIz9-jC-q2zvVpYuS78mw.jpg",
-      "posted_at": "2026-12-06T17:25:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T17:31:05.365Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T17:31:08.376Z",
-          "price": 2522.7
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "INCA IMG-047T EMPOUSA RGB 7200 Dpi MACRO KEYS…",
-      "url": "https://www.amazon.com.tr/dp/B09LDC26CZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 286.08,
-      "image_url": "https://cdn4.telesco.pe/file/TkC4S9c8smJHMuQ71kdajPBHYeuLoOqtjNxXan87HoyDkvt8Bng0wRT-xse7OnHK8R6lXJMm1-24Ru83KltQPot4b7MGhZ-H_Uju86bba1eZBlNTVuxCg57TgkJZL5KNAxVV_14jDSfeX1GRcRa3T7VUZLMYkpe-AXRrzzVWI_vfEdyafpl8Dm8aeYNmdqSwr9_V3PpRhOf-Y_OwVWCdCzaTPTckuoliSg4rzJTns7shfsIeLpgU7k-W9MZgXT1STywA1GUZMVobW9wYcOYXGL0Zyy525xQDSRRrdPdQSHdNzJmiOzCb0WK4fsv9WUWAbz7aBJKthEHI8HAlL1JcSQ.jpg",
-      "posted_at": "2026-12-06T17:12:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T17:16:04.375Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T17:16:07.387Z",
-          "price": 286.08
         }
       ]
     }
