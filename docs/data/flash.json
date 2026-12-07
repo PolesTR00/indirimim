@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T15:01:18.413Z",
+  "updated_at": "2026-12-07T15:05:45.172Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
+      "price": 224,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
+      "posted_at": "2026-12-06T18:49:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T15:05:31.928Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T15:05:45.165Z",
+          "price": 224
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Rinso Beyaz Sirke ve Çamaşır Sodası Beyazlar için Toz…",
@@ -3436,26 +3453,6 @@
       "added_at": "2026-12-06T17:16:04.375Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/ndOvCMuKymoe",
-      "price": 400,
-      "image_url": "https://cdn4.telesco.pe/file/vTg5b67iukSFhaIVOSX9tnBho7I6mI3a0uo7dq65UTUMen9eejk_aXkcBIas94tnDE5lqZhS9uiuAJakxpuxwqVzvzrrirgG6G1sNEjc-y6XsbCNFLYBE2TMDozsPvcx6rlRImuN-k-e41Eqeo4-pAWZDF85p76R8VP0rxIlS5R6yJ76R5-aaXChMBrMT7EVojDWmb1di5Ez99Jzo13zg44mJkGQqv18c-EHEjxLjb1Iua-pLUoqEKBIagr6oq35UhIiBli7EqTOwddasSD4oqIYUiKXUXFZGsuOUO2kc5W3ezk2o-4GwwCfHcCVXVvWTb6D5_OFTSC9qrBmoxTu7g.jpg",
-      "posted_at": "2026-12-06T17:01:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T17:05:47.470Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T17:05:50.486Z",
-          "price": 400
-        }
-      ]
     }
   ],
   "coupons": []
