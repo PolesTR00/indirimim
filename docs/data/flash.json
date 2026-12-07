@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-07T09:52:53.336Z",
+  "updated_at": "2026-12-07T09:55:49.822Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Baristina Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/j_On4VeYXDMzymjlH9E7mdFJlFnCElVd3pxM5ANh0Gxbcuy4adphuPqoVwFMcMY9cn8175Yh4IIbB7EgvZ0VLTmymTE3DvjZNeBkCnSMwrWoxm1co5hXcaVyFfFVhMzBydclDHnt0kaqeDHvf5fG6E8BVfH0cDvq1cE2Jw4zvjYwFCVMjRBbHAEZnfWaBIZy78cl1kSF-dmNl0it0OLhw1Umdzuktv7vQj0YHsM2RvM-u9Z3E5y9XiA6zrikH7kCZPclrNNTHmB5qEIjiDDfbmXUfnBmnb1IzRWbTEERO-xPrlvrifceKWFDfjHvfv8xM0Es8SVZbkK3SscR0gqIPw.jpg",
+      "posted_at": "2026-12-07T09:52:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T09:55:46.810Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Yataş Merri Açık Yeşil Çift Kişilik Ranforce Nevresim…",
@@ -3432,23 +3444,6 @@
         {
           "at": "2026-12-05T15:50:48.905Z",
           "price": 32508.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Homend Grilliant 1340H Inox Gövde Alt ve Üst Sıcaklığı…",
-      "url": "https://www.amazon.com.tr/dp/B09TV3SH2P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 2997,
-      "image_url": "https://cdn4.telesco.pe/file/pj4KzPUeIdQfmOO_V1TnFIhqp7_3_J1sfH0GclC9plmK2edNtCjudQxuyyIRCxk9qE4GXGdaVhU1jUmoVBIfJnNceGGRqqSHXX8NRBYiuXl73nWqjRTk5i40T1H7n7rH07gMd5jRa_IsczYlBsU5r4TUgU2OPkeeUl2XEbc5OCSr83Jd5ABPJwa21dSRxXcRDQpmL5if5ynNX6JMYcuxlMHWX_k0qbFHWEwbgvth3pbK-EywOERvXO0wb01JBN4FqvHCsHZPdxjaGSYjJlHdCqwgEYHVzXf5G_6gIPyuGG7SwUxKsZiroc32ANnUPzJk3lmq6N4LumzXsUxtsVmnXg.jpg",
-      "posted_at": "2026-12-05T15:48:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T15:50:45.897Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T15:50:48.905Z",
-          "price": 2997
         }
       ]
     }
