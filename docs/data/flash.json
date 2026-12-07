@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T17:31:06.626Z",
+  "updated_at": "2026-12-07T17:35:47.599Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bingo Sıvı Deterjan 1755 ml",
+      "url": "https://www.amazon.com.tr/dp/B0DW9CVRJ2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 136.48,
+      "image_url": "https://cdn4.telesco.pe/file/oo7QScBORXjnt_QxzWj5rbRMxmX-mOj_8dDIxfYpYFPctU0lL_HfqQoUw1m72IDFlr9wm8wFnzM_K4yZaC-QDAc3OifnChqCrNfk98ek6N7txWL87QQAcamTW0WpGV8JV97e0tbxZDNzo4dIpi1_fUZkNqTZvec2RfxpqGQMjZm6r6RAvQ0e4SKmXYiIJpzlGhnYfivcNBmhXwJybBbxFNq-96R1LGsyXkcbrP9gQfHcof2sZgpJpUoz5OZSm-JRJGxV5FKkEJLPNDnYlvSjHKmoQ5OoASGYdswUkhZegYQr0A5zFiH3fCZZLdUm0I9KUPHFh24GidoE6GfzLoIYZg.jpg",
+      "posted_at": "2026-12-07T17:33:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T17:35:44.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T17:35:47.593Z",
+          "price": 136.48
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
@@ -3412,18 +3429,6 @@
           "price": 5000
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Daily Collection Filtre Kahve Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B00R04CAH0?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/WlTDOD5XNnGfnMrADU3AlUlF1l9Ocuz1v13O_2rmmN8R948SbYX47XOQKXxg_GnA4vdzBCLONzwHDtJE5tDvMxD9vyVlEjR4s7Wq2-HL2uDU3u0MnJrlwHfsMzgWmnpJUqnJeF1VYImZfdLnb92HkdQlxCP3qfTBdGdM9b4fyJQLNubO6llmOQsLB0Tsou9OfOraKu6AZChi_nIshpUUaS8M_QrXvep6tJAS7mYqT3YOqehi9LET7dfB9gv6c7fc25lFgLSqcKbP_bRVm2B27-io3ceKM18pfv1HZ1EdQt5IRuZUIXA6aZ4r7fdOdHkzGLYwR8tmMyggwmxt556bYA.jpg",
-      "posted_at": "2026-12-07T06:00:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T06:05:54.449Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
