@@ -1,6 +1,188 @@
 {
-  "updated_at": "2026-12-07T07:15:50.290Z",
+  "updated_at": "2026-12-07T07:20:50.693Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Tchıbo Şarjlı Kahve Değirmeni Siyah",
+      "url": "https://sl.n11.com/n/vD6bh46",
+      "price": 1249.5,
+      "image_url": "https://cdn4.telesco.pe/file/AaR2IW47ZDSAmrKRyjkqMGoz4J2utLuwHMo7ER1i4PuO5ZdRh0N0vgcVa7s8wLpL1k1NyHOgV9yBX1brnxK-8_AzECQbSFBrVQSZ1xngoOiOCCJsRZMjfLUFvEp7PuqxtAf-XZku7gGgeFNoCc5M3STYUgSDv7mHJY8gjQiyKSFGy5doadwxZSFwfGDhT_fumAkCKRr2-JTwza4_WS9tO4Fh9oAwFiNwi_YyzSc4sR-V5gyVI883CBJmuKrqHzlN4nGlzRimC81qDzhMA2OY2PEMmj40JHZ4gCdPj3byPjP4kQgC006OrDyaTVmesVf9NKZ4Gls3SPaDlWXbj7y_tA.jpg",
+      "posted_at": "2026-12-07T07:17:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T07:20:47.677Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 1249.5
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Ds Damat Regular Fit Erkek Siyah Pamuk Karışımlı Triko…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194814-e85af242",
+      "price": 389,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194814-e85af242.jpg",
+      "posted_at": "2026-11-26T19:48:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 389
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nespresso C62 Pixie Kahve Makinesi,Titan",
+      "url": "https://yakaladin.com/firsat.php?id=20261126141200-1771fb66",
+      "price": 7289,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126141200-1771fb66.jpg",
+      "posted_at": "2026-11-26T14:12:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 7289
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126133039-9eda6f9e",
+      "price": 369,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126133039-9eda6f9e.jpg",
+      "posted_at": "2026-11-26T13:30:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 369
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Karcher SC 3 Upright EasyFix 1600 W Dikey Buharlı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126132622-a4062acd",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126132622-a4062acd.jpg",
+      "posted_at": "2026-11-26T13:26:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
+      "price": 44,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
+      "posted_at": "2026-11-25T13:34:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 44
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
+      "price": 19499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
+      "posted_at": "2026-11-25T13:32:32+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 19499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125122559-76601e6e",
+      "price": 845,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125122559-76601e6e.jpg",
+      "posted_at": "2026-11-25T12:25:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 845
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Bargello Erkek-Kadın Parfümler",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205643-6de023be",
+      "price": 233,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205643-6de023be.jpg",
+      "posted_at": "2026-11-24T20:56:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 233
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Biogranit Dide 2’li Tava Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205642-59428e62",
+      "price": 649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205642-59428e62.jpg",
+      "posted_at": "2026-11-24T20:56:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 649
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Fındık Dolgulu Çikolata 300 g",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205625-26dc770b",
+      "price": 150,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205625-26dc770b.jpg",
+      "posted_at": "2026-11-24T20:56:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:20:37.617Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:20:50.687Z",
+          "price": 150
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Jacobs Monarch Gold Granül Kahve 150 g",
@@ -3249,193 +3431,6 @@
         {
           "at": "2026-12-05T10:10:52.191Z",
           "price": 2990
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194837-e8cee6b1",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
-      "posted_at": "2026-11-26T19:48:37+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T10:10:38.854Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T10:10:52.191Z",
-          "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194836-d537e52f",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194836-d537e52f.jpg",
-      "posted_at": "2026-11-26T19:48:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T10:10:38.854Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T10:10:52.191Z",
-          "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tchibo Barista Caffe Crema 500g",
-      "url": "https://www.amazon.com.tr/dp/B07RP4Y2FS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 534.1,
-      "image_url": "https://cdn4.telesco.pe/file/hMuCBPqBNWz1X7jh7p8hMTRfpIOxxThfg2zd5dP18WuY6eZwYmKs2_veds2DmJUkRRp-gj9tHTMmmA-i9kgKrlezIVE0teEgc5Lg3gh3-K0jOORXYh-Ca65eythTMVJfvYPGOsHY4HzWSfukKAsjiFsNdkAy2jSgI-HZr8lKOHW5fWchzYMovUXQKp5tdUu73yolOvSB1VSXOKZI_-Z9kFrxsxgtbRNyVWSmZRwoD7kttLIFpsZnfebvIqk2hEImfe6-7f1N1lVrmYMt_i9tvQKQVYdoMqTbco0enff0xeAtyAANWxShIRj4ZJHWLnwAWtf21WTZH6t-Qfqth5VJOA.jpg",
-      "posted_at": "2026-12-05T10:02:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T10:05:45.624Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T10:05:48.636Z",
-          "price": 534.1
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Vacuum Stein Termos Bardak 0.7 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07PYNBYMY?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1110.89,
-      "image_url": "https://cdn4.telesco.pe/file/XBs33e_SmD31gJuOPQFo7JAgA-QlTRx1UY2m4Qq2zn-sairfcZnriUImsFImIfoIG2a4NqUoy6kJhsh6DefvahhiUMoVkhtIv0l4QdpV-IJ4e9sRFrgVVzVtyEIB9uDaK3ZYFumoYy3UbGbIP5CQ58gTSVHIOGf_BsfEm_R7nDAzJTnnhhrOEBhPvcQDwTisgsejz_qC-FLwYh7M6Jm6axk1VQbm8AGeD-dlrjtVsvHQedX2qWo5WncO02lgMRn3JfbbIBd6kI9vUH-S1epB6l5XSotqFomM4Ns3-vbR57vlbiC1vMO3K00TuLVda2H8Ah-M9ybf7J6KofOXEXvYpA.jpg",
-      "posted_at": "2026-12-05T10:02:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T10:05:45.624Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T10:05:48.636Z",
-          "price": 1110.89
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quick-Flip 24oz Termos 0.7 Litre",
-      "url": "https://www.amazon.com.tr/dp/B0F5X47KPC?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1085,
-      "image_url": "https://cdn4.telesco.pe/file/hW0MBoTO-kF4aH2_NkswzNciGk1pGN0CfsPs_XfSqbm_1G1MClVZAxcjPij_KBaaxDc9PWLpZ3lZAz91Nm3-PwpODaSxdmY5DPZmaiEAZN6xjZckyxQ86lxXvXJBwdtRQUO_rvztrl__HNUo8zcBpKD1wa9Y0yAgMRhgZ73C8LQjAtnDfcdcU-mFAtHtDEyGJNY_lB7c0vNRZAE4HBEAGpkHuiZGS6983Ld4Cw5vf3LBsOMomoPkaw8VmOZY_bmDJ0JoMmT9YeY8GXBV09MO7OFoVtyP34LwynxYp937wowVL7vTasFleBTIuppNbUZZfG_mO_cmCJ8wLI69JBub-A.jpg",
-      "posted_at": "2026-12-05T10:03:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T10:05:45.624Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T10:05:48.636Z",
-          "price": 1085
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Homend Handmaid 1965h Inox Çelik Bıçaklı Blender Set",
-      "url": "https://www.amazon.com.tr/dp/B0CMZSC4TL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3628.99,
-      "image_url": "https://cdn4.telesco.pe/file/Um_MC_Ss1N7uwiYq1TcLX2GlMQJ-BMV0WQ7q_lAKrDZofM_LjbjV5x0D9jUXCRJcU4w4ODTyzrei9jxYd5Hq6FeJk63vXMiw_IRfsM2SJq0PEwrVWDaWEqThpM80X0b3yVDcMfN7aexvl0yuQQFIE0tK6MiKioy2RmLN3ZZP7T1jcVkoV2DSNqkuXidhbU8APbUGM6nv2ouLcBZb7UBRXX6BU5RI8J201eAFFy5wyCzllhG6YK65Fr69VkehC5evuF4R0OHcuvfbbZ6p67iLPlc7t-28wPGCBjAg3vs7Lw31cS1Bk1ziD_a5UaRPOYQBOe0tkq2_tiL1Pz2sS3zk-g.jpg",
-      "posted_at": "2026-12-05T10:04:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T10:05:45.624Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T10:05:48.636Z",
-          "price": 3628.99
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Züber Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194834-07c490b4",
-      "price": 500,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194834-07c490b4.jpg",
-      "posted_at": "2026-11-26T19:48:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T07:01:05.234Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T07:01:18.359Z",
-          "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
-      "price": 484,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T06:55:31.493Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T06:55:44.512Z",
-          "price": 484
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
-      "price": 275,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T06:50:38.560Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T06:50:51.669Z",
-          "price": 275
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Özdilek Ditsy Havlu 10 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194816-066d17fd",
-      "price": 980,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194816-066d17fd.jpg",
-      "posted_at": "2026-11-26T19:48:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T06:45:48.062Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T06:46:00.979Z",
-          "price": 980
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mert Helva Bayram Mert Tek Kavrulmuş Fethiye Tahini",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194815-f2f7d312",
-      "price": 393,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194815-f2f7d312.jpg",
-      "posted_at": "2026-11-26T19:48:15+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T06:40:40.565Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T06:40:53.654Z",
-          "price": 393
         }
       ]
     }
