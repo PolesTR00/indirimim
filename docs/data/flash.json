@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-07T06:05:57.465Z",
+  "updated_at": "2026-12-07T06:11:03.264Z",
   "deals": [
+    {
+      "store": "AMAZON",
+      "title": "🎟️",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "price": 5000,
+      "image_url": null,
+      "posted_at": "2026-12-06T18:01:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:11:00.250Z",
+      "coupon": {
+        "code": null,
+        "text": "━━━━━━━━━━━━━━ 🎟️ İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T06:11:03.259Z",
+          "price": 5000
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Homend Steamwork 1167H Buhar Kazanlı Ütü Siyah Beyaz",
+      "url": "https://www.amazon.com.tr/dp/B0CF1VG3S5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2400.82,
+      "image_url": "https://cdn4.telesco.pe/file/H49UbYiHmuXI5A-xM8K71N_3JmosDTfHfbtu0wsVfXMVGPC8yMKcgmV09caO0lu7iuzpLNZBipmZxwtrwHtPnknkMzzVxKn2PeIqBiwjZOlslysfTYt3zs2l4E_1v5Ck0RvyESil5Va0q46YazmQYuMCSSc_j0xjHeixzW1gLa8yLdXcsjzSFnlzGG-o50Wg682xitXrP1cw4OZ2GNJZeURZJMHxaDs-u5eFkZ0H8miHEE76sUqZibfYfTd3P6AszTvg3xERzbaxd5Lg_541glYVdS2cbEUhSSnPC8hgHZZXun2Svu3S2rdfAIQpedCPE0DycodKctAOUjlGabSC5A.jpg",
+      "posted_at": "2026-12-07T06:05:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:11:00.250Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:11:03.259Z",
+          "price": 2400.82
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Viofo Tüm Kamera Serileri için BTR200 Kablosuz…",
+      "url": "https://www.amazon.com.tr/dp/B0DR2W395T?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 930.5,
+      "image_url": "https://cdn4.telesco.pe/file/juFKdFaLYBi5I3CykbtPuvELT74tsusTaOzNqo59h5AemAHE3m8FslEpiQJ_EzGnO382uEHtyTC3zo-D73MzisWgoEoVBGJF6xH3WLmuaaN4vFEwVNyStyhwkkbvJ8FrazkLxlYtChSLkTxcGfI82ADND1veKWdYvDFwc9TqnUaQD_uu9kFh9jzoVjKzXN6L32tDOUAUbAzPRZefCzQYIBUjhQMfKCedIEicdUZB2lYsIO7-2rA-1QwmnEI9RSZdsHLml0fs346WLrp8zNlzX2DavlyD6DujzWNnQWa1yRQmdxQW4xw4_nL8g_9pW33LshKrM2eeuXgXGEqzFDoOOg.jpg",
+      "posted_at": "2026-12-07T06:07:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:11:00.250Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:11:03.259Z",
+          "price": 930.5
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS Prime Radeon RX 9070 GRE OC Edition Oyun Grafik…",
+      "url": "https://www.amazon.com.tr/dp/B09BLBG46B?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 40278.97,
+      "image_url": "https://cdn4.telesco.pe/file/d9AwVj5xNIZIK_WdKuEr3f5bnCKXm-0jw91DlvAzrj-L9r6Xr1IfjWSE0cTW5xIlubQfeHOm5JHI9_n7rjej_eQR2MfVHFhYY3UK-JG5hXIs8fqcq2g3ukJMB_oVQVc0Zj4oPZZvq0wE-kso9GHZqb4_xmuBFp76KOOLodPzCqAKKpTBsvdp2pudf6REJiZtaIeUCUX9lWGvVkBSZzfHf1Fv19Nu2Z2WGFr_pe3EW3HGkpem8PBZN6aGGAX2UGaj0ID-hNPicOIwa0b5lCzk6v9Cf8pjpl8WB6AQ7gE-qbQzC3emZzJU4DXBWZt6JvkfgEg7L57BZmpjqZGs-PDSdQ.jpg",
+      "posted_at": "2026-12-07T06:09:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:11:00.250Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:11:03.259Z",
+          "price": 40278.97
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Karcher KST 2 + cloth set 3.2 Bar Buharlı Temizlik…",
+      "url": "https://www.amazon.com.tr/dp/B0FQ642SG9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3669.89,
+      "image_url": "https://cdn4.telesco.pe/file/osFgswc2NYQO4ZwIQR-DI4FI9GFVY2dcPASsS6EfBS94gyGDz1Zsrv-KCLFEJLjr43oofXJIZU7Ahm3qZIctBHKyeG4PMEM6Lp4m2Br9-RTsFAlpBQTiDdVtVvvY5Nf44xCaY73szfGq9tyLVr3kO0ZWAV0BYsoAG9TOi3K4m9Wug2VfbpgJOa2eH8I1RK2Z78fOg2o8W4dii5M1bzkIUooSR6b3qI0kcKweThNP_rvVnA5IOoVDI1PAgN8sH77Gw8TYxJW_4CB5YzMicdaJW8AullunuqjQpswLd9n7sNPjEOrihCGxFmpgjJQGjcC56RvCFabPoUFvtpXKBSGw-Q.jpg",
+      "posted_at": "2026-12-07T06:10:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:11:00.250Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T06:11:03.259Z",
+          "price": 3669.89
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "📣",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "price": 5000,
+      "image_url": "https://cdn4.telesco.pe/file/sj5se9dZLcaKpBXtGhJcJmBqr4UfsP2awAhvwEPbcy1qnN_Iz_ayv-kWIrQgibBwv18xs3rysiQxTeALSWoMCvswKCmT4WkHsI9ib7pKk5mNM25vWNGBO_YLBRcBEdnTypuNVqtsGYy6Zq3WwA9zx1NhhcwZQb0_V40B75-4HzVr11AhPCARFmKdmO_6ssHrkSsbQlFNZq-Qi8GfQkYDtiWkMMi32PJxL3O7waZoaiT4Zyay9SAVtwjNTn0OZncNRtRjs83A9lBLemVPSeQjxYayQHhVFBMcPMEhggMh1Kh6tfDWSigDiRbzpqfYhIAta0k7HYTVlbS47L8a2aRhVQ.jpg",
+      "posted_at": "2026-12-06T18:00:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-07T06:10:57.020Z",
+      "coupon": {
+        "code": "PARTİ700",
+        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T06:11:03.259Z",
+          "price": 5000
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Daily Collection Filtre Kahve Makinesi",
@@ -3303,108 +3411,6 @@
         {
           "at": "2026-12-04T20:01:12.329Z",
           "price": 26.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
-      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 5537.26,
-      "image_url": "https://cdn4.telesco.pe/file/fqr8rnjZ7Yinw_wegCVFpKnFuUOaOlFm560k3Qgjpnco6o6nxAaKGe0fqry7Qra1-AilmPjQxU9_uD6K-Qr1yFKWELVJVQXGrPs1Y0feSGEISRhgrs8cy8jDdt57LwhMJLnG9rz-tkjQkc1wjNhb_We3UuG1wzRV3UJh2S1VSodTr4QV_e6BL1kw7KJR-nAuZtRYWFhtYfX_Yw2TuVEhBJJo0bQGh5o2rqy2MLY094L8F757o5vNSShtHKX-Lt9sWSbZ0sF6anK4Ong-zI6zmkbKX8wjFHy3h_xyAf0CbO4WKMKGwzrZMC90SwFt9-g4phihtDVguyVMbVOmlCV8DA.jpg",
-      "posted_at": "2026-12-04T19:58:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T20:01:09.321Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T20:01:12.329Z",
-          "price": 5537.26
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "COSORI Sıcak Hava Fritözü İkili Isıtma Sistemi",
-      "url": "https://www.amazon.com.tr/dp/B09W5G56D1?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 2657.06,
-      "image_url": "https://cdn4.telesco.pe/file/n8oF1pR2eyQB6gXFsxCjSTjU_veyRqxIbfB48IBsjv8WDG0H4Bb0wvjGM2dO2i-bojFLW2Cxm-JQwllvqmzosYrvTaD2vVKuDWGFrF2F7FWjK3AHLIXFYCv3innGk6dSunqeSiE7aJZXm5bvsj2vBKFp_0YhnOiBPa6W45r7K5Y1joiqa5-Dfg6vwpOj4bplbJMH4oCGjlhVGhh6T6tS7-7YZ8N-ghDbmX2H87bjR2zbAEEQ85wEhm9zqcM5jJHIPD8F8NeTDQQbQRLuBsh7bjeQLn-MSsRcmKzOZbUzFJpuLy0PheyQ2QwBEVQ1I9EU1RRUdDNzi_PMpDn-FoQjNQ.jpg",
-      "posted_at": "2026-12-04T19:58:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T20:01:09.321Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T20:01:12.329Z",
-          "price": 2657.06
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LENOVO IdeaPad Slim 3 15IRH10",
-      "url": "https://www.amazon.com.tr/dp/B0DWXXNMBB?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 17165.55,
-      "image_url": "https://cdn4.telesco.pe/file/nilG8NxY6I_Tf6SUqNymKLHle0wD2fhEJ3mg4R0UInSP3rDIPwTRQvbhj6NLT_hMNC5f70ow009R2CkMuRf_6HlWMqcOedTfu5TJdB9gbVGEJs-tRfpHbyOoHRBMH-0GSBfUhPwD8Kluh-ll1netZBCGCgeQG2n3lBLXwDQLnNrbFni2ag1nWJEgoEw8X9ERYaRRKjAFN6TGWPR9vSL5ffjAyJzNf0KduCkMfJ6gyy0CXY-pVemDLuVvakmZVqFyxj9Ib7C3YrP-q6AyvLV4Nm8WHiG63_v0XXLVD1PHAwH-QvUa4aw_iWE01NcFHmRgIbGgseThu4Om_GWJa6DTHg.jpg",
-      "posted_at": "2026-12-04T19:29:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T19:31:11.580Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T19:31:14.587Z",
-          "price": 17165.55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher SE 3 Compact Halı Ve Koltuk Yıkama Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0DBLD211L?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 6994.6,
-      "image_url": "https://cdn4.telesco.pe/file/iY2Ayi5aTYfLo3d8ytCQ92BioOYauvYKhRWoeJHieOONvMZGH35ilpaxpT3Cjy2U3UuaMG6aM-G-qSqCEpNVjw0FJEn1zbJu_9Eq79NbgvC4iqaJsLy-1PsybIk5Atls4zYYb0lKbhMY-7vlusoPn1i7Fxas3bunsni0xkjOa713PqhRx_bI9m86p58pFu5EIGlIDNnpuBV213c0Ov7JwymSu_FV2eR-CLNc_Xo-rkF63jx-JNjRLdXE5YoxzKV1oXAzK8QfQqt9854vrs_DKgEwp5lM2EwtL_mu6DF4a5I1rfvsAJ4KyQofmU-8dYLylrubszlJG6QbdAqRRJySPw.jpg",
-      "posted_at": "2026-12-04T19:05:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-04T19:06:02.528Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T19:06:05.540Z",
-          "price": 6994.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fropie Elma & Badem Granola 360g",
-      "url": "https://www.amazon.com.tr/dp/B0F9TRKGP1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 64,
-      "image_url": "https://cdn4.telesco.pe/file/isFnTEd_KJcziz28ikJsUO_conR0VDm5TN12GgO_HJCdcDTdGYh-JzVmPHt4FU8-Z1jcRGLUJyAyCulcicaH8dBbkDSFg5GW5L3ynaw2fhdq0XhTqCvnZ6kbQuFKS-5S3Bn5arfDqOfJMhx8hOkpKC99s_a9m198LKz6VW4oXcfUbZ31FoQze3L7Rg2768NreWTI38DysF7GceV0We1tKRjV3OI55EGtt0RW62P4DpO1jc30UbEw04aW5l2ORcRVX1JzxdrjXpmHOjZei3TiADC6-6-OhqSZ9GL-lwRFDum33c9sboW8qvsC0JhHPvEImFyuVg1D_GKbkPKAXtbclQ.jpg",
-      "posted_at": "2026-12-03T09:11:00+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T18:15:48.682Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T18:15:54.964Z",
-          "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf N Serisi Agility Dart Tabancası",
-      "url": "https://www.amazon.com.tr/dp/B0CP42Y66Z?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 423,
-      "image_url": "https://cdn4.telesco.pe/file/m_uyWD2dlhiL9t7q8F5yJNjchJny_fZ6kL0mXjoVB4mXQf5QiIe5TsuMMXlzo6ulhqXXMC3HcTEXXTAhIcxpoBjT1ThVsX7IEyjtfWMcp_3TyPFfDSO8EM1aFIFI4368nFvlFB-ZHJ1-u871I-b0O4LnNt04-NG15rWdfqtwuF9QOxJ7QEux6JmNdWAXqSNrMip-O14HQXkDvbvyzypEzq-mkm0kAULo4OSkMRbo6nSpWQQNqfdyTSNACQ-b4_tnOrz9N7H8EIg0vsADaKrEorjtQJRA-kircOa5KeIaX6xT41hMPKMvrCDRCbGF1NWwR2GX2d24iP85GvXC-3NfXg.jpg",
-      "posted_at": "2026-12-03T08:47:15+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-04T18:10:47.576Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-04T18:10:53.860Z",
-          "price": 423
         }
       ]
     }
