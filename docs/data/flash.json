@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T17:00:45.658Z",
+  "updated_at": "2026-12-07T17:01:15.750Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T17:01:02.358Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T17:01:15.745Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Yumoş Çamaşır Parfümü Mavi Şakayık 200 g",
@@ -3405,23 +3422,6 @@
         {
           "at": "2026-12-07T06:05:57.459Z",
           "price": 3014.06
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35…",
-      "url": "https://www.amazon.com.tr/dp/B0FGJWK9L6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 985.45,
-      "image_url": "https://cdn4.telesco.pe/file/ANVKVVqtnXWhtKm0b0vc-8kkFUAu64f-9Wa89tsGBkoOIAbz-lz25AFLZiMHuCPlL4JljJJnuWK2WZmbLR8PtDjEhyK-_iiExG9vLxVpAW3qF2CmcEZ0V467Cga1XOnrIuUEIGz2MhTDbR0ehrnmEbi_unQXeopVpImJqw0MOQKWd9Mx8DWsC1PCAECcsEnHxF7kTvou2n0Eyhwg7sFVyLk88975XKp82U5jhLS25NyVVhwqCZsLWS9qe41POLq2XOYlmXr0U8ycxuDkIVnSCbSBzffMUq4KDBiwdgplwR4ottCkVLJ852_Il-UAZGU3UCFmmo1SSCDv8vi8yv45Vg.jpg",
-      "posted_at": "2026-12-07T05:46:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T05:50:52.648Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T05:50:55.658Z",
-          "price": 985.45
         }
       ]
     }
