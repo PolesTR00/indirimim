@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-07T08:06:00.007Z",
+  "updated_at": "2026-12-07T08:10:53.337Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Razer Base Station V2 Chroma",
+      "url": "https://www.amazon.com.tr/dp/B08GKW9WTP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2763.09,
+      "image_url": "https://cdn4.telesco.pe/file/vD_tZ-tvY5jKv4_QPUgVtc3FZpTnM50Ta88CC5idCu6iyGU8eJuxAbNA-eb6EMdDPpN06J-ZpkIliZ-NFiJIAFiH22XgZ06MyEJmpIDwkVv_ukgMyVOYqJ4EznCFa_RUKyuwb2Bdhb9W_ti-7nqDAyFW-EL-OmBw6iiVNQcJJwiLYaJgHvcYKWUK0uKIt-LDZq0ZhVXiMp30nyO0FhE4W7-X44qe2Q5ZRMVrPSqkIX0ttaZJJAMN-HBJTSq3xWEjHGSi7dK9QVSkZkh-K9gYAu-CPiJfhZJmZJZc2ctAwna9EsoInzXWqgexuXvdwAb0MndJrTZW66nw8ugMx3QWxw.jpg",
+      "posted_at": "2026-12-07T08:06:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T08:10:50.323Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T08:10:53.332Z",
+          "price": 2763.09
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Razer Kraken Kitty V3 Pro",
+      "url": "https://www.amazon.com.tr/dp/B0FBWX8SPT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 9623.08,
+      "image_url": "https://cdn4.telesco.pe/file/o-fHmHKlkaUJthWlTUZMPdDDA1uoBrEYqhCYrdodAKH3P87xfDQ_xj1HTf0krUl5lUyhXEtoM3Z3g8gho3d1LvyQOf7zXuPLvDFmkdk_sz89fQc71HoNg7iSpADpLhTG7FnHL3zzq33Kq3yTOr6lIkMV5I5Xvo5W6U1xjULbd6eBQ7Qwg7sKSlh_1fzAG06GAYy0mnkU4L4ZlAOjnne-CG-1qsyjSIs7-I_QnzvOgfPAdmPy1fXOrTyOcBKAxcxa-eoXK2DRhZWIqVO0jlVQlxi6wqqZsJm6Ug7bnNIUxN7bnOZ1MiW2FMPPD2X666H1aqnerTKT3wK0zd2qfwMXng.jpg",
+      "posted_at": "2026-12-07T08:06:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T08:10:50.323Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T08:10:53.332Z",
+          "price": 9623.08
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Pattex Süper Yapıştırıcı Mini Trio",
@@ -3398,35 +3432,6 @@
           "price": 1536
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
-      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
-      "price": 3240,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
-      "posted_at": "2026-12-03T21:38:02+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T12:35:32.840Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T12:35:45.975Z",
-          "price": 3240
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HyperX Cloud III Wireless Red/Black",
-      "url": "https://www.amazon.com.tr/dp/B0CBQXGZ85?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/WVPPzaaTcnYXZ0JRiS7Rkjqt56xuvx7Lmgvc6FObCD-C1LGABJnmFlJ6loiBKK6L7RBzxevxBH7l0o_EVDxkDU3U9i5wasRPYA6U6OsBOUeaitqufE7km7p2pzOh1dnTymkQ43jA-C8HzY_UPA_jb8i6ALvm-BQHNoUNdd-6qOBn9NX1dSMbiOxGSWZZ2cCjE-3j26lIdQB9Yi9XSzl8G_hoz3KkZyNmTTPiGJ2aKOHf9Z-TB1fqzvdypPFe_pvUtrY2XnAtLhJfbxVaa0nRpxOlsMoyICJ0ie9GDFFowRVfMoDcKHOaYZTjU71q50k2gzAx2NmPpSRv_Vqc5_751A.jpg",
-      "posted_at": "2026-12-05T12:26:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T12:31:03.046Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
