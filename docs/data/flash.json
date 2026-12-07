@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T07:45:51.325Z",
+  "updated_at": "2026-12-07T07:51:03.665Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
+      "price": 949,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
+      "posted_at": "2026-12-05T14:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-07T07:50:50.115Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T07:51:03.659Z",
+          "price": 949
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Orkid Maxi Hijyenik Ped Normal",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-05T12:20:55.475Z",
           "price": 1138.4
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA Divecat V2 Lite Sandalet Unisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B097C2ZQTB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 436.08,
-      "image_url": "https://cdn4.telesco.pe/file/twgV5uMM_uRH-3JGXK1sbpEdgY1hC1RYTzOvcyM2vUNFNks3er6C2Uxu6F5W1_rQBgtpR_EI8U_n5E-ZZ5G_9w4bWEbAvJfA2_0QSSp7ncuVb6BaXur0ohtt8i-3SebIuf-qmvoD-bYA7GkzAqWSZBTeTfECcDzVDTF5rsk8rnuOY3HcG0NCAswAlv1myNU6migZ6SW2fV_do41ynqSYvWAC7dDMbr0TPHpiz6S91tamc36FKI0oyjLa-DM30GdEsGxpIiq7J7iOKidIqHpaE4ncDWax-J6Zkchn43cU0W16TqXZuJRZvehGgJcZaHEsXx00TFhWCAKvE68r97vgag.jpg",
-      "posted_at": "2026-12-05T12:15:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-05T12:20:52.466Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T12:20:55.475Z",
-          "price": 436.08
         }
       ]
     }
