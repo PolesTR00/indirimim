@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-07T16:05:47.502Z",
+  "updated_at": "2026-12-07T16:11:00.690Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Kiperin 5x Çoklu Magnezyum Taurat",
+      "url": "https://sl.n11.com/n/vD8l3NK",
+      "price": 311,
+      "image_url": "https://cdn4.telesco.pe/file/u93BpFjmk87ZNsn_hmhMou8Nx8BwDePDXgS-2dgiROUM7A6ps4xKaEKwYThUMcfUBZMEP6Ubyhp0wfCPhuLKWP3tLCCFhwIcnylzLMp6oFKbfAwrxbOcixEvbxK-W-aTTK3jLxlQIb9eFqiGlFgwEAwsoEZpStmRHQrY5xvWIZBu49Y4JMfWppDtXbMiwnmhLmAZy7oLGr7_SDsscFy8dI7-0XATpAqBbClQtnRuZchVKjpRjq0tFB-R8HNKiFyC2aC49nfwW9xTn2wQuJWB6erBCkDUZYUUE9lE51H6KwrBIw4mpzsxqanYBH0hSQLtNJbI8InmvcBIWjj02Ou5Yg.jpg",
+      "posted_at": "2026-12-07T16:08:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T16:10:57.674Z",
+      "coupon": {
+        "code": "VİTAMİN200",
+        "text": "800 TL'ye 200 TL İndirim"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T16:11:00.684Z",
+          "price": 311
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Yumoş Extra Çamaşır Yumuşatıcı Manolya 1008 Ml 42…",
+      "url": "https://www.amazon.com.tr/dp/B0GCM42RLV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/TfiUJ3rwLSdUpCy1O-TpGus7z3VSeg3Ws31hb4dFmIM3mmI3jsXNn2Vai6vm7HYF5D-mahkL2ozmz05OmJybVpJT8mUOCrenDW3WYEPmOEAGp6ZDEXtkKFu5J0oxZ3Qr7EU-sM4RcyHn94Dl0ZIaPpHeBJ3rNByEK1TcrjEtGKMHTl87Wsp6nDYMro3hv1OYuTHUj4-IRXXJ371bffPDg1vbN6fI9dQuevqKdu_Wr26l2lKLDc8oh9pkkeYMOHxSVL4Hux5-Rkgl65mGUsURHuFPrikwKv1VGMtFPT6HwV5YY2dGZ7H1Nj5hQzQ4brjOZ2cBQPdokXDrY-XesSzb7A.jpg",
+      "posted_at": "2026-12-07T16:09:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T16:10:57.674Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI PRESTIGE 16 AI+ C3MG-039TR Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0GHR81FST?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 105039,
+      "image_url": "https://cdn4.telesco.pe/file/S7V3mzTM6oGM6rVIstfmCk7sH7GqUZAeZAsvC4GQ1ZkIfhENrwvpNeg8zItpImeMrYxoZkSEfZwi6mkjGo8e7Fx0U7JeW_-wcETnmyrH41RhXtM97pd9_2PZFeJztHAGO9ry5imIupqBVJxKnjX6tuwP87Ht3zY2Zd5DQ9zVfuAX_NGs95KcVJ5ZuESPbj1SvwA1oJmaFGvQZLjfGw3wLviMAylial_9NjdnBq7VTy9S1JLAWBloiC6QoBZJuLGSZ-6gD8hquniwPRqNwkqz3CwIYJcE1DWFsX0b1PDYi6ddN9kf0aeLL8S6LmMstgxLnV7nYszXL7WqqIYdwDpmpg.jpg",
+      "posted_at": "2026-12-07T16:09:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T16:10:57.674Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-07T16:11:00.684Z",
+          "price": 105039
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Asperox Retro Beyaz Sirke & Karbonat Çok Amaçlı…",
@@ -1150,7 +1199,7 @@
       "title": "Bingo Sıvı Deterjan 1755 ml",
       "url": "https://www.amazon.com.tr/dp/B0DW99R2LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 101,
-      "image_url": "https://cdn4.telesco.pe/file/mM9FIV5GAOorSsOQIE2s8MsxLVJd4TUGLiVyPJ-02BzaTIkpjEgulQZ3RriI__42OM6Ms-vLuxT4CSMNT5KmGaGvknQ2fYpsyiJlNYJgo_jsYnG8Jpg2ILbf-mdsuuPsq5q3d9OUTm_e61rtEp3yOenbYH6l6e8fjetMGDnLjdVFqU1YnvwheZ4x3kWZ1bjvluySNb1uenqRKgz3rl7MGkkQqF7B9v4_2qLqroHc0F8fuGf40qpnrSnDItbnEu9z2NAr3SmtXWO9DuUQI1NCw90jGBzTRl4u6umuM6OP3pg6uyl-PIakdX_9GEfcByTXAciP6PMXiD3hT0o5tBYi7Q.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/WNWfVjeNtTxyoZg3eL7CoG646wYVEW8nxRW-z5tiwHbJn2v3zGCpO07p8AVn7iP7XTN1HVrxYr1G8kOXgUf4zo9BewwRhOGT1Lgxdv2M-OWGVXAKoMFVq_JboYYNDvNbJd5VcNo3hpBeTAY7xCJFchz1p0jBuqSl66fOYue_tVzWEl28soDYZ8wWiA2pw6gKuVH0lrE5OLeS9qBpzlVGczgo2y2ZaE161bhpaDmkQD6ZRSHi3Roohpp-J0YlJJ4Veh-7XbzxNNn-tdbXvjKTTaOD6bnnUGbSsPDgmoaqakKNyINwZjcMh-O0qcn9PRZDzmh0bFs5GhGPiTvBwBsurA.jpg",
       "posted_at": "2026-12-05T16:39:18+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-07T11:05:41.480Z",
@@ -3384,63 +3433,6 @@
         {
           "at": "2026-12-06T19:35:49.101Z",
           "price": 3467
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/K0PPIXAPmOB3",
-      "price": 600,
-      "image_url": "https://cdn4.telesco.pe/file/IqJ8pvik6IL29OuE8YrIqyhSCewoeoc6A6d8sta6Ay_iKvdzK__lCwL3fqYmBfKippwaNvuXFksmWhKzb2oz6DWkF0I3v-lPSOt0yh4ldo1RAWzNTHepfnCF0WMXbqs22aViN6WKg48Uv2jDuYLI_ZDXteIsDWrys3hOL9EcR1geTYTXGEDSNlnN8f_dX4CAT7Ca0SS2Yb-dB85pNn83JfTauRbjhPPKRe2mvba3jfGFLe4YF90CzwlZu-X-FNbX-lWWLHrGl-GMyF579zmk3lNWQFOveV4tNY7L54p0yOlWrKLNf7eM61e8u4V513RxBEaS40gh5zul6Pr0G3WMLQ.jpg",
-      "posted_at": "2026-12-06T19:26:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T19:31:04.700Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T19:31:07.706Z",
-          "price": 600
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/jbwDkSbSKPEZ",
-      "price": 1000,
-      "image_url": "https://cdn4.telesco.pe/file/lG_EmH8G_B7Bd3nZFFdtQ2TUuW8ctYN3AATI9ws597WiDfLPw54Y4M6IyTlZJIRSRAuqSDUc1ikd9yp6POhEYAiov4cGleQi1TSFMHIPdUee53EIFXSUZo0PMldL6ctkV3sOdkoBfETSP3jUc--aPCy94NzN0EUMFk5dRXaZKg6L5zCZ5yk-0Y0zPfXroQp9qer91gIQKqefBg2GfoVAqHUyUa49ijuSvhJBO2Bo_koBU8E32PXVuvDTP6_9cJC5bbbMGhpoZVFJdGvg66VezfA0wwMxvhB_qutUXVBbM6Ql1GltM0eWnczx5A9Mt77YaktaTvCp-b4dRTTVj73wNQ.jpg",
-      "posted_at": "2026-12-06T19:02:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T19:05:51.804Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T19:05:54.817Z",
-          "price": 1000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JBL Wave Beam2",
-      "url": "https://www.amazon.com.tr/dp/B0DHL93XCN?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1792.11,
-      "image_url": "https://cdn4.telesco.pe/file/EwnlyWJvRg_znyuvvrG7EshQoFCjX1qkkz5E0bZ3KU5i3wml54nOaUoXNEre5kAwbaqQ2ACOMuWGkeeRaryOCaPJJF6Jn6nkEgfHfYG_SuXeiue3lkOMPAQLnL0eXaYktdF0VRob3JMVuI9a2RIqVTY2ex7bCi1YgAPhu-FN-bbnVpCszNeyZX2449qd-K0cVR5faq8KXPy0jt2JFSe7QG-Ihj9GhR6Dw2Q1ujXxEP-FykLpN8TSDO2HZce6M9qHFOl4cBX9LwLA2oZDbEoFKfWvzxlDrXOQGGwReMctA1ox3804DSn-7Ftx4FWZanNGtgWfJ-CmWkCbItvlvLqASw.jpg",
-      "posted_at": "2026-12-06T17:43:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T17:45:52.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-06T17:45:55.874Z",
-          "price": 1792.11
         }
       ]
     }
