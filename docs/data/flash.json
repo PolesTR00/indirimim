@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T06:38:51.048Z",
+  "updated_at": "2026-12-07T06:40:53.529Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tudors Erkek Standart Fit Rahat Kesim Uzun Kollu…",
+      "url": "https://app.hb.biz/qlGLLQvZcDEd",
+      "price": 301,
+      "image_url": "https://cdn4.telesco.pe/file/uM7uSqaPonJ2cJjb5FxZA_FWhZDXFv7S6hrMgzsGOP4YsF_gYPWtpz4os-KPdIg-W8yPf02Vj7IpsH_eF3I9TZDzO0gXTX7377gaIJtMdpr1ZRvQjoZ6XLTl1F8gF8LSUaeRZNi4giP2UZz8zMm_8rSOOGGPn7zCIZYxJylL8B-BxBCObBjyoBdrvFf_cvMmRZ9cS-DqoDSAwhUegx2DG3P8LTOlhAboMGjQBR38fvkLxveXrOloA7AnWCuIOOFmtXm4Bnic-s4I-WF6W-mvD8X069zThhdnn08IC2y9z2TwD8b6A2fRT2u47HxqB2tcR4vw0c-AgDMfPhGhucO8Xw.jpg",
+      "posted_at": "2026-12-07T06:38:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T06:40:50.508Z",
+      "coupon": {
+        "code": "TUDORS300",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T06:40:53.521Z",
+          "price": 301
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Western Digital My Book 22TB USB 3.2 Gen 1 masaüstü…",
@@ -3391,23 +3411,6 @@
         {
           "at": "2026-12-05T06:11:01.558Z",
           "price": 582
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Home Breeze Soft Çift Kişilik Yatak Örtüsü…",
-      "url": "https://yakaladin.com/firsat.php?id=20261124164012-ce6d0e4d",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124164012-ce6d0e4d.jpg",
-      "posted_at": "2026-11-24T16:40:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-05T06:05:36.017Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-05T06:05:49.465Z",
-          "price": 699
         }
       ]
     }
