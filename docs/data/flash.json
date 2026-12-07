@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T13:31:08.873Z",
+  "updated_at": "2026-12-07T13:35:50.625Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/MznmBy3kFAgS",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/VWeHFzcbmDdJb1WdNaJkvNXDX90CJjqkHGMAFR_WZc6VY7ta_l5o_Twj6qxtTMv7T_YIBIdpBlXwwQ-vBO3PuUEaxFfw6nqpfOShJ-YpmxeoBjdYkGglYsljnN-h5JdJpjPUNBJRGau9Mo5ywJpOxUnxgtV8kt1mWSjMs2306Ft2NQrG7mD4g_5ZBabeYlMTdPHtzN0kaZSs0rZSlgndR5vs6mI7jYeN-5Thh-pIS_Cz6dgMZV0zQYzAX5goQsvHD3EvBZ9EqVxhQRtyvjfHd8i597qe3ujL2C-WkAiTrPt3WlFT5NL0CDzUEeRSd61MaPCa6v4w8Bxiq89_0X1Brg.jpg",
+      "posted_at": "2026-12-07T13:32:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-07T13:35:47.603Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-07T13:35:50.617Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Cif Krem Mucizesi Sakura Parfümlü Yüzey Temizleyici…",
@@ -3438,26 +3458,6 @@
         {
           "at": "2026-12-06T14:16:01.666Z",
           "price": 3299
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "TP-Link Tapo C200",
-      "url": "https://app.hb.biz/ATnyndFxnab7",
-      "price": 799,
-      "image_url": "https://cdn4.telesco.pe/file/BDBf7mCJz4Q_aSJrtmjZBcg2PQ5mwQInnhmHLWjcV4CstJje5RFrjAWWSxD6lgR0txj8t48XJSjL0MkKNpn2fP2jNUYOz1m70f2l_iCw7aeRSvLI05-GUVnKnT3OHbtonCIBiGlyV2IYTvkBqmdYvFdBFevAGegs1vUHcJnX5-6-_0VOLE_8KZOrw-SNErBV-sxsPQH3LlvOYBImdy7aSfXUFxDRz5kPcoG28ZqnYRkdrfze7JpxmsGa2d_Wof3pDvYQC3skbicQb6oThbb5_RhQNeaP56F51RMH3W130fIHZapVODpvgVGf3vkTgLIjjOsM74ZKtdUhelJ1bMl1XQ.jpg",
-      "posted_at": "2026-12-06T14:13:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-06T14:15:58.656Z",
-      "coupon": {
-        "code": "YETİŞ100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-06T14:16:01.666Z",
-          "price": 799
         }
       ]
     }
