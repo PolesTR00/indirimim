@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T17:31:11.987Z",
+  "updated_at": "2026-12-08T17:35:48.081Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson HushJet Kompakt Hava Temizleyici",
+      "url": "https://app.hb.biz/HUHobqvgTyPo",
+      "price": 13999,
+      "image_url": "https://cdn4.telesco.pe/file/dRq46eawtn8cvfZRVx-NHYz56YbEp-R_PjLJvXds6Zrszxf6sdVx-8TQLNbt9Z5t_J-acbg70SiI3igwqMVz6Dc0hdh7VmT4L0wp2v7oSENlJvErOtsiq5R6NsAjBBSqMVaZVwAAzmVL0Ea3aWycRt-Nufik7Z_HDQ3ff-k2kd7ZmqiMbbaM-s0ssA2JZ0O8YoW5RNtQ4LeC2gUTa_xrQXdekx1wd9XEllR0p-_B7w-VzgZ14jyAeJHZmssfRKqYcD0-Zs_G_9hrRgW45lSwGTaAw6aDeES8kvjIdMhqruZVkRc0H5QsR23Yw-1wpX-KE2ADvOs2AvxxIx29D6Ukbg.jpg",
+      "posted_at": "2026-12-08T17:33:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T17:35:45.068Z",
+      "coupon": {
+        "code": "KÜÇÜKEVALETİ1000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T17:35:48.076Z",
+          "price": 13999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SONGMICS Oyuncu Koltuğu",
@@ -3383,26 +3403,6 @@
         {
           "at": "2026-12-07T18:10:55.333Z",
           "price": 63
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "📣",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "price": 5000,
-      "image_url": "https://cdn4.telesco.pe/file/qTo6cbote7ShSBbHcW9JLvEn4VuP0ncCS4V6ZcJRRJm9uUjK7qlJL_Cc0rXNApaAKIEiai8jOCUjug1g3PFjrqQtXuf3XbyNAArvNv0dg_5uZFDSMNqoxoukgFDCn4t50AvnrCzQV4YgMhmCR1vQEm82FMk0W03332TkQ5lcUNE3C-pijLjxd2t9JE1yZRmpuuPThBQcqo-l1UKPQnLGHB7wpKKnDOZG5Z0TSUSCTgDQfVS704gxXmeZ0YCQSQmjEdWpHXzYht46tVwH3HdbMDGG4DpD8GFpMOvzQsqDMgzWihAS350jDnA8Hh2Q1hvPbrlhf9DW_mxT7pdPoSBChQ.jpg",
-      "posted_at": "2026-12-06T18:00:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T18:06:39.139Z",
-      "coupon": {
-        "code": "PARTİ700",
-        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T18:06:45.385Z",
-          "price": 5000
         }
       ]
     }
