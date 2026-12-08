@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-08T10:05:50.432Z",
+  "updated_at": "2026-12-08T10:10:51.784Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Lacivert Kapüşonlu Fermuarlı…",
+      "url": "https://app.hb.biz/lhHSuMqvlSLM",
+      "price": 1233,
+      "image_url": "https://cdn4.telesco.pe/file/rx3QUBF6LlRbbHnex4wIP1dMQ1tGx0gA9w7Eqqv5oQoSt5cC_NmyIAlrQ168GZvLrXBVd9DdoTnsLEC3s7E1yMbFUHNq4aUGa-mE6y_wSMWFpCVm5feB7YIaoht_BdwPftWVkGzb9oypRgaPDPtssnYZSsimhh7QLsv-5-L2NBB427p067GImzV60fiIBZsrTz3j2fOmb9dG3767ymjLVlJF4RGGOLnyx3fY8MNZj_XvspasXbcMfVl3R1E6Z0kKAd0RXwEh8jKy_vi6MCvJ77DKv53iOMTeVissLbdyALyTzFCGIaX_0P5pwcNkqfmH1_qjkP-ROlKa3Q5PFj9bfw.jpg",
+      "posted_at": "2026-12-08T10:05:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T10:10:48.767Z",
+      "coupon": {
+        "code": "KAR500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T10:10:51.778Z",
+          "price": 1233
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple iPad Pro",
+      "url": "https://www.amazon.com.tr/dp/B0FWD8J9K8?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 74289.05,
+      "image_url": "https://cdn4.telesco.pe/file/GaEQ7fCBw0wU5jPKd3OwEILWv1EMBzl7lzkg7SBl-5jFtjhLAtUG82gscB6mclW8is04WvCBknjJkKKdSoegzto8yh95DA7j-TUkOz5CYHxnfGRe4cgToPPj_mhEiegLcM6VlMsZrhUDGAuqCWedMRLnFl-HPpFGZAcCdgt_i4YJPmXNi0ukkd1-fYgfOwug0v9ZMB2kiGD2qt2feZxzhXJ4yJybJrbROb1c46T_iMAEkBiUap5uwq5wkF34oGuo3w2BLf8I9igcZ3MyV9Br80z6hdNM5AtQbc0zIj9IVwYSoqyFPTraHmxK3-j71Jd0UoTzDImAeZcIIGuSE6hqqA.jpg",
+      "posted_at": "2026-12-08T10:06:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T10:10:48.767Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T10:10:51.778Z",
+          "price": 74289.05
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Panço Kız Çocuk Kapitone Kaban Siyah Rahat Kapüşonlu…",
+      "url": "https://app.hb.biz/0KNKpZn1L2WW",
+      "price": 1028,
+      "image_url": "https://cdn4.telesco.pe/file/qs5vtKfgcRIGnCA99Qc0KwcQpone2BuJAAp57o-ikHUU3EZI1JowYChDOlSsCPAn5RLU7eqI3Q0TJkQsH-jd-ui7HWaQAU_IdDr6uFVAZqjXBbuluTWrMBoTQm26CwEPmU8m7jff-cE_wlBMTqnPGEGf-u9v6QE2_7lDYpZpcpHJ_45tJS4Ev1XJxDb3Tuci5OTqc9lqi1RBf8XheZ7ORFT4xwdSqzrqWZUbNGklc68dn_vn_QdZW1W2dFpvXNA-LQo4bjB2f74PQsKA3ckFww1K_sIClrwsHZvCPZaMsiBn4SAexx8GQuFaIfpGJxAdBcQOCinFCCfBCqxyj3KZCw.jpg",
+      "posted_at": "2026-12-08T10:09:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T10:10:48.767Z",
+      "coupon": {
+        "code": "KAR500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T10:10:51.778Z",
+          "price": 1028
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
@@ -3317,60 +3374,6 @@
         {
           "at": "2026-12-07T14:55:48.032Z",
           "price": 158.35
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kodak Astro Zoom AZ425/42x Yakınlaştırma Dijital…",
-      "url": "https://www.amazon.com.tr/dp/B0BSRN8B6T?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 12719.13,
-      "image_url": "https://cdn4.telesco.pe/file/UL0CHOVEGigZ-ZqeElMVSfCN_ffOBj9owORhfb3amlVvwDTHtF59JTI9iZQ0pz-2jg3VPGpWUT-8V0K5EZW4V3ebqfplW44PQyYgetMoNZfvxQs5ChDMxuoal3jUAatDj_NLsKFMzVtZuC7D08sKQmjFRAxqUuBDK-NTQmfY5Rjkbw_N-zUcKJMrf51b86fIRpMGSaZn8l6B0ii7wd3Tm-gccDXMHWMZ9t0o_OiBgM0Vr7k4p__vdyvzWpWatJ0y5c9-aZHbWmO0sOhfB1KAxvae9zogmIHGdYy2lNldfYKpmRwqWoggfWQVfbbe5vnBEdrCynSUqzTNCEXtRWufaA.jpg",
-      "posted_at": "2026-12-07T14:41:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T14:45:48.284Z",
-      "coupon": {
-        "code": null,
-        "text": "Kodak Astro Zoom"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T14:45:51.291Z",
-          "price": 12719.13
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Orkide 2520…",
-      "url": "https://www.amazon.com.tr/dp/B0FZVS6RM3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 146.61,
-      "image_url": "https://cdn4.telesco.pe/file/Th-Z5N437lQXiTwdKph5ibV9WVRtraRPkMjISw07TlpG0BDUnzmJwuKU0D-6sd1zNI5DkWa25zh8TMi-_YepyEZxXJz7Cxiqmbfk5hG0c0Bqw2NWocwQ0Ss7ojEYemSLZvMdR4NGDTg4leLwwqLG7jBVh8GyPt5BHkJX41cZGy3XShjjx6_5T2NNqjqCZHhkh1i2XMuXaUx5hyxoeSKnhcu7-8h3fwoKVQ37lztBz9WQAfS3NZQ15yLq21PXdaVrDSWbEN-ivpbKOKTfhVIKZyp0T6QAb4Pq943Oh2R5xpEtbl737r6x7X60CidfXmPPLdZKiW3V5ELh_Z_G3leTKQ.jpg",
-      "posted_at": "2026-12-07T14:36:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T14:40:50.264Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T14:40:53.277Z",
-          "price": 146.61
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Orkide 2520…",
-      "url": "https://www.amazon.com.tr/dp/B0FZVS6RM3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 146,
-      "image_url": "https://cdn4.telesco.pe/file/E-fZYx0cWPTQOuMVbf3vv7nyZwdFb-qYQ8oIE91uauaChODpwcsSZIux5yKXnTHUiWxstcOtYu9fQE_yKgmTOZ0uH5UJn48TOGXo7CmtazrMyuqij6GC7JZhARCbWVC8-3Oo61X-yHtqkYpMTteO78Bdn95mXGN52NyTTUmL9guMV-OMM0bkBHPXhVzkl70uaQUQy0uHX0x8wE4YU8LA3hiRQMsCDUeRtXaO1Ki4qvKY0lYczRUdUD2L_14N6iywijgw_G_eDxAfkudHyV-Aj8X8IlfYjrjJNB6N-SmzrjNO0F9Uo0Cvx8dvASKWMNKjYiXW7sNir97c_tY0HJibJw.jpg",
-      "posted_at": "2026-12-07T14:36:33+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T14:40:47.031Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T14:40:53.276Z",
-          "price": 146
         }
       ]
     }
