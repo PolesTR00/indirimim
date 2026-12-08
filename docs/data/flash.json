@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T08:07:53.207Z",
+  "updated_at": "2026-12-08T08:10:52.200Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Harley Davidson Colmar 025G100328 Kadın Deri Bot",
+      "url": "https://yakaladin.com/firsat.php?id=20261129145057-ed1a6501",
+      "price": 2159,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129145057-ed1a6501.jpg",
+      "posted_at": "2026-11-29T14:50:57+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T08:10:38.578Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:10:52.193Z",
+          "price": 2159
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger TH 2200/S Güneş Gözlüğü",
+      "url": "https://yakaladin.com/firsat.php?id=20261129144612-958bff6d",
+      "price": 2667,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129144612-958bff6d.jpg",
+      "posted_at": "2026-11-29T14:46:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T08:10:38.578Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:10:52.193Z",
+          "price": 2667
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "adidas Urban Court Erkek Spor Ayakkabı",
@@ -3371,40 +3405,6 @@
         {
           "at": "2026-12-07T07:40:53.762Z",
           "price": 6999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Eco Pratik Portatif Katlanır Kamp Sandalyesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261201095150-97ce7554",
-      "price": 284,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201095150-97ce7554.jpg",
-      "posted_at": "2026-12-01T09:51:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:40:40.357Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:40:53.762Z",
-          "price": 284
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Guess Guu1480l1m Kadın Kol Saati Metalik Gri",
-      "url": "https://yakaladin.com/firsat.php?id=20261130210448-74a2e032",
-      "price": 1281,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261130210448-74a2e032.jpg",
-      "posted_at": "2026-11-30T21:04:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:40:40.357Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:40:53.762Z",
-          "price": 1281
         }
       ]
     }
