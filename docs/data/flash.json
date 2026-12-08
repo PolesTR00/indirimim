@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-08T07:40:55.611Z",
+  "updated_at": "2026-12-08T07:45:57.317Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Züber Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194834-07c490b4",
+      "price": 500,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194834-07c490b4.jpg",
+      "posted_at": "2026-11-26T19:48:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:45:43.801Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:45:57.309Z",
+          "price": 500
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
+      "price": 484,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
+      "posted_at": "2026-11-26T19:48:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:45:43.801Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:45:57.309Z",
+          "price": 484
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
+      "price": 275,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
+      "posted_at": "2026-11-26T19:48:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:45:43.801Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:45:57.309Z",
+          "price": 275
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Özdilek Ditsy Havlu 10 Adet",
@@ -3354,57 +3405,6 @@
         {
           "at": "2026-12-07T07:31:03.419Z",
           "price": 2990
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Crema Çekirdek Kahve 500 g",
-      "url": "https://www.amazon.com.tr/dp/B00RLEEXMY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 352.49,
-      "image_url": "https://cdn4.telesco.pe/file/jKrhiib-LQcPHlmIBbJevTUWJVjKzKMgi9cqA1UMQ-L2R1cYXlBmwBgCW0hcBnc_TGw9N2LxS7Jx2Kq-0NPBolupIWAIu5wpMRHHs-uT_Jb48-P92otNNhnlkBmHRnZP7Z_dEQPnKOFpi4Y7kTtD9NSmYc8HHgxZlwSok-Y08H41JChtmOprF3RiE1ODPTH1mcKC4h6NHC4kwpxEHRfM6ZWj8laUfvfPMwj2NQVxQm1iXGpsVNQJXotuQGS3MURJS1wsjXIRP3__bjxPLwICoGG_cdEu7BQNi1zI8j7OFUe2ebHaQ5YlQcJTZQmOghwiE0l4XlkAaFpHDnKd5N5AHw.jpg",
-      "posted_at": "2026-12-07T07:21:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:25:47.186Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:25:50.196Z",
-          "price": 352.49
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194837-e8cee6b1",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
-      "posted_at": "2026-11-26T19:48:37+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:25:37.236Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:25:50.196Z",
-          "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194836-d537e52f",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194836-d537e52f.jpg",
-      "posted_at": "2026-11-26T19:48:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:25:37.236Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:25:50.196Z",
-          "price": 507
         }
       ]
     }
