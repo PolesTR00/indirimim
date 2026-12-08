@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T19:20:56.455Z",
+  "updated_at": "2026-12-08T19:26:15.230Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tapo C246D",
+      "url": "https://www.amazon.com.tr/dp/B0FMR6CSTD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2399,
+      "image_url": "https://cdn4.telesco.pe/file/oADasqV4C069moLM9y9lFXh6EqEF4uEWrhlDtY6PJVLyRROR5Tsf31tpTeiphu0cJ9KvHaEeZ9YSQ4nzANeOHsQLiw3PZqTG7J3a5PrPkRs-mEzlGGOMyWRDbVv9wJEnUqHjxFr9XAiWSOV6sel2mbJwbCl9qgBulQr1CSaSrhRMK9FjfXe9_zBWarNL-5twl4VM3TLskkj23z7AO_0wFwKrjnO69wt2VyaY51oDPs-SRS7FZHLbgekoLGDf5fQIjyg8Fx6lRlekIRKmxfsj9wYjsic1SfXGZM_6eJt61ccUzXCESXLEdYe9xX_fBnPTHbxn9XLOGvUjyGnolOUF2g.jpg",
+      "posted_at": "2026-12-08T19:22:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T19:26:12.215Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T19:26:15.225Z",
+          "price": 2399
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tapo C246D",
+      "url": "https://www.amazon.com.tr/dp/B0FMR6CSTD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2399,
+      "image_url": "https://cdn4.telesco.pe/file/KMi1P9A9HpaOzUVI48NblCMtNRZT_1TPROPiHuZ5GF3rnsDq0LcavpLf1p9M1i808LYQJOqFssR-pZm54OqfGttPjBZ-t74fji9CfEbiS9AafEeNbaIzZDijRJWgFw55EqBSLaPo0RobYxgIInNffgd3aqqr8OVetdD6RHnGZQTLPs1XAhQeQ8Ifg_h1-ih8cqts1pIt4zLAdip6qbrIR4IkUyIVlRKJkYet3l-Rx5Hg-zL6FtquaGLUaHaRnibufIGh2iMzt15th-RyoS7x487WKOr8LRdTeTVX7XOwYkOa6f1SMXL0R7VG_3c_TKxsx6LMEK6a8q5WUW7nqEFC4w.jpg",
+      "posted_at": "2026-12-08T19:24:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T19:26:08.901Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T19:26:15.225Z",
+          "price": 2399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Outwell Posadas Double Çift Kişilik Katlanır Kampet…",
@@ -3369,43 +3403,6 @@
         {
           "at": "2026-12-07T18:20:57.754Z",
           "price": 999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/DQFmYt4wrKouqK97niZTqTzkMBYLRaULgs6_OyWAyBBrPV5G7qJB0mWHav43nF8AksFUVWnU2hlv1juN1urQ4BZMCK7hvDYW0zEVRzZQvx1pUNH-yRO2MaXZvT3mcPNkqEpac7FAeKIyRtdT5vbqzbdIlicOEJlaS2SBtrfB09rlfp8w75Kj7s9XhiU0YCM7Lr4lzrc7fzeZsUiuhWO-ND7m522k9UwpUoHERaSmw6Edla251I9RUySRIMWI5Ijq8J24OA221t6clSAVE9phUsziwsfYl-w6WqdaiN7RJ3pkP3vNQkN7HSXua98g_52XdiZp6T6dk92mUIcSPwcglg.jpg",
-      "posted_at": "2026-12-08T19:16:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:20:54.745Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:20:57.754Z",
-          "price": 1504.3
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aryıldız Prato Krem Renkli Desenli Porselen Mug Big…",
-      "url": "https://app.hb.biz/FMBdOHeRIc3O",
-      "price": 58,
-      "image_url": "https://cdn4.telesco.pe/file/nqyFqjhdk2qGyw6c3yRDPLp2YDLrfatl5NAEXIf2-2BXVvPDBF_7PFkGOy-PuEarluYatflK1xw7OlJiq4-EfcAN0BFJ-EPue3U1V5DJEhNMtLa-E2ruuFDHe2PRJb3kVtMS7wvnYXfgfyDvcfM9R_0YsBP4kUBHdPsXiqGo6c-_q6e4RjILvFju_JdjcfojRdlHHTbMbDAaLNCVJLJ_kY4GVvGntwCrzAJ3VSdSLTU_yE1_gtb6FShYUKZiuSUOSlgt3REViRwrczJ4ChszVeUlG8t-REI7WdzjRKGTsCr-aixwIE-veWItyLd1J93QtqOI7SmUMibaB5qYi3Ahbw.jpg",
-      "posted_at": "2026-12-07T18:19:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:20:54.745Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T18:20:57.754Z",
-          "price": 58
         }
       ]
     }
