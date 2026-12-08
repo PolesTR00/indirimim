@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T11:36:36.588Z",
+  "updated_at": "2026-12-08T11:40:51.565Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Paşabahçe Elysia Çay Bardağı ve Riva Çay Tabağı Seti…",
+      "url": "https://app.hb.biz/cD3HpId0Noto",
+      "price": 390,
+      "image_url": "https://cdn4.telesco.pe/file/vI9fY2XXA0mjqL-3R6yOvjctk8MiPLrHrZ4Z86tJXtll_DIcfwW6_ME8SDCnX79YIZP5f0SoyHJTmoEP3ujujCRCnY8yceGvm1GJakJuS_sJVfxwzV3ibCsQqAm_LhvZ-hSbVnai1caRy2wq2odVAeTXfuBYYrpIwLD0VlYgotNGadKiizO7Kl_sfZx0BVleHcTb5LoGjFPlD8pKan0DVSDkh-MGBZ6Sc0tgbn3nCl1mLlPsiRcbnK514W-tPHjCQQmXJEPl6BteIUViVPpxE-OHfhoEX-Le2QF2mEUh4hhpKKKlVfu4BqJIt4rs2fzaYPlhe3-1nucVdj0mMKwl2g.jpg",
+      "posted_at": "2026-12-08T11:39:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T11:40:48.554Z",
+      "coupon": {
+        "code": "SOFRA100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T11:40:51.561Z",
+          "price": 390
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Canon PIXMA G2410 Çok Fonksiyonlu Tanklı Yazıcı",
@@ -513,9 +533,9 @@
       "store": "Amazon",
       "title": "Samsung Galaxy Tab S9 Ultra Tablet 12 GB RAM",
       "url": "https://www.amazon.com.tr/dp/B0CBHTHDXR?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 35508.28,
-      "image_url": "https://cdn4.telesco.pe/file/aRHV9nbou78Gs3I7YDGr4_FsL-3gpzRNYfbm-ni_nvlEwsVVaHn5krAlJyArAkhOYrc9MWC1KmIr4SUX4-E7jbA3KzEZuhMyfcPF5KTT6Xsnt1MJalG_2Jyi1MiXh1BGe4w7iSPNHNtAu1fVgjGcT-b-hO8NyMP5jat3WZcNzP1csIhMyxX16m-qBP6c3JWY_p7IkNsb9anaL2nOXhnN6JULr2I8A551mSi1vmP_t58OSKgO2IFU6Pq6O9XxfR9nEv4JNnQrOjo3N4ahKmR5Mg3TAG0Ai7zz9Y0ht9gQAkU6c2Z5moM15Hsco9G_sCAxOTM7lCk45JdJvSrJfa8O1w.jpg",
-      "posted_at": "2026-12-08T09:11:59+00:00",
+      "price": 35508,
+      "image_url": "https://cdn4.telesco.pe/file/SlPxAcwQSj41V0e6yKRnTly3b0yNvAClLw_nvxUopvvYIG_i0NDl6I4aoS_cJhR-ug_OWH-WhXL-c9A1pDKk-U8La7QHbpW6ic_msN2qbi5Ltlbk26n38I50HW6MbZNEypFRcOnRMAX5lYut6t3KQo5TkNjWiLxeCtAn-i8Vvxcp09lmHyCFMn2oYe2EXazPlzobCEXHxn5Hiz_tXkL_Zbcy2d_f9aP_-wjG412M6sTBrX-LYDqtD7mUIPHTgrTxXQkl72rTzIbTDhKCTuY2kLuIt0uvDsxldUHiB8mSN1UlMBI8eAxTR3XqCQzg6tjoO88Og8iMknSvlGP8hp0qOA.jpg",
+      "posted_at": "2026-12-08T11:35:31+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-08T09:16:07.869Z",
       "coupon": null,
@@ -523,6 +543,10 @@
         {
           "at": "2026-12-08T09:16:10.881Z",
           "price": 35508.28
+        },
+        {
+          "at": "2026-12-08T11:40:51.561Z",
+          "price": 35508
         }
       ]
     },
@@ -3364,23 +3388,6 @@
       "added_at": "2026-12-07T15:45:52.091Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Solo Ultra Kağıt Havlu 16'lı",
-      "url": "https://www.amazon.com.tr/dp/B0H4P4J8SP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 167.41,
-      "image_url": "https://cdn4.telesco.pe/file/fb7Qxi9hnbwjOXL1Lbe-c3DoiWvH0_onxIYEyWu1n0c1TuPyVAoCTthBdJUYAPebLSz19XysHX3U-jcSJuKXSz_Qbn196cXvmZnOeCDV8wDkIQ2kuNHysjpQxQAwBYi5WGStJrJM8lnyWY77MAeKKyVH-v4jWaNiZhmVBoscZhxiCL56Qx-z36ufhDMUtgNsF7qRm_DIKmBXg0t27E5yVuIo2VpmGfdBt5tAStqbEv7DnXF93oxgfEr0ZNy0V_cMKuqei1EU2ilZZOkXXW4T7DpPCueieKGmtR_n1nMavtn0kNs_MF0Lf9cFgbEMRZfSFiZDvmDozg0XW3ifmi_UKw.jpg",
-      "posted_at": "2026-12-07T15:32:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T15:35:48.225Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T15:35:51.239Z",
-          "price": 167.41
-        }
-      ]
     }
   ],
   "coupons": []
