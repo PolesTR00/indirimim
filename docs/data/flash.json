@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T11:25:54.848Z",
+  "updated_at": "2026-12-08T11:31:21.718Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Canon PIXMA G2410 Çok Fonksiyonlu Tanklı Yazıcı",
+      "url": "https://www.amazon.com.tr/dp/B07D6RH7HT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4999,
+      "image_url": "https://cdn4.telesco.pe/file/Mt-3z-apDiYO_0ZbuYvfYMgCZNvyLrJMCQjOe_qSbFNEMbRu1zM2O2I8yAE-5Z1FexJL-U3xP4vJyupz9jaPgamsy3mAYr8Ode8fh5YEW8E6Z9cI-RVipmvn6e_VIRo_4TJ5X3uAg3Y69VNDLI-fr-ZcrOvAYEqfNJyGAyZDWZqssgjOSfQRY9xUtz1GT3q_ZprmAGyaPN6kIhhLeEg_20SytWO6dbQ5nWeU2yKc137rETlo9A_8cZLIcBPnn23sOtx9dHmTynOR1b3hvfB8-UTSGi2N1zGYTUpQx014_kc4cFc5xSVlvPG4lfvHYdvBtZKnQYFYvhsFmw5qRty1ZA.jpg",
+      "posted_at": "2026-12-08T11:30:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T11:31:18.700Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T11:31:21.713Z",
+          "price": 4999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tommy Hilfiger H2285arlow 1d Spor AyakkabıErkek",
@@ -3364,18 +3381,6 @@
           "price": 167.41
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "WMF Gourmet 4 Parça Paslanmaz Çelik Karıştırma Kabı…",
-      "url": "https://www.amazon.com.tr/dp/B00ZVUZVFI?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/giWHVQPU6BA80e5SLvgyX9MxfixYefiJA745A8lEoUcDTgwINpqFw0ZVg0Jnk0NwKKeVo0lN2oivZEvjEgttGvF13KSI7NBnVpd5zdZrnr4vX8L1os22cc4qunXudn0I-cfrxdQv9qWz6R2TNKyLMCNckzjNYpuNjkcRPRZb-Dm36_xa_MG1o84sfmPOIexfuVRKHJFz09XZhbp-V0DHKs19hvFLoRpEAZZoj80wYPtsHC0ybBDWhIouXkKWi2sIgR3O0tJjWvOIpvqxzgVPEORt23vBTtuSKQt1FPjGlfHcbhV5G_BFh5v4nx2L1LoM60RuylnB6_cysandBbmURQ.jpg",
-      "posted_at": "2026-12-07T15:33:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T15:35:48.225Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
