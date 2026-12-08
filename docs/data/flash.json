@@ -1,6 +1,278 @@
 {
-  "updated_at": "2026-12-08T08:45:51.180Z",
+  "updated_at": "2026-12-08T08:51:08.676Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC…",
+      "url": "https://www.amazon.com.tr/dp/B0DYPGW2KB?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 39981,
+      "image_url": "https://cdn4.telesco.pe/file/PoTjAxZRM5fBPglhQb_J1BxQOaV8JZZ5GQ_3Qxnw4p72Lma2e13r0H4DXRrGP_z_-LYYKILA4jbHsol5h778rqcVfZ6jlBJ9m5jJwEs5lvZGQMX_0XjewDtZsAnR5IyXKMN9z5GcX8gvrQ-Jc-d99zhzwrthfRlWdDfbn7ME794Kp8U0Ba8iENjEfjv9rkQ3YTPqWLr5ALaNkpQf1S1DqcufTUfXDGDoa5xWkjzjlye1lBeW2pQ2T4E9gK1ew2rb6UyQgvr8UBHpysguLEDHlv-qxkhGpuFjfW2IMuwCjsjMX5oIqHP86uEOHsXQ2i3NNA1ffJ-G59Q5hgHohApLbg.jpg",
+      "posted_at": "2026-12-08T08:46:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 39981
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI Pro MP245V 23.8” 1920x1080 1ms 100Hz VA Anti-Glare…",
+      "url": "https://www.amazon.com.tr/dp/B0CGVB9FTB?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3224,
+      "image_url": "https://cdn4.telesco.pe/file/GcvVbii1hw2vT9ywbWS_rbSC4WJgWQ7M-eHLtFGEOcNucFVASiRRdAA3ryPCGsjgBlcKN0_nsk86-cjeCQalXOtzB7R_cbeWZp57sAYD2x9q--llJ3_1yI8Mzp8pqJ6hxQavq4kVMExOre9i6yHjwQUw0H6lLOBK07noe69qrKMzNwOAMCKZ1N0BolyuNAdIgA5FkWVu5sOLwybN1sijO9_B3JeyXhu9NMv_y0F1ew_qaL44PDyxe22kiu2MgOaLl2xfW8GVamzdY66zj_niTT_yYCnkloKhhl02ncfX7hSljyf8cfQLUbXVSk9Q-Y_hoWhHylpAnb0Wbbqrc6GMVw.jpg",
+      "posted_at": "2026-12-08T08:46:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 3224
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "VIEWSONIC VA3208-4K-HD 31.5\" 4K 3840 x 2160 4MS 60HZ…",
+      "url": "https://www.amazon.com.tr/dp/B0CQXCRQMG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 7699,
+      "image_url": "https://cdn4.telesco.pe/file/B20OBF672RIBGDOn6pvNFOkSqqSZi7e7RgsHGxCTdcUAhX6Wd3xpF7NOMgm9N3suQIptxmdTnz5DokfHAu5IsQOhDP1-0wUW7rvx2Pf9NR4_4-Bq0nQwDhPM0a7XKqtuZZSg4cvxsEAYyo_rCgyRC73GZt_wmWDMa2Ihiv2Ok-v84iBGnF6RDIzPprQmTJmcaXwiwot3sA1KabnfQl1IoJhcuK4JX2UbZTZxcEamh8VV_qjZ7EQqS4eXJIHdjGUCXYmtqVtX-t2bm9AtH6LJgt3zG9T8ffGVPbT8ns3BzIPoHPF-gu7m40_QU2ajh70fF4tUkXuiddBzcfIkw2eZ5g.jpg",
+      "posted_at": "2026-12-08T08:47:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 7699
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple iPad Pro",
+      "url": "https://www.amazon.com.tr/dp/B0FWD5QX86?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 62960.33,
+      "image_url": "https://cdn4.telesco.pe/file/ELTbLX8bpmUC8pRsZHmLt3IhWxZRX5HpTGMusznZJyilZZnBgZXy4itN6ussAWJbCWoQSo59URjIQlaV-qTejOFxKskx7hjzK6dnkeqx5Ptx9UR9RUiYLa2nQnQ2XOQFdG_x-fsgFTyjhmjSnY3S1klYj6UREwH0NJoGW4XTTAbepYavZwCddmzJgkk3Oj5YJIa9zULUkQZ82n8sbpv7IOYMiuUBkvdZqInUeHw062ZvxkvEL77rvVNQ3ZfpH2WtX9XrgI5T4sEFwemXoufNQZhjN_8tTvrJgYu50aZBo-IViIGEwSvrfaFTvDibFEEWXYor6Eou4-ucxC_pZVZwSw.jpg",
+      "posted_at": "2026-12-08T08:47:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 62960.33
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 1.5QT Vakumlu Termos 1.4…",
+      "url": "https://www.amazon.com.tr/dp/B07P6D2F69?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1401,
+      "image_url": "https://cdn4.telesco.pe/file/r0_ipz94ttIyQfyppWClRSoHb73o-ifSRGyQ20QrKfN3_ZaMWzTWx4NSslKAVuAKEPn7viIX07JS6yGv4s2aF9f7VCZKkHN8GUt_S0FddQu_aCiQPxzoLU7a_Mf7ciI1j0qC9nmrbaZd4n_wJBJwltoDArc9XdCp34GacHxmDbFvLbW8KYlLlfKZoCHRjqnsji8GgMcYKabkcoCtHF9oeSN7CAfgn8GFXjpAr8URAE5cJ2m7NaJ7ZOIIcXN8ty2_ZH-cEt6zY_GPAjr_pUc38LfkQdaZy3flaHGFZi75Iw5H0LQ-soYznUUVMQZqH5bPz2ZsoQZOSLWYEZcpfHLiLA.jpg",
+      "posted_at": "2026-12-08T08:47:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 1401
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "HIKSEMI HS-TF-D3 512 GB Micro SD",
+      "url": "https://www.amazon.com.tr/HIKSEMI-HS-TF-D3-512-GB-Micro/dp/B0D4VTY6B7?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 55,
+      "image_url": "https://cdn4.telesco.pe/file/Glav0Nc6nar0WHitTcYDymgfl69FDwYi2p_D-UbIwHuVbjdWCKYqDOWnnF9FzhOlVpRY5F_aYdm31NSlIFL-Hra36r3HAIxDyjnH5Z3Kb_4QMfAw2FjcCzyJMLmDnSNtY5RSzl4maHRhnT4Ar7cvDs8iAj97JO5XBqXNSlchd8QTSMCRmyVyHVRfSejc9v8d-4i9AIq6R6EXlA7K0u5hvnFhMzXdf3w6er_Oid9tQ2_aObD_t_PtTTHKy-yVCZ01D4wItZUsWsQp2iOoySwFKAODgVx0GVEh0ETZMNH2KnT4CnojPPF843STpSgz5A1fzbnAFcN7KKgvyWipMFr6Ng.jpg",
+      "posted_at": "2026-12-08T08:48:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 55
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "TCL 65C845 65 inç 4K Q-MiniLED Google TV Siyah",
+      "url": "https://www.amazon.com.tr/dp/B0CFYFMNTP?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 54624,
+      "image_url": "https://cdn4.telesco.pe/file/Md0iMLpxZYIig_rr1DAv9F_WCZYS8tNgE6bgnVhhu1pivUkQrsukvmEGUflG-DeMaUsfXzDnZtfm1qQ-feKPTjSyZ2K6gNm5bM31JTcfVJksKUy8h7HZ5jD3wEgW7PUY161htv-1jyByvhhCwDQME-tYyvWpGiJJLOTObmDmymkJo9UVopE15G9u-ffw163KarKzx-AHfK3vkBgnSrngiz0_RcdtSy5OxKKXpgbH9thc8e6HiIX-dK7d2-5FP35oJZuIo4IzPjw2SPYWpyigFhI6Jdqqe3ldTcUuHQfaii6DRsMJZyzBPR5SvidEfJ3tJhQDLWuP_QHB-D6Ne3mUTA.jpg",
+      "posted_at": "2026-12-08T08:48:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 54624
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI GeForce RTX 5080 16G Inspire 3X OC — 16GB GDDR7",
+      "url": "https://www.amazon.com.tr/dp/B0BSLJK16Z?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 60497,
+      "image_url": "https://cdn4.telesco.pe/file/grILdz3Ym6aqWVwqVKd1abKRpy9nojaQERSgpWBT7f2s6CCcbPJVMAzeUQVrGty8Dt_3asOyWaG-ztfIUkmB8QJS2aGYPr6S0Bvjb-1r6QhjQf6VhcHO6ejCUsbHWaGTTUTI_mBkrgbPmiQL3dti8KiXghkrEIfYhymCOxKKL1uuPQlmXE3xy1ObhtVAvBCbEJLWAOKjjptcvmT_gJdqWfXdMnxXS2UAm_2pm7r6HZM-ie5_hSBV9fdCtdH84xeld8N3XBlCt73eTBvkuzzWh6Cj6uz7HF1DP_eIcdBXcvLjR0SF7znYmBfg_wmfUT3TSm085dG08ZhBnRSuPmKocg.jpg",
+      "posted_at": "2026-12-08T08:49:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 60497
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Samsung 75 inç Neo QLED 8K QN990F Vision AI Smart TV",
+      "url": "https://www.amazon.com.tr/dp/B0F9LRN32W?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 134250,
+      "image_url": "https://cdn4.telesco.pe/file/Nm1NpaoK3UbraM1zcvRiaz72S9uxMbnQe20tQ02ArcD9u_TD9vWolwKnOtrgomLvaYUOS0hq7Sw00CCrGxDV_JLP3gZ567BGUG5-_TGaQ-wGT4mmOh9Q3ZwZl-T0WbYbYueEj2pfn6_4JgDyWOFVZwLCGIjx6Gmk-zwZyHlQlR4rryXwnUpNOkBD3Vp0FmpCAsPCT4JTCew8MAliDNOCNtT7lKROXBpCUhaa0TyWt4Hsf8V-owrvf1BGQm8kmxSdfnfNjQmm55bn_yh5hcKQjoelSUovkSyKLrML6JAqycWIupqG6A7U45Fg1ZvyuPC5jFrIoDXikFSRVHdRd-5fKQ.jpg",
+      "posted_at": "2026-12-08T08:49:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 134250
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GERONI MARS PLUS",
+      "url": "https://www.amazon.com.tr/dp/B0DM6DJJS6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 6198,
+      "image_url": "https://cdn4.telesco.pe/file/vIebjYR2u3ZUyyeIxw-Zmx-kAksIn7vA4qmnFvfyZXJvxyQFQIcyB1XH7efr2BCrF7GFfmO5WwF0mype1ikf3LWFCbsk5dm7yB0cpHZI1QB5CBVt4lXvozo8psslKP0v2oYuvgLepWRHLIeD7ftmQ_6tH7-IoZk2ikHgbyR-umGGZNL8onFpxN-D9e7AvENKUL3z2W9uH_Gro4PalQY1AE84eLvcsvxz1a9-zzrK7PMgfo9yT-4iBGdGrLfdZwTzTwN_l4wIWm6E0ehesygOvWzO6gaEDzTGyKpvQsWWs_pjNW5Vgi3W8KXV5RYcX_IkHYTcyYWiAWf7SsgYqQRgeA.jpg",
+      "posted_at": "2026-12-08T08:50:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 6198
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Canon EOS R10 RF-S 18-45 mm IS STM Kit Fotoğraf…",
+      "url": "https://www.amazon.com.tr/dp/B0B88KB624?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 39239,
+      "image_url": "https://cdn4.telesco.pe/file/VJLDqDLudNUy94TOKobsNKD87mn7cOhA1VFm6zA2VM2M5XKKmXqvZHm1CeWo15d-BweZePu2r-sBJcZL6143GYm0gQiO-Pczg9JBLiiwHkvZ_GhapN6DT4XCHhhGvXV7HmzfkXSup3JlVx5HOd5loanIYhcgwyuu460D2t3eaXB35GEBDi-YlTLnwnf3Di9zoyEke0snBisutK-DPC6xQr23FD6zKBl8keo2SokAvnoRJ7dmu2LRj9X_JyhDqe_b6GFwEqu6awX9rPb-MN7rOFMEZ5k1lbRvij9bm752xKpYxlPniOx9kLlN3sqzPYiijsSPHVLNQ8Bp4kSmE3heBQ.jpg",
+      "posted_at": "2026-12-08T08:50:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T08:51:05.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.671Z",
+          "price": 39239
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Jacobs Espresso Çekirdek Kahve 500 g",
+      "url": "https://www.amazon.com.tr/dp/B00RLFJF44?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/va3o-XIfct488hgVum8PSJ30Mt7QULGGzCHpGDCbjrdi8vxb-8_GnBdV-o5Ree5Gysz56nJZ_eJu0aoX7rv14V3FBGBIFXtLLaTP3pQgNfzFgADTdDDfnRGLGqxLuO4C6Pg2M94Ch8_68sGpMjR3dTURA1C5n_OOG_AcmyvcpeeAOjbvXgmXOlnGwaP0Zlh7RMJ4ldwv-21zUUu_SHgBmjiGzSOXWuHd2L7AOvdSRntr_0fu-_xBDP-8-nvVYQ-0kUTmIScWs-9wrlmzaxSJchDFfOFJcQZ5CFZ8e3Wt7vVQOFlroWlxe9lG7OASfW3EBSn92GXH_n3HImdgFXaIoQ.jpg",
+      "posted_at": "2026-12-07T08:11:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T08:51:02.335Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.670Z",
+          "price": 330
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Karam %54 Kakaolu Bitter Çikolata 60 g",
+      "url": "https://www.amazon.com.tr/dp/B08Q5FC7ZY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 40,
+      "image_url": "https://cdn4.telesco.pe/file/qk66SVfwOCEhLpUt7KfDQH2R2ZWjlEkBQs4oGZfgzc79Uzruj2uWkN5UB_-2pTcjuhbCw88evQXuoK2HJfrcNKfeXiY2Di904AUanWXJYVCbMNa3L7FlgkvJ-iSeBMMNuQggnXRl_puStvDg2ctulgob9zHVCdEJMkmZulg0Np8y7ZV4NKrtOWuL-rE6dX28au4YUFNV7DWJzgxNZzkQPFZyhhyef9ZRz7IlBIEIWAxClJey_hqqQa6OG0rldirOjmPj5Tf7DlcR4O7m0C1AX46YQI3qR8k9X64q3CiMEO-SnAYz9kRlERY03Slj_iy05Oeli1ChX_MLp91qEye8RQ.jpg",
+      "posted_at": "2026-12-07T08:43:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T08:51:02.335Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.670Z",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Seduna Skagen Headrest Ofis Sandalyesi",
+      "url": "https://www.amazon.com.tr/dp/B0B8D2YNZ1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 519,
+      "image_url": "https://cdn4.telesco.pe/file/GESmaOCBXVYv1czv7uS8_QplmCMkIh8UGGxpKJCHEqrXj4eCMg6s6N1Jp_g8C2zE3aRAX7BpAOX3acFXHFDMQLwDF1jVg_nVNQ_fN_IvgeAhWlQ-z6CKOc2yjSKmdBrkiXXOll3DE7eZowqg3c-oro6NmybS0pdusoA74pz6lPBT8ueBdvbYQOuoQDGqqmPqEFT8uXuSgFHeQGjCqcw5WH_IpRvn0naBh0jVoBWnJfiWKXT_R7MuHx1IDvioi-AP9jVYHRfFcfavXL8ftxmIjCb9sS4GiK3-Dou9OKDjysMVXgGtWrMi3zeRRNF4HZdP8AKuwLe535sSjd3R6vB71Q.jpg",
+      "posted_at": "2026-12-07T08:52:29+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T08:51:02.335Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.670Z",
+          "price": 519
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sırma C Vitaminli Mandalina Aromalı Doğal Maden Suyu",
+      "url": "https://www.amazon.com.tr/dp/B09CLWYV89?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 192,
+      "image_url": "https://cdn4.telesco.pe/file/sQEjTQr4GXCw-D6AIxRR1xEhJVhjE922utwx6f4o3RjYLGWZ4-5K5yCfKvA_s5G3E5gVnci3u_qnEifwV-52wqIFfopYBomtWyQlsfQqGgRxU3ZTDAjTn8_2TO5xYICaJFN2HM46aGlN0AhN1L0kuge7J4RjJi-icwoztltgp0gC-IO_0CGxIZdHZ8M3lbxWTt8bgwF4As4dbRQ175VKGMKUFIYIqJqVkpyJjULQ4xKHHr7mMmJRulyst-G7d0C1GRQGNiM3i7EcvCiUbRE8JUkfNJuu2SHYgSJ_OAhUsrnoOBU-ffoEEwOQ2PudU9jWYoDEvxk-EgJ68hu74B4gyg.jpg",
+      "posted_at": "2026-12-07T10:02:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T08:51:02.335Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.670Z",
+          "price": 192
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T08:50:55.106Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:51:08.670Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fakir Arya Mutfak Şefi Cream",
@@ -3113,285 +3385,6 @@
         {
           "at": "2026-12-07T11:15:52.628Z",
           "price": 142.35
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
-      "url": "https://www.amazon.com.tr/dp/B0DDY1BXXN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 116,
-      "image_url": "https://cdn4.telesco.pe/file/je9H3_qyaZOIa4lzU7_GtwwLD4tpH0i5dPu8VOrNSRVWRR11il3XZdvgOclHmFGQOlcjyfNTGjGl6r8TklA7Bdes2i0-L8jhfJJ1P1agyYQxK7HNISzJwkJ1Snz5q44w1N9mL563cSROCM3arfyd__8cnQCgDwFFGWurm-YvXV3txtP2BuN7hmy55HT7QxXl1sxx0xSExW7GjFYdgWd-mHINNojwPhq4Rv0vTQV0IeV6TJzygat8dUvTImF2L3eg9iRf83qEwtl9MFP04wDC-ggZtitOuzYgu1ouV_r4XD_3HLi8wcqHqitbvcYYXWT_7swQFT39XVkRm_7Yb8q1xw.jpg",
-      "posted_at": "2026-12-07T11:14:37+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T11:15:46.364Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:15:52.628Z",
-          "price": 116
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Rinso Toz Çamaşır Deterjanı Limon ve Karbonat…",
-      "url": "https://app.hb.biz/4NBYk5E2gJfD",
-      "price": 205,
-      "image_url": "https://cdn4.telesco.pe/file/A1kC2RoTwu4gg-mFn9tsiIAOF1afiQQVI7B1Sdh-LkxjJvO3DZuQLoZL89pApmH-kfOBHMbDtQK65H9GmiVA-wOQusRGav4M3VrTND-W2NQk882NuTOY97WlQGkUx-YFSdaJBlQt6Q7Hvq58zyzjCkFAePoekvMnbVPCsnFgwkgsBIC_3aBRE9Lwx-RJiVKTzjAQyiAe2BdrTqcEqAAxjHIu5sH4RpAIUNGGoI-V7dKM0CYn7r-7j7CEQ3NpbCtbI1xqMmQQyGjep7DL7KDnIdjZ-focRXW6uyzszDbO-84ypd37OT_fMDMoOU8EeBRHJbL3JgG5hrBcg1OKXR7fWg.jpg",
-      "posted_at": "2026-12-07T11:03:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:05:44.786Z",
-      "coupon": {
-        "code": "TEMİZ100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T11:05:47.797Z",
-          "price": 205
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bingo Sıvı Deterjan 1755 ml",
-      "url": "https://www.amazon.com.tr/dp/B0DW99R2LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 101,
-      "image_url": "https://cdn4.telesco.pe/file/WNWfVjeNtTxyoZg3eL7CoG646wYVEW8nxRW-z5tiwHbJn2v3zGCpO07p8AVn7iP7XTN1HVrxYr1G8kOXgUf4zo9BewwRhOGT1Lgxdv2M-OWGVXAKoMFVq_JboYYNDvNbJd5VcNo3hpBeTAY7xCJFchz1p0jBuqSl66fOYue_tVzWEl28soDYZ8wWiA2pw6gKuVH0lrE5OLeS9qBpzlVGczgo2y2ZaE161bhpaDmkQD6ZRSHi3Roohpp-J0YlJJ4Veh-7XbzxNNn-tdbXvjKTTaOD6bnnUGbSsPDgmoaqakKNyINwZjcMh-O0qcn9PRZDzmh0bFs5GhGPiTvBwBsurA.jpg",
-      "posted_at": "2026-12-05T16:39:18+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T11:05:41.480Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:05:47.797Z",
-          "price": 101
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Yataş Delissa Çift Kişilik Ranforce Nevresim Seti",
-      "url": "https://app.hb.biz/UttoKcQVv2N4",
-      "price": 734,
-      "image_url": "https://cdn4.telesco.pe/file/sx_egFi94keMem5bPwkQYLypMDuUM1E4ByEreivzy9kIp0cnQ7_7_0h2ut3f-uuHnrigy3svjB31LXC0uY2vlAcWXbHLtAgEE6H_sdfHnJqkmacqee4Qxwgq2wA-bhA2LG_2hSweJ8djGmiTPH3bKwi-NCZsk3_pk6jPmHpv1IONfBwMYQJacbBZaCW_6w1_Aa0BMKhY0zCFjpQ2GiWalkPAim2huhS8hwfnXsLYNxpr02feZa-z0LkVRKzZWL4eWrF11xA65FT_XZRoNf5PJJbqZ0Uxc8sjHHcmoW1V3JA0ZWnV0unFQ6lJj4xPhSv6etpKM5YOle5BhG_pPsXudQ.jpg",
-      "posted_at": "2026-12-07T10:56:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:01:19.065Z",
-      "coupon": {
-        "code": "YATAŞ200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T11:01:22.072Z",
-          "price": 734
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Puffy Tove Çift Kişilik Pamuklu Nevresim Seti",
-      "url": "https://app.hb.biz/m4MFHYLtVXfA",
-      "price": 649,
-      "image_url": "https://cdn4.telesco.pe/file/l2_sbV5bxQdtolUBjAnj0R20Ne3vpVS50IzaA1ZaU4QGrOrIrZ7UNrnUdwK3q9m5IwIqnI3Dg_bZ5Se16rNsS3Er_eiDb1u4r8cN-S9A9H11OFsCD3dnjkxXW6wXILjmy3EDM65pV6-j2YzUsKIXGiTTGLUo1hrbCbIACCxkPgo9eWOpaaEcYGhe7G5kL3A3PM283sbg8pdnGzj33G8qrzl610lVvyTz4DGtLskJ4vUVsdL0g4JNAwAosZoWumwwTEtBr518LkG6dtIyDMi1zreHT51PZelTr529BLbwmdD016dmdyVXTsvsewWDLjjAyGqJ-W7voLf90gIXJCpDKg.jpg",
-      "posted_at": "2026-12-07T10:59:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:01:19.065Z",
-      "coupon": {
-        "code": "YATAŞ200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T11:01:22.072Z",
-          "price": 649
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Asperox Sparx 400 ml Bulaşık Makinesi Partlatıcı &…",
-      "url": "https://app.hb.biz/yjud8BGiQko3",
-      "price": 54,
-      "image_url": "https://cdn4.telesco.pe/file/jx_nAwVhNzcjGG3zGaP3pq-5CdUKzCltOf-PD1uNKfadGksxGb_RxC7uqu5_QA2lBdYRfAizxGSmEsWmpfeZChi-cHR6tXoAhdEollyQlHi1zg92m5HHTowPJtxKBFIyNjH21uil8TrhDUjvZ_IZ1bcXmypOLp6_JIt-_yX9s2rwybwZtDR6Yusv8_XSbNbEVu9z_X6deuboSk0BMBqHf7v2SG79whKSetRylbi8TxsWWWQEDkA4uKu0lMC2a5aoyUgy1SrCgvtclMC6sUG-TM4nmgnMCKPcpdcSY1z4cgAxkWA4q8jrYYAIsjBtCFjelYm1RRzNwAPOOWq_ho1RYw.jpg",
-      "posted_at": "2026-12-07T10:45:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:45:56.561Z",
-      "coupon": {
-        "code": "ÇOKAL100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T10:45:59.570Z",
-          "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Asperox Retro Serisi Beyaz Sirke & Karbonat Çok Amaçlı…",
-      "url": "https://app.hb.biz/FUhbrd9e8XGL",
-      "price": 65,
-      "image_url": "https://cdn4.telesco.pe/file/NfI6K7iiU5qB2k8jkisqLFzrlMrly5b_ixy6Xl3Th6ITqk2_HJsxRfU7S4Nsd4AzB225hrON4OOf4E29Ow7CK2WRhVAcdgBHshqBG_7THVxIiGqH9Ic3ftzrTIw-flz8A3WdqlMhWVHcvN-J3AdNEoPrU11rcJi5fpbQt77WagPgZbTy9bW_6U4IfkRdQU0n-BDpwlIFVxNBoar-1N4-vT1vDJ8ghNejCOrelGKBMLgG7OVzi9UnXY2wgMhBbQhQYfbLLqB10k6LZBIXnfV5sRW8FSz4BiRbHacjky6X-AWCApgqsQwVFSWpN5GiY9cp7GGKN2pkN_mSN13SjQ2gRg.jpg",
-      "posted_at": "2026-12-07T10:35:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:40:51.089Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:40:54.100Z",
-          "price": 65
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bioxcin Siyah Sarımsak Şampuan 3 x 300 ml",
-      "url": "https://www.amazon.com.tr/dp/B087R7ZNT9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/psvVq7nUldxnCByjMj2j7bIBcpK-qSJe9VScBj0A7aCnta1EKbEm9UyDF5CWj8koPStRmoiyYHIJUfLZ8aNO0Kp9CUPUkmFaZvtF6bAH0Z8-GVMhJQDpgIUeBgSdNs3J4L241VdBFvHm8FXsChnHgQJs3_A-y5THnTngpymIqyimDntw-wRx1yFYMjbJMsgYAiTc8U0ZvewNlHjeLlBr7McHeiiAjrfqtJfMVm-udkXCcCHNyFzRdOdWDn6v4nVMK15FJgRDqSlyHvfGfkjuzyCzW1GtLmkJm_Sdo0UxNGp9mgWiF-ul1AkSwiKvYYUJ_VdEjNhycg08m6kQPhlTHQ.jpg",
-      "posted_at": "2026-12-07T10:26:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:31:02.040Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Çaykur Turist Siyah Çayı 500g",
-      "url": "https://www.amazon.com.tr/dp/B003D0YN9I?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 142,
-      "image_url": "https://cdn4.telesco.pe/file/QghwkqX0zS8acDzhMVnzXx6qaij6sYVnlyCjNTiui_F80gQzoZ_WSOFI6-WFhDaKbNMxu68Qyca5eoZvTPSTDz_Wm7LpMLaTiwNImLX4N6nmW2EPg4zLkZDQWzQMYKyzeR2SGug3gBb8f3yXFZxopX89Dcc2zq211ujLLMt5sy8GeYbjkvfUdcV3f4P335kPUn1zzIWlHEsGG5AqpgnhcadNVCoMI-3n6VzCsjQ71WFwe886t3g9CS2q16OW7S_oWTDp1YHRiq-jFQukVSxov6arQmG0eq4_U86LrQqnfPJrmU-h4_qpP3RyIemae_fiE0MNyqh-6NkAhpS9hRKJOQ.jpg",
-      "posted_at": "2026-12-05T16:25:48+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T10:15:54.052Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:16:00.398Z",
-          "price": 142
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma C Vitaminli Limon Aromalı Doğal Maden Suyu",
-      "url": "https://www.amazon.com.tr/dp/B09CLY36C7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 192.9,
-      "image_url": "https://cdn4.telesco.pe/file/NOqisWZyJkonYEKUyi0JTdGuotxEZRJxicY4axxvBdCk2jNowD8SSqBDCeEf-_tBnj8e_qSnEVq5sVrZ03hegLvJHT-qoeEJFfzAQ0TRCkePzkT8L2EGVhzTEwaKc48epFp75odUDPyhAjDTqKf8UMETi6MH4aW-CIz6vWbxeneCE0Nnz4C0p04-Gg8mpMiJOEdWIJQOzRwlbmsza-cyXvVHpqRPkb4nrnApv-t1uL3k_EuC2_AA-GKeQ_tGxhz7-UnYT55kdQavtwb4E6tdahYSoAPNlL9O1dJfVoUKd69cXA7zRsDvfLrU0u6fzTPmh7Pz5eYL6levuF4XGO-DiQ.jpg",
-      "posted_at": "2026-12-07T10:05:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:10:49.875Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:10:52.887Z",
-          "price": 192.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
-      "url": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 101,
-      "image_url": "https://cdn4.telesco.pe/file/CiJhv71jEOVRPYbPxK84VKCBtUKzG5_p0OOuUGPvNDXvQ9Zd5cyvK8MWepjmjl4BY8gNIUbvj7J-Nurf7gQ23HnUn_fACLoMap3WC2xwmYxQYgMjvcL1OGFjVEc9UUYiaKSf1el4WgkUcoPo6IApOLirm7CvGUviWMS2BcBYdtvK31zFVMNiTBe9tYX3AtWIswFAJlAynxBzO8IyHYXZrvZ3eebAkKPYg8B2X7YMiva33tqfbhHDpzmyqVr7Eoer-PltEClaP9C_f3iAN_k_RNSmIjhw7ameTijOYj8tyANlrUgdrPnVkEm-DuvOwbbFp9ZrD4aYgdii_XS4IZmEyA.jpg",
-      "posted_at": "2026-12-07T10:06:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:10:49.875Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:10:52.887Z",
-          "price": 101
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HAYAT Maskot Su Superman & Batman 12 Adet 330 Mililitre",
-      "url": "https://www.amazon.com.tr/dp/B0GHSFB4MC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 108.9,
-      "image_url": "https://cdn4.telesco.pe/file/S5rv8_lFrGZEqbdB6mYOFRd-6aktwNZ-j8J4CGFZVYbrRZuk_tWBf_AbHquSKDPygPlPEdMuNEtcnmYRNiuY-a7b-CRQYAsQU6njtbdegIe77Avp2NbsNcrZq62igFj0kDjuQQsJ1q6ACGpwKjvpBEtTA_L7LhfL3K73V75INQ5mAn1OKCIEr7gNQMQuKP3l-ifT7PoSv3fLUjL3TXq2L0XEbBKYzHosmNZZbsuozbu-ejnyeVlA_o1rt_BJXX1ZdJWmRMrHsPKihQruwBaluhQfRTo3I1lPltsOHUv0LRJXEjobgExdwrvBFcFt-jPDsRg0kOkdzhGJvkoOGQgjng.jpg",
-      "posted_at": "2026-12-07T10:08:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:10:49.875Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:10:52.887Z",
-          "price": 108.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Delonghi Magnifica Evo Next Otomatik Kahve Makinesi,13…",
-      "url": "https://www.amazon.com.tr/dp/B0D4ZNSQ6L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 27599,
-      "image_url": "https://cdn4.telesco.pe/file/eJIbIzPaQCbxxkj3AaxjIKEnP5PyYD8oC8wBhmaLWiKRzPkSnG44xiaeJT54hQOxA8UB6zHQcbWsmzJpO_bLvlysl77fHg4AdRsYPlt4bgiIwwkD9lJTKXm2B3hI8OVMlv0U5cEFqikaoLaUk3Zc_UYjb--U7sFytHT0VW3lFylCNV5zs6-s9HCP8r2CkUUiV9xiNMapffSKGYHR3UKZ2vEscU_FwVDcaFAn-HSSCDImSl6Oih0RKFt8U2PoUOHUcqWdHyWPzR8yDPKl7-zymlGZeHP2P1Nov2EtzC2AqoDf3jW2bMaJhnfLzXw4xczbj9XcPp5KsU3CWwGS0AJp_Q.jpg",
-      "posted_at": "2026-12-05T16:00:11+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T10:10:46.644Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:10:52.887Z",
-          "price": 27599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Melitta Caffeo Solo & Perfect Tam Otomatik Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B00B20KPG6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 23220,
-      "image_url": "https://cdn4.telesco.pe/file/KEC3Wi4L9h5FwdFWHL1vMZeGSq5ojc9umtIHDDbYbYTdwIoWIkPmDZqyk1esny6Ft81C6PxMzElcs3a4weVS6gb6o5Y58Ab5_IAtpp4lrAgNaQYDiUiauwwB9tON7A99-rn5nRoIG3qV3F4TkzP4j_FsG4Ul1bkE34akEFn2X7Wxu5j2vHYx4cjJ1g8f31wV1s29JA39-EJm5Ub135SL0KhFXhhULc89MTRP9hUeHl40iykDj0LgsN2xIPLFmq0m5boZQ5yuQRM4JcoCD7cfODochpKBr3lf_BXLpv-q9rSh9wTI0M8voCvLEyp7Rbzyxz3ANC8gjCzQB5uqVOoGoQ.jpg",
-      "posted_at": "2026-12-05T16:11:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T10:10:46.644Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:10:52.887Z",
-          "price": 23220
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Akmina Limon Aromalı 200ml x 24",
-      "url": "https://www.amazon.com.tr/dp/B0DDJ746VV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 205.9,
-      "image_url": "https://cdn4.telesco.pe/file/Xu6mKYZubbkhStS1J2_RgBrl-xZDgXA1gYvZOAbfwpkpUgpHK1mBUtBoIT-UGK1xEjpxEn61lqLQh7XEU600V6keCIAvI9xkaQTQ4NtigiKvJx4xeiiTp88b4SBHqaEk-CBYUNQEM6mkD341WhHbHdTkMjY9-jXxL4BTJpHmWE_mYsDadxvssAtERfVYPMa5xj4RB0grCUsJSBTiF-RsJKuwZf6jI_KJsrpmSq8-FAGe5qREY8LPs9NSvqQcfpEMryctTiK7E7CVfWfL8jz7YTKv6W4hguFE9OVktRsLJwR0rZvCRwtOz3HRRd4Rusldl3FYxxyD4Hno-jgr0tTyQA.jpg",
-      "posted_at": "2026-12-07T10:02:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:05:46.711Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:05:49.722Z",
-          "price": 205.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SIRMA Doğal Zengin Mineralli Churchill Maden Suyu 24…",
-      "url": "https://www.amazon.com.tr/dp/B0GHS52DM1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 323.9,
-      "image_url": "https://cdn4.telesco.pe/file/H6tnP46kw21SOv8R_x1g8c5t6AWWUpvZL3l63ePrYnFu1lnn9e639Dd9A4ut_fzQzCe9MnzRqXpdwrN86Rb8OPNi6PtHVsepoVBFzlwnRm2BIOkBU3DWoDRVMroEbVIMD-xaCFjbfBThj3GGM-neE97PSluIW-rDMhMsTCaanamN6fpWpMnmRxTdOHa2ngdkTp9XhiRso4AlCGVW8acstrawEfgY3tX9-ZLD3f0Xqr7FF9LaF9-3PC4GNZDFVW1VxXT6o_WUwa38ys47vKPO2K21PYLO-EB4n-TFxaT7Fq8AXSs6qdFZBT5ArOhjtRFflzXHnsKrcaRmpse_UvSxEg.jpg",
-      "posted_at": "2026-12-07T10:02:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T10:05:46.711Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T10:05:49.722Z",
-          "price": 323.9
         }
       ]
     }
