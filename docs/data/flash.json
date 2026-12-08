@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T16:05:53.677Z",
+  "updated_at": "2026-12-08T16:10:54.173Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T16:10:40.624Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T16:10:54.165Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour UA W Phade RN 3 Spor AyakkabıKadın",
@@ -3383,23 +3400,6 @@
         {
           "at": "2026-12-07T17:35:47.593Z",
           "price": 136.48
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1536,
-      "image_url": "https://cdn4.telesco.pe/file/oQoYxh9Bb4eE2xS4cXTH0x0j0CgcPaI5jNXNjBzDGwy995Qp1_5ZbNmQWHImlQDNs6jUMyD3PezWfeOyYLYMQ93ozoUe5PueJlyHDzQ14C3219zeZ3A82f6ReFDTshsS75ZpRAVQw46ve2FcXx3DAqnqIqb4gKXajwSminvWmMhbaQD8OPrYtlWQoEEJRF1mY2i2AzpSzfUwEV6b_jvgaPV1sT-x8yjS8okgOXMcg-RfXBhQM0dBa5e7gxVURl5Gn3XBMYV4jMwmJs3aY7_swnfZQ7_eZAl1iiO955QexctF9v6nI8crapCkoonbfd4sE4rtAHHuj2PkDvwRtL8yCg.jpg",
-      "posted_at": "2026-12-07T17:10:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T17:10:52.965Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T17:10:55.975Z",
-          "price": 1536
         }
       ]
     }
