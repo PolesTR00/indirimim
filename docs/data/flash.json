@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-08T19:26:15.230Z",
+  "updated_at": "2026-12-08T19:31:09.101Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/DQFmYt4wrKouqK97niZTqTzkMBYLRaULgs6_OyWAyBBrPV5G7qJB0mWHav43nF8AksFUVWnU2hlv1juN1urQ4BZMCK7hvDYW0zEVRzZQvx1pUNH-yRO2MaXZvT3mcPNkqEpac7FAeKIyRtdT5vbqzbdIlicOEJlaS2SBtrfB09rlfp8w75Kj7s9XhiU0YCM7Lr4lzrc7fzeZsUiuhWO-ND7m522k9UwpUoHERaSmw6Edla251I9RUySRIMWI5Ijq8J24OA221t6clSAVE9phUsziwsfYl-w6WqdaiN7RJ3pkP3vNQkN7HSXua98g_52XdiZp6T6dk92mUIcSPwcglg.jpg",
+      "posted_at": "2026-12-08T19:16:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T19:31:06.085Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Tapo C246D",
@@ -3388,23 +3400,6 @@
       "added_at": "2026-12-07T18:25:43.240Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Acefast Katlanabilir Kablosuz Masaüstü Hızlı Şarj…",
-      "url": "https://app.hb.biz/I85HCuUjjj7c",
-      "price": 999,
-      "image_url": "https://cdn4.telesco.pe/file/IyvrW7up2HuBllzrH3vvblUERekVJdq3zT3jYF43OhA6xTfcFjULkLWTVPIzSZsqWhaN7o9I8yCbddgXq7lEZ2KuicVQcT9pbOjx2ObXp2TbJgyi25SsvIGbvw4Hm8e_7f7fMuCPDsNr52rveQ0DESLCrySnR9lGIpXDgd9LggrW3iO9jXgCWv5pdEcsJXJIjlLMyK7rjPnrq2kET5ZpkD8BIZLnArItm9nZ5SkX8bWUnbAluGtHc9_AZcVVISpQZC3lWLhPrIxdmAaIETh1zSRTT7t9mkdMaCHLa2ZJTKIr-5qLJnnPyvXAjOQ0VGmv7FmewZp4W6J-nfvOKO1z-g.jpg",
-      "posted_at": "2026-12-07T18:15:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:20:54.745Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:20:57.754Z",
-          "price": 999
-        }
-      ]
     }
   ],
   "coupons": []
