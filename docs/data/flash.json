@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T11:01:26.070Z",
+  "updated_at": "2026-12-08T11:05:50.164Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/ugyr9RM96CbK",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/OjM4fUvfiGJsvVadZjAflnDwaeef7ZFFn0PHgUUmWI9YtYw8Y36bcixBoQDU-XKIXehX8mNrY4cvAsJCp-HWUo95qby1wVt1UkrRT9TcBhEIVqdPQ6ebX7RhCNHzSXVptoSIRCYO58_lnRz5IWJe2B0KfYHSb1y0wT7PnOOsPeR8lALNUmWByVTucwtMPV9f_Iolh4OEZ_su9ZN_iAqLGi-TZgzMyDPSV3cht0yU6OifWivE1NjnlwAR6WF2d4GWL04RMdavuD4C7YLGYSrB-NV8K0HO6LxGXl_E5xE1hie2EKldz9d2iSd-aXEuYBRg7Vb0G9Y7mNJNvvobOWjtUQ.jpg",
+      "posted_at": "2026-12-08T11:01:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T11:05:47.141Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T11:05:50.157Z",
+          "price": 300
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Rinso Beyaz Sirke ve Çamaşır Sodası Beyazlar için Toz…",
@@ -3356,18 +3376,6 @@
           "price": 1599
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Vacuum Stein Termos Bardak 0.7 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07PYNBYMY?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/UqBs6bl8r50rSsMkfXk3uBbMkuBONa4LyLeOsvlsDEnwkYlF6qzfyjZn5YHa7FdAEQLV0QB3HKtfOHhj0L45XpXsjGTT-ycbfWr8mlDHIFk8p2_d_2IDPyIWDBiMz3A_BuaEXap49SVJ6ALJPYbNGAv9lLD3aWvLnhdErrwfvlukOWqR2TpzXW7hXa5UyHj8k5KI7OMC26Ps1sCLM1_foEyDZ1vBbK_iDtTekjIVpijPS0gNxey07er7sPB4U_lW6wTvwX8IY2KsA-c0YYaRDsKgObhB8Xr48FRaynoKIzTgC-gDX_Lv5rKdnrk_6VpRq4BL_U4hftzsCEuCNhiUZA.jpg",
-      "posted_at": "2026-12-07T15:23:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T15:25:41.219Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
