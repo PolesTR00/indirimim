@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T15:45:56.341Z",
+  "updated_at": "2026-12-08T15:51:04.289Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO DUPLO Kasabası 3’ü 1 Arada Aile Evi 10994 Oyuncak…",
+      "url": "https://www.amazon.com.tr/dp/B0C3VVMQ85?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7499.23,
+      "image_url": "https://cdn4.telesco.pe/file/eRcXXmofBukMEHla986uVcgqJrYxVwCJnwLseYLJew8VJlCr-I4dEGgIRAns2euOAsuCTYJQUz6dFbiGczo6r63m6JmW10Vv3QbbHte2nBvTw6FZFUMsBJEYERgP0jJfzBcNZWiQGFJJC2RT2_IpRN_DFAiJjWlvFo8rCdD4ddza-Wp0zDOjZ7cip6NRxcXL77DqcMtVssXJBcY6C60bFFMmRV7z8lVMDFZXSKWZgfO5cEeY5JRO_apLhDZcCTLGZwM3QZnKtFkOliZSdIimW6dsSNnjw-5zdo2-50xe4_YOV-QfP0ypGBOt2TemjV-Nvf8phAzd3LvLe1NWFo2ECA.jpg",
+      "posted_at": "2026-12-08T15:46:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T15:51:01.275Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T15:51:04.284Z",
+          "price": 7499.23
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Thrustmaster T98 Ferrari 296 GTB Yarış Direksiyonu",
@@ -3380,23 +3397,6 @@
       "added_at": "2026-12-07T17:00:42.648Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "firsatz",
-      "title": "Asperox Retro Serisi Beyaz Sirke& Limon Tuzu 1000 Ml",
-      "url": "https://publicis.link/pazarama-4290-levp96u",
-      "price": 99,
-      "image_url": "https://cdn4.telesco.pe/file/EfwQ0o7W0OP6UDYYw0K4XG_tC2VFY-J45sDjAQCaoiLKgC_hVBquf56Utb_CPs0DfUww9-yOeLWlUuIHooxlIEbXuCCj_qPrMVZOe3g4hnGgyRoRTdKKUaH9_SuSuhuaibM_WTdqLGxdwkIDP5fjFtiErM6y9AjDvfcVhiUhSJDV7eK7zAD_guvcuqY3660Ev7m3z_c7HKQJ0l9OXo7LktQlgf31evIlQa-dST9W-4EBria3eNSbyM51tfAcfBJBDpsL2UwzDeWpcQSfQh24Sr5HMRmpu1Nclr-ecHjcOmT49cHCxkAItG4zLf87fGFKnp3Xm1m0LR0aXQ-MR0Oevg.jpg",
-      "posted_at": "2026-12-07T16:56:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T17:00:42.648Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T17:00:45.653Z",
-          "price": 99
-        }
-      ]
     }
   ],
   "coupons": []
