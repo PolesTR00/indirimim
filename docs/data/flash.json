@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T17:05:50.627Z",
+  "updated_at": "2026-12-08T17:10:52.252Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SONGMICS Oyuncu Koltuğu",
+      "url": "https://www.amazon.com.tr/dp/B0827T7XV3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 6400.66,
+      "image_url": "https://cdn4.telesco.pe/file/IDO0HI-Cllxr98ZLXoOBO4894PrvBlvyQ_TCkQTcXdPSkqVJcv_7nTEarutqhq8TduARMRdDuerN1gEtg3TEL7K2vYdDoUSwCctTffHKbIHLQwKGWjrsnt-LC3nEtcERqqXPHLOAyqFzdL5Dh5pMCe9DNAUKsoyFINyqXGv9bPpd7vtX7bvYDUffm7k43IGec9aUalA6S5ZUwNjK4XRf_IddOT_2AP_YwAuIoN1KelXHqMkzF7cXXmXlEF0yMttAesI6QyTwZFuZ2osiAKh0FhOpZP6mnss9rXTKWdkLSeGdLjGfUG29J25IrHcoTFj6SUzZHEhR38IjbaQxbSaYBw.jpg",
+      "posted_at": "2026-12-08T17:08:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T17:10:49.233Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T17:10:52.243Z",
+          "price": 6400.66
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Orkid Günlük Ped Ekstra Koruma Normal 64 Adet Ped",
@@ -3386,23 +3403,6 @@
         {
           "at": "2026-12-07T18:06:45.385Z",
           "price": 5000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pınar Yer Fıstıklı ve Muz Aromalı Protein Süt 500 ml…",
-      "url": "https://www.amazon.com.tr/dp/B094755JH1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 64.32,
-      "image_url": "https://cdn4.telesco.pe/file/krZb3u_2FL3eWbQZYYA9NDc570Fv6KANOA97yIt423xvi5fGxUtXexgSevMzwjqh-Kn-ljTvQcuTOjsuE_YVywJUEy0YMXih8XyhRa31MsxrOCVH7QqkRqftCz-X7qZ54xX37MqGMZoFUDUMygN4rqOe1ZBAk-KOAL2bTHrpqouguI6Xu3e5oLtYV_r0JyBrMJxsiLN9pGQ1iq_QLSGNb7wZiSHJ3C0N2BlquKsDspLhkO0KLqr9O_AgTnqOVS1OE_A2Wpr2WM9LqjB0IMQzNCx1wlmoWBB7LupHjRD989p8SnBkKQnZnsmfPuacyUe358VoFSJlOjqwPHXOyVyl5A.jpg",
-      "posted_at": "2026-12-07T18:01:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:05:44.790Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:05:47.804Z",
-          "price": 64.32
         }
       ]
     }
