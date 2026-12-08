@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T08:15:55.088Z",
+  "updated_at": "2026-12-08T08:20:58.271Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DJI Mini 5 Pro Fly More Combo RC 2 Kumandalı Drone",
+      "url": "https://yakaladin.com/firsat.php?id=20261201170125-f20a9a32",
+      "price": 54972,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201170125-f20a9a32.jpg",
+      "posted_at": "2026-12-01T17:01:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T08:20:44.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:20:58.263Z",
+          "price": 54972
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Evvon Balkon Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261201113220-ebdcfc79",
+      "price": 6999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201113220-ebdcfc79.jpg",
+      "posted_at": "2026-12-01T11:32:20+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T08:20:44.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:20:58.263Z",
+          "price": 6999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uniqamp Eco Pratik Portatif Katlanır Kamp Sandalyesi",
@@ -3371,40 +3405,6 @@
         {
           "at": "2026-12-07T07:40:53.763Z",
           "price": 239.2
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
-      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
-      "price": 405,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4.jpg",
-      "posted_at": "2026-12-03T19:03:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:40:40.357Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:40:53.762Z",
-          "price": 405
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261203165034-7c1e5616",
-      "price": 1279,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203165034-7c1e5616.jpg",
-      "posted_at": "2026-12-03T16:50:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:40:40.357Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:40:53.762Z",
-          "price": 1279
         }
       ]
     }
