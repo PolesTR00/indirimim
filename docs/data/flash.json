@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T11:55:48.436Z",
+  "updated_at": "2026-12-08T12:01:20.610Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V12 ile Uyumlu Beyaz Ayaklı Ünite 1 Adet Duvara…",
+      "url": "https://app.hb.biz/I2aDcPlq3AW6",
+      "price": 3499.5,
+      "image_url": "https://cdn4.telesco.pe/file/ZZvCMVkKIcgiplnTEW7CJWvJHOUGnYV52qyHUdiAgaxjXyYusNTh5GilKPduATuRzYXYErwGBN5lZp4ef6QVbeFfmd2h4UqQYT8MKPr6va1vKEOpm8ER38zvkk4BTbPflFME1JMnGU3BMKofTAGa0SxKkYetJwDJ_D-iu99xdcAzlbTiwlTc5_i_rYgf0nC1r4DSz13ctSwJ9J-elHSHCU4K1vXGgy8EPtxWmPJaB4Rxn7NzexqZXhplyb3p0_DmOMsGiWuose4D3W0n4Ioga_Oj_OOC0Tj6NlmG2i6v0n5bnZq2KYSO1w9dMnr2FFPR8YQH0P46KYzuHMRB0vj0Jw.jpg",
+      "posted_at": "2026-12-08T11:56:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T12:01:17.595Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T12:01:20.605Z",
+          "price": 3499.5
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Paşabahçe Elysia Çay Bardağı ve Riva Çay Tabağı Seti…",
@@ -3376,18 +3393,6 @@
           "price": 1042.31
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Cif Zemin Temizleyici Lotus 1500 ml",
-      "url": "https://www.amazon.com.tr/dp/B0F8JJ2T1M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/HRrQsN7rAQ2vOTFWavQPZDg3eKMowksVpGK03L_yHxAT7q8VhTfVxSpQDXD7EdY4sgz7W4-0_YHpIHipK3uUt8xIQpBTdFlXymicWk7dCJ6Lc6NyMJNBL4wQV4NXPYoukAVwkugEAwp-wNtTpX-KrIXSMAb9sXPf2Yf8VxpjLGUS3a_iZ8MH5KRHuKlK8Oc9aqBJLsMNemRAqUa61KWhpBdHaqZBTUBEOFRaMy_grOiUmMwU_1PfyP_4HZ-mKPYcl5eZk-dU8RO_H2WaQI3yXb0Y_zN2j9fxXrc20nceisXFq5Fd7Lxoy_UiLxljgFAtopEJNY2Zqf-lVolgWz83kA.jpg",
-      "posted_at": "2026-12-07T15:43:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T15:45:52.091Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
