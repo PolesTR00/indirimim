@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T06:55:49.701Z",
+  "updated_at": "2026-12-08T07:01:17.217Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Puf Renkli Granül Kaplamali Marshmallow Bisküvi 18…",
+      "url": "https://www.amazon.com.tr/dp/B07LCKV4Z4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3.63,
+      "image_url": "https://cdn4.telesco.pe/file/WYUzSEW-4L1DL0roT6dGE9IOoU0J0k7Vc9-P1Fuf0J3T92t6OARpWASu99qASj4COVjewtFOGuMrE_SaFbSkfxCKbrCDRgnnQHv3uq3hthWQDd4zZVYA39e2iTwiy75bHIscXEr492C3N3bYmQ5KrY4eVWPjIPlpz6c9Irp5pKbYB9LQTtAVUqQwKe6NsFbimFJTPB88chNvTNJK1LuYCMhOuklpDF-vfdTkagmtc9f0tXwcRBMmOowhkuQcGCIFR7yFYT7sIgWsN-l24MYRwBr1WS20GOdYTBiIBFBwk-CUG1AP0wfkY5JSTGw85YC6diKvHpE6CBAvXHBbm4loTg.jpg",
+      "posted_at": "2026-12-08T06:56:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T07:01:14.198Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:01:17.210Z",
+          "price": 3.63
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Toshiba Canvio Flex 2.5\" 4TB USB 3.2 Gen-1 + Type-C +…",
@@ -3385,26 +3402,6 @@
         {
           "at": "2026-12-07T07:15:50.283Z",
           "price": 674.89
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Danone 200 ml x3 Bitkisel Yağlı Kremsos Yemek ve…",
-      "url": "https://app.hb.biz/MzfOfDhllCaG",
-      "price": 62,
-      "image_url": "https://cdn4.telesco.pe/file/edWnXmIRVON1bBGN7J7FqATA1A5eVJM8e0nH1tr9Ql1IkDOO4sWxDImhmQSj4hD_gDOuDC8hMW-BEZnH6_3EB-lFxS8c_U_hnGJgak0EN9BkcR1F-X7bxcqvJQsTw9U_1EQwY5hZoqSFO_8uCE3ZS4xoIHuJ4fJTixS6OZlZMpJR0XAjJEVeS0dc2skQf82S2er94v_8XWFY7j5t8dg9H5fom_zsalMQrO0guhgDxYnp-Xbr0zLEWwJtQU-sgPkWCTC_BObcb8KNLM9KeUb-NvYWdjLI3tT7D2GWKD7i8bcsRQmx5TtoEn7M-QGNWGW-BBkDFV_vlkgkCPXR8q3LCw.jpg",
-      "posted_at": "2026-12-07T07:12:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:15:47.271Z",
-      "coupon": {
-        "code": "GECEKUŞU50",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T07:15:50.283Z",
-          "price": 62
         }
       ]
     }
