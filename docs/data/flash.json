@@ -1,6 +1,179 @@
 {
-  "updated_at": "2026-12-08T09:01:16.928Z",
+  "updated_at": "2026-12-08T09:05:45.311Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/2hHhgyMf9F6o",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/SzsfLVbvt7QjzBtb52zFUv2uL_c8m9WkXvbp8pjhZPKIYu5IEnatcemCWKQqS4mn5jNdxv0Y6-6XM7eUCUdlxs6nokAqBw5MGf2UftRl7H24EH_sW_lMcZXYfIsp-lvhDvEkb7D2KhTbrs_Jftumo6gJGFZPATKEOZKIH8WTgI9_-cDgznYxZij6oWUk2dhmHV6Tstn-8YPd1YEAIs4oGSXn057mPlOPi-QoKrrOVWMpEaECy72IuO1JB4Ny_Ts671eBW-U65r_CUFq6Af7mrBhaivNKEja8MuJYieqLnWiCsWv4RFYJZ_GuJyUNl3PVyvU4N3ZZNz5Zvy2OpeClyw.jpg",
+      "posted_at": "2026-12-08T09:01:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:05:42.291Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Fındıklı Kakaolu Kek 35 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MCVYNDC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 173.25,
+      "image_url": "https://cdn4.telesco.pe/file/ZmWnLHtN-emDWnkWjs9RlfitYoQKMhuQ6BCy8cMe0Hm_77tyiGFKVzhUNNQI2OBI1b4i6BAvnkINc-51NWjHiOjX7hJtcsa9Rv5Jx0SCU40zzwN1x3AUMXbafRnFbDPV4olYqIIGdSD7NcRTWxoGKWJgWIog22uGLKPGiFMqLbJbjTHJuBmrPbdoyDIBTtQeiXGry3UEC0XkPhCWlsoCfeyx3SjWeqVp8ovLt_mFy37s77XKCFTkQumve6gEBuVpMFyorsgvuhSWfW52EB3X5f_HYnRoKgHd9jfyU79oTy0GcLKVdjJvILD7I4kA062rm9UyEVuJM2kCBwsrybIpLA.jpg",
+      "posted_at": "2026-12-08T09:04:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:05:42.291Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 173.25
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Çilekli Kek 40 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MGJ1B2H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 178.87,
+      "image_url": "https://cdn4.telesco.pe/file/Ho5zk10xAjsOjl3j92Bi55X7V-2dypEnbtJxs511koKXQ_o8-x0HWL8jYTuj6GFsYBFVyq-MyuGy6hltiDgPaTwaHKkYLiPeZjgIeU--w-bJC15QA8LCTk4zvrZlwDF1B4OzWe-0S1MELN_vyI2lIZQ28CuBa4ssTxRloL6lNNuaKm1LbaE8FCxEY-N30Y7GOVgZg76o-zl21ctY28Jj6jm33Jys5hZKxNi-xZDyDO33enw3xtjeMHFmoxeFrjMzjH0TNsacqAp9bPpNOMMWHt7ZGFK4swcBrW0Lxc5Dwgukloglnk95JdGC716OTiWe3jjQimJdFh93UOTocERHGg.jpg",
+      "posted_at": "2026-12-08T09:02:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:05:42.291Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 178.87
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49 mm Koşu ve Çoklu…",
+      "url": "https://www.amazon.com.tr/dp/B0FQFGDRTG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 44079.27,
+      "image_url": "https://cdn4.telesco.pe/file/aM8QriTrbsIaPB7E5l5fnnLVDMVk-J3lNbZCRLw_6DSWEiwa6LlQ9AQ_hxUmRJScqZtrODv4z5waRQw6_UUCFF-tK7XUtVXkyMwWMEDfV_yAUn1SM5ZVRQ1rxIacIojG7ji_R__HRcRl2ATj0Re7SkagxtAWUfDh_Hy4fXr4MifIsrpjaFgo9NQ9smw8nSGy-dOZC2Cke-jbaV-ZYh7VijhFCX2wtrih6DYU_DboNgduMzS2VBrDrFWoyTolMCnMBeB7tQZS06MOrVX4zHZndgvD6c3whtZFi_y3lyz9DWtP8p_bgjQAm_yFO4TVzkSNbGAxW7k7VF-nKrWJXlZkUA.jpg",
+      "posted_at": "2026-12-08T09:03:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:05:42.291Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 44079.27
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Crax Baharatlı Çubuk Kraker 50 g x 20 Adet",
+      "url": "https://www.amazon.com.tr/dp/B08YK13GXZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 192.08,
+      "image_url": "https://cdn4.telesco.pe/file/gwkKvQ8Becm4K-O8Pmyap8Vnb7dJjBqnhDjm97bsLZmofvmRaE1gQS8DUpsbXHfwOhsOBJ5Zp2MP0nJp5-XdQvBmjUqDgbyDNZtj7xUhUTcJtyIpqReD5598DIhZjk1o1jMo5-mAXG6h1l1PDMBDNVJIZaP723rEF0NlY0QySrkG42WVq2VKTDqfMWHR3Tjx7y4mHxAD4J7fzB8-BVqJqQ3AK-kW9q1oyMfMGDEY8xUVQ-Ez167xS_sQ6n5zy2sFjHqcZj7-LRvF962hQQPxbncomgP22mqO_UV40BjBr4puMs6fsmYzXu3kGz1G-kmJsAMK5nnTY67Wwy5q-ePtLA.jpg",
+      "posted_at": "2026-12-08T09:03:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:05:42.291Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 192.08
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Browni Gold Çikolata Soslu Kek 45 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MQLL25F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 235.34,
+      "image_url": "https://cdn4.telesco.pe/file/uQJiHay-FWlWGkKqAmVDJJ77jEuwZKP98tUkMA0YmtNpqszZY6glQZ5EixkyIt9Nx-YuZyDkwKfEM_IUnDyZExJlH7_327vQVnoi5DANMf6oTwOrJdWAox33evtoUH2VPIlOdMDlW7GgK7hlYUONq_WCwlWqK2hTO0tTaGQHf1-gF9rQc-LMCJKwsBxeL1X0STRxojS5-AlGVjgcaLAauKbdsb5rwfJgCWTOYPLUqSvi3a13ZmGpEHa2wq6gWUhfR20CTaXPIeTrM0q2C2w6jmKysHq8Q7Kwz5hLqIgxtRuHbmpaHm--iPk2-IMNCphUCxK9loN6sbM8-zwmeEk6kw.jpg",
+      "posted_at": "2026-12-08T09:04:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:05:42.291Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 235.34
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Fındıklı Kakaolu Kek 35 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MCVYNDC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 173,
+      "image_url": "https://cdn4.telesco.pe/file/dn4L5R4KwqNWQcivwzTr_0iGMPboNhLDPuVK9k1bmlYy2qn11kjDEYD8kRIqToVAqUUjhKtYiuF5RWSgkmeYiu5qUNBctsEUzaWQMIvuA_GnM-TTDZLNBhizpDrMazraVZG4HpR4a4_TimIlRI8JIDvCkyhqF70cna2KIYEy_kYMYNI14RzQXxVTibvgOaXC8Vs2uPW4hiD5aOOsP7b2wy6URORR0MDv1vvlh5_rqDm9fq245Lee96pUh9LaVhujvL2Mmcu0ErBWHuaqtJuoaFjD7WZkRu1a-3v2UTw0zcBOp-Xg_XWswJR6FOorPxlfNHb6tM9GsQ268LhxKqcjjA.jpg",
+      "posted_at": "2026-12-08T09:01:16+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T09:05:39.049Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 173
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Browni Gold Çikolata Soslu Kek 45 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MQLL25F?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 235,
+      "image_url": "https://cdn4.telesco.pe/file/iotgtkcFZ9Y__u7muKffMbZDhtjg-T9vek9B4AixDNcxSU0I2JjnrsxBJoOskJlYR_Uqq_8MvrmkgY_H1EnNlRQkwPyDT7A_CgL9rsMGRuymqRdfwZAofRyyhC1o5eDvvaCqc3ByblAF6jN7wiJlGny1Hkihi0qmg5dyvjhFVgpYNFRnuP1Sdv5OFmhUguBzNbzSa-oeuwJzx3Ru3gwSkqYyV0VZDpv2yPRISBYesypHfnMFMzv3fwKJfuGptot0yUcpI-YppgxQmtPNhRjiCVOD0a-LcOn5AU_89dvtZH0eQQnHO6o-WGrJj-OishOpCvyYMWJt_WT_FrDa5-UR2w.jpg",
+      "posted_at": "2026-12-08T09:01:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T09:05:39.049Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 235
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Çilekli Kek 40 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MGJ1B2H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 178,
+      "image_url": "https://cdn4.telesco.pe/file/TuPATnmhJhMov-WaJkPjY-v603fg0AvaO9_d7aoj4w3IqXYCrCnCFShtkMzlMbTDf41FDwyzomYFs9EVIa8zyNXZXXxTFX-YwEWEtuy26rDRB4X_uO4mT-Vq6gmEwFSSAlyny3BX8VC69pmxO-77KJr4kPJfVbvRCMi53Z3B43OfGOnF-MJl5f1eGJsMPG4vOpLnmBuD9fC5NaZfDiO8ShFWiKsg9HRVEcU9pF7XtKYzzS9BbQVSOjKRsurvRL0y3pXZVVaO9xkcwXjoDDPy29pdNX5YE291s6e8whTW9BnP5D7jM-5DX54wXmXcFa7qUqh17GWWAy_X6x0hT_JXnw.jpg",
+      "posted_at": "2026-12-08T09:02:03+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T09:05:39.049Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 178
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Crax Baharatlı Çubuk Kraker 50 g x 20 Adet",
+      "url": "https://www.amazon.com.tr/dp/B08YK13GXZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 192,
+      "image_url": "https://cdn4.telesco.pe/file/J0QvjTfW9AKuznW9ZVmi-j1DPD-XLtAdOoW-zdWtERt2ixMntxcxANR8OK9gdwwWibWSl5sYESbT_QpS51xMABbA1WTwN6oEYsfLiL6Ds07ph-X-zGnbQ7etLS_OGndwT7qLN5_8tog1nHc_b4o9oEkOJoBVGGRpxn0pftTV91eJ-sMiy8OnEprbi1Co0I9r7uRVg4FPMgAhjlpw3uhB7P7QazgiKUPOVYTlebbreNUgtEwle6gj-_g0Rm10wlY9uFt1dlIGHKQGiZ_jOoOwvYzv27yfdktFPMx4RPZtyou0wJxMuw6YTCnYEK6UNwk_R-4L7M71yHvP6mR7W3n4LA.jpg",
+      "posted_at": "2026-12-08T09:04:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T09:05:39.049Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:05:45.303Z",
+          "price": 192
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple Watch SE 3 GPS 40 mm Gece Yarısı Alüminyum Kasa…",
@@ -3217,179 +3390,6 @@
         {
           "at": "2026-12-07T12:16:02.651Z",
           "price": 73.55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BINGO Jetjel Ultra Beyaz",
-      "url": "https://www.amazon.com.tr/dp/B0HKWX1J3K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 138.08,
-      "image_url": "https://cdn4.telesco.pe/file/ok03TyPgDbaGFE_9IXW2rW0raeC_sPN1s1Ka-rnX_RqdK5IfjqDcGT8QV8khkeuLOPrC-wF-5-0lDrpw0qpTg5w6XP9FvyfR5cDvypvXhYW7ps6GTOgblAwpnvYAVjOqF7OZfe3cGlv70X5TR-v2cUdsT-p6nELSuCTSZ6pdwKBQjwUfKT_Q7U9jZM8q6uWSNGx6wyZLUCDh_2TFjAvHA5UoePSLVhXkl056pVTwIzsD44NMckCmZvvkhD82L-S1bulVIUI3IGNVM1DHnqEKwj4Qm3W4_q2FfRMzsEwH9cOADX_D9eQJmDAndHfzEo1_73ksg7s3Wj0Oj5sugdF1LA.jpg",
-      "posted_at": "2026-12-07T12:01:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T12:05:52.941Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T12:05:55.952Z",
-          "price": 138.08
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Caykur Demlik Poset Cay 200'Lu",
-      "url": "https://publicis.link/pazarama-4290-2deknap",
-      "price": 283.44,
-      "image_url": "https://cdn4.telesco.pe/file/oJI0C8ktVNTjvJHwzFVnbaySJpekfOZhwW9Dt_Hf7q6eRt3WhPxYxxDcavXMy6l18BXot7cNKrn_Vi0FD2qauyVYweaRV-fpN8B8gYjJV4FZmFx4EfweRiOV5vmhk5lEe-NIu6rtIfMy4gp9OYzIURCSc9R2qtSn5KV1EVhoIkU9aGGJVH84BvNQBQA6D7q5Y0la4gQ8i5Ztg2m3D-68sPsrJwfwwqJW7JTf22JqVaUbExAjke5vAS0RX4213Ro1vtfujCAagIEl-TlZUfqJhatVhApJJMh16L78XxERG-uYBIhjiS2xmIJhk38u5MO1YphAZOVSc7DaWyYX8IKr5A.jpg",
-      "posted_at": "2026-12-07T11:50:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:55:42.823Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:55:45.835Z",
-          "price": 283.44
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tudors Erkek Regular Fit Klasik Kesim Pamuklu 2 İplik…",
-      "url": "https://app.hb.biz/IOHr4ncxtlHQ",
-      "price": 514,
-      "image_url": "https://cdn4.telesco.pe/file/nCAS4tPwPCaUOl3hBHJ_BNizOCjUQYp4AVAgfEf3Bw5vdFMJKuU7pR03dHaLrRCvIODTFFg4SmNBcTt8JNjzYGyEPUOTfSE_eYCte9qg8qE0ckUk8lK3OUVDQXLaQLbw1NdfqHDubskY4rVcYcrhYn7qgdXVEIhzGxkn0ezaipTjSZYzga3slixxFMAcyHGGghSrwyRmM_mtrr5oRb5XL0h_wDQbhO-W0JaMIBUw1IhcB955u8D3ZkNEJ88Hh7V1i6asehpA0NykJSdiygtXsaYtaJd1cXad1V0rw2CG_jDbc7uMT8IaIdgfwz_EDcVCXh_tt7vVZ61FFnGu4t03UQ.jpg",
-      "posted_at": "2026-12-07T11:50:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:55:42.823Z",
-      "coupon": {
-        "code": "SICACIK250",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T11:55:45.835Z",
-          "price": 514
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
-      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
-      "price": 1649,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
-      "posted_at": "2026-12-04T11:18:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T11:55:32.786Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:55:45.835Z",
-          "price": 1649
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Yumoş Çamaşır Parfümü Mavi",
-      "url": "https://publicis.link/pazarama-4290-fpqtrr2",
-      "price": 109.95,
-      "image_url": "https://cdn4.telesco.pe/file/HtPlEWnlHEMsndfhZYUspguEMscUg99Ld0fmX27AGAhKuAbtBTAxice5dqb8sS0_kPAc2NZ9Axiu2iWLOS9eGaVXb2hCblqonhraTznZfjlmW3BcrWvivmcjE-8_A3aULWOfwDaCpyKmRnan5A8frGEuuWA1goBPn_hnV7AAZSuebrt2ew3U57jj4h4PCBCskJ-9yCPJojgrl9wBt4kKLTquzjJtzBkiAdbb0TbfswB3vpbE0hX2e49CSCUt08A0vVUNKi3LgODwXqONPQw9g3ZcB7DZ5ho7CRoQtmjB0IjaTjyoQKeNP5VwUIQQNG-thEB7mbf1CcnS3PnABgi1dA.jpg",
-      "posted_at": "2026-12-07T11:48:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:50:48.825Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:50:51.834Z",
-          "price": 109.95
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Yumoş Çamaşır Parfümü Pembe",
-      "url": "https://publicis.link/pazarama-4290-u16jej9",
-      "price": 109.95,
-      "image_url": "https://cdn4.telesco.pe/file/sf377VPXT2y_HGcwIECSeHliqwYPhhk1hHumSe-2VRHfY6Ho7JdUnMECRZCxnqIXTAam6Og1OYgg3VnFBjvuO47z_NfqslFuChkkrburRiSeasnoKYwOmJVK3WH4gq44ro5FsQ8WOhAyygX5cUpfKW-WlDsBE39uJ1AKsgPuC759qLqGTKfhapSj5gG0hjSOFM5Qs3HRuHaS7kFUjAbZfsVfC8ONHzJNjmykVP1YvWlFiJKWhmFayvom3pqHBzuMXOW709ilJhb7PkEu-r8bgouS4qnFB_EjGK471iwiWGJXuOkC8THKbSENHVJb2kQv6k4XDR00SgKFh7shnoxwPg.jpg",
-      "posted_at": "2026-12-07T11:48:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:50:48.825Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:50:51.834Z",
-          "price": 109.95
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Yumoş Extra Manolya 1440 ml",
-      "url": "https://publicis.link/pazarama-4290-hsi2qvu",
-      "price": 99.95,
-      "image_url": "https://cdn4.telesco.pe/file/UOqzockDv-f-ZWbICTImjPeQ63TMEFCzqveWKozZIEocCz9IvJjLBx4bqr20g5oDaP_yrRMPfvTNiDl-7yEXa70XxCpNWNAk93wlFXNVaS5fawyYgW2CqQoZnsmkpguDO9KEaEEw5yh9_prxcqpf5ieCPbplfodcfTCIvkXil2eQwYewSqdZ0fJvofhDY7n228c7SEd7lQ7cbYn3ucqa3pYhP6Lt1SVzO62W2WNWyt0RYcQ6ZS1Jnt6VYC-A8DbQGAWdh3kQ4U2_XCiEjP89CYi88KKpblABQzC_mpm5_LQTkZZsfYgumKOtMd8Mup4PCQhmG2UZPqnGGzZegA8_ug.jpg",
-      "posted_at": "2026-12-07T11:48:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:50:48.825Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:50:51.834Z",
-          "price": 99.95
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Balparmak Yayla Çiçek Balı 850 gr",
-      "url": "https://publicis.link/pazarama-4290-52r73fg",
-      "price": 445.44,
-      "image_url": "https://cdn4.telesco.pe/file/vnFzRYcdTj7IKL7nXNGAYOMQ7At3tISIz4Bt170ge19pH-hCTIQGG6CqAw0PzgyUkrE6YdMAEY54EJFLN-aXppNGORJLllIFIfz4jLcwt7T0brJbVeP2GACnO7AOUJf7LnsMaLSNViR8X0uzUVl79FUvp5l15naxIhi0B5k75lX7ZhRZDYVzbgk9RjFyq6-3wj8pvpDBogmaiTMYTnuXhYKhupuU_UdM_e24mjHePEEW0DB_JXpm8EtIKgC8iGdM5-JirnFUxm5itJ7W_VSwJjUNFUGbkdNpxgKAPBN1vwdpm36MACgEp0RGsNjtrAYYmjEz_AjJtlT5UQT2A4eKUA.jpg",
-      "posted_at": "2026-12-07T11:48:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:50:48.825Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:50:51.834Z",
-          "price": 445.44
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Asperox Pembe Güç Leke Çıkarıcı 650 ml",
-      "url": "https://publicis.link/pazarama-4290-2x9ehmo",
-      "price": 107.94,
-      "image_url": "https://cdn4.telesco.pe/file/KgA0_Tqep7C43_Ok4oWuulQnFwe-C8I-OcKV1V4nT5j8Xxvwap0b-eLbCfW6uAeC3QJUcxL13jO2UzZT83NrpfkLoFetXsqDiSq7n6ApD8B5Bf0jmBX_hkHpM43Hbxkr8vr_n6YUD3VIOsWvzbZ2HitrvP5VDevxoQutHVoF5tXe-bSyF9W-8RsZU6FV5B8OMmhQRw1AdEonADtHptKfduUREO3OWT7FYCBWydQRsNHlKF33dovmWeN9S0CyhSBJjjtxABvL4PMdyGiR4_zxqKhpdM_hr5z2ajPyhNNGwjUEiW7vh0ZiwrTDVGYVx-oyP0cM7PHolDjezS6bRtBHCA.jpg",
-      "posted_at": "2026-12-07T11:48:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:50:48.825Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:50:51.834Z",
-          "price": 107.94
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Yumoş Jet Fresh Orkide Giysi Spreyi 200 ml",
-      "url": "https://publicis.link/pazarama-4290-c21t42u",
-      "price": 84.95,
-      "image_url": "https://cdn4.telesco.pe/file/bRg74cnFiPXv6RsaaIeeXAq5ol1Zzbw0kRuIlVc9JEK5CITZRxqjo3SpUf0tytkbGOUF8_aVNwId_yME45WHBljBGbsv45Idm84FD4QSOH7GAnIBI8hBvlr6keFDwtLxfEhQXqjs4KhEjBI5MHDncsh7rdCkMXsy3UNL5Q8pTGC-UiKUnhzo7yTi07b_PCO2ffs9JX6rSMjdHKzzotdG4QJvorb_WzJ2qWFdYIQ303xygBaetQ4w5eSpw9G-kpiasTjVlrnUDwG6Y9bP4ur-guQWszL2w97iVYsntglJYbjDRzxc02Cd7OpwJXpZHkoXiKqF1tro-MwAkSMQr53clQ.jpg",
-      "posted_at": "2026-12-07T11:48:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T11:50:48.825Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T11:50:51.834Z",
-          "price": 84.95
         }
       ]
     }
