@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T10:01:21.556Z",
+  "updated_at": "2026-12-08T10:05:50.432Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://app.hb.biz/GfAkVlgKbwQW",
+      "price": 1129,
+      "image_url": "https://cdn4.telesco.pe/file/pW9NoiHA8_Hwe4b3k6afRzjbFqEqQylMcstBGBRdCOrg1SqOi5qbLgcK31WGSvReObZf3SxlRXJeReLX1nC8iWyVVJZpfL6ICmpatioyu_r0jUalvmDJwbBjzgzjcakjr2M2VIw_Dzidvyvlm4PXRje8jfYf1QaugfGcFPkwClufv3Civd_vurkAu7SQpv7sbnS8Fae-B-HqFNoumh-rWq63ruwAONaf1Nb7eUXWWv67xWGYPga3Ie9y2cE0_tnjGCQ9iaL6wwaW4y0mWCYJTaRNf1pq7AitmAGCJCTX684VFTonJSJw-R_9_ZcHGUDJCo9vpf2Due7-6KGckvPoow.jpg",
+      "posted_at": "2026-12-06T14:28:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T10:05:44.118Z",
+      "coupon": {
+        "code": "PALAMIDAS400",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T10:05:50.424Z",
+          "price": 1129
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple A16 çipli iPad: 11 inç Liquid Retina Ekran",
@@ -3351,26 +3371,6 @@
         {
           "at": "2026-12-07T14:40:53.276Z",
           "price": 146
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Slazenger OFFICER I Erkek Siyah / Gri Günlük Spor…",
-      "url": "https://app.hb.biz/IQU5LuJgXXL5",
-      "price": 684,
-      "image_url": "https://cdn4.telesco.pe/file/NntpQSl4n1oyymXnZ5rZfg_frXari7Rs6C6Xy_eREaEP7M-CSoZbp1Q03TtyVm8YsXM5TbUdtoemBhSVKkDx8soNtxn18zyfH8iUKwiP_eJHTOfXgf2yHbZbK8Hb8MjRy97zGAXwE-wfeWnDjyyUl8_zHWPUqX8QZBg1rpPu_5RA7bzeOiNbD5USk8pXzjNBG7E1TZcUBHW5QdCSp4fbQj4b65sIrGQ34MFrVx0wMRKZ2zejlWgOKvWxfuwu18t6GW6g0MF_WgjPMEsJz-0Siyub39F6Qppx1JpuVk_HqSsJXAQbi3pvD12nblUgfg1Q7MTkR49Ih5m5znKLQe0UjQ.jpg",
-      "posted_at": "2026-12-07T14:11:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T14:15:51.626Z",
-      "coupon": {
-        "code": "ENERJİ300",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T14:15:54.634Z",
-          "price": 684
         }
       ]
     }
