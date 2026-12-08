@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T20:01:14.008Z",
+  "updated_at": "2026-12-08T20:06:03.019Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS Vivobook Go 15 E1504FA-BQ4417W Dizüstü Bilgisayarı",
+      "url": "https://www.amazon.com.tr/dp/B09B2G82T5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 24695.28,
+      "image_url": "https://cdn4.telesco.pe/file/Xei8ckGZPfpza6ZxFkvw3fRcVY0qrkwp9r6teppqgC6m3dqqTlqWhjOG-XI9pLFyNG-pWOW9yKlbfEcfFrrGe9CxZDya7L5UAlAQKLzu-8O4Nmu-rsICZd-Wxu1EMFH617mw8S315K3EbCp6xaM_bhZBeUwil-P3uKKanWPndRbM9yKh5-q2nJrsB9A9QbA53SnoSwAPa9ZFk2qrUzD-uGQF2NUL3ldLQsYw0b8zlB-vFeBMSIXVQwxtOEFPYqc1W-wx8GHZ4I6GKLIQquDH8ZRS3cVmDFXLnvzSZwHSG5cBxBPp7VEyLbw9mSfsx89YnAdtL5m1fnF03v_4Rm1nbA.jpg",
+      "posted_at": "2026-12-08T20:04:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T20:06:00.001Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T20:06:03.014Z",
+          "price": 24695.28
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "John Frieda Sheer Blonde Go Blonder Sarı Saçlara Özel…",
@@ -3393,18 +3410,6 @@
           "price": 130.49
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Finish Bulaşık Makinesi Parlatıcı & Kurutucu 80 Yıkama",
-      "url": "https://www.amazon.com.tr/dp/B07GDLRKBL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/tImFqPjVL5J5_Hmvl7DmZFP2zRwBOLYJEqIExkjnBbxcJjC58LunTbrdGsk2KhwH6LIBgcMHh0KQTQlLcHfxHj3CqsQdGmAu6Rz8spJyZ15RpaDiPMtDRdxluPpJ8aQih5DF3Cts4kmqO4cUQMRDorGNdHB8JcZf8fBFimKjlIRmTNlbdTs4RdAwGx45eBmO3Au-vRTMbBjAi8QRx4-vSknsvkGLlHybpHj5YbzgjvpeuhxXp10Duw0vqD-Qr8iW-tgmwZLydSVQQQWIHYDqgdS9miZ_9I-U_uupcwrgqYeaMumyGH_TcGoiuUvDnmQuMtxWWR_LqFRAr2Hz_T7uEw.jpg",
-      "posted_at": "2026-12-07T18:27:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:31:06.162Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
