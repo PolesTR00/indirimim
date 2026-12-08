@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:17:01.476Z",
+  "updated_at": "2026-12-08T16:30:40.232Z",
   "products": [
     {
       "store": "troy",
@@ -307,17 +307,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn893tza-apple-tv-4k-wi-fi-ethernet-with-128gb-storage-638025479413113024.jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
-      "added_at": "2026-12-07T12:20:53.920Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple TV 4K Wi-Fi",
-      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-64-gb-saklama-alani_212005",
-      "price": 9499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn873tza-apple-tv-4k-wi-fi-with-64gb-storage-638025477465421073.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
       "added_at": "2026-12-07T12:20:53.920Z"
     },
     {
@@ -726,6 +715,17 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple TV 4K Wi-Fi",
+      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-64-gb-saklama-alani_212005",
+      "price": 9499,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn873tza-apple-tv-4k-wi-fi-with-64gb-storage-638025477465421073.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-07T12:20:53.920Z"
     },
     {
       "store": "troy",
@@ -1225,6 +1225,28 @@
     {
       "store": "ecovacs",
       "store_name": "Ecovacs",
+      "title": "Ecovacs Outlet Winbot W2 Pro Omni Şarjlı Cam Silme…",
+      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-w2-pro-omni-sarjli-cam-silme-robotu-214",
+      "price": 16999,
+      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-winbot-w2-pro-omni-sarjli-cam-silme-robotu-1358.webp",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:20:55.457Z"
+    },
+    {
+      "store": "ecovacs",
+      "store_name": "Ecovacs",
+      "title": "Ecovacs Outlet Deebot X11 Pro Omni Robot Süpürge",
+      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-x11-pro-omni-robot-supurge-222",
+      "price": 29999,
+      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-x11-pro-omni-robot-supurge-1434.webp",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:20:55.457Z"
+    },
+    {
+      "store": "ecovacs",
+      "store_name": "Ecovacs",
       "title": "Ecovacs Deebot N20e Plus Robot Süpürge",
       "url": "https://www.ecovacsturkiye.shop/ecovacs-deebot-n20e-plus-robot-supurge-outlet-229",
       "price": 10999,
@@ -1243,28 +1265,6 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-08T11:41:04.780Z"
-    },
-    {
-      "store": "ecovacs",
-      "store_name": "Ecovacs",
-      "title": "Ecovacs Outlet Winbot W2 Pro Omni Şarjlı Cam Silme…",
-      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-w2-pro-omni-sarjli-cam-silme-robotu-214",
-      "price": 15999,
-      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-winbot-w2-pro-omni-sarjli-cam-silme-robotu-1358.webp",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-02T02:20:55.457Z"
-    },
-    {
-      "store": "ecovacs",
-      "store_name": "Ecovacs",
-      "title": "Ecovacs Outlet Deebot X11 Pro Omni Robot Süpürge",
-      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-x11-pro-omni-robot-supurge-222",
-      "price": 29999,
-      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-x11-pro-omni-robot-supurge-1434.webp",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-02T02:20:55.457Z"
     },
     {
       "store": "mediamarkt",
