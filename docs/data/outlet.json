@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:15:21.173Z",
+  "updated_at": "2026-12-08T15:29:11.315Z",
   "products": [
     {
       "store": "troy",
@@ -290,6 +290,17 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple Watch Series 9 GPS 41mm Pembe Alüminyum Kasa ve…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-series-9-gps-41mm-pembe-aluminyum-kasa-ve-ucuk-pembe-spor-loop_213785",
+      "price": 9999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mr953tua-apple-watch-series-9-gps-41mm-pink-sport-loop-638304863709257315.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-08T15:22:49.634Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "Apple TV 4K Wi-Fi + Ethernet",
       "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-ethernet-128-gb-saklama-alani_212006",
       "price": 11499,
@@ -305,8 +316,8 @@
       "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-64-gb-saklama-alani_212005",
       "price": 9499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn873tza-apple-tv-4k-wi-fi-with-64gb-storage-638025477465421073.jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-07T12:20:53.920Z"
     },
     {
