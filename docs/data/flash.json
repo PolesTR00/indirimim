@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T07:15:50.711Z",
+  "updated_at": "2026-12-08T07:20:54.297Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI MPG VELOX 300R AIRFLOW PZ TEMPERLI CAM 2 X 120MM…",
+      "url": "https://www.amazon.com.tr/dp/B0BSLL86KF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5649,
+      "image_url": "https://cdn4.telesco.pe/file/DuKn3RZDLczw9AEz6cQmfzmb9SRrdyF44hY75ZMIc0XHGKwSSCUwsRjRiugGVzwSY7kvAdCq0ea9Mfc8lmn7PNUGEGbag9IeJhDYbJx-yVMM6h3b2Coh3PZ1qBYAg-56y599O46Omd8KfZS5PL6U4Pb1-uhnMcGvlKiz5JU7gqSfs_8tVsxJI7wKTWhKhukmHgZsCU3fLaNZ8nn95PgN2_c_eORjeUEUUlaRwPaQ6YdUACiWV4G5tJTExUx6-wYo5Ocg-QbvcuySxuxCatbAKSAEbZMZgh8WgC4WoiDyJuHEAP4wHyVyNG-PgqpLR1PGaFZ1A1eZQxQlg4uITMfmVA.jpg",
+      "posted_at": "2026-12-08T07:17:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T07:20:51.280Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:20:54.292Z",
+          "price": 5649
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Biogranit Dide 2’li Tava Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205642-59428e62",
+      "price": 649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205642-59428e62.jpg",
+      "posted_at": "2026-11-24T20:56:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:20:40.834Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:20:54.292Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
@@ -3368,40 +3402,6 @@
         {
           "at": "2026-12-07T07:20:50.687Z",
           "price": 19499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125122559-76601e6e",
-      "price": 845,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125122559-76601e6e.jpg",
-      "posted_at": "2026-11-25T12:25:59+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:20:37.617Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:20:50.687Z",
-          "price": 845
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello Erkek-Kadın Parfümler",
-      "url": "https://yakaladin.com/firsat.php?id=20261124205643-6de023be",
-      "price": 233,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205643-6de023be.jpg",
-      "posted_at": "2026-11-24T20:56:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:20:37.617Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:20:50.687Z",
-          "price": 233
         }
       ]
     }
