@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T11:10:52.179Z",
+  "updated_at": "2026-12-08T11:15:52.727Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger H2285arlow 1d Spor AyakkabıErkek",
+      "url": "https://www.amazon.com.tr/dp/B07MF79CXH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1292.32,
+      "image_url": "https://cdn4.telesco.pe/file/faREWaRNbcAO1Ck-xyhJl3Qa4ZEJoW6jpSGloEp7KE7t-m3dMqPeMlWeL5SLrZYnbrx2Xc-xu3joOIkhelg6my2Z7LpWkc2X52GPFgnlRZKhBJDdyBUW-bAt5A5CaOjlhxad6wjm9HtgY9b9DQdJ9bBD8rahRU4CD4CBbepwnQJYNjtz4x_q4S6In6TJWoQZynX0jLXB_t_pL5tXvUcWDPqDm9hcj6pSSxFncqRJF76VayIzOtPtWL9hDWwHxKbr6aSdxg7svODrlR4iXI5qc4AAyFkpGww0eDTDPpSFiEYdKJws2_C4eN1Dy--XtJjpp3ZJ95sPoNkbeBZDnh7ykg.jpg",
+      "posted_at": "2026-12-08T11:14:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T11:15:49.715Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T11:15:52.723Z",
+          "price": 1292.32
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3359,23 +3376,6 @@
       "added_at": "2026-12-07T15:35:48.225Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "n11",
-      "title": "Anta Walking-3 Erkek Gri Spor Ayakkabı 812625505d Çok…",
-      "url": "https://sl.n11.com/n/vD88Q0i",
-      "price": 1599,
-      "image_url": "https://cdn4.telesco.pe/file/AKja2hq5fDlRLi31E8aEHwRy_wsANgpFHbsciOnpwB9E1nJ4sogYBLY2DnJRBSEnOoujhz_tsb6X-JDAwPeNPAJhcmuwIf93eNiVcV9_lLDUdJbdK0TsNOc2e5eEUe20qlDrjHr--wHaFdYGe9-PSWUVphSmQRLEv33a9k4sAFhS02gv5Sx4oydh35G36Y8L7LZBrc7KrJaLtCNaNYqy09xgROkILFenNwl0Z6dTQT7Jub6Njdm7ns2vrojVEVb8chdr1se918rQt1nzP3Qu6qsNUKlgiP-_Rb8tvbeNTwPeYjp7JxHoS18H-iRGycSUmDUEzLqhexOzzcEG3OZfAQ.jpg",
-      "posted_at": "2026-12-07T15:20:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T15:25:41.219Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T15:25:44.230Z",
-          "price": 1599
-        }
-      ]
     }
   ],
   "coupons": []
