@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-08T07:25:50.051Z",
+  "updated_at": "2026-12-08T07:31:18.821Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kahve Dünyası 12'li Orta Kavrulmuş Türk Kahvesi 100G",
+      "url": "https://www.amazon.com.tr/dp/B0GW7GRLV6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 415,
+      "image_url": "https://cdn4.telesco.pe/file/VotS5sP942f60oKoImUZt4DPZypSDKyWUSJJ5ILJajBzam2pxw44HHUKQJok_96fXbRYKr1s-Ky7-gvypU5B7bdxsRoGvZJy0rfVzN1jOqpiYZ8fwzflZMHexleDhaUPn5xQ1a9LexCzDzWNeIWXj6N1bZD3WEQegfBvyRYNCHnlLghLgI2WxEuOE43yDFXqxOSiXpOI7SYaKnUoxdAifEw3KRCBAjoHk1B7oYbiw2SDwrMAa_7roeB9iH9HalIqa2aNPtIenqAXkHVGqTbCRMUP6xpSm6OCXkySd2RV6PzgpAAgVi75EvKwt0Yu86tBLoD2DRioVtNls8lubF4CbQ.jpg",
+      "posted_at": "2026-12-08T07:26:01+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T07:31:12.487Z",
+      "coupon": {
+        "code": "ERKEK200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-08T07:31:18.816Z",
+          "price": 415
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
+      "price": 44,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
+      "posted_at": "2026-11-25T13:34:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:31:05.271Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:31:18.816Z",
+          "price": 44
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
+      "price": 19499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
+      "posted_at": "2026-11-25T13:32:32+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:31:05.271Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:31:18.816Z",
+          "price": 19499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
@@ -3358,52 +3412,6 @@
           "price": 389
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nespresso C62 Pixie Kahve Makinesi,Titan",
-      "url": "https://yakaladin.com/firsat.php?id=20261126141200-1771fb66",
-      "price": 7289,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126141200-1771fb66.jpg",
-      "posted_at": "2026-11-26T14:12:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:20:37.617Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:20:50.687Z",
-          "price": 7289
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126133039-9eda6f9e",
-      "price": 369,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126133039-9eda6f9e.jpg",
-      "posted_at": "2026-11-26T13:30:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:20:37.617Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:20:50.687Z",
-          "price": 369
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karcher SC 3 Upright EasyFix 1600 W Dikey Buharlı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126132622-a4062acd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126132622-a4062acd.jpg",
-      "posted_at": "2026-11-26T13:26:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:20:37.617Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
