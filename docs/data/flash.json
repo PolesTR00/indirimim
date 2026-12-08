@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T15:35:45.897Z",
+  "updated_at": "2026-12-08T15:40:53.441Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Thrustmaster T98 Ferrari 296 GTB Yarış Direksiyonu",
+      "url": "https://www.amazon.com.tr/dp/B0F2FSTKM9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5588,
+      "image_url": "https://cdn4.telesco.pe/file/fOX9rNWIXwmQApufr6ed6CpTCsSsIkuUM0o2zynYkSfWgTSIc7L_yqbE1_-w-ADtKbjsqOZGwdQjdwFcynd_HrNTwN9-PNTj4t5Ixd23x-jvt344puDyA5LaN1ZGPrSnpZ32m4e890JP21W-FVgbRmNz1a3hiBVciMltYSsd9dh8FuAojVOe0i0gs0fjVSM6e6ujZzw-bSaK-9XvYJ5ik3qOwUQ9zvDW8q8CXsOygY1eEj_6iOrOLC8fwtllg7KH4uTVyyhnlyj8PXP9r5QhZyxE9vQaNDpT38snOnnYyMtyxU2Z7sH_Ypwa2PhKwCb9alrliEaXCPPNV03LwfTcdg.jpg",
+      "posted_at": "2026-12-08T15:37:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T15:40:47.225Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T15:40:53.435Z",
+          "price": 5588
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell Akülü Basınçlı Yıkama Tabancası ve Polisaj…",
@@ -3378,23 +3395,6 @@
         {
           "at": "2026-12-07T17:00:45.653Z",
           "price": 99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Cif Zemin Temizleyici Sakura 2500 ml",
-      "url": "https://www.amazon.com.tr/dp/B0GVG1SP2P?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 93.81,
-      "image_url": "https://cdn4.telesco.pe/file/XbjFsOAWXNi2oxytio9UFj9YR1yCKu5VxUV336YyweVRxhE3xlgQoDdvY1zskncf4W3cSLABS26hMMm4GEmD1HssfRdUuwYPMpNfElfjtZwnUgGa_RY7srkSdWLkbs69tp0yREbQmYwCQACMN0V3BUIBaCn3p-KJVhv_XEUpg7reeREDgKLXAkkl3_LHty9cU6A4A1IXcDtG6I9YLm26xWhDi-ziE58FZJDbZQmz-_da0qzuOGSdQxfUWdU8tvM8VB4N7xN73XjM1R2wq11Jejkd4NCOAvzkQ73gj1VnR6TEOJuMHoNWkqdAoVKd23LjuwhfgTFkwtyhugn6gX0iaA.jpg",
-      "posted_at": "2026-12-07T16:57:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T17:00:42.648Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T17:00:45.653Z",
-          "price": 93.81
         }
       ]
     }
