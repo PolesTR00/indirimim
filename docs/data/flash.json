@@ -1,6 +1,91 @@
 {
-  "updated_at": "2026-12-08T09:05:45.311Z",
+  "updated_at": "2026-12-08T09:10:58.686Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Portakallı Kek 40 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B092T2P2D3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 204.05,
+      "image_url": "https://cdn4.telesco.pe/file/nXo8IM3h285onEDW3STuGQpSFAylasRdBVuNTEXn03wlJEJaSpkkrPCifBu9_d9lF4sie72YEPD2wpwEmW0KqN1CDw2WLuMDfftI7rl7QXvkmyrik949NL5Bk6qQmDQ_tuejtKyY_DuvpQVpVVF401fBQpKwi2PWBk2njMPtBl_WYOCDdYh_neLSsshb-9Nil5vYYNNKUc5kXopo_lEamy6CN8-RHA_5Wz7lz_bbEtrPZE1VKHfnnC-hrOPUSeAqQBdBvjgeUMP4wqt-8FIoF6HAy5Vg9CZEJs_VlNdbdrY91hbPt9wf8yCVf3nadTUhl68b2EZNP8A8jXkP-CypAg.jpg",
+      "posted_at": "2026-12-08T09:06:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:10:55.668Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:10:58.679Z",
+          "price": 204.05
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Browni Classic Çikolatalı Fındıklı Kek 40 g x 20…",
+      "url": "https://www.amazon.com.tr/dp/B0D22GCWSG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 227.05,
+      "image_url": "https://cdn4.telesco.pe/file/b0BMjtgL-ku4MVbQBqCo4ZTUU5ISujxnuaGeWi_MrQIqfSClHMdfKH21OZsc_gRb2Gv_vxpQHnbUcpzupaiZZyk9NdN69zUDxAKtGxWlIxYWKNGvkhFW4QbOyrWoL_nUP-P8uHjtq3-Dx4uTNWpJr756ViPLMKmBi7T_yJt8Cv8O96YGnQgW04rNE_i74tiKPqZLy8KXOHZRj91HkrDERhbP4K8G-hfBF3fejIxQZQRi8Jol6eU8-X2tvk18qULXw_YqNmFZ8sIB4LWzY2V8DMNK9e9LlKAkhvscsEb2MSzmfIXwH0xgwFDe1d1LWU6GDLztBvVABbnilWKAr6mGwA.jpg",
+      "posted_at": "2026-12-08T09:06:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:10:55.668Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:10:58.679Z",
+          "price": 227.05
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Burçak Sütlü Kremalı Yulaflı Bisküvi 100 g x 12…",
+      "url": "https://www.amazon.com.tr/dp/B08YK1C6QK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 241.9,
+      "image_url": "https://cdn4.telesco.pe/file/gwUVXqjYqwTMDRaZmtO8jlqZNj-SEpMbxywnAs837fKF6_ObnDp_gMd1ALJNwcYvzD2-XEpoKjEH15TMJF18AmrGeijmJxYJibyvKgOHgX-ZhqJuUN_h7_zhBOJLI45-bnPsLv6FqFHZ3CscGb_fBZE-1Hu5ml1yIGcwdRRa7ExCJ8h_pXAvc6uE6n4394BhEsSxxJiYHlxmoI9lgiwxDckALz8vAjbkMgZbCiDQKGgUnPvfQWZuN0eZlgeptXasG-h9Puqn8_8-PloLe5CknW5DJWAYN4u6dDobK5HD37EJGLF0fjhvcMTBLPCaQIt9ci8C_-XXWHx-4m4gpx-pAg.jpg",
+      "posted_at": "2026-12-08T09:07:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:10:55.668Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:10:58.679Z",
+          "price": 241.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Popkek Mini Çikolatalı Kek 180 g",
+      "url": "https://www.amazon.com.tr/dp/B08Q4ZW52M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 34,
+      "image_url": "https://cdn4.telesco.pe/file/vZBm0l30nF1hNj1DVr9DfpLCvkwhTB90QLBDI_P36rvMrkp-bncGHWYkpbjo_Hi2DY9P13UthIK4dZBAq3AWTv3hEx39GcbxIzrN2qvxgXk2hFHx6Hi-nY_IYbkvbiW2IIRCqWOz7hIBOhNWcXhRIj3aOj-d0JbCsxU2SVwcwmIb6l7g-eIMZ3F0BfWC4cE0M9Q2Q26nKACt5zNZeEmNXGvch1tNes3iuP-92yuYEKT7821UhgqzEbpPH2ttXajUVRRo-6ARsqouumyvyh3OC4W0A-B5OjR7435brOHkG2uoAr7wMJ6EqW-GKs0s1X6jfiM-MXjyTAWylBpb2Jw_zQ.jpg",
+      "posted_at": "2026-12-08T09:07:27+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T09:10:52.413Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:10:58.679Z",
+          "price": 34
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
+      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
+      "price": 1649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
+      "posted_at": "2026-12-04T11:18:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T09:10:45.403Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:10:58.679Z",
+          "price": 1649
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3302,94 +3387,6 @@
         {
           "at": "2026-12-07T12:50:53.899Z",
           "price": 62
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Molfix Kanal Teknolojisi Mega Paket 6 Beden Extra…",
-      "url": "https://ty.gl/ap86i66i3ju6t",
-      "price": 371,
-      "image_url": "https://cdn4.telesco.pe/file/Bo-5vS58XVtdc6AYoGvAnowXLDG8897W2Vgg5okFI3q26BrpeZJsK-2zIsaF3wES7tATH0f6Yfhw94rU213XMyV9QX8eVgWWIX-q3CRebajBpvpfP2jQAIiB-tqW-_7u2aeuoo2CREolLYFUvIMcwyjQowsnpdeTT5m4zDZsGcGI918GYBTgPtN-F8rUtNv1FjkTD-rw-Orb7DLfwjD8AVcfVF5ScTuAWrqzUwGbVgrv3sYflfLgQoPXoc3g3D8VkQrRAe2j3yCT-kibiETjEEZlkrEQEQ3dmfY150VezMZCWmvpaIMtkfGs-yclhD6BdyPC4nt__ew1tWoPPTsnKw.jpg",
-      "posted_at": "2026-12-05T21:57:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T12:50:47.652Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T12:50:53.899Z",
-          "price": 371
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Delly Çikolata Kaplı Yüksek Proteinli Bar",
-      "url": "https://app.hb.biz/2M0pijY853N7",
-      "price": 313,
-      "image_url": "https://cdn4.telesco.pe/file/OXDmaLgXz6A12HKNqp2E11C9-86PijrKSKRIg-AzEHQ9jXwZhit2nU9CJY0ij5nFR9EBHzf1o5u8duePwGQQz0U-vL3hOenKX0B8jK4aXfeN-TtaUEJ8nQNKXjOxhprsKEflfsXQXWqsDrnDoUNYFcqzyHxX_8CMNVEHmDZUsTBXB7hKe6BNly9iAT8ALg6YF5Zbutah5x8w9PmbcCr4XmdEoxx3tkDubk6REN4KF-4xxooCebZHLcI57D1u08yZs8RIxbVybWO904fXa7IGGA-iwL3YEXi1D18nLTDswwRK6PqU0H4zm79_Dmeihz5Vofuek6ogZz08NZibD3RYpA.jpg",
-      "posted_at": "2026-12-07T12:44:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T12:45:50.761Z",
-      "coupon": {
-        "code": null,
-        "text": "adet ekle -DELLY300 KODUNU UYGULA"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T12:45:53.770Z",
-          "price": 313
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Professional Extra Tuvalet Kağıdı",
-      "url": "https://www.amazon.com.tr/dp/B08T8BRF4V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 182,
-      "image_url": "https://cdn4.telesco.pe/file/WDHRttQPjdIy-UG5cLmJ1FTB9ZlnWbwtv2HJcUTK7kP9XF_EUHGYPWyRT_woxEjjdGtc4UyAjUpJ3D48woZ5VBiNuv2yI4ttBQu22rxZ6EwuX1SdbScWdzfzvS0MHO8hx9dziFW6rNjvehpNACObvddJOnaMrlO8UA_rwaPn8vz5p-VGxeodL4VFckPj7OHdeaz4V8Z2mcb0Xzf4XqqMPM-T77bTwCx6EVs1mV-IT2j2NzIaz_HqcCQYEQsIwvwY67OcvdouClZV2exnTo96gA8rgqPtyARj6m7n0qcy2husW203g5Vc5gEbNyYciVpExp09wI7lT1rK240OScLNzQ.jpg",
-      "posted_at": "2026-12-05T21:01:43+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T12:35:46.670Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T12:35:52.964Z",
-          "price": 182
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
-      "url": "https://www.amazon.com.tr/dp/B0F79WGYQH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1768.4,
-      "image_url": "https://cdn4.telesco.pe/file/HOsQT9UkEy-18r0bXRChfZV31k8HGHDHyf5_8no9kMDDOdfVfi35C60toJrlCpn3ubsxKYEUQQgn3cFK5nFTSbufT5XdSL6nat6lfAFGcFw82yvk7ZGcxM6cDK2iu9hUSAFbJ0sng2URTyE57fa7WBuKomXhzIellhIohBdIKvnyr3kNYiJjtyxXyLw2n1HJoczIhT0IR6EttnUtYC5qKFDp3CUZISFS07A6ssjCN06pSFQAKNSzRBNAweHo6GsbTYUYSxT04Ac_eDYatR6brtVE8yzptHxK7KFigKGtvUv1UpxRHBqRFD3N_Ws5paR2dceweOS7DosV92m1hLcwKw.jpg",
-      "posted_at": "2026-12-07T12:26:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T12:31:05.247Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T12:31:08.257Z",
-          "price": 1768.4
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Cif Ultra Sprey Kireç ve Pas Sökücü 1000 ml",
-      "url": "https://www.amazon.com.tr/dp/B0GN92MB1Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 73.55,
-      "image_url": "https://cdn4.telesco.pe/file/H6t5iO0oOar5KMFkYwmI7NGGAFyFYm2u3-HNH4iWCoRWLLC_NxMW8k0Y0t9oGx2QwXManV1EtMIefskkvDFeZ4rshzDUaFEv9bZAcSfMsZzqnOAbhkJggABaapDSMU3yghMUkKJvhafk1RBM6zBbR0dfHqmDum6qwnZ9LIiPcYZYBAiX_nryQbhh8dGCMJug04gtP549F7GjxXmUJQg1gqrsx2dMU-1OWmIkCUrrvGnqNo5EeSXxEjjFtNnuKFZ3yKxwCeCPC7917CJmjQKCNfPuATQA1GnuHqaZiFYt7lj-xaBmEd2yXP11qJw01SF2i6d5MwoQDDeKiNDoZVHfaA.jpg",
-      "posted_at": "2026-12-07T12:14:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T12:15:59.641Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T12:16:02.651Z",
-          "price": 73.55
         }
       ]
     }
