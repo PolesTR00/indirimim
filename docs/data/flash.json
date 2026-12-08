@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T07:20:54.297Z",
+  "updated_at": "2026-12-08T07:25:50.051Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261125122559-76601e6e",
+      "price": 845,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125122559-76601e6e.jpg",
+      "posted_at": "2026-11-25T12:25:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:25:36.743Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:25:50.045Z",
+          "price": 845
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Bargello Erkek-Kadın Parfümler",
+      "url": "https://yakaladin.com/firsat.php?id=20261124205643-6de023be",
+      "price": 233,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261124205643-6de023be.jpg",
+      "posted_at": "2026-11-24T20:56:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T07:25:36.743Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:25:50.045Z",
+          "price": 233
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI MPG VELOX 300R AIRFLOW PZ TEMPERLI CAM 2 X 120MM…",
@@ -3370,40 +3404,6 @@
       "added_at": "2026-12-07T07:20:37.617Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
-      "price": 44,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
-      "posted_at": "2026-11-25T13:34:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:20:37.617Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:20:50.687Z",
-          "price": 44
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
-      "price": 19499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
-      "posted_at": "2026-11-25T13:32:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T07:20:37.617Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:20:50.687Z",
-          "price": 19499
-        }
-      ]
     }
   ],
   "coupons": []
