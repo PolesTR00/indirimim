@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T20:25:44.344Z",
+  "updated_at": "2026-12-08T20:31:05.364Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DURACELL BASIC AAA Alkalin İnce Kalem Pil",
+      "url": "https://www.amazon.com.tr/dp/B07BVRGTMB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 139,
+      "image_url": "https://cdn4.telesco.pe/file/dF1WPfJ-h39q9IWShgISG8lwsdGns7NUreDa_3HcrZWelCz9VwGAbmQyZjQf7GpL8PHUny4UqDQsSjeEhX-NGTx8XO5FhxSX46qF1Y2RESZMhV2X2q6_e_6FhrNPidqEU3HwRokcCpmzJ1ZA004rVyG-DIXoIQtamdVyk2I9LRXj4x7onsBQQynRQB1A4CtRGjdoArBGjDPgJZ_VDvdG-bwJ4w363RgodMVEAZc2j2Zziwtw5JwLl24Ukvm7y_bQz0f98LHmmo_EFsoIR1HHTwbm_0fp9uS8vVrWidx53H6eaROieY2qereVCPeiKWK7HC7mfVuyXq66LNOCXTMRIA.jpg",
+      "posted_at": "2026-12-08T20:26:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T20:31:02.349Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T20:31:05.358Z",
+          "price": 139
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "DURACELL BASIC AAA Alkalin İnce Kalem Pil",
+      "url": "https://www.amazon.com.tr/dp/B07BVRGTMB?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 139,
+      "image_url": "https://cdn4.telesco.pe/file/X4pf27y9rkodZoPlnBzlhgOjiAzFW-gLeBHVPmk0kG7Jfcw-o8HyjxNM9ha2h4QW5jqdFeypS2fL9Tl6lcxFLUBX7chFc3hKm8mMKul2AQVtXf38E0w9QzShrjeeZnfwbUR0Uj0d5uM6dMR56SE4nPKCUl4xsis0YVLjw9WivdfXRNQrWblAhlYrOrJkq9a2fw1j8qm16WbdMgEkyasFk9V--Ept6ll2m4S5MJLj90cNoUI0rX_6uviLGdhoCsTKxAdaw5RbTADCitAxefmzgr3H5O8VJt3xcU8Va--A-ZN24v6-HZx2CLykuubv5ve9NV5bS72f6BMO_zmkufMj3g.jpg",
+      "posted_at": "2026-12-08T20:26:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T20:30:59.111Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T20:31:05.358Z",
+          "price": 139
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS Vivobook Go 15 E1504FA-BQ4417W Dizüstü Bilgisayarı",
@@ -3371,43 +3405,6 @@
         {
           "at": "2026-12-07T18:50:51.659Z",
           "price": 101.81
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/3HaGI7rboJmT",
-      "price": 300,
-      "image_url": "https://cdn4.telesco.pe/file/guZHftOkTbEHM4jUzujjXxho660sxyLvBaKkvZZbcAPTqhhTNUj9jJP9cpTMZLvB655QdVO3ig4Xn7Ysvag94mNTdAjyr1WDd6fPhUsZiNsW4avrP5OPCTurFzsURwUk1q4WEzj1MewpN4MNgTpvHKqmnElYn2zXkiCeaBuDQiDOnjIxEno2C-QDln7EOqoG3EmBEgvTJp5AMyiMq65F5J7jxm8KSLDkbZe8XU7OpSpAV3PKy86c0dHQFrqMQb5_oJ19utAi7dD1RbWG2Y3ZMeq1_ifTd9J5OfqcwRpsKhqszXL986ngdfvlBcFaUYM1sSBZROh4_zHUHNUUQ5tB4g.jpg",
-      "posted_at": "2026-12-07T18:35:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:40:52.807Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T18:40:55.818Z",
-          "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Cook Buzdolabı Poşeti 3+1 Ekonomik Paket Büyük Boy 30…",
-      "url": "https://www.amazon.com.tr/dp/B082664KQ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 130.49,
-      "image_url": "https://cdn4.telesco.pe/file/WJRP6ZXQ_V5bBIF54uZJiBmc6Lf6BIfrniq92h21nR8E_oB3HnFeFw1wD3l4cpgTrBqruCacAsUfGWK5r-CRhJ3s7kSIZPoXzhhqj_rY404itin-ExiWYwNJvtOHQ4y2cGx0FQfWoFQWI_UrAPuvKaSp2iL1GMA_mJw0ArmEVWd6GlP7EYr11nCR3DszmU01-klnt7TOCJ5YfslNJGLaDpKDJq0-oA8UIhVVgNeFOHKDKHmKCntdmAAm70q8elVtlyED1pmvNhLl2kbXrGT4e6a5zGGVi2a_JqUQtgVHmIKFZ-blIMkCS-yP7tObNEadBSgudKgDYzm4UYo9wK65nw.jpg",
-      "posted_at": "2026-12-07T18:26:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:31:06.162Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:31:09.172Z",
-          "price": 130.49
         }
       ]
     }
