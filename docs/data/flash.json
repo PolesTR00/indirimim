@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T17:35:48.081Z",
+  "updated_at": "2026-12-08T17:40:54.631Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "📣",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "price": 5000,
+      "image_url": "https://cdn4.telesco.pe/file/qTo6cbote7ShSBbHcW9JLvEn4VuP0ncCS4V6ZcJRRJm9uUjK7qlJL_Cc0rXNApaAKIEiai8jOCUjug1g3PFjrqQtXuf3XbyNAArvNv0dg_5uZFDSMNqoxoukgFDCn4t50AvnrCzQV4YgMhmCR1vQEm82FMk0W03332TkQ5lcUNE3C-pijLjxd2t9JE1yZRmpuuPThBQcqo-l1UKPQnLGHB7wpKKnDOZG5Z0TSUSCTgDQfVS704gxXmeZ0YCQSQmjEdWpHXzYht46tVwH3HdbMDGG4DpD8GFpMOvzQsqDMgzWihAS350jDnA8Hh2Q1hvPbrlhf9DW_mxT7pdPoSBChQ.jpg",
+      "posted_at": "2026-12-06T18:00:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T17:40:48.398Z",
+      "coupon": {
+        "code": "PARTİ700",
+        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T17:40:54.625Z",
+          "price": 5000
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson HushJet Kompakt Hava Temizleyici",
@@ -3386,23 +3406,6 @@
         {
           "at": "2026-12-07T18:15:52.331Z",
           "price": 3713.31
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Danone 200 ml x3 Bitkisel Yağlı Kremsos Yemek ve…",
-      "url": "https://app.hb.biz/z5jkluMkuzrQ",
-      "price": 63,
-      "image_url": "https://cdn4.telesco.pe/file/DlPbnjuVp78XWQqOcB5Gpusapb81_ScNnOS7cQOZWz8hu8KXi--mFuTchOtHBpO7DumK3A6pdhZ42BvNHs5xFrUTiQqg2Z-NWcOpiqIuadDe4hIOeIO-6PobSeypk18LXR74IeMVF22eiddFA2IYYJcYHrWFMLrOJgx3WUR5LfD48muEvWNWJJSqHJmTiJJH7HtxrQ5-HyE4Feg5T4bWJO1DA9IVQJkprSdQ4LOi5GCZhAmxEfheDQeXL2TDSfoCfzEGZKv35faKRBmoYOzoyC_ke8JlOU232n8wfWn2nOUpaceZjTTkACYx71zKSqCUcL7kkTGRacjWxoqxfXjgXQ.jpg",
-      "posted_at": "2026-12-07T18:06:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:10:52.322Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:10:55.333Z",
-          "price": 63
         }
       ]
     }
