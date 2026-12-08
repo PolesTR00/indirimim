@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T10:10:51.784Z",
+  "updated_at": "2026-12-08T10:15:52.786Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Orkide 2520…",
+      "url": "https://www.amazon.com.tr/dp/B0FZVS6RM3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 146,
+      "image_url": "https://cdn4.telesco.pe/file/E-fZYx0cWPTQOuMVbf3vv7nyZwdFb-qYQ8oIE91uauaChODpwcsSZIux5yKXnTHUiWxstcOtYu9fQE_yKgmTOZ0uH5UJn48TOGXo7CmtazrMyuqij6GC7JZhARCbWVC8-3Oo61X-yHtqkYpMTteO78Bdn95mXGN52NyTTUmL9guMV-OMM0bkBHPXhVzkl70uaQUQy0uHX0x8wE4YU8LA3hiRQMsCDUeRtXaO1Ki4qvKY0lYczRUdUD2L_14N6iywijgw_G_eDxAfkudHyV-Aj8X8IlfYjrjJNB6N-SmzrjNO0F9Uo0Cvx8dvASKWMNKjYiXW7sNir97c_tY0HJibJw.jpg",
+      "posted_at": "2026-12-07T14:36:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T10:15:46.530Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T10:15:52.778Z",
+          "price": 146
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Erkek Lacivert Kapüşonlu Fermuarlı…",
@@ -3357,23 +3374,6 @@
         {
           "at": "2026-12-07T15:01:18.408Z",
           "price": 194
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Kağıt Havlu 12'li",
-      "url": "https://www.amazon.com.tr/dp/B07KCZZT35?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 158.35,
-      "image_url": "https://cdn4.telesco.pe/file/h5pS6pSSJRnCAFBfGmRGhPOzirNB_jmDdwl8uu9k9RfZtWlMCECfTB1aK7S5-O3kBAJ6aOUBJzGiRSJQ7My3E4-dcCubwfoewQX4ZabvKrmMyXFH0T2FIxqw-Gfv2zfdHUnCa7ZiWoP8PGaJlFJ2wybKuTFi1c1WlNViCgM3d9Bqd25uNWT5vboC46dpVLRWHmHRJB2a_RUlWwffWzIxnGTd0_O6XvlgDso02i142AGKBctnM_qGSR_g7Us6A506BoL3D6E8wKeqkrQv2S8skz0n9QKa4HlqZ6UpitE8F739SuWGEEHbjdGMLM-_dHPOyxCihjK5FiN-RBop2wJz_g.jpg",
-      "posted_at": "2026-12-07T14:54:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T14:55:45.021Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T14:55:48.032Z",
-          "price": 158.35
         }
       ]
     }
