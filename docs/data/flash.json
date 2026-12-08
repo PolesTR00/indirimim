@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T19:31:09.101Z",
+  "updated_at": "2026-12-08T19:35:47.355Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "John Frieda Sheer Blonde Go Blonder Sarı Saçlara Özel…",
+      "url": "https://www.amazon.com.tr/dp/B0GC7523MR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 249.9,
+      "image_url": "https://cdn4.telesco.pe/file/a6LdlRktngybBevdTfVy30QPtCuuOmEOkbX9TOgFIDCtubz-FOg4Dd4ZF1KP0TqFfFAbB7T3K0W2ZskDfOVkSivnxfYflEVdQ9etvu3OfQndsuKTeNHiYigivsYMQpwPBVHyU5ldCmKsKUfxeDufHmSNhrzpXUKiQnhj9onmCJ-g8zAGbftUNJeA2EbOkL7sa4ybcXq0p-Uz1l-HY-KOifd8ROT4TT8k_YXNO3NUBNM60o_LwgHJqL1wXlR6bVDyzo0bT8euWBAYO69-9H8zPTt74DyiP7FYrJcuvaQ_XxwS8jCYwPmYxyCukOg_JnyUNWLiMLd7bVWgtQApcwc0jw.jpg",
+      "posted_at": "2026-12-08T19:33:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T19:35:44.340Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T19:35:47.348Z",
+          "price": 249.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
@@ -3386,18 +3403,6 @@
       "posted_at": "2026-12-07T18:27:32+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-07T18:31:06.162Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Finish Quantum 40 Kapsül Bulaşık Makinesi Deterjanı…",
-      "url": "https://www.amazon.com.tr/dp/B07N39Y66D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/GFeOj1CmQVQ_gnF-99Dp8wOZeyKIBcB9TeLcyVAubTeecslyhMLJBjOo4zg-X-oJwboJUWj-yqe-WQBXzt9uvMPC9rXZQx3Uk15p-R2nFiC7UhxaF2k1IxTmt8kn2dTeIVo2qoXhmykyv0nHzPaiG3uvu0VWsk5r3fV-5LRZDW61VL9X8n4EbE9Dyw1bY8J_-E7dQPuCzjA9yQtNJ3up988899BNdCvYx7QNtraDSeaDIKnzSmiWA2wSMjjNkPUPtotlk9Ugiq23ybfTmdIlYJ7KeBC3JIZTiDlcepXufNaCub9Um4W2OPbdTnBEzQFTYS8HEV4VaC_-iSiqBmLnWQ.jpg",
-      "posted_at": "2026-12-07T18:24:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:25:43.240Z",
       "coupon": null,
       "history": []
     }
