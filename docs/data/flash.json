@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T17:46:02.325Z",
+  "updated_at": "2026-12-08T17:50:55.058Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Outwell Posadas Double Çift Kişilik Katlanır Kampet…",
+      "url": "https://www.amazon.com.tr/dp/B0F84MTW58?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 8251.18,
+      "image_url": "https://cdn4.telesco.pe/file/g6u2weWPyhh8DegaVD71PESV2nV8hgmpQ87F-HbfsK2m0NtQpLMjZfh138X5e8Xqzc-bnkai6ysGPi542m8Mjjxwr8w_HTxo4RJyss3LOKuY-wNIUNjbS8y-RcMEGPtvxWRYK7pW4aWt06B3IOXgVcjVYolzoz6D96lKpsXo02pIZi9v8NSBlLYsIKVvqRVgClX06U80JXDPAXAcrvt-v49MndbvZU17e1XJmfmboDHXA2k9z_rriCB3IXg-mi2yTj18WQXFsj2oDeL6jkemxWXIqtZqVnItsCbmfvulm7gyyhXoL3H8r5e-rmN1lRYhUK_9VxOzReijqIqHSITyzA.jpg",
+      "posted_at": "2026-12-08T17:50:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T17:50:52.039Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T17:50:55.051Z",
+          "price": 8251.18
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "📣",
@@ -3389,23 +3406,6 @@
         {
           "at": "2026-12-07T18:20:57.754Z",
           "price": 58
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Fast-Flow Water Jug Jug 7.5 Litre",
-      "url": "https://www.amazon.com.tr/dp/B0F5WYGR6B?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3713.31,
-      "image_url": "https://cdn4.telesco.pe/file/hUEeGt3Xgq5_VDoSY96O2DuQglQNZQ5VGgyrvXZSlqpUAgQA84Vw3aiXyUD_uk7JbQLtpiPnSI0r5bNlnF-1aP1g6JTTzM0dPpPg1eIIsvlSOTW2UcZB59ro7-PZN3nYZGP9S26jTJzDdSoT8APQAFuc26G03Hie_lDPvGUikR9kZDYfr7mapCjfrUkTHbrHaGkVGxYMlbGLsoYzL_40W5fTFwnBintu-HHeXWKxJO1TKmRrDJGx97ZDzxtkC2PJDuc5LgjIAvV9IE4GxeNfR3G8zyoh5HQ7XCzugR-CdZugC8MDMAPWJASvaNKAa7dK7x3N-M0z0aD2Xr21HaJcPw.jpg",
-      "posted_at": "2026-12-07T18:12:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:15:49.320Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:15:52.331Z",
-          "price": 3713.31
         }
       ]
     }
