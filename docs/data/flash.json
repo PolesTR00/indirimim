@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-08T09:50:52.551Z",
+  "updated_at": "2026-12-08T09:55:45.292Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI MB PRO B860-P WIFI SOKET 1851 DDR5 8600MHZ",
+      "url": "https://www.amazon.com.tr/dp/B0BX6MRR8N?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/i3M5Qi33wue-VcP8fNs0QAtB2LMjV0ktWHrWR2tb8BqVONbJMPhvTAu9Iet6CmEsGQxmvmuZEvr-sv2bQR73DSO_WviJ6YTFB0CqJSxZKzh9ckvuUodsUy5DGyY8SemTUSR5G-B5H-VD482IFH0DDZxHrQ0MN6-QQoFlnQCS9UTA8WSSxE0jps2bIs9nBABJz7ncqgABy2eBe3c-pv4j2Gz8jg6n_cAe9IBkwWUx7FeUU7gYdCXonpShTGkV5ZMy6J1FfupAXQxcvVrOeo0ASGKrUeGRskS60GuxsNLiAPPIoTG1t5vGFW1_13i4AaX52emFabrs7kaLATG0Ns092g.jpg",
+      "posted_at": "2026-12-08T09:50:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:55:42.276Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Canon E414 Çok Fonksiyonlu Mürekkep Püskürtmeli…",
+      "url": "https://www.amazon.com.tr/dp/B06XGHTP9Z?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/QB7jhdwwiZk5S0e3Z5EeVRhYEij2iZKhT6sgQDHJgKWWfA--rY9V4cZ7MUYIfu5EGYLPMBfHCnRUa1xN5uG3BO59rzhpyf-vPZqp-Vm6OWBacuk-FfptnMoCcEIQDU6e36qIDWdGYJVxRQA9q5pIqYJO1VVgYrqv741IxuEZBoGlpyvtgUQU39ZeaETcBZI_V8LeL-YV3pPLAGpgbq2IVm3RZQFVJFnubozILsxAqMZMvIZUQzisFjBai1bCHkIqUGSxM3PkBMROBkFUhEVMhtNPTcfrmw0w8vQQM68NDqUsAukQAyVbuBSHn24TFEJcUF4M_kSJRGlhXHX48vu8kA.jpg",
+      "posted_at": "2026-12-08T09:51:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:55:42.276Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 17 Pro Max 2 TB:ProMotion teknolojisine…",
+      "url": "https://www.amazon.com.tr/dp/B0FQG1KWBJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 129459.6,
+      "image_url": "https://cdn4.telesco.pe/file/DQ1JnGTfVcvoLH5WlyznuYPEAU8wHqtuEn_FrNbDC4LgP0_jr96HRGhmkS6YdmkxCZw5eORu_xQZMAHhges0iIxob9XDyHPi_oEkReCxhOfBtbL8SRBvaTaQskn-hkJu78QZ8f9uHpY_pZrPQajnSP9JK-P2Lc0tG9n_c0rWRUzM7XiNQ3kEqOa6Um8fh7da6ME-S3kzeYdBG5Sx12Fxo6eLKcCV1hw1du0CDnEshFx_5HF-TaMBlwUECdTbnOFPCVIqlyZjR5zy-EeQd5mU-u_tbniYsmrEe9BV6XBXGQxspHolB4IuLDkZkwSXynWrWRgCelLMMsiYi6m2upw0cA.jpg",
+      "posted_at": "2026-12-08T09:51:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:55:42.276Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:55:45.287Z",
+          "price": 129459.6
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Baştan Yöresel Bozdağ 1.sağım Karakovan Balı",
@@ -3333,60 +3374,6 @@
         {
           "at": "2026-12-07T14:15:54.634Z",
           "price": 1129
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Puma GSK Home Jersey Replica w Kırmızı Unisex Forma",
-      "url": "https://app.hb.biz/dfOgHOZGSUOz",
-      "price": 699,
-      "image_url": "https://cdn4.telesco.pe/file/E1TpvgCoRz5SX1U9okyI3llbnFTfoEuPgenbaoLNvmqE1ZGQYjV7ZNiz1ScpwSbvzveHpYwM8lcyvTXaRhR99mUmh52s4EstUubuIS7wC932NTQetVOYZzPmxE494lyDVyvk7AUM6dKuYgjOEmZIgUJQQLOpV41Q9-nLvQfXCyEWvDjHz94ZqGy9n1DI7zfodvBYyAeZorpEIQfRuf2MwraaqCcD1oBP4pgCC-YEQHbYwZFooZnKUTDcn0PAcIlqcVv0l3Wem9H5tvZYxy6QT58IONEiyDKHExvcVLfrWo2H3X8DgmqE65Wq-Er8K8zS_auc7OuHs_sdhmdT0K7bhw.jpg",
-      "posted_at": "2026-12-07T14:08:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T14:10:54.201Z",
-      "coupon": {
-        "code": "ENERJİ300",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T14:10:57.210Z",
-          "price": 699
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Paşabahçe Sahra Sürahi Su Takımı 7 Parça 96396",
-      "url": "https://sl.n11.com/n/vD7Per3",
-      "price": 239,
-      "image_url": "https://cdn4.telesco.pe/file/ZXKfg3BCxl7iBPxcTsfXWjpTrNl9Rky7asruhGJSUmfqdmKcQ9SDCsJPV5sfw4bhvWeEylmmv9vJjbpAIB-NoJcdyaFEty4XVhDwWeXvOYtBWJ2FU517tzGeZrV4cuZ7ax0QeGJNtst71cEeSP1cIEVdkcnb1E5dJ9UUmoBfWmzx4a-tJf1wqAUX5uu0TK69AWP7N6U_EDjDdMe2CHPZ04dblRvgJUeSf1sg3DTeO6ruOzgC84tgkYfK21gqxf0VzR-IMipnx0iqfkKwecfJi9gfLRwF1EGkzhoMwOVTT_B0wYRjF7CG9ttHNszClTVbb1zmgv6VEI7IHAmMr7vDAA.jpg",
-      "posted_at": "2026-12-07T14:02:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T14:05:48.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T14:05:51.092Z",
-          "price": 239
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips HomeRun 2000 Robot Süpürge Ve Paspas",
-      "url": "https://www.amazon.com.tr/dp/B0FVYFD3HZ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 6636.08,
-      "image_url": "https://cdn4.telesco.pe/file/Q4qg0TzmJ7T95AVzxk_EWzPeSGrR6JTdKM0z5OQ8VLrB7H5ZLUuIm8YJJR6cg0wLpI-AYdw6ppXxmS5Y6UG-77qm3UkDOXyveebMJLgeVz4sNBpl9-mNgKbE6rf_ig90VTNg7EijhB3SwuVvmf7z-UTf1oMCTzvTi7JcG1vFZ4ARqToAyG8-Gw3rA488nQ5uxxur86Hy19AvmjmovBoVLd4L8pwHyxIujFYeTig4NRt94ytX4OS4zW893lyE0ejwZfi97JxgwmyAC5jZ5B_Hv_IkFXlOZvMaNNeuaaErlu81g5gICFoeSnRFh26eL3XbNayDO9h-6ct_77ccdHi3_Q.jpg",
-      "posted_at": "2026-12-07T14:02:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T14:05:48.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T14:05:51.092Z",
-          "price": 6636.08
         }
       ]
     }
