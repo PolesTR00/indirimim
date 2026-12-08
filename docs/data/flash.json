@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T16:46:03.014Z",
+  "updated_at": "2026-12-08T16:51:00.305Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 5400 Serisi LatteGo Tam Otomatik Espresso…",
+      "url": "https://app.hb.biz/TQA1UsUO1KRx",
+      "price": 17499,
+      "image_url": "https://cdn4.telesco.pe/file/XDe6SRt778DWK4Io8JkXHDi92jA48l5ui32wnQ3c-nJLCSgIyc_gi__EQfdSgCMkElvefNoS6yho1vhIi2ZxZZDiTJfcAEy7zn_7iiMclOPui6hKtvL-dRB5UaVCamaNgK2cfvT9TbyW9gb1f-tqFgAig40-xjcoBQiNERi__IXM6Zp6Ec0Cv66CO4rRM173OQuKCC7etWoyf_NjiZazxeiL384zBrCxLoKRAtSZeaudEH2RQSQD3AK0mJvzWn7QJXBgZ-zAj9K2eHb_2m6PsSpts2baFaVh3vYmn-Hf9DMWIAzUmFZsL51ksQon-QxRZdITzwp4m5k0J9hKD49PTg.jpg",
+      "posted_at": "2026-12-08T16:49:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T16:50:57.284Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T16:51:00.298Z",
+          "price": 17499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
@@ -3376,23 +3396,6 @@
       "price": 74.21,
       "image_url": "https://cdn4.telesco.pe/file/qZ-swxGTF4-CYyKlGBR3yrM1Tv-8auZ4V4oe40HMTpQFxL3ND3rFLNgcahQHw7NpHu9IM8cHS_u81zl4HGHjWnieUQhL6eXD7qMQPhj8QfFGNZg6Nk-4OVPsC1UTwyGDyCxcAek2ugLaBvbaZeHK5j5bWez4jJuUUPAw6fmpoY8aZAJenbZ3V4-Zu-6smSrHHrbo7HeZRnPJmmCLNHnoAQ8zrHjZ-vn3XfTMN1n2gYUYuGEtqkREkzh_HcJ9Jk0jeXu-bC2UlXEvdeovEOpTlP6uo21cEnIQ77f9ShgVvyIi9f2BHbIhGhSmlF6vxblmUuQIVkguLIW5qZZeg0ACiQ.jpg",
       "posted_at": "2026-12-07T18:02:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:05:44.790Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:05:47.804Z",
-          "price": 74.21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pınar Kahveli Laktozsuz Protein Süt 500 ml 26g Protein",
-      "url": "https://www.amazon.com.tr/dp/B08QRHKG33?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 74.21,
-      "image_url": "https://cdn4.telesco.pe/file/ipTzIS-aG7UxffB1hNAu9cGVUNtjTSwWCpE7j6Obg8Nob8ClZkmPyTvytTakiu-TUFy_Eg8u3KM_t2XaSiAD_dyK_sSxVrA-uOjYc89zc_xQcu4OU_F8tv5_CQDHndyh-Z4Pcgkt-H74Z3zTvfU_E3K2hsrn12hwaBdki_1Eh5M0S4pEb2RRb8zjLDxg8M_FCceWhye_xfCG6KIRQ4iRpMVA_q7mpHlGNEcNrsfxo1wFwaiZX6FVQa0i93AFcwjOFExCj1p8lsNt-Xa2LW5L4uyD8Ewp15DPiKflX_HLMQPX1n_7nCe0cfpED3W6P6OWMsP5OjxgvB_EImMiP8VDsA.jpg",
-      "posted_at": "2026-12-07T18:03:54+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-07T18:05:44.790Z",
       "coupon": null,
