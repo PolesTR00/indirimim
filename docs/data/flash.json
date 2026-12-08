@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T12:16:13.067Z",
+  "updated_at": "2026-12-08T12:20:54.229Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Muggo Raxel Içi Kürklü Fermuarlı Kalın Taban Günlük…",
+      "url": "https://app.hb.biz/LN1mlPa141Ao",
+      "price": 760,
+      "image_url": "https://cdn4.telesco.pe/file/Cy4ySsq077Bp0aMYnwkYlTo2ZDLwknedGzwaWZ9es6o_O60huXqSkiafk90YHzRcRMbdKCmPF70qYSYsfA27tCgOJK1Eq1hnP3x6vvO8AOkuwDvepWh6Tp__9yoCRMKhgHp96jZlqHVne_B2oE1Y08pT3GtWrPm_ig28qKSUwB3ytpCQmgAlSAQ-c60YzMSbMjfppRfz6z0PhjSbe8KimTM7fXQ3HyPhzDpdE_7sexQkL7oxzp3OnxREAEyVFAyzyarJ7PI9Tb0HErraaXwtvpEyoD2VT-Gw5VN_-jAk2X9naBvK_DtG9sfeksfCQWSx5eGWpOJV_3EOMk8Z5jmr4g.jpg",
+      "posted_at": "2026-12-08T12:19:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T12:20:51.212Z",
+      "coupon": {
+        "code": "HAVALIYIM250",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T12:20:54.223Z",
+          "price": 760
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Calvin Klein S/S CREW NECK 3PK İç Giyim Erkek",
@@ -3374,23 +3394,6 @@
         {
           "at": "2026-12-07T16:11:00.684Z",
           "price": 105039
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Asperox Retro Beyaz Sirke & Karbonat Çok Amaçlı…",
-      "url": "https://www.amazon.com.tr/dp/B08MVRYJXL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 79.33,
-      "image_url": "https://cdn4.telesco.pe/file/Q9vBt5jNq9PMYOxihDQDYfXQTetnS1K1AmTR-AhCfSzrLdR8OHM4AEnq-9qp9XXZuD2raE9HTYEgyduCWBurjefcPxtIPVNXMqMagI7YesEXmOtQXbKoUtAxJEtnm4IEcvkXxMPiwXNgMI2rW0xZ9XQvZSJus4HDmQuErP5bvNdVTYi-a2eOaB_9c7z0XvWd6M7ywHHXFUNlf5V_MIQlsHk0X1RcQ5hlgZEhCxNyMUmhCkid93_KcfRhV8VtwsrPCISzEMxUD7NJQQcaNLQIcBAspANxyKxJF-5M4XYjBsn8MsZrV37uwW51n6cVk_zdlwkGRuy9LY0zbpcOUPOPxg.jpg",
-      "posted_at": "2026-12-07T15:49:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T15:50:52.760Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T15:50:55.768Z",
-          "price": 79.33
         }
       ]
     }
