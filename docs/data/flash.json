@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T12:10:52.539Z",
+  "updated_at": "2026-12-08T12:16:13.067Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Calvin Klein S/S CREW NECK 3PK İç Giyim Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0D7QF1XDP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1237.76,
+      "image_url": "https://cdn4.telesco.pe/file/J3ZMcFxSZKYmJmYCR8tuwPix064tuvz0yRa4ntN3-ROBD7LzcTeP3Vnqwl_DHYEpUG8qC7B3Y7aWdFOCXBWcNAz7Sq0EX-G0-MmTJmGgKSqHGCsq2b3Jqh4-d297bElaB2Au1zP9oZudKwYavl85aqnonfmaNDQ2V3IhFoM0KyEF2pk5OPJdL1Jk8Rf11Vk7SiwU4c5dxRBN9vLWWZRYwDvNAknSuTqnllRkZPMxjoEje2glu1fl0e2Uo7kV7HnDW-1m4q9c2crDdduQxqzbgXBk6rS3crS_G7-xhv8FBrJz2XGGD8tRQTsQ-uGc37qPCqohCapg_-8WOmapGVRrHg.jpg",
+      "posted_at": "2026-12-08T12:10:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T12:16:10.050Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T12:16:13.062Z",
+          "price": 1237.76
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson V12 ile Uyumlu Beyaz Ayaklı Ünite 1 Adet Duvara…",
@@ -3374,23 +3391,6 @@
         {
           "at": "2026-12-07T15:50:55.768Z",
           "price": 79.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Superga 2941 REVOLLEY RIPPED SWALLOW TAIL…",
-      "url": "https://www.amazon.com.tr/dp/B0CVBBFX78?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1042.31,
-      "image_url": "https://cdn4.telesco.pe/file/WxCcOkLn_QPJdC0WaI5Ac7z4xvmhkKFf4_8f3SnK90JdrXuXl4dljXoInaYtilNLG0HAU-lLWrxaksskwGnTRilOn6jb2YlH3zyp0T-yl7BhiiBEXaIfk1IfHRKTmjO1t2kL8sGi80FqMINEBaSAs54Bi2bEih-z2UbeQmpXDmOI3LnLpTOTtE0FPu6Aopdj2BqVgHeUSQ0Z7orR7-oayZjeza3xmKJ2hTsHSDUYFJm7krxsJtE7Mp_0w_CgrtEXqEmZz9kjpkzcR3DOpMIwbA15u3QbdSKdzFW4bxrbV35vndtjp9ZLfAaV54nTqhWIgv76ayVLjIUZDcKd9-BplA.jpg",
-      "posted_at": "2026-12-07T15:49:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T15:50:52.760Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T15:50:55.768Z",
-          "price": 1042.31
         }
       ]
     }
