@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T01:35:53.840Z",
+  "updated_at": "2026-12-08T01:40:52.603Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sirma Doğal Maden Suyu 24x200 ml",
+      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6,
+      "image_url": "https://cdn4.telesco.pe/file/nBeK_V1xMj2arHc8rOsVKAxL_TXCu5JN54Eqy6nsFQdS40WPNtXYVFXqrzjyOPKpdtfK1reAhn13BwxHpEL19JH6xrhW87y5xWTsh9X3SC_0ifv4FbBMSWloVP-ks-8tl0duBmN0QnccLlSTHtACxMDS_MVFG84znyTSIuhSow7wST5SMJzKoV-zqT1wLULNEvqdLBZLcxglATgyPbC1qiMcJwLXA4gYKZeEKQv0Err5jVLrlCmg7_VDyoIUbfXLifRO2vfKdK-f0befLLOlBmLb9_quYEDAQjKrkxnUrmMquYVvnTsYqTTARmle-ZXZLWYEKrymRjPKrZme--YA8g.jpg",
+      "posted_at": "2026-12-08T01:35:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T01:40:46.365Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T01:40:52.596Z",
+          "price": 6
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "BINGO Jetjel 1480ml Koyu Renkler",
@@ -3391,23 +3408,6 @@
         {
           "at": "2026-12-07T07:15:50.283Z",
           "price": 295.77
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Diş Macunu Diş Eti Bakımı Derinlemesine…",
-      "url": "https://www.amazon.com.tr/dp/B097JV4G2S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 70.32,
-      "image_url": "https://cdn4.telesco.pe/file/J79YE6DpdLscwjBhH67inW_i2xUVPZtXq5XxQHvZf0x14Lqx7mTq5MKrjSU5DKn8zGgtRjpMUGQr5_NXNrmoVsZvXKb7yWku2bpftfoNgasj0iFkHWKRE4r89R8_csf81C2vbPV_jx3Fl6oyHpp5HavTvIJyUpRcSnPxJSEh3PC0ZLiZ6D_NMHZCgOmnivrJGipLzLKhl6hR0eHBWuGBc2TAL1rsJeKz8_F19zbY9njHKoy-F3eLRlal6ON7XXqWFRkX3B3o_AQQcop4P5UQ_Vq6SS1W93NBpSlK26QF2tndPOVPuGEplqg9SZ75fjTpDcU6y_vVr8RCkQNXJ8d_-Q.jpg",
-      "posted_at": "2026-12-07T07:15:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:15:47.271Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:15:50.283Z",
-          "price": 70.32
         }
       ]
     }
