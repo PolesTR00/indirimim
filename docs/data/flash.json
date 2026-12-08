@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T13:11:02.248Z",
+  "updated_at": "2026-12-08T13:16:03.311Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson",
+      "url": "https://app.hb.biz/C9Yn1wwoNZcu",
+      "price": 999.5,
+      "image_url": "https://cdn4.telesco.pe/file/puZ0yKZ0wBZI64Qmqh53BIGAaYRq7mvia0tDvkDvAD-vJHWz3QahCSIj7gV0GpCN5bF7EOsk-9vWvucwgV-I5q77WajrBYMIuhw8dVPTWQjCc6BLBzQnnBUf7j_WrP-vMFNnAQpVgirlBW-a5C4MMK1Xu_IjZbW7G5YmEdH9vR7Boxv_0hdN0u2Fe7wXEsC6CSFk9uSFMNEVHCkX1twxql1fugzdCdFhjGSV3a5kPKKPVZuxzH8zHY7zzBKabyfpDQS-6fTt1ys_z09duOzrUavtM6APGPJPb2iKwuXDYevPeBfvSr80B2S4a9xOPz4fltye5alCeuffCK6_8BlJXA.jpg",
+      "posted_at": "2026-12-08T13:12:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T13:16:00.294Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T13:16:03.305Z",
+          "price": 999.5
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Emotion Ocean Fresh Kadın Deodorant",
@@ -3383,23 +3400,6 @@
         {
           "at": "2026-12-07T17:00:45.653Z",
           "price": 339
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MCW1 Kablosuz Basınçlı Araç Yıkama Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0HTFPBZZD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2003.53,
-      "image_url": "https://cdn4.telesco.pe/file/icW-fMxX4UVO7e8G_4cItAkEtPpQWd7CMALrrxaSjkszIrXs4fMLTa9A63-LXDQYTwt5fWBVGnb_hGsdfuXVV_LmM5aoNn4ckKNTBkdmYj3dH42bZlNfrn0W_c8U2fHWthxhap3sT2rZ1L_MLJK6yyoT9eQnDEE2B0HNX1f6MRMftbUMeCWtoh3uJ4xf56A9etUKDh49HQJDbbWV1qQ9bzP8AinZQ5uMtiJgki_Rzik2Y_jJu0lDsVasYQdktQGICcYuG2IhckA5L6H4QIaORsPpcoqolLiD6A4n63VdtjamxY0MNj6Q2H5vDmCdsjqxMVRq11bk7VLcAus3F1XX0A.jpg",
-      "posted_at": "2026-12-07T16:58:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T17:00:42.648Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T17:00:45.653Z",
-          "price": 2003.53
         }
       ]
     }
