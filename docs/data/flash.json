@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T06:45:49.878Z",
+  "updated_at": "2026-12-08T06:51:02.167Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Toshiba Canvio Flex 2.5\" 4TB USB 3.2 Gen-1 + Type-C +…",
+      "url": "https://www.amazon.com.tr/dp/B0DWSHTJTH?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 4827.59,
+      "image_url": "https://cdn4.telesco.pe/file/o1ApbMRZ7CXUOzvmvnyo0_bYZOFswXeq1FdZtEyFV3mHnKtJt8S8uU9skyE5CvKhNOLDo46mzyvEnrw-WVaB1ROdhLuNSu7UEUogWY7G9z6JRAJSyMcUfKnNmp4OM_If-ApAdjxqPaKNnw6Mc45o5zQcJzGECWxhAFMQmyz6XBLnkWDlb4KH5KDUfksgvX1DNK0ovsmjwEwFIz9DV--k3tCVuegfhTX58_wmvSCo3Ctqyz9FQS8Y7MBXL-b9z2k-NGnTD_F4JZfBd2pd0hv9xYpY3T5ZeVZBhp9iiY5h4IViIg3cNHTBgn4otFHlVCQhzdCOhl7YjH8y6wmNl8Ad6Q.jpg",
+      "posted_at": "2026-12-08T06:49:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T06:50:59.150Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T06:51:02.160Z",
+          "price": 4827.59
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Vileda Colors Mikrofiber Bez",
@@ -3388,23 +3405,6 @@
         {
           "at": "2026-12-07T07:15:50.283Z",
           "price": 62
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Espresso Çekirdek Kahve 500 g",
-      "url": "https://www.amazon.com.tr/dp/B00RLFJF44?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 331.31,
-      "image_url": "https://cdn4.telesco.pe/file/nLZN5jU_536yzXrdKLMR2NShYGnk9wA5-950tqeGwP2_HZC78jT9JWxTzVKLFEGpRZlFGSoY2AiBR552DXOKXcj7Cw6WX1dpYUky5oPGUgggNP3NFM9PHR7v27z72T7rksOmXngubAwzJjKJZ-vGLG2948mkjwkBi-1YhOOWH0cMsPyoVwQ0A_Qxm59nxWaWONmqOD8cz5aHUgAUgda-KW-5py92YLJBp5KQPuaailMS1cbA-Eb23O03WALuq75Qk65d_wFnWipQU_fB4gHoKxDxNiYKJsiiBBBjbI7q6SCgQoGXzgUpy-CGBpIvpcvTtF6_sHQn94LUED0RA26Y4w.jpg",
-      "posted_at": "2026-12-07T07:12:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:15:47.271Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:15:50.283Z",
-          "price": 331.31
         }
       ]
     }
