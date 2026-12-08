@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:47:09.267Z",
+  "updated_at": "2026-12-08T15:56:59.399Z",
   "products": [
     {
       "store": "troy",
@@ -316,8 +316,8 @@
       "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-64-gb-saklama-alani_212005",
       "price": 9499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn873tza-apple-tv-4k-wi-fi-with-64gb-storage-638025477465421073.jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-07T12:20:53.920Z"
     },
     {
