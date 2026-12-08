@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T08:20:58.271Z",
+  "updated_at": "2026-12-08T08:25:44.322Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
+      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
+      "price": 405,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4.jpg",
+      "posted_at": "2026-12-03T19:03:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T08:25:31.268Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:25:44.316Z",
+          "price": 405
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203165034-7c1e5616",
+      "price": 1279,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203165034-7c1e5616.jpg",
+      "posted_at": "2026-12-03T16:50:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T08:25:31.268Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T08:25:44.316Z",
+          "price": 1279
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "DJI Mini 5 Pro Fly More Combo RC 2 Kumandalı Drone",
@@ -3371,40 +3405,6 @@
         {
           "at": "2026-12-07T07:45:51.320Z",
           "price": 45.56
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin Surge Plus 4'lü priz",
-      "url": "https://www.amazon.com.tr/dp/B00LHUPJLW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 949,
-      "image_url": "https://cdn4.telesco.pe/file/HyGuUoy_kiVzx2ePAAgS-P25VJdeCgEqHudJ0VgC41hIRxFw1ntBY3q2SFLFGA-8z7WMhE2MvZLGCmsAGOzPUAfSjRQu-SPyujFR_osCwSPfIsF4e0FRcVF9wJX1af4C9_p13HSWBtcNLGR-EJocDZlKMpwtOZWelc7bfV7z-Pm0JxExqs7o9rR2wo9DAkaCR5hDwo396x8UlNCvTVsMebV1RItWThbEgQ5OGyaqvrL-7lbgfXZPt0PtSwjrd6T3RSV_ZoL9B6fz_7kzX5I88oEf8le6VYcZ4aO0kfu_v2NPSD753HLG_9Pwl0FgaD0jTf8Wc4vxwlxiVBKlfQmoTg.jpg",
-      "posted_at": "2026-12-05T11:35:44+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T07:45:45.063Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:45:51.320Z",
-          "price": 949
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gillette Venus Sensitive Kullan At Kadın Tıraş Bıçağı…",
-      "url": "https://www.amazon.com.tr/dp/B08XCVJGZ5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 239.2,
-      "image_url": "https://cdn4.telesco.pe/file/qttxeqQ2tQV_RSrvzzl4RFPB22Wu5I7yTpaHRGTCoa031jjiMq8_L3pYcVabqdmKSKyk8XRHeG3TMlu7_LevDJv1WfcAMnWCkGcRw1mSrcUoaLaDXUHUN3NY07Frw-limJ7PQvLupD6wrkTUzyyaELZUmdr0Nn-y1ySFuQn8oOqa2kPgjyVk5OQUBwv6LjqCYsS1ppXVNMVjv27FdVR6qbVY1WwpdAzgt1QWENM2K3EO9YpXv1e31stYPQsLCJhRPbq_gZl8sN91mu_xJDPwX9nOEdQgN-R3-OQ_zHQmRdry-Rap4X1Ly_XwDcZzIHgLUXZFbLWCSEQMOLTOKvRPYg.jpg",
-      "posted_at": "2026-12-07T07:34:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:40:50.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:40:53.763Z",
-          "price": 239.2
         }
       ]
     }
