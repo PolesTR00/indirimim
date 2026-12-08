@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-08T09:23:31.781Z",
+  "updated_at": "2026-12-08T09:25:45.949Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Portakallı Kek 40 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0G4D8TMCR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 408.1,
+      "image_url": "https://cdn4.telesco.pe/file/X_rrgsgIUAMjoyusTUczo3Ce9y4pWUihcdK0grciQYdUHklyrxjYiWDOjgiiJ8zfKUicisgVwhEiohcyklEWovtNxIoAhpQ24XgJhzO6bZGKw6b-Fnsc6qdjBCCk-txqyQLC3SdWgSdKG_oO4Aq9AfXOhBINPBWgV2gTQKISepEgf0l0Y-JQ-WxN1K-xcNlwOnbv6iFG8xN51nzJykPoikbp6lDbod2UOvJQ7CXJeYXSku8I_aGG0ACi8XBtfAhdlCBU25etEaSv4YUlcPUVXOq2hoeYMJKUIKvjExViL5j-zNFhiVyaZzQjHAKB9ZnHQhTrwbyJFmxp3ozRYVOJ9A.jpg",
+      "posted_at": "2026-12-08T09:22:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:25:42.930Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:25:45.941Z",
+          "price": 408.1
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Karcher SC 3 Deluxe Textile Edition Buharlı Temizlik…",
+      "url": "https://www.amazon.com.tr/dp/B0DWXQRBT5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 7643,
+      "image_url": "https://cdn4.telesco.pe/file/hbGVxk9vaVvqXyjuf7LOHAfjU44vJ_JrHpu0Em8aDpE76hNg4-mlAecMGlCGIgaxU3D5b-lLKCo2RxhIT4t0j2_mfNZrhBjDQ22SaEIRqDrPARJW7vexcs1DVCf_PF5RVuaF1Pfvb6m3vqkIje8FQ-r-IB7UUk2aGu7JHTla2YlBgg4ZrCm6O272Dvpfm2jh10hASABMVEpqVCv7Kpp7R9qY7wBa6lRfjtrxGRjiQZP3keogGhajyVJJNwci5rYeutr6V6NOpnEFwWIIdajQOh5hEwUcgj3UDXnC8ITQPK3xRCxT_G9uTdjJuWcRwstAcTTSG3RPLfLRpBIdHCrrag.jpg",
+      "posted_at": "2026-12-08T09:24:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:25:42.930Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:25:45.941Z",
+          "price": 7643
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy Z Fold5 12 GB RAM",
+      "url": "https://www.amazon.com.tr/dp/B0CBZ6CTJ1?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 62605,
+      "image_url": "https://cdn4.telesco.pe/file/bq5p-NHjz2j8sOwi0gEW6ozWMdzj2O_kp3Rj0pyrpF9ipvfJAxlOyxt547fM82RHquFCRlF2b8Bylkx3r8_IfNUjj0k_duCb5L7rePIEbVWkKN-ac0BJ0xGsfW5vMX53I2XBt_Bny3EO9hkemDSzoyd6d-ERLZ2z-pMpRR_4khniYD82I5G9cCAWiRATiOfEQkB__FS7D08daEouPyC207m1MKk5Cp5H_XfWxI3gBejhngszE5xwXZF_3BuozCOVzG-DgiizyitnOBCui3RoPiS0cl0qGqqhqlT69iRuPO4gq-Lj9ia1OjWMCsbeXhEKcFQUsN7aJKGAr1fw_6elGw.jpg",
+      "posted_at": "2026-12-08T09:24:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:25:42.930Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:25:45.941Z",
+          "price": 62605
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
+      "price": 664,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
+      "posted_at": "2026-12-06T12:30:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T09:25:32.562Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:25:45.941Z",
+          "price": 664
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
@@ -3316,77 +3384,6 @@
         {
           "at": "2026-12-07T13:45:51.247Z",
           "price": 648
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/MznmBy3kFAgS",
-      "price": 400,
-      "image_url": "https://cdn4.telesco.pe/file/VWeHFzcbmDdJb1WdNaJkvNXDX90CJjqkHGMAFR_WZc6VY7ta_l5o_Twj6qxtTMv7T_YIBIdpBlXwwQ-vBO3PuUEaxFfw6nqpfOShJ-YpmxeoBjdYkGglYsljnN-h5JdJpjPUNBJRGau9Mo5ywJpOxUnxgtV8kt1mWSjMs2306Ft2NQrG7mD4g_5ZBabeYlMTdPHtzN0kaZSs0rZSlgndR5vs6mI7jYeN-5Thh-pIS_Cz6dgMZV0zQYzAX5goQsvHD3EvBZ9EqVxhQRtyvjfHd8i597qe3ujL2C-WkAiTrPt3WlFT5NL0CDzUEeRSd61MaPCa6v4w8Bxiq89_0X1Brg.jpg",
-      "posted_at": "2026-12-07T13:32:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T13:35:47.603Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T13:35:50.617Z",
-          "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Cif Krem Mucizesi Sakura Parfümlü Yüzey Temizleyici…",
-      "url": "https://www.amazon.com.tr/dp/B0F8JF34ZT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 40.48,
-      "image_url": "https://cdn4.telesco.pe/file/Ed33EMmHt_33VLuaA4_QoWBl8U50GZNsWP55FFKf4cBbDCSMKLOVPp1FYNUTamM8jXaCVwLBNezO35ff_gOPG1JIdc0f6XoOA_lVDUM_4Jbe1Uz1aPkwii005YcENREwH5DHPPxr29oFY-7kIoBLaPvd9hwY9ASA-b3BlHou5ZiyNDK9DRUPe_qg5vJiY1-l-PuPuYCN0eJ27dmJRIYtJbmbvIrO9I9YbAUAfGa46LhEx8ApIaL-6TxJQTjyL43bbwB85gr746KsUqmnd5TBx3C31bPKx5PSQ0mv4FII_l_thNDSNX9-58F3gA-vLbwk9vReuyPb5Q0fH1c-YZXmnw.jpg",
-      "posted_at": "2026-12-07T13:18:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T13:20:50.892Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T13:20:53.903Z",
-          "price": 40.48
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Faber-Castell Pastel Okul Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
-      "price": 478,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
-      "posted_at": "2026-12-06T16:18:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-07T13:15:39.399Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T13:15:52.792Z",
-          "price": 478
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tommy Jeans TJW CLEATED RUNNER SUEDE MIX Spor…",
-      "url": "https://www.amazon.com.tr/dp/B0F4RQM6XW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1527.73,
-      "image_url": "https://cdn4.telesco.pe/file/L77zqwtTrElZL8KlLwlyWlo-XN72Qmrv5QMqUmHq52GRHWKJ1EedOwlqs0lfV4tBJvVCkLxc3oX3znmnBPdziZAm3rM-hMo6PIXqRSJrtMF00vO4e-8v5bY9xi49uVayZJvPZN42CZR3lTotg46vg33guhTPqH5RLlH_-0YQ0jHqE2jt-J9wl0rqmjVryBEG8OtMJg7L24R_q2bKrwPCh8VplIjLhCHXthKcrmR2UPWS1kz2l4XCICE4aihxfXcVwnLK0ln1O12m-PJWkXwouvkVveMiTqQbrRSkbDatPsmnmV-KtGNiXdy7JuQSO4XXVZLmpAGcnUg8yw-PMBi7GQ.jpg",
-      "posted_at": "2026-12-07T13:09:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T13:11:04.256Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T13:11:07.267Z",
-          "price": 1527.73
         }
       ]
     }
