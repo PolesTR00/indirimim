@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-08T06:20:52.221Z",
+  "updated_at": "2026-12-08T06:25:51.144Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Vileda Colors Mikrofiber Bez",
+      "url": "https://www.amazon.com.tr/dp/B019HUU8TQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 230.6,
+      "image_url": "https://cdn4.telesco.pe/file/uZ7DwGCCVpOUoGT0BLjk3S531wbfu5zQyfEbIC6E1TIqrNId64JCViXa2mOihkEfcOGvXlNYd0Ibn8nmyJDjgPZTixo1hmkTRLSMtpaAsstuOya3kjoF_tNMHa8agoYKhMDM1qk9CjIFez3_wqXcKdXhHs9kcueQr05QCOnIxuymrTRTofHVO2wyWb6TxQJWpKkoTLaFMBsyxAY5H-sYbPcvYAzH6iCI9SJKSLOhrjtMeUAgTKt2To50zFXlkQUZ2YUKJU631YAm0Osx_tFtT-iO2M0His-GuTnhgMNzHnQJbDJjNidUvfUfAK1UiIBYEI4wmMne3bVtjqrs3Hn9lg.jpg",
+      "posted_at": "2026-12-08T06:21:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T06:25:48.130Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T06:25:51.138Z",
+          "price": 230.6
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Barbie Cutie Reveal Büyüleyici Renkler Serisi Tavşan…",
+      "url": "https://app.hb.biz/Dr2KuNGSYkQs",
+      "price": 699.01,
+      "image_url": "https://cdn4.telesco.pe/file/rnCZRwjRCIvJQiKzK0BQleDttt0uvyEbwF66A_v2fqm3fkYdD8dLXfGlad74pEaLDKwfx5ze7F2V8N7eZtJrOBpJEJ80A5MZ6ocfyMxVJ-iEwYeUPm1jNBVA4XUNXgeefunF1AFX7eV9YduCcc3vx8miZu9NjE-8XhUSMyOhiZKOgORfC8CKMtu_k50lT8Hcw_emwA3JHbTYrepcMx7kZBOFYz_baRQTI0imM1a3sepEA2v1WLmXuClD7QC230SlyWLLt6AjNtbOAMwyGa77xZr4BH-YvHBha7WaAtBUlhfXlT2gvEfjwVQmw6jilS6ITrmzSCUxi6qup8Wzqxvs7Q.jpg",
+      "posted_at": "2026-12-08T06:21:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T06:25:48.130Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T06:25:51.138Z",
+          "price": 699.01
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sirma Doğal Maden Suyu 24x200 ml",
@@ -3371,43 +3405,6 @@
         {
           "at": "2026-12-07T07:15:50.283Z",
           "price": 331.31
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gillette Blue3 Cool Kullan At Erkek Tıraş Bıçağı 6'li",
-      "url": "https://www.amazon.com.tr/dp/B07M7TY8Z3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 239.2,
-      "image_url": "https://cdn4.telesco.pe/file/g4AWhVAmoOl-0hBNJobCsla58vXn3OuECJirhqZunjASUW7Rqqlwigyqft4xBBtDuDSbdQ2a0Ht3fI4nVjxJuNSDLTNEeoXkjUSPZZ8DrEgjsRYGOUkRMkrQgSi9wAK7dThSVTfx5grCOzkabZPsFbbIKVDqnk63nOmlVull41q-Dywmzf2ba7dDXYIrUgOuF-ix162fZTHXUsK0cHIjtTvVu4JYDRwscvI8PT-CAwh6yyHiLQbxGYVsvtaqNyD2_t3V7yG_awMIJUOGGBWTKb5Rp9B6I8K3FB10JiE-INFR1mDwF5Fh0KeZeNpLJvmvAFt4z6cKhM7f21cWiH_fxA.jpg",
-      "posted_at": "2026-12-07T07:13:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:15:47.271Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:15:50.283Z",
-          "price": 239.2
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Siyah-Antrasit-Lacivert Erkek Düz Paça Rahat…",
-      "url": "https://app.hb.biz/XT9IBJMYXvDp",
-      "price": 612,
-      "image_url": "https://cdn4.telesco.pe/file/IoEmh3IAmAy8dacKs0J6BKTvYkuQ2ubd2QoOp7cY-AZrP7oJGYhW97FLreH-a77NZLobt9ndtDA8QOECv9jFvVFzsoyJlVB3ehls6SHN1uvA1bm25kP0uIvPws2C0wOtrhCIfsHuR3hhLMjg1-XDo3D-yIPJMptI-Qoyy1-Q13eWKu2NfxoDvCYFQYIHNvPtABDedCN267AJ-vT8q30lRKQswIoXztx1tCZZFNHX0IghJbQ5nklWA-NuZLz4byjsmJe3eO5hI46eWlC1ToIHLiZzTTQgUc673Vmxz5NPQ0g22Xsyv8q4bwtBNdl0RX9G6d-Yze3nj4VsfOqdqgPfvw.jpg",
-      "posted_at": "2026-12-07T07:14:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:15:47.271Z",
-      "coupon": {
-        "code": "METALİC400",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T07:15:50.283Z",
-          "price": 612
         }
       ]
     }
