@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T09:55:45.292Z",
+  "updated_at": "2026-12-08T10:01:21.556Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple A16 çipli iPad: 11 inç Liquid Retina Ekran",
+      "url": "https://www.amazon.com.tr/dp/B0DZ76WWVC?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 21988.64,
+      "image_url": "https://cdn4.telesco.pe/file/RJBoGo3k2WmE66VAhMKDyWM2ej4dQfmHldjRVBp9tPLGpjI0LLwBw3Za5Pvs8ds6_MfnO7J3HoT2B_sG4RZFOdy7W2K1IeyC5UjAPZa6jcYSXBevK131VZiH9ktDggQHh2AsDtiNyV5u_MYUImOku4S1VUEmtjaDcsPuTJZ9gE7y2U9cgip8yChoOURSqvctGr9UvbF_vmV_8-TLQqUZ7pW8D9Ca7b_CUZFy80MAQFtB756Cw_CplEA1tVzy_Igc5avEfIWJMZcp8-bP0zsB5Kyo8eB84mrlqcGkLJUF1pfQuPFT2SqPz609HUJuTMJn1KVVrYDiScTRP2Wg7GfrGg.jpg",
+      "posted_at": "2026-12-08T09:55:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T10:01:18.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T10:01:21.549Z",
+          "price": 21988.64
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI MB PRO B860-P WIFI SOKET 1851 DDR5 8600MHZ",
@@ -3354,26 +3371,6 @@
         {
           "at": "2026-12-07T14:15:54.634Z",
           "price": 684
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
-      "url": "https://app.hb.biz/GfAkVlgKbwQW",
-      "price": 1129,
-      "image_url": "https://cdn4.telesco.pe/file/pW9NoiHA8_Hwe4b3k6afRzjbFqEqQylMcstBGBRdCOrg1SqOi5qbLgcK31WGSvReObZf3SxlRXJeReLX1nC8iWyVVJZpfL6ICmpatioyu_r0jUalvmDJwbBjzgzjcakjr2M2VIw_Dzidvyvlm4PXRje8jfYf1QaugfGcFPkwClufv3Civd_vurkAu7SQpv7sbnS8Fae-B-HqFNoumh-rWq63ruwAONaf1Nb7eUXWWv67xWGYPga3Ie9y2cE0_tnjGCQ9iaL6wwaW4y0mWCYJTaRNf1pq7AitmAGCJCTX684VFTonJSJw-R_9_ZcHGUDJCo9vpf2Due7-6KGckvPoow.jpg",
-      "posted_at": "2026-12-06T14:28:31+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T14:15:48.312Z",
-      "coupon": {
-        "code": "PALAMIDAS400",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T14:15:54.634Z",
-          "price": 1129
         }
       ]
     }
