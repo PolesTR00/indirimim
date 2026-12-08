@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T09:25:45.949Z",
+  "updated_at": "2026-12-08T09:31:21.174Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Faber-Castell Pastel Okul Sırt Çantası",
+      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
+      "price": 478,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
+      "posted_at": "2026-12-06T16:18:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-08T09:31:07.623Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T09:31:21.168Z",
+          "price": 478
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Eti Topkek Portakallı Kek 40 g x 24 Adet",
@@ -3364,26 +3381,6 @@
         {
           "at": "2026-12-07T13:50:57.172Z",
           "price": 78
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Schafer Practi Çelik Saklama Kabı 3 Lü 16-18-20 Cm -6…",
-      "url": "https://sl.n11.com/n/vD7KBXZ",
-      "price": 648,
-      "image_url": "https://cdn4.telesco.pe/file/pGKbuHHYmxB0fD403ZNUD4ftz_1fEaKPGVkZ8VukDEUi2BEdGtRmctZ0tQvo0d5dcEZsyQ9BRngTBe25KQlQB6w5qSeLzmoin69uOIetc0ZtSUZX3WBZCd_YLAAceBzgEYBf8xmMw8CoQkCmuhNluwyWTQcB6lCIjRDJytE240nxoEkDy0fpv3KRu8RG9k58AepBxF9mjQlgE1tKxtJvdZMAEnl1_HOUugQOOju_dD6i5GhApxKSVaPipgrCVeKNUnO1TyQIGKu04Cvpv_aD8jUCP_lznkXeUTmvUEfC2UqsWurde_dXEnNQUdG-OXyQUzW9Jly9YT6mrkKNPbrnTQ.jpg",
-      "posted_at": "2026-12-07T13:43:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T13:45:48.239Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-07T13:45:51.247Z",
-          "price": 648
         }
       ]
     }
