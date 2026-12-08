@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-08T09:31:21.174Z",
+  "updated_at": "2026-12-08T09:35:49.436Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Baştan Yöresel Bozdağ 1.sağım Karakovan Balı",
+      "url": "https://app.hb.biz/zrceIS7qeyDn",
+      "price": 370,
+      "image_url": "https://cdn4.telesco.pe/file/rludenyfNBpjsCftdBix5JNE40xjh0W5MymUzRiEE8YYw2vZwPUrQqiSrBVasK1BvHEr_G45SMSeRYspflI7vMD6wWeKhdIPbMj5Yxc-0bFc_S1yHujThYFInmqV3T4wVPWoXh9PbU6XwYwU13aXbRyOmV7sEggPEWWemSktCF6EaI8tnBhR5q6nJfZnhCUYiJwhrVmOTJGEGaRXCHRQ6GOwxpU2aLOFX13IygxJ4HQL99bQElp009D-cW5_nkpWYzH6Blme8DyQomIC0BhKYfetDVsSw2nOnzslm9T-6o15EdpWjsZCIk0WlnKMHMU0K3-aNTpEs9j1z_60niBIrw.jpg",
+      "posted_at": "2026-12-08T09:32:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:35:46.418Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T09:35:49.428Z",
+          "price": 370
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Niyazibey Çiftliği 3 kg Tuzlu Salamura Beyaz Peynir Az…",
+      "url": "https://app.hb.biz/dIQjW71k9HRA",
+      "price": 676,
+      "image_url": "https://cdn4.telesco.pe/file/jyAagSeHbomYlNkD6tx7skAUs4jO09hkdymPFBGrnTVapTDLZ-gJRKQ2wD-zNxi8ZPrip_GqtB4wbN_ua09zYoJZZ7wRxImu_llvUj3edXI6Rdpx0Z5FKSGOA4LlFaf4lweihcPL8UcHC6P-Z9ZfPaaKNoDuY-n59HcBVElaMpG9gXR-Ma30X6_BhsbfqMrBNoZ_Tl6SQbZMbLiYx873sXW0F1Ckew_8Z9k8ehReEPhKCUkV_Sf-i4V_OiDUOV7zs7dTqEca3tIZkKJ5BdnjDK94WhRX061lAY4gzQAjrxZAYrpn1afGbNzvOmdCm_CNuVG0TswjP6ZEaK4owXXTbw.jpg",
+      "posted_at": "2026-12-08T09:32:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T09:35:46.418Z",
+      "coupon": {
+        "code": "KARADENİZ200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-08T09:35:49.428Z",
+          "price": 676
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Faber-Castell Pastel Okul Sırt Çantası",
@@ -3347,40 +3387,6 @@
         {
           "at": "2026-12-07T14:05:51.092Z",
           "price": 6636.08
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Silen Tuvalet Kağıdı 32'li",
-      "url": "https://www.amazon.com.tr/dp/B0B8D1H3NF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 132.21,
-      "image_url": "https://cdn4.telesco.pe/file/TGGEs1zySJrfDMQXW3umsbCrXgdnpNnLLLnTEP05OXe08wxazxIxfL7XJdnwsAwusN3e9zZxmWXvFOUqeSj8HepaR0-VrVrmgNOG_aofpSs_Wfb8z0pYOa38f6F5yo6IKQVGcDT8_Ly2RDhcU6UeTPLPge4PsMu7TBHNZGru8_x5bz1RlL_YH2jAlOD043YljvhGiEka0MnciYjFXUPkFabW_-q2yMPZgHBBB1PdiC_FP0DSZlNEVLmMkEbs7Pfp67bm133Eo8H6HpiLNRIVFgV9_hXJMPIM35eLHEKncAL6MwCbocz-1t1OBQnavjKuBB4BctUBOYRYmEHANu_OKA.jpg",
-      "posted_at": "2026-12-07T13:52:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T13:56:00.217Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T13:56:03.227Z",
-          "price": 132.21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Asperox Sparx Sıvı Bulaşık Deterjanı Losyonlu",
-      "url": "https://www.amazon.com.tr/dp/B08MVRLTGM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 78,
-      "image_url": "https://cdn4.telesco.pe/file/DJRTvdIkNbntL7wt_gaYjwadhcOnVqbpo8Ku0stnro_mcFwlsoBSPg2OiVjzBcH1gKC1pkkIp9L3ZgFyLriFu2pOh0d1VmgPfpmOODPodXCouL0azKOrZ_Vh36yi61W7JyCYbVXiBwrTxKORN2EoPyGw-elvdtOoLB1aaGNUkMaVC8Yp7Js-25aIAGq-hs-pzhY6mmZkbfX5_iTbhtvhJFvQ-q9IJh2Wdjz1Hu6iCTyYYW9-EwGXgJEDoC0xQUcHvAAlRr2pnnUBNixIYz6ZiN_Nt4-1FevXlywbAFUEZXqsqbm-dckUNeFjahXYaF9Nh0HsopgKlbSqmqewEAAXOA.jpg",
-      "posted_at": "2026-12-07T13:49:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T13:50:54.161Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T13:50:57.172Z",
-          "price": 78
         }
       ]
     }
