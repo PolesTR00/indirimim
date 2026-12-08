@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T07:05:52.297Z",
+  "updated_at": "2026-12-08T07:10:51.640Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Ambilight TV 55PUS8500/62 4K UHD QLED 139cm 55…",
+      "url": "https://www.amazon.com.tr/dp/B0F9YWT6RK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 34999,
+      "image_url": "https://cdn4.telesco.pe/file/lmLuCTKkr2XwCSOLzTYU7WiZdPt5UMZja4mES8THNdFMksYK4BZc7mYgdzbjW4Fy130ayGj1_ANvPtOqhO3z6_M7U8Of-8ZULR0QpHgq9AeYpCkfNYcwPSff_3nQaGFhS8IUvqbuETiFHaNPPkVN5sn0U3Kz7nRMYDFt1YsmeEdi778fUzKroZU2N6DV-YRIpSMOqOoLk7gJlPMhQqakmFpphESqjBO0foNPO-n7c3mONoOGo99COx1-i868goHUOs9Igx9MaXYWbgbEtq6GYzE_HyFTtfhuVBi-ZrY5XBQRRIaDdJ9a1v_sgDQVJFTjREBY7JmaPAMFhAdVyiSxhw.jpg",
+      "posted_at": "2026-12-08T07:09:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T07:10:48.619Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T07:10:51.633Z",
+          "price": 34999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Homend Steamwork 1167H Buhar Kazanlı Ütü Siyah Beyaz",
@@ -3385,23 +3402,6 @@
         {
           "at": "2026-12-07T07:15:50.283Z",
           "price": 242.19
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Monarch Filtre Kahve 250 g",
-      "url": "https://www.amazon.com.tr/dp/B00QWZ2SMA?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 255.34,
-      "image_url": "https://cdn4.telesco.pe/file/njvhPjIfMquvh5-tJ8xozLaL7RYBUb3APOcawKDLKmamoeN5svlQ8KZxt-fkk6E8VbdAtjCRju4_zaHrI0Q7yFhG4aoR1b9rmtrza_MC3VZuZQHhvdFO4k7Yly3f9BRN60412_2As0w4mgT0LS3lqKBLRolMgGSDXwDoeCTD4Ahjs0mtjrylmUnyixH4TIU4fwe1oVshbSVAafuXIfMtNeIaQTwxy8PeZSO81ND6KFvGY0rffzzyXLC92nJvdTMMjaTbCGFpy-9HFK1QHqVw3QzqQuDdGbsiC72lzpj3ho2lc0Q_CGxG9UA-iZLUMz7ZTPIlZad-PQ_Q3hDn3GZ8SQ.jpg",
-      "posted_at": "2026-12-07T07:10:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:15:47.271Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:15:50.283Z",
-          "price": 255.34
         }
       ]
     }
