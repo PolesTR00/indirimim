@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-08T13:20:54.839Z",
+  "updated_at": "2026-12-08T13:25:49.006Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Einhell Akülü Basınçlı Yıkama Tabancası ve Polisaj…",
+      "url": "https://www.amazon.com.tr/dp/B0GY263QBT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/pVLaLjGQDqytk1xwj14hvYdSEV6U2rfLzaMmuo0tn3sk9b-h_QAAbDlgJocDor9qm-5_ejbnmy8d3yn1EIAs2jLGtEemq0jwwcctfLfWMu_P-itvx2syY41QBIyXxJEdd8MIE4JMTQI24EHScYzjSS9DixSp_YvBZ1kTJ7j5X8bCzeD1xdVH2th9y8y-aZoj_2lSRGEuqxswX9y__iyd4KrFX5KqGfEYkAIaj5cDQZCKc0DFYEwaTpaCf_o6LDOX7CW7ZYtysZ4TGk7F6_J9ycraHBVew9jdRCUjBJxM0kBSTpFZ9hW1hjOp67GwoYwMjXrUpIesOCe8vXx8MADcfQ.jpg",
+      "posted_at": "2026-12-08T13:23:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T13:25:45.984Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson",
@@ -3383,23 +3395,6 @@
         {
           "at": "2026-12-07T17:00:45.653Z",
           "price": 93.81
-        }
-      ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Lipton Yellow Label Dökme Çay 1000 Gr",
-      "url": "https://publicis.link/pazarama-4290-x1sr519",
-      "price": 339,
-      "image_url": "https://cdn4.telesco.pe/file/FipEX_5lY0uL9VsZV2xvfS4ZdGl84qekTcMsNB-KSLkg_osD0k3wfQFecy1mVuNVYK83FJ_2WLW8-IUil4EDLxx6krVYdNJkRF3MnpBBPNqTgHXw05JggEYBcXLuk4Z0jyUhFH1qtSYB-pzsygP07h_8sXhPS-obcgKHwSfsSDwZH8xATXzpM9XJ0UqKXk1CHhp5X6bOK3xml0KI0fs9-B5dsqdGonBvVFWyiVZGOnwLG8PW0Rr-Iktq6J2-_vz3Xx1wNlXpRoeccH9s5bFnIzGg-AlE2Bee2i3jXHrMtoy8S5Ojf3rGW1MRTEve-zSJgo4T4eXOCaEJLl4OvdrvXg.jpg",
-      "posted_at": "2026-12-07T16:57:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T17:00:42.648Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T17:00:45.653Z",
-          "price": 339
         }
       ]
     }
