@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T03:31:00.890Z",
+  "updated_at": "2026-12-08T03:35:49.270Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sirma Doğal Maden Suyu 24x200 ml",
+      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 159.9,
+      "image_url": "https://cdn4.telesco.pe/file/k926AZ5rklN5xcWuyazx25mAqvavEUHNHinR-qTmv8cFRDpV2FK-XiI_0WUfWxHIbLnlUnYpRjR_mzEw5HvK54_d7qIgM89AOoHzRXUJVlrkE9dNwQWycqcO0_SjOIIxmcCzYmsSVz0AZww-skvOwsrDFDPHLyk7KkFiLrEXEzkfY4eU9dqn5fUVpCw-CzXXoT9wpIBpH2oTRCs-KtGMsqLz0YC3HVMmj3xZvtHl72PfgNPwTE7q_xVQ_8rpdrfGEttTNfKcK96oGfuK7bDKTlU-ba342FvtffhxA4vb47qILX1N8AEgc3sqSkwL1Y65Wmf52lXzjlqhpzoazlmTNA.jpg",
+      "posted_at": "2026-12-08T03:35:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-08T03:35:46.253Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T03:35:49.264Z",
+          "price": 159.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sirma Doğal Maden Suyu 24x200 ml",
@@ -3391,23 +3408,6 @@
         {
           "at": "2026-12-07T07:15:50.283Z",
           "price": 612
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gillette Blue3 Slalom Kullan At Tıraş Bıçağı 12'li",
-      "url": "https://www.amazon.com.tr/dp/B0BZZ67V2K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 295.77,
-      "image_url": "https://cdn4.telesco.pe/file/D7wLa5a7L0XKH7mS99rwpDCKViMuwcVvui2Re_wb-FE_u678J57UsRVVBh2cHutSJYY_i3Fnr9Vb8Rk1ytc1G5BPm6asZc32VSL4Z_b9oKXXZdm78CUNMfuowrkFoui1E4-Sdyw9Vu8EuRjwKhUMs256p3uG5fnE4Pg5c3XnxoRHobwAiP2Y4Ar_k3lc2rjMwauzITbFWqhLfNUuobia5QQseH6E9Y6g-qJJX5n6ODt82ovUKouB7i_T3ZxeMRw1DZcANAsSuWR2vivKQnwdwqcBYbR5UDmtOAi76WULsesvtR7frmGKGQKzCDOpoF0jXyWYRBgQdW2hHcZRuvU9VQ.jpg",
-      "posted_at": "2026-12-07T07:15:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T07:15:47.271Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T07:15:50.283Z",
-          "price": 295.77
         }
       ]
     }
