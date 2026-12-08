@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-08T12:25:44.291Z",
+  "updated_at": "2026-12-08T12:31:06.224Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Listerine Total Care Stay White Ağız Bakım Suyu",
+      "url": "https://www.amazon.com.tr/dp/B001ECQSEK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 129,
+      "image_url": "https://cdn4.telesco.pe/file/Y1pFCRjuXj4gsjFv1WfEOjzzCojDW5ymOxSfd2FpuolCWQ7z7viwAEWSU-CdTjqMYT7-XYx50hDLvEtcRc0A_eYn6LqFI5NO1GULfbWVGrNX6UadhDoCZUHkfEJP5bT_uG0bEAXsRazCdxMyIbZ4F-u1IBIffh1PtWpZVx9dffoFgQQEK1bsl1G7h9Pi78Kk6GSDjG0xuPaL1NJ4r6JCRUs0RN9FWH6obV7UVZ6icPEJMHrQr0I8aUSGCGxgUkNdG2LMkLRGP5E2ddwyN8MW_nw2sCKvgqdQFqcoS2H4ZUUdo_tA2sYCvF50If-PFH3sV6fjxSCQWftgOQXsB2mi6Q.jpg",
+      "posted_at": "2026-12-08T12:27:07+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-08T12:30:59.977Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-08T12:31:06.218Z",
+          "price": 129
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Muggo Mathew Hakiki Deri Bağcıklı Erkek Günlük Klasik…",
@@ -3388,23 +3405,6 @@
         {
           "at": "2026-12-07T16:35:49.175Z",
           "price": 1288.97
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Asperox Sparx Sıvı Bulaşık Deterjanı Elma Kokulu",
-      "url": "https://www.amazon.com.tr/dp/B08MVTMG15?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 79.95,
-      "image_url": "https://cdn4.telesco.pe/file/cyd77K76aQ9457WgdvcF3bboaNng8q4qsluArdugHj2LkSfubhC6rfpfS3YLpwuZQyXXgD31VO0mDYzEj5RhXuGRu64p30zebD4UNdVjmUMERQ0rC4Q9_4ZhK19ZCHuC-jGIVvQ8RoeNbJV2JaMU5NCs3jlRes5gaqCttjfHbU5UBCbDWiQfYa6uYt4y3Add4du1mnrc5V2zQL9cWEgM0kvnNSzTf1fLc7F65f4xHRXyMvo6mvmakkiyrm83qbWY6Yd1mH08RuvShjR7NvXuvQYC_Hi_UxCLxvolDtd7V-aRShryh6iQ6I1n6vofjKOo_IX-wzz99bW_zCFkWg3HLw.jpg",
-      "posted_at": "2026-12-07T16:15:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T16:15:50.452Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T16:15:53.464Z",
-          "price": 79.95
         }
       ]
     }
