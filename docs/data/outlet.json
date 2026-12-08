@@ -1,16 +1,27 @@
 {
-  "updated_at": "2026-12-08T02:19:21.046Z",
+  "updated_at": "2026-12-08T02:27:01.233Z",
   "products": [
     {
       "store": "troy",
       "store_name": "Troy eStore",
       "title": "Apple MacBook Pro 16 inç M5 Pro Çip 18 Çekirdekli CPU…",
-      "url": "https://www.troyestore.com/",
+      "url": "https://www.troyestore.com/teshir-apple-macbook-pro-16-inc-m5-pro-cip-18-cekirdekli-cpu-20-cekirdekli-gpu-24gb-bellek-1tb-ssd-gumus_221098",
       "price": 134999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
-      "availability": "UNKNOWN",
-      "cart_active": false,
-      "added_at": "2026-12-07T15:23:46.743Z"
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-08T02:20:48.579Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "MacBook Pro 14 inç M5 Çip 10 çekirdekli CPU 10…",
+      "url": "https://www.troyestore.com/teshir-macbook-pro-14-inc-m5-cip-10-cekirdekli-cpu-10-cekirdekli-gpu-16gb-bellek-1tb-ssd-uzay-siyahi_219286",
+      "price": 89999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mde14tua-14-inch-macbook-pro-apple-m5-chip-with-10-core-cp-638962137953565186.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-08T02:20:48.579Z"
     },
     {
       "store": "troy",
@@ -44,6 +55,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple iMac 24inc Retina 4.5K",
+      "url": "https://www.troyestore.com/teshir-apple-imac-24inc-retina-45k-m4-10-core-cpu-10-core-gpu-16gb-bellek-256gb-ssd-mavi-mwv13tua_217147",
+      "price": 69999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mwv13tua-638659863445315635.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-08T02:20:48.579Z"
     },
     {
       "store": "troy",
