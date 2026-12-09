@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T05:45:52.217Z",
+  "updated_at": "2026-12-09T05:50:56.563Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KARACA Plasma Steel 3ply 316+ Karniyarik Tencere 30 Cm…",
+      "url": "https://www.amazon.com.tr/dp/B0GJ5T1GC6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 4461.91,
+      "image_url": "https://cdn4.telesco.pe/file/jeG6dOHrz1fYRMlM5IiI_qO4k87363uRn--tRXJ5GRLjB3RF6qtOuJG2FS586J0lc_Hp8SCriYGbP_4qBu_42VIBHIjA4daSfC7wEPA5uFe3pSLjFjDppky3HnSufm0jW9p4s7IOFbXqHYpIaJG2ruS7G-MrrCNNnGZEoenzec1-MzBGzhjASaFmAMOyGJtaoH9v8DGtLBCFBRToPF8l3N8Q8-YjqVyAbUuvME4gLW-GprU-zCPIdgu6Y7OlIKThuDQk20K7evzVaLcwGYAxjYihBz84GdHtGjvNPc_bsCiRr4Egq-F5CQ1QapEsxkHuMtmVo_nrR3iNwXx6attmhg.jpg",
+      "posted_at": "2026-12-09T05:48:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T05:50:53.546Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T05:50:56.557Z",
+          "price": 4461.91
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Viva Collection Meyve Sıkacağı",
@@ -3388,23 +3405,6 @@
         {
           "at": "2026-12-07T19:33:50.006Z",
           "price": 13529.91
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çaykur Kamelya Dökme Siyah Çay 1000g",
-      "url": "https://www.amazon.com.tr/dp/B00RTM4T9A?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 303,
-      "image_url": "https://cdn4.telesco.pe/file/jNT_myeRov0bXEjoKZo9qFQYtYbYwNb-gjhHauQ5brIMI5VlWpFv5RZmC1NSU6438b9ptiyeE3rWUglXFjfD_f-wQd6pIgC4c5HR2luOErA5oKMBIy9BEICeLd2SedAHYVjTAtEQqgSlhmYdDn4vBfDlraGySNuG4bj8HQUtujQrr7OoaZNhZ70bqXcbZjPcjyCXsOxtaOrkrEyGVCDVpKSYln0F0lc5_1Y8oPhvqvZWmK2NcV23XR6ViULXf-IiKbpweUYDb6JE_vq3muBeQ6ij9utjSPCFCO34dMfhsjmoql6EBh5momIms6q_eqZ1qgOAIU5RM3_OyzxTrfDavA.jpg",
-      "posted_at": "2026-12-07T19:21:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-07T19:33:43.736Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T19:33:50.006Z",
-          "price": 303
         }
       ]
     }
