@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-09T18:16:06.752Z",
+  "updated_at": "2026-12-09T18:20:58.582Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Robeve Blic 2 Mikrofonlu Çocuk Karaoke Hoparlör ve…",
+      "url": "https://app.hb.biz/LW4ybQ8HvIoT",
+      "price": 349,
+      "image_url": "https://cdn4.telesco.pe/file/J64opPrenE5k6EcYUnlnDD-33Fvzkq3hUZhbvqP7Ul5MpfwuHJW3AkxoThPP3Zk9imackM_sZN_xGx1c9GF1NUC4ftnCc3O_FqUovS24fGB92yo8EtiPf8XFQ3ekLnC32vIKfxQtCutUxLNZCyFT_gr3KoZ0iQCZVo8jSsoaMxm3e7NXpxs6NektXHn8au7CYJYCY-7x2rMbLz3FNXNYpCOKvO8d7tn4MTib-b9A3ZoNDvm51ejafRjM8SFYSIdCNxcJs4qab_Rmc1130O-tuxTWyth3Hor_YgwJ6z6CySuA-Jii0nnQwRU7xiTZGghmTq0K1JmXy3szeqX_o9IgHA.jpg",
+      "posted_at": "2026-12-09T18:18:05+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T18:20:52.268Z",
+      "coupon": {
+        "code": "KOŞYETİŞ50",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T18:20:58.578Z",
+          "price": 349
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Yedigün Portakal Meyveli Gazoz Pet 4x1 L",
@@ -3418,23 +3438,6 @@
         {
           "at": "2026-12-08T09:05:45.303Z",
           "price": 192
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Watch SE 3 GPS 40 mm Gece Yarısı Alüminyum Kasa…",
-      "url": "https://www.amazon.com.tr/dp/B0FQFLL1Q6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 9806,
-      "image_url": "https://cdn4.telesco.pe/file/qMURNdSSgRfzMV55jERh6WdcjoOuj3wS819iOdyYpLSqX4nmURWxC6mSp6AXfevA1G_iBjoMBDlgMc3V0pfIht_fifjiKZ0084LSq12XMvBM_S2c_-CGNGiKqxCHdDJkZ_7KzpcwjPgYDQGd_neQuL9Cl_5ywc9EhjF6tjkHFQZ7w8skGcFUnXvFIMw6ZY5lvIBm3HPz_ISYnQ6BC3VNvudkRbVN0YsHrjLVaK0Ul9ec1rEPHKMKu9D-Kxn4xyLOMNbxtxsn6U4bCNCn9kBh4lxmVwMdiysIQrjd_2HQxfp6HKwQvcKXnmrKJUHaJ6P96LIhSGIbloMTLlOJKl5G_g.jpg",
-      "posted_at": "2026-12-08T08:55:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:01:13.912Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:01:16.922Z",
-          "price": 9806
         }
       ]
     }
