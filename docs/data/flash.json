@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T19:15:54.834Z",
+  "updated_at": "2026-12-09T19:20:53.427Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Ingenuity 12332 Mama Sandalyesi",
+      "url": "https://www.amazon.com.tr/dp/B0812JTGXP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 8415,
+      "image_url": "https://cdn4.telesco.pe/file/B82rv6O_LG2srHyX5J-RmyNlezbLq0kU4ZtyPsT_ugyOHu-N4-XU-L9szG3OG_OZ91SQgkVM_kPpmdz1SnsyzfgCiPEn6flTZwKiboj2aT0594xgswKSzzmNeA8vQItbFBlqUOt5tlkRZd-LZkonGwXHM2BrALvcNQn5xsOGmAl0mYMjvNf0vGx6oQcozaEBX9d__M2Ks0OmEtSwK6EPeetzzYiwzcAxEQn47xv78I2tauPKJQMUv_on8J3NQEjF1rd9vti4JZw4xOnac8RaC3Nt3gaVkL3vaCWmv6xCMkz6s_XIWAWZBIq1qWDbRYln6i0b61MRKm1dSI1cFySwvQ.jpg",
+      "posted_at": "2026-12-09T19:16:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T19:20:50.413Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T19:20:53.421Z",
+          "price": 8415
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uni Baby Vücut Temizleme Havlusu XXL / Islak Mendil",
@@ -3425,23 +3442,6 @@
         {
           "at": "2026-12-08T09:05:45.303Z",
           "price": 178.87
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Watch Ultra 3 GPS + Cellular 49 mm Koşu ve Çoklu…",
-      "url": "https://www.amazon.com.tr/dp/B0FQFGDRTG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 44079.27,
-      "image_url": "https://cdn4.telesco.pe/file/aM8QriTrbsIaPB7E5l5fnnLVDMVk-J3lNbZCRLw_6DSWEiwa6LlQ9AQ_hxUmRJScqZtrODv4z5waRQw6_UUCFF-tK7XUtVXkyMwWMEDfV_yAUn1SM5ZVRQ1rxIacIojG7ji_R__HRcRl2ATj0Re7SkagxtAWUfDh_Hy4fXr4MifIsrpjaFgo9NQ9smw8nSGy-dOZC2Cke-jbaV-ZYh7VijhFCX2wtrih6DYU_DboNgduMzS2VBrDrFWoyTolMCnMBeB7tQZS06MOrVX4zHZndgvD6c3whtZFi_y3lyz9DWtP8p_bgjQAm_yFO4TVzkSNbGAxW7k7VF-nKrWJXlZkUA.jpg",
-      "posted_at": "2026-12-08T09:03:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:05:42.291Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:05:45.303Z",
-          "price": 44079.27
         }
       ]
     }
