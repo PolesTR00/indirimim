@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T10:55:43.090Z",
+  "updated_at": "2026-12-09T11:01:17.348Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Sonicare DiamondClean 9000 Şarjlı Diş Fırçası",
+      "url": "https://www.amazon.com.tr/dp/B0CCPJD8SW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1999,
+      "image_url": "https://cdn4.telesco.pe/file/LPAW-tr_DGJKEawBWZGY5dLIb5z3UUNbyPiHAWgeVtzwB9pHgd0HcQemQfiOA71WQoVhKZmkDCCKv-oJJr9IpKNij-l5AJtsUkFTmIu9xmU3UEPvuyYMb-fR4DymimLc41BF9bVKVg6GfFFY7mDbiaPP6nk4Jigj5_bKZiubmH96pEaan8yvXZVVWxsMdtI_cg9Mx2bWzdAm_QETUUgKxQuSmPxarTVsiSvU_WXvWnEshbcf4vIwM0Ndr2M6riV1FYezcXnWmBV_ZvxC1JGNRH9PIANzyy__Uid2Okc7KHZa8hjnxiG2lNgwroB8lqb-PehHY8143zv59n946ejkRg.jpg",
+      "posted_at": "2026-12-09T10:59:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T11:01:14.328Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T11:01:17.339Z",
+          "price": 1999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Crocs Classic TerlikUnisex Yetişkin",
@@ -3401,23 +3418,6 @@
         {
           "at": "2026-12-08T08:45:51.175Z",
           "price": 37524
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kitchenaid Artisan 4",
-      "url": "https://www.amazon.com.tr/dp/B07D5P2STF?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 34896.73,
-      "image_url": "https://cdn4.telesco.pe/file/TMqyL-41Feb9iYgd3kYnDf-0wmFiQoRD-kl3RAhLJvOZSabcE6MW8fjua_sZfJ97XDX8Pl-d5OGof5ApL1XnRwQLrY9J45Ty6P-CSTXm_2MJjrRcq8Vy_BvNAlks3dufXqenSaCjuHCJTPvEU-maU7-ViScd-MFxy_SKPoS_Mnbixn0LtRV025-P-YicJ_gZ_LIMvh9r8XsU7uuhhWG_E-dt1qYXf_FRMIXcOy7j1-qC-kl6Bnucbg51CK8XBYPgCDGV4Z1AfHLOll5Nife8YvM70_8EgjzQUd5w6tWRTOWhbQ_31YbJ0Ujau8ABt_7mq2BO5ijjYtQsOTl7SlxPgQ.jpg",
-      "posted_at": "2026-12-08T08:41:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 34896.73
         }
       ]
     }
