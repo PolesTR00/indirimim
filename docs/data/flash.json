@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T20:55:43.672Z",
+  "updated_at": "2026-12-09T21:01:13.447Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pepsi Kola Pet 4 x 1 L",
+      "url": "https://www.amazon.com.tr/dp/B07MY6SYTZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 99,
+      "image_url": "https://cdn4.telesco.pe/file/CjgP5bUrlaN2bPQo0BTJ98Cq0YSgJEUe_kN6nc3J8smMSDMfKdSD2b8BfFB_41Vi9Sqii5lEXy5g8reJUVEuRV3IGsbtzaKhGoDLBHTJ0O1AIO-ZOHa-UhAs9EdRuzjL9OnOo42stT3UKd-lEaxPOOGyNH5is9ppurujHhJI7WBAZNntM7PllR8L0NpeUylUPE4Iev6Q0Tyltd1wwNslFkTSpRJ2tazxmQdd6hvyHSKH2AyuKfh0rn0F4THHfmkBYpprIAE2TwY0ZY5wbn-uLTdwes-aByKNQp4OwaLJXkfkbQaJJRbQdJX0_fYrn3q4WJxHlsXVsI__E7PN1Uptcg.jpg",
+      "posted_at": "2026-12-09T21:00:45+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T21:01:07.197Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T21:01:13.442Z",
+          "price": 99
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Amboss Kuvars 3 Parça Döküm Sahan Seti",
@@ -3425,26 +3442,6 @@
         {
           "at": "2026-12-08T09:10:58.679Z",
           "price": 1649
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/2hHhgyMf9F6o",
-      "price": 400,
-      "image_url": "https://cdn4.telesco.pe/file/SzsfLVbvt7QjzBtb52zFUv2uL_c8m9WkXvbp8pjhZPKIYu5IEnatcemCWKQqS4mn5jNdxv0Y6-6XM7eUCUdlxs6nokAqBw5MGf2UftRl7H24EH_sW_lMcZXYfIsp-lvhDvEkb7D2KhTbrs_Jftumo6gJGFZPATKEOZKIH8WTgI9_-cDgznYxZij6oWUk2dhmHV6Tstn-8YPd1YEAIs4oGSXn057mPlOPi-QoKrrOVWMpEaECy72IuO1JB4Ny_Ts671eBW-U65r_CUFq6Af7mrBhaivNKEja8MuJYieqLnWiCsWv4RFYJZ_GuJyUNl3PVyvU4N3ZZNz5Zvy2OpeClyw.jpg",
-      "posted_at": "2026-12-08T09:01:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:05:42.291Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-08T09:05:45.303Z",
-          "price": 400
         }
       ]
     }
