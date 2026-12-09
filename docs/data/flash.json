@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-09T15:40:55.660Z",
+  "updated_at": "2026-12-09T15:46:01.602Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tapo C460",
+      "url": "https://www.amazon.com.tr/dp/B0F3PDJC9F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3955.14,
+      "image_url": "https://cdn4.telesco.pe/file/k26xGxh5Oog9q3RyMvEFWjJBg3Pv5ST7mWHK2-u6HKzXY8GFG3iDdOYjXteQ467wsywXN6zoJM1jt8wc8RXxOVgWoFspBHpRROFvC7oL7oTDWLgmvow-ZuVjBOP9bw0qJSfgPYJlxaDHzg2SXBNp8eSvDGTjqQDm4Zp4zKNiZ4oTi8G7g5iW3B5RveIYP590l1O-YBmwj7Jejx8-o1gtrU2GDa-9Ii7xfLwyd31PwaJYkOgH7hSw0EJT9e2-F67ftLiOvc2IHKKkUn_HD2MU-i97R7rBcyUOH0iQt8f4uvlFoAgUhW_GpeANU3mkk7M0AJ0-12polS10BxZQ_LIZow.jpg",
+      "posted_at": "2026-12-09T15:42:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T15:45:58.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T15:46:01.596Z",
+          "price": 3955.14
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tek-İş 529476 İzole Bant Siyah",
+      "url": "https://www.amazon.com.tr/dp/B09V34QXQY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13,
+      "image_url": "https://cdn4.telesco.pe/file/EOXeFTAwVBEd-eL_Ho3s3DUZDY6qjpgfxACmgubzJ5HFinCaTyFf_DNmD9K3qel-yNfc3f5-Fu3MrFAgB4btU6EbB_5RYzN5sUhm6euzusoRUxlT6qUt1sSE1xrSbU0cQI7jqDkHg9bmnOIOUDmyWgBgvsfduqJhnxzbPMj3xdKugy39rD4eMrQxJTmNdnKurJI3qIt5u9EX3vsPQPjHAP8OOPg3KW6uadocqFgQ-kEqiZU0zgF9gb7FBlDDHYYr8yUXAfZ0yu_Q4RGW8bvV18NBdvpAceghL07JUDZF5JLAL75n3kmwAFcVjGuJ6mE3Ntt9PKkvaKLZ5RKNpJkNAA.jpg",
+      "posted_at": "2026-12-09T15:43:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T15:45:55.264Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T15:46:01.596Z",
+          "price": 13
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hascevher Anemon 10 Pcs Tencere Seti",
@@ -3398,40 +3432,6 @@
         {
           "at": "2026-12-08T08:55:52.114Z",
           "price": 48119.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher KST 2 + cloth set 3.2 Bar Buharlı Temizlik…",
-      "url": "https://www.amazon.com.tr/dp/B0FQ642SG9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3669.89,
-      "image_url": "https://cdn4.telesco.pe/file/NJNXHeHXDupK2Xp3Ato7spnLRruIaTw9RkP-YoiExsGQmY1fpdgnCyz6AMZzTdH5fUrDvSUtsxrljEBIJhgfvMaw1ExpFhXGtsPhQ3rnzoEQS8ZtKBY0dIT2x2VPQn-7rc1xqvgNC5RC1Y9xAXPwNLMFJSrhHFmSbqXg6GBH86oS5RNIgLry0uwgZbfBRZhWW5lZZonNctBAExnbFyhuOPS989HKlgHWRvprBAnTjzOtkUZbW4_KXKDkmGss-m6umYfJ8-Pbd33bOZCVHeCd0_1mM1zISC6wllfcVZke3Vn7v3eDu8CB5iYQsUExtNi-M1jYPiuAvoQnfjR5l3gtnA.jpg",
-      "posted_at": "2026-12-08T08:53:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:55:49.107Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 3669.89
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Melitta Caffeo Solo & Perfect Tam Otomatik Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B00B20KPG6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 23220,
-      "image_url": "https://cdn4.telesco.pe/file/KEC3Wi4L9h5FwdFWHL1vMZeGSq5ojc9umtIHDDbYbYTdwIoWIkPmDZqyk1esny6Ft81C6PxMzElcs3a4weVS6gb6o5Y58Ab5_IAtpp4lrAgNaQYDiUiauwwB9tON7A99-rn5nRoIG3qV3F4TkzP4j_FsG4Ul1bkE34akEFn2X7Wxu5j2vHYx4cjJ1g8f31wV1s29JA39-EJm5Ub135SL0KhFXhhULc89MTRP9hUeHl40iykDj0LgsN2xIPLFmq0m5boZQ5yuQRM4JcoCD7cfODochpKBr3lf_BXLpv-q9rSh9wTI0M8voCvLEyp7Rbzyxz3ANC8gjCzQB5uqVOoGoQ.jpg",
-      "posted_at": "2026-12-05T16:11:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T08:55:45.854Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 23220
         }
       ]
     }
