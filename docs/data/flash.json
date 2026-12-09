@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-09T13:55:59.019Z",
+  "updated_at": "2026-12-09T14:01:18.951Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE MO34WQC2 34\" OLED WQHD 3440x1440 240Hz 0.03ms…",
+      "url": "https://www.amazon.com.tr/dp/B0D7Q5HMHP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 38999,
+      "image_url": "https://cdn4.telesco.pe/file/mB1T6GUcOfZigr2nTz9h2-14eI_BjYY4CD0PASIjykqadvqmMPtgRzBtQs-ujgB2ngMHKaMxYIdXF2Yu1W2jCTka_3YBR9UdlgrUYj8m3yEvFWUfCWbHLVfgCXuYY8x4ndHxcex9SHY70YcKhoKvkeo7jkQs0lBAxJLj2DblV98yThKYA6T1UkPdtFBtx-Uq8x74rcmH6ta0rCkokPDdxpAZFXMvNL_MgbPW_go4efQaZ-N2eAO3bKYEkZrtzpIEt_igw4SH9Dl1umeCiLx59OV3qaJ_jfia7Th3W5ZKxWT9fjYhJGyyN7OUIA8R54QAnCnfuGr2yGbeA0AZCJtpgA.jpg",
+      "posted_at": "2026-12-09T13:56:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T14:01:15.935Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T14:01:18.945Z",
+          "price": 38999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tchibo Professional Espresso Çekirdek Kahve 1 kg…",
+      "url": "https://app.hb.biz/IVVUThNaQibd",
+      "price": 614,
+      "image_url": "https://cdn4.telesco.pe/file/KuPjkLplcncJ2kSinafwk_yofjrpZm2dIlub1zAtKgv-7W0PObHeyc9L_FcTpWeXI9ogxUNt12g1soT7dTji9-CkQZj06NRVXBN7Ckt77Uh1gAIos8X8ASclngKpL02-zOxE1binQsomnu_lU9vq1nTxos9hUc7Ivc_yXVk9HKH4c6VeJpRcLxQCiBhytToSQSeyoHmUSM5q8E7i_eBLDd-KZCqWgYkcZF1yPxzNtq456TviBrYt_uD37rQG16bqdfu_xPstyAZty0hqWcYaFrugO8NxJxHUbUcvyZGX9pme8Lz_RzJki2zDSxGjfh6yNRM2pEp6OK2LmVejBeEFuA.jpg",
+      "posted_at": "2026-12-09T14:00:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T14:01:15.935Z",
+      "coupon": {
+        "code": "DOYURAN100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T14:01:18.945Z",
+          "price": 614
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GIGABYTE MONİTÖR 27\" LED KAVİSLİ GS27FC2…",
@@ -3386,40 +3423,6 @@
         {
           "at": "2026-12-08T08:51:08.671Z",
           "price": 39981
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI Pro MP245V 23.8” 1920x1080 1ms 100Hz VA Anti-Glare…",
-      "url": "https://www.amazon.com.tr/dp/B0CGVB9FTB?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3224,
-      "image_url": "https://cdn4.telesco.pe/file/GcvVbii1hw2vT9ywbWS_rbSC4WJgWQ7M-eHLtFGEOcNucFVASiRRdAA3ryPCGsjgBlcKN0_nsk86-cjeCQalXOtzB7R_cbeWZp57sAYD2x9q--llJ3_1yI8Mzp8pqJ6hxQavq4kVMExOre9i6yHjwQUw0H6lLOBK07noe69qrKMzNwOAMCKZ1N0BolyuNAdIgA5FkWVu5sOLwybN1sijO9_B3JeyXhu9NMv_y0F1ew_qaL44PDyxe22kiu2MgOaLl2xfW8GVamzdY66zj_niTT_yYCnkloKhhl02ncfX7hSljyf8cfQLUbXVSk9Q-Y_hoWhHylpAnb0Wbbqrc6GMVw.jpg",
-      "posted_at": "2026-12-08T08:46:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 3224
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "VIEWSONIC VA3208-4K-HD 31.5\" 4K 3840 x 2160 4MS 60HZ…",
-      "url": "https://www.amazon.com.tr/dp/B0CQXCRQMG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 7699,
-      "image_url": "https://cdn4.telesco.pe/file/B20OBF672RIBGDOn6pvNFOkSqqSZi7e7RgsHGxCTdcUAhX6Wd3xpF7NOMgm9N3suQIptxmdTnz5DokfHAu5IsQOhDP1-0wUW7rvx2Pf9NR4_4-Bq0nQwDhPM0a7XKqtuZZSg4cvxsEAYyo_rCgyRC73GZt_wmWDMa2Ihiv2Ok-v84iBGnF6RDIzPprQmTJmcaXwiwot3sA1KabnfQl1IoJhcuK4JX2UbZTZxcEamh8VV_qjZ7EQqS4eXJIHdjGUCXYmtqVtX-t2bm9AtH6LJgt3zG9T8ffGVPbT8ns3BzIPoHPF-gu7m40_QU2ajh70fF4tUkXuiddBzcfIkw2eZ5g.jpg",
-      "posted_at": "2026-12-08T08:47:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 7699
         }
       ]
     }
