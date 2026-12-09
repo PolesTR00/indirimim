@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:37:48.584Z",
+  "updated_at": "2026-12-09T19:47:23.226Z",
   "products": [
     {
       "store": "troy",
@@ -41,8 +41,8 @@
       "url": "https://www.troyestore.com/teshir-apple-watch-series-11-gps-42mm-gumus-rengi-aluminyum-kasa-ve-sis-moru-spor-kordon-ml_218599",
       "price": 10999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p410tua-639323478779810584jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-09T08:20:55.195Z"
     },
     {
