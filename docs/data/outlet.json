@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T08:17:07.963Z",
+  "updated_at": "2026-12-09T08:27:09.807Z",
   "products": [
     {
       "store": "troy",
@@ -297,17 +297,6 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-08T15:22:49.634Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple TV 4K Wi-Fi + Ethernet",
-      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-ethernet-128-gb-saklama-alani_212006",
-      "price": 11499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn893tza-apple-tv-4k-wi-fi-ethernet-with-128gb-storage-638025479413113024.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-07T12:20:53.920Z"
     },
     {
       "store": "troy",
@@ -675,6 +664,50 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple Watch Series 11 GPS 42mm Gümüş Rengi Alüminyum…",
+      "url": "https://www.troyestore.com/teshir-apple-watch-series-11-gps-42mm-gumus-rengi-aluminyum-kasa-ve-sis-moru-spor-kordon-ml_218599",
+      "price": 10999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p410tua-639323478779810584jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-09T08:20:55.195Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Series 11 GPS 42mm Roze Altın Rengi…",
+      "url": "https://www.troyestore.com/teshir-apple-watch-series-11-gps-42mm-roze-altin-rengi-aluminyum-kasa-ve-bulut-pembesi-spor-kordon-ml_218598",
+      "price": 10999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p408tua-639323478576796496jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-09T08:20:55.195Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Series 11 GPS 46mm Uzay Grisi Alüminyum…",
+      "url": "https://www.troyestore.com/teshir-apple-watch-series-11-gps-46mm-uzay-grisi-aluminyum-kasa-ve-siyah-spor-kordon-ml_218585",
+      "price": 13999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p317tua-639323478185472555jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-09T08:20:55.195Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Series 11 GPS 46mm Simsiyah Alüminyum Kasa…",
+      "url": "https://www.troyestore.com/teshir-apple-watch-series-11-gps-46mm-simsiyah-aluminyum-kasa-ve-siyah-spor-kordon-ml_218584",
+      "price": 13999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/3p315tua-639323477767799879jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-09T08:20:55.195Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "MagSafe özellikli Beats iPhone 16 Pro Max Kılıfı",
       "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-max-kilifi-gece-siyahi_216352",
       "price": 1799,
@@ -719,10 +752,10 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple TV 4K Wi-Fi",
-      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-64-gb-saklama-alani_212005",
-      "price": 9499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn873tza-apple-tv-4k-wi-fi-with-64gb-storage-638025477465421073.jpg",
+      "title": "Apple TV 4K Wi-Fi + Ethernet",
+      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-ethernet-128-gb-saklama-alani_212006",
+      "price": 11499,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn893tza-apple-tv-4k-wi-fi-ethernet-with-128gb-storage-638025479413113024.jpg",
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-07T12:20:53.920Z"
