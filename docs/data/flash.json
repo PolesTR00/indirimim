@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T09:40:57.225Z",
+  "updated_at": "2026-12-09T09:45:56.974Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Xiaomi TV A Pro 65 2026 65 İnç 164 cm 4K UHD QLED…",
+      "url": "https://www.amazon.com.tr/dp/B0H5K24B26?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 24590.36,
+      "image_url": "https://cdn4.telesco.pe/file/L__3E4G5JpWJtFJ984dlgCYLyON530wkZyurP2AW4Uk2V5Wb1Yqb-AfEBjSVmyCnnUDnQWemLKsg4_HzXk4sXUbWlLCIH9O8x9-sJwrzVO15o0lvkTFg7lRWPc7rC-iA3LqLU64Doq8DYu8n9q9w-oVnwkweLf5SmJOrwpbu11_V0PxbQLdW5z1g_xsjEpjwfluQiobf2KqvDK4xS4S95Qdi-I56WVS-RXw5nZPRozBtv-Pnx674ppHsoSgx_XhpjFR7wm5hEk3cN-xothnvZuPJF98A7GH65BNxpd1c7p3Haexe4VI4ZZ6lDcfc7RrXYZhkFq41bGjzJW4XIyZsJw.jpg",
+      "posted_at": "2026-12-09T09:44:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T09:45:53.952Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T09:45:56.966Z",
+          "price": 24590.36
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung 75 İnç Crystal UHD M1E Televizyon",
@@ -3398,23 +3415,6 @@
         {
           "at": "2026-12-08T08:45:51.175Z",
           "price": 102999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
-      "url": "https://www.amazon.com.tr/dp/B0GR6FKF1S?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/RwcWS9fjbQD36xRzH2VTC7dNYZBbSkYFBps7LwtgkPnSf0SUXx1D22jp9xEpeX_nxX_WgHdW4upGC-DQq9tKcyvCmiR46hKI6E7GjTYavaEXmCUoM1Bt3J_t6zOoLkbJ7JO2xhJIRzr_r9hrfoEOzishKtvhTQgHnbkfTOjo5NhnqJUzHrho2JojxQVag4bs-nEquSE3zPc1T6ZvjPn1dWrQycrqQOQz7sGR7ip_jZ2p9jyfu2McXIPgiQsBm5JTuy--AnMZIdeWjbp51pqlKC3Jhv48Zj98Y7Z5H2JT5266i6DZpbZ7X6yhdy1MzyvTkw8jdiLD-wVSVOsD-P_ttA.jpg",
-      "posted_at": "2026-12-08T10:56:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 41399.1
         }
       ]
     }
