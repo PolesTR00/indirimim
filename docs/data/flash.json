@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T18:44:28.539Z",
+  "updated_at": "2026-12-09T18:45:57.155Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Browni Gold Çikolata Soslu Kek 45 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MQLL25F?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 235,
+      "image_url": "https://cdn4.telesco.pe/file/KWOil4rppMkk3on5xYQom5jVpZqrUI4IGoe24kYOI7ph0_TmgCTy7x6_wYnv6vR-jzCLIh_xx_232EQJdex_No7yTtrP2He_Zj_lLE-I89JcO8nyMH3uiZclUbEZxe4LzzV-PBt52XEQMlK0j8b2Vsv8csf3wUkM1aIenmxFXwpzVlcNRbemJmQbDwkMb7AlhefGwRmBIF45c2qZCyF0Uenaor9OmVLoPUcf3zFPhQVhzRAiwox-KNtmbzK1-53b8xd3Jb21bGGvaJKQboRn8EAV_NY7Yj92LwNiqa3qt79DM6lI8sfssiRDlTTnzf38DMSY8Tjyn01FlfZQFzdhDg.jpg",
+      "posted_at": "2026-12-08T09:01:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T18:45:50.868Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T18:45:57.148Z",
+          "price": 235
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Eti Topkek Çilekli Kek 40 g x 24 Adet",
@@ -3425,23 +3442,6 @@
         {
           "at": "2026-12-08T09:05:45.303Z",
           "price": 235.34
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Topkek Fındıklı Kakaolu Kek 35 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B07MCVYNDC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 173,
-      "image_url": "https://cdn4.telesco.pe/file/mqCe2G4aSmxnuoPFD1TnsGMwIh1mbUngVbao6UUp784MBxaSaofmLPXCfV6nX7i8H7bPEwAmGdCOjgEpnb5NFiNBvZDkPpBTdDV_VFnA411kKxMqjAsy7RypKI2f5D7tZfajX81aQasgLj9jTuuIWEeqEWhmqrF4-ENvzpdVq99UH6iIVgyfV6tRqzx44qMkvVMFFtZ3u0yPW-quBgtFWls_kD7MqCv9gwIY_cQbKSubNw4NNqL-snNKffKo3Zf7O2X3s434rBHeoCsjL2XhLrjoIacUO_8EMcaY4qTnG_hy01Dd2HkaXi3Rb-nLgns5hrleV22Q2p8Sk3ev146Xeg.jpg",
-      "posted_at": "2026-12-08T09:01:16+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T09:05:39.049Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:05:45.303Z",
-          "price": 173
         }
       ]
     }
