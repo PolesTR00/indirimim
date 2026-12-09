@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T11:35:51.112Z",
+  "updated_at": "2026-12-09T11:40:58.694Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Nima Gurme Boniva Kakaolu Kremalı Gofret 6'lı Paket",
+      "url": "https://app.hb.biz/coV1yRz7Enn3",
+      "price": 49,
+      "image_url": "https://cdn4.telesco.pe/file/n_94YZFZniFyJSc2J-BW0XWXdOYF_tpojaDTQtXidYJ3HwtqjiFiL19NE6_DFKsxR9yJB1KlFVH-h-Fuxg3Ub8hVL7MdW-KF59e3zwL3O_7eMXeejVYjEad8KxJTJfh8yUoKu9mHJL5TMSDfN0uvImyEE9H-SrEPiChH-PB7ipEjlCwlUxD2kfI5Uw8QAphIEqQ-cQ8frbsZtIoiiLjESm0C3qS-SoxOSPZusjRJGGHB8rQFk2tda3UtTqoJdoPl8QHpDpiSLGC5FP08jE8Qatcrtlu6aKroTnmluUUK-BXohuMrMzB7-5TO-KapqRbQw2L45PY0jiEhA-tvvdua4A.jpg",
+      "posted_at": "2026-12-09T11:36:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T11:40:52.459Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T11:40:58.686Z",
+          "price": 49
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Marathon Ultimate Toz Torbasız Elektrikli…",
@@ -3401,23 +3418,6 @@
         {
           "at": "2026-12-08T08:45:51.175Z",
           "price": 5541.01
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PNY GeForce RTX 5070 12GB ARGB OC GDDR7 192-Bit",
-      "url": "https://www.amazon.com.tr/dp/B0F42YZS37?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 18474.61,
-      "image_url": "https://cdn4.telesco.pe/file/SmaJSdf4mK_3Qm5VzlfgFNWfe8oDpWlr72l2cQlTWrAT2gJHeI8EVKJpWFaTJforRd4t-uLuN0dDkj0dkdxiUQMHDmm4UUh7j-7FPsMQq0x3b159boB8fvKzaI0kdhsA6dk8WZcpRbInN4nkb2mqEseQrEIX0j0LKnhrQGQiDOfpA2KvBFkRij5-BAxkwbGJI0kgs7l4eneiPS6LROkJOBKPy9vZvQFMg1GtRnrlbiJO4v6vLWFXb6BRCtsE14x73aPhQbkDetdCu5kKCczOAHynFkt7jxnmlO5ng8vuR5bQKSiUImWRoA3vgJh5fmPH1DDiBlEQanGXKE7Yy1aG2w.jpg",
-      "posted_at": "2026-12-08T08:40:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 18474.61
         }
       ]
     }
