@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T18:01:26.205Z",
+  "updated_at": "2026-12-09T18:05:49.084Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Yedigün Portakal Meyveli Gazoz Pet 4x1 L",
+      "url": "https://www.amazon.com.tr/dp/B08Q98W5D9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 174.2,
+      "image_url": "https://cdn4.telesco.pe/file/nRhuoRzaKorRIH4YOcDr4lvXrbfZ1Wyt34ctJE7BCsmL-X70tfm2NyS2Cyz9KWw3IywSIekYKj8Iem2YlH1SJIHXT176EuaP6nZMAN14hN1X_16c5ddSx1d_ZlzqftQbtFTa-XeonpNp2BDkDi4wR5Yh-cMAOqruXiyHGWA1POAEUOnVwlOwuGY6S6nE89_xXceo6ALS6DUSUKZfAHFDBmeVtr2d92hRMDFcb68W5cEQjRl1uXH-pWLTOcdh2VhXDVMBWc4mgyW8k2_bG-JT7K3PiWtbnoOTAdmtRGGdG60UuyuGwpqZXNDuSh4YVOXNfpGbI6Ivd8YjnTZaw-fYlA.jpg",
+      "posted_at": "2026-12-09T18:01:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T18:05:46.066Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T18:05:49.077Z",
+          "price": 174.2
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC…",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-08T09:01:16.922Z",
           "price": 9806
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Asus Prime Z790-P WIFI Intel Z790 Soket 1700 DDR5 7200",
-      "url": "https://www.amazon.com.tr/dp/B0BH94MZ1Q?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 8212.26,
-      "image_url": "https://cdn4.telesco.pe/file/r96bVQMD7SksHCrFGrWXzvwuzdG1wuo0hxvJFz1IWe_7SZWZW8d5TMPnGTF14BJ_KTp21IRBR7OauTA1vzArLtT0cB-YUhMMAfA8qmW7s0YEYH9j32TADTQCJA---DzQXLe3w7IUwz_bg0nFZloyWHi5fCUErivbvlhWb4ByZq1C1O6BDwXmljWaTXv98FoVk7X7CXHDNDK1H-rHeIJjc1vsRu1Zvp--8Mh7rYb6govBipzrHxD38gLnUZM5D2LL3T_QyjADz_Xoih57Qy62MFrHQ76B1tgH2jdIyNqcdMobQyPEaUZ5K8WvbeA0gKSYGTKIB5VYSpX9db6dhpVwSg.jpg",
-      "posted_at": "2026-12-08T09:00:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:01:13.912Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:01:16.922Z",
-          "price": 8212.26
         }
       ]
     }
