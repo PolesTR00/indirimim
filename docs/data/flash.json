@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T05:40:57.380Z",
+  "updated_at": "2026-12-09T05:45:52.217Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Viva Collection Meyve Sıkacağı",
+      "url": "https://www.amazon.com.tr/dp/B00G59DYI0?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2470.3,
+      "image_url": "https://cdn4.telesco.pe/file/K2wLyj_ycENm8CC5DEruAAtV0ZFWbALD6QtntjZ_iVmBK8SpFmhOQBQ-CdKlZcK6lhUFUaSRlG-DdPUD-Rd4dcvB5bdVx3Frc_iPYCAWfTguePG-_phZIWaTokoehLBq-jI6HgsGYoQlm_T9kp4FwbWKljvtI6CKpI5jk8zyhsXu6Z6_PfiWiuKPy3U4ecivD8U6QTuAdeKyqUIk8ClndZp2mr4p6BM6jEarBCSqQwDI7TLNN7Xav6vUk_n-UBczIlV0qPl3IEkiaS7xY_wqQEiaggzALLW7BT75PaFxdKm_AfOu4t5D_-xwGVa-w5DKQewl-aZ8u10j32YZCTkvwg.jpg",
+      "posted_at": "2026-12-09T05:45:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T05:45:49.194Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T05:45:52.210Z",
+          "price": 2470.3
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "DURACELL BASIC AAA Alkalin İnce Kalem Pil",
@@ -3388,23 +3405,6 @@
         {
           "at": "2026-12-07T19:33:50.006Z",
           "price": 303
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Perwoll Geliştirilmiş Siyah Sıvı Çamaşır Detarjanı…",
-      "url": "https://www.amazon.com.tr/dp/B0CF5Y1H84?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 101.81,
-      "image_url": "https://cdn4.telesco.pe/file/PL0_MHmzBV61GXn0QHnnOosfaBsKPKUbDnh6zIgc7oO2JcTLlbVby2IFBPBv6_g0aKptHbOKqQmbEHjJtNk-ArRTh8F4JJRrINuNDCzK4c5Mx8PXW2PoZp2Iycr2Sec2-1ZzgHkgjFhLqConawJZM5qr1vMAoi6Gv5xrCmdi43-_zpgeljxjox_GZvXexeb_SQ3WZFlQm1cJzoDd1jk8KGUN77fLt4mIfRQ6QS8u-jqMtF7y1VPkQIFlhR25VrNhP8YMSgKcO2GDHrtBfvd3EQmHAr0BiD02O9Mj4vqLRoU89aonjRGvBbt-rrshkfHH3Vd-fMtVlANpIi5bhGBVhA.jpg",
-      "posted_at": "2026-12-07T18:49:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T18:50:48.648Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T18:50:51.659Z",
-          "price": 101.81
         }
       ]
     }
