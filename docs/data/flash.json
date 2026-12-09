@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T14:31:09.305Z",
+  "updated_at": "2026-12-09T14:35:47.217Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek…",
+      "url": "https://sl.n11.com/n/vDjEjOn",
+      "price": 749,
+      "image_url": "https://cdn4.telesco.pe/file/pbrlD7Ufqr7fYdCGaWAvXVhTO7WoBl0RaOnZmyxGm10bhvfdorQ06zKw_KbUX5J_9e5QLTUhe5EwKWf66XmhbhrnTT84SNGMPohfP5st7pS4XTfag5UmbHdXJqSpw4Fm_-pNtOqNyyE2Kp0yYVSUYj7VtqYuiC9XO51fltdxQe795lXvYqb_I_FrsfdjDcjClJwgpaQpy2NoUAUtnSpHi-vx0WO7d_O93teWwDzSyHDWjOU1B7DrJK3KaJXD7vgDviav-pg3bccsZgY_2ZA78YWQVkV5OdPvFuD8z4NT9UQV6AC8ssOR-8eZGiB3RXWJWXCu1DBUQcYvELrlXODiSQ.jpg",
+      "posted_at": "2026-12-09T14:34:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T14:35:44.203Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T14:35:47.211Z",
+          "price": 749
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
@@ -3412,23 +3429,6 @@
         {
           "at": "2026-12-08T08:55:52.114Z",
           "price": 142
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bingo Sıvı Deterjan 1755 ml",
-      "url": "https://www.amazon.com.tr/dp/B0DW99R2LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 101,
-      "image_url": "https://cdn4.telesco.pe/file/WNWfVjeNtTxyoZg3eL7CoG646wYVEW8nxRW-z5tiwHbJn2v3zGCpO07p8AVn7iP7XTN1HVrxYr1G8kOXgUf4zo9BewwRhOGT1Lgxdv2M-OWGVXAKoMFVq_JboYYNDvNbJd5VcNo3hpBeTAY7xCJFchz1p0jBuqSl66fOYue_tVzWEl28soDYZ8wWiA2pw6gKuVH0lrE5OLeS9qBpzlVGczgo2y2ZaE161bhpaDmkQD6ZRSHi3Roohpp-J0YlJJ4Veh-7XbzxNNn-tdbXvjKTTaOD6bnnUGbSsPDgmoaqakKNyINwZjcMh-O0qcn9PRZDzmh0bFs5GhGPiTvBwBsurA.jpg",
-      "posted_at": "2026-12-05T16:39:18+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T08:55:45.854Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 101
         }
       ]
     }
