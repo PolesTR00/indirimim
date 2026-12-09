@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T18:31:12.552Z",
+  "updated_at": "2026-12-09T18:35:57.596Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "yayla Gıda yayla Gönen Baldo Pirinç",
+      "url": "https://www.amazon.com.tr/dp/B00E3FQZK2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 219,
+      "image_url": "https://cdn4.telesco.pe/file/R-nC4sIbHk3lRSk8Y2icGRBHXUKaKx8qxq2OGXW6Sw1N5QwqhMrJZcyXuATMh-3Q4RKeuptkH2nTsZ7t3yg1ku2mhUVPYVZ5jFczWHVejlvUqamFn1c4CcEWFaxOUL7Dk7kpy7EwZpgm0qET4peLEf1DW1u36IqPP6tmuUkGt0mfqoP3ovGV_u9QGopfvZIVkqpnZ2NYYuLV4-1L8AVOtyEWm1K8kZ4_i1JBTKQuDrHJgZ4G8oW3WuhzUOtTLFVGr_gbkTUk_tVQozQWDwX0M_kGjM12sLna-pTIXLcL8OLTGqT6jqV9weSaCs7XexuKBBu8Nmq4wQ3Ny3dDBSVThA.jpg",
+      "posted_at": "2026-12-09T18:34:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T18:35:54.574Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T18:35:57.589Z",
+          "price": 219
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Robeve Blic 2 Mikrofonlu Çocuk Karaoke Hoparlör ve…",
@@ -364,9 +381,9 @@
       "store": "Amazon",
       "title": "yayla Koçbaşı Nohut",
       "url": "https://www.amazon.com.tr/dp/B07SRM4FMX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 230.81,
-      "image_url": "https://cdn4.telesco.pe/file/kdIjRT3Who9uJNmSVpDbue3-mtb3iQEqreNBXZLXhEYM4_iEzCLAgsarz2akSW6BfeYmxjJqzeyR5_6Na4PWhAzFuc1gVkX4OJMjclykJJ_Uvsm-ZY96Jc7EJvyqWzMn7nm61mBxhAhzSqS92bebxsTwp3GsPNsS4_IrHvWw8uxdGfiQiSBQZUcxSyq_JRHUnSfwY7oRl6vQ-hgtzoOqA50QoG_iQoYgW8_cqvAdFZ3rr-54UDWfa2GY86cEHoqxdkgTMqY4bgASjlrftiCgkKpjekpn3nFlXA4MgmTsNrraxytC_S36HPEmLqHMy_FYhAZM-Zqv_-ojrcBPOCzfrw.jpg",
-      "posted_at": "2026-12-09T12:36:49+00:00",
+      "price": 180,
+      "image_url": "https://cdn4.telesco.pe/file/bHfox7tKtXWgyjNk8RUlcGgjnjfXJCjj1GexuNPoen7c9vxps7h8llG_UtfKYsGA1gj2syy1J9DpuebCvgSTq20l96JYZQfcHrr9VQpjHpcIUp2GYx47bydTwZ9sxz7LVMXPyPf3dVv7N1Zk2PVtLEg2UKfhtwwZTVeJ4nOWi2R-o5M-KdMJtne3J6vzlAsyTj1dbMxzwNjw6lgBoHlHKaIhgnnD6BHs7hNWKVXBembV_7KHYvDD82mgnC21b-xynXrSRQPviT3o2udob_o9gl8XPLRxgKxxGjUu3oj4O3qwk4gZpXtdIzPqWi9m3o2oNxquXRWljoHlz_o5F0kMeQ.jpg",
+      "posted_at": "2026-12-09T18:32:21+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-09T12:41:01.561Z",
       "coupon": null,
@@ -374,6 +391,10 @@
         {
           "at": "2026-12-09T12:41:04.576Z",
           "price": 230.81
+        },
+        {
+          "at": "2026-12-09T18:35:57.589Z",
+          "price": 180
         }
       ]
     },
@@ -3421,23 +3442,6 @@
         {
           "at": "2026-12-08T09:05:45.303Z",
           "price": 178
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Crax Baharatlı Çubuk Kraker 50 g x 20 Adet",
-      "url": "https://www.amazon.com.tr/dp/B08YK13GXZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 192,
-      "image_url": "https://cdn4.telesco.pe/file/D2XhOJZNC7Ep8uWxTxAbgvz3KuJAL2dInkG6JvDi9tCgSIoaTI1VQiHOjDbzUjIorikG8VUj83h_iOBeiIQgLyTh3axX4c3jMsmDqVR4oKXYvmJHw5jNRn7iNTqyMpPrnxLFIgffwTKDBYbCOx_YzSPO3_q0Dp-R984YqQOm8wdSYcThFK0v1xNeH8O2iGlInAUN0bUvc1AFCFf-5GJfgxz6iVdNYqABHfvS-bmWYRLl6BgjtoN2Va4MsCju0Rmj5P1nSy74Cil-BR5zG4UQlyAnRgnfK6FRfEjFQIyFN5_QKCi65UaWod9UNLMzIPrLzIsE5AWQOw9rwL26jqhPiQ.jpg",
-      "posted_at": "2026-12-08T09:04:12+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T09:05:39.049Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:05:45.303Z",
-          "price": 192
         }
       ]
     }
