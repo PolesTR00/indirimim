@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-09T19:57:50.896Z",
+  "updated_at": "2026-12-09T20:01:16.237Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Kuvars 3 Parça Döküm Sahan Seti",
+      "url": "https://app.hb.biz/hccnyyFTVvYt",
+      "price": 793,
+      "image_url": "https://cdn4.telesco.pe/file/AcJ0WcXq8_XiWH8DXv9NQk5BA9jcpJcca4pT027mkWAibP013czI9vu7M8LM5WxhAJEpEnonXkAZuJB5cpaHYXCsAvZD7eNl3UwaR_prwNGUrW__fPbOtw_3S2aCNvuzoEFCIXKnmZbO3Ic95jczO8ujqjHCtRjU0GhyVyFZjEEGGupyDH_9UPFtl9OEgQVnXMRBoKxP6eCqCXxgxVkiuSZycqrkhE1qqFAp2lMFQPYHvzslFFWiI35PAsiXezYUhjTQqIOAsISDoE1MbnDfMfD9v76jVNTVPZUOdhklli6spA_XRyF9PB6q7AlWqs7CbogjXVhk8dGlq0N_CJEL6A.jpg",
+      "posted_at": "2026-12-09T19:59:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T20:01:13.225Z",
+      "coupon": {
+        "code": "AMBOSS250",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T20:01:16.232Z",
+          "price": 793
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SteelSeries Arctis Nova 3X Wireless Siyah Gaming…",
@@ -3425,23 +3445,6 @@
         {
           "at": "2026-12-08T09:05:45.303Z",
           "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Topkek Fındıklı Kakaolu Kek 35 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B07MCVYNDC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 173.25,
-      "image_url": "https://cdn4.telesco.pe/file/ZmWnLHtN-emDWnkWjs9RlfitYoQKMhuQ6BCy8cMe0Hm_77tyiGFKVzhUNNQI2OBI1b4i6BAvnkINc-51NWjHiOjX7hJtcsa9Rv5Jx0SCU40zzwN1x3AUMXbafRnFbDPV4olYqIIGdSD7NcRTWxoGKWJgWIog22uGLKPGiFMqLbJbjTHJuBmrPbdoyDIBTtQeiXGry3UEC0XkPhCWlsoCfeyx3SjWeqVp8ovLt_mFy37s77XKCFTkQumve6gEBuVpMFyorsgvuhSWfW52EB3X5f_HYnRoKgHd9jfyU79oTy0GcLKVdjJvILD7I4kA062rm9UyEVuJM2kCBwsrybIpLA.jpg",
-      "posted_at": "2026-12-08T09:04:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:05:42.291Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:05:45.303Z",
-          "price": 173.25
         }
       ]
     }
