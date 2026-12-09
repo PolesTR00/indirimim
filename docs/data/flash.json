@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T17:35:44.944Z",
+  "updated_at": "2026-12-09T17:37:08.370Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC…",
+      "url": "https://www.amazon.com.tr/dp/B0DYPGW2KB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66776.82,
+      "image_url": "https://cdn4.telesco.pe/file/Ca2xYURCEoSd6Fm8hRgPw5BDtJZVqzCgkc0Stj9uif1zDXzOUoM5u857msHdY7IIOnJMMNVE6kPTZGIYYtAHoYwFNwBLIO9KLE5_fUCRwmteJ4YpNHrrwUTJHnKtavNI33VdnAgMkR5FKN7WLc9tQ_3LuzI6okBmzSw-PXURjfMRSwVk1HGhQCcUUX8pKpcTknLq90HPhbCKJmw6Hk5RL-lYb8BuU-sFntq8Xp6fBkLbcwGIn6_58ihrVcaVVBx4oiFRgBwYJ8EAlrT2mFf-cG4SUEWduxLBMZH0csxAMjgwpbJR-uo5wiUD4a7HqbmoSsc2UXE9el7ROaQxG_h6Qw.jpg",
+      "posted_at": "2026-12-09T17:35:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T17:37:05.351Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T17:37:08.362Z",
+          "price": 66776.82
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JJXX JJXX JXBERLIN SLIM HW CCE2011 NOOSJeanKadın",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-08T09:01:16.922Z",
           "price": 8212.26
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "TCL 55 inç Akıllı TV 55T8D 4K QD-Mini LED Dimming…",
-      "url": "https://www.amazon.com.tr/dp/B0H1ND4LT4?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 38003,
-      "image_url": "https://cdn4.telesco.pe/file/CIB4MrNTYWjvOl1Y5KWkV3sDGlHeGELHdj9IlyYGtcMSKu_n1AIz0HLj_YmtyZb0ob5J7w1V-CBBBAHDT2TWeRr4MAG8b1zXTnT_XF85YSF8N3NGBDHSXhUx6n7xRfSSqlfUfK0ZW5odQapvRQAOP755Hw6qnj3Q0DE5KQ7VW_qo_dOlDoErJocD7dcWIkDba3fNXqKSDLOKmtogWO7NaZnoX5FucNdGNjwtMsrfxUuGzhi_eGu1ARFjoogWr6Gb4bjTN4OIrVs3D6xsEPJXItEk4OOSTPgKF5wbkspb5yScPpylA4pxgAn6Z0tGpnKjVQpWZv4OADF1JJDV1uTUvA.jpg",
-      "posted_at": "2026-12-08T08:50:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:55:49.107Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 38003
         }
       ]
     }
