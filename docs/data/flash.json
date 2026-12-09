@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T18:40:55.328Z",
+  "updated_at": "2026-12-09T18:44:28.539Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Çilekli Kek 40 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B07MGJ1B2H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 178,
+      "image_url": "https://cdn4.telesco.pe/file/m8TmgEKsdjDt1_UZ-_cPajvTx8cbIKelYk7Z5vkIS9xCYpKTM3vOM7SH5Ima8sfGNRmemSMAX6GfWC0s0Zb8hTiuv_yoRM83QONprCRxUOCHv4ac6xRfzLlMDCefMVZBymu_d3FFk_H8UE9vIA650GVgP6InO5fQBGLAaIA71jP4cUpypSbMi85gRJ5gvtjri6-z71Lit_wNj1oEQIxbCOOrVowXmtQtR5maeXDMWvNnEeJN4w-f14rh31cf_lVrRAlxSSszFN7gHKjL4fwVuXnhllIVnwvfynA4K5ZYTdvfaa9U3AbjOlNAwbSCQInA2UgGU1DkjX76seYcJQHjeA.jpg",
+      "posted_at": "2026-12-08T09:02:03+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T18:44:22.184Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T18:44:28.531Z",
+          "price": 178
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Eti Crax Baharatlı Çubuk Kraker 50 g x 20 Adet",
@@ -3425,23 +3442,6 @@
         {
           "at": "2026-12-08T09:05:45.303Z",
           "price": 173
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Browni Gold Çikolata Soslu Kek 45 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B07MQLL25F?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 235,
-      "image_url": "https://cdn4.telesco.pe/file/KWOil4rppMkk3on5xYQom5jVpZqrUI4IGoe24kYOI7ph0_TmgCTy7x6_wYnv6vR-jzCLIh_xx_232EQJdex_No7yTtrP2He_Zj_lLE-I89JcO8nyMH3uiZclUbEZxe4LzzV-PBt52XEQMlK0j8b2Vsv8csf3wUkM1aIenmxFXwpzVlcNRbemJmQbDwkMb7AlhefGwRmBIF45c2qZCyF0Uenaor9OmVLoPUcf3zFPhQVhzRAiwox-KNtmbzK1-53b8xd3Jb21bGGvaJKQboRn8EAV_NY7Yj92LwNiqa3qt79DM6lI8sfssiRDlTTnzf38DMSY8Tjyn01FlfZQFzdhDg.jpg",
-      "posted_at": "2026-12-08T09:01:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T09:05:39.049Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:05:45.303Z",
-          "price": 235
         }
       ]
     }
