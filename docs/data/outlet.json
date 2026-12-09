@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:47:10.903Z",
+  "updated_at": "2026-12-09T20:57:24.480Z",
   "products": [
     {
       "store": "troy",
@@ -1269,6 +1269,17 @@
     {
       "store": "ecovacs",
       "store_name": "Ecovacs",
+      "title": "Ecovacs Outlet Winbot W2 Pro Omni Şarjlı Cam Silme…",
+      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-w2-pro-omni-sarjli-cam-silme-robotu-214",
+      "price": 16999,
+      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-winbot-w2-pro-omni-sarjli-cam-silme-robotu-1358.webp",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-09T20:51:11.419Z"
+    },
+    {
+      "store": "ecovacs",
+      "store_name": "Ecovacs",
       "title": "Ecovacs Outlet Deebot X11 Pro Omni Robot Süpürge",
       "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-x11-pro-omni-robot-supurge-222",
       "price": 29999,
@@ -1287,17 +1298,6 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-08T09:01:26.259Z"
-    },
-    {
-      "store": "ecovacs",
-      "store_name": "Ecovacs",
-      "title": "Ecovacs Outlet Winbot Mini 2 Cam Temizleme Robotu",
-      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-mini-2-cam-temizleme-robotu-5-farkli-temizlik-modu-akilli-haritalama-333",
-      "price": 13999,
-      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-winbot-mini-2-cam-temizleme-robotu-5-farkli-temizlik-modu-akilli-haritalama-2111.webp",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-09T13:31:21.642Z"
     },
     {
       "store": "mediamarkt",
