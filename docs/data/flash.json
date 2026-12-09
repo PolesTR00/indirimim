@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T11:01:17.348Z",
+  "updated_at": "2026-12-09T11:05:53.985Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Marathon Ultimate Toz Torbasız Elektrikli…",
+      "url": "https://www.amazon.com.tr/dp/B07YNYSW5M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1999,
+      "image_url": "https://cdn4.telesco.pe/file/U2k_yQGQkhkYYp5CP_4pJKItePx-lxk_t8k-_uLuK4xSC_RSwFxt3ckTQ6487vTb9wNjqZSB2COjAAUPcGzGJHPvxF5ggdvD-fWz-XmHwC86cENeK30NfqPR3LJlsDBzdBT_WZZO25r-Hba5crLaAVR9Caed8Y7YoLwvRr7WCiNj42IIdsH6z5eeD41xYTxw3xtpZELgAXWNB5NKPZoEUI1dsY39gCDdXNUyMA5WLpeAjRsBEf2t8084nxarAo3W9suQqJlPMYWlTAd5O_UUJxqpcZqGL4Ah7o1N35GsEddzt4tQlq3mCoi2XUF82lBJkKoMs0rlb9HjktV7wd8dVQ.jpg",
+      "posted_at": "2026-12-09T11:02:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T11:05:50.971Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T11:05:53.980Z",
+          "price": 1999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Sonicare DiamondClean 9000 Şarjlı Diş Fırçası",
@@ -3401,23 +3418,6 @@
         {
           "at": "2026-12-08T08:45:51.175Z",
           "price": 18474.61
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 65\" inç Crystal UHD U8200F 4K Smart TV",
-      "url": "https://www.amazon.com.tr/dp/B0FDWXR2NM?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 37524,
-      "image_url": "https://cdn4.telesco.pe/file/lHqBL5qmZwLyfaFuUT3HDKKY6KK5XZdaoW6Ceh1V5-zCBG11_fIzd_FERu5D964QpDZKeWA5mLlUf7vr1twAcD11dyRtxz-gf6v8X8ad69JV0nYnsq71ivzVOfZ-C0exM5TqK5G-ZhbqWbrswXUAOfCXp7eYyLwKE0sWeutL8k8cF2ksg15dHnv5Qqrmg26t6bq4gkfSaEOCgSSarxZL8D15fGjxCJ2RKSPCgcpwUeXVvQtVA8mEq7KkWGS3OpnwCrFuESnOoZ-pw14GDtr-bZ2m_tjnp5ubJGvjPXeK6GU-w4tFr7hDE7cI9uHA_jVC4Sq3Dl6bIRUOGE0DWH01NA.jpg",
-      "posted_at": "2026-12-08T08:40:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 37524
         }
       ]
     }
