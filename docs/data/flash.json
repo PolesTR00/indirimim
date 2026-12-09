@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T19:31:08.027Z",
+  "updated_at": "2026-12-09T19:35:54.566Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SteelSeries Arctis Nova 3X Wireless Siyah Gaming…",
+      "url": "https://www.amazon.com.tr/dp/B0F6CW9ZCX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3999,
+      "image_url": "https://cdn4.telesco.pe/file/rHPHK6QvOEcNw1h-bMJj1iZbtKc5mUyEkzHsnIoSPItl7kMjvYEgVCJMTJqjLRsUeHSlN4cXa2R9o9RXG88lbVzrf_Lldc9_WuhWGA7TURjKKyubMylR1EoFhpOPMK-IB8g6rW0UoF51x7bEZ8-LaRJhaV_sU0R6PagTuU2z1fU9wcwB4r44PtFlA9Y504u2SHELUusaGzlkKxaazDiyp_pfk_M3W7ibu7hBZIioqk_aAmAzz_xMgR0SzG6d6RtCe1YnF-pxSmOSDV7NVdgQV4cUtTKsRrIBR_irDYwOrDrksfSLzCkOLUOPptMfIB7-SXR7WWICP0tuS8AoBVYFSg.jpg",
+      "posted_at": "2026-12-09T19:34:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T19:35:48.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T19:35:54.561Z",
+          "price": 3999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ingenuity 12332 Mama Sandalyesi",
@@ -3425,23 +3442,6 @@
         {
           "at": "2026-12-08T09:05:45.303Z",
           "price": 173.25
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Topkek Çilekli Kek 40 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B07MGJ1B2H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 178.87,
-      "image_url": "https://cdn4.telesco.pe/file/Ho5zk10xAjsOjl3j92Bi55X7V-2dypEnbtJxs511koKXQ_o8-x0HWL8jYTuj6GFsYBFVyq-MyuGy6hltiDgPaTwaHKkYLiPeZjgIeU--w-bJC15QA8LCTk4zvrZlwDF1B4OzWe-0S1MELN_vyI2lIZQ28CuBa4ssTxRloL6lNNuaKm1LbaE8FCxEY-N30Y7GOVgZg76o-zl21ctY28Jj6jm33Jys5hZKxNi-xZDyDO33enw3xtjeMHFmoxeFrjMzjH0TNsacqAp9bPpNOMMWHt7ZGFK4swcBrW0Lxc5Dwgukloglnk95JdGC716OTiWe3jjQimJdFh93UOTocERHGg.jpg",
-      "posted_at": "2026-12-08T09:02:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:05:42.291Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:05:45.303Z",
-          "price": 178.87
         }
       ]
     }
