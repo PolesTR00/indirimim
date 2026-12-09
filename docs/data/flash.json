@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-09T15:25:55.340Z",
+  "updated_at": "2026-12-09T15:31:11.531Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Anemon 10 Pcs Tencere Seti",
+      "url": "https://app.hb.biz/Y5BKkzKLz9cR",
+      "price": 2428,
+      "image_url": "https://cdn4.telesco.pe/file/a3woXdGyFIvgqGeJ6kee6-LY13Cmm-6Hi4xQ9xYWgUBfF7THCY4rILFFclU-xqUTmgd8je9_FbLbulOOPaAQHJa1HLWJUqkW5asWSXOofE_7TRkKhI7fNx3hDtInGI8tTiPbT_DOnOI4JEitT9OiQpCU93Hfw1C1fG-2AU8FLjwb5D_enYZswAsiFcCnZJYXqS_N-IswLkpyCtDGv62lgXqAFhulHJCfGgK9LqWKKEQwwS822muH17f_Dwwh1uOerADpAmbpK5i17TMwZm97Z0Wt0tu4xI6M0mvvO3nEfy771EbuTkhupAM5yw80Jeu3D_leM9R73VCuIQFonZNUvw.jpg",
+      "posted_at": "2026-12-09T15:27:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T15:31:08.515Z",
+      "coupon": {
+        "code": "TAMTAKIM100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T15:31:11.526Z",
+          "price": 2428
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek…",
@@ -3412,23 +3432,6 @@
         {
           "at": "2026-12-08T08:55:52.114Z",
           "price": 23220
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çaykur Turist Siyah Çayı 500g",
-      "url": "https://www.amazon.com.tr/dp/B003D0YN9I?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 142,
-      "image_url": "https://cdn4.telesco.pe/file/QghwkqX0zS8acDzhMVnzXx6qaij6sYVnlyCjNTiui_F80gQzoZ_WSOFI6-WFhDaKbNMxu68Qyca5eoZvTPSTDz_Wm7LpMLaTiwNImLX4N6nmW2EPg4zLkZDQWzQMYKyzeR2SGug3gBb8f3yXFZxopX89Dcc2zq211ujLLMt5sy8GeYbjkvfUdcV3f4P335kPUn1zzIWlHEsGG5AqpgnhcadNVCoMI-3n6VzCsjQ71WFwe886t3g9CS2q16OW7S_oWTDp1YHRiq-jFQukVSxov6arQmG0eq4_U86LrQqnfPJrmU-h4_qpP3RyIemae_fiE0MNyqh-6NkAhpS9hRKJOQ.jpg",
-      "posted_at": "2026-12-05T16:25:48+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T08:55:45.854Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 142
         }
       ]
     }
