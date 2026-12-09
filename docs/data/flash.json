@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T06:50:57.010Z",
+  "updated_at": "2026-12-09T06:55:45.825Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JACK & JONES JJIGLENN JJORIGINAL SQ 330 NOOS Jean Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0CBNCLQ78?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 708.75,
+      "image_url": "https://cdn4.telesco.pe/file/tL4hX-QuV1_363jUXtriI86xAYO71C0kJ20NBaQrO2rAsS4PubBCqdYfsRZ0HFpzf2IUaVSCMjwoyAuaDtpIWh2IS9BTnOLtp4NRNJJjvXA8d94bid1nEZDv1cIg4R03ylSfH8nxbIvd5j5vA-IVukDUB2tl5iIbB5RmJqBzkg2vH37wnMvb8qw_dhQEppsCgmBeWz3OiMbTr0aiu4iF3vy_450KN3DV6j-9UfPHH-cLYKVwrt3iw9ao6_Ub9T0wZvGAtgGysb6OAZ5FnekdTIaQMN-y1UzaIjs83D2Ck5F8GazzWQdWS3wwF9Xj-kqwKvgivleiV9J7gaUns-J27Q.jpg",
+      "posted_at": "2026-12-09T06:54:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T06:55:42.811Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T06:55:45.820Z",
+          "price": 708.75
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS BE249QG 24 İnç 1080p 120Hz Kurumsal Monitör",
@@ -3388,23 +3405,6 @@
         {
           "at": "2026-12-08T07:01:17.210Z",
           "price": 3.63
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Toshiba Canvio Flex 2.5\" 4TB USB 3.2 Gen-1 + Type-C +…",
-      "url": "https://www.amazon.com.tr/dp/B0DWSHTJTH?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 4827.59,
-      "image_url": "https://cdn4.telesco.pe/file/o1ApbMRZ7CXUOzvmvnyo0_bYZOFswXeq1FdZtEyFV3mHnKtJt8S8uU9skyE5CvKhNOLDo46mzyvEnrw-WVaB1ROdhLuNSu7UEUogWY7G9z6JRAJSyMcUfKnNmp4OM_If-ApAdjxqPaKNnw6Mc45o5zQcJzGECWxhAFMQmyz6XBLnkWDlb4KH5KDUfksgvX1DNK0ovsmjwEwFIz9DV--k3tCVuegfhTX58_wmvSCo3Ctqyz9FQS8Y7MBXL-b9z2k-NGnTD_F4JZfBd2pd0hv9xYpY3T5ZeVZBhp9iiY5h4IViIg3cNHTBgn4otFHlVCQhzdCOhl7YjH8y6wmNl8Ad6Q.jpg",
-      "posted_at": "2026-12-08T06:49:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T06:50:59.150Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T06:51:02.160Z",
-          "price": 4827.59
         }
       ]
     }
