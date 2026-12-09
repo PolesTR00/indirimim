@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-09T13:50:58.342Z",
+  "updated_at": "2026-12-09T13:55:59.019Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE MONİTÖR 27\" LED KAVİSLİ GS27FC2…",
+      "url": "https://www.amazon.com.tr/dp/B0FPXJ2X6Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/JJqCm3bRawz64q1P8cV068JfsZ2wrOdsETvmdtNgyXEzp9SHqn82JBrRy3aZmWuMjrPaA5tY0-Hszu6sKmAgHQ_iQa6TCJMDEpoLOhJP5zZy2ASOGJuLrgcl6BXCegIAkqndDApjZOFYG5COviRAcU8MJ0u_KBWnnUTRasntnYDC2PaDYR9KPotj-yCkasgxRq8796dcHCY4LOoSMlr1EdaJGFE9DrzpqmDGZMNbZVJK1BtkkHEhsNf8beawMvHA_vACP10EcfR7IfsX3uFItjV1ZxxXc3PbacgcpNG8uMqFN9LKwjzsn15HV_NJ33E9VuRsRTxHRAxpA7uoX72TlQ.jpg",
+      "posted_at": "2026-12-09T13:52:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T13:55:56.002Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Çaykur Rize Turist Çay 1000 gr",
+      "url": "https://app.hb.biz/vUJQ9w9GKHWY",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/g5h9LsxQRMplBR_glJFpUy1R3-A4jJvQfpicDjeXPPRNbUMEZclqziz5MVxtWyCHmVpuiAekfTOjSruVpCuas20j_lU9OAM_J5XlS19rSEotd1gNpgrYzeZUm6uXEn2fpXleF_1EE6aVt2KrGixDuXcubeVxlvLMH7Hsq4lYJPJs1pVvjerQUxOuXC3EtzIFukD3cpYRTKnbjb3R0I7fqlcI7idS6dBnoYLVpC2C_wGqnKCDLeYtkZrUo4P-U5-J0gVgyR4ZKJoGzcVjSwyMI5VmSRJ2CS12doRugyXFKtyElbioJ2Qa2jVwHyVgsFCnm6U_oRogsNXqJhUoPTsNLQ.jpg",
+      "posted_at": "2026-12-09T13:54:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T13:55:56.002Z",
+      "coupon": {
+        "code": "DOYURAN100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T13:55:59.013Z",
+          "price": 330
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Haluk Aydın Kuruyemiş Kavrulmuş Nevşehir Tuzsuz Kabak…",
@@ -3388,40 +3420,6 @@
         {
           "at": "2026-12-08T08:51:08.671Z",
           "price": 7699
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPad Pro",
-      "url": "https://www.amazon.com.tr/dp/B0FWD5QX86?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 62960.33,
-      "image_url": "https://cdn4.telesco.pe/file/ELTbLX8bpmUC8pRsZHmLt3IhWxZRX5HpTGMusznZJyilZZnBgZXy4itN6ussAWJbCWoQSo59URjIQlaV-qTejOFxKskx7hjzK6dnkeqx5Ptx9UR9RUiYLa2nQnQ2XOQFdG_x-fsgFTyjhmjSnY3S1klYj6UREwH0NJoGW4XTTAbepYavZwCddmzJgkk3Oj5YJIa9zULUkQZ82n8sbpv7IOYMiuUBkvdZqInUeHw062ZvxkvEL77rvVNQ3ZfpH2WtX9XrgI5T4sEFwemXoufNQZhjN_8tTvrJgYu50aZBo-IViIGEwSvrfaFTvDibFEEWXYor6Eou4-ucxC_pZVZwSw.jpg",
-      "posted_at": "2026-12-08T08:47:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 62960.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 1.5QT Vakumlu Termos 1.4…",
-      "url": "https://www.amazon.com.tr/dp/B07P6D2F69?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1401,
-      "image_url": "https://cdn4.telesco.pe/file/r0_ipz94ttIyQfyppWClRSoHb73o-ifSRGyQ20QrKfN3_ZaMWzTWx4NSslKAVuAKEPn7viIX07JS6yGv4s2aF9f7VCZKkHN8GUt_S0FddQu_aCiQPxzoLU7a_Mf7ciI1j0qC9nmrbaZd4n_wJBJwltoDArc9XdCp34GacHxmDbFvLbW8KYlLlfKZoCHRjqnsji8GgMcYKabkcoCtHF9oeSN7CAfgn8GFXjpAr8URAE5cJ2m7NaJ7ZOIIcXN8ty2_ZH-cEt6zY_GPAjr_pUc38LfkQdaZy3flaHGFZi75Iw5H0LQ-soYznUUVMQZqH5bPz2ZsoQZOSLWYEZcpfHLiLA.jpg",
-      "posted_at": "2026-12-08T08:47:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 1401
         }
       ]
     }
