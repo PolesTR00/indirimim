@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-09T12:20:53.309Z",
+  "updated_at": "2026-12-09T12:25:45.179Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Balparmak Yayla Çiçek Balı 850 gr",
+      "url": "https://publicis.link/pazarama-38063-dp647ml",
+      "price": 320,
+      "image_url": "https://cdn4.telesco.pe/file/T4gVM0tj5dCHNgZIz2NCpip627PydJWi1NvjOhYsIufpXLA6bYGuMQGEYkOVFnakZ-lidzGeXEwtOvdQPzDGGVr3N1kqEo6vM6rHFwF4esji1SbCNBECwSbrhtyYoFMD5GLqP3J3Un5AkUwmkgGFtemnydqDh45GWSkNbpRofOveXKgPlCCvxQN6XKepphjektCy2dr2hAXMDyArKscJWC5n4205Hduv8SpHPZcVAC7X2UKlXHmS006TpSg1Gwr_QCHuSKY9lD5gv7KMRgMlDmyZaxh0uO4aMtbAGy5_k7LSY2SwlXSX4VNyUFwBkyyTkRkZUhoZbk548xK95BwTmg.jpg",
+      "posted_at": "2026-12-09T12:21:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T12:25:38.881Z",
+      "coupon": {
+        "code": "WA125",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T12:25:45.173Z",
+          "price": 320
+        }
+      ]
+    },
+    {
+      "store": "amazonozel",
+      "title": "Kırlangıç Pet Ayçiçek Yağı 5 Lt",
+      "url": "https://publicis.link/pazarama-38063-g5fzo5n",
+      "price": 420,
+      "image_url": "https://cdn4.telesco.pe/file/uhCPzRXJmibZpOJ_U58w-Cr134EEoPI2-6kC0eaMTuzpFHVF_0z1t2Pb5VLh7cVMhBEjE2cka9FiAw1zmxw6NBkM5IO1qZrF6NNzAcTveBnE9Ii02jqBEeAITTFrHMjO1WOiEpUyUFnvxre_r8mqUXv7sJhx2V-qCcNdg4WQdmsYBHVDIX3-hesiJqwWhJ43WDZIFAdbLK-3k2D3rnK-UJBiI3SPLUXqd6xARkjfMH1yHD1SfdbysPjzCjNEgzzgLbVBnZUYJ1amXwJezXQLS8ye0Hh-gOQwc-VVhQDeHYvXTb_duZ0zE1OTjaL9BBkBkaNkEr8Az0473Psrk_vHcQ.jpg",
+      "posted_at": "2026-12-09T12:21:48+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T12:25:38.881Z",
+      "coupon": {
+        "code": "WA125",
+        "text": "ile Kupon tükendi."
+      },
+      "history": [
+        {
+          "at": "2026-12-09T12:25:45.173Z",
+          "price": 420
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Seduna Skagen Headrest Ofis Sandalyesi",
@@ -3379,40 +3419,6 @@
         {
           "at": "2026-12-08T08:51:08.671Z",
           "price": 6198
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Canon EOS R10 RF-S 18-45 mm IS STM Kit Fotoğraf…",
-      "url": "https://www.amazon.com.tr/dp/B0B88KB624?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 39239,
-      "image_url": "https://cdn4.telesco.pe/file/VJLDqDLudNUy94TOKobsNKD87mn7cOhA1VFm6zA2VM2M5XKKmXqvZHm1CeWo15d-BweZePu2r-sBJcZL6143GYm0gQiO-Pczg9JBLiiwHkvZ_GhapN6DT4XCHhhGvXV7HmzfkXSup3JlVx5HOd5loanIYhcgwyuu460D2t3eaXB35GEBDi-YlTLnwnf3Di9zoyEke0snBisutK-DPC6xQr23FD6zKBl8keo2SokAvnoRJ7dmu2LRj9X_JyhDqe_b6GFwEqu6awX9rPb-MN7rOFMEZ5k1lbRvij9bm752xKpYxlPniOx9kLlN3sqzPYiijsSPHVLNQ8Bp4kSmE3heBQ.jpg",
-      "posted_at": "2026-12-08T08:50:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 39239
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Espresso Çekirdek Kahve 500 g",
-      "url": "https://www.amazon.com.tr/dp/B00RLFJF44?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 330,
-      "image_url": "https://cdn4.telesco.pe/file/va3o-XIfct488hgVum8PSJ30Mt7QULGGzCHpGDCbjrdi8vxb-8_GnBdV-o5Ree5Gysz56nJZ_eJu0aoX7rv14V3FBGBIFXtLLaTP3pQgNfzFgADTdDDfnRGLGqxLuO4C6Pg2M94Ch8_68sGpMjR3dTURA1C5n_OOG_AcmyvcpeeAOjbvXgmXOlnGwaP0Zlh7RMJ4ldwv-21zUUu_SHgBmjiGzSOXWuHd2L7AOvdSRntr_0fu-_xBDP-8-nvVYQ-0kUTmIScWs-9wrlmzaxSJchDFfOFJcQZ5CFZ8e3Wt7vVQOFlroWlxe9lG7OASfW3EBSn92GXH_n3HImdgFXaIoQ.jpg",
-      "posted_at": "2026-12-07T08:11:35+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T08:51:02.335Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.670Z",
-          "price": 330
         }
       ]
     }
