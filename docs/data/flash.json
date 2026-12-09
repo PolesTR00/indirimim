@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-09T07:35:48.280Z",
+  "updated_at": "2026-12-09T07:40:53.867Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Ambilight TV 55PUS8500/62 4K UHD QLED 139cm 55…",
+      "url": "https://www.amazon.com.tr/dp/B0F9YWT6RK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 34999,
+      "image_url": "https://cdn4.telesco.pe/file/aVHvrADkNaOCz2ET7-6vjh-iblRDbNJ1UA_2AnzG4JOFpwuHpT1eb5Hpv_R16W8KDDzQ1-12dcMI7-xxgSUIkBFvPvc_U0d9DWpsuYMQonNt4n6M658gDvwm5hdcRQyAWpFOpRIY8iuqXecZCLWlSj8V3UvfHzDYYoiPc_YO031flqyVOzzrwlUpJg6sb6GjZsq_bR54BsvfAQl0it75FI5a7B-xwNBQmZ8zqvxIIBBkpks80Qgo3XWzbmUv5eEaJiOpiQAg6T4MN-tuuVn0cvkJ0ODoUFaEZz7fw6MA6dyFPxyIB_VtPoWI5xYvCqxY6QTWInRDWMhk6G824nfqvw.jpg",
+      "posted_at": "2026-12-09T07:38:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T07:40:50.845Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:40:53.859Z",
+          "price": 34999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
+      "price": 949,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
+      "posted_at": "2026-12-05T14:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T07:40:40.801Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:40:53.859Z",
+          "price": 949
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Rüzgar Geçirmez Taşınabilir…",
@@ -903,7 +937,7 @@
       "title": "NIVEA Sun SPF50+ Dudak Bakım Kremi",
       "url": "https://www.amazon.com.tr/dp/B0D4253P5V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 99.9,
-      "image_url": "https://cdn4.telesco.pe/file/VmgG_dyUGPfHITwYk0M9pQTV1_rmQnQ0pf5MsREgA4bnTErZi8qkMaqmEOlYTlXvson6BL9UehfHlS7ad_UUc6tJXnHUErTuc0Hz-zvYTowpKfhlx2V4fxeb_pL5rr_1NXcvWEKKvA_HYv2v9ohy1kXpuRAP3Xn4H8ikWVneIQVmBMa7vQQvkd8Z0fV042LmXaSG978oLy3lafbclANJalO22HSSy02xHZiBX0NpeozYZeiUpsq5L4tsFQSZTyKNbJlsAwyJGpKktke1a8quzdFBZWgELX5NyenYd_x-1viU1bJcuAGQpllN4LjZmIYEptiI9HaL-rdodek9Fu8ZCw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/u2DhAC7lTgTEKEw7CCiR6ipgw99WCM1PuaLjy9eW5BPx69-XygRRH3ivNXQ6RCmOemwp7Bvxc5vTHhLkjox7OwT2waH7HGiKTm3Xw5zV82W8XIpX4yqFa8geL8RSKzeM7Rm86eeKpweRZHTWGKph5jTB8NDV2_EWvJbDGqCyvyqx_fPBjaQQ7ZII-7fVxohEozqzPQGvThrCRd007gwyrLUqTxEvX4qXo2tnYXqzbgbou8iVGy86jZCOZKwyNUfrZeqT4A5jBpzVxIyCcFFKlpK22LDQooN43Akl04v3bYOMDEefs7JXU9JPUumzAzrMDMFOWQUudBq6kThAcG7XIw.jpg",
       "posted_at": "2026-12-09T07:04:09+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-09T07:05:45.757Z",
@@ -3374,40 +3408,6 @@
         {
           "at": "2026-12-08T08:45:51.175Z",
           "price": 7402
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple M3 çipli 13 inç iPad Air: Liquid Retina Ekran",
-      "url": "https://www.amazon.com.tr/dp/B0DZ79NLC1?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 42407.05,
-      "image_url": "https://cdn4.telesco.pe/file/s1cfC_zHHHXZ_3pOCgGx9LmXqHdJcmYgOgdevvGsVZSHyYUKXsWZc_L_T5AdagIjZokm-1-L3HegZGEqrydJM-MpZFJLVZtoMjsaYxerq3YgROrnjdTbSvSL9plU6rODKNU0--oxyl8PX7jWyQP-h1aDY6zMAhO7AMUdDhzo2SGCNuOubRlvarTxZuU_1jChbtifFad_li_oeQUcHZl_R1BJYIViCv5hRSXXL_GtvkcrM1mstnQoQhJ3Udu5uYH6GK0Na_SJ9ueso9h6IXJFbe50D9vAtc0BpYSO_AwTV_x-yOkwfGFod8aPwTYWjWpBI6q7M-I4FjjNDBWbrD-DiA.jpg",
-      "posted_at": "2026-12-08T08:44:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 42407.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "CAT DX12K 18Volt/2.0Ah Li-ion Çift Akülü Kömürsüz…",
-      "url": "https://www.amazon.com.tr/dp/B0B1DLK4JY?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 11089.33,
-      "image_url": "https://cdn4.telesco.pe/file/tK-VZh1xjcu0h9VJeyZyg0xpMgCjWLf5l--vdxFkpRYBZqin7ZoJQnGleQi9p0b4hQLcIafkm7qKrQuqs_24tYZlyenOwfoHpWGM_XlSaR7ePwoj54zK9MZDw0_TiAEZ-E-eQy4UA94FTTaB4bV5adA7R_9ION9b-d-4G-1IiK1l1Hg4RAntF1ipV-W21vWYaIyX68gcieIxdSY7JDTk3dp6rlfXbbT-PVtFCH_EKyoa9FRss9fL6vWjRm_h33kK8iVOhrfssaev9iS8_3Bds6kOsI1S_XW0sHsuRN1nZf-xzNtWHTC0n7Qgb-LmCR0dyNLrzmbXMikgnPz84LPmoQ.jpg",
-      "posted_at": "2026-12-08T08:44:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 11089.33
         }
       ]
     }
