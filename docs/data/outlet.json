@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:18:01.087Z",
+  "updated_at": "2026-12-09T06:26:58.527Z",
   "products": [
     {
       "store": "troy",
@@ -297,17 +297,6 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-08T15:22:49.634Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple TV 4K Wi-Fi + Ethernet",
-      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-ethernet-128-gb-saklama-alani_212006",
-      "price": 11499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn893tza-apple-tv-4k-wi-fi-ethernet-with-128gb-storage-638025479413113024.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-07T12:20:53.920Z"
     },
     {
       "store": "troy",
@@ -715,6 +704,17 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple TV 4K Wi-Fi + Ethernet",
+      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-ethernet-128-gb-saklama-alani_212006",
+      "price": 11499,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn893tza-apple-tv-4k-wi-fi-ethernet-with-128gb-storage-638025479413113024.jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-07T12:20:53.920Z"
     },
     {
       "store": "troy",
