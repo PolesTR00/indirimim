@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-09T16:45:56.902Z",
+  "updated_at": "2026-12-09T16:50:54.955Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Simfer 3426 İnox Gri 34 LT Statik Mini/Midi Fırın",
+      "url": "https://app.hb.biz/gSAXJEeJnoJQ",
+      "price": 2218,
+      "image_url": "https://cdn4.telesco.pe/file/mkc7xUoeSwXnzC0dd5yZj_BSVrK_slnnjaCnhSBQ72NXUVWkEeb_qcjpjKqNr-Mxgx8xf_2INNlAIviJh2dMnQr3xOYixAHsTXcSOYqeKzycraZkWpAdnUvdphU8PYceQV9xyQEpiVyG_-t4razTZUolcV2B5CnpqYjGbWMRJBKH3TypwqXNmiuJFlZuLewCa61jMOn4u6kS6O1fuXTTKP8crX44oJaqjyB8OHM_thigu32kghMtZHWroQtD0ViNtXxAtQoxQTIsVxN17UOedQewhnUitRh3wKfUT5BHBP8xgCPugbIV85lVqHZYy54m04KNdOBAkKLpzRoPDqB25w.jpg",
+      "posted_at": "2026-12-09T16:47:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T16:50:51.936Z",
+      "coupon": {
+        "code": "EKETRONİK500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T16:50:54.948Z",
+          "price": 2218
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Matchalı Krema Ve Çilek Dolgulu Bitter Çikolata",
+      "url": "https://sl.n11.com/n/vDkbNQz",
+      "price": 44,
+      "image_url": "https://cdn4.telesco.pe/file/IGs1k1E3CiB6K4z2ZC2KwLxVfEcrcWDf-k_tTcPzMxQ0TBYqdPTGaMUjGNvDHYmxE1ASoKX4JXtTcxVdffAxg-VXzRHWRt0QnTD1Jas8khLeEKJ1HNZJ3T8ts3vBcAG04YdbvaaA9OODMhub4XKCdsBa4PqCicNnTgpfimROOWhDGK_yj2GJoyMTdt6sBjYBApxB0rbyLP-CMEgz6pTbDQHQuk_T309JpYNtkOVwrA7XqAVjKuJuYeENv5jTx3nFB0YHH1EmuqQ33xPgVtq4VuHuUjs1qJm7M8nZsN4tqgy_As2DEritanFTGI8JjK8me1B8plLAh4ey7JIUGMqxCQ.jpg",
+      "posted_at": "2026-12-09T16:47:46+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T16:50:48.654Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T16:50:54.948Z",
+          "price": 44
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Calvin Klein Nude Vanilla Hair & Body Perfume Saç ve…",
@@ -3398,40 +3435,6 @@
         {
           "at": "2026-12-08T08:55:52.114Z",
           "price": 96850.13
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASRock B850M Steel Legend WiFi Micro ATX Anakart AMD…",
-      "url": "https://www.amazon.com.tr/dp/B0DRTW2FR3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 8571,
-      "image_url": "https://cdn4.telesco.pe/file/vwGNqP3ny6KJCIJCsTGRrEydWfFmWAv43PQoBX884Q-uD8p817We69NKkdyRTO9gmBqUozAdbPt1L0JpDOhCvNsRxWOgrovbX3rp44Vv2EyaE_Z2T90Rj-kiU7eX93r68gW2YD91l-dcFUrJ8lvfRJoaC742hXhvxffAfvjOpcMQ7zAfoBOfPBKlKUAKwcthLuNESQrcjcRF1b3HQ9ZaBcK2feAlNwd7IEPUUF9-GtPJF-cpe6hwMCnUdNlWA-xm9-UtaaMP6Hh1XFoTWBKQpcw0cA4Q7H2mF0E0XF-jmX85f2xHfHB2i4PlZLS3zVG7LuQw60X22gDrgBcgal4fOg.jpg",
-      "posted_at": "2026-12-08T08:51:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:55:49.107Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 8571
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS ROG STRIX B860-A GAMING WIFI WiFi7 Intel LGA1851…",
-      "url": "https://www.amazon.com.tr/dp/B0DPMRTWC5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 8616.64,
-      "image_url": "https://cdn4.telesco.pe/file/aDnhyKvxPExilDribSOi6ud3lyiP8Cv-fvoJpy-LLI97eJaAJXjM3EYo6dyNP-RxpzzjMYkmAYaITjeiZq8dwKvDnQtuFk5bunmfB4LEfN-h2paToby5QihO_pVgXZQkefsUE7xunDzdizy58L2FEJ2Vh0-fY3o9pZnxazB-0VVAWGiOT4sQXPNstwvTFKNbu4tq1GCxQo1FkvQ0Z5uovebLX5N8qTNW8H6pAZE3Awnlzevc_njWtPIWagXiB4MQQhrIExI4Pi_sSPDwmulNGal1fKaTtgeULyn1cDKIGhN5WhSTBfFZh4skGCezpQeuIAIxs_6Iz9bor6gr7_zqkA.jpg",
-      "posted_at": "2026-12-08T08:52:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:55:49.107Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 8616.64
         }
       ]
     }
