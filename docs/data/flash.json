@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T17:20:53.477Z",
+  "updated_at": "2026-12-09T17:25:53.287Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JJXX JJXX JXBERLIN SLIM HW CCE2011 NOOSJeanKadın",
+      "url": "https://www.amazon.com.tr/dp/B09DT4BWFM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 728,
+      "image_url": "https://cdn4.telesco.pe/file/UXuqW1NvMrYcCO8XcfdHfKl0DHbQDu8HFzGWHm33v749jmNHf9TcGGoDjebT_P6qjByizst-dU-o_bKMD1wY_NXvqTaD5-cb9-1z-9HuBPZAPB0Vancn2VL7KNltnPSVZWk7kWdPsVvMyt1g-o05PKufnBWPkZZ0Yol_69_1MRzce9EnvJDd9AA1OCEcUG241Hb8LoRb8uSQoEJo3yrBsfI3CfdLjrtY3LxgOe4AKFA1NKdAdRnYcOfrfcHRo53loxjf37kHIS_OIYgCUoRgpUUDclaMeyvHWq5N8BQ0F6TfRLyAwB4irvx7KNlw706HPNLp43I0RPPBLGcoMrLJ6Q.jpg",
+      "posted_at": "2026-12-09T17:20:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T17:25:50.272Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T17:25:53.281Z",
+          "price": 728
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Simfer 3426 İnox Gri 34 LT Statik Mini/Midi Fırın",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-08T08:55:52.114Z",
           "price": 38003
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 65 inç OLED S90F 4K Vision AI Smart TV",
-      "url": "https://www.amazon.com.tr/dp/B0FB9763LG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 96850.13,
-      "image_url": "https://cdn4.telesco.pe/file/E4svB07TCfLZeGfBDNdF7f7g_UqjxOV3PF3nPBKIPsMPLLcx-WWOS4JFc3Vv7qpvDSatPLwU8qRWjO6DkLeNjgma4VYV9IibNrPMUr-XDOcGKdYBdniHwas1YoXOk46KJTtCEk8_OaVLCFP7zawY4JNJAwgeAFt4Oqt3bYlC6QDP5vxUeF-06WIU8E9LBHhIaVWqRsY0mYqLzZIW0DZX74wZV3McPvh3pkDdR8Eigj8KTwtP2aqkGtddU3daogA0SBhUjQfXw96C3MAK-R7NaeVzNQ_ibOXiTEXFY-deDQ78y9HI-zMb3ZZlKGZzJ-wzqCFoTjVKSVd93dayY2RF9w.jpg",
-      "posted_at": "2026-12-08T08:51:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:55:49.107Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 96850.13
         }
       ]
     }
