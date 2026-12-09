@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:17:20.257Z",
+  "updated_at": "2026-12-09T11:27:09.795Z",
   "products": [
     {
       "store": "troy",
@@ -642,17 +642,6 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple Watch 42 mm Uzay Siyahı Baklalı Bilezik",
-      "url": "https://www.troyestore.com/apple-watch-42-mm-uzay-siyahi-baklali-bilezik_214208",
-      "price": 11999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mu9c3zma-42-mm-baklali-model-uzay-siyahi-bilezik-638747070320211066.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-02T02:58:14.072Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
       "title": "Apple Watch 41 mm Bright Crimson/Gym Red Nike Spor…",
       "url": "https://www.troyestore.com/apple-watch-41-mm-bright-crimsongym-red-nike-spor-kordon_211539",
       "price": 1499,
@@ -752,17 +741,6 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
-      "title": "Apple TV 4K Wi-Fi + Ethernet",
-      "url": "https://www.troyestore.com/teshir-apple-tv-4k-wi-fi-ethernet-128-gb-saklama-alani_212006",
-      "price": 11499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mn893tza-apple-tv-4k-wi-fi-ethernet-with-128gb-storage-638025479413113024.jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-07T12:20:53.920Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
       "title": "Apple 11 inç iPad Pro",
       "url": "https://www.troyestore.com/teshir-apple-11-inc-ipad-pro-4-nesil-ve-ipad-air-5-nesil-icin-magic-keyboard-turkce-q-klavye-beyaz_209628",
       "price": 12599,
@@ -840,6 +818,17 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple Watch 42 mm Uzay Siyahı Baklalı Bilezik",
+      "url": "https://www.troyestore.com/apple-watch-42-mm-uzay-siyahi-baklali-bilezik_214208",
+      "price": 11999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mu9c3zma-42-mm-baklali-model-uzay-siyahi-bilezik-638747070320211066.jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-02T02:58:14.072Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "Apple iPhone 14 Plus için MagSafe özellikli Silikon…",
       "url": "https://www.troyestore.com/apple-iphone-14-plus-icin-magsafe-ozellikli-silikon-kilif-klasik-zeytin-yesili_213149",
       "price": 1749,
@@ -854,7 +843,7 @@
       "title": "Midea Kule Tipi Vantilatör",
       "url": "https://evofone.com/midea-kule-tipi-vantilator-outlet",
       "price": 2499,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-kule-tipi-vantilator-6-40722dbe.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-kule-tipi-vantilator-6-40722dbe.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -865,7 +854,7 @@
       "title": "Xiaomi Watch S4 Silver",
       "url": "https://evofone.com/xiaomi-watch-s4-silver-outlet",
       "price": 7499,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/xiaomi-watch-s4-0d3f4843e2.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/xiaomi-watch-s4-0d3f4843e2.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -876,7 +865,7 @@
       "title": "Petkit Fresh Element 3 5L Akıllı Besleme Ünitesi",
       "url": "https://evofone.com/petkit-fresh-element-3-5l-akilli-besleme-unitesi-outlet",
       "price": 3999,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/petkit-fresh-element-3-5l-akilli-besle-1c552.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/petkit-fresh-element-3-5l-akilli-besle-1c552.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -887,7 +876,7 @@
       "title": "Midea Buharlı Serinletici Vantilatör",
       "url": "https://evofone.com/midea-buharli-serinletici-vantilator-outlet",
       "price": 4599,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-buharli-serinletici-vantilator-e-41875.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/midea-buharli-serinletici-vantilator-e-41875.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -898,7 +887,7 @@
       "title": "Black Shark Pad SE Mavi 4G 4 GB 128 GB 10.1\" Tablet",
       "url": "https://evofone.com/black-shark-pad-se-mavi-4g-4-gb-128-gb-10.1-tablet-outlet",
       "price": 5999,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-17dfb.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-17dfb.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
@@ -909,7 +898,7 @@
       "title": "Black Shark Pad SE Siyah 4G 4 GB 128 GB 10.1\" Tablet",
       "url": "https://evofone.com/black-shark-pad-se-siyah-4g-4-gb-128-gb-10.1-tablet-outlet",
       "price": 5499,
-      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=540,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-f6a00.png",
+      "image_url": "https://static.ticimax.cloud/cdn-cgi/image/width=600,quality=99,format=webp/58097/Uploads/UrunResimleri/buyuk/black-shark-pad-se-4g-4-gb-128-gb-11-t-f6a00.png",
       "availability": "UNKNOWN",
       "cart_active": false,
       "added_at": "2026-12-02T02:20:47.332Z"
