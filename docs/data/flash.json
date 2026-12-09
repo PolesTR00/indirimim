@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-09T21:10:52.974Z",
+  "updated_at": "2026-12-09T21:11:52.587Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
+      "price": 664,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
+      "posted_at": "2026-12-06T12:30:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T21:11:39.038Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T21:11:52.582Z",
+          "price": 664
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T21:11:39.038Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T21:11:52.582Z",
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "DJI Osmo Mobile 8P Creator Combo",
+      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
+      "price": 11507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
+      "posted_at": "2026-12-02T13:30:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T21:11:39.038Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T21:11:52.582Z",
+          "price": 11507
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Ice Tea Şeftali Pet 1 Lt",
@@ -3384,60 +3435,6 @@
         {
           "at": "2026-12-08T09:35:49.428Z",
           "price": 370
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Niyazibey Çiftliği 3 kg Tuzlu Salamura Beyaz Peynir Az…",
-      "url": "https://app.hb.biz/dIQjW71k9HRA",
-      "price": 676,
-      "image_url": "https://cdn4.telesco.pe/file/jyAagSeHbomYlNkD6tx7skAUs4jO09hkdymPFBGrnTVapTDLZ-gJRKQ2wD-zNxi8ZPrip_GqtB4wbN_ua09zYoJZZ7wRxImu_llvUj3edXI6Rdpx0Z5FKSGOA4LlFaf4lweihcPL8UcHC6P-Z9ZfPaaKNoDuY-n59HcBVElaMpG9gXR-Ma30X6_BhsbfqMrBNoZ_Tl6SQbZMbLiYx873sXW0F1Ckew_8Z9k8ehReEPhKCUkV_Sf-i4V_OiDUOV7zs7dTqEca3tIZkKJ5BdnjDK94WhRX061lAY4gzQAjrxZAYrpn1afGbNzvOmdCm_CNuVG0TswjP6ZEaK4owXXTbw.jpg",
-      "posted_at": "2026-12-08T09:32:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:35:46.418Z",
-      "coupon": {
-        "code": "KARADENİZ200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-08T09:35:49.428Z",
-          "price": 676
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Faber-Castell Pastel Okul Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
-      "price": 478,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
-      "posted_at": "2026-12-06T16:18:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-08T09:31:07.623Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:31:21.168Z",
-          "price": 478
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Topkek Portakallı Kek 40 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0G4D8TMCR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 408.1,
-      "image_url": "https://cdn4.telesco.pe/file/X_rrgsgIUAMjoyusTUczo3Ce9y4pWUihcdK0grciQYdUHklyrxjYiWDOjgiiJ8zfKUicisgVwhEiohcyklEWovtNxIoAhpQ24XgJhzO6bZGKw6b-Fnsc6qdjBCCk-txqyQLC3SdWgSdKG_oO4Aq9AfXOhBINPBWgV2gTQKISepEgf0l0Y-JQ-WxN1K-xcNlwOnbv6iFG8xN51nzJykPoikbp6lDbod2UOvJQ7CXJeYXSku8I_aGG0ACi8XBtfAhdlCBU25etEaSv4YUlcPUVXOq2hoeYMJKUIKvjExViL5j-zNFhiVyaZzQjHAKB9ZnHQhTrwbyJFmxp3ozRYVOJ9A.jpg",
-      "posted_at": "2026-12-08T09:22:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:25:42.930Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:25:45.941Z",
-          "price": 408.1
         }
       ]
     }
