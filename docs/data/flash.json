@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T09:50:53.438Z",
+  "updated_at": "2026-12-09T09:55:51.857Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "CAT DX12B 18Volt Kömürsüz Profesyonel Şarjlı Darbeli…",
+      "url": "https://www.amazon.com.tr/dp/B0DCVWL34Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5104,
+      "image_url": "https://cdn4.telesco.pe/file/vN98SoDfAWKeIBJHzvX_Qpk1RpyXpJI3KTBb4yfy9o3XGROJNSL-km2Fopn8vgmGdRNFcomX4IXM1mIoOEVjW_CBqtU_QHh7Eg7ELnsNjGLXFFFQSuYoDVR-LpoL8DC1KoLYrek43j-QIuMVidHp3gQ8yiazJI47ZtXhMv6627t4i9qrkrLNiZED8LtcqfS2vJrLesowYIofkd_yvV1QH3n-am9JUBtfjDqlRpPNb9-fzhOMtmn04rG3LcSsNp-bpR9jKr5iXhIfphl6H2AsAqr_5nz5hG0in1kPsyeO7SBuItxnYrtZETSb2emr0vGNcCipi0QygN2CTvguCjWrnQ.jpg",
+      "posted_at": "2026-12-09T09:51:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T09:55:48.842Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T09:55:51.851Z",
+          "price": 5104
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Xiaomi TV A Pro 65 2026 65 İnç 164 cm 4K UHD QLED…",
@@ -3398,23 +3415,6 @@
         {
           "at": "2026-12-08T08:45:51.175Z",
           "price": 74099.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone 17 512 GB: ProMotion teknolojisine sahip…",
-      "url": "https://www.amazon.com.tr/dp/B0FQFM4P95?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 102999,
-      "image_url": "https://cdn4.telesco.pe/file/f_xHBgYRHIUReNJQ6j-UX4N9Ruh76QCK7C6MvNe5XzahdQjtx1vQb9PkvsPLOUheItv7dKN4zO5tpclw9JuYo2Yb1IzKMDQXtL6ix_z4rcUeYRZxWMXyaRjmYlHBCWgomBk3mowh7RZMHAtn-5MLnem37Ha9FZwARDHFGUarpXQ7AUPiI37LLRWSYgT-VrrSJ5icHe7yp0c-vb2x9lrCvaK-a0qQ0WkWXgduKahAxFwtultJSaZ-KFPihg7eBOIv-sq6ffHDDcFQct3HtDlQFWvuFWE2kREpBX3BG9YUrB1rKupGxErDMWGCJCcTcYpiOIhZJqDZhPNYn66xyv2r3A.jpg",
-      "posted_at": "2026-12-08T08:41:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 102999
         }
       ]
     }
