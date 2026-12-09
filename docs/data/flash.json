@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T12:05:46.949Z",
+  "updated_at": "2026-12-09T12:10:53.321Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Seduna Skagen Headrest Ofis Sandalyesi",
+      "url": "https://www.amazon.com.tr/dp/B0B8D2YNZ1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 519,
+      "image_url": "https://cdn4.telesco.pe/file/XhCq6rxzhk5p57-ncBpXWjPDe84Ad5-F-Wlkhxjdsslqr0Qtt_3mXfIczRCA55Mqv8etsijSZ73GvmVXSI44mDrj6POJTqpyCOSo1pX9hBwR0MC9k1DjAjKABxnMO9swWBm77A3oBjBowSmISEkp067-4gjqVnp7cOL3PR8f42Vknkd7eVHl1ts2mwiFCwHAbMN45rDc_QF_zj56zL_NSahTaLf-IpDyQRIrLlOCWOYoGYp42DPnJC03238McZBXCNK2IrxEIBe5rY2hWUeCN8YDOsM8IY8emFBDjvtcGjJCBMY5ei6Eo_2fHPw94PqIaHAvy6SSzAt2FHmRojvsDw.jpg",
+      "posted_at": "2026-12-07T08:52:29+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T12:10:47.052Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:10:53.313Z",
+          "price": 519
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sırma C Vitaminli Mandalina Aromalı Doğal Maden Suyu",
@@ -3396,23 +3413,6 @@
         {
           "at": "2026-12-08T08:51:08.670Z",
           "price": 330
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Karam %54 Kakaolu Bitter Çikolata 60 g",
-      "url": "https://www.amazon.com.tr/dp/B08Q5FC7ZY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 40,
-      "image_url": "https://cdn4.telesco.pe/file/VpphCjNpCj8hwTtChPcqJo0Aed0cDb76VRBiJmemja5fP8qTK8F71ld9Og0tHNnEoXvdh92KFQHih93zTbv1RIdndZRu0ZYmkQ2q4a-Bc7KRDeiV6NqDlJAz9jRwyPaJE-wMt3Uhl44fB4zXQzcFs6SWyKTVwCfygujo_sK8wAtsbmx9jdEGICErstA_Bca0IVcEzVcKRnkCWEYX2brWMRKQnFMgkqdJ49FgCxJ4Opkf8vdTllOMHjOJV_bsSzeq_UI4KneV0PbHKz-J6bcaVqA3gIJT6lgniryR08BEWOje-isxxBEAbeXHZ7FN480z6iFJNwiATnsZBFyzIJyn2Q.jpg",
-      "posted_at": "2026-12-07T08:43:59+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T08:51:02.335Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.670Z",
-          "price": 40
         }
       ]
     }
