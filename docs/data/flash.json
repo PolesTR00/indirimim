@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-09T14:25:51.552Z",
+  "updated_at": "2026-12-09T14:31:09.305Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
+      "url": "https://app.hb.biz/oZ1vZOrP9L5y",
+      "price": 329,
+      "image_url": "https://cdn4.telesco.pe/file/jn89HZXTyYNEUlF05nW8rLUu9cMUncAXfNDS8hbI9fImRqcsmteyJJPf5o01bvqluYrqR7U7UY0fzd4niy7kTKiFFqR_QdfeJugw5SMI7Dp3BljoskRPGqIMtOyZe9BT0odbmwapGsvHKR3w7rXIN0Imq7ySpyTtB5vS_UE7qP99LC70QP4vE1riNbu3v0GEvFCcmEeWfkzuWqezlk2dz-wPnguHB1BFyQiNSD4pKMBxCC-7UpFOkRmPcBYnbOjNCuHrjFyziP2t8M6Jphp9ZMSpAGNYZDQ9_WPt0Yu63xWkOQH0sld6zft60_vDQkkN10A3Yk2wytJHfZFPrk9CWA.jpg",
+      "posted_at": "2026-12-09T14:25:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T14:31:06.286Z",
+      "coupon": {
+        "code": "DOYURAN100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T14:31:09.297Z",
+          "price": 329
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Men Erkek Sprey Deodorant Fresh Sensation 250ML",
@@ -3409,23 +3429,6 @@
         {
           "at": "2026-12-08T08:55:52.114Z",
           "price": 101
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
-      "url": "https://www.amazon.com.tr/dp/B0DDY1BXXN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 116,
-      "image_url": "https://cdn4.telesco.pe/file/bvj11q4BdM8h0XGNy03oJwOipLN1PQPXS2LGIuf5LxFRdTDixWc7htwdaWX4ifNBxiVpXyReueiPhTnBm4XQgd38VShuRpv8NvfAyB9IvnV18RVASN6DU7oiv_RIHqVHkdSRjB4Rp0Op0Tzg0OyYDapO4fjTLefJnkTYVGSKsSlp5GFD8cHo-KVT7VRkXrPUH-UPcOgE6PslGQti-plyLn2oIwI6znFlIYIriWHNi8gaSkwKvPkMDq-8UQ3USu9_evrCc32gSkIOV0t03fGU0_cs0T6p_68DzOfbJi87EL_dwtJmsuKD3Rc1HfavoF8HLLzBqL_-ULSKIVtvKSXx3g.jpg",
-      "posted_at": "2026-12-07T11:14:37+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T08:55:45.854Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 116
         }
       ]
     }
