@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T05:55:47.726Z",
+  "updated_at": "2026-12-09T06:01:13.899Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Rinso Toz Çamaşır Deterjanı Limon ve Karbonat…",
+      "url": "https://www.amazon.com.tr/dp/B08BLV927H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 194,
+      "image_url": "https://cdn4.telesco.pe/file/OgDZyKgOZU7kSbfO8tbxIEmCF2hxDMLDt7TCnT-YpxWpez7CkREqDx8Cco_3jiEtiLOc351wKsUhpLzFey6kZric3ZzK5CLUKwcbHDlAIL0ehjV-5qUD9goAZ4qAdE-1NEeFA62rx2QV16texmoNpqA982Md27WJs-ttZfDgnEVyt_D-NHumgTCczm6Ed52tQwo2jZT928YDytteJgMJB4b_fCknH0IxFecOfvGlNj0HF2Dft_4Pj7WI4h4ImBoj3XnvZsnjCjIgVvQBayTqQzXUXHHN2OcftKh5cmLPUc6bdoAL5YTXWGREaSgVJOkiqYyZM4NDr5Vcc0xee9S4Xg.jpg",
+      "posted_at": "2026-12-07T20:11:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T06:01:07.645Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T06:01:13.891Z",
+          "price": 194
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bioxcin Sun Care Çok Yüksek Korumalı Kuru Ciltler Için…",
@@ -3388,23 +3405,6 @@
         {
           "at": "2026-12-07T20:35:50.602Z",
           "price": 138.08
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Rinso Toz Çamaşır Deterjanı Limon ve Karbonat…",
-      "url": "https://www.amazon.com.tr/dp/B08BLV927H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 229.28,
-      "image_url": "https://cdn4.telesco.pe/file/YCRDb8c67O-DK1DhMZnsoIsk2H5bnFkYIDAofnJ9SwRviNIqG-wyrWLiHkHFeo_zqwblcTdWpn5_v5EOLFsMHv86mXFSkMinaeeAbqX4b9kn2yqHhiyWRmfaGOiC9crp88niXkUc2V8M8TRl1hFC3Qf2xv5wZFSa4DhbNrUtyrhjnmGGAQVJIh0wZ5pTzcq8ai55c1bbo4OpVo9a8ST88jFNVg4j5frMjXlRPGywXZ8DxDS35b_op7JG-sLQaX_7V3Q-XJWGojwAWtiZHfwdQFVZFTqZ4F1F-oxZLIgss_b-ODkUXX7CZBk3aHQned9fokljmuESUoV1Uy-W6rvT8g.jpg",
-      "posted_at": "2026-12-07T20:17:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-07T20:20:54.539Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-07T20:20:57.548Z",
-          "price": 229.28
         }
       ]
     }
