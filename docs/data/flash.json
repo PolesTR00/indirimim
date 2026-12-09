@@ -1,6 +1,128 @@
 {
-  "updated_at": "2026-12-09T07:31:04.808Z",
+  "updated_at": "2026-12-09T07:35:48.280Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Rüzgar Geçirmez Taşınabilir…",
+      "url": "https://app.hb.biz/5RxYSDRb0iL0",
+      "price": 1254,
+      "image_url": "https://cdn4.telesco.pe/file/EhKhebRyCfnuXhNJYv8Jf1VGrcSKNvoIvBtRzfmWF_2pp8jzBSZcaX_AvUUCTp30w9BZ9Y8MDER71BqjITCdjzHtKN_C_hqF6JLoJiczwcDRsrhbB23_c2JGC39uDguiZxR1DLBfMxwmHQdGVrdxroOmQQA7QNQnFhSysljJunRop0bTTo2DVHhIFhq1IFq6LonKkeY37zHJh9gHZy89IhWKMCH8mpGcSeaUyjJ8SDzVj_iWMYXcglHMRK4Q6MqjO4RkK_6P6K8w5HdsF130omR1cgAktnMT4x9nt_7Jh3pZMHgJycVaoY-_HZVjUUA_BtzPGgyN7CvhgrjCm-tm5Q.jpg",
+      "posted_at": "2026-12-09T07:34:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T07:35:45.265Z",
+      "coupon": {
+        "code": "BUZ500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T07:35:48.275Z",
+          "price": 1254
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
+      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
+      "price": 405,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4.jpg",
+      "posted_at": "2026-12-03T19:03:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T07:35:35.070Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:35:48.274Z",
+          "price": 405
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203165034-7c1e5616",
+      "price": 1279,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203165034-7c1e5616.jpg",
+      "posted_at": "2026-12-03T16:50:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T07:35:35.070Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:35:48.275Z",
+          "price": 1279
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "DJI Mini 5 Pro Fly More Combo RC 2 Kumandalı Drone",
+      "url": "https://yakaladin.com/firsat.php?id=20261201170125-f20a9a32",
+      "price": 54972,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201170125-f20a9a32.jpg",
+      "posted_at": "2026-12-01T17:01:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T07:35:35.070Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:35:48.275Z",
+          "price": 54972
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Evvon Balkon Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261201113220-ebdcfc79",
+      "price": 6999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201113220-ebdcfc79.jpg",
+      "posted_at": "2026-12-01T11:32:20+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T07:35:35.070Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:35:48.275Z",
+          "price": 6999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp Eco Pratik Portatif Katlanır Kamp Sandalyesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261201095150-97ce7554",
+      "price": 284,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201095150-97ce7554.jpg",
+      "posted_at": "2026-12-01T09:51:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T07:35:35.070Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:35:48.275Z",
+          "price": 284
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Guess Guu1480l1m Kadın Kol Saati Metalik Gri",
+      "url": "https://yakaladin.com/firsat.php?id=20261130210448-74a2e032",
+      "price": 1281,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261130210448-74a2e032.jpg",
+      "posted_at": "2026-11-30T21:04:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T07:35:35.070Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T07:35:48.275Z",
+          "price": 1281
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Harley Davidson Colmar 025G100328 Kadın Deri Bot",
@@ -781,7 +903,7 @@
       "title": "NIVEA Sun SPF50+ Dudak Bakım Kremi",
       "url": "https://www.amazon.com.tr/dp/B0D4253P5V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 99.9,
-      "image_url": "https://cdn4.telesco.pe/file/NOQNe7Yt5Pvrr8hPJZX-saCxvNwMWKtRtp-NnyU8nS895lJrFb-fcG2aHGB-jsknS7ikaCWbp5uvF044y-AVdQPhmcuWGKj9A1nqChTe9-fX7MPaPO_2mFJDBXZp93Cfu0Zt-BzDt2OUmnaVMgGS45_-fr56pSgIa4UCaFqjG1GqDmWxm_Law4-_ktIH-WP7gtc_ffZN6WpMWnXXbOkJXl4oPX7bh-sQrkGczfIyGjXnaX2wj1opGiWIKA-Go0PFvqF4GNNmvOgYZUDq35OLpiwzh8yz0uUuhKjtbl3w0WOX_GdHYUfw7tvf2EA3RPIsHOZJecuA0pff9_0-w8A_nA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/VmgG_dyUGPfHITwYk0M9pQTV1_rmQnQ0pf5MsREgA4bnTErZi8qkMaqmEOlYTlXvson6BL9UehfHlS7ad_UUc6tJXnHUErTuc0Hz-zvYTowpKfhlx2V4fxeb_pL5rr_1NXcvWEKKvA_HYv2v9ohy1kXpuRAP3Xn4H8ikWVneIQVmBMa7vQQvkd8Z0fV042LmXaSG978oLy3lafbclANJalO22HSSy02xHZiBX0NpeozYZeiUpsq5L4tsFQSZTyKNbJlsAwyJGpKktke1a8quzdFBZWgELX5NyenYd_x-1viU1bJcuAGQpllN4LjZmIYEptiI9HaL-rdodek9Fu8ZCw.jpg",
       "posted_at": "2026-12-09T07:04:09+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-09T07:05:45.757Z",
@@ -3286,125 +3408,6 @@
         {
           "at": "2026-12-08T08:45:51.175Z",
           "price": 11089.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPad mini",
-      "url": "https://www.amazon.com.tr/dp/B0DK3WV6L5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 30090.35,
-      "image_url": "https://cdn4.telesco.pe/file/DO9QTvinzpzPzRytO2PF1KsbT5I1qpeToKK1SB_1hxdeB_ARn1H5HBC60clZvQH1wu4exMkRNkg7iImVydYxFU63XOh--Y18uCM3nG1QPx5GQu4n4CVufeMteZlTmoQGFQabUIu2JruEEuhkoI8sftVee6ZEqpf-9SyAyXSY30csmQUo54K75CSgQ7jN4UIQeqY5SS692bTMsWp7Gq2LlEeybS77eSHhH_HunLkOHcp2TmhjAPiDj63mThhZ1BOSZNDPrYvcNrqPYHiKfTrP33F10SH7l3MQUan2LQnO5bIrZyzzT5H2Qxe8IXnTPEy0KefqKIWbgxff6kZ0DWWWDQ.jpg",
-      "posted_at": "2026-12-08T08:44:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 30090.35
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "TCL 55P635 55 inç 4K UHD LED Google TV",
-      "url": "https://www.amazon.com.tr/dp/B0BJFJRZBM?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 31999,
-      "image_url": "https://cdn4.telesco.pe/file/semxs1nNGN6ViO5G60_nbrA2z-SAlqT3_7lp8FFzqVddLP51Zy62slWdHvhhvosJ8QwbbXJXca_7C5U2OFkNLrYv0nDDiDfhdPKtvyiCXd2y0Zjd3MTWKiL71Edrfc12T3l_7l91RBxynFN2nTTsiQzZmCEM8ERdm6M2jsYRycBeoWidD148i2gYtTCstktq3C1E950WZcC6iU-EpiBA1cra8IlNSg64pK0NhFbpaUVR1zt1S3fVzirFixL-2O9gEQD45ZmayHOURHu0i8N4e-qcSOUMiVHk3d4ljEMAA1QuvMXqwnukygKOGLaY6XqbnmPCFLh66oBw7xOiSSxFyg.jpg",
-      "posted_at": "2026-12-08T08:45:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:45:48.169Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 31999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin Surge Plus 4'lü Priz",
-      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
-      "price": 949,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
-      "posted_at": "2026-12-05T14:46:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-08T08:45:37.901Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:45:51.175Z",
-          "price": 949
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS TUF Gaming F16-FX608JPR-QT071 Gaming Dizüstü…",
-      "url": "https://www.amazon.com.tr/dp/B0BSLJD5GN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 138999,
-      "image_url": "https://cdn4.telesco.pe/file/M-aghe1AuyXra_RJ5ZdZZJRfZHCPvJYy2HJmavq8Z4to2dEC8rsGdeVVpuuR0hTSgywW6BdxOwzUti3lKCQFAGaCxr9KJoWYccmbP_4SpHkyTMoeunzyIrZ-bM54X__0vjUIRtiXus-tb2AIJ9bbaNbzG0U9uCadiXSz5ioRMa96Cq2HqXNuEoSPO8eL7Ew6-yFN2L0xvX3MaFQp0ccJRxDmCi4DNpJUDWhsKvBl23BRt4jnAp9e-dLTtYodS2JqpiyRvSa16477na9THGmWE11jSCpYHS_gvel1ZKpqIqYD1PNlbvLWTYgitKgBPttOxT4PZULVLjTv-fVrZu9jnw.jpg",
-      "posted_at": "2026-12-08T08:37:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:40:47.988Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:40:50.996Z",
-          "price": 138999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPad Pro",
-      "url": "https://www.amazon.com.tr/dp/B0FWDB6JDF?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 52466.85,
-      "image_url": "https://cdn4.telesco.pe/file/YvDBti5WeIYVyfW0NPxRpx-5IU7v5D2Gm4JJzBinsH8rXftQ_OxY5OF49KY2z1kfnF5JihYVOGNrisU9qk4QdCMBu6LsOs4p0ETFOxy13uPMjbrUoNTvHr9o-hLlvdv37WNR0EbJURcAEGvb7OnpkRAoBd9ZwfVqbgQH8HOveBWfW1QB_7Ais67k2rFDnGwmW_GIvJkrjQVFtCB4jysgHWUjm2l5-pc4bjQ90sXZ5RFiI2UuiOhalaYMyIjBlEDqp98cSgIu6BAatD6Au9g6VUbT8tIlrMpa64NbPnAKEhoVbJzIVVQvluNX5cMlN6stdmMHZzhBHq7UXJDhsnna1g.jpg",
-      "posted_at": "2026-12-08T08:37:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:40:47.988Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:40:50.996Z",
-          "price": 52466.85
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "TCL 65 inç Akıllı TV 65T6C 4K QLED Renkli Quantum…",
-      "url": "https://www.amazon.com.tr/dp/B0FBW9RBX6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 16199.9,
-      "image_url": "https://cdn4.telesco.pe/file/Hvmy7iD7-6FyGtPvXOQPREivJtlyJUeXfbDTjlSj9O8bQvi2oEfj45VbOa7kRKGRvB0P_r_pT1I2vm5geZ4gm9gnRZZ4dG3c_x7Wd_Wn1euVKQEkyPR1p5Tf_BvNoQbTedlrnejiqUndrH7qn0FwueYJZd5arSvHKn8fE9_6Gb2F6T2h6yqxENQuQBKf-cv_XY68HPyCh562EgW-fSCbGlnqtzg7GfiGdTZW6mpSFmSdsSAb2OOQP4Oxnv6rnbebGCZp5MosAAJmebhx0p3ADa050yHpTLG3QtjOF4_6-kCbjUMvswIgS4kRgN7B92sVih4LSDwO5gzB89qS7-sa-w.jpg",
-      "posted_at": "2026-12-08T08:38:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:40:47.988Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:40:50.996Z",
-          "price": 16199.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 85 İnç Crystal UHD U8000 Televizyon",
-      "url": "https://www.amazon.com.tr/dp/B0H2FGPVK1?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 55099.05,
-      "image_url": "https://cdn4.telesco.pe/file/vmhWRisu7VJnsGQhBcKoJ8kr3zEOCrEOHv1frHgIXJGbwOLoSJBl4VKEHcrJWD65mxf3YwDDv1h_cGQ2UrhT9xf-coU_WQsOOyOaoRy5ubcECE6swsa3WsCFMB4uXcvJbBxSKVv1Nc8ewycMm_bk6a1X4xXXCgeM8hYpOP5uo_MtAzVJWbB6KfNoVtcWnD_oaBHJGONkSBcLghGNOat41trlsDxd36PmSpiltP2WRgbXEcCOXRNgqc4drlis3gbqJ9RusizODKIRTiZ6_1ML5HefzNxd9bGK00_Wz50AzcwbIcMNeRpWmWW_OfQTJTVWBqhWuvG3pBmtVnYdrRH7cA.jpg",
-      "posted_at": "2026-12-08T08:38:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:40:47.988Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:40:50.996Z",
-          "price": 55099.05
         }
       ]
     }
