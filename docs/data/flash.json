@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T12:31:10.071Z",
+  "updated_at": "2026-12-09T12:36:02.731Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "yayla Koçbaşı Nohut 1 kg",
+      "url": "https://www.amazon.com.tr/dp/B07SVMJWJT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 63,
+      "image_url": "https://cdn4.telesco.pe/file/fh75u2_7u5aDGm0NgZHXlKSgOeL5pYRFewF-wIMgaE40KYIRSDGyz2NnRXaErZoCar0DvJpsNwKasVEkWit29ApyBxMjTzBIBR8OdKeM3A2hKRi9rK6fu_uRewtmFdxIU6nMulo5rgfxUk4nyc6lSxTtXAZLpLXKAbPDnMrdxwLH2fbqYkgWAKw8PvD7OfhCdIpmXtGWz9a6ojfYQM0HzfN5OeC3KPnaq58dDUY_fR6tVWn6p10DrVgM8SRDnqX61kys7M4IbswPvRWGPdCiPteupZSJ4QJsZYhv2FeINaVt_ExPyra24B6cH3t7J_wIf3vsbWxV6MqE-6GU0PQO9w.jpg",
+      "posted_at": "2026-12-09T12:33:01+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T12:35:56.401Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:36:02.726Z",
+          "price": 63
+        }
+      ]
+    },
     {
       "store": "amazonozel",
       "title": "Balparmak Yayla Çiçek Balı 850 gr",
@@ -3402,23 +3419,6 @@
         {
           "at": "2026-12-08T08:51:08.671Z",
           "price": 134250
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GERONI MARS PLUS",
-      "url": "https://www.amazon.com.tr/dp/B0DM6DJJS6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 6198,
-      "image_url": "https://cdn4.telesco.pe/file/vIebjYR2u3ZUyyeIxw-Zmx-kAksIn7vA4qmnFvfyZXJvxyQFQIcyB1XH7efr2BCrF7GFfmO5WwF0mype1ikf3LWFCbsk5dm7yB0cpHZI1QB5CBVt4lXvozo8psslKP0v2oYuvgLepWRHLIeD7ftmQ_6tH7-IoZk2ikHgbyR-umGGZNL8onFpxN-D9e7AvENKUL3z2W9uH_Gro4PalQY1AE84eLvcsvxz1a9-zzrK7PMgfo9yT-4iBGdGrLfdZwTzTwN_l4wIWm6E0ehesygOvWzO6gaEDzTGyKpvQsWWs_pjNW5Vgi3W8KXV5RYcX_IkHYTcyYWiAWf7SsgYqQRgeA.jpg",
-      "posted_at": "2026-12-08T08:50:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 6198
         }
       ]
     }
