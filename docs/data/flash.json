@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-09T12:36:02.731Z",
+  "updated_at": "2026-12-09T12:41:04.584Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "yayla Koçbaşı Nohut",
+      "url": "https://www.amazon.com.tr/dp/B07SRM4FMX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 230.81,
+      "image_url": "https://cdn4.telesco.pe/file/kdIjRT3Who9uJNmSVpDbue3-mtb3iQEqreNBXZLXhEYM4_iEzCLAgsarz2akSW6BfeYmxjJqzeyR5_6Na4PWhAzFuc1gVkX4OJMjclykJJ_Uvsm-ZY96Jc7EJvyqWzMn7nm61mBxhAhzSqS92bebxsTwp3GsPNsS4_IrHvWw8uxdGfiQiSBQZUcxSyq_JRHUnSfwY7oRl6vQ-hgtzoOqA50QoG_iQoYgW8_cqvAdFZ3rr-54UDWfa2GY86cEHoqxdkgTMqY4bgASjlrftiCgkKpjekpn3nFlXA4MgmTsNrraxytC_S36HPEmLqHMy_FYhAZM-Zqv_-ojrcBPOCzfrw.jpg",
+      "posted_at": "2026-12-09T12:36:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T12:41:01.561Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:41:04.576Z",
+          "price": 230.81
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "yayla Koçbaşı Nohut 1 kg",
+      "url": "https://www.amazon.com.tr/dp/B07SVMJWJT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 77.67,
+      "image_url": "https://cdn4.telesco.pe/file/qzZ6mOQNLwWqsHsVKgM2Bdf6Sqc01BcGsq0GxAdbOV-MH98fK8m0pnFnCRD7h9qeKWDLTr2CDDecZHxXvqAwsha5jPrdCYIHIeYT-HLMl3NP_rgSzHKXpcWRVyJYWhaH05sHHfKatpfQRB4Ztx56Fbx9YZlV_d7BdreQhobvop7JQX7k-cW5TuiZwgQCfMh1u1rPWUv26UYMnDUDS_aV0-fT5-rMPjGFkDwNa17d-g9fsW2pa8TMu73sIPfFH_lK_ek8Gc9R7LoU5Fa_Dn3z68FEsoTA8OhCw0q_jGsHY6ZWt1VKS0mkFtmWmbcP9eH28GroPppcYbV_oTLtPlHmtQ.jpg",
+      "posted_at": "2026-12-09T12:37:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T12:41:01.561Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:41:04.576Z",
+          "price": 77.67
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "yayla Koçbaşı Nohut 1 kg",
@@ -3385,40 +3419,6 @@
         {
           "at": "2026-12-08T08:51:08.671Z",
           "price": 54624
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI GeForce RTX 5080 16G Inspire 3X OC — 16GB GDDR7",
-      "url": "https://www.amazon.com.tr/dp/B0BSLJK16Z?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 60497,
-      "image_url": "https://cdn4.telesco.pe/file/grILdz3Ym6aqWVwqVKd1abKRpy9nojaQERSgpWBT7f2s6CCcbPJVMAzeUQVrGty8Dt_3asOyWaG-ztfIUkmB8QJS2aGYPr6S0Bvjb-1r6QhjQf6VhcHO6ejCUsbHWaGTTUTI_mBkrgbPmiQL3dti8KiXghkrEIfYhymCOxKKL1uuPQlmXE3xy1ObhtVAvBCbEJLWAOKjjptcvmT_gJdqWfXdMnxXS2UAm_2pm7r6HZM-ie5_hSBV9fdCtdH84xeld8N3XBlCt73eTBvkuzzWh6Cj6uz7HF1DP_eIcdBXcvLjR0SF7znYmBfg_wmfUT3TSm085dG08ZhBnRSuPmKocg.jpg",
-      "posted_at": "2026-12-08T08:49:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 60497
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 75 inç Neo QLED 8K QN990F Vision AI Smart TV",
-      "url": "https://www.amazon.com.tr/dp/B0F9LRN32W?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 134250,
-      "image_url": "https://cdn4.telesco.pe/file/Nm1NpaoK3UbraM1zcvRiaz72S9uxMbnQe20tQ02ArcD9u_TD9vWolwKnOtrgomLvaYUOS0hq7Sw00CCrGxDV_JLP3gZ567BGUG5-_TGaQ-wGT4mmOh9Q3ZwZl-T0WbYbYueEj2pfn6_4JgDyWOFVZwLCGIjx6Gmk-zwZyHlQlR4rryXwnUpNOkBD3Vp0FmpCAsPCT4JTCew8MAliDNOCNtT7lKROXBpCUhaa0TyWt4Hsf8V-owrvf1BGQm8kmxSdfnfNjQmm55bn_yh5hcKQjoelSUovkSyKLrML6JAqycWIupqG6A7U45Fg1ZvyuPC5jFrIoDXikFSRVHdRd-5fKQ.jpg",
-      "posted_at": "2026-12-08T08:49:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 134250
         }
       ]
     }
