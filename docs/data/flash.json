@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-09T13:35:44.550Z",
+  "updated_at": "2026-12-09T13:40:52.059Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Haluk Aydın Kuruyemiş Kavrulmuş Nevşehir Tuzsuz Kabak…",
+      "url": "https://sl.n11.com/n/vDjqiMP",
+      "price": 578,
+      "image_url": "https://cdn4.telesco.pe/file/T6vuT1BsPOiAz1pWSjDnYNTJ6I4jMP8TTSL4yRL5UnDd34wcjvfYhuiCfqXB3ezI0bJ7_7U_IsI7jcMoDCUgtBRCMgfHd9yk_GsXkRvAvZbxfuUoDq1m672JuFjbbzOCoeTOrlsz6f5c8q1TYZpdEbVvdCaNiJnrtqR4C4JLdIpYmq5C9ocd4Lv7IJ3udgn6pCYUScfo72Wr8aAIsGz6WFQNWwvUJR6w4Uy-reNo1ExofvU3l8QNcA4RqXXDs5NiFItFu1M4IS8OQ2hWPaPhz4BkG-9BiL2aJ_YafRcdcALoYjZ7cFtLGkZEIzrUHCm_mtpROWhWOF05Aru76bPbrQ.jpg",
+      "posted_at": "2026-12-09T13:38:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T13:40:49.042Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-09T13:40:52.054Z",
+          "price": 578
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Çiftçi Kuru Fasulye 1 Kg",
@@ -3402,23 +3422,6 @@
         {
           "at": "2026-12-08T08:51:08.671Z",
           "price": 1401
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HIKSEMI HS-TF-D3 512 GB Micro SD",
-      "url": "https://www.amazon.com.tr/HIKSEMI-HS-TF-D3-512-GB-Micro/dp/B0D4VTY6B7?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 55,
-      "image_url": "https://cdn4.telesco.pe/file/Glav0Nc6nar0WHitTcYDymgfl69FDwYi2p_D-UbIwHuVbjdWCKYqDOWnnF9FzhOlVpRY5F_aYdm31NSlIFL-Hra36r3HAIxDyjnH5Z3Kb_4QMfAw2FjcCzyJMLmDnSNtY5RSzl4maHRhnT4Ar7cvDs8iAj97JO5XBqXNSlchd8QTSMCRmyVyHVRfSejc9v8d-4i9AIq6R6EXlA7K0u5hvnFhMzXdf3w6er_Oid9tQ2_aObD_t_PtTTHKy-yVCZ01D4wItZUsWsQp2iOoySwFKAODgVx0GVEh0ETZMNH2KnT4CnojPPF843STpSgz5A1fzbnAFcN7KKgvyWipMFr6Ng.jpg",
-      "posted_at": "2026-12-08T08:48:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 55
         }
       ]
     }
