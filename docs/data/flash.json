@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T16:05:52.719Z",
+  "updated_at": "2026-12-09T16:10:54.499Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Calvin Klein Nude Vanilla Hair & Body Perfume Saç ve…",
+      "url": "https://www.amazon.com.tr/dp/B0GK939CR7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 733.58,
+      "image_url": "https://cdn4.telesco.pe/file/PAQ-PhSPPujl4ir54b2eqRdxk5B1mfffi0jJ-aBVBb6zjBufOleQG2m5yKAVhUBAjMg9SfDennQTunU6tod5WJ64TIgPBhZ3UM8N77Me0NcfhYdWnFiH6idbF0EsyDbF6kQJ0g08TvP3oEBw4LYoiQNnML9JPrdsF4N3Jvp2aFkkbP-nkXY6CqNXzDtCKZmPnm6h1pc5YvAUGFRQ-fdx6fu_BKtwwFzfd_EjjIsha0Ez05kRNp46N7YJvx15o0CztLiFp4pPOYl6_Sr_IOBh4kFZKkaYkflh4GHZran52_OXCG7EvMPoNnp6pboARETWHqTX5o7Kr4QGreL0dHXI8w.jpg",
+      "posted_at": "2026-12-09T16:06:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T16:10:51.484Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T16:10:54.493Z",
+          "price": 733.58
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung MU-PC2T0H T7 Harici Katı Hal Sürücüsü",
@@ -3415,23 +3432,6 @@
         {
           "at": "2026-12-08T08:55:52.114Z",
           "price": 8616.64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch AdvancedRotak 40-650 Çim Biçme Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CV827M1Y?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 13756,
-      "image_url": "https://cdn4.telesco.pe/file/ZdHEA0sTxWUjAetHesEmBRwsAAPoCNFGkhwp891FVxGo_O_w_IxbGvsEN0BZcj5zUwTQsPdDizsIrvnMHQcQBXcN7IwxcRjsWBf277J3N9Zu1Vep7KVcJgYHzaMylGSNSFoeqkIBk5YHzjfPEJNbhLJItOqvtdPy28B0ZiE2ueOU-PfEa0UqHH-_NE9hvqjn5mrjaRT992fVUpt-PJAXXpOgjS31ywbELUbuXLWii0pL1C909vLnFaEoc9mAjWnIm1h7aaJj68MonJyVbJy0DWwXNrx6tM7qn20cH8UMVhmSCKnWGA_46aNNNiekE5NMMe9kO25-gQOvVVNKG9WQDg.jpg",
-      "posted_at": "2026-12-08T08:52:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:55:49.107Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:55:52.114Z",
-          "price": 13756
         }
       ]
     }
