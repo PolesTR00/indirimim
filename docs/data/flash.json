@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-09T21:11:52.587Z",
+  "updated_at": "2026-12-09T21:15:53.428Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Çerezza TV Süt Mısır Aromalı Mısır Çerezi Süper Boy…",
+      "url": "https://www.amazon.com.tr/dp/B00H7QI43A?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 20,
+      "image_url": "https://cdn4.telesco.pe/file/SziYgowHZv50ttqnwFEs05HthK7llnTEQeaoj9ymTSG0nEZ2xeKJiWBtuKIMb6Pk0OwXWZch_VY46cMb7qZw9V6zT6tbddrDl95_qoJpCrcF_2XaQ7_JXyt212vHhAsVXdXpmB8w16EF55oR2Kect3483SR19IWz990RfMIm4i7PVX7VcZQKqlMDVQeyKCEDVr-NvsSlZ9XdBXroWsEgOIMckV4oT-03DuDdy_MMiXNqxajymPk_UJ_rt0SE5Bj7PA5LX4NF9GIeQXcsR97wFlUSzQkQ8lRUOz8uOHsK-DasfikzR6ZA7ztV7gOA3LhN_lgKFnvSeJREhou-SiHZUA.jpg",
+      "posted_at": "2026-12-09T21:13:02+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-09T21:15:47.164Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T21:15:53.424Z",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Faber-Castell Pastel Okul Sırt Çantası",
+      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
+      "price": 478,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
+      "posted_at": "2026-12-06T16:18:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-09T21:15:40.099Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T21:15:53.424Z",
+          "price": 478
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
@@ -3400,43 +3434,6 @@
       "added_at": "2026-12-08T09:55:42.276Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone 17 Pro Max 2 TB:ProMotion teknolojisine…",
-      "url": "https://www.amazon.com.tr/dp/B0FQG1KWBJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 129459.6,
-      "image_url": "https://cdn4.telesco.pe/file/DQ1JnGTfVcvoLH5WlyznuYPEAU8wHqtuEn_FrNbDC4LgP0_jr96HRGhmkS6YdmkxCZw5eORu_xQZMAHhges0iIxob9XDyHPi_oEkReCxhOfBtbL8SRBvaTaQskn-hkJu78QZ8f9uHpY_pZrPQajnSP9JK-P2Lc0tG9n_c0rWRUzM7XiNQ3kEqOa6Um8fh7da6ME-S3kzeYdBG5Sx12Fxo6eLKcCV1hw1du0CDnEshFx_5HF-TaMBlwUECdTbnOFPCVIqlyZjR5zy-EeQd5mU-u_tbniYsmrEe9BV6XBXGQxspHolB4IuLDkZkwSXynWrWRgCelLMMsiYi6m2upw0cA.jpg",
-      "posted_at": "2026-12-08T09:51:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:55:42.276Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T09:55:45.287Z",
-          "price": 129459.6
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baştan Yöresel Bozdağ 1.sağım Karakovan Balı",
-      "url": "https://app.hb.biz/zrceIS7qeyDn",
-      "price": 370,
-      "image_url": "https://cdn4.telesco.pe/file/rludenyfNBpjsCftdBix5JNE40xjh0W5MymUzRiEE8YYw2vZwPUrQqiSrBVasK1BvHEr_G45SMSeRYspflI7vMD6wWeKhdIPbMj5Yxc-0bFc_S1yHujThYFInmqV3T4wVPWoXh9PbU6XwYwU13aXbRyOmV7sEggPEWWemSktCF6EaI8tnBhR5q6nJfZnhCUYiJwhrVmOTJGEGaRXCHRQ6GOwxpU2aLOFX13IygxJ4HQL99bQElp009D-cW5_nkpWYzH6Blme8DyQomIC0BhKYfetDVsSw2nOnzslm9T-6o15EdpWjsZCIk0WlnKMHMU0K3-aNTpEs9j1z_60niBIrw.jpg",
-      "posted_at": "2026-12-08T09:32:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:35:46.418Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-08T09:35:49.428Z",
-          "price": 370
-        }
-      ]
     }
   ],
   "coupons": []
