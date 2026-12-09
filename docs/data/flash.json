@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-09T12:41:04.584Z",
+  "updated_at": "2026-12-09T12:45:52.138Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Çiftçi Kuru Fasulye 1 Kg",
+      "url": "https://www.amazon.com.tr/dp/B09GS63PWW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 127.56,
+      "image_url": "https://cdn4.telesco.pe/file/AZa19K2yb3tLxcCARlSAoGQktrXqPVLgtFbI96R2g9G-Erikk5eLZDhAjrYZG08BF2PL0t3__cfIr5Q2WakU8Xe6ITmiQWppRViwE3XB_b9V_ralUH-VcRsG-SpP0ostN0pI3RloieTtBWXsRRZswgI6wNyOZEq1SPdPUN66RaDjGAI4zaMgynPPlspgcDgpELNfbQu1FCkN2czccRIgyORIsCtWgN1mNifa1BjyWYjSTjZDelKeoT0X1Jrbl4dPynADSyvCFqgdbsJHxRnBELfhw5shtiAkgKOaznYuz6KyfO39vthyrQc20ABF4A5W7gKGaMS8braJ0NwGogVe6g.jpg",
+      "posted_at": "2026-12-09T12:41:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-09T12:45:49.128Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-09T12:45:52.133Z",
+          "price": 127.56
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "yayla Koçbaşı Nohut",
@@ -3402,23 +3419,6 @@
         {
           "at": "2026-12-08T08:51:08.671Z",
           "price": 55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "TCL 65C845 65 inç 4K Q-MiniLED Google TV Siyah",
-      "url": "https://www.amazon.com.tr/dp/B0CFYFMNTP?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 54624,
-      "image_url": "https://cdn4.telesco.pe/file/Md0iMLpxZYIig_rr1DAv9F_WCZYS8tNgE6bgnVhhu1pivUkQrsukvmEGUflG-DeMaUsfXzDnZtfm1qQ-feKPTjSyZ2K6gNm5bM31JTcfVJksKUy8h7HZ5jD3wEgW7PUY161htv-1jyByvhhCwDQME-tYyvWpGiJJLOTObmDmymkJo9UVopE15G9u-ffw163KarKzx-AHfK3vkBgnSrngiz0_RcdtSy5OxKKXpgbH9thc8e6HiIX-dK7d2-5FP35oJZuIo4IzPjw2SPYWpyigFhI6Jdqqe3ldTcUuHQfaii6DRsMJZyzBPR5SvidEfJ3tJhQDLWuP_QHB-D6Ne3mUTA.jpg",
-      "posted_at": "2026-12-08T08:48:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T08:51:05.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T08:51:08.671Z",
-          "price": 54624
         }
       ]
     }
