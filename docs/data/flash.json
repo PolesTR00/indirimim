@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-10T08:10:51.629Z",
+  "updated_at": "2026-12-10T08:16:00.832Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Föyetinli Fındık Kreması 380 gr…",
+      "url": "https://app.hb.biz/i4FI2ULrEss6",
+      "price": 270,
+      "image_url": "https://cdn4.telesco.pe/file/smRc_xoLAGKLcL7YsxLc5zKO_1Fs5_Hl2LGCXPb-tZ7IyGvGsj-xNXIc2vH_hv52TYTz97Q1LqLFXhww8-ewtGlVCoQrayeEnHfkKHyndR1EBT9gGuhZT_ExpPonRvyGxigX9gczFFtMJCbgIXqLZP8Jl-fQIX1aeLDStDJl476g0L84nK-iPHuE4PUHPVluVCHZbA5_F52ACj5W_cC7l07N5AXvirDLUMtrmmKSFjkWY6Jq4k9flmyeDd3g57IJCnauTzhJ3_rvRKMAAymVFmYVzw8yqgNirYKgz7mJj5160bF12YpqxWT9B4ZDDhpyH36ECDSj9sM7O9lhU86weQ.jpg",
+      "posted_at": "2026-12-10T08:13:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T08:15:57.820Z",
+      "coupon": {
+        "code": "KAHVE200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T08:16:00.827Z",
+          "price": 270
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Karışık Dolgulu Çikolata",
+      "url": "https://app.hb.biz/i8rfIyKkkcLz",
+      "price": 350,
+      "image_url": "https://cdn4.telesco.pe/file/FIiKvKYGVZIoorha1ieYKQR5At_FtvaczJXvy5bhw5txYZ91mJJ8nhvNq_wsBRj5Y2AX2lhI9rXQjUjFTbBfHYKpay4rhmXQmuh_2UQ_8A3UyA-lE3exlUYCD8_0Ih2XzaBfRveydUmhdPl_zRRnOGvhAmxQQmyY_K1titLzohQvdzvv0XqO9cOP1VAbNcAKBfNuX-vz8lngcEnhUEI4A6URUm1p9XhKFrIy8eZ7bySfg4zi9ZSZxnFU1-x8_6dEmV9YRuG0jp1veU0o4WEv7CrbtIAxdsku7tldlnxgs6C80s-Du5o2iNdCpfFjN_51hOcYQ-YCbCoze0e6suN-qA.jpg",
+      "posted_at": "2026-12-10T08:13:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T08:15:57.820Z",
+      "coupon": {
+        "code": "KAHVE200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T08:16:00.827Z",
+          "price": 350
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Orta Kavrulmuş Türk Kahvesi 250 gr %100…",
+      "url": "https://app.hb.biz/Q2ITXZPK9ywV",
+      "price": 168,
+      "image_url": "https://cdn4.telesco.pe/file/AgvTeie4XyMalxtKedEPbPgt7z55iuVhAkvcVYXU5_17K8Tiox5NbR_RfzeJeRVVekuTRehl5zjQhLURG01BvkTPhR8plhzQV4BdfGfxvbPla68_r-JUCTtAWUhjw3VXx64v4kjezg23G91BhA_U9zmkJRjiD5ekspndx1lYH1IdbPaLQvRE5J7YnS5x_cV-YM1PkU61qinglAZIv8lsLgVGHaCQLX54BTjxuQT8X4N4jJObQpmpc9xCEE50yhV0uhmJGvgaEqYXnfH2Bc_iEfwOGA2JySc5iKzi9orEylUT7FP0nxfKp2zDfhdzFrO-Jzx56fpaJ-0G1liM9tjOAA.jpg",
+      "posted_at": "2026-12-10T08:14:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T08:15:57.820Z",
+      "coupon": {
+        "code": "KAHVE200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T08:16:00.827Z",
+          "price": 168
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 g",
@@ -3400,52 +3460,6 @@
           "price": 194
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
-      "price": 224,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
-      "posted_at": "2026-12-06T18:49:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-08T10:45:39.320Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T10:45:52.419Z",
-          "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone 17 Pro 1 TB: 120 Hz’e kadar ProMotion…",
-      "url": "https://www.amazon.com.tr/dp/B0FQFGDFDQ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 119120.39,
-      "image_url": "https://cdn4.telesco.pe/file/oe4H75NeVg1ZaERYqhZf97Wa0Bj_6p0q83BSKLkaVW1fXvF4wYGuT8ij7D4xu7QzmcV90x3oOeoIE2nLJ0ECZlJkP55-Ngifso8cIPlrTu8p7IyhuWFsLZCc8THfoS6_ZTSluw_g4nAxsDD41Crbc-VPctZlAxS116n2ARDyz5qBzsR4EuZisKudAIGDVWCOBVUkFFaUPgTlFD2FPBdUMLZwwCJXMjxK_afDC_J2ZH3hq6ILzQ-U6FXVYmUQt8YB0LVEAjsu6vRC0XokByXIvF4aJ92qQAhc4wb0WkbbBJw1eQuOIPR36GfzG-J9aTjWBUWUWUPNStbxCBsXtScRbg.jpg",
-      "posted_at": "2026-12-08T10:37:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T10:40:51.304Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T10:40:54.320Z",
-          "price": 119120.39
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 65 inç The Frame Pro LS03FW 4K Neo QLED Sanat…",
-      "url": "https://www.amazon.com.tr/dp/B0FB978H46?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/kY95x-h5B-TQxeFx-GyJvxyBt4ej1-BgAR4GyGhOHcxwXPNHGw6BkySdLe7Dkx0hlo-cXNr7MPJ9a76sZUwViiy3QG5YYDRno9lDrDL89H3HIywIGdSmTz76SCI53ietdEEwtLgkBVUn_72VVhe_8vrCcLn2qnEaDEvQt3m_DQxnNTiRG9Tud9wj7YVv1k9iU0tbCZD1AEqqk6TH_6ZkNamdOUNzxDM5rgHAnCVhcmDQApcY-9B8HANtCqSSdHmTRuGjqOD63_4sZJ8x3EoBtpNnCbXL-SM0YWfgyn-N62x1flJaP4yIpIzj1fHeeob_7kZagwFx5w6IWfUCKL6_Hg.jpg",
-      "posted_at": "2026-12-08T10:37:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T10:40:51.304Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
