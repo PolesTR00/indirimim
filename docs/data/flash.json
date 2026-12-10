@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T18:59:21.174Z",
+  "updated_at": "2026-12-10T19:01:29.626Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Acefast Kablosuz Masaüstü Hızlı Şarj Standı 22.5W…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210220001-faf41398",
+      "price": 699,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210220001-faf41398.jpg",
+      "posted_at": "2026-12-10T22:00:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T19:01:16.394Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T19:01:29.618Z",
+          "price": 699
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Karcher SC 3 Upright EasyFix 1600 W Dikey Buharlı…",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:15:54.658Z",
           "price": 7289
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126133039-9eda6f9e",
-      "price": 369,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126133039-9eda6f9e.jpg",
-      "posted_at": "2026-11-26T13:30:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:15:41.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:15:54.658Z",
-          "price": 369
         }
       ]
     }
