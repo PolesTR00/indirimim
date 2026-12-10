@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T19:31:06.644Z",
+  "updated_at": "2026-12-10T19:35:47.505Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
+      "price": 484,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
+      "posted_at": "2026-11-26T19:48:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T19:35:34.344Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T19:35:47.497Z",
+          "price": 484
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:20:51.801Z",
           "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA Puma Rickie Classic Spor AyakkabıUnisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0FB9584MX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1210.92,
-      "image_url": "https://cdn4.telesco.pe/file/HLXSIl6Rrenc2ik5umPwafbezNUJHiTjXsHnZHcGkNd4WCoybK31GI96QHHtsP5mcT3TtBUP0sXUuWOKA6kzLPq-skmsnNXFV409oeCQofvNY6jmt9oXt1kd8FiZndkjz31G2r8pT4DWttJvt5N_ImXHyuA7IjuTqVkYusNOfg2-xvDBJk2YMMTTCzGHsb_5JNgHIa41iPUcJILEUcOF7lQQ5tZZG8t1u6DTySta7uAaZiS8UYT7ZIG54NYnCZkkQdUeEqkf5pVXq4ciJOS58LdAIdKD0kPsS-O2WitTL5zTF60mBcaYXdwbAi3tr-gaf_aF4q_sZ2byU6-Flg_RGw.jpg",
-      "posted_at": "2026-12-09T07:10:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:15:51.650Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:15:54.658Z",
-          "price": 1210.92
         }
       ]
     }
