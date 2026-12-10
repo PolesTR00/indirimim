@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T21:56:44.867Z",
+  "updated_at": "2026-12-10T22:01:18.059Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Ninja Detect Blendsense Power Blender Mutfak Sistemi",
+      "url": "https://yakaladin.com/firsat.php?id=20261127115812-a0d3e8d5",
+      "price": 11999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115812-a0d3e8d5.jpg",
+      "posted_at": "2026-11-27T11:58:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T22:01:04.816Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T22:01:18.052Z",
+          "price": 11999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre…",
@@ -3471,26 +3488,6 @@
       "added_at": "2026-12-09T07:30:51.836Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Loft Erkek Siyah Balıkçı Yaka Regular Fit Sweatshirt",
-      "url": "https://app.hb.biz/JlcvpPWYtNb4",
-      "price": 620,
-      "image_url": "https://cdn4.telesco.pe/file/k6r-i3QaLdNxxBeT0thLMlYHyfdtPIILIoQPBewAoD3BqRN9E9dQPWA55dm2oRfd-kC4bmcJKxzj5345HKxf4QLo8jtS3jzs0LCdN_K9AUna0hcFz5s5NlTHS6ABk3_D0jIV3a4WXK0uIna9ob8NKpMsecP3p_yoZlXq4ArE-A5aGkW3QAKvzmR7mljJZ7CGP4gOev9hwK8JjrO3-SjjxPD-LaMMRjS-ma11J1280WwuPm1FPv-iXCSceSGcaWU0tGZ2MDwar_ZK86VkKnPy284fI4dZT0p_4SD-CgJq4RrvM5UuuMqgKJtbISyloK9cG9vmSRrKccceAJ1zwe8Fxg.jpg",
-      "posted_at": "2026-12-09T07:23:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:25:48.346Z",
-      "coupon": {
-        "code": "LOFT300",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T07:25:51.353Z",
-          "price": 620
-        }
-      ]
     }
   ],
   "coupons": []
