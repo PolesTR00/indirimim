@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T07:25:49.393Z",
+  "updated_at": "2026-12-10T07:31:26.521Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Marathon Daily Torbasiz Elektrikli Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0C7RHJMF6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 6661,
+      "image_url": "https://cdn4.telesco.pe/file/akuZzmJCJpEnwZKvUq5B7muS_3Z3jTEAG52E2_C6BTDkf8LIXQrE4uNTr1lbTUWgSm5PIyWo2ZAIJZr-l-8Q99QIk-qGz8c6wIkY_GhUUtXRjfxnHVPRcsJEKtnc2vYZWKG9xmQnvQx96-XuVxu3stK-o31QGAPnBYqTP1_VRx9mVNS1Cwg3kqtCZMbipGn0GfNVrplDsvhLVOSEeRRluiqr26hMgE-XZWtgQ8Uzeido-VNOyPBcBAEmQ14wv60JfBU731qJ39sic4mc7GME7jsDWOlCic-FDormrQaIMMeEbR96g95ueSBt6vWy_5MJgd9UBgy0qbwjIz1BxrGXmQ.jpg",
+      "posted_at": "2026-12-10T07:27:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T07:31:23.498Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T07:31:26.510Z",
+          "price": 6661
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Coca-Cola Zero Sugar Kutu 6x250 ml",
@@ -3425,23 +3442,6 @@
         {
           "at": "2026-12-08T10:05:50.424Z",
           "price": 1129
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple A16 çipli iPad: 11 inç Liquid Retina Ekran",
-      "url": "https://www.amazon.com.tr/dp/B0DZ76WWVC?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 21988.64,
-      "image_url": "https://cdn4.telesco.pe/file/RJBoGo3k2WmE66VAhMKDyWM2ej4dQfmHldjRVBp9tPLGpjI0LLwBw3Za5Pvs8ds6_MfnO7J3HoT2B_sG4RZFOdy7W2K1IeyC5UjAPZa6jcYSXBevK131VZiH9ktDggQHh2AsDtiNyV5u_MYUImOku4S1VUEmtjaDcsPuTJZ9gE7y2U9cgip8yChoOURSqvctGr9UvbF_vmV_8-TLQqUZ7pW8D9Ca7b_CUZFy80MAQFtB756Cw_CplEA1tVzy_Igc5avEfIWJMZcp8-bP0zsB5Kyo8eB84mrlqcGkLJUF1pfQuPFT2SqPz609HUJuTMJn1KVVrYDiScTRP2Wg7GfrGg.jpg",
-      "posted_at": "2026-12-08T09:55:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T10:01:18.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T10:01:21.549Z",
-          "price": 21988.64
         }
       ]
     }
