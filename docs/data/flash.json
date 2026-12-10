@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-10T22:45:54.008Z",
+  "updated_at": "2026-12-10T22:50:53.039Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp 70x70 cm Alüminyum Katlanır Kamp Masası",
+      "url": "https://yakaladin.com/firsat.php?id=20261127141054-584f7d29",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127141054-584f7d29.jpg",
+      "posted_at": "2026-11-27T14:10:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T22:50:39.648Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Haluk Aydın Kuruyemiş Fındık İçi Kavrulmuş 500 gr",
@@ -3474,23 +3486,6 @@
         {
           "at": "2026-12-09T07:31:04.802Z",
           "price": 1285
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Urban Midi Çaydanlık Takımı",
-      "url": "https://yakaladin.com/firsat.php?id=20261127165728-1ccb4a3f",
-      "price": 689,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127165728-1ccb4a3f.jpg",
-      "posted_at": "2026-11-27T16:57:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:30:51.836Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:31:04.802Z",
-          "price": 689
         }
       ]
     }
