@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-10T18:05:51.278Z",
+  "updated_at": "2026-12-10T18:10:53.633Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Waldern BSNARAC Araba Bahçe Sulama Şarjlı Yüksek…",
+      "url": "https://sl.n11.com/n/vDqmO1o",
+      "price": 745,
+      "image_url": "https://cdn4.telesco.pe/file/chfvZqS6gPuNwNnC6rppNrQS7ItiW2XHjl-eGurv55ukekG0kJtJMg75OsmbPqiMw9WZnIZ0mp0sjR7Xq90MIoaaocv3GMddJ3CwkWLc23KdnYVZKc3M4b3nSjJiaFR5gbe20qMyiFJtYtPiSOkkIpZ8eGZisPXOqw_E2Nc0Z5dJJCZUAtWgTlVI4Z0qmKuM0OGS37W-TXdSvXGzTGTDmhh3ma2QOXiVwt5IYPvZDcdvowtqaSk08FhQ41Cx6w6FGdeaWMgodWnMRvflFkFh84wzTtQNGRs5wOWw5xnp4u8rnZec14fkCAJGDh_PWNRzFTmnyJ7pKXe2JJTrh0VVrw.jpg",
+      "posted_at": "2026-12-10T18:08:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T18:10:50.616Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T18:10:53.626Z",
+          "price": 745
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Acefast Kablosuz Masaüstü Hızlı Şarj Standı 22.5W…",
+      "url": "https://app.hb.biz/LS9JeNywSfqu",
+      "price": 698.99,
+      "image_url": "https://cdn4.telesco.pe/file/QFEzjmtnImPz4ykmG0zyy73r0aJcpZQP5f0QAo0ydYKG5iBZXlhTr-UdmcMuwm3BR1V1KWTOJG2n13SUWleC1GT0KB47BvejRrttAaiddbrqq7CcNYg3fJJ1ua-APN5Etb0aY7tLF-iWvmXvAyNiifNjdd-Rjr_8KNdueeY_1iiMDFZgRNqJ0uvz930GtsSI8H8QKnl3veaJx4jO4GaYC22KA0H9MQqEeaonILMr00N1QBe-xWsLVNAI0Fjwx4_B79d1qXV3RZ9wtKhZEnPWfqksXQPABayARfr5k-yoKXrH3s54E9rYTkn3OXtq8bdqKB6Oh0hIRwy_pS2KtEmBmw.jpg",
+      "posted_at": "2026-12-10T18:08:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T18:10:50.616Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T18:10:53.626Z",
+          "price": 698.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Homend Grilliant 1341H Inox Gövdeli",
@@ -3462,35 +3496,6 @@
           "price": 776.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JJIGLENN JJICON JJ 919 50SPS NOOS Jean…",
-      "url": "https://www.amazon.com.tr/dp/B0CL7KWBCM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 569.11,
-      "image_url": "https://cdn4.telesco.pe/file/VL8MVSZd2Q3wqvkGWgA1nOlrFkFdXkU4aL2HI-aghbshzWJ5y1eBez-_RzmDbdaFuer_uCiL4S6mxiquW53htU8nXrRVdUfnjMjyo6IOy3GP_AQvOwkFLwOiPewB-kbxNpsFm_5O4LJZ9DxPsKHDWbBpgpK5vTBJBxaSpWz11XyU2e2Sy34SVnsgpLPDZy0gKXXDCHCKsjTAiJfPDBb4wTVoDKbenzhijxlFZGufVWV2NrVHSQA722AZqpQxKuMjPmaaugdQ7j1yo4JhijyglIZc_PdffHxXmuttfbRpcz-wgf55fYB9R_41O2NgApnfhjQseiSiYbq5XK1qb_T9gA.jpg",
-      "posted_at": "2026-12-09T07:07:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:10:54.021Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:10:57.034Z",
-          "price": 569.11
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karcher SC 3 Upright EasyFix 1600 W Dikey Buharlı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126132622-a4062acd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126132622-a4062acd.jpg",
-      "posted_at": "2026-11-26T13:26:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:10:43.486Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
