@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:17:15.456Z",
+  "updated_at": "2026-12-10T04:32:39.107Z",
   "products": [
     {
       "store": "troy",
@@ -283,6 +283,17 @@
       "url": "https://www.troyestore.com/teshir-apple-homepod-mini-sari_215283",
       "price": 5499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2e3da-apple-homepod-mini-sari-mj2e3da-638533586939112132.jpg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple HomePod Mini Turuncu",
+      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-turuncu_215282",
+      "price": 5499,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2d3da-apple-homepod-mini-turuncu-mj2d3da-638533571987560989.jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-03T14:20:52.064Z"
@@ -725,17 +736,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqj73da-apple-homepod-gece-yarisi-mqj73da-638545022628930197.jpg",
       "availability": "SOLD_OUT",
       "cart_active": false,
-      "added_at": "2026-12-03T14:20:52.064Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple HomePod Mini Turuncu",
-      "url": "https://www.troyestore.com/teshir-apple-homepod-mini-turuncu_215282",
-      "price": 5499,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2d3da-apple-homepod-mini-turuncu-mj2d3da-638533571987560989.jpg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
       "added_at": "2026-12-03T14:20:52.064Z"
     },
     {
