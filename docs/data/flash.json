@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T22:55:49.460Z",
+  "updated_at": "2026-12-10T23:01:19.050Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261127195658-753f4b8f",
+      "price": 1285,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127195658-753f4b8f.jpg",
+      "posted_at": "2026-11-27T19:56:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T23:01:05.647Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T23:01:19.044Z",
+          "price": 1285
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Emsan Urban Midi Çaydanlık Takımı",
@@ -3469,23 +3486,6 @@
         {
           "at": "2026-12-09T07:31:04.802Z",
           "price": 82
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Beko 176478 EI Gardırop Tipi No Frost Buzdolabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261127204206-50d3e9ac",
-      "price": 44998,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127204206-50d3e9ac.jpg",
-      "posted_at": "2026-11-27T20:42:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:30:51.836Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:31:04.802Z",
-          "price": 44998
         }
       ]
     }
