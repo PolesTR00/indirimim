@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T21:40:56.583Z",
+  "updated_at": "2026-12-10T21:45:54.044Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lydsto Kitchen Helper PV-4700 1500W 5.2 Litre Krem…",
+      "url": "https://yakaladin.com/firsat.php?id=20261127115752-1c403de8",
+      "price": 2799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115752-1c403de8.jpg",
+      "posted_at": "2026-11-27T11:57:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T21:45:40.826Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:45:54.035Z",
+          "price": 2799
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Grundig Sı 6050 Buharlı Ütü",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:25:51.353Z",
           "price": 698
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Prime Granit 3 Parça Tava Seti Kapaksız…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115808-efa10b97",
-      "price": 668,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115808-efa10b97.jpg",
-      "posted_at": "2026-11-27T11:58:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:25:38.309Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:25:51.353Z",
-          "price": 668
         }
       ]
     }
