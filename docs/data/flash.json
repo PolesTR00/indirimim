@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T17:46:00.066Z",
+  "updated_at": "2026-12-10T17:46:57.094Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Dyson V15S Detect Submarine Islak/kuru Kablosuz Süpürge",
+      "url": "https://sl.n11.com/n/vDqh7PO",
+      "price": 26899,
+      "image_url": "https://cdn4.telesco.pe/file/THGSYK4NsPNEgCQMOhgE1fEWcJmhUmagD9uOMvX1Sbq_FcM-_2wTki32l1HzcKkq1sEDed1m0dg11par56zJnV5EGr5Atq0TuzES4GtGNjTlMVSueoLMRSF24YM1Kq3wcqbghA9jAuiw37MH3LSiRrB8nSpcb2Y6zJJGGsjiITuTE00-vmNe41b6NpWEqt86IFSz7i82uZCngOBMvcglk_8QTIqNSbjUh-tyt1AxfI17jiAqUKd4n83xI_W5fshYYuu4FpTNpPbNCRGr5vxuCggQ7C5F51isCXCFsQHPPd1ORit1k_xLq5FdO4ndCrwlgwFb_EbmGUaxn-4HC3B5NA.jpg",
+      "posted_at": "2026-12-10T17:46:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T17:46:54.075Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T17:46:57.087Z",
+          "price": 26899
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bissell CrossWave C3 Select Yüksek Vakumlu Silme ve…",
@@ -3469,23 +3489,6 @@
         {
           "at": "2026-12-09T07:10:57.034Z",
           "price": 44
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Delonghi Magnifica Evo ECAM290.81.TB Otomatik Espresso…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133232-e2842f36",
-      "price": 19499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133232-e2842f36.jpg",
-      "posted_at": "2026-11-25T13:32:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:10:43.486Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:10:57.034Z",
-          "price": 19499
         }
       ]
     }
