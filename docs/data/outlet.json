@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:57:49.301Z",
+  "updated_at": "2026-12-10T13:08:04.147Z",
   "products": [
     {
       "store": "troy",
@@ -613,8 +613,8 @@
       "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-max-kilifi-mor-gun-batimi_216355",
       "price": 1799,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfu4lla-beats-iphone-16-pro-max-case-with-magsafe-sunset-638621745155282808.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
@@ -679,8 +679,8 @@
       "url": "https://www.troyestore.com/teshir-apple-homepod-mini-turuncu_215282",
       "price": 5499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mj2d3da-apple-homepod-mini-turuncu-mj2d3da-638533571987560989.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-03T14:20:52.064Z"
     },
     {
@@ -767,8 +767,8 @@
       "url": "https://www.troyestore.com/apple-watch-41-mm-pasifik-mavisi-manyetik-baklali-bilezik-sm_214176",
       "price": 4499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mtj33zma-41-mm-pasifik-mavisi-manyetik-baklali-model-kayis-sm-638518208564897591.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-02T02:58:14.072Z"
     },
     {
@@ -800,8 +800,8 @@
       "url": "https://www.troyestore.com/apple-watch-41-mm-bright-crimsongym-red-nike-spor-kordon_211539",
       "price": 1499,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mpgw3zma-apple-watch-41-mm-bright-crimsongym-red-nike-spor-kordon-639198855551839935.png",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-02T02:58:14.072Z"
     },
     {
@@ -811,8 +811,8 @@
       "url": "https://www.troyestore.com/apple-watch-40-mm-black-unity-spor-kordon-ml_214229",
       "price": 1999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/muq63zma-40-mm-black-unity-spor-kordon-ml-638747072010400519.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-02T02:58:14.072Z"
     },
     {
@@ -833,8 +833,8 @@
       "url": "https://www.troyestore.com/airtag-mikro-dokuma-anahtarlik-mercan_214092",
       "price": 1579,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt2m3zma-airtag-mikro-dokuma-anahtarlik-mercan-638518171540705099.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-02T02:58:14.072Z"
     },
     {
@@ -1302,6 +1302,17 @@
     {
       "store": "ecovacs",
       "store_name": "Ecovacs",
+      "title": "Ecovacs Outlet Deebot N20 Pro Beyaz Robot Süpürge",
+      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-n20-pro-beyaz-robot-supurge-210",
+      "price": 6999,
+      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-n20-pro-beyaz-robot-supurge-1317.webp",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-10T13:01:40.804Z"
+    },
+    {
+      "store": "ecovacs",
+      "store_name": "Ecovacs",
       "title": "Ecovacs Outlet Winbot Mini Cam Silme Robotu",
       "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-mini-cam-silme-robotu-213",
       "price": 10999,
@@ -1331,17 +1342,6 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:20:55.457Z"
-    },
-    {
-      "store": "ecovacs",
-      "store_name": "Ecovacs",
-      "title": "Ecovacs Deebot N20e Plus Robot Süpürge",
-      "url": "https://www.ecovacsturkiye.shop/ecovacs-deebot-n20e-plus-robot-supurge-outlet-229",
-      "price": 10999,
-      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-n20e-plus-robot-supurge-1482.webp",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-08T09:01:26.259Z"
     },
     {
       "store": "mediamarkt",
