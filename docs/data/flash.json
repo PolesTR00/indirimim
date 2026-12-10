@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-10T07:55:46.793Z",
+  "updated_at": "2026-12-10T08:01:17.923Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 g",
+      "url": "https://app.hb.biz/N8CN3Ej6HD94",
+      "price": 151,
+      "image_url": "https://cdn4.telesco.pe/file/FxlBle5WvNjndFZTGhWs65z-1ks2ppMebtRVwcQkYo5njpkDPnIeZCc-tusE0OQxkdx385xeuBM80K9F0f6in0QFCAkr5j5vlr3UUj1yUUrCr6uH957sUVudcoxkaR1VGRXVs_Wq7-dNAl-ODjGPvmJR3WkdKC6Ud77RDuN5dOdJXo2K31LwAp9NvzkG5o5MlhbBtqIwgGUQwBuLRgpKhzkHSegafftBWV4V0Q4keT1S2963iiMp9VrAUWW8WSfAJGYd-vkye2vhl6B7XvNv4edsqpb2t_xvek7-UmJOrDpCnt8-h09nHPkGP0qHQeHUHlEKWxLm50GRGrfC0Sa7PQ.jpg",
+      "posted_at": "2026-12-10T07:58:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T08:01:14.908Z",
+      "coupon": {
+        "code": "KAHVE200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T08:01:17.917Z",
+          "price": 151
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Dolgulu Çikolata 300gr",
+      "url": "https://app.hb.biz/oyQRMcyfEPwd",
+      "price": 151,
+      "image_url": "https://cdn4.telesco.pe/file/UFH7HJp39w-WtWKapY2kZ-yOfz6qGF2A301otK5d9Nz_OBPlAGofpisrmTMfc1YqpSi2Kil9xqla_ZygWFglX4peLf85ruDdV-PgiMtttmr5mZlWJkki2e2L2crhBZVXE36pt6y1QEoIkmjhsfjBoYaE7iypX6Zeqp-y8kzEX-76VFv7p3TiPu6weSdZ6KGTYVFEBKHHaItkmA5eTz9fyuifDKQFnddNVRjF-c1NwHzT3WJCIHipMwxvyMO_qpP0wWNkGW2SrWKF8h3YrftL_dS7vkcGVCcoPnsKnyE1f3PvPKfac0vbJZDuuiu_HOA-iiXvz6W6Fk1Ey-hyQ_MQ-w.jpg",
+      "posted_at": "2026-12-10T07:58:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T08:01:14.908Z",
+      "coupon": {
+        "code": "KAHVE200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T08:01:17.917Z",
+          "price": 151
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Familia Plus Natural Çek Al Mendil 150LI",
@@ -3406,35 +3446,6 @@
       "added_at": "2026-12-08T10:40:51.304Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung Galaxy S25 Edge",
-      "url": "https://www.amazon.com.tr/dp/B0F7RQLBZG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/MatUpVr-AC2ZbR8I2349jiY6gcKpRnxXkKE9URo7OFl7mZLgpDO8tl3TO6i7b797WOSbifhy9fGDbOATsKwVz6CG0trL08FoP6RNB0PwzvruMdRQAfT03_jeV3dCAc7OXfAkyLBMMH098FHL5HBL6Fe0AyKm7wHimYDbaZi1RZOF8F8UGBCw0vPdN9ELWsig7RGfm7qYPIo1SD9Yf2jl8PZaQh59y3zGe6XbgVjfT8BQNcwXA3r25YQJCtkCuO-iCid6rgHa-OlXbfSoqUClp-j5gDNsUl-DlrP-oQ7pePwhmxu7ruqKDKphIZc4oHWdsnyTpAe9oKyFYaEhPkQcOQ.jpg",
-      "posted_at": "2026-12-08T10:38:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T10:40:51.304Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Watch Ultra 2 GPS + Cellular 49 mm Akıllı Saat",
-      "url": "https://www.amazon.com.tr/dp/B0DGJCR3VK?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 41704.05,
-      "image_url": "https://cdn4.telesco.pe/file/Gc9LTiMvgdnMbD4O585y6QsqETqoU9cJFotffPPWiUEhNudRx1NJruycBn1zUPI3OXTQremzxKib4-fcaYeFkvHtwGVnE3tvogLAhBu7yjywEvmHKhnVSyH0-ZJ9cZpPTYxEvYj-9vP4Rt_OcU2h4ai-TJK0QCBN14W1SfswTmB1ukWG8EHCtHMp5gAI5IomCLNzcCcGn-aeupHSmV73FJhEKvSsPsR6kams361NvSKBFYzlH9wMZsYTWR3JqXKCmB42q8dnfW9d7OQp5Hs2PL8HjBFSe1VK8vxsXcWIAzMNEc-Q3euM0IhjmulEZ3W7--XJedfclDXayVKKjH_-Hg.jpg",
-      "posted_at": "2026-12-09T15:55:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T10:40:51.304Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T10:40:54.320Z",
-          "price": 41704.05
-        }
-      ]
     }
   ],
   "coupons": []
