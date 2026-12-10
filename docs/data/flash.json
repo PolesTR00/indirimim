@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T10:34:57.606Z",
+  "updated_at": "2026-12-10T10:35:46.454Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "XDRIVE Hira Profesyonel Bel ve Boyun Yastıklı Döner…",
+      "url": "https://www.amazon.com.tr/dp/B0CL1D81LN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 7814.54,
+      "image_url": "https://cdn4.telesco.pe/file/BCAWtG99KqQMCg-ePBv8KmEHfkfJILn2PcjNrbDa2e-O7itkp0cJN0wlsRfyazCHb1CHbApTS0x1LU8FqN8IugeTkUdsfNo7HTv_OkndzqibOtZQ4yKMD5RzY4tGJ3U1Fe4Ef4TUzhi8wQplWOvF8q_tFRyfzrW_9JTYTcdL24_8mxk_TJgWO7Ac7KjCD0B1G58DzmUnyexZMdPIikXaOY0Dw3QZu6q1Ua_yTw0xwvzWk3BUrEbb8Hy-nobnK1-pT7VZN1dpmBxh1Ez7g86wH13gujPYKbnBDS-rI0_6ThcsAJEr34hghqP3yrZJmoYpfiDut720xYkt1J_cT6gTkw.jpg",
+      "posted_at": "2026-12-10T10:35:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T10:35:43.439Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T10:35:46.448Z",
+          "price": 7814.54
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung 55 inç QLED Q8F 4K Vision AI Smart TV",
@@ -3465,23 +3482,6 @@
         {
           "at": "2026-12-09T08:16:07.116Z",
           "price": 1026.02
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA Court Classic Spor AyakkabıUnisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0G765HVQ6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1479.48,
-      "image_url": "https://cdn4.telesco.pe/file/Kv7zUG782gWSpQLPakwtRs6Tbs_99zVSw9I8aZM3v6v2d_5279WwTHNjIfChyj1G9D2mGON4qjXaQrhyhQzyxCinyJA0z0OPdwYH09UoS-q2BebSjSFsuPvwyUiMNLXEHZ64y4VQQOvLiOTkCNOqCYoCCQ0bhv7FQV1uNBXtDeKszMK9-uvE6jpCNwG80Mp39X29glzq9Zj4rJyh7MPW0ehRktrtG7vSzr9yyuMRDaVo0SDhgCSPHX-KVFg5pfOm2em6IvSWk2qflU3LVKImr3CpGeUHb1G0SjVrCqkbnnefPpMedAIooEI3bB3wfK4oW8KfZWmQr14KamrdSWwluA.jpg",
-      "posted_at": "2026-12-08T16:01:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T16:05:50.663Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T16:05:53.672Z",
-          "price": 1479.48
         }
       ]
     }
