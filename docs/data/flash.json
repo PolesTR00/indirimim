@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T23:05:53.657Z",
+  "updated_at": "2026-12-10T23:10:54.679Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Servet Alâ Türk Kahvesi 100g 3'lü Paket",
+      "url": "https://yakaladin.com/firsat.php?id=20261127222443-6f3dc36f",
+      "price": 82,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127222443-6f3dc36f.jpg",
+      "posted_at": "2026-11-27T22:24:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T23:10:41.500Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T23:10:54.672Z",
+          "price": 82
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Beko 176478 EI Gardırop Tipi No Frost Buzdolabı",
@@ -3469,23 +3486,6 @@
         {
           "at": "2026-12-09T07:31:04.802Z",
           "price": 2667
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "adidas Urban Court Erkek Spor Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261128225410-07bf0847",
-      "price": 1354,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261128225410-07bf0847.jpg",
-      "posted_at": "2026-11-28T22:54:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:30:51.836Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:31:04.802Z",
-          "price": 1354
         }
       ]
     }
