@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T09:20:52.847Z",
+  "updated_at": "2026-12-10T09:25:56.657Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Mavi Logo Baskılı Lacivert Tişört 0611714-84371",
+      "url": "https://app.hb.biz/Uf3DPsdoITlE",
+      "price": 199,
+      "image_url": "https://cdn4.telesco.pe/file/U5d8NwsLdgCEgjcObR8lRx-bJ9JbKX-M3iNI1oNNyFEiCQRglskvbI1kx6Jdgj7lqLz596jW3swBc3vQ6OklzZX2nhAG8QnCdOS01rkZ2nGNTtby_lPJJQ0mHAJ1ivihxA4STCGBkGNEaRvzvp19zE7tNcsi7aqOgo8nyq2uedlkiyRPbPsJOUnSHHtHVx3cwnVk257ISM7kdyuNBCBuifDzB818OYTVSlNStyOq3Mo0B_OKRRdLw0p6SVAvU4bs6KNKK6S-e1-Jqdbkd6meIRTWMQy9SFGGShhnfK5Yo5pmYwnqvEbUyM1OI1n_8f6bcJBl9fcc52wnHDLxabYp0w.jpg",
+      "posted_at": "2026-12-10T09:24:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-10T09:25:50.441Z",
+      "coupon": {
+        "code": "VİBE100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T09:25:56.652Z",
+          "price": 199
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Homend Functionall 2848H Mutfak Robotu",
@@ -3446,26 +3466,6 @@
       "history": [
         {
           "at": "2026-12-08T12:25:44.286Z",
-          "price": 760
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Muggo Raxel Içi Kürklü Fermuarlı Kalın Taban Günlük…",
-      "url": "https://app.hb.biz/LN1mlPa141Ao",
-      "price": 760,
-      "image_url": "https://cdn4.telesco.pe/file/Cy4ySsq077Bp0aMYnwkYlTo2ZDLwknedGzwaWZ9es6o_O60huXqSkiafk90YHzRcRMbdKCmPF70qYSYsfA27tCgOJK1Eq1hnP3x6vvO8AOkuwDvepWh6Tp__9yoCRMKhgHp96jZlqHVne_B2oE1Y08pT3GtWrPm_ig28qKSUwB3ytpCQmgAlSAQ-c60YzMSbMjfppRfz6z0PhjSbe8KimTM7fXQ3HyPhzDpdE_7sexQkL7oxzp3OnxREAEyVFAyzyarJ7PI9Tb0HErraaXwtvpEyoD2VT-Gw5VN_-jAk2X9naBvK_DtG9sfeksfCQWSx5eGWpOJV_3EOMk8Z5jmr4g.jpg",
-      "posted_at": "2026-12-08T12:19:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T12:20:51.212Z",
-      "coupon": {
-        "code": "HAVALIYIM250",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-08T12:20:54.223Z",
           "price": 760
         }
       ]
