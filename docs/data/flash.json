@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T19:15:54.916Z",
+  "updated_at": "2026-12-10T19:20:52.458Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mert Helva Bayram Mert Tek Kavrulmuş Fethiye Tahini",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194815-f2f7d312",
+      "price": 393,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194815-f2f7d312.jpg",
+      "posted_at": "2026-11-26T19:48:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T19:20:39.224Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T19:20:52.451Z",
+          "price": 393
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Ds Damat Regular Fit Erkek Siyah Pamuk Karışımlı Triko…",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:15:54.658Z",
           "price": 275
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Özdilek Ditsy Havlu 10 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194816-066d17fd",
-      "price": 980,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194816-066d17fd.jpg",
-      "posted_at": "2026-11-26T19:48:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:15:41.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:15:54.658Z",
-          "price": 980
         }
       ]
     }
