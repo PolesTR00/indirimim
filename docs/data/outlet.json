@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:05:54.641Z",
+  "updated_at": "2026-12-10T08:19:36.482Z",
   "products": [
     {
       "store": "troy",
@@ -184,8 +184,8 @@
       "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-max-kilifi-mor-gun-batimi_216355",
       "price": 1799,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfu4lla-beats-iphone-16-pro-max-case-with-magsafe-sunset-638621745155282808.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
