@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T10:41:00.445Z",
+  "updated_at": "2026-12-10T10:45:52.640Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung LS34BG850SUXUF Smart Odyssey OLED G8 34\" 0.1ms…",
+      "url": "https://www.amazon.com.tr/dp/B0BS6WZ7RK?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 21849.05,
+      "image_url": "https://cdn4.telesco.pe/file/R6wGonLECY6iIhlpZlfB1TAMquVrXuBQthav5ZSPX4Sgp3p1PpNrfELbEYmi5AdyP9IDuOi3TcFdcS5oRuRXCLi__jKPc7qfZ8EhjGR6H8FttDUJ8JVYDEonbPPJTotkKQYTMV1zBxUUWRebPbhC5xwPIOgTiJUQ8Jz3pbaJqsepagt1UzRvxICJmZwrIsFwfNoWpxwSR6u5qYna9v1yXa3v_KXgvp8h6bOv1BN2ULM2yTKxmQtpuEOJD62mkaKrNLsnj5D43-iUj4sK71o1HQBc6Q9pjJUaBs60loTQ4o0RGrZOaNjTLcxXVjeQSugzKZgdPWXOUlnJJGuxGQsvEw.jpg",
+      "posted_at": "2026-12-10T10:44:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T10:45:49.627Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T10:45:52.635Z",
+          "price": 21849.05
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "XDRIVE Hira Profesyonel Bel ve Boyun Yastıklı Döner…",
@@ -3461,27 +3478,6 @@
         {
           "at": "2026-12-08T16:10:54.165Z",
           "price": 423
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Under Armour UA W Phade RN 3 Spor AyakkabıKadın",
-      "url": "https://www.amazon.com.tr/dp/B0F2N4SHF7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1026.02,
-      "image_url": "https://cdn4.telesco.pe/file/Sogsm-ipwN5TVytNSM-atK9X9g5Tw0Oldfe_2nf-6jONqS7_QdXh2HVMsqnTXxLimiTPyoPd8SNMLwZlfu6ZV9JHeiL_ILFbVjx-0554Xcfv9xeWZTnlis9Iic7XqD-B-cIhFbA85z_sXfg8K9tC0tP775UgIf333yorDjpxoNcl8I4I9Fk33du6rxoecSiAVFI_slFjhZHVK8-zU7gxg7qDBTSeNWBqDs3Q_pTtnKSkpzIDSrMYn6GnLLXqLo5a4xwzyExyysBc5htrCPEccfuQzWW5hln9d8MzWHazu3_LCMKHBqo_gS8aaiGsZKsd6bzAztQV1-MpEYBzsiJWmw.jpg",
-      "posted_at": "2026-12-09T08:12:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T16:05:50.663Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T16:05:53.671Z",
-          "price": 1133.49
-        },
-        {
-          "at": "2026-12-09T08:16:07.116Z",
-          "price": 1026.02
         }
       ]
     }
