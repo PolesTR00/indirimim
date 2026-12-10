@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T21:05:46.545Z",
+  "updated_at": "2026-12-10T21:10:59.825Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Züber Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194834-07c490b4",
+      "price": 500,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194834-07c490b4.jpg",
+      "posted_at": "2026-11-26T19:48:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T21:10:46.370Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:10:59.817Z",
+          "price": 500
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Haluk Aydın Kuruyemiş Fındık İçi Kavrulmuş 500 gr",
@@ -3465,23 +3482,6 @@
       "price": 507,
       "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
       "posted_at": "2026-11-26T19:48:37+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:20:38.551Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:20:51.801Z",
-          "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194836-d537e52f",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194836-d537e52f.jpg",
-      "posted_at": "2026-11-26T19:48:36+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-09T07:20:38.551Z",
       "coupon": null,
