@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T17:50:54.430Z",
+  "updated_at": "2026-12-10T17:55:46.237Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Homend Grilliant 1341H Inox Gövdeli",
+      "url": "https://www.amazon.com.tr/dp/B09X5G26RP?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3183.18,
+      "image_url": "https://cdn4.telesco.pe/file/COa38YHZNZS-dI0lNxtLaBwXBqOHrbZ7vWUA6Htw1G3grw2CSg17c1O4eA0dWwtoWhtsWktiFUdJKj9BT9rInIuaV2AjHV698BGiudhXun2mRj59QFCJrKisl--rxhDa84sI8lSByxQ_Gu6sJnStJS_U44vIcmVkvX6DqHhvWTXYa4bgnOmjqgbfAFrq2bbzw1RvgDtKYPGQEiKgT4PXYK52VTaG3nsS9sn6poOOfhQYHjV_Z2N0C1PS_VOdJvMcEn8b7SELw9UDy3EnK5IJCkNRLTirxNCbvY15S133pIrpeUXnXnGlYTOlVv2DgzlmdEQrz3RrW9RfzgOBHnlbNA.jpg",
+      "posted_at": "2026-12-10T17:53:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T17:55:43.223Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T17:55:46.231Z",
+          "price": 3183.18
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Dyson V15S Detect Submarine Islak/kuru Kablosuz Süpürge",
@@ -3474,23 +3491,6 @@
       "added_at": "2026-12-09T07:10:43.486Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "TCL 65T8D 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125133427-a9055aa7",
-      "price": 44,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125133427-a9055aa7.jpg",
-      "posted_at": "2026-11-25T13:34:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:10:43.486Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:10:57.034Z",
-          "price": 44
-        }
-      ]
     }
   ],
   "coupons": []
