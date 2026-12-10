@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T15:01:22.310Z",
+  "updated_at": "2026-12-10T15:05:53.663Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/QXQciwxjfYg0",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/YoOGTcvrp3Q8XmWi5ODhjqIFOAojO59uk3UpkewcIcb0wiRs4lSrVQYG3WhJTB6KJ8rn89vf0wYce2WhgXMLuSQW5WvB0-Rp6tjPAYuVBQ183AKXsgIvoKO35KDU-TA83aBGMPHHZoZlC4Q5kpwku-nkk-cEA5jL4mKYaAtG4mb0X2dFUbTdrb4gKBkCFZwEGIrKq0ZxkEgjCkMTTNGPdgPK-ovqK3KACxMSzUFEI-ADAW437CIuQOm766a732oHF2_Z4ND6VQk7z8LxukRRVAyUNIksVWpPXv_90CYspVAg3Y3tbH6i3Gcn15Qx5RvqxJoVrzl-e6ow6JGezAc-VQ.jpg",
+      "posted_at": "2026-12-10T15:01:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T15:05:50.647Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T15:05:53.656Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI Maestro 500 kablosuz siyah kulaklık",
@@ -3457,23 +3477,6 @@
         {
           "at": "2026-12-09T07:05:48.767Z",
           "price": 1274
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ONLY ONLEMILY HW STR ANK DNM NAS997 NOOS Kot Pantolon…",
-      "url": "https://www.amazon.com.tr/dp/B09BNN87RR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 308.66,
-      "image_url": "https://cdn4.telesco.pe/file/Ob9fVFXT5FV6JV-YcT70uqBXS56KVNvLgs7FB8Lm715Kk88qiBz8ei3L8LUtTCcsh6Ck2goIwE5GU-6QWWYIrFMT0VdzuvXLmfzN9Gep-dIPyff5uB-pYGB2wbZOO_WvuKMMPT1rXRnWoyP-ml8TuhTaSDSRjroSewlLt3l_rDVbe89io4NvyasrJOC1FRLGUCbJgbHfmTy2ve_ekhUzgFYQ810K2vCsU9Fxab7NYYHJO1nRBEHXy2YlfMKreZMk8QqBzP60wO3Ez86hULy7L4szOolhJBo1czMHZFTBS4pMd9yMfew3rXouR-QO_K_9voxSCejtAHnzQC1Rl9LMvQ.jpg",
-      "posted_at": "2026-12-09T07:03:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:05:45.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:05:48.767Z",
-          "price": 308.66
         }
       ]
     }
