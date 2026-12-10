@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T09:55:48.561Z",
+  "updated_at": "2026-12-10T10:01:17.814Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Einhell Akülü Somun Sıkma ve Oto Hava Kompresörü Seti…",
+      "url": "https://www.amazon.com.tr/dp/B0GY1QJZND?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12246,
+      "image_url": "https://cdn4.telesco.pe/file/Tv2dY6CMVF_pzDvE-YtaihU4tXznjn56718WvQ6MWlWVsxHPndE4yCllu2WlE8PA6rRU_PWJK6geBk4aRKVSD3dwI_o3bixzpiZ84SosFahpG2C4AGYaAVwD4c2ZO11zz4Zjn1dPTwxwXsy4p7YBZ4GrQviYsLfq8cSBI3RPaMt8buXUAPfbPKTVjcGtl5K0dnV9HXWUWWnK8m6BL784n4aTA9C5fDUJz1wMLi1Hev-AI0LacpIUb82dGUNjZ5zhwH_Dm7QC77eGjlYbwrDX514A4ci6dwODZQMsTk08zZAnSbJQp8FOJ6s9e7eDDY8ZqV_lo5uv4VKtn8WpStp81g.jpg",
+      "posted_at": "2026-12-10T09:58:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T10:01:14.790Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T10:01:17.806Z",
+          "price": 12246
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Lacivert Sweatshirt 0S20172-70490",
@@ -3457,23 +3474,6 @@
       "added_at": "2026-12-08T12:35:40.906Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Listerine Total Care Stay White Ağız Bakım Suyu",
-      "url": "https://www.amazon.com.tr/dp/B001ECQSEK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 129,
-      "image_url": "https://cdn4.telesco.pe/file/YuSH5NXuojcSa9sZd4NyNLPv5tWyWNruvTsSSIWwjPHYIfrWEjEXu2M2oqfZPnadythKFuzR69d_gKcFYjJsbSv8IyuVeewiNachTaD0cVWl1jReeYxX7fOLL4nBKzz_VTfEK6tzEwDsGexd3koKHQEiUmYXVoJiLBby5NCu8zZSK912WYOYL8DCVliJNybH4-jLfBu-6ZZnzjYUR2mFxYDrFaqBd6dOKucSGf9hEdDPydt3rptLqwtD91ifUTdkypj0SsAMc1TlvmC-tWvZUyWYJcuByCTMWQmUZ1sjOMZjuhCfRPC6rawLrPGzy84TmiBleGVSSOqRR54Ae19h6w.jpg",
-      "posted_at": "2026-12-08T12:27:07+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T12:30:59.977Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T12:31:06.218Z",
-          "price": 129
-        }
-      ]
     }
   ],
   "coupons": []
