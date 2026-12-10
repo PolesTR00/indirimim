@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T12:55:47.421Z",
+  "updated_at": "2026-12-10T13:01:26.853Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Birinci Süt Tereyağı",
+      "url": "https://app.hb.biz/uVFNoLUeDjKd",
+      "price": 412,
+      "image_url": "https://cdn4.telesco.pe/file/hAwxoo5MVjsteUkNHr6C6KKhKwoSnY7Ae7KM-Gr1lUaqVABc_kNKB1IMDDdixi9fSKmAYxIGls2jZ5izoWYT4oYDe42737lDdcNcPtyZItydvRRQ0O-sM4nxcaW-y2sDyPx7AtJbnCpfDPlTFjSQgoBolHvISKOuSZrUhlynsuPJw25Y_1s0Zy9dR4uO71tcTIuYblI3Z8o3fiHZcGEug1vge4mfGOsuELVjhCmB7bcdtf3LfwQ7chif-Xx639SiJsOEJQ-dsjMlQ_DQP7aqasdhfTdnFJ_AwAsUp6d0UN0TFETK-nz94rzLtpa9e4CTwgaHoKW_kMLa06sZm24LBw.jpg",
+      "posted_at": "2026-12-10T12:56:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T13:01:23.840Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T13:01:26.848Z",
+          "price": 412
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GIGABYTE VGA NVIDIA 16GB GDDR7 RTX5080 AORUS XTREME…",
@@ -3442,23 +3462,6 @@
         {
           "at": "2026-12-09T06:05:53.030Z",
           "price": 11603.09
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Fyk Kids Fermuarlı Kapüşonlu Kanguru Cepli Düz…",
-      "url": "https://sl.n11.com/n/vDhAdHF",
-      "price": 1020.99,
-      "image_url": "https://cdn4.telesco.pe/file/LmMFNL8dh79sIYt5BIc3_ovtwqmstUKP59szrnFmTQ5UMl3SeJJr-gkkSmHprg3YdxyqXkrZMQ6aCN8bwk2QHjKYE_iPXJwrGsYW2T-l94dLtxx3B-mBjkYOSaKKCcI0NNFnkbMeKJp4a3smrLhVv_D7vPXFwdpH_TK8-USNp7TndHvNKEy1icF5r2WoKmrnKEv8I9nRmoHoWCqaZ3JQXnt6H6gQ-UejA_hyJeTlsgY7sQrwNplvR11aIJ4AghFqtjiFmWgNxCYT9Xi_v3BTHQPS37S8t2NarPhKze7sn3yQLmgG0L1XHUE26LhJ0nmFOj4H_8noR6Kbr6A7VWDxGg.jpg",
-      "posted_at": "2026-12-09T06:05:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T06:05:50.017Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T06:05:53.030Z",
-          "price": 1020.99
         }
       ]
     }
