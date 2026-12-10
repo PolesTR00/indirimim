@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T16:06:55.726Z",
+  "updated_at": "2026-12-10T16:10:58.603Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bissell CrossWave C3 Select Yüksek Vakumlu Silme ve…",
+      "url": "https://www.amazon.com.tr/dp/B0BMV2K3B1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13742.1,
+      "image_url": "https://cdn4.telesco.pe/file/drOErvn6V60GlzsNZDbNyl7TcedPdlMF5C8wbt29PhxM5Lr8fOufQ8q0BBL-wWRtvgqM3VZxXoGR4gCr_I70iCt0LfvHjVZwbwVtpdEMMxZ4clFnfES7ctF0ccVwQfeuRf7j0ZFlVftOm9srnjmV7ztn0RPMAGBCSOG6u0sfpOVftFeGYigDkd-3BjS-kTC_DIZCVVwaasOOIbkw5vYBBCynchjoI974u1_u_8EHVGpzJYkXHRaaT65-itCk_eIfo6JYMsJf7R-jq9Ld6o4GTgi8_LEq3g3R085Qz42vPBqa4aRNJCl72qXn0XW4vIvOndAhMg5HFmXIzLlPo0G_hQ.jpg",
+      "posted_at": "2026-12-10T16:10:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T16:10:55.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T16:10:58.597Z",
+          "price": 13742.1
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Puffy Trinity Wellsoft Tv Battaniyesi",
@@ -3469,23 +3486,6 @@
         {
           "at": "2026-12-09T07:10:57.034Z",
           "price": 19499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
-      "url": "https://yakaladin.com/firsat.php?id=20261125122559-76601e6e",
-      "price": 845,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261125122559-76601e6e.jpg",
-      "posted_at": "2026-11-25T12:25:59+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:10:43.486Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:10:57.034Z",
-          "price": 845
         }
       ]
     }
