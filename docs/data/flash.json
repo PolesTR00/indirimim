@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-10T10:15:55.911Z",
+  "updated_at": "2026-12-10T10:20:56.124Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca BakeXL Reçel",
+      "url": "https://www.amazon.com.tr/dp/B09VXWR2MH?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3908.04,
+      "image_url": "https://cdn4.telesco.pe/file/iBr7blsLAr5s0PGMVMtmp-4OLXp0SGOR3QfS2SmWfuykykjbrWi6ZOL1kX9OsB3HapEVhKke5rxg8qarbjVq8caEJYR1TaX_hgdUJ4hU_zWCTit_Ecn-NMPA5Hs4s7iYQs1fzBewy4d2jOVgymCBzpz7fqgkFxZmfYvKWZ9edAgYGw8KCXV8KMI2eMfxpBo81bmgOkUAb92OnGH0vUYYgq3_eYlLrhWM9ItQ7Qu8kQ6p1xeSNUa7Gv_h6ZHC4mMMHYNOxxkUkFMdYejATASN7Cy-40Gs9Cml2T3qDM3RZDF8dX--IcX-51smV1xrXca06PtX_rWuwBgvoTWBq0kntw.jpg",
+      "posted_at": "2026-12-10T10:19:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T10:20:53.107Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T10:20:56.118Z",
+          "price": 3908.04
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3000 Serisi ProBlend Crush Teknolojili Blender",
+      "url": "https://www.amazon.com.tr/dp/B09CTWKTH7?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2664.55,
+      "image_url": "https://cdn4.telesco.pe/file/N7B7yoSDnOHA7b5g7iCC9yX857uREhN6lYfIGxtHlNyb62tZFfnvR_mv6D6dRq_mAaf0lqgeslqiPW9FTrnDqb7d4vjzDiQiMf1zDvde_SpOV6bVIw_0UwswnfjRxsl4N6d1qbyoA2sgwqSH_eZNFOTVgT71wwuPKje7tcvCIsqIiVtXrcS3Hl9YDJlixx329ClOC4BtCZ26l7ILNCjsIjkO3mtPCQy6itR09GaqUOvXh3Q3Jyp0CYdtdd480gHsEYCNzxQpgoXLCVWmjIuF-U2dXU7rf7O5WgDvzZ0BfQsf-L8ZiPLggqlufl48qGhr-iqtvuZXV65Awq6dkCNHGw.jpg",
+      "posted_at": "2026-12-10T10:19:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T10:20:53.107Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T10:20:56.118Z",
+          "price": 2664.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell Akülü Somun Sıkma ve Oto Hava Kompresörü Seti…",
@@ -3445,35 +3479,6 @@
           "price": 999.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Emotion Ocean Fresh Kadın Deodorant",
-      "url": "https://www.amazon.com.tr/dp/B07L7HGDL5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 56.5,
-      "image_url": "https://cdn4.telesco.pe/file/B1tptw6dVCfES2eoDEFExqGLSiEEKr3ov9bBtqW_ECBbZljFyFs9toSj1Y-HWTaFlr0eZkMATqD7qDIHy1-4ck33_us-i9Ok-_ijE5VhPukInIOrtQAo6SISc28sN_RiUYgayfKLveiqTi9sTENQ9Y2wGfJhc968lecOHiQ27DoysUounuYXBPSH0_2AaV-9vI8oYpKy7iLf4nEuaxFwvmKMi1s2eDRO7lFImDf9CAWo1XccGZGsq9KCJMbGHUIoXW_BYhfJHMhfI_O8DoRNldS6pAM1VF1OA-QlmUcopxCRtguqc1360KVMiqdp_Qj9f-a2Fe2E9bnAMUSPDUrpFA.jpg",
-      "posted_at": "2026-12-08T12:34:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T12:35:40.906Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T12:35:43.921Z",
-          "price": 56.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI PRO H610M-S DDR4 II SOKET 1700 DDR4 3200",
-      "url": "https://www.amazon.com.tr/dp/B0H7XPQWLZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/lqEN11Nj427IJMIHk0WRHsaLV7heqcxL_oVeREVVa7Ogh7NqC5-2TR8frs6eJtw68mSnYWQI3AyAwo1yTIfhx7m8Cu01sWHAm0nGTMIV4x3-EpjDnLk_2TJvrRRKWADblCPZMVWfeAOBBbQQOfRvHgfr6i68EbeeNJknw8pelyRdninv6qwOUnJ4YuRh2Q-ZvI4QZjUsKrM6GYNjrBPq2iq2Yw5JlU5BGvU8fCY0AB33aCfjf2B_SlBIwovQrE6qvicwl5pMPsNYjnq-QMjufq1OUCA0lxHEBNJP8kSF2yg9rzwus3E4q-7-yXDTprF_-kbCsEduaF51W3462dcujw.jpg",
-      "posted_at": "2026-12-08T12:35:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T12:35:40.906Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
