@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T15:05:53.663Z",
+  "updated_at": "2026-12-10T15:10:58.369Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Technic NASA Mars Rover Perseverance 42158",
+      "url": "https://www.amazon.com.tr/dp/B0BPC8W2GD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5317.02,
+      "image_url": "https://cdn4.telesco.pe/file/GZqkYTDu9FVg26EijvIXd_PSjeGfBHyUCiq3d-2dkxWGGrW4RBSkrB6eEgRF0nzX1NFQeMEYRUTMwgJCryhO5SU5ZOVVw0qb1bR_KQ6G_CkI9DaD4iwW_e5prdyZWIQr6qs2IzzVhiHLagUe3n6cza2lBYl22CyY7ablJpf-b8AtCBQyOMEO_5jXzvENf4aZUeLO7AgSkjum3IP38IPcGFR_YSUZW7LAzItbautt8IwJ-1W3yB5tm_shDc4hScW2w48yLYP0KMP_wxiWE6Psz-uXLx1NTsLJMM0LftkMkv8pRrp0S5XbkrmpcdxLOzaXOiae8AEY_fBgLd9S8XlvRg.jpg",
+      "posted_at": "2026-12-10T15:06:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T15:10:55.351Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T15:10:58.363Z",
+          "price": 5317.02
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3460,23 +3477,6 @@
         {
           "at": "2026-12-09T07:05:48.767Z",
           "price": 1310.31
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Superga 2708 HI TOP AyakkabıKadın",
-      "url": "https://www.amazon.com.tr/dp/B0CVB9WZ9W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1274,
-      "image_url": "https://cdn4.telesco.pe/file/iiCKpEtdhM7XuiDDpllFL4Crz8-H6BHzXD3Mii7EqPjeR2VWljR-8oO5ZrvqB840DU5fqHDJPv7WW3xnrnMhXWam5r3DZJk5LAHecz6L4lwWHd_RELHmEL28rN2U6RlahmMrhTRD0_0pL652SFNJ-pqwB51MU4XiTP0UIJCQLK8IjU3A9TA3JhCSQ_HdOv--ivn1Pe5C9j5HzkxbzZhVMwBc5KW5I-pmjP7X8FmgF8SxIHqW9ftHxNMy1PZwYHCfX3i93BlUmwi-9YHVlM_RIpB6HUtd7B71VV2xptMOBt-934EIDZ1am1KdIkTh0e-HU5K1foSPKI_oaSyPzzhNqg.jpg",
-      "posted_at": "2026-12-09T07:03:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:05:45.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:05:48.767Z",
-          "price": 1274
         }
       ]
     }
