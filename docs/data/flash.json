@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T19:01:29.626Z",
+  "updated_at": "2026-12-10T19:05:50.221Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126133039-9eda6f9e",
+      "price": 369,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126133039-9eda6f9e.jpg",
+      "posted_at": "2026-11-26T13:30:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T19:05:36.709Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T19:05:50.215Z",
+          "price": 369
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Acefast Kablosuz Masaüstü Hızlı Şarj Standı 22.5W…",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:15:54.658Z",
           "price": 389
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nespresso C62 Pixie Kahve Makinesi,Titan",
-      "url": "https://yakaladin.com/firsat.php?id=20261126141200-1771fb66",
-      "price": 7289,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126141200-1771fb66.jpg",
-      "posted_at": "2026-11-26T14:12:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:15:41.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:15:54.658Z",
-          "price": 7289
         }
       ]
     }
