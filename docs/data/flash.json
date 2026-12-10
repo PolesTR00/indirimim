@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:25:56.657Z",
+  "updated_at": "2026-12-10T09:31:34.046Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3076,13 +3076,18 @@
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
       "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/DQFmYt4wrKouqK97niZTqTzkMBYLRaULgs6_OyWAyBBrPV5G7qJB0mWHav43nF8AksFUVWnU2hlv1juN1urQ4BZMCK7hvDYW0zEVRzZQvx1pUNH-yRO2MaXZvT3mcPNkqEpac7FAeKIyRtdT5vbqzbdIlicOEJlaS2SBtrfB09rlfp8w75Kj7s9XhiU0YCM7Lr4lzrc7fzeZsUiuhWO-ND7m522k9UwpUoHERaSmw6Edla251I9RUySRIMWI5Ijq8J24OA221t6clSAVE9phUsziwsfYl-w6WqdaiN7RJ3pkP3vNQkN7HSXua98g_52XdiZp6T6dk92mUIcSPwcglg.jpg",
-      "posted_at": "2026-12-08T19:16:13+00:00",
+      "price": 1485.96,
+      "image_url": "https://cdn4.telesco.pe/file/hj3HC8MMm83LACoQOIgUrqZ1oUvPHeXMZrI_ITlJDd4XYdwHyO-ehRfeWXy5pLySPg-CMx7Zg4WEGX4cRYo6whxL99JPP7L4HsBC41mo87re1TSfr8uZdDSIEnihS1SdRlymHDFIqk04IlIjA2C_ke5szaXOySj3rI54Z_In5WAhCWHYN163rZu6dfVqGf9L6N7TeE4kd1-jx_GC5gMs2dmCf8adj4Pn-ax394lSZh5UKLUmgW6MegewY2xIowmV9Qd_B0d0zj0nhJ8QwscjpTuEAp_KxjpjFV_9LXLFizZCBfgoEbqP3VWEoyVfUFlPRLZxC1HqtBuR1AgZsHyF1w.jpg",
+      "posted_at": "2026-12-10T09:30:25+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-08T19:31:06.085Z",
       "coupon": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-10T09:31:34.040Z",
+          "price": 1485.96
+        }
+      ]
     },
     {
       "store": "Amazon",
