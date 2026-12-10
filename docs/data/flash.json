@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T21:55:57.494Z",
+  "updated_at": "2026-12-10T21:56:44.867Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre…",
+      "url": "https://yakaladin.com/firsat.php?id=20261127115811-a53c45e4",
+      "price": 11499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115811-a53c45e4.jpg",
+      "posted_at": "2026-11-27T11:58:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T21:56:31.437Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:56:44.861Z",
+          "price": 11499
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mager Işıklı Vidalama Şarjlı Matkap 27 Parça Set Çift…",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:25:51.353Z",
           "price": 620
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ninja Detect Blendsense Power Blender Mutfak Sistemi",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115812-a0d3e8d5",
-      "price": 11999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115812-a0d3e8d5.jpg",
-      "posted_at": "2026-11-27T11:58:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:25:38.309Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:25:51.353Z",
-          "price": 11999
         }
       ]
     }
