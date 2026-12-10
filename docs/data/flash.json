@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T13:20:58.587Z",
+  "updated_at": "2026-12-10T13:25:47.338Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu Çerez Tatlısı 3X720 gr",
+      "url": "https://app.hb.biz/jb6ESHgAbJDL",
+      "price": 277,
+      "image_url": "https://cdn4.telesco.pe/file/WHutWpSzMFongKIr-maKM0j5S0PdWVrP9biajPT4XuV7frA55vmbbK-D3ciPQyMac11M_3PcOwgfEVmeAAVZbyCBzUpmtzeElwh1W4ExYQs3GpWbEr5vs-4sAWcfqjdadKCdCZ2GN4hEAoFBruOz0FmqyjPo-6OPpLKv-nEndpOJbgFS1xNV5CJDqe_cuUIpIBxj6YjrhhMLtyOXs1dPqXK57dwGY0of7W0Lf_xpsPDj6MT-9BKgo6cJLFzoV_oIao_kpfMOCCTZ-cWNOzSixqLp9ytvwBgcPsnZD4dG5rwq_2NtvIArIIamcL3VVTvQ2FHYnwmTv_ArDAAiviVJ3g.jpg",
+      "posted_at": "2026-12-10T13:19:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T13:25:44.326Z",
+      "coupon": {
+        "code": "SEKEROGLU250",
+        "text": "- 2 adet ekle"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T13:25:47.333Z",
+          "price": 277
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
@@ -3451,23 +3471,6 @@
         {
           "at": "2026-12-09T06:10:59.725Z",
           "price": 8764.31
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sirma Doğal Maden Suyu 24x200 ml",
-      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 6,
-      "image_url": "https://cdn4.telesco.pe/file/rkuWafN7xD_tycWucmNiMAlv-Z17NQy84WcGdMloTejvFooW79TKIlsOCrju3TIvBQetlBQt9-V--wgooKVYFzM0OUeW1CkfL_wh23mHCkGRQXySS0FxZm90Fx694pn1M930zJu65csVWXRqoK7s4FK9I_VgKka2i4EPf6syTw1zyThTMPT0l3hBhljgg3KwYirfXwaJsbYGAgt8xgDSalo91O8lDcIVhU9eRVyGOsmRwG-sZQKHe4uCY1cP_Vwo7ZQ16EYm1V1lJCpz6JYmPUinMzZz3kNEyFK52-NERdwz9Ve1QNACm1AvlnKeT8AB-JGlxCtk9oRn9Xm2F567hw.jpg",
-      "posted_at": "2026-12-08T01:35:14+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T06:10:53.418Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T06:10:59.725Z",
-          "price": 6
         }
       ]
     }
