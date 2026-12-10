@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T19:05:50.221Z",
+  "updated_at": "2026-12-10T19:11:00.183Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nespresso C62 Pixie Kahve Makinesi,Titan",
+      "url": "https://yakaladin.com/firsat.php?id=20261126141200-1771fb66",
+      "price": 7289,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126141200-1771fb66.jpg",
+      "posted_at": "2026-11-26T14:12:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T19:10:46.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T19:11:00.177Z",
+          "price": 7289
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:15:54.658Z",
           "price": 393
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ds Damat Regular Fit Erkek Siyah Pamuk Karışımlı Triko…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194814-e85af242",
-      "price": 389,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194814-e85af242.jpg",
-      "posted_at": "2026-11-26T19:48:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:15:41.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:15:54.658Z",
-          "price": 389
         }
       ]
     }
