@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T23:45:54.728Z",
+  "updated_at": "2026-12-10T23:50:52.781Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
+      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
+      "price": 405,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4.jpg",
+      "posted_at": "2026-12-03T19:03:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T23:50:39.740Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T23:50:52.776Z",
+          "price": 405
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
@@ -3466,26 +3483,6 @@
         {
           "at": "2026-12-09T07:40:53.859Z",
           "price": 949
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Rüzgar Geçirmez Taşınabilir…",
-      "url": "https://app.hb.biz/5RxYSDRb0iL0",
-      "price": 1254,
-      "image_url": "https://cdn4.telesco.pe/file/EhKhebRyCfnuXhNJYv8Jf1VGrcSKNvoIvBtRzfmWF_2pp8jzBSZcaX_AvUUCTp30w9BZ9Y8MDER71BqjITCdjzHtKN_C_hqF6JLoJiczwcDRsrhbB23_c2JGC39uDguiZxR1DLBfMxwmHQdGVrdxroOmQQA7QNQnFhSysljJunRop0bTTo2DVHhIFhq1IFq6LonKkeY37zHJh9gHZy89IhWKMCH8mpGcSeaUyjJ8SDzVj_iWMYXcglHMRK4Q6MqjO4RkK_6P6K8w5HdsF130omR1cgAktnMT4x9nt_7Jh3pZMHgJycVaoY-_HZVjUUA_BtzPGgyN7CvhgrjCm-tm5Q.jpg",
-      "posted_at": "2026-12-09T07:34:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:35:45.265Z",
-      "coupon": {
-        "code": "BUZ500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T07:35:48.275Z",
-          "price": 1254
         }
       ]
     }
