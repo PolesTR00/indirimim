@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-10T21:20:57.719Z",
+  "updated_at": "2026-12-10T21:25:44.814Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Haluk Aydın Kuruyemiş Ultra Lüks Karışık Kuruyemiş 1 kg",
+      "url": "https://app.hb.biz/ys0qWBdMASDk",
+      "price": 689,
+      "image_url": "https://cdn4.telesco.pe/file/hEEDpyt7zjcNfk2m8zrUR27ietWSNSxWbmxrCa1J9dE2lTryRQcNnoW18KQq1w--HDJrBPpTF4gJReom9TpiYiCkkfbVZ85GXZDYTC3bh99JzXuY_GziSt4mXAflr-9uolibfnZD7n5C2Rfyfw3Zr9B4YTvT0y3XnW10Wsffd60JN48U_DMJ1sqWX-7AtYiWr7CglreJLr1o-l3oLDLrqBJVtvhFGYj7AtCO4n91DvEXEp3XpbUnREm4a4fBs47OdNAOZ5ObNEMRaKg8iGZBPmfNCMIndOgxX9BAbck2cRJzIU2O0A7rKuF6l-GYbAZF8ZGdFq7pbQQCiSapeMfqFQ.jpg",
+      "posted_at": "2026-12-10T21:21:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-10T21:25:38.576Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:25:44.810Z",
+          "price": 689
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Dynamıc Walk Mini Koşu Bandı 34X79 Cm Minimal Yürüyüş…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194838-124fc9c7",
+      "price": 2990,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194838-124fc9c7.jpg",
+      "posted_at": "2026-11-26T19:48:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T21:25:31.438Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:25:44.810Z",
+          "price": 2990
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
@@ -3455,40 +3489,6 @@
         {
           "at": "2026-12-09T07:20:51.801Z",
           "price": 70.32
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo 2 Pro Akıllı Robot Süpürge Siyah",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194855-826725db",
-      "price": 38999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194855-826725db.jpg",
-      "posted_at": "2026-11-26T19:48:55+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:20:38.551Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:20:51.801Z",
-          "price": 38999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194854-22863f0d",
-      "price": 32999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194854-22863f0d.jpg",
-      "posted_at": "2026-11-26T19:48:54+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:20:38.551Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:20:51.801Z",
-          "price": 32999
         }
       ]
     }
