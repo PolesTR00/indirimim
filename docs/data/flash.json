@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-10T07:40:53.227Z",
+  "updated_at": "2026-12-10T07:45:53.436Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy Tab S10 Lite",
+      "url": "https://www.amazon.com.tr/dp/B0FP5JVLPC?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 10999.77,
+      "image_url": "https://cdn4.telesco.pe/file/cuJvvryp7FP8pUdXadbiTkB2H_bijh306wIwujq0WuAAmjVJEY24CZKjw0zebyON6B1TMIl8RjsOq78PfRj6WCTiutRVMkmydnU8E-ogF0mmBET3g10cjiu6VYEwNM30o3Q_mFkPBXWeYnFpZqeGVZaMybqZPHgj5nYYLzaJ2FLrD7AH2c-vuJnCymInW6eebYULcwwgNAHncM92XgziAzn8tP3l32-mF_d_9puphWJ85QRv4rro4Rui_DqCdl8aJZiGF7COSujBpf_Sh_2-N7xDBhxGboAoyhs1O_ZNzg73W2ugaT1OS1A288xmz8-SWseOJTAzWaCrlRrjv-4XnA.jpg",
+      "posted_at": "2026-12-10T07:44:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T07:45:50.419Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T07:45:53.429Z",
+          "price": 10999.77
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
+      "url": "https://www.amazon.com.tr/dp/B0GR6DB9FJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 36425.46,
+      "image_url": "https://cdn4.telesco.pe/file/IRlI0FMqSvnQ8uDWDU2sPn2aQ_-Fl8q7z9L_gHCm6dnUqb-WWol-2wBSFeZtgscgCwJ0k4-bhkCkngW9GP0KPJUbOHIc4nypu3Hslpou8zXcT_OXnPK90tHvjrLOQF_WGWEZ9szFlZnSpQBBuk6tWF5zibUCRw2MloGGH6IWPIQ_p0x_J3THY8sbgk01G1C8UhBLK0Z7nCI1us_hFWbySCsERAiOTOGdZrn35W0VdIgm67-WDGqkEGhJblmlA7kV8mlWDklLY8L57QCPd6iFIfoaGKqz2UsGtEGd7HAB_lhhQo_9l-NlmzpKSISECCqYVOGjDnhLzc-kZCGeMjSb0w.jpg",
+      "posted_at": "2026-12-10T07:44:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T07:45:50.419Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T07:45:53.429Z",
+          "price": 36425.46
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası 6’lı Kaşık Çikolata Bitter Aroma ile…",
@@ -3402,43 +3436,6 @@
         {
           "at": "2026-12-08T10:10:51.778Z",
           "price": 1233
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPad Pro",
-      "url": "https://www.amazon.com.tr/dp/B0FWD8J9K8?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 74289.05,
-      "image_url": "https://cdn4.telesco.pe/file/GaEQ7fCBw0wU5jPKd3OwEILWv1EMBzl7lzkg7SBl-5jFtjhLAtUG82gscB6mclW8is04WvCBknjJkKKdSoegzto8yh95DA7j-TUkOz5CYHxnfGRe4cgToPPj_mhEiegLcM6VlMsZrhUDGAuqCWedMRLnFl-HPpFGZAcCdgt_i4YJPmXNi0ukkd1-fYgfOwug0v9ZMB2kiGD2qt2feZxzhXJ4yJybJrbROb1c46T_iMAEkBiUap5uwq5wkF34oGuo3w2BLf8I9igcZ3MyV9Br80z6hdNM5AtQbc0zIj9IVwYSoqyFPTraHmxK3-j71Jd0UoTzDImAeZcIIGuSE6hqqA.jpg",
-      "posted_at": "2026-12-08T10:06:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T10:10:48.767Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T10:10:51.778Z",
-          "price": 74289.05
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Panço Kız Çocuk Kapitone Kaban Siyah Rahat Kapüşonlu…",
-      "url": "https://app.hb.biz/0KNKpZn1L2WW",
-      "price": 1028,
-      "image_url": "https://cdn4.telesco.pe/file/qs5vtKfgcRIGnCA99Qc0KwcQpone2BuJAAp57o-ikHUU3EZI1JowYChDOlSsCPAn5RLU7eqI3Q0TJkQsH-jd-ui7HWaQAU_IdDr6uFVAZqjXBbuluTWrMBoTQm26CwEPmU8m7jff-cE_wlBMTqnPGEGf-u9v6QE2_7lDYpZpcpHJ_45tJS4Ev1XJxDb3Tuci5OTqc9lqi1RBf8XheZ7ORFT4xwdSqzrqWZUbNGklc68dn_vn_QdZW1W2dFpvXNA-LQo4bjB2f74PQsKA3ckFww1K_sIClrwsHZvCPZaMsiBn4SAexx8GQuFaIfpGJxAdBcQOCinFCCfBCqxyj3KZCw.jpg",
-      "posted_at": "2026-12-08T10:09:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T10:10:48.767Z",
-      "coupon": {
-        "code": "KAR500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-08T10:10:51.778Z",
-          "price": 1028
         }
       ]
     }
