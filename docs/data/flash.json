@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T21:15:57.185Z",
+  "updated_at": "2026-12-10T21:20:57.719Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194837-e8cee6b1",
+      "price": 507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
+      "posted_at": "2026-11-26T19:48:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T21:20:44.416Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:20:57.711Z",
+          "price": 507
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:20:51.801Z",
           "price": 32999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dynamıc Walk Mini Koşu Bandı 34X79 Cm Minimal Yürüyüş…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194838-124fc9c7",
-      "price": 2990,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194838-124fc9c7.jpg",
-      "posted_at": "2026-11-26T19:48:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:20:38.551Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:20:51.801Z",
-          "price": 2990
         }
       ]
     }
