@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T15:31:09.024Z",
+  "updated_at": "2026-12-10T15:35:53.340Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Marvel Iron Man MK4 Büstü 76327",
+      "url": "https://www.amazon.com.tr/dp/B0DHZ5X3K3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3185.11,
+      "image_url": "https://cdn4.telesco.pe/file/sgrYv3Bz4FEmAO6LmPpCzHrPsewb6-ZimGyPM-G5Ou4kcWWHz1ObKnXqjtH6lNSRFOImnppwowRwapkhL7zv-y4bcjqSDm9ldcDiqu6pTg_iJB7qAmi5DIEu8rmExKD5z49VPk3b5SBOpT9Z9tRlhDzW1s4m5JzT2_8NmgWpGGjMvLRCajMs-7GoouZsBA5lSw52mwZGYzTigQyCSWvOCj6kauoFYvXZk_pIg0csyHC2j0OQlU49VlvZ8yJryQ-ItOeCOxrjaiWHFiaAmTD2S4DbADFWmgXv2ix4CGqDeLkLMKHzOkTC-6jOfhNS5tZhMzUATea71jJdxtjRr4GbxQ.jpg",
+      "posted_at": "2026-12-10T15:32:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T15:35:50.325Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T15:35:53.334Z",
+          "price": 3185.11
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Marvel: MARVEL Logosu ve Minifigürleri 76313",
@@ -3460,23 +3477,6 @@
         {
           "at": "2026-12-09T07:05:48.767Z",
           "price": 1384.01
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "adidas ADVANTAGE 2.0 Spor AyakkabıErkek",
-      "url": "https://www.amazon.com.tr/dp/B0FBMGK3PX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1385.37,
-      "image_url": "https://cdn4.telesco.pe/file/TUYwroq8-ZUH4XETQQDxhcXNCLrEQykojSXycISoP7JH6UjBN1hve7quaaNgNIqB8aVUi_1kPETRApltVkkRnmtCSiD3R9rJAzY46muC2yrCLUEMh8qJWjFHaU8BwceM1_qH4E0GR5SwtRGZPI5XxRsNtJvAZnDejrsZg-e_W0cVa7c2OsJegptlrKKSDI8bNBl8Okzt8R5WWpsX5Lx_L65oPEPjjsRhsdIfvzWnk2DLqiS6FPXlGlmKAasxZXqNDv7ORpR1xhl2Qy-ZmHbUZ2QQj180n1Yzg3fzilTW8xDWZ0gMbnzPU5udmwDIohuXBZ2Z3qIJgubrKDMGMVcz7g.jpg",
-      "posted_at": "2026-12-09T07:02:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:05:45.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:05:48.767Z",
-          "price": 1385.37
         }
       ]
     }
