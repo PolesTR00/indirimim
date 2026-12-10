@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T11:41:05.555Z",
+  "updated_at": "2026-12-10T11:45:54.325Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Logitech G G522 LIGHTSPEED Kablosuz Oyuncu Kulaklığı",
+      "url": "https://www.amazon.com.tr/dp/B0F2JFN2VW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7499,
+      "image_url": "https://cdn4.telesco.pe/file/jCLCyuNn52cjVCvem3RrxVfX4gPj0LH5ksNrJHLPpEx5D3A0N53E9bQTuTOffg14_HLp5wzDx6eSB1xzY2fAQlgPoRa0LfXOLFTLml1uik8uZS1edJRKHlqFLbi7cruQPueh2pwg0iZvPv3HkMcr1JxFDlvmOO0ZKi-GIFQLH0qV6P8_cz3tYoYB8QaLl6X0szKMT0zkgyf8ua2psQ5UPQIQY5DUYfrZGl0j0tiLtv6bWNgMn7SAqmGc9qs48mxeSsiXkZDq5ey70Sxzl3w2FRkP79uuGPCJKGQMMOkD5G6A9Sj8tauVH5xTibUbAmqkqTiBV3NEiE2aPvVdCo61Bg.jpg",
+      "posted_at": "2026-12-10T11:42:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T11:45:51.309Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T11:45:54.318Z",
+          "price": 7499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Salvatore Ferragamo FERRAGAMO Red Leather Eau De…",
@@ -3452,23 +3469,6 @@
         {
           "at": "2026-12-08T19:26:15.225Z",
           "price": 2399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Outwell Posadas Double Çift Kişilik Katlanır Kampet…",
-      "url": "https://www.amazon.com.tr/dp/B0F84MTW58?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 8251.18,
-      "image_url": "https://cdn4.telesco.pe/file/g6u2weWPyhh8DegaVD71PESV2nV8hgmpQ87F-HbfsK2m0NtQpLMjZfh138X5e8Xqzc-bnkai6ysGPi542m8Mjjxwr8w_HTxo4RJyss3LOKuY-wNIUNjbS8y-RcMEGPtvxWRYK7pW4aWt06B3IOXgVcjVYolzoz6D96lKpsXo02pIZi9v8NSBlLYsIKVvqRVgClX06U80JXDPAXAcrvt-v49MndbvZU17e1XJmfmboDHXA2k9z_rriCB3IXg-mi2yTj18WQXFsj2oDeL6jkemxWXIqtZqVnItsCbmfvulm7gyyhXoL3H8r5e-rmN1lRYhUK_9VxOzReijqIqHSITyzA.jpg",
-      "posted_at": "2026-12-08T17:50:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T17:50:52.039Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T17:50:55.051Z",
-          "price": 8251.18
         }
       ]
     }
