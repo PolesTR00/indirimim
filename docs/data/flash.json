@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T19:20:52.458Z",
+  "updated_at": "2026-12-10T19:25:50.872Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Özdilek Ditsy Havlu 10 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194816-066d17fd",
+      "price": 980,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194816-066d17fd.jpg",
+      "posted_at": "2026-11-26T19:48:16+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T19:25:37.282Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T19:25:50.864Z",
+          "price": 980
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mert Helva Bayram Mert Tek Kavrulmuş Fethiye Tahini",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:15:54.658Z",
           "price": 484
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
-      "price": 275,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:15:41.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:15:54.658Z",
-          "price": 275
         }
       ]
     }
