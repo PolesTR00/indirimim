@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T23:15:53.248Z",
+  "updated_at": "2026-12-10T23:19:08.952Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger TH 2200/S Güneş Gözlüğü",
+      "url": "https://yakaladin.com/firsat.php?id=20261129144612-958bff6d",
+      "price": 2667,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129144612-958bff6d.jpg",
+      "posted_at": "2026-11-29T14:46:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T23:18:55.390Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T23:19:08.946Z",
+          "price": 2667
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "adidas Urban Court Erkek Spor Ayakkabı",
@@ -3469,23 +3486,6 @@
         {
           "at": "2026-12-09T07:35:48.275Z",
           "price": 1281
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Harley Davidson Colmar 025G100328 Kadın Deri Bot",
-      "url": "https://yakaladin.com/firsat.php?id=20261129145057-ed1a6501",
-      "price": 2159,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129145057-ed1a6501.jpg",
-      "posted_at": "2026-11-29T14:50:57+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:30:51.836Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:31:04.802Z",
-          "price": 2159
         }
       ]
     }
