@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T13:01:26.853Z",
+  "updated_at": "2026-12-10T13:05:46.809Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Servet Rafine Şeker İlavesiz Karışık Helva 400g 3'lü…",
+      "url": "https://app.hb.biz/80vpywsvlBq0",
+      "price": 697,
+      "image_url": "https://cdn4.telesco.pe/file/ZycV37_x_NYxOZJHIvrEyuZJsP0lEz9Nv9gbwdADDTN4Y-gaOAr4NtJx45XaLWMICiaWY5rFpQLa6rBiYg6LPpPtOplpqewn4HpNmA1Tci5wZXQmtWw9lvKTZecdx4zLrqToDKZpVAv-CNxXop1ssjHkTrh7WvqCMDtNTittryQGql8C7uECdsBHiP_a_oPKlMG9jQMXRgSm7CxM90YLU-_l57iq4vTsK8INT7qUUgNj3A5RLnejja6lGK55YSvMvvZ0tbWA4oij2WIDU6VM_A3Lc1THOjc8M5A04zotncER_Q6ay3mJ7aJEqK5G3535pIXFW93saWChCd3FvSS2hA.jpg",
+      "posted_at": "2026-12-10T13:03:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T13:05:43.789Z",
+      "coupon": {
+        "code": "SERVET200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T13:05:46.802Z",
+          "price": 697
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Birinci Süt Tereyağı",
@@ -3445,23 +3465,6 @@
         {
           "at": "2026-12-09T06:05:53.030Z",
           "price": 4440.38
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Levoit LVAC-200",
-      "url": "https://www.amazon.com.tr/dp/B0CY4LST7F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 11603.09,
-      "image_url": "https://cdn4.telesco.pe/file/I19UhLjczUyuT8uDMNUz70db06JE6G5185bqGSycOCQA3Z-2lphljE1uQ3of9oTY5ZgHPL_cGZ14lR42Hpuuh4r2QpAkOZM-HXc3oVvTHzhPdYG_rLJKu7Ps6kJz6jaV7sUgrlWykiJxfeXEn852_stRZrRVQA4Gg6LqlONE9qB6Uo601jjoEQs93Zs0xtzJ3y5JYhkIj1QuDt5uotg_-2aT0PR2WFitoE4cz5JRApQDwA9MwiSWLIOlnDl_sGd9SwACYKr69d0TwLT3DYUKOSaNBQ8SXgXQftNJF7Qd1NIjqbmzZLdw82kqWZN-1lSvt4Lp8UgjuHy0HmFiWtZK5w.jpg",
-      "posted_at": "2026-12-09T06:04:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T06:05:50.017Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T06:05:53.030Z",
-          "price": 11603.09
         }
       ]
     }
