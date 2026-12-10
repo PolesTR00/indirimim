@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T19:25:50.872Z",
+  "updated_at": "2026-12-10T19:31:06.644Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
+      "price": 275,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
+      "posted_at": "2026-11-26T19:48:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T19:30:53.348Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T19:31:06.638Z",
+          "price": 275
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Özdilek Ditsy Havlu 10 Adet",
@@ -458,7 +475,7 @@
       "title": "Dyson V8 Origin Kablosuz Süpürge",
       "url": "https://app.hb.biz/gwN5CCB2qp3x",
       "price": 11499,
-      "image_url": "https://cdn4.telesco.pe/file/AvHuRBFTICDRNDtMLfrN_xpaP45XXqZ4piDgPDFCAGoO9xcRAUMYlQtUIxlJGUX1CpHDopiagpER8uK2Fn8FIWVAS4_Nb1EhXt8g--U-dHSiLKVbG6Km-hrzBBxTEFKt-ptz56rbImZCH71UECXeus-2T-yIpPJ9ubNNlVjmY2Xd8eZ6hPEuS6vRuMmcH3m5SQZzD4flCmOvl-nkCtcHuD1VyM3D9MN86Re_ib7-3XNT-27cCPkJPoJz70JsvsupdHibIoI6ZC6jYbwXr_ANU2yq_gMBCarF2Gfj5SlKNQL5ktqZxPyq0jcFnjWXDJ_jkwHUBZ7Tc-qWR9h1eM6E5Q.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Aq4_iP1mHbNP0PzPHFkvOCM6eyanAmW36Dsb8aDDUDV9RB5TgMQNWRK-3RZPTNAS-Eegj6Cge28Hy4jGDvzsPrkEbUp_psOsQ7I53A-xpVxHu5EbN1Zd4OxJXd9_MhZZ7HZsh-bhGo5EcdoB0GDcltQczD096NoIxU1fAwXgnr25am4CZ-Ary8nEk6U5lRPpDv_g_cVQd5IAXlDXxl-yWEtINFTm1HAfF2BEFthIer9X7Ot4qZgYNzlz0dgWUqxebrFnMW_qNwrcPU9LyBY0A8iUrWfllxsa26pghKe_HZQaCYix7yahBYsoUQUA2vFyNypaCGczTCI-K_CjQUr6Hw.jpg",
       "posted_at": "2026-12-10T14:28:29+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-10T14:31:09.188Z",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:15:54.658Z",
           "price": 1210.92
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
-      "price": 484,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:15:41.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:15:54.658Z",
-          "price": 484
         }
       ]
     }
