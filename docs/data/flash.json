@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-10T04:01:16.903Z",
+  "updated_at": "2026-12-10T04:05:52.742Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Coca-Cola Zero Sugar Kutu 6x250 ml",
+      "url": "https://www.amazon.com.tr/dp/B08YBHWGV1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 185,
+      "image_url": "https://cdn4.telesco.pe/file/GVCla2KYpLt2JIqAXxa7WhKfO4kT_fCV2Oon_enHweKgzVCcSVb699kHRstnWueAbgLGPoJagCe7WQBd0PfZoJO2k-EVCDvetBDITX0HOnsHdQBFiBXduUCTTta7jP7R59FKnOZNUzQ3zDNWUcpaSB0fRd5aR14RHApl-nGTQ9K-TdHTEbXOmsrMLN5nUmLQEYn9e37Qn4qWwXvriAc599Ly_W7O2JxPAheuSOUwGTvArXo7oENv9F0IERILVqxuQubFJSaggJsb9__lpG-__8F7BzQxSp0vEfGBmcG13mBzOpBsGOhlJF5RRKJZ7ZZR2Zj3LJnjpdxZSlOsFYpq8A.jpg",
+      "posted_at": "2026-12-10T04:02:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T04:05:49.726Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T04:05:52.736Z",
+          "price": 185
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Coca-Cola Light Kutu 6x250 ml",
+      "url": "https://www.amazon.com.tr/dp/B08YBGHDYR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 185,
+      "image_url": "https://cdn4.telesco.pe/file/t1tySOS139xA2GThXqewcX6rYmq9wFWiwuK6140qh5qa3974D5saGFZi7Yfyz9awhbeMhzcEacTCBeL19Ul97OqcxNR9bCUGodazbXfpDvOw4GddhtwVdbdMOC1xxO-Uzv6yHA-awC6gwh3MIjkOFV2Kjb8IO8UdhtogOL468KTpslfgad4bjKpWrVCn6JZIjgof8ZL6uWnHYhdC3zXSWS3xkk70A4nLcaNpXpL7qfcPSTBOcpr57vsdcchlUjpPcZyaRdAiisUfQvHUp07dC3SCuG1wN3rHQJP1B9xTPfQHaCKBR9blcdOGYO2BtwuJ4sc7-ntBmJtJPwryirkssA.jpg",
+      "posted_at": "2026-12-10T04:02:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T04:05:49.726Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T04:05:52.736Z",
+          "price": 185
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Çerezza TV Süt Mısır Aromalı Mısır Çerezi Süper Boy…",
@@ -3410,30 +3444,6 @@
           "price": 21988.64
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI MB PRO B860-P WIFI SOKET 1851 DDR5 8600MHZ",
-      "url": "https://www.amazon.com.tr/dp/B0BX6MRR8N?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/i3M5Qi33wue-VcP8fNs0QAtB2LMjV0ktWHrWR2tb8BqVONbJMPhvTAu9Iet6CmEsGQxmvmuZEvr-sv2bQR73DSO_WviJ6YTFB0CqJSxZKzh9ckvuUodsUy5DGyY8SemTUSR5G-B5H-VD482IFH0DDZxHrQ0MN6-QQoFlnQCS9UTA8WSSxE0jps2bIs9nBABJz7ncqgABy2eBe3c-pv4j2Gz8jg6n_cAe9IBkwWUx7FeUU7gYdCXonpShTGkV5ZMy6J1FfupAXQxcvVrOeo0ASGKrUeGRskS60GuxsNLiAPPIoTG1t5vGFW1_13i4AaX52emFabrs7kaLATG0Ns092g.jpg",
-      "posted_at": "2026-12-08T09:50:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:55:42.276Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Canon E414 Çok Fonksiyonlu Mürekkep Püskürtmeli…",
-      "url": "https://www.amazon.com.tr/dp/B06XGHTP9Z?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/QB7jhdwwiZk5S0e3Z5EeVRhYEij2iZKhT6sgQDHJgKWWfA--rY9V4cZ7MUYIfu5EGYLPMBfHCnRUa1xN5uG3BO59rzhpyf-vPZqp-Vm6OWBacuk-FfptnMoCcEIQDU6e36qIDWdGYJVxRQA9q5pIqYJO1VVgYrqv741IxuEZBoGlpyvtgUQU39ZeaETcBZI_V8LeL-YV3pPLAGpgbq2IVm3RZQFVJFnubozILsxAqMZMvIZUQzisFjBai1bCHkIqUGSxM3PkBMROBkFUhEVMhtNPTcfrmw0w8vQQM68NDqUsAukQAyVbuBSHn24TFEJcUF4M_kSJRGlhXHX48vu8kA.jpg",
-      "posted_at": "2026-12-08T09:51:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T09:55:42.276Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
