@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T21:01:18.422Z",
+  "updated_at": "2026-12-10T21:05:46.545Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Haluk Aydın Kuruyemiş Fındık İçi Kavrulmuş 500 gr",
+      "url": "https://app.hb.biz/cB40hmL3xEui",
+      "price": 261,
+      "image_url": "https://cdn4.telesco.pe/file/rnxtPbKe7lMtxEbiodKqH5M2_D31n0YwwGqpDisoew6g99VBV3kRGPBd7NRxwXDYH13zhSl1TBEY2BEdOO4zCtr_ee10kwWl9pQrMiZZGbVKjJoBtp2kGAa2C_K7AjrSZc-bIKJ7oJnG77AIJc6CJvrQlYjHrcoDvhyCNMBoC6adQIsTkkd_xqcS3ZQxdSCUZa4YilqwkxJwVGhEFr3Tr994fLnppg_3v-J6q6LWEVVvaQkBBkOtn4ppGWxVFaAN-rKkuFNKC4QjA9LIrorHT7X-XT8KBFmU8RwfKdZinnQTIC_HpNlKlgRllYgiEwITKLdQwm2WmhUgZlP4lLsSNw.jpg",
+      "posted_at": "2026-12-10T21:04:49+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-10T21:05:40.285Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:05:46.539Z",
+          "price": 261
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:20:51.801Z",
           "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Züber Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194834-07c490b4",
-      "price": 500,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194834-07c490b4.jpg",
-      "posted_at": "2026-11-26T19:48:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:20:38.551Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:20:51.801Z",
-          "price": 500
         }
       ]
     }
