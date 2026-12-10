@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T12:20:55.336Z",
+  "updated_at": "2026-12-10T12:25:45.672Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Cecotec Cumbia Power Espresso 20 Barista Aromax…",
+      "url": "https://www.amazon.com.tr/dp/B0763N7WMP?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3325,
+      "image_url": "https://cdn4.telesco.pe/file/c8fx4jkz30hqenjkxpA50mm5_1KQVHh814xbHS9tKPSuyOrJrh-3dyZT8EBKO_-QXEqxbAiS4t_O7zjNG7jkuXi78cFBVIKg_Z1AvrTFkjjnAckNqS6WSWB67vRbT-BWNQ9tzTCcFEcCrX-TxdOT87PwSDGKAwkhFwpoC1ZHRgVg3zoBjTm9VJmQcYLIB_BQjhgj3unMjy7Yi5kyW4ji5l8TlqNvWUkSjPgAcFk-AnOwUXJlMgCEiseJEPuCmGyFmHpai4YUE80F9JC8KkvpWymcrhJhMOvf1s4s2fxt8ddEjRLoA89MMPkftAF7eSXFHWw3kz0YNkzQgoN1BiIzhA.jpg",
+      "posted_at": "2026-12-10T12:24:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T12:25:42.661Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T12:25:45.668Z",
+          "price": 3325
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
@@ -3442,23 +3459,6 @@
         {
           "at": "2026-12-09T05:50:56.557Z",
           "price": 4461.91
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Viva Collection Meyve Sıkacağı",
-      "url": "https://www.amazon.com.tr/dp/B00G59DYI0?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 2470.3,
-      "image_url": "https://cdn4.telesco.pe/file/K2wLyj_ycENm8CC5DEruAAtV0ZFWbALD6QtntjZ_iVmBK8SpFmhOQBQ-CdKlZcK6lhUFUaSRlG-DdPUD-Rd4dcvB5bdVx3Frc_iPYCAWfTguePG-_phZIWaTokoehLBq-jI6HgsGYoQlm_T9kp4FwbWKljvtI6CKpI5jk8zyhsXu6Z6_PfiWiuKPy3U4ecivD8U6QTuAdeKyqUIk8ClndZp2mr4p6BM6jEarBCSqQwDI7TLNN7Xav6vUk_n-UBczIlV0qPl3IEkiaS7xY_wqQEiaggzALLW7BT75PaFxdKm_AfOu4t5D_-xwGVa-w5DKQewl-aZ8u10j32YZCTkvwg.jpg",
-      "posted_at": "2026-12-09T05:45:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T05:45:49.194Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T05:45:52.210Z",
-          "price": 2470.3
         }
       ]
     }
