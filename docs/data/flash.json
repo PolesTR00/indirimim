@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T08:31:08.593Z",
+  "updated_at": "2026-12-10T08:35:51.708Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/GFmdLCxuXAQL",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/LfvW9JaWXbQZ7p3qtTGFnYpb1IOxnEaZUXYNN4XiNFpAcgcvJEiKf9UWUQbnkM0D-QasQ0InfyS_6Lbf8hLPOR8RXh1MxTtTbtre6KH4tHVzMIeGSIn7zUwdtx2jk6mnkv8bJcnS6j6oz31JbZtiaIIMC3jbp5Xodb73obISOhmWwCHoQDF8kFldxN79S6DHeNhoEwJRQdI_zW0GPHzBGTzDV-ow33knYQ4I8oNgXvkAwCEHP_CdXlEtHe5iP_qcuAYif5au4kJ_Asc-3OEFJjT-8r5nBg69cE0A8i92SC5vSjdsK-jb8t6tiChCsW38X3Z8HouWVKVY5gtX9UfK9A.jpg",
+      "posted_at": "2026-12-10T08:31:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T08:35:48.687Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T08:35:51.703Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
@@ -3438,26 +3458,6 @@
         {
           "at": "2026-12-08T11:15:52.723Z",
           "price": 1292.32
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/ugyr9RM96CbK",
-      "price": 300,
-      "image_url": "https://cdn4.telesco.pe/file/OjM4fUvfiGJsvVadZjAflnDwaeef7ZFFn0PHgUUmWI9YtYw8Y36bcixBoQDU-XKIXehX8mNrY4cvAsJCp-HWUo95qby1wVt1UkrRT9TcBhEIVqdPQ6ebX7RhCNHzSXVptoSIRCYO58_lnRz5IWJe2B0KfYHSb1y0wT7PnOOsPeR8lALNUmWByVTucwtMPV9f_Iolh4OEZ_su9ZN_iAqLGi-TZgzMyDPSV3cht0yU6OifWivE1NjnlwAR6WF2d4GWL04RMdavuD4C7YLGYSrB-NV8K0HO6LxGXl_E5xE1hie2EKldz9d2iSd-aXEuYBRg7Vb0G9Y7mNJNvvobOWjtUQ.jpg",
-      "posted_at": "2026-12-08T11:01:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T11:05:47.141Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-08T11:05:50.157Z",
-          "price": 300
         }
       ]
     }
