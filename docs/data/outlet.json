@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:21:12.253Z",
+  "updated_at": "2026-12-10T06:37:44.475Z",
   "products": [
     {
       "store": "troy",
@@ -319,17 +319,6 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple Watch Series 9 GPS 41mm Pembe Alüminyum Kasa ve…",
-      "url": "https://www.troyestore.com/outlet-apple-watch-series-9-gps-41mm-pembe-aluminyum-kasa-ve-ucuk-pembe-spor-loop_213785",
-      "price": 9999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mr953tua-apple-watch-series-9-gps-41mm-pink-sport-loop-638304863709257315.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
-      "added_at": "2026-12-08T15:22:49.634Z"
     },
     {
       "store": "troy",
@@ -737,6 +726,17 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-03T14:20:52.064Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "Apple Watch Series 9 GPS 41mm Pembe Alüminyum Kasa ve…",
+      "url": "https://www.troyestore.com/outlet-apple-watch-series-9-gps-41mm-pembe-aluminyum-kasa-ve-ucuk-pembe-spor-loop_213785",
+      "price": 9999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mr953tua-apple-watch-series-9-gps-41mm-pink-sport-loop-638304863709257315.jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-08T15:22:49.634Z"
     },
     {
       "store": "troy",
