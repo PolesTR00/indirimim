@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T22:50:53.039Z",
+  "updated_at": "2026-12-10T22:55:49.460Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Urban Midi Çaydanlık Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261127165728-1ccb4a3f",
+      "price": 689,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127165728-1ccb4a3f.jpg",
+      "posted_at": "2026-11-27T16:57:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T22:55:35.922Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T22:55:49.453Z",
+          "price": 689
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uniqamp 70x70 cm Alüminyum Katlanır Kamp Masası",
@@ -3469,23 +3486,6 @@
         {
           "at": "2026-12-09T07:31:04.802Z",
           "price": 44998
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127195658-753f4b8f",
-      "price": 1285,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127195658-753f4b8f.jpg",
-      "posted_at": "2026-11-27T19:56:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:30:51.836Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:31:04.802Z",
-          "price": 1285
         }
       ]
     }
