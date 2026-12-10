@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T21:50:58.943Z",
+  "updated_at": "2026-12-10T21:55:57.494Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mager Işıklı Vidalama Şarjlı Matkap 27 Parça Set Çift…",
+      "url": "https://yakaladin.com/firsat.php?id=20261127115810-69052e22",
+      "price": 698,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115810-69052e22.jpg",
+      "posted_at": "2026-11-27T11:58:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T21:55:43.977Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T21:55:57.489Z",
+          "price": 698
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hascevher Prime Granit 3 Parça Tava Seti Kapaksız…",
@@ -3472,23 +3489,6 @@
         {
           "at": "2026-12-09T07:25:51.353Z",
           "price": 11999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115811-a53c45e4",
-      "price": 11499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115811-a53c45e4.jpg",
-      "posted_at": "2026-11-27T11:58:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:25:38.309Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:25:51.353Z",
-          "price": 11499
         }
       ]
     }
