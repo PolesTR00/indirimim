@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T11:11:10.017Z",
+  "updated_at": "2026-12-10T11:15:56.000Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy Tab S10 Lite",
+      "url": "https://www.amazon.com.tr/dp/B0FP5L2DT5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 11795.15,
+      "image_url": "https://cdn4.telesco.pe/file/a5P0aK6UiGqQYLsq3t68cE2ND6OZaKnNzAIyKEVw6d1xKT65yIcbbCvp1sVNnUREoYmm2HIE9ijg36L4jm4kP-ttSRDOn4UknDeOrIcVR17mhm30jEdPdfPnXsE0oRwAVmr9K_GFExhZ9lv2JGwHOUUW9BRekqhOgxxakT2jRXqjBzFN_DU36GJeutciu1N1yVyadJWW9FISNRdwiUkNzkmuKRVFzEZPtRvP0bQ3-E8OL3mIYz18zdqtIN76f6RQUgGj26zwKNm1MiploLngb5LDeqZRMcrNw393fYsGqwmUHMZNI1SFLukmCt6nx3lk5tNeyTk0oZR1R7h_Dv8O2A.jpg",
+      "posted_at": "2026-12-10T11:11:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T11:15:52.981Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T11:15:55.994Z",
+          "price": 11795.15
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung LS34BG850SUXUF Smart Odyssey OLED G8 34\" 0.1ms…",
@@ -3461,23 +3478,6 @@
         {
           "at": "2026-12-08T16:15:55.836Z",
           "price": 26.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
-      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
-      "price": 423,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
-      "posted_at": "2026-12-03T11:00:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-08T16:10:40.624Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T16:10:54.165Z",
-          "price": 423
         }
       ]
     }
