@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-10T14:25:48.098Z",
+  "updated_at": "2026-12-10T14:31:12.208Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Klasse Pro",
+      "url": "https://www.amazon.com.tr/dp/B09TTZXWFB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 399.9,
+      "image_url": "https://cdn4.telesco.pe/file/T3YK7d6ZxHaEcbo4agIuCs6Tab-pbBi4fRk9YONPlEwgd8PjMCKGnSXOk3z1pMwTlCjUCXKA-tUACxmL9ejrvbo1HJBtLnYEawCgK2lCv7YS8cLG4juZzajW2vB1wzAaEKD1jHHmcZda9qB6lHhsbQB6HF4l_0DgYIYerkxr_bZAJ-UJGr-6qRc-xNCMEXa3ukPFQFAWijwuqzglVxYVx26yIHUBL9SDAOsz7szIZNuBWg9kCiZsUMMEoMpzhbmUhVbTe9ZZN0MzcLxd1B826fCnaVL1qOUdgVFe8JtaIoBxa4QrBVc4Inef_FLO1OIIrFd_eP58oli6mpOStsrwuQ.jpg",
+      "posted_at": "2026-12-10T14:25:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T14:31:09.188Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T14:31:12.200Z",
+          "price": 399.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Jack Wolfskin ASTROTRAIL HOODY W Sweatshirt Kadın",
+      "url": "https://www.amazon.com.tr/dp/B0GTW97LZ8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1551.47,
+      "image_url": "https://cdn4.telesco.pe/file/T3TM0dW0xoVNxOxVBBsfSCWk8C4qd3fuv52o78sK7NpyPRSpizB9KhxKF94A4EDm7iPdbRZR6rP-9DrN7-4kK2-bXfB8RtXDbA2k7m701XtMQsG_K7Ut1v-zO3Eh1W4LfBXmB_sVqSui4ggzkaLmxyFDJZFVTKft3At6NkOe6ULiSmr_x2u21yXjS1dJyxx7daEwEqlwMLP37pkLWd6SeK9rbdLhbipLWoyYzrEAtpW3nQWV4mn9FsKi81LVWkZ96Ji8vbfH2tXZHgE07NybPWIZahgVY7DP-0FOjxg8moHR-DRPvlBIesJeK5EZD-UGtDFKU2pvapz2trXeycGcRw.jpg",
+      "posted_at": "2026-12-10T14:27:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T14:31:09.188Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T14:31:12.200Z",
+          "price": 1551.47
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V8 Origin Kablosuz Süpürge",
+      "url": "https://app.hb.biz/gwN5CCB2qp3x",
+      "price": 11499,
+      "image_url": "https://cdn4.telesco.pe/file/AvHuRBFTICDRNDtMLfrN_xpaP45XXqZ4piDgPDFCAGoO9xcRAUMYlQtUIxlJGUX1CpHDopiagpER8uK2Fn8FIWVAS4_Nb1EhXt8g--U-dHSiLKVbG6Km-hrzBBxTEFKt-ptz56rbImZCH71UECXeus-2T-yIpPJ9ubNNlVjmY2Xd8eZ6hPEuS6vRuMmcH3m5SQZzD4flCmOvl-nkCtcHuD1VyM3D9MN86Re_ib7-3XNT-27cCPkJPoJz70JsvsupdHibIoI6ZC6jYbwXr_ANU2yq_gMBCarF2Gfj5SlKNQL5ktqZxPyq0jcFnjWXDJ_jkwHUBZ7Tc-qWR9h1eM6E5Q.jpg",
+      "posted_at": "2026-12-10T14:28:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T14:31:09.188Z",
+      "coupon": {
+        "code": "DYSON1500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T14:31:12.200Z",
+          "price": 11499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Damak Sütlü Çikolata Kaplı Antep Fıstıklı Draje",
@@ -3420,57 +3474,6 @@
         {
           "at": "2026-12-09T07:05:48.767Z",
           "price": 1137.86
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JJIMIKE JJCARTER JJ 244 Kot Pantolon Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CMTXZN9D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 675.96,
-      "image_url": "https://cdn4.telesco.pe/file/si32hFgRO4fOtE8ZEn3PKa57d-fHVKJclNeBjPIPtpEb2g28oqdwIvBePsf0cXO-29ueTExN41uXRmWBuH2P4lfsL1aF34JPbyehGKFq-XKZPjJ5ScTmK3DqFinz6QqqSS2u7F6C5-xhiHNNvOsJSb6bFYUklr46pw_ehAMRTZs8ClCMOPlClJTtQl8axs4s5oTYvmSVMz0F0Y9HkB9C2xxznesftKn39O87sEO7OnvN6W_gQ_tbZk3j2FaN72tRx02phtWkxb5ps1PgLRogYZSKfBqpRfuHYlkFvn2I20yYrzXb_7Y54-KrNYwILCEvHQIseZ-6M9dknVirQSKMUw.jpg",
-      "posted_at": "2026-12-09T07:05:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:05:45.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:05:48.767Z",
-          "price": 675.96
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Anisah Bolivar Espresso Kahve 1 KG",
-      "url": "https://yakaladin.com/firsat.php?id=20261208100111-7dd642a7",
-      "price": 650,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261208100111-7dd642a7.jpg",
-      "posted_at": "2026-12-08T10:01:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:05:35.264Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:05:48.766Z",
-          "price": 650
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Selpak Kaşmir Özlü El ve Yüz Havlusu 80 Yaprak Kutulu…",
-      "url": "https://app.hb.biz/rbEbKqPvmAGq",
-      "price": 54,
-      "image_url": "https://cdn4.telesco.pe/file/AyExr5bPiXoZj37fq89D9EM9DgtY3kV8UyWBJgBPEoWGKPlQpcMPwzcbcqAEQi6uLkow-4Z4a1pXSi9_7QIAMeYHiCOj3KOTUWB0Kyk7PFBJ4zhhWFVqAMQTJI6zrvanQ-qwmOpTrBwpSHxPuSEqJv7MLQmv4_tKZwyWN9ix2fTbwnr10fObqlhllPX3fWMyiNm0XihKQv2FWGi5QP38kjhdBMR0rxyapmQWZrFZq5Nhn3RzGJuNMNjVla0jGeozs8Ot96og249FiRfbswu9h--vwZDaRbg-JAFYD6CpxV5sNdQPMWRd_rEIACy-hCdMYuzS0yYPS_Z8V3iWg8CyFg.jpg",
-      "posted_at": "2026-12-09T06:56:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:01:20.400Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:01:23.415Z",
-          "price": 54
         }
       ]
     }
