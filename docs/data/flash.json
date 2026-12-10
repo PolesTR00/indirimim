@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T11:15:56.000Z",
+  "updated_at": "2026-12-10T11:20:55.779Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T11:20:42.370Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T11:20:55.774Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung Galaxy Tab S10 Lite",
@@ -3461,23 +3478,6 @@
         {
           "at": "2026-12-08T16:51:00.298Z",
           "price": 17499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
-      "url": "https://www.amazon.com.tr/dp/B0GCZGMSDT?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/aCFoKYhti5f-yCqHHTXuchPXJnj1w4IP61EYUnXwRyV9QwZue8OSdEHNcT3JXrtMSR3pKEhkDL9YB4krOldjrzRmaUiTP0N3dzNTXG1iGe8f8X1eexi_6Jj5bqB-kVcIjqd12HAS8GGRei6NAc-9lDvBK0dEp-wBPccma-roL8Lyf3Ay-QGcj_5i0Q3H2QCuuaSiLEzUCIQFEUQeyVy3QIQkOxvX7ShD-a9CiEQPmIQyJt2VNbfXhr3tHQ7vs_0dswidQtEtKPNwTV0Lkc-Hi1oKj7Fm1d7dAH2hV9q0oa2vJ6OofqwrDhotjZ00yQ5WmoImHZFSIfS_6bmLO97TIw.jpg",
-      "posted_at": "2026-12-09T17:04:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T16:15:52.826Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T16:15:55.836Z",
-          "price": 26.33
         }
       ]
     }
