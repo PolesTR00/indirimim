@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T11:35:55.831Z",
+  "updated_at": "2026-12-10T11:41:05.555Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Salvatore Ferragamo FERRAGAMO Red Leather Eau De…",
+      "url": "https://www.amazon.com.tr/dp/B0BPC5JCBG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3057,
+      "image_url": "https://cdn4.telesco.pe/file/gHvI9Gt5qu7p3rP3rXErgJTDZpGucR1AGqyVfrbvm7c3JeEtqUt5IphLdq8HVtTD6xqPGDvmkW97Z8_7_6eRwUBvaAoDAXIK4Wv_cOEAydXO4VXzdtGO4VekCwB6ylnQ0Kjzw3GCadHiIzjQ0PhkfSaVVki2fBMQRidsO6w4f-ZXdkjcjzqxD4XFuW9Ipkt0sQ_umncKbc0_F5on-eZqgh9tRR0i6jPMlsDylkNldTBa6_3ndJosRLP-F6vB1Zh1T3kPsxzZv3ScD4DFlnjIfqQr3pRGzzq7XZ-_a9m5_ehTMWaUQ-Sp2foyjfuKtyYI7b6QatLgbUydKtkYml5Anw.jpg",
+      "posted_at": "2026-12-10T11:37:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T11:41:02.538Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T11:41:05.550Z",
+          "price": 3057
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JCOTWILL KNIT POLO SS Triko Erkek",
@@ -3452,26 +3469,6 @@
         {
           "at": "2026-12-08T17:50:55.051Z",
           "price": 8251.18
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "📣",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "price": 5000,
-      "image_url": "https://cdn4.telesco.pe/file/qTo6cbote7ShSBbHcW9JLvEn4VuP0ncCS4V6ZcJRRJm9uUjK7qlJL_Cc0rXNApaAKIEiai8jOCUjug1g3PFjrqQtXuf3XbyNAArvNv0dg_5uZFDSMNqoxoukgFDCn4t50AvnrCzQV4YgMhmCR1vQEm82FMk0W03332TkQ5lcUNE3C-pijLjxd2t9JE1yZRmpuuPThBQcqo-l1UKPQnLGHB7wpKKnDOZG5Z0TSUSCTgDQfVS704gxXmeZ0YCQSQmjEdWpHXzYht46tVwH3HdbMDGG4DpD8GFpMOvzQsqDMgzWihAS350jDnA8Hh2Q1hvPbrlhf9DW_mxT7pdPoSBChQ.jpg",
-      "posted_at": "2026-12-06T18:00:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T17:40:48.398Z",
-      "coupon": {
-        "code": "PARTİ700",
-        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
-      },
-      "history": [
-        {
-          "at": "2026-12-08T17:40:54.625Z",
-          "price": 5000
         }
       ]
     }
