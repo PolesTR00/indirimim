@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T22:40:55.953Z",
+  "updated_at": "2026-12-10T22:45:54.008Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Haluk Aydın Kuruyemiş Fındık İçi Kavrulmuş 500 gr",
+      "url": "https://app.hb.biz/jd7TdXdf5IOL",
+      "price": 261,
+      "image_url": "https://cdn4.telesco.pe/file/rnxtPbKe7lMtxEbiodKqH5M2_D31n0YwwGqpDisoew6g99VBV3kRGPBd7NRxwXDYH13zhSl1TBEY2BEdOO4zCtr_ee10kwWl9pQrMiZZGbVKjJoBtp2kGAa2C_K7AjrSZc-bIKJ7oJnG77AIJc6CJvrQlYjHrcoDvhyCNMBoC6adQIsTkkd_xqcS3ZQxdSCUZa4YilqwkxJwVGhEFr3Tr994fLnppg_3v-J6q6LWEVVvaQkBBkOtn4ppGWxVFaAN-rKkuFNKC4QjA9LIrorHT7X-XT8KBFmU8RwfKdZinnQTIC_HpNlKlgRllYgiEwITKLdQwm2WmhUgZlP4lLsSNw.jpg",
+      "posted_at": "2026-12-10T21:04:49+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-10T22:45:47.758Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T22:45:54.003Z",
+          "price": 261
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Ninja Detect Blendsense Power Blender Mutfak Sistemi",
@@ -3476,18 +3493,6 @@
           "price": 689
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp 70x70 cm Alüminyum Katlanır Kamp Masası",
-      "url": "https://yakaladin.com/firsat.php?id=20261127141054-584f7d29",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127141054-584f7d29.jpg",
-      "posted_at": "2026-11-27T14:10:54+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-09T07:30:51.836Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
