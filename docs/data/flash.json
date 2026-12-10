@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T09:15:52.602Z",
+  "updated_at": "2026-12-10T09:20:52.847Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Homend Functionall 2848H Mutfak Robotu",
+      "url": "https://sl.n11.com/n/vDod0WO",
+      "price": 2828,
+      "image_url": "https://cdn4.telesco.pe/file/X3HrYNd9jaliOMWe0_17GGNY9yrO3d2s5EnOF_eHb0ZICkVUFNEYveHza_bju7lY1O11nswejELy7mCKi-VsqiAjOdn3rQy2kh0X7pZZgM2tO_fJ17YeUS8XKwCs0kql1aUIegSuKnlBVqlouUcuyhfV9WafEu1xlz3Tx8OoPE3_L0h-7g6JGFZuThs-bCqkfZBeqsDAOeistTcv9QoKV_fCeeUPQSL8wM0J_SZlvMrMfwrFrzCzVjzbiWVQgLylSr70ANRfpbnq8F_sfNL6POlcHY5JyWyVBQDQzMqKN4pfz7MtJKfhWbKxZOWX5WrdFHdW2lH2ub8FaAMNgayO6w.jpg",
+      "posted_at": "2026-12-10T09:17:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T09:20:49.831Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T09:20:52.841Z",
+          "price": 2828
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Mavi Logo Baskılı Lacivert Tişört 0611714-84371",
@@ -3447,23 +3467,6 @@
         {
           "at": "2026-12-08T12:20:54.223Z",
           "price": 760
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Calvin Klein S/S CREW NECK 3PK İç Giyim Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0D7QF1XDP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1237.76,
-      "image_url": "https://cdn4.telesco.pe/file/J3ZMcFxSZKYmJmYCR8tuwPix064tuvz0yRa4ntN3-ROBD7LzcTeP3Vnqwl_DHYEpUG8qC7B3Y7aWdFOCXBWcNAz7Sq0EX-G0-MmTJmGgKSqHGCsq2b3Jqh4-d297bElaB2Au1zP9oZudKwYavl85aqnonfmaNDQ2V3IhFoM0KyEF2pk5OPJdL1Jk8Rf11Vk7SiwU4c5dxRBN9vLWWZRYwDvNAknSuTqnllRkZPMxjoEje2glu1fl0e2Uo7kV7HnDW-1m4q9c2crDdduQxqzbgXBk6rS3crS_G7-xhv8FBrJz2XGGD8tRQTsQ-uGc37qPCqohCapg_-8WOmapGVRrHg.jpg",
-      "posted_at": "2026-12-08T12:10:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-08T12:16:10.050Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T12:16:13.062Z",
-          "price": 1237.76
         }
       ]
     }
