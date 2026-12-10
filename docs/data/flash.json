@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T13:35:45.112Z",
+  "updated_at": "2026-12-10T13:41:23.969Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Calvin Klein ESS VULC LOW MG CANVAS Spor AyakkabıErkek",
+      "url": "https://www.amazon.com.tr/dp/B0D7HYPSDV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1223.78,
+      "image_url": "https://cdn4.telesco.pe/file/PmzQOKOgubvpuDz2fGh90PkmH1XPALOYNa9XFitjCLqCAGIC4C7gTM1GdbjVh9dG6aGgmW7_NYdsiJGAqIIv6HRYJqTIrIocLqAftQIR2IKWChmTw4S3ZygYARIJGWw4ecsWGZBOtf7fLy6TWv8GjaL3QAB7GaH4h2kWSEptJyuUZ9Q8z-nC09Rj9eOjM2o-w8BJdsisdUDkq_IubZtUTuYFAw8RlG4AKWTad0T741bErn39hqNlMw94pSZhoNH9INnFeAds312H5Ci0m5JWM_OfXxZrqBmen1zHSJSEQcmSVuKZ74sSe6vkvo8z1HK1Qode12fNpLQmVnAAY3ftJA.jpg",
+      "posted_at": "2026-12-10T13:37:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T13:41:20.952Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T13:41:23.963Z",
+          "price": 1223.78
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Şekeroğlu Çerez Tatlısı 3X720 gr",
@@ -3454,23 +3471,6 @@
         {
           "at": "2026-12-09T06:55:45.820Z",
           "price": 708.75
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS BE249QG 24 İnç 1080p 120Hz Kurumsal Monitör",
-      "url": "https://www.amazon.com.tr/dp/B09C3L4P9Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 8764.31,
-      "image_url": "https://cdn4.telesco.pe/file/GohFHiawdyZEnb2QW0ycUYIJA0HvCgqXpl3EXOd6lKj_TE7gExx2r7CUr2K7EqDRoAbpbjuME1-7GKm2NLDif25Ty7gcXu7M_1d8ySp_GVX4UfxHXU-BYMOP3vCF8-YWlUqWvn6VoUm71eiTLagQDpQZlqKXhdRP-na47gjl5cIjZvUZ3YyOL2pjbWI5Q_zHcCaRALGfJTda-eeToftoaFDsYVx_0pViK5e6DpKhBbSRaVx_66VZzAHvjPPs0VV8ScsIbZCC9aaft9Y5EVD2UJHA9MHGsHOtkmuH1L2q3PoFBzKXrxb1gfbag4GM2Zxn6s4PJclXqIF8t8K7r6gY9g.jpg",
-      "posted_at": "2026-12-09T06:06:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T06:10:56.716Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T06:10:59.725Z",
-          "price": 8764.31
         }
       ]
     }
