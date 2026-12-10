@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T13:10:57.460Z",
+  "updated_at": "2026-12-10T13:15:53.207Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
+      "url": "https://app.hb.biz/cL9VIqmOqUBa",
+      "price": 329,
+      "image_url": "https://cdn4.telesco.pe/file/k0fFGOBcW4F2sRMiS4eQdIexrSjZoWe3FYw0lF3WWAEfKdJWwYtI4XaJ5euVPzArDiv5EM_lV8HGfRTMXrVzqdyWNwp_pCI3TdGBfnge65NJAH_Hf6UkYduOUGEGg6osOR1sm5TNarKNz53zHgl6dSAUcFT3yiBkC4iy1urotMp9aZzcenOqGkc3OdNtaRLwBVDTQzHzx2oCdUqJB-rBVUnIERP3e2asQHVNYwQ9xNZ8yYVzRMlv-aM_PnFcGNJuSQcCeACcAYTChTKqNqKhd424FnhECjGzusy1yZXdPoyggIfHSzPjaumgUN55gwWcOlXnLyMZB3uk0xenaJ3KMQ.jpg",
+      "posted_at": "2026-12-10T13:12:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T13:15:50.184Z",
+      "coupon": {
+        "code": "YEİÇ100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-10T13:15:53.200Z",
+          "price": 329
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Servet Rafine Şeker İlavesiz Karışık Helva 400g 3'lü…",
@@ -3448,23 +3468,6 @@
         {
           "at": "2026-12-09T06:10:59.725Z",
           "price": 6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Viofo A119 Mini-2 HDR 2K 60FPS 5GHz WiFi ve GPS'li…",
-      "url": "https://www.amazon.com.tr/dp/B0CCSLNZSF?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 4440.38,
-      "image_url": "https://cdn4.telesco.pe/file/clT8uTkgQeeyCN1LfwUnyHKDK87tQ3HNswgFyIpAVbUAydFR0etJZraXKeD0nI126Fujv8pGtNKhi_56QQyExfRuTuzO5cnMpVl8SWWBTyqcjsxEx5jmXKRIxKy5qZi2bwfbezzo-dGVQCNzaGvuXXWNuTo8v237SRZdTwnb52v62ziIaz8C9vkkJuFy2t-hA1WRP43knkJyVAFgRzERf5tMI-Rc0InuLd6ghJhvczYHe8Phyj5bwj40Vac_zcVWl1qw_nkyUDLiWClENDm7U3hUbfvNZX9lnl8F1v_bMqWbMGnl3QhB9pXkJ7UVkNTtCEVooiCbzv2Ozphsd0o6cw.jpg",
-      "posted_at": "2026-12-09T06:03:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T06:05:50.017Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T06:05:53.030Z",
-          "price": 4440.38
         }
       ]
     }
