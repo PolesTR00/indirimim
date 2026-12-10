@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T15:25:57.404Z",
+  "updated_at": "2026-12-10T15:31:09.024Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Marvel: MARVEL Logosu ve Minifigürleri 76313",
+      "url": "https://www.amazon.com.tr/dp/B0DHSCVF64?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4397.8,
+      "image_url": "https://cdn4.telesco.pe/file/shxIp6qsZlTLNKsXJmHTAuyLdZFYjJqTh4mgnbhX5-7thQU0jHyQJrWfQfdsj5QNCnQ5_2P3i1D89BldIMWUR-LT2XJaIZftrNkWkT4IIoByvjHdXrCyvi73IkoZhIArUiOFK6PpcSzrSONl_rVUJGWLxZP-zLGWO_f8UaagnsZhseVSxLqPgP757jLHqZJF8kIz5rNGzlgadgO45O3v4HJ04gyf1IuLrRDjcki576pJHJF8JppHG0H1_J0lTXQ_Ub1H6dMRHJcb0qiYvKuQccsaEUmK97x-sjJh2gYSkBvp6tLUhhdHV5RXolR4zOQ7_s1l0mg8N42PDulD_2zJjA.jpg",
+      "posted_at": "2026-12-10T15:27:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-10T15:31:06.011Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T15:31:09.018Z",
+          "price": 4397.8
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Technic NASA Mars Rover Perseverance 42158",
@@ -3460,23 +3477,6 @@
         {
           "at": "2026-12-09T07:05:48.767Z",
           "price": 1385.37
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "adidas DURAMO RC2 W Ayakkabı Düşük Taban",
-      "url": "https://www.amazon.com.tr/dp/B0DHX9WMKF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1310.31,
-      "image_url": "https://cdn4.telesco.pe/file/QWbw4u2EtELvIjp1bM_9VKNXFApxh6Yx1gnVSHY7N6Q6IsFuFv4vC7GfR_j55YjDLDV5EGN4vgbdmWS6GG8_ro5iBFZP5jisXMMHrQSyoY-DLEgXGATOx1m7_9ToZAYFtQwUYkMJN46xTdjuAxoy9u6dWIRGfyvxnfbpLxAEuhKFDHEVJ7tnLy4aSkWaqvvIYqReIV5VZSd_QccmSnJeIJNsT58DoUY9OqHlNa1q5CCkdvcMoeLs79rBJzR9BQa7mO2S2uv8pxrdtkYTrCiUkGNEtWXX9EKym0HKdQ8m0d6T3bwPUPS08291votMzoKK3A0jNHbWTY3NnTop7Vqnew.jpg",
-      "posted_at": "2026-12-09T07:02:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:05:45.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:05:48.767Z",
-          "price": 1310.31
         }
       ]
     }
