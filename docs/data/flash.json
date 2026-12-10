@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T08:16:00.832Z",
+  "updated_at": "2026-12-10T08:20:52.268Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
+      "price": 224,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
+      "posted_at": "2026-12-06T18:49:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T08:20:39.224Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T08:20:52.262Z",
+          "price": 224
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası Föyetinli Fındık Kreması 380 gr…",
@@ -3441,23 +3458,6 @@
         {
           "at": "2026-12-08T11:05:50.157Z",
           "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Rinso Beyaz Sirke ve Çamaşır Sodası Beyazlar için Toz…",
-      "url": "https://www.amazon.com.tr/dp/B0DCW2RQLP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 194,
-      "image_url": "https://cdn4.telesco.pe/file/EPWM7vyD14Gzpwj9Z7tTbp3ahICLApKx81o8_6H4stHeps3teIgktM4a6CXq9bMDZYc9jObCxDx1Cte4MP3NdsPaQDwKU9cpctWtboOshH6cj50L_I39BM80Z0GegI5ccrmNIygKWDP2Eiro_kdnf-sAlECbixtv_vFwC9f2F45U21k_qejwzIw6Blt5n5r7egPUq0mCXCNhtxZghHiHZxR29R2wdmdjcT7grDq04VmnEWuH2TIWKBbgp0AbqPRx9kztnFwvslJiVTi7nccp3r6TrkW8Q4E6koZq8QBLJHrLJbeBfHQF84cTH1ey_Re1uSDsCAC0mUDtsDzcpjZyHQ.jpg",
-      "posted_at": "2026-12-07T14:55:23+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-08T10:45:46.179Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-08T10:45:52.419Z",
-          "price": 194
         }
       ]
     }
