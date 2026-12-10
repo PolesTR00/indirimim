@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-10T14:31:12.208Z",
+  "updated_at": "2026-12-10T14:35:44.914Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Anisah Bolivar Espresso Kahve 1 KG",
+      "url": "https://yakaladin.com/firsat.php?id=20261208100111-7dd642a7",
+      "price": 650,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261208100111-7dd642a7.jpg",
+      "posted_at": "2026-12-08T10:01:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-10T14:35:31.656Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-10T14:35:44.907Z",
+          "price": 650
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Klasse Pro",
@@ -3457,23 +3474,6 @@
         {
           "at": "2026-12-09T07:05:48.767Z",
           "price": 1385.74
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES Erkek Jjimarco Jjjoe Akm Dusty Olive…",
-      "url": "https://www.amazon.com.tr/dp/B0BMT3GNX8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1137.86,
-      "image_url": "https://cdn4.telesco.pe/file/JwTBrKnBMNP8I9DN_6fSlj9UAQsACQgyrBThYFLrFnjIVGZB2UTWZdmBjaFSwadk5r9oVK3nDWzapRUdnq3VzkRKnwrf1jUv83jWRhsb-J85ZFaYWNz1346u-BFYmkSmucDsnPM_eZnscD4myo6_d4FiFGmkYCmm4bpJQT7OnvSqRpprZ-oAmHcnDjZTBnOzlSLcr4JogJc8KGgQj41up4aRvYJNeFE0qBAS7f5UBebyNxjGFW8Babdrmy7wSy0Jg7Tovrm6d9bpjBnM-hYaaZ7jWr7UO4RISWCNyfho3lvYYITwR3PXXVu_FGFlXVbqxcseustXUM7eDTiCmBZnsA.jpg",
-      "posted_at": "2026-12-09T07:05:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:05:45.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:05:48.767Z",
-          "price": 1137.86
         }
       ]
     }
