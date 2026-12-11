@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-11T07:20:55.451Z",
+  "updated_at": "2026-12-11T07:23:57.611Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kellogg's Coco Pops Çikolatalı Buğday ve Mısır Gevreği…",
+      "url": "https://www.amazon.com.tr/dp/B08SXNFNGT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 179.97,
+      "image_url": "https://cdn4.telesco.pe/file/fvPJk_oOn9CxH7qFXLX04rFt5bJlT4yzYFbqxGqVOsaT4BrmYS_f77KWzGjpaZ3JtRcN60FfngjhoIj4RjD95JKuB6x3XguWCCMQibqGhoU1GCKZ8hVMOXRmLVoBVcDem-1Ondf_n4gCyD57ggWR1f2m1o35ICalAMmguGIkSAI91k9l3MnNv-8ME8ALwMTVK5TCCX9DY_KG1AAeqjTPI-5RntVAYRlQMHpg7gh2TQa8XjpATkZyWendF4Ap7A0Zq8Wf2ZdRINuwl1tKIwU9be1ocUV34ouD5xZ5LTOQUqG3qLxh4UozliCzN_50exNQylO_WugjMcYgtmnIgVG6fg.jpg",
+      "posted_at": "2026-12-11T07:22:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T07:23:54.593Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T07:23:57.605Z",
+          "price": 179.97
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Orkid Platinum Hijyenik Ped Uzun",
+      "url": "https://www.amazon.com.tr/dp/B0FXGXMPV2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 135.96,
+      "image_url": "https://cdn4.telesco.pe/file/cOloVq2oqCZV2N5oV_P0p5CtMCVm4xVpixHsqnT0GcSLf58CE4h9I3HMbdFK36e6p11loiag_OCuGBZFcMR-9oP6TAgya0q8-ePCjpnOSKU8Q1Rasb1y_njU_YXvPqtMinNrs7HzNWG9bgB5mXLOxIhERG3x15t0ieLOMjziFewXy5XJD5SU_f7o28nMZqHcfNxy6cgkz58gqasqq5K4ldCjuZgFz57Ham1AbUouFMQDgu-VLY6ly2fJk4xAAawuWq8YEDy0GCXAXYqBFSMTCJCD44YYaL_-Qk-f-UXdPgIaRrc-AG2gg-kgLNWhqXRuwRCU-sYzVHqdkIq2iSNqwA.jpg",
+      "posted_at": "2026-12-11T07:23:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T07:23:54.593Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T07:23:57.605Z",
+          "price": 135.96
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Oral-B Diş Macunu Diş Eti Bakımı Derinlemesine…",
@@ -3442,46 +3476,6 @@
         {
           "at": "2026-12-09T12:36:02.726Z",
           "price": 63
-        }
-      ]
-    },
-    {
-      "store": "amazonozel",
-      "title": "Balparmak Yayla Çiçek Balı 850 gr",
-      "url": "https://publicis.link/pazarama-38063-dp647ml",
-      "price": 320,
-      "image_url": "https://cdn4.telesco.pe/file/T4gVM0tj5dCHNgZIz2NCpip627PydJWi1NvjOhYsIufpXLA6bYGuMQGEYkOVFnakZ-lidzGeXEwtOvdQPzDGGVr3N1kqEo6vM6rHFwF4esji1SbCNBECwSbrhtyYoFMD5GLqP3J3Un5AkUwmkgGFtemnydqDh45GWSkNbpRofOveXKgPlCCvxQN6XKepphjektCy2dr2hAXMDyArKscJWC5n4205Hduv8SpHPZcVAC7X2UKlXHmS006TpSg1Gwr_QCHuSKY9lD5gv7KMRgMlDmyZaxh0uO4aMtbAGy5_k7LSY2SwlXSX4VNyUFwBkyyTkRkZUhoZbk548xK95BwTmg.jpg",
-      "posted_at": "2026-12-09T12:21:33+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T12:25:38.881Z",
-      "coupon": {
-        "code": "WA125",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T12:25:45.173Z",
-          "price": 320
-        }
-      ]
-    },
-    {
-      "store": "amazonozel",
-      "title": "Kırlangıç Pet Ayçiçek Yağı 5 Lt",
-      "url": "https://publicis.link/pazarama-38063-g5fzo5n",
-      "price": 420,
-      "image_url": "https://cdn4.telesco.pe/file/uhCPzRXJmibZpOJ_U58w-Cr134EEoPI2-6kC0eaMTuzpFHVF_0z1t2Pb5VLh7cVMhBEjE2cka9FiAw1zmxw6NBkM5IO1qZrF6NNzAcTveBnE9Ii02jqBEeAITTFrHMjO1WOiEpUyUFnvxre_r8mqUXv7sJhx2V-qCcNdg4WQdmsYBHVDIX3-hesiJqwWhJ43WDZIFAdbLK-3k2D3rnK-UJBiI3SPLUXqd6xARkjfMH1yHD1SfdbysPjzCjNEgzzgLbVBnZUYJ1amXwJezXQLS8ye0Hh-gOQwc-VVhQDeHYvXTb_duZ0zE1OTjaL9BBkBkaNkEr8Az0473Psrk_vHcQ.jpg",
-      "posted_at": "2026-12-09T12:21:48+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T12:25:38.881Z",
-      "coupon": {
-        "code": "WA125",
-        "text": "ile Kupon tükendi."
-      },
-      "history": [
-        {
-          "at": "2026-12-09T12:25:45.173Z",
-          "price": 420
         }
       ]
     }
