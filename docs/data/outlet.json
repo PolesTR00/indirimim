@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:17:14.516Z",
+  "updated_at": "2026-12-11T10:27:31.898Z",
   "products": [
     {
       "store": "troy",
@@ -455,6 +455,17 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
+      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
+      "price": 1299,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "iPhone 16 Plus için MagSafe özellikli Silikon Kılıf",
       "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-tas-grisi_216702",
       "price": 1399,
@@ -781,17 +792,6 @@
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:58:14.072Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple iPhone 15 Plus için MagSafe özellikli Mikro…",
-      "url": "https://www.troyestore.com/apple-iphone-15-plus-icin-magsafe-ozellikli-mikro-dokuma-kilif-kermes-mesesi_214135",
-      "price": 1299,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt4f3zma-iphone-15-plus-finewoven-magsafe-evergreen-638309893237161197.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
       "store": "troy",
