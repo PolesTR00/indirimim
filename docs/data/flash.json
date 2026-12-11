@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T18:15:53.513Z",
+  "updated_at": "2026-12-11T18:20:54.975Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS ZenScreen MB166CR 15.6 İnç 1080p Taşınabilir…",
+      "url": "https://www.amazon.com.tr/dp/B07MB83BY2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5669,
+      "image_url": "https://cdn4.telesco.pe/file/UTtPB27GgoXVXV5SJO9JT0pDJDrUpom0SC2K_z4ZLq1JQ8RH2mG5jI_9MW86xI5aKlMeJdHmOUvDu2VA33M-o9-AFvjZQ6vMaRivvnAcm5wai0myQBukymP42dE0zWSvwsz5966HVgtRYrB43CDXZ-qFZlQ5YEtfyHggr3_iVs6XR9IWXlEWmazztAh7xEHHFnCTnIqW-5R_AP874PYdvUshz9hSQ-EdoJSjnXLDYK4PAApHTrr01oaADGe5Sc4bzkBz1Z9oS5Tolz13mO2z5AZOrb41NVvCFU3-oc5keQcAvBCPOzmqbUxUvsVHwhg_WcsLKmkyny5nlNN2OvE2sg.jpg",
+      "posted_at": "2026-12-11T18:19:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T18:20:51.958Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:20:54.968Z",
+          "price": 5669
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Beypazarı Karadut Frenk Aromalı Maden Suyu",
@@ -2904,6 +2921,14 @@
         {
           "at": "2026-12-11T18:15:53.507Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T18:20:54.967Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T18:20:54.968Z",
+          "price": 300
         }
       ]
     },
@@ -3596,23 +3621,6 @@
         {
           "at": "2026-12-11T10:31:15.395Z",
           "price": 24590.36
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Revox Men Şampuan",
-      "url": "https://www.amazon.com.tr/dp/B0GYTPW6FX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 689.67,
-      "image_url": "https://cdn4.telesco.pe/file/Ic5zQj5lYc50mH6Eli8U2f6h8uz6Z8z_wMvzInVgegjv_ha1_W1X6iX2VmgJUEJTqdQJNHhrYSzvLGgT2szb6NhjGoNpzBeQUSxI99fPaVprxkJpCNrSFi6daYX9p2l8Hk24NxukEd2C_6lXogg1mZVV83fZ9s_weXyZc_wV1hclXPMi7jIUnl1a4BDNFlY8FYuX6MOj_kS2xACexqEEoCPQ5iaBkMVzede4erq1lP_fzUFGtHu0CPAWmgj3VjnzJS2SCEaBEeLLYYbwShMjIJqM1We-Ueb-I4i2HYdf4gn5QlURxY7qHyO08z5VQNTDvw9QTuJJqkvsBXlAUR8lgw.jpg",
-      "posted_at": "2026-12-11T10:19:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:25:48.661Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T10:25:51.673Z",
-          "price": 689.67
         }
       ]
     }
