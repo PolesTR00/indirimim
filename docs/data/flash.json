@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T13:31:08.720Z",
+  "updated_at": "2026-12-11T13:35:46.579Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
+      "price": 949,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
+      "posted_at": "2026-12-05T14:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-11T13:35:33.144Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T13:35:46.571Z",
+          "price": 949
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA PUMA PHASE Wallet Unisex Yetişkin Cüzdan PUMA…",
@@ -3399,23 +3416,6 @@
         {
           "at": "2026-12-11T07:05:50.364Z",
           "price": 239.92
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Monarch Gold Granül Kahve 150 g",
-      "url": "https://www.amazon.com.tr/dp/B0DCW6P5FG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 242.19,
-      "image_url": "https://cdn4.telesco.pe/file/BXSPX29PXYsOILmmRxAZrsNSRSB0BtI7urZ8yti76fqUhTGgxJ3e1q9G6D5nPinASD4NROAGBLBZM-xNtMjZh4RS7kFFLULo94HgjNZ4AmlEv7k_U6NihA4vX2G-dmDi69P5TB19tV_3v92yZQJ0j6kMdve6qiKyQB2hA26ZJIs-Wl-w1EV8gJgll1pqlNINPl_YTjbskddhbSLJveFWe8y55pNEtvFXQk8_RY0Nei737SuomSld8VVLjisE-ZP_wdimVsw55EQ04qvdcVE5Uvpz-W5Yn9Pg5739DBVYjxYngjQKMYbxmW-YIao8ldTCqGctkhW49pwVB4AisApD4w.jpg",
-      "posted_at": "2026-12-11T07:01:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T07:05:47.354Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T07:05:50.364Z",
-          "price": 242.19
         }
       ]
     }
