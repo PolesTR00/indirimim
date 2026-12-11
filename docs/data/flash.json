@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-11T14:20:54.047Z",
+  "updated_at": "2026-12-11T14:25:45.967Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Finish Quantum Tablet",
+      "url": "https://publicis.link/tek-4290-8d6bwps",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/bp6YkxKSx7dFN73Fvrjj3mgsJtgI9lDdHzhvsCu3UXdR2sCOwW4YoDtgkBicw-jKH29Ne7LW6yc4jcbomvuM1cyzlAho-Zlnt-R5pakyEehMKlm-JyQvXBrLU5kKcdKGAWrHIFUWvfKGqt7pCwIJeH9fnsDA4N2HWnKGyt0K6EqqqEYYG2cb8BY7UKCWU9GO_Qp6KqGYb3BGjHiEyINvcA7upgWoUs9V4E-v-yL1Gy_ExXR6mUSZRMOsMhlPjHMnm6y5H3__K0SP4_oZvUsSaRU-hq791IqTxNU_FUEwqsaFDcfdvOr_jntG0JjzUPgHw0bt9wnSQAlMgzfgYZM6pg.jpg",
+      "posted_at": "2026-12-11T14:21:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:25:42.951Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Apple M5 çipli 15 inç MacBook Air Laptop: 15.3 inç…",
@@ -3397,23 +3409,6 @@
         {
           "at": "2026-12-11T07:50:52.605Z",
           "price": 37093.01
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Le Petit Marseillais Duş Jeli Vanilya Sütü",
-      "url": "https://www.amazon.com.tr/dp/B0C4Y4DZM5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 182.24,
-      "image_url": "https://cdn4.telesco.pe/file/Ny4DE7w9zKzvJW8kAO7T73tjPNewK8waAoV2aobLKA3DjAWKj1b8-bsXzN2VP6GJRawFCQOU9Dss5xzV9Q737exfnjEaBBDM6pukZSi-I04_O7V0tYXp2r2bAjZNlU3MX4h_itl2Yc6gojFBjHea--Tni-U7vna-i5ALUBLRKKdsU5F_jCm_himie_SVsgR2596hHTn7NgDVhUlTfAZGgZmwyDs8nlSR5uVUD-6_c9aeWci3VFHCJjv475u1FGYmJLWlJHz2TTUY1f8e1kvuRWd6fMBrUMYc6ozT4aRQY2VPMOh0oP67Nmx9YDVCGjNbVfywAFLuNVdAYpwio6HJXg.jpg",
-      "posted_at": "2026-12-11T07:42:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T07:45:52.913Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T07:45:55.926Z",
-          "price": 182.24
         }
       ]
     }
