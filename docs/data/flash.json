@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T14:10:52.766Z",
+  "updated_at": "2026-12-11T14:15:56.346Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-11T14:15:43.150Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T14:15:56.338Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KingCamp Ash Compact Katlanır Kamp Sandalyesi Black",
@@ -3402,23 +3419,6 @@
         {
           "at": "2026-12-11T07:23:57.605Z",
           "price": 135.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Diş Macunu Diş Eti Bakımı Derinlemesine…",
-      "url": "https://www.amazon.com.tr/dp/B097JV4G2S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 70.32,
-      "image_url": "https://cdn4.telesco.pe/file/GpqxNqLYPADel_ZeCU60Wfd31nXUimg_m_yZKhHYvsSfsR2HrrhmooDd7a1V6T4cewTxAesq4JF1o6oo41eNjh9gBLtQPQUwPiZnkvrhGuO0H8j9UynTGI3kRDN25ztSc0VfufAuEDdgTHVgLowk34Ukfa66c2S9NMeJY1vnJ26QcQBnZYD6Epxnc3aC-5GA5dVgcm86kXA5Ft493a-go1Jt72dT_dsXwzbpzd75HDu8qZadZ5ZvzFE7vFztqbnZs1xuRaCmK35Z2h_FpLEFIsYnlYsixqyl5T6yaO3l4nr10_pWUjV026Y1VsvDXDFE4YGvMHarfzHKpw5CSFWRJQ.jpg",
-      "posted_at": "2026-12-11T07:15:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T07:20:52.426Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T07:20:55.443Z",
-          "price": 70.32
         }
       ]
     }
