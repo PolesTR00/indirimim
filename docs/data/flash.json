@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-11T11:11:11.145Z",
+  "updated_at": "2026-12-11T11:15:54.874Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo Ideapad 3 Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B09QQ963XG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 52008.08,
+      "image_url": "https://cdn4.telesco.pe/file/WqNZV4A49mZQJfcofxFhlSao0XEGmuOxBcSfCOHx9600GRPelFBojTcomxAH6iIE6CJtbEqC7TF5LljDPt3y97YK2aNQdDGFjpM6BADoe6BIxa-LqhGCl0emLcI9_gtUKCRgGvufcLI0CnHATrbR7nrCp2gGm12-mDCRC8fT93TrPHUybsvgtiM4My50Wuu2Jm4-yE5NvT0D-ULGM_v53lNNJcygtOFkxBpbDA23Viz_t8NNk6dhgOGbla8g_oBNW6x6aS7dvJQqhVhL8rAhNSzUKpYBgtREeGn1Kz7MPNfqNbvi-22T9Z2ZvOXXIYRqsIFFqzWEXFpnsbq3TCFPpg.jpg",
+      "posted_at": "2026-12-11T11:10:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T11:15:51.861Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T11:15:54.870Z",
+          "price": 52008.08
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE AERO X16 Slim Gaming Notebook",
+      "url": "https://www.amazon.com.tr/dp/B0GYFLQV4P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 73993.13,
+      "image_url": "https://cdn4.telesco.pe/file/Jy0qqaf1mDH3jvkoeM1r_ymV7lIzGBU74zJ1kAAQlym7l1sUAMzVCWiyuxKkYWs27vS-aBqr6jg-fFIULXVJV38MgiywDZaHHf_VQdoUpPP8VPwd0j-r-bFB_h2fau4q4imESmLPfFiBKbtecUGgbrALUG8IL_wKHncwZaHeBwRBNApb4rh8W6VQIORAZCNhYkp_g4ivV1RyAAEXcJQGrMsPG1Gg-DjRmf-19YqNlacYvvNe_55IPsU3ylEqAhI1kCo5_lzC-Kt2-5VrXrbnzuWDIhe_KOlSPs2-pB3fgYNo6t2W2b6YQbkxu16eROCSZmNRMsjqroTverJj_09ZIg.jpg",
+      "posted_at": "2026-12-11T11:15:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T11:15:51.861Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T11:15:54.870Z",
+          "price": 73993.13
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HP OMEN",
@@ -3438,43 +3472,6 @@
         {
           "at": "2026-12-09T21:05:52.382Z",
           "price": 30
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pepsi Kola Pet 4 x 1 L",
-      "url": "https://www.amazon.com.tr/dp/B07MY6SYTZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99,
-      "image_url": "https://cdn4.telesco.pe/file/ZswHeJhbDKkSzQ5-Nh96SR56IBN9pzFJAOZD61RWHlmdGd8nHyh3pellMpPxJcRVj_AEVkYJQCPA5CZ3MoLAa8B6y9OvaoStJ3wU4T9JdHDeferfcSWO_TgbTTDEz2Gkam0vI9O6KgSYv8jXX2My1gAn1KsClINXBbVgK7Y_1pT_B3LHtCC7JqDBLTdPAgRhnOV2eRrZ98SvAosIU3CXc75t6NgMDMWwd-HBriX6If0X_UUVKvw77Tf9tpwJRBpY-69mTwuxMsJowl9lMjhxLYqM6d7OKMsTONjAKqSHHlphpt3NxAfsQ3JKUbXIoygJRNXhKVaMF6kTnsDH2yFcSA.jpg",
-      "posted_at": "2026-12-09T21:00:45+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T21:01:07.197Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T21:01:13.442Z",
-          "price": 99
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Kuvars 3 Parça Döküm Sahan Seti",
-      "url": "https://app.hb.biz/hccnyyFTVvYt",
-      "price": 793,
-      "image_url": "https://cdn4.telesco.pe/file/AcJ0WcXq8_XiWH8DXv9NQk5BA9jcpJcca4pT027mkWAibP013czI9vu7M8LM5WxhAJEpEnonXkAZuJB5cpaHYXCsAvZD7eNl3UwaR_prwNGUrW__fPbOtw_3S2aCNvuzoEFCIXKnmZbO3Ic95jczO8ujqjHCtRjU0GhyVyFZjEEGGupyDH_9UPFtl9OEgQVnXMRBoKxP6eCqCXxgxVkiuSZycqrkhE1qqFAp2lMFQPYHvzslFFWiI35PAsiXezYUhjTQqIOAsISDoE1MbnDfMfD9v76jVNTVPZUOdhklli6spA_XRyF9PB6q7AlWqs7CbogjXVhk8dGlq0N_CJEL6A.jpg",
-      "posted_at": "2026-12-09T19:59:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T20:01:13.225Z",
-      "coupon": {
-        "code": "AMBOSS250",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T20:01:16.232Z",
-          "price": 793
         }
       ]
     }
