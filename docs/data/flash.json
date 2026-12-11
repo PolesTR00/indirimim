@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T10:25:51.680Z",
+  "updated_at": "2026-12-11T10:31:15.400Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Xiaomi TV A Pro 65 2026 65 İnç 164 cm 4K UHD QLED…",
+      "url": "https://www.amazon.com.tr/dp/B0H5K24B26?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 24590.36,
+      "image_url": "https://cdn4.telesco.pe/file/WKICU2YmGO3qlHGNLhCFYDp8XySq6d1-CiUhiYqyF5mYtXfTNwIUEeo-_Fs5HCpMOl8Wo5Tj0uNr_RRAmKHmI3z76jLxo-CUwSCZ9Hp19exJA8r8x-xr8SCtNahCXDpqLFgxBHugdn25ctaaO19KUFunM5_piG9BaBK8Z7izIqyBbwCK9vI142h3GjyxGvImkM72qFX1_4s8ntRKfLPNL8n5oCGIFI_9DDTbkzBi9jNNS3ZV0BaNoLNNoQIpQ8qWust4lcdvWGi0Vv0HW94Q38x8ITs2KTyud44u9PQlltyNGDOzvkYyJ5Fiy8hl0nkMlu6AodK4b9jWvGUgT_wP4A.jpg",
+      "posted_at": "2026-12-11T10:26:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T10:31:12.384Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T10:31:15.395Z",
+          "price": 24590.36
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Revox Men Şampuan",
@@ -3448,23 +3465,6 @@
         {
           "at": "2026-12-09T18:51:10.103Z",
           "price": 173
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Browni Gold Çikolata Soslu Kek 45 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B07MQLL25F?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 235,
-      "image_url": "https://cdn4.telesco.pe/file/KWOil4rppMkk3on5xYQom5jVpZqrUI4IGoe24kYOI7ph0_TmgCTy7x6_wYnv6vR-jzCLIh_xx_232EQJdex_No7yTtrP2He_Zj_lLE-I89JcO8nyMH3uiZclUbEZxe4LzzV-PBt52XEQMlK0j8b2Vsv8csf3wUkM1aIenmxFXwpzVlcNRbemJmQbDwkMb7AlhefGwRmBIF45c2qZCyF0Uenaor9OmVLoPUcf3zFPhQVhzRAiwox-KNtmbzK1-53b8xd3Jb21bGGvaJKQboRn8EAV_NY7Yj92LwNiqa3qt79DM6lI8sfssiRDlTTnzf38DMSY8Tjyn01FlfZQFzdhDg.jpg",
-      "posted_at": "2026-12-08T09:01:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T18:45:50.868Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T18:45:57.148Z",
-          "price": 235
         }
       ]
     }
