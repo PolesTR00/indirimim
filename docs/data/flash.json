@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T17:43:36.138Z",
+  "updated_at": "2026-12-11T17:46:06.271Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Anker Zolo 20.000MAH Powerbank",
+      "url": "https://app.hb.biz/mhpyMn2X6MvA",
+      "price": 1699,
+      "image_url": "https://cdn4.telesco.pe/file/g_xFUAS8C_MwsI8cskI-2KeqrhpVCLxqdC590r1uOIY9dbdypbBjykRngHGuBY4jNWbDZqqMNwHo4RjHiAshFe_jsCF300QgsKsjG4D_ZUrww9qp_0uWxwsihwG8MU7y-Jp4MYGt9FNSsMGfnZWSqGKGELf0l1S-SiNhneffLggy_ur3P4RmI3WpFaa9ddXsn3ZJaZ97dSNjmY4jKjTwrvgmMicUK87ZODbymReiBu4sLLs6eTjnmbQDyffYE2qwOMIs0ZTAa08LGYT4bNowbOT4K-800d9IfFwLNK0VKT_or4eBt7lCDEFyeHeL0rkMc87KM8i8zreWv4U-YN_VvA.jpg",
+      "posted_at": "2026-12-11T17:44:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T17:46:03.258Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T17:46:06.266Z",
+          "price": 1699
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Koçtaş Katlanır Kamp Masası 47 cm",
@@ -2709,6 +2726,14 @@
         {
           "at": "2026-12-11T17:43:36.130Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T17:46:06.266Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T17:46:06.266Z",
+          "price": 300
         }
       ]
     },
@@ -3537,23 +3562,6 @@
         {
           "at": "2026-12-11T09:50:51.741Z",
           "price": 399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple 2025 M4 çipli 15 inç MacBook Air Laptop: 15.3…",
-      "url": "https://www.amazon.com.tr/dp/B0DZDDCZGJ?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
-      "price": 71099.1,
-      "image_url": "https://cdn4.telesco.pe/file/JaW_NzTA059IWgc9vZbTnA7mh-Nx9QVIYyVJJRVFtptsYxgaFQ6c4tJFZBqukCoVDuLv7VtGjEwZgpG8LPXQvi34oKvWUqSyuTKwvqUmHkuLZLxDkAE58PEv5LNVf_cYz0SvSec1_ZObWEKxGXJx3wsuJIV1q2kklZ8Tv6drXq_XrQQPipusAcIa-5cQaEcxfUAsQgaCgvQEoXKELPE7L82jQS6eP8EXnkjCxXEPqD-yvH8FfBovv8hlKuT7e691yEv5tofpNoocPnssyefMeMiVzYCDYXb-lV039VX-AfNkajfGCICG9V_-W6lgjwsOl0VMprKMZcfJLNZ4dIuoqA.jpg",
-      "posted_at": "2026-12-11T09:49:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:50:48.736Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:50:51.741Z",
-          "price": 71099.1
         }
       ]
     }
