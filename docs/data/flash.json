@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T17:06:01.991Z",
+  "updated_at": "2026-12-11T17:10:56.098Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hannah Arrant 3 Kişilik Comfort Çadır S.Green C.Gray",
+      "url": "https://www.amazon.com.tr/dp/B08HYJ7825?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1428.99,
+      "image_url": "https://cdn4.telesco.pe/file/cR9v64CCox1TalWwCP3Q-o9PxahGuMBlykBCPH6AleFsPHx0KmIIjatUV_j2y_J1CvE5WdTc9deum46Ah8lo-IkWEdHYOQBXplbLeNyKa4vd9-oExkFFFI793z60CQEmLwMCeqY8QxNgXHU-Jy9ziIqRBUYjI7eww6fYo-3Mg86GQEFK8YVaio-abVSomx5d0bdwxmwKwIdBEuQ7aSjUXMBpN47byv8UWxiSnmRAACVc4HT6UT0tW0UkTKbkCKiL27G_oboSpEKYGElUvg1pAu0iAWPsckW7KhIMdi1j5A1o8LlVyn-Pj1PDnx9Isn0Fkhe76W909o7UQU2qKGb4YA.jpg",
+      "posted_at": "2026-12-11T17:07:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T17:10:53.087Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T17:10:56.094Z",
+          "price": 1428.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Shark PowerDetect Speed Clean & Empty",
@@ -2577,6 +2594,14 @@
         {
           "at": "2026-12-11T17:06:01.985Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T17:10:56.093Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T17:10:56.094Z",
+          "price": 300
         }
       ]
     },
@@ -3473,26 +3498,6 @@
         {
           "at": "2026-12-11T09:40:54.203Z",
           "price": 399.98
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Efsane Düdüklü Tencere 8 Lt",
-      "url": "https://app.hb.biz/80ohIDoxx37F",
-      "price": 1148,
-      "image_url": "https://cdn4.telesco.pe/file/DK11RMlqjA-L-kddWDdnx06U_aZ2S2wK-QVjZMfNypv1NQZ-cF_ccyDsOZS7gvyH6p3oxrEA6CSh1o_97G9IOboQqJIjj-16pQ2jfmUmDUvezVkl4xDagOdZwT5lK1nq0OU2nFo75axmKb28XEDlk08eFEYhVVkbgcx0a4ChOBLDnAhHIFb9sdlJlQcZioVYFylmUMEFpASBiX18yb4Vg0mvWKQ-xRn02FnsDKj_0m6OP_ck5Ib_j7EFCXutG4qiny6KgIMR0PwYXhwEeUodvjqKBxFdUm8N8G0caX3EywlTr5RpYSmZngGuch99jsE46Us6tt6QYSnqsFn9D7a8xg.jpg",
-      "posted_at": "2026-12-11T09:39:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:40:51.196Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T09:40:54.203Z",
-          "price": 1148
         }
       ]
     }
