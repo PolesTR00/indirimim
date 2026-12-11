@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T17:25:43.883Z",
+  "updated_at": "2026-12-11T17:31:05.685Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "OGX Brazilian Keratin Smooth Düzleştirici Bakım Kremi…",
+      "url": "https://www.amazon.com.tr/dp/B0DKZ8R6C2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 299,
+      "image_url": "https://cdn4.telesco.pe/file/FyYLZE6K6CkfyCEsarg2lJEqCIf5R_OF1x1dXcuSoNI2p8B6c3x8XDn2fkKdi053P5tlVebs471qY74XpZqPNUdG6b6QgzQ9JBi2glbl7Lv8yjbwz3kd9uNy3z_G_NQaceeR9AfOi6zYPTqmOy_GaBwRvM-XVTfCwlaH28oswcv_lhNmxXEQpy80d_UeeauACU60HwSBJ_UXw0ww18TrtAX9_SUml5oyiX0dpkxDeNSUvjCiBSQs3VGkuvps6oXY966fABCnbvGwstccvooBAjrWDHygF50rB6TiARC196DlXEOlBGRVuFm2Y9s1p69J-d8GWlDcx8qJH7GZoqUF-A.jpg",
+      "posted_at": "2026-12-11T17:29:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T17:31:02.673Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T17:31:05.680Z",
+          "price": 299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hannah Arrant 3 Kişilik Comfort Çadır S.Green C.Gray",
@@ -2626,6 +2643,14 @@
         {
           "at": "2026-12-11T17:25:43.878Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T17:31:05.680Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T17:31:05.680Z",
+          "price": 300
         }
       ]
     },
@@ -3505,23 +3530,6 @@
         {
           "at": "2026-12-11T09:40:54.203Z",
           "price": 799.98
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Nostalji 7 Parça Paslanmaz Çelik Tencere Seti",
-      "url": "https://app.hb.biz/3ClvEGWqAhvU",
-      "price": 399.98,
-      "image_url": "https://cdn4.telesco.pe/file/Y0HOUt3HG-giYUfAsnDioCFXFrLInDfJ-waTLMBsjrkQYrXZiknasUPp1UoRKBeuBnzjirtQ35rlxf2ddnoIbY22FcSIQKE4fvYUGEMw6KZfh6yQijbQsw8eVgOIhEOMirrLQ8HpmItGzlQ35P6An18NirQOJ_bGcQtPq1R2BXXq2RyAiP1EBq224XTSvEzt53AljwzMdBSmV6QnXSCWH10fTikInDlZxGEt3bjZp7SI1lZF1E14v86k0Rjm-0BYffWwm5V8QbaAGyL28KYLwXPrNGUXODIy2HqIK1RbYEpQEoS8R-SIJQt1-uKeuZ5FgDF42LErJdf2Z6DXsuPfEg.jpg",
-      "posted_at": "2026-12-11T09:36:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:40:51.196Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:40:54.203Z",
-          "price": 399.98
         }
       ]
     }
