@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T05:51:02.610Z",
+  "updated_at": "2026-12-11T05:55:45.943Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley FT584 30/60Kg Merdiven Çıkabilen Katlanır El…",
+      "url": "https://www.amazon.com.tr/dp/B07R7VXX5C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2504,
+      "image_url": "https://cdn4.telesco.pe/file/IfmBuC1lHIuFAMgqrWz53ILAPpHxNCzyexCMCcXRB7ZDiQ4mdo_4lAZy_zutgqWd03_ketBURcWVx9zwF7qdzw-hBQBgH7MK4PsJZEkT3WPiSg6zbq1_McWnmIDtrFnp8szbKaNSH0CYBhVLdYvtSn0pyrRZ8J9ATuqDReDSNmLq8kLFchCR38lv-imK8H1gmqHoBLU_37qeVaS0k4TSMcEM_mXUjYLVqKRzv5e38wsxkCsv_PmaOjw2I2mmf8VsblpnO5jEVWV7naZO7Qg8WyRvsGO8fzziMzr1txQbWbwGgk6lMkkOLCFvaAqBkTboJ0YOzmQ5Wk1GiFZ4lFNLIQ.jpg",
+      "posted_at": "2026-12-11T05:53:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T05:55:42.922Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T05:55:45.935Z",
+          "price": 2504
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestle Nesquik Çilektop Çilek Aromalı Tahıl Gevreği…",
@@ -3460,26 +3477,6 @@
         {
           "at": "2026-12-09T10:50:52.660Z",
           "price": 1081.44
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Colgate Optic White Kahve",
-      "url": "https://app.hb.biz/3NkDnWmX0TjB",
-      "price": 239,
-      "image_url": "https://cdn4.telesco.pe/file/ROnqEpyVI20l8gLwXwGagwjySvmoICNP6XqG5CdnNF16G5g8gUTO9rFfD-9KL90wURaluJxbVpigGF4itTSdTygui3w2uDY2mHpfI7RiomYi64fUFu5m5cGFrCDKfMmkzscUx1LUnhm_3AbERGVUMvmmPzZGBZV2OAEZU9QmGTIwGKwdvKubX2PZfnMnUn967nPNUNTA6xMqd_DoEGZiRSjAsvPYtU64hDLdU3GWUd5oRKF3-hRn3e0WWwkcPP-YfHlakWEmiNkmAn7-Lfuq-0fEKPJCnXklAxcNq3w297dUh49-EJ_VDNucmnP5WS2WyMWjdJ_HsKJVhIaUT-C8SQ.jpg",
-      "posted_at": "2026-12-09T10:49:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T10:50:49.648Z",
-      "coupon": {
-        "code": "COLPAL100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T10:50:52.660Z",
-          "price": 239
         }
       ]
     }
