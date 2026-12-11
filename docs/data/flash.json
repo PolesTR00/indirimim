@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-11T12:50:55.394Z",
+  "updated_at": "2026-12-11T12:55:45.966Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE VGA NVIDIA 16GB GDDR7 RTX5080 AORUS MASTER…",
+      "url": "https://www.amazon.com.tr/dp/B0DSQ221G4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 139000,
+      "image_url": "https://cdn4.telesco.pe/file/F6aBDyg78dhD6twwC5Olsc1A0DfxGfKbLcGI9wJcWWArJ9ctrxGU6mZ854_FArLsvDbomogXwmtR-tep8YE2MgBmgRa9T3ktKQ8xq4ip5TXzBf24R7SRY2xECal-K8aTga95VmnB0lf6O-aahMEX6PxirjupzoIbKRspOGuYZxmci27CHFjZBJAPffQka9WV4qSqUBW4q_8fl1fixM6yn_Ap0ymcbSbH1JvBnJ3Y7ht3ki5vE4XoRkJLomhczMaYGskgZyPW3pZ8KEpx3W5d0y0sJEduVEpjPUX2L4UAI4as5Q9CmSpGHtzuyy9lliwPHJh76E0xrKtDESCJzRaVtA.jpg",
+      "posted_at": "2026-12-11T12:51:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:55:42.955Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T12:55:45.962Z",
+          "price": 139000
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI MAG CoreLiquid I360 360mm Beyaz İşlemci Sıvı…",
+      "url": "https://www.amazon.com.tr/dp/B0D54QF24R?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 4688.75,
+      "image_url": "https://cdn4.telesco.pe/file/vjnaLCjvG4Q1jZuB13gpRiTn8IvHHi6mUfFfN3Pd0joGc87iOEy6AQLpZeDxcsK3Ft_anV4ezGP4lX5lm0N7h_E7bOJ0lE-AIDzHrr4eauhV9pA-ps4AH7VaAWKdQLh7U1ZsNm1C99hfjjTqWXLVnDvV1Jk9XkszCrlAibayhmeTCRcTIDei88C3D2te_g2hoe3K0FiIEQV1vkuBvh2i504w-6ef16giDxkGCI8Ag3SYqRSkyGH_zBRW3Mxk1LkyunylA3Fp6lSLp5Z8vV-Ma5HeRfkilIZXpfrpAwFKXcuvuhmWypYBs0RIjNOMEnSRdNSeFokdnVfZ_S7wam3Yag.jpg",
+      "posted_at": "2026-12-11T12:52:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:55:42.955Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T12:55:45.962Z",
+          "price": 4688.75
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V10 Konical Kablosuz Süpürge",
+      "url": "https://app.hb.biz/trLYmutOZxvA",
+      "price": 16999,
+      "image_url": "https://cdn4.telesco.pe/file/hG5Bhk9Mdq4F7qF8bKESdwxmoTU23o44FdXnDmvs2e7kDmDRBd1fNfEInx_zznp0xg3TQC2_gpEOh6QfO8trJNRIoz79Ykz7SC-cDrlft1zr_2fgFMBugUWZ3KCHlsKMtl7qhmHZuCjHDoBAkEWxK9fDUiO0An-Dl4wCeEnyc7HK6qzO_rPEkNQAL1ZKJENjvm9L6MJ1fBesqUdLNo9AHgZltebWjAw-r0I-6gOrGd7o_Aa5JfgMkoLG7kgrTwM8dnNMO2LIekSIpRYkB3sOPegOPbHt1AqOkCpK-1TJMfQWhY5_nJ89LHYJMQBzobWsyV5JZjtvEwbHhJ1xpOSJvw.jpg",
+      "posted_at": "2026-12-11T12:54:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:55:42.955Z",
+      "coupon": {
+        "code": "DYSON1000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T12:55:45.962Z",
+          "price": 16999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple Watch Ultra 4 GPS + Cellular",
@@ -3399,66 +3453,6 @@
         {
           "at": "2026-12-10T09:45:55.424Z",
           "price": 449
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Mavi Logo Baskılı Bordo Sweatshirt 1S10490-85633",
-      "url": "https://app.hb.biz/2ZInijWQJ93k",
-      "price": 549,
-      "image_url": "https://cdn4.telesco.pe/file/EhsWC_E4dYSXqfflOSm8xPOEuxPegc7Yn32j-_B5cv7-MB4Zer70X2o9gGZDNGPsz1jMyEKUEmcRXcDAOBXFggTMBqmq_shfEwxkcNlTuxM5XK4Y82NKZppQA4gxuLzT2-BiHs6BB8tqVtaAvYivUeHA2k5HCE79oZWShUBhtlzMsnJ3hzHfHZ0-CxnXdn_mbmYGC2kbl-EV5W2Ox61ft1pMVwerft9ofX8nE88ZiRWiMK5jAWTeinLQXyBeT9e-TyHT8JFKmuuzTsowqK7_Vhf5e9rPVCoGOMNuX5K08VO5HJTlzOAFgKpiizj6NRZxcBizvx4He6MdnyShzOAKYw.jpg",
-      "posted_at": "2026-12-10T09:42:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T09:45:52.415Z",
-      "coupon": {
-        "code": "VİBE100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T09:45:55.424Z",
-          "price": 549
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Dreame Airstyle Pro Hı Çoklu Saç Şekillendirici Pembe",
-      "url": "https://sl.n11.com/n/vDojJXs",
-      "price": 13500,
-      "image_url": "https://cdn4.telesco.pe/file/ohI6t0QAEKwZTcME2mi1ympb-plSN97SF8Hz2R-8srcDtTiJZDyIc4dSEExT-g1JrSeg9T1n4ORS-1TaDuKBqfqHx8as-mfAZb8c-GGXdTVRAxBnZ7AU1OZQbpTawIwUBQ2wyZKFWI9zNky8zW8s-6d9_yQ2_4ZP1nCKq2Ok125Sa-u_GtaOVUrORJb9ZmFiJzQhJa7Lh7eA6biTTv45BEtUKFkEWB1ShMmgxj54EIK4lWiLG2X-461SZBxiS6FBvAN4SYAMEAKtv9fXr-eWVXMrvxvUJ5oE8HWJVqqXB74ULRd6o7KYMj08EZYobBfPtTSO07PXdDavzFrzNeXmug.jpg",
-      "posted_at": "2026-12-10T09:43:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T09:45:52.415Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T09:45:55.424Z",
-          "price": 13500
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Mavi Logo Baskılı Lacivert Tişört 0611714-84371",
-      "url": "https://app.hb.biz/Uf3DPsdoITlE",
-      "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/nDTdSMW8_8P_WRdLsc6hbvEuoRPf1vRZZEHIXUGFz_ll044f8rXmw6bQeHE0rnTUJpoqyFHK-_A6aaASNRAY8uN_vlr0dI67-Ci0LYB-lkKskjyGmRqJf3ab5LRVWbOpuTOhf60XwFkLNOKTGsF5CXN9KHPM6zTyKFfQRr_xpoBzLBrHaT9VvhQb9glDDmBc8aom9b3dq6ewUK7XAhAgSsi5ERzvrGbWA3QtmPQJY15xG1FFfWiIMxm7x4Qx3nU_eQiFGfHjx7KyjjpgKYBitoiafWSs-NaBn4l2zPORbGm7z7bgc5ZIuagyXcKxzgpTxCW0M2H9-hwMmzphkzh6kg.jpg",
-      "posted_at": "2026-12-10T09:24:50+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-10T09:25:50.441Z",
-      "coupon": {
-        "code": "VİBE100",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T09:25:56.652Z",
-          "price": 199
         }
       ]
     }
