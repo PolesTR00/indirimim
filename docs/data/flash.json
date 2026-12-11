@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T10:10:56.787Z",
+  "updated_at": "2026-12-11T10:15:53.443Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Revox Biotin & Collagen Şampuan",
+      "url": "https://www.amazon.com.tr/dp/B084LGVHL2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 222.11,
+      "image_url": "https://cdn4.telesco.pe/file/X4CAlzGJXH4aUMMWhGHBXdqgB2GK93V6wMOBzHD8DGaHxwK0g4-MueIG6K0YDVhEd_YZV0HLP3CV-TAkHwCEdsVnv8IAm-VrTptF3E839R_Xzk5F2Y5jgMmfc5ko9vPtv9eemHSK0pdL27gnCLLJwtBgxay-HwUUbiCZL5fqX_RwU3NlGQ49Y_E7J1zFTe5ZYnc_F74GB2dlx_li89kpbYKG3yOVAFV3WTOd7eEx9t6H7QxJmgbRZ_GXc35rf-CvsMAyXB34IAyhcvPTV0FEzvzaHfJ2GJojz2Bk8WgUpLSqT4kEYBNiJ3agRCDUrfg__3M6f9gO9GsmPd-bLvEDXg.jpg",
+      "posted_at": "2026-12-11T10:14:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T10:15:50.431Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T10:15:53.438Z",
+          "price": 222.11
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson Big Ball Turbine Kablolu Süpürge Turbo Başlık…",
@@ -3448,26 +3465,6 @@
         {
           "at": "2026-12-09T18:35:57.589Z",
           "price": 219
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robeve Blic 2 Mikrofonlu Çocuk Karaoke Hoparlör ve…",
-      "url": "https://app.hb.biz/LW4ybQ8HvIoT",
-      "price": 349,
-      "image_url": "https://cdn4.telesco.pe/file/J64opPrenE5k6EcYUnlnDD-33Fvzkq3hUZhbvqP7Ul5MpfwuHJW3AkxoThPP3Zk9imackM_sZN_xGx1c9GF1NUC4ftnCc3O_FqUovS24fGB92yo8EtiPf8XFQ3ekLnC32vIKfxQtCutUxLNZCyFT_gr3KoZ0iQCZVo8jSsoaMxm3e7NXpxs6NektXHn8au7CYJYCY-7x2rMbLz3FNXNYpCOKvO8d7tn4MTib-b9A3ZoNDvm51ejafRjM8SFYSIdCNxcJs4qab_Rmc1130O-tuxTWyth3Hor_YgwJ6z6CySuA-Jii0nnQwRU7xiTZGghmTq0K1JmXy3szeqX_o9IgHA.jpg",
-      "posted_at": "2026-12-09T18:18:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T18:20:52.268Z",
-      "coupon": {
-        "code": "KOŞYETİŞ50",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T18:20:58.578Z",
-          "price": 349
         }
       ]
     }
