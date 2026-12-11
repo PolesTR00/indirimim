@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T14:45:55.155Z",
+  "updated_at": "2026-12-11T14:50:57.739Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE ANAKART AMD AM5 MATX B840M H",
+      "url": "https://www.amazon.com.tr/dp/B0FXV6N9LT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3300,
+      "image_url": "https://cdn4.telesco.pe/file/uTYltSc59mh3yN03yKut_9rvDbTAWKGxBP5j16Mjcit7YIoK4811wpCmdGpqYs7xab6KO2aGFfPlPHrlza0VaZ28j9A4sEH0U8ax_3I1i3ZPlKe3uIzrc5nxbTvffO6wPnbTUJ1pwerROF72g3Fpypkm3UI4vkb_l2zX84xvidvpuXWu-4YaGbtZRy3s2OSbKhl_l0VCb3w0KxbZGqMRP0u_P9-wn372hR3xI6Ms7MguzoJ-Hkh-fu251cVLbn45ACeeW8jm4f87RpXC2l0iFegUao3vAZH5ARl6wR99XpkPHh9ChyLatf-D6KwTcA6J3BFtjcVEvyZguhFyoqz4CQ.jpg",
+      "posted_at": "2026-12-11T14:49:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:50:54.727Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T14:50:57.734Z",
+          "price": 3300
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Finish Quantum Tablet",
@@ -3392,23 +3409,6 @@
         {
           "at": "2026-12-11T08:20:55.740Z",
           "price": 7199
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
-      "url": "https://www.amazon.com.tr/dp/B0GR6CTTSX?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 37093.01,
-      "image_url": "https://cdn4.telesco.pe/file/WTsPRn3k4Q_Ut9koaydM0CZCn_cyDaz9h6dqQCS7dox57f1k5-T0aQMYvz7pphPcnqpN4b4VEw5o2eFpoliu-wtOJWLvWqRBkEpsLQp-KM2Fbi0sMvumqH97c5XWexgmUVUWQoWwS1ptpfMnjQLkqxJkpDnjmyHPoC1j1HAaT1_Pexd16SqLzZzKaar6uArcJulVknyt9aC4zPpOORLn7FDR_DLlOmkCVQVn5Mwtrw45y2PoTxPaTS05Kjjni4vR8gX9WYcOG1IzRppNnSJOlNEX_748GZjlGCUkZct1KpXm_vFNN5hs9AWlTMqxfeFiWBnHdTnOICpFeplbg1Aoxg.jpg",
-      "posted_at": "2026-12-11T07:47:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T07:50:49.596Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T07:50:52.605Z",
-          "price": 37093.01
         }
       ]
     }
