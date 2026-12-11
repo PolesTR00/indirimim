@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T05:35:47.406Z",
+  "updated_at": "2026-12-11T05:40:57.335Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal Titanyum 1X SimpleCook 28 Cm Difüzyon Tabanlı…",
+      "url": "https://www.amazon.com.tr/dp/B09K44B9MW?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 589.94,
+      "image_url": "https://cdn4.telesco.pe/file/XqXJn3GJ4XNgdnHzY56S_J7_5v-EPauf6T27WrQfXhHGJ9uxaGMmc7iTN3EqGKxhn2XSTJaB6UwsAeGTo43REIEKfHnrLCYcEzsS38XxAlfxe-bbk1sSB3XGjlBdTNcR6FeBfJ79K4fIyktkj45VaV8sQ6ViJuqPW7AnV7m0TgAHPLFPAirvvFeg-1Pniazgjli6BONNFwx0xC4ebcSDB6VdsNqO0F74xR0A4GDIukt8odBCtjWXQFtZmLlnVnD60-fI-seFm8SXoBW2wPv7ai9EqgtdW_7aNTX--1XFVJGwrOavDMpehnxriwbrd3RhkIjL7iEel0uU7UJittxv-Q.jpg",
+      "posted_at": "2026-12-11T05:37:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T05:40:54.318Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T05:40:57.330Z",
+          "price": 589.94
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Hava Temizleyici 2200 Serisi",
@@ -3463,23 +3480,6 @@
         {
           "at": "2026-12-09T09:45:56.966Z",
           "price": 24590.36
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 75 İnç Crystal UHD M1E Televizyon",
-      "url": "https://www.amazon.com.tr/dp/B0H2FDHYH6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 50739.34,
-      "image_url": "https://cdn4.telesco.pe/file/pCdgl_nhDMnRVS4MIf_ER5UXxa84Rv-0pcLZglfyvZotY5HUUbC2QqrPjLNBrJNH5xhLExwin2UyFLR5c8pL9WhIvT6UtAGVu2Jbu8qpjwk0EYgmIOTDFJmLcVC7-FsyN02FqyzHK8IdbjBPYgxftJ9bR7gN7M4-PJ2rLkNftorO_fmcPqSJuQicdcdUm91lCHO6Cfi5mz9PBbEWwv6EPE5RKR9fEsv1o-RhlH_9_Y4jSP_HJaef7d1nHquURp2ZkMaPz1wvVmJKLNfydjLtxCO_RnWBF1XOKT-fOuenScA4yo6uiqndbjariobli-i_aiEa-GHU_gBiULPmhtuYNQ.jpg",
-      "posted_at": "2026-12-09T09:32:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T09:35:42.476Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T09:35:45.485Z",
-          "price": 50739.34
         }
       ]
     }
