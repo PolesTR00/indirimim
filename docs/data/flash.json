@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T17:35:57.036Z",
+  "updated_at": "2026-12-11T17:40:55.550Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Koçtaş Katlanır Kamp Masası 47 cm",
+      "url": "https://sl.n11.com/n/vDw5sCU",
+      "price": 299.9,
+      "image_url": "https://cdn4.telesco.pe/file/GiPNrRGdrwiBxm84cS7o-OIjRWR33hORXfrmKxkkYgzTbDcv-JquYObJ1PKto8lmp3tTUqmuTnPmve6XYoi8F8NbL_TNzgFgiy-Jnclj6PeSzgOYV3vDTvJDjSGM2NSCmDNSWajvnRN7nPoq2tzj4SiwxvK1nUeOEMqzbPku-GRZNKeuJIwSY6991IQu080FaJLDoiEBeRB6vAgLT0KFDzSIc9zHMLTNFTaUKxyz-7MyT5FMeIEGQ7bscIh5prd5ndah9TFWf-FUZErl8EfFxTPNwKdNPb6D5M0pYgjHlJlNVn5bSeARPf1Lw19hnrnpmSoDIj2Gwx5vZVacKKHYiw.jpg",
+      "posted_at": "2026-12-11T17:37:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T17:40:52.531Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T17:40:55.542Z",
+          "price": 299.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Yüksek Basınçlı Yıkama AdvancedAquatak 150",
@@ -2676,6 +2693,14 @@
         {
           "at": "2026-12-11T17:35:57.031Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T17:40:55.542Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T17:40:55.542Z",
+          "price": 300
         }
       ]
     },
@@ -3521,23 +3546,6 @@
         {
           "at": "2026-12-11T09:50:51.741Z",
           "price": 71099.1
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Tombo Paslanmaz Çelik Çaydanlık Krem",
-      "url": "https://app.hb.biz/lJPO2mwdagbw",
-      "price": 449.98,
-      "image_url": "https://cdn4.telesco.pe/file/EkosRt8QDwTfkfxGXx5bxmdMatyxDKNzqe-k-xUAp3BEnvITwZGITSipb4_Y_aCrIOoJEEc-UKduolRo7_7gr1jVnO9RgaBDfjWfwYVs-KYe3sg08twiGMg2UFSbADc7bCb8SnXOjLzXCA00DY0vmIryy6u2zeSCDhqeC146W6HqZx_jS2_v_JDDPTMV5-B4pBJtqzCnnFRiM9ZdUq0IC8yHm8YmH5TlgpmF6JT5Kp_gT_axIROEnJQCr74VtH-DNnh-yUdrnewpSGEaKLc66UW07k9xdMCpdIJguXc0LztLiUcHRWbD1nFSJ6eKs9Y_611dgVbd021iVK_Cu3KzQg.jpg",
-      "posted_at": "2026-12-11T09:36:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:40:51.196Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:40:54.203Z",
-          "price": 449.98
         }
       ]
     }
