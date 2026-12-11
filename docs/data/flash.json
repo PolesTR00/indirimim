@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-11T11:31:08.144Z",
+  "updated_at": "2026-12-11T11:35:45.727Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pepsi Cola İçecek 2000 ml",
+      "url": "https://www.amazon.com.tr/dp/B0DVZLLG9G?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 44,
+      "image_url": "https://cdn4.telesco.pe/file/F3Q1VIFw9v8Xl2sbpee6JRvPuRLZxdpicaIltUfsiydZugaAcnm4PgCMTDuODcRDr2AALL0Oeo-4aYgCqOyHH_osvleeN4PdJJ748otf6s2gHHUoeaxyPTvBlfA5IckhcamVwWZTi9EvItxAxGD2nDnd6bwUxjny_h6xBEbiVJKdkveoxKkES1-Pro44AGtOgSEiKwAH5TEbmnZA6Arm2yRzQVJ1d4CTR-YTd5sCqIAN31wVt21E4eCkrhjHbNmWLs4bfY2jg9DFSJdhnJYHZxG5vkgdQSfcFDwEuZgcHbQBCI2PFpY_JBfe0jNepogUbH4DvQs05RAqEazCbPhxtQ.jpg",
+      "posted_at": "2026-12-09T21:03:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T11:35:39.482Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T11:35:45.719Z",
+          "price": 44
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Çerezza Sinema Peynir & Soğan Mısır Çerezi Parti Boy…",
+      "url": "https://www.amazon.com.tr/dp/B08Q958BX7?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 42,
+      "image_url": "https://cdn4.telesco.pe/file/fj4FG_ow_oi5XWmns_F8qhIw0gi0ISTFfK8uysIrcGgx9MWg-xYMMgqC80sLXgr-yc2MdS9U4MkvKSYNrClaV5NnYWHuRXSks6SdAGKVmLGFYHUtAUFBvmLn5UF9LeOKqRkpO9oPq71OvhuMQB6ucWny9cNThhmlFmmC4rvPkg3VVVmaIMj_PWMWYt9SQWtNTEu-1NgvWPkKijom7bdKnvFul1C_J9_x8cLFHbxS5ni-Y2srEJ2RtxwbS0PExPWDG6PwKoHa-DtRJYFUFyQbgyxavDbm9V1F2HI5T9xieL7emoTucVvEES-lEL63uKp5Yk2SudiL98dQgPRsLOntNw.jpg",
+      "posted_at": "2026-12-09T21:04:13+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T11:35:39.482Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T11:35:45.719Z",
+          "price": 42
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Calvin Klein Archive Jersey Crew Tee EU Shirt Kadın",
@@ -3438,40 +3472,6 @@
         {
           "at": "2026-12-09T21:05:52.382Z",
           "price": 44
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Ahududu Aromalı Soğuk Çay Pet 1 Litre",
-      "url": "https://www.amazon.com.tr/dp/B0F3XN3JDD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 21,
-      "image_url": "https://cdn4.telesco.pe/file/B9aei4ddyZusA8QkxbthPgsHnIUOTHaNUrchJifKy0cJBVxv-YfR66GdfHDQ2m92Pd5j3S7K4ZzbMEJwo0wB5IGA_Z14fQsSUlA8oMQXJrfEx8JH5JzvgfwOlQ48UdUg6j4pkUgwWKgIRCeuebh08tQ2Tc3i9_oTpRbX62edQJFxL6GxU_imaPzLwiXl-jVomzbMnaQUEm2q0sPEY04oJk3-csuc43tloVbguh_ZlM9P-rs82OiXp-CnbhIQd4EFmFgkszlIGNECwoEYG3nv9HgmbIApFDuK81cQa9Dcn2Z9wZSx9wV_HDGzKT40T4WfNmjER1ay7Dpuu20zXDnUYQ.jpg",
-      "posted_at": "2026-12-09T21:02:18+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T21:05:46.103Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T21:05:52.382Z",
-          "price": 21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Sıcak Çikolata 1000g",
-      "url": "https://www.amazon.com.tr/dp/B0BFFMWGTD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 293,
-      "image_url": "https://cdn4.telesco.pe/file/e3HLBVUuXbZK3U-yAP5tdtiHG-TsBBlIwfwZPDKyns840mJTx3mMavvN3r2rik1VMEChC0pCSriZB93Djbx8l3xspP-YNgrol-pmqgDIi6jNTX5_DSu4VUd6Y8ggMBn4SeUFjOEMn3rnRfwUbBSCpByvWQxzFWLfTzMoup7T1tluE5XJNhPILmavE3I8ze8MU1-PDMdy-egTTiPfkVN-isEs3XoWm-3W-ijrsxxFRG7fG35TFC0ahu_uV094UT3yZE-KtfzAMsfSENeGyQ7vJG8eFQiR_uGAp2d3wUt7ouv0HE0TmNy5C5k5fethoyoLI-yGKVs3AILzFw45IKhA3g.jpg",
-      "posted_at": "2026-12-09T21:02:58+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T21:05:46.103Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T21:05:52.382Z",
-          "price": 293
         }
       ]
     }
