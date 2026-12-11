@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-11T09:25:49.569Z",
+  "updated_at": "2026-12-11T09:31:11.368Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
+      "url": "https://app.hb.biz/kwl9Hmyvt2zL",
+      "price": 100,
+      "image_url": "https://cdn4.telesco.pe/file/r1wyFVNrM71hhSNnC2SZDz_aJYEhM4Gb5vAe2AijXsGGWU8GuoisJWSuM0XTwV5X3q-RBuwAIz5_4G_i9Sv7hlTw_UePUD3ywvNWlAjCCgZWJRLIomIIWpLnEFzfatVBEY_Kg-z05lFcenRQrTuoAiZzuMVWpsWXq9Mi5HgC74SFm26PEIgEwXXlb_bbzvODUve-C7sLVLxbag8UIQIwpVcW2JO1QHG1gn6VTV84YWHncLIWmByOVDIKSN8EYerNpiklLvMLWektU6orFRht8YfbPOhtswVZ8Q0_kq1UZiLyiOqk4KVMiqji9sR_GAzRT4eE7NrnSIJNF-6cospuGA.jpg",
+      "posted_at": "2026-12-11T09:25:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:31:08.354Z",
+      "coupon": {
+        "code": null,
+        "text": "ADET EKLE -MARKETEKOS100 KODUYLA"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T09:31:11.363Z",
+          "price": 100
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Asus TUF-GAMING-550B 550W 80 Plus Bronze 135mm Gaming",
@@ -3459,18 +3479,6 @@
           "price": 614
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE MONİTÖR 27\" LED KAVİSLİ GS27FC2…",
-      "url": "https://www.amazon.com.tr/dp/B0FPXJ2X6Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/JJqCm3bRawz64q1P8cV068JfsZ2wrOdsETvmdtNgyXEzp9SHqn82JBrRy3aZmWuMjrPaA5tY0-Hszu6sKmAgHQ_iQa6TCJMDEpoLOhJP5zZy2ASOGJuLrgcl6BXCegIAkqndDApjZOFYG5COviRAcU8MJ0u_KBWnnUTRasntnYDC2PaDYR9KPotj-yCkasgxRq8796dcHCY4LOoSMlr1EdaJGFE9DrzpqmDGZMNbZVJK1BtkkHEhsNf8beawMvHA_vACP10EcfR7IfsX3uFItjV1ZxxXc3PbacgcpNG8uMqFN9LKwjzsn15HV_NJ33E9VuRsRTxHRAxpA7uoX72TlQ.jpg",
-      "posted_at": "2026-12-09T13:52:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T13:55:56.002Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
