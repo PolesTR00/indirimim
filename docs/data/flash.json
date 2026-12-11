@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T18:31:10.227Z",
+  "updated_at": "2026-12-11T18:35:44.151Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "D5805 Sapphire Luxe Saç Kurutma Makinesi 2200W",
+      "url": "https://www.amazon.com.tr/dp/B0FV8ZP8PS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2754.65,
+      "image_url": "https://cdn4.telesco.pe/file/QpH35ZlZdXsjewUTmO7EC05i6hMbZvG1bvCGHawAw0YZusRW1e5A61h2rOB8tK7Q7X0phDg6If-35C0iu1CZCeXYi8BMc-K71ZCTXDaSwgcDUOTev4NUGtT8aTQ7VaK2FOWkGARFblJjJglhngYSmWxTjKzW76e8CjbG0Y1VUuT_TGu2p4mfH_cyWEJu2cgWnfViurN-BL3TJ03C_p6OxheZPlEdgOe8axutSCYMAVIDgfH-cLTQhiCPmmRjG6Tp9Jr_Do2l9uY5-aJmgq403iTu8pVGBXosVQn8xPeFcjeX_tYvWN47wcl-M6d6W-spfbOMSnGfVc-C5Eq-P0ficw.jpg",
+      "posted_at": "2026-12-11T18:35:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T18:35:41.138Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:35:44.145Z",
+          "price": 2754.65
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PANTENE Onarıcı & Koruyucu Şampuan 625 ml",
@@ -2962,6 +2979,14 @@
         {
           "at": "2026-12-11T18:31:10.219Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T18:35:44.145Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T18:35:44.145Z",
+          "price": 300
         }
       ]
     },
@@ -3617,26 +3642,6 @@
         {
           "at": "2026-12-11T10:41:10.365Z",
           "price": 1208
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Madame Coco Leonce Çift Kişilik Yorgan & 2'li Yastık…",
-      "url": "https://sl.n11.com/n/vDunccp",
-      "price": 889,
-      "image_url": "https://cdn4.telesco.pe/file/bOW4LW_RCrZ1N6VZPjFlItvBuMQWFTzlYEJRX6eWeXI6SvWb-ckGNHmUh-xf_u7k9GRCCtqZZN_PE-sQhggLy8iI31xtKn_AhYwdNXjwaLhq0PZ16O52EUShwkXvEjnmfrnEhPncfsbRqLsN6nI9yvO_Ifo3qdS7vhNEF5z_IySSK7Y1en_4h2_eS36qxU3610AMqxmDvp0MlAf4GazVkK49ypqYWYV6-d6D_z2-mNx7H19BCggaq_jkYV8AoYTOvFfUm_qdCAeXaQ5IN8rMVhihEZf-G26UhWm6XdcfHBIJz5uGa7P96-X3TgsdJAillrcUYh1T1g38LO05FD0Etw.jpg",
-      "posted_at": "2026-12-11T10:35:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:36:01.894Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T10:36:04.906Z",
-          "price": 889
         }
       ]
     }
