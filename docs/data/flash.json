@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T05:31:07.700Z",
+  "updated_at": "2026-12-11T05:35:47.406Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Hava Temizleyici 2200 Serisi",
+      "url": "https://www.amazon.com.tr/dp/B0FYHKVT96?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 11699.1,
+      "image_url": "https://cdn4.telesco.pe/file/ZG2mIvZ-UcTVLGXANlGhEzRf3ycLMhBsMP3ru5yyYBp4ynVARgCwFQ91JM_6h0mtDPWcPpKZegqmwsSH6YgzuEWQvZwDkN6fG2A9Yrdh_-GiuSHQO0YuNGjtNaRBZB0UIzhPaqPyzpYv4spu4EFqIaItJ8FX0gmzB3oOMfQJZAyeFwrSvkoFFRAPO1ZGzdkQFGK7YYv5oMQatAyRPOVgvr5byxLTzMnSpoeHeSb7wp12jG_5bVQQ-iD7QjKOXB_NTzao4jAAYrpXVkbePFBYsY-oy5Y959tkl6jpaCJVKB6gDwn70Q-66LXvjBAin6H6Xkj0HanvFBj-0xIJEHxeUA.jpg",
+      "posted_at": "2026-12-11T05:33:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T05:35:44.387Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T05:35:47.399Z",
+          "price": 11699.1
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary Camp Mug Termos Bardak 0.35…",
@@ -3463,23 +3480,6 @@
         {
           "at": "2026-12-09T09:35:45.485Z",
           "price": 50739.34
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple MacBook Pro Laptop: M5 çip",
-      "url": "https://www.amazon.com.tr/dp/B0FWD9GHDJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 80045.17,
-      "image_url": "https://cdn4.telesco.pe/file/o-_Wlcw73ZOQ4c24ximNTtC8UWcLdiMuuM-msCs7Y6xFMHx0--WqmK7NlQsABWB-31k-l47Y8R6F-igwHkdlZE6iC0bO9HhrbWmBAkxSbLE2fbNpwM2hJlDvtE45FsZ-xcRQDHnUx0DOs8Qw4EQvLymgoo_qFaaoqmQQ8h7HETFNMBKJM8XWoKcu1XfRipVLwlsH8dwU7cPr14R3WL3EMHfKyqVKDrFmgK9-oqfE-LWwtnrKqJsZj1BPy8i3Hl9nr8vTRg9wVK3Z9rBcRJJ9ePsYQuqW4M5xseraHplw75mn_FbC8s_qF_KixwbW3jsZWgxNRrjbGTA0xpTRvOOF9w.jpg",
-      "posted_at": "2026-12-09T09:32:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T09:35:42.476Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T09:35:45.485Z",
-          "price": 80045.17
         }
       ]
     }
