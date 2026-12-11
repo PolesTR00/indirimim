@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-11T17:50:52.730Z",
+  "updated_at": "2026-12-11T17:55:46.885Z",
   "deals": [
+    {
+      "store": "AMAZON",
+      "title": "🎟",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "price": 300,
+      "image_url": null,
+      "posted_at": "2026-12-11T17:52:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T17:55:43.870Z",
+      "coupon": {
+        "code": null,
+        "text": "━━━━━━━━━━━━━━ 🎟 İNDİRİM KUPONU 🎟 ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T17:55:46.879Z",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI VGA GEFORCE RTX 5080 16G VENTUS 3X OC RTX5080 16GB…",
+      "url": "https://www.amazon.com.tr/dp/B0DT6NZ9V9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 114460.44,
+      "image_url": "https://cdn4.telesco.pe/file/MqoI9O6S8IHk7yAHL10XNTJJBIhbq9wZqy22GDO-Mq3zDfN12KTTIBMUaWQkgsF5ZVVoTe9ncBo1sGPeI45JNkxaPiASHBAM9HE6gKB7kWQWe4FNsU3tfT1xgKtp_y-hE8sYWTaSmfItEsLCr4W7ApUH7B04pzqmRey2Xbnc21_I14Uy5IEQOEE3ZD7Ukeg0-a1K6zVEzfI_zjtwEAYb3JjLHyJIl_d2Rq9iCLS6JPpk6-691pqSMEcbJCITMckIewba4ivfeIzKCLYANxpwiEegt_fa9tDXpjFk5kUyeAuZoiMZ7DzGUM7M6ij2Y7JZThrr6wIRULNVkQH1ZWZnxg.jpg",
+      "posted_at": "2026-12-11T17:54:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T17:55:43.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T17:55:46.879Z",
+          "price": 114460.44
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Anker Zolo 20.000MAH Powerbank",
@@ -2742,6 +2779,14 @@
         {
           "at": "2026-12-11T17:50:52.723Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T17:55:46.879Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T17:55:46.879Z",
+          "price": 300
         }
       ]
     },
@@ -3536,40 +3581,6 @@
         {
           "at": "2026-12-11T09:55:57.190Z",
           "price": 96850.13
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fairy Platinum Fresh Bulaşık Makinesi Kapsülü 50 Yıkama",
-      "url": "https://www.amazon.com.tr/dp/B0GYV4YZ2W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 798,
-      "image_url": "https://cdn4.telesco.pe/file/VVCXEG_FmXY7-FVY8eb6UuD-lLOsqS8xsglfoP0iO2KnPuxCMLxPrRokaioM55M8LecNHOpe9RLW4JTsERj7Sl1WpobxB41i6X8tpZODk3VFW4vbraOHap2KJgWg_n9pSkJK_8Jzbom5fapNawW4V6DbcMZ1pOR_6h3VfVmGxZgr-dQyb4E2m7iiosRL_--0Aj-fCyTUg_ktNJ-Z08KuBobJgwJR3Ig3B-BckLBdao9TXVWFOw5kgq0ThoHltXT8TyzIXAKmvLDW3EGYGaMtAyybucTAghxN-z70O-LN318VGZemVLsBtL7Fw6ZNtPqku-jmQrKQNr6oyf2knlKNgg.jpg",
-      "posted_at": "2026-12-11T09:48:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:50:48.736Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:50:51.741Z",
-          "price": 798
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fairy Platinum Fresh Bulaşık Makinesi Kapsülü 50 Yıkama",
-      "url": "https://www.amazon.com.tr/dp/B0GQYVWJDV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 399,
-      "image_url": "https://cdn4.telesco.pe/file/SYm6E0jSErAWWjdz_NYG46zrKeTMXdZxs5VJ002Dy9XXJ9PLGFjv7c82NGM7flG1S8KBlosoNvmf6HTnc2GZ2F5Pj7eskB2QExFkVQqm4Frt-HZp_qRajeCc9DonpbmHzsxsw8TZ37nZshTFzmFAYYgchrBBqqoUiSMh2uwlzvfN0lMHXVz38YxZ59D1SvpSU4v5FzvELOSN5DbU8n4rgqOSOhEAPLZAaw1KZPqMiNAaJLta_tFbFqiOHYsvrSkJ0bdtuRWRVAv047xe7_lozIxifBGK98Rzex2MEq1GgWmucAswMqe4svuSFdM7GeVNuxXY0eXufyWG_39e6OuHlg.jpg",
-      "posted_at": "2026-12-11T09:48:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:50:48.736Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:50:51.741Z",
-          "price": 399
         }
       ]
     }
