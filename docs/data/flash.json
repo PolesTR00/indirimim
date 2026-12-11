@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T08:15:52.251Z",
+  "updated_at": "2026-12-11T08:20:55.746Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Professional GPO 950 Polisaj Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B07MWB1CYT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7199,
+      "image_url": "https://cdn4.telesco.pe/file/blyz5NNKpwJZzIrDGmAd26uo2FvjtHcQgmktw-IeI4NxtF7R5wz4UOyvw2Ydptq6AW6Tp1GSN8I8RzJve4Q_2r-S4YCu6arKFjiCFPpZ4VI5fWHOMocnWX7jUur1PUeOt51K3ksL9LXn_bod2-KldzQ190cswHRrqtJMZs8BmRi5ReIqZMuZNQNOBQR0mgBOwR7UTSG48a0zVBt9e14jWh22HokLMqeF4ObPxjmc2z2Dxx--MDij-o4pL80kGSAwML-bLXVppaMBKC_pTiMdUGoTE43TxfURqXccH04a21sLM_C5RYapobLFPBO7UlGVLoK5E-wdgam9KpjgBGmXCw.jpg",
+      "posted_at": "2026-12-11T08:16:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T08:20:52.730Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T08:20:55.740Z",
+          "price": 7199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
@@ -3455,27 +3472,6 @@
         {
           "at": "2026-12-09T12:45:52.133Z",
           "price": 127.56
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "yayla Koçbaşı Nohut",
-      "url": "https://www.amazon.com.tr/dp/B07SRM4FMX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 180,
-      "image_url": "https://cdn4.telesco.pe/file/bHfox7tKtXWgyjNk8RUlcGgjnjfXJCjj1GexuNPoen7c9vxps7h8llG_UtfKYsGA1gj2syy1J9DpuebCvgSTq20l96JYZQfcHrr9VQpjHpcIUp2GYx47bydTwZ9sxz7LVMXPyPf3dVv7N1Zk2PVtLEg2UKfhtwwZTVeJ4nOWi2R-o5M-KdMJtne3J6vzlAsyTj1dbMxzwNjw6lgBoHlHKaIhgnnD6BHs7hNWKVXBembV_7KHYvDD82mgnC21b-xynXrSRQPviT3o2udob_o9gl8XPLRxgKxxGjUu3oj4O3qwk4gZpXtdIzPqWi9m3o2oNxquXRWljoHlz_o5F0kMeQ.jpg",
-      "posted_at": "2026-12-09T18:32:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T12:41:01.561Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T12:41:04.576Z",
-          "price": 230.81
-        },
-        {
-          "at": "2026-12-09T18:35:57.589Z",
-          "price": 180
         }
       ]
     }
