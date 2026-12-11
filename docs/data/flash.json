@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T09:05:52.052Z",
+  "updated_at": "2026-12-11T09:11:09.205Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Orkid Platinum Hijyenik Ped Gece Esktra Plus",
+      "url": "https://www.amazon.com.tr/dp/B0FGK2GWKS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 55.96,
+      "image_url": "https://cdn4.telesco.pe/file/rYs20SEMh6N7ZCBU914FvA-2ePlwvum1rj2NU9Z96qJz-pJSaZ7N-8EwfGlhznAwqIfaSo2tZN8H0lU_fArMubwzC472gygZCbY8X8PAdonHvTv5jpFrFXkq92DrcWd7lEUj4SuN49C9Ae_b3deTHF7u7A7A0HJwoNDXOuLPs8nYXyRmWO1TsZnfF64Vyc7UwxHZOEycQkgHBtLEtqAgc0hMnGHYWu_qyGlXS9D2daNOqR6j5XRmjw-Xn4mQFgJKaL-19ISpcn9x5hPMcIqLMjyrf9Cfg4Qdz3ItDs4dYGlfFQhtNmRH0T_AwJpHnX3ZVgzHkliIwTxIMgmQ13Ix5w.jpg",
+      "posted_at": "2026-12-11T09:05:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:11:06.189Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T09:11:09.199Z",
+          "price": 55.96
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Jack & Jones Erkek 5'li Boxer Paketi",
@@ -2221,7 +2238,7 @@
       "title": "Mavi Mavi Logo Baskılı Lacivert Tişört 0611714-84371",
       "url": "https://app.hb.biz/Uf3DPsdoITlE",
       "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/U5d8NwsLdgCEgjcObR8lRx-bJ9JbKX-M3iNI1oNNyFEiCQRglskvbI1kx6Jdgj7lqLz596jW3swBc3vQ6OklzZX2nhAG8QnCdOS01rkZ2nGNTtby_lPJJQ0mHAJ1ivihxA4STCGBkGNEaRvzvp19zE7tNcsi7aqOgo8nyq2uedlkiyRPbPsJOUnSHHtHVx3cwnVk257ISM7kdyuNBCBuifDzB818OYTVSlNStyOq3Mo0B_OKRRdLw0p6SVAvU4bs6KNKK6S-e1-Jqdbkd6meIRTWMQy9SFGGShhnfK5Yo5pmYwnqvEbUyM1OI1n_8f6bcJBl9fcc52wnHDLxabYp0w.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/nDTdSMW8_8P_WRdLsc6hbvEuoRPf1vRZZEHIXUGFz_ll044f8rXmw6bQeHE0rnTUJpoqyFHK-_A6aaASNRAY8uN_vlr0dI67-Ci0LYB-lkKskjyGmRqJf3ab5LRVWbOpuTOhf60XwFkLNOKTGsF5CXN9KHPM6zTyKFfQRr_xpoBzLBrHaT9VvhQb9glDDmBc8aom9b3dq6ewUK7XAhAgSsi5ERzvrGbWA3QtmPQJY15xG1FFfWiIMxm7x4Qx3nU_eQiFGfHjx7KyjjpgKYBitoiafWSs-NaBn4l2zPORbGm7z7bgc5ZIuagyXcKxzgpTxCW0M2H9-hwMmzphkzh6kg.jpg",
       "posted_at": "2026-12-10T09:24:50+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-10T09:25:50.441Z",
@@ -3455,26 +3472,6 @@
         {
           "at": "2026-12-09T13:55:59.013Z",
           "price": 330
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Haluk Aydın Kuruyemiş Kavrulmuş Nevşehir Tuzsuz Kabak…",
-      "url": "https://sl.n11.com/n/vDjqiMP",
-      "price": 578,
-      "image_url": "https://cdn4.telesco.pe/file/T6vuT1BsPOiAz1pWSjDnYNTJ6I4jMP8TTSL4yRL5UnDd34wcjvfYhuiCfqXB3ezI0bJ7_7U_IsI7jcMoDCUgtBRCMgfHd9yk_GsXkRvAvZbxfuUoDq1m672JuFjbbzOCoeTOrlsz6f5c8q1TYZpdEbVvdCaNiJnrtqR4C4JLdIpYmq5C9ocd4Lv7IJ3udgn6pCYUScfo72Wr8aAIsGz6WFQNWwvUJR6w4Uy-reNo1ExofvU3l8QNcA4RqXXDs5NiFItFu1M4IS8OQ2hWPaPhz4BkG-9BiL2aJ_YafRcdcALoYjZ7cFtLGkZEIzrUHCm_mtpROWhWOF05Aru76bPbrQ.jpg",
-      "posted_at": "2026-12-09T13:38:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T13:40:49.042Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T13:40:52.054Z",
-          "price": 578
         }
       ]
     }
