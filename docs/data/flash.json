@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-11T12:20:51.240Z",
+  "updated_at": "2026-12-11T12:25:52.064Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fisher Price Imaginext DC Super Friends Işıklı Ve…",
+      "url": "https://www.amazon.com.tr/dp/B09P9PDLX2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 999,
+      "image_url": "https://cdn4.telesco.pe/file/k-qzUa8kQYf1F5oc0WHyl0q93bmcq4JW_FLzVPuuFAmO0h-SBEuCW5HlHVDWPQFSkfhiTsuhGpeYijv7xUHOWmCoZD-UZplv_mRG3lcfdSbIcpwfhTgVQ5Wqri5qXrTrNPU-NJoH-BJcwjvsSWizuRT8pxK1thlbxwTnd14LAhrN8zjyLK9Tielmwoht2geIhjzz3vVQaltsCXB_V2YUSeUAFFAc45hYmoVuEZqtS8xeu3UxgUDiuVE2zE_Dd1CeLf0BrYan5VSTZmCAK0uhkpPaVOQBys-9qEy0FiL5AC2pfAxgfN2m32VAsDdOIm6v6Lt3wWQXLoySyl6GiiRnbg.jpg",
+      "posted_at": "2026-12-11T12:20:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:25:49.040Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T12:25:52.057Z",
+          "price": 999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "📣",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/gJDzg3KtrxuI-41nBp1p1gxXf8sPFinIpTiGS8FrsDym9akmbUXXbV895XiRr_zS8a-0S1zJ62ZcbkbhgwDZEXepHV3Z7S--2h6uNv5CFbbaUege_YwByvT5f9zfy06QHILc-4AVjTmJQLPryQwfVqkQV3sCNiBDYjX_JwKACkD9ZSO_eq6OPYHajUTEkSObb7vLGlHuMq9uFTWVCAJJS7Es9dwZ30oCPl5FtePrz3QRcdEh_JZfQ3DfipLCtXTiR744eH7zofQEgEjLm9QlLG7n-M-66ilMB2jmHWD9ed0cBb1EteZT7V_ytXh7HHwyS9IUAfRWvKusAqBLAaV-ig.jpg",
+      "posted_at": "2026-12-11T12:23:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T12:25:45.726Z",
+      "coupon": {
+        "code": "LEZZET100",
+        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T12:25:52.057Z",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sirma Doğal Maden Suyu 24x200 ml",
+      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5,
+      "image_url": "https://cdn4.telesco.pe/file/FRVr-NwQu2mA7TXw4DPf95kLd-HPep6qZ9qjk2JMegoq4SdmZdzcYMGFyga6CtqwkOjdRuVaIOyrmOjnyZBoAcFcye2Y4DhAmQBAHqoAoLJ3ljjIqDQ34MnqdjpH5j7WujIa8xbJzuscAeV5Sug65qrzNVi36Zz4qHBztAr2S7ImDBlcENq40Atcvo3qRep4mVEYHgpqTs9J15UP6kIElQO5vS2O-kACSKkmvVGhfBuNEbYq-mWDFnu20LTdywnVxBJNmLxp8VmzPdH9n873Fz67WiYLPVjkULYw5SPkhaz5TX3R5VwMfvlTTJbgoBEIh5H1YeOJ_I8ht4qb9xZq0w.jpg",
+      "posted_at": "2026-12-11T12:24:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T12:25:45.726Z",
+      "coupon": {
+        "code": "LEZZET100",
+        "text": "ödeme adımında kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-11T12:25:52.057Z",
+          "price": 5
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Jacobs Dubai Chocolate Style Cappuccino Özel Kahve…",
@@ -3413,63 +3470,6 @@
         {
           "at": "2026-12-10T08:35:51.703Z",
           "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
-      "price": 224,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
-      "posted_at": "2026-12-06T18:49:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-10T08:20:39.224Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-10T08:20:52.262Z",
-          "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Föyetinli Fındık Kreması 380 gr…",
-      "url": "https://app.hb.biz/i4FI2ULrEss6",
-      "price": 270,
-      "image_url": "https://cdn4.telesco.pe/file/smRc_xoLAGKLcL7YsxLc5zKO_1Fs5_Hl2LGCXPb-tZ7IyGvGsj-xNXIc2vH_hv52TYTz97Q1LqLFXhww8-ewtGlVCoQrayeEnHfkKHyndR1EBT9gGuhZT_ExpPonRvyGxigX9gczFFtMJCbgIXqLZP8Jl-fQIX1aeLDStDJl476g0L84nK-iPHuE4PUHPVluVCHZbA5_F52ACj5W_cC7l07N5AXvirDLUMtrmmKSFjkWY6Jq4k9flmyeDd3g57IJCnauTzhJ3_rvRKMAAymVFmYVzw8yqgNirYKgz7mJj5160bF12YpqxWT9B4ZDDhpyH36ECDSj9sM7O9lhU86weQ.jpg",
-      "posted_at": "2026-12-10T08:13:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T08:15:57.820Z",
-      "coupon": {
-        "code": "KAHVE200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T08:16:00.827Z",
-          "price": 270
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Karışık Dolgulu Çikolata",
-      "url": "https://app.hb.biz/i8rfIyKkkcLz",
-      "price": 350,
-      "image_url": "https://cdn4.telesco.pe/file/FIiKvKYGVZIoorha1ieYKQR5At_FtvaczJXvy5bhw5txYZ91mJJ8nhvNq_wsBRj5Y2AX2lhI9rXQjUjFTbBfHYKpay4rhmXQmuh_2UQ_8A3UyA-lE3exlUYCD8_0Ih2XzaBfRveydUmhdPl_zRRnOGvhAmxQQmyY_K1titLzohQvdzvv0XqO9cOP1VAbNcAKBfNuX-vz8lngcEnhUEI4A6URUm1p9XhKFrIy8eZ7bySfg4zi9ZSZxnFU1-x8_6dEmV9YRuG0jp1veU0o4WEv7CrbtIAxdsku7tldlnxgs6C80s-Du5o2iNdCpfFjN_51hOcYQ-YCbCoze0e6suN-qA.jpg",
-      "posted_at": "2026-12-10T08:13:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T08:15:57.820Z",
-      "coupon": {
-        "code": "KAHVE200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T08:16:00.827Z",
-          "price": 350
         }
       ]
     }
