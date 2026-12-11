@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T10:20:57.734Z",
+  "updated_at": "2026-12-11T10:25:51.680Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Revox Men Şampuan",
+      "url": "https://www.amazon.com.tr/dp/B0GYTPW6FX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 689.67,
+      "image_url": "https://cdn4.telesco.pe/file/Ic5zQj5lYc50mH6Eli8U2f6h8uz6Z8z_wMvzInVgegjv_ha1_W1X6iX2VmgJUEJTqdQJNHhrYSzvLGgT2szb6NhjGoNpzBeQUSxI99fPaVprxkJpCNrSFi6daYX9p2l8Hk24NxukEd2C_6lXogg1mZVV83fZ9s_weXyZc_wV1hclXPMi7jIUnl1a4BDNFlY8FYuX6MOj_kS2xACexqEEoCPQ5iaBkMVzede4erq1lP_fzUFGtHu0CPAWmgj3VjnzJS2SCEaBEeLLYYbwShMjIJqM1We-Ueb-I4i2HYdf4gn5QlURxY7qHyO08z5VQNTDvw9QTuJJqkvsBXlAUR8lgw.jpg",
+      "posted_at": "2026-12-11T10:19:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T10:25:48.661Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T10:25:51.673Z",
+          "price": 689.67
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KARACA PRO-MULTIMAX 6 IN 1 ÇOK AMAÇLI MUTFAK R. SPACE…",
@@ -3448,23 +3465,6 @@
         {
           "at": "2026-12-09T18:45:57.148Z",
           "price": 235
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Topkek Çilekli Kek 40 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B07MGJ1B2H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 178,
-      "image_url": "https://cdn4.telesco.pe/file/m8TmgEKsdjDt1_UZ-_cPajvTx8cbIKelYk7Z5vkIS9xCYpKTM3vOM7SH5Ima8sfGNRmemSMAX6GfWC0s0Zb8hTiuv_yoRM83QONprCRxUOCHv4ac6xRfzLlMDCefMVZBymu_d3FFk_H8UE9vIA650GVgP6InO5fQBGLAaIA71jP4cUpypSbMi85gRJ5gvtjri6-z71Lit_wNj1oEQIxbCOOrVowXmtQtR5maeXDMWvNnEeJN4w-f14rh31cf_lVrRAlxSSszFN7gHKjL4fwVuXnhllIVnwvfynA4K5ZYTdvfaa9U3AbjOlNAwbSCQInA2UgGU1DkjX76seYcJQHjeA.jpg",
-      "posted_at": "2026-12-08T09:02:03+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T18:44:22.184Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T18:44:28.531Z",
-          "price": 178
         }
       ]
     }
