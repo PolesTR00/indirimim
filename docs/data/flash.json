@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T18:25:44.935Z",
+  "updated_at": "2026-12-11T18:31:10.227Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "PANTENE Onarıcı & Koruyucu Şampuan 625 ml",
+      "url": "https://www.amazon.com.tr/dp/B0DSQ6GKQV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 108,
+      "image_url": "https://cdn4.telesco.pe/file/gM16SU1uneFdzDolqnzgu9up_wvwMOi_cLicuwzwFDjc8ND57x8MvHHKFaveKQxR-jE8iNvOhEPWw9z1mil7-6VpdgAypRFXE3XMB9Fh76DYp6poCscWf7c8VEkP1tZTpceM2HJfE72kYrQcVAaisHo_ZSuBpnUTNBXSd2ID6pv6PWAsUiiGaiq1cfX_Q7vO0JufR1mxP3BQX2oTCOgiUGvbKolbolN0CXS7sxZJF6n5x1Ux6TRxFsx3OFfs2DQ94xO6liKnnyuJ9JEE14qlPBmeFuH94FtaSCfpmVQmHmXPE44Rpa3e-LHU8Yep5VFufOgObCSDUt2Y3yuHrMAdWg.jpg",
+      "posted_at": "2026-12-11T18:27:24+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T18:31:03.956Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:31:10.219Z",
+          "price": 108
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS ZenScreen MB166CR 15.6 İnç 1080p Taşınabilir…",
@@ -2937,6 +2954,14 @@
         {
           "at": "2026-12-11T18:25:44.930Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T18:31:10.219Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T18:31:10.219Z",
+          "price": 300
         }
       ]
     },
@@ -3612,23 +3637,6 @@
         {
           "at": "2026-12-11T10:36:04.906Z",
           "price": 889
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Xiaomi TV A Pro 65 2026 65 İnç 164 cm 4K UHD QLED…",
-      "url": "https://www.amazon.com.tr/dp/B0H5K24B26?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 24590.36,
-      "image_url": "https://cdn4.telesco.pe/file/WKICU2YmGO3qlHGNLhCFYDp8XySq6d1-CiUhiYqyF5mYtXfTNwIUEeo-_Fs5HCpMOl8Wo5Tj0uNr_RRAmKHmI3z76jLxo-CUwSCZ9Hp19exJA8r8x-xr8SCtNahCXDpqLFgxBHugdn25ctaaO19KUFunM5_piG9BaBK8Z7izIqyBbwCK9vI142h3GjyxGvImkM72qFX1_4s8ntRKfLPNL8n5oCGIFI_9DDTbkzBi9jNNS3ZV0BaNoLNNoQIpQ8qWust4lcdvWGi0Vv0HW94Q38x8ITs2KTyud44u9PQlltyNGDOzvkYyJ5Fiy8hl0nkMlu6AodK4b9jWvGUgT_wP4A.jpg",
-      "posted_at": "2026-12-11T10:26:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:31:12.384Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T10:31:15.395Z",
-          "price": 24590.36
         }
       ]
     }
