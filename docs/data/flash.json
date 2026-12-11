@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T07:10:58.661Z",
+  "updated_at": "2026-12-11T07:15:54.425Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-11T07:15:41.203Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T07:15:54.418Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Gillette Series Yatıştırıcı Tıraş Jeli",
@@ -3465,23 +3482,6 @@
         {
           "at": "2026-12-09T12:10:53.313Z",
           "price": 519
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma C Vitaminli Mandalina Aromalı Doğal Maden Suyu",
-      "url": "https://www.amazon.com.tr/dp/B09CLWYV89?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 192,
-      "image_url": "https://cdn4.telesco.pe/file/mqq0fvqbvKEex8i0HqVStqIiCbPlTf-3XU634rnN0jrisYoCKsuv78XXs715AKN6riXbJZ5R4P4F2NyztAi2VpIy2PR4joHdhPV4aaJf7o0DZRabGD5J6ATRV1Tt44WPfF5PzLi7EmAQvtpVYPL25OBffEGp22Mx1__G4lMDD7AlZkQ9-YhzDSaEUHQ3IYWiCB_VW7U-DpbGZgMHmFuof-f87ShE55GIi0E7eWqMv_2yT1HpnpkBrwgGMXBl0C7HqbuujbQ9W6oSF5vfnG82djzt3AbgcgS8DK2oGL_6ZaWPxuEX-ohLgDR33AgaJYyz5Ck47rQcITuQo9-3aEKZQw.jpg",
-      "posted_at": "2026-12-07T10:02:26+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T12:05:40.698Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T12:05:46.943Z",
-          "price": 192
         }
       ]
     }
