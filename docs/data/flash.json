@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T05:01:16.102Z",
+  "updated_at": "2026-12-11T05:05:51.691Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
+      "price": 949,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
+      "posted_at": "2026-12-05T14:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-11T05:05:38.007Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T05:05:51.684Z",
+          "price": 949
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Skechers Summıts Kadın Siyah Spor Ayakkabı 896531tk Bkw",
@@ -3466,23 +3483,6 @@
         {
           "at": "2026-12-09T08:05:54.575Z",
           "price": 69.24
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Ambilight TV 55PUS8500/62 4K UHD QLED 139cm 55…",
-      "url": "https://www.amazon.com.tr/dp/B0F9YWT6RK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 34999,
-      "image_url": "https://cdn4.telesco.pe/file/aVHvrADkNaOCz2ET7-6vjh-iblRDbNJ1UA_2AnzG4JOFpwuHpT1eb5Hpv_R16W8KDDzQ1-12dcMI7-xxgSUIkBFvPvc_U0d9DWpsuYMQonNt4n6M658gDvwm5hdcRQyAWpFOpRIY8iuqXecZCLWlSj8V3UvfHzDYYoiPc_YO031flqyVOzzrwlUpJg6sb6GjZsq_bR54BsvfAQl0it75FI5a7B-xwNBQmZ8zqvxIIBBkpks80Qgo3XWzbmUv5eEaJiOpiQAg6T4MN-tuuVn0cvkJ0ODoUFaEZz7fw6MA6dyFPxyIB_VtPoWI5xYvCqxY6QTWInRDWMhk6G824nfqvw.jpg",
-      "posted_at": "2026-12-09T07:38:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T07:40:50.845Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T07:40:53.859Z",
-          "price": 34999
         }
       ]
     }
