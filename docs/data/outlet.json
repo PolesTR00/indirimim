@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:47:19.369Z",
+  "updated_at": "2026-12-11T11:57:33.515Z",
   "products": [
     {
       "store": "troy",
@@ -1214,17 +1214,6 @@
     {
       "store": "ecovacs",
       "store_name": "Ecovacs",
-      "title": "Ecovacs Outlet Winbot Mini 2 Cam Temizleme Robotu",
-      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-mini-2-cam-temizleme-robotu-5-farkli-temizlik-modu-akilli-haritalama-333",
-      "price": 13999,
-      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-winbot-mini-2-cam-temizleme-robotu-5-farkli-temizlik-modu-akilli-haritalama-2111.webp",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-11T09:25:26.841Z"
-    },
-    {
-      "store": "ecovacs",
-      "store_name": "Ecovacs",
       "title": "Ecovacs Outlet Deebot T50S Omni Robot Süpürge ve…",
       "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-t50s-omni-robot-supurge-ve-paspas-25-000-pa-emis-gucu-334",
       "price": 19999,
@@ -1320,6 +1309,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-09T20:51:11.419Z"
+    },
+    {
+      "store": "ecovacs",
+      "store_name": "Ecovacs",
+      "title": "Ecovacs Outlet Deebot X11 Pro Omni Robot Süpürge",
+      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-x11-pro-omni-robot-supurge-222",
+      "price": 29999,
+      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-x11-pro-omni-robot-supurge-1434.webp",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-11T11:51:15.648Z"
     },
     {
       "store": "mediamarkt",
