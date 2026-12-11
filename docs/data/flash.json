@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-11T12:25:52.064Z",
+  "updated_at": "2026-12-11T12:31:09.302Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Balparmak Çıtkapak Yayla Çiçek Balı 600 g",
+      "url": "https://www.amazon.com.tr/dp/B07D8Y1K3C?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 350,
+      "image_url": "https://cdn4.telesco.pe/file/gVybvcI4IKFFf0d_THk0GqNrWyGmqP_le-t3uuYDsY_HIWY_tqpcnbT51TABIb2QmeY684LVpPhh-MEBgM9ZLAcp5F51XYkqOIW9QT-YbHtLvDyWpyKHv4RX2Espru19iDh1s8ByqDuH76QODg1ukwBv86YaF0ot6NchZQASq49MGU3OdKLJ9IIdPKpi6r7yf7KZqbi7Bno1jEiS0x_X3g3gFYZU_oT0CfbKmnG4KYNINiE22FbyZTQMOKWdwAzVxJH_b0KcVhp4GZ1q0pd208MopnyKKgRZL-Ope3KUK42ncbgvX7fiC9m38awHjAu0ql3GB8Xo0BMd0jPCQxRFdg.jpg",
+      "posted_at": "2026-12-11T12:25:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T12:31:03.042Z",
+      "coupon": {
+        "code": "LEZZET100",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T12:31:09.295Z",
+          "price": 350
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
+      "price": 224,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
+      "posted_at": "2026-12-06T18:49:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-11T12:30:56.098Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T12:31:09.295Z",
+          "price": 224
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fisher Price Imaginext DC Super Friends Işıklı Ve…",
@@ -2807,7 +2844,7 @@
       "title": "GIGABYTE ANAKART AMD AM5 MATX B850M EAGLE WF7",
       "url": "https://www.amazon.com.tr/dp/B0GJ6Q88HB?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 8500,
-      "image_url": "https://cdn4.telesco.pe/file/g6MzBYYhTExSraTOLiLB15I3766WoUXBkLE74EzrKP2ItCHFFAPBIk1jBSAZ4BxB977fW_x6ScyHtrunKU0DBcdBc9Z3Izev3tlFQgr-7YWDtV3qAHpVS2J-gQWNdUosGkKGOBchRxfxTIJUpLBTJaBi0Cs_0e4hApnVn9wJkoDCD8ZwlzmZ0q6owAbImGq6VR72_ACZhdfKXBEjYMEJuZ8VOE1apMHtm8lxgY2tWIeKIiatrDGNthrX05wUDfCSsAXK_QPDQtfBLHJJk9n48ZlbX3vJhc7Ba_PmJHJKxo8qBhm2qM1LShJVvFzZmHpxOBfNHpNbRaCJgUwfmUFgFg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/jN8_MCSLWAk2dksyJdiGEJwk279fNdFXgKDm5MirQTFwt5SjUQa79dhFm9xu1f0sTEby2Ixu4Rmx2yqu4WGgUC6LNTHDNbJZeIhuehKBmgYX_6bVAbZtk-1ryvYaFhJgDga6f1H98mWPJred6GE73CflD4ddJgbhSWxnBUl56bwihBTuq9cOpERSRlv0_TbFL9WPCEqb1fScRhlGvVgiXj6vzSkxyblsnchDuy0Htx66N4cLoKGYy7pAyVoo9oGgUcte7fHT3oPlPb2Ii-ou6oF7uX_a_C4Tee57VGazbltsd2873Zoe0bZXuVR9_jd3YCst4eeEd5ZTNRFWjHJUcQ.jpg",
       "posted_at": "2026-12-10T12:42:23+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-10T12:45:50.549Z",
@@ -3432,43 +3469,6 @@
       "history": [
         {
           "at": "2026-12-10T09:05:52.565Z",
-          "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple 2025 M4 çipli 15 inç MacBook Air Laptop: 15.3…",
-      "url": "https://www.amazon.com.tr/Apple-2025-%C3%A7ipli-MacBook-Laptop/dp/B0DZDDCZGJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 71099.1,
-      "image_url": "https://cdn4.telesco.pe/file/mJVenH5vt-VOFsjA8faQ_rl1mEdjlhv4EJQFMJhVG7FVg58bvXschyBCbMkYC4HlFwMAwMjbVNBzHO8k_dP2wuE88xGZbK5lF1BQJ9VdTNBcoRStUaTw_OMM4306zOFmM6C0jbe1uRMW5sDNK46xdflHP1KDhW6WWPrfFAwQp21voR0ogyH5RiHy2makURJAKC9Q1_WO8roEHo9TTSF3s5BmAhVAOOQaWXq_gl6jr1n4QZpPfXWZ-e9andgRt_t0GC1MOJxTjSo0HJjaFhlQPGlnDSggKz8lLeIoI-i-94GQzKZWNTKR69a4n0Un83uCuDYNOVOUtzOdE4EEAcwMJQ.jpg",
-      "posted_at": "2026-12-10T09:02:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T09:05:49.553Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-10T09:05:52.565Z",
-          "price": 71099.1
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/GFmdLCxuXAQL",
-      "price": 400,
-      "image_url": "https://cdn4.telesco.pe/file/LfvW9JaWXbQZ7p3qtTGFnYpb1IOxnEaZUXYNN4XiNFpAcgcvJEiKf9UWUQbnkM0D-QasQ0InfyS_6Lbf8hLPOR8RXh1MxTtTbtre6KH4tHVzMIeGSIn7zUwdtx2jk6mnkv8bJcnS6j6oz31JbZtiaIIMC3jbp5Xodb73obISOhmWwCHoQDF8kFldxN79S6DHeNhoEwJRQdI_zW0GPHzBGTzDV-ow33knYQ4I8oNgXvkAwCEHP_CdXlEtHe5iP_qcuAYif5au4kJ_Asc-3OEFJjT-8r5nBg69cE0A8i92SC5vSjdsK-jb8t6tiChCsW38X3Z8HouWVKVY5gtX9UfK9A.jpg",
-      "posted_at": "2026-12-10T08:31:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T08:35:48.687Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T08:35:51.703Z",
           "price": 400
         }
       ]
