@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T17:55:46.885Z",
+  "updated_at": "2026-12-11T18:01:15.741Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pınar Yer Fıstıklı ve Muz Aromalı Protein Süt 500 ml…",
+      "url": "https://www.amazon.com.tr/dp/B094755JH1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 64.32,
+      "image_url": "https://cdn4.telesco.pe/file/m5eOhMju3Ux9ALFuG2UZPAvfhgbNC6VjP1X241LlThs-W5RoCa10ZA-ufLtFHmD_CH7-yX1IaI4yHbUT1CcrIJW3VsNuTeilFST5eDRUU59zElsF-TofkAUwnTpx920ZeNJgUkZRLL3WF8FMHrcJdLrVAGHBzZq9b2qaFfOUJGA-viZNL05T5zUb8KH1eWAaumac5O2H8j8gY-gaylwkaeQhbwGRaMrWEm04FGLygawiXTh-PmYGlT0AlBWbuqFCenPyY4gXFyrQM30fX-LJXMu5r8CTtG9J4UEoaE30iQrji82mu00WqdfzQuO7H-8SkyM4BJdkFBRV7fALWWX4Eg.jpg",
+      "posted_at": "2026-12-11T18:00:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T18:01:12.731Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:01:15.737Z",
+          "price": 64.32
+        }
+      ]
+    },
     {
       "store": "AMAZON",
       "title": "🎟",
@@ -2787,6 +2804,14 @@
         {
           "at": "2026-12-11T17:55:46.879Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T18:01:15.736Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T18:01:15.737Z",
+          "price": 300
         }
       ]
     },
@@ -3564,23 +3589,6 @@
         {
           "at": "2026-12-11T10:01:18.739Z",
           "price": 13999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 65 inç OLED S90F 4K Vision AI Smart TV",
-      "url": "https://www.amazon.com.tr/dp/B0FB9763LG?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
-      "price": 96850.13,
-      "image_url": "https://cdn4.telesco.pe/file/KOhURspMuqOOR3bOnXAgZ3IEgtAfh3RQB5KfAiRWECmK06EWASXI2RLhRgDEQ6IElUOYTpgT1J9LizVL6gG_dcXAbAgj0u_Meba4RHCrMfj41F1Gp4hD1_cQy2OVQgV_kyJNUxrydkX54Cl7fE5bG1sRgSxk0Bt3lFSndZVLCISWVwGKokFgOb9vD16kFtdnOtR4q8woKQfiQqliUzzf-Q2C4hTyQBakruPis8Y_k4HdLqHDUd0Syt5it1CAy9k7EggAKI0aAIC8NnY_EQKvk9wEgqfHWU1p3y2B7j8Fs4iuLPCv-1vGBFIJbj6U3zOukd7Za_uQPOq55FI2hIIWnA.jpg",
-      "posted_at": "2026-12-11T09:49:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:55:54.176Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:55:57.190Z",
-          "price": 96850.13
         }
       ]
     }
