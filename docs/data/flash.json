@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T18:56:38.892Z",
+  "updated_at": "2026-12-11T19:01:16.395Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Maestrochef Stella Siyah 1500W",
+      "url": "https://www.amazon.com.tr/dp/B0D1VPWW1W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4999,
+      "image_url": "https://cdn4.telesco.pe/file/MwMKrSfT6CHfrgsHwUpDGTY5G-ib9OJGloKDz_RJYEHmTmxahs3v42HPJluxRwQC2Heg3mFOQdwTw6mFrc_ski3xn0NlyOvzk2_EwdNprqqoRu1SMkjzvO7lxBpjjqk6gD3-SbB0qUvlgIEvXE9ClQHWlQ2Wi6c6UipN0CX3o-7j9Xx3S82aem4g1HhA4n4ETu0HefoRMZWtyuzHR57fBjOEqdmuioQP-3D6mEJ9efR8pktngDCF1399slhx26OUf6dBCKMm5dMa1slqiDooV9LgN1HKN4pK1J-Wl4llDgtYN1_QEMNCzhFJpGMztlo8h1Mt7bzb9hujE3ZLTSQh5A.jpg",
+      "posted_at": "2026-12-11T18:56:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T19:01:13.376Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T19:01:16.387Z",
+          "price": 4999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Pour Over Kahve Demleyici 1-6 bardak",
@@ -2766,14 +2783,6 @@
       },
       "history": [
         {
-          "at": "2026-12-11T16:40:54.914Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-11T16:40:54.914Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-11T16:45:55.740Z",
           "price": 400
         },
@@ -3003,6 +3012,14 @@
         },
         {
           "at": "2026-12-11T18:56:38.886Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-11T19:01:16.387Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T19:01:16.387Z",
           "price": 300
         }
       ]
@@ -3622,23 +3639,6 @@
         {
           "at": "2026-12-11T11:11:11.139Z",
           "price": 57000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Thermotechnik Air 4000 Hava Temizleyici",
-      "url": "https://www.amazon.com.tr/dp/B0B5D7H7VP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 7675.09,
-      "image_url": "https://cdn4.telesco.pe/file/g4eg27u7WprFjrhwMYCp8Km5NruJI7FRrC3f0qf12xnBeJWCYuDfIsUxoXvScgeiWRa2pp-zBYbpWkui6n9xsQ4ZIzmjA1HmhQlkUzr_QbMbGlh7jMz_UJXq3IYxgp6Owa07tYG0B74RNos9TQ61SUU16bwg7HyW9FDR_zlnSn2ZSFxhdIMLZRfuBhdNBoMjM90JIpB_uKwOhCuZFBKUy-vSf5C6m05EsQktZN0DI4GeM82DvB3Wp7XRFmknih1bH-L9Y_fZrsCoWCFiyrSw9fGHLc1fSe-E7Wz17trNWoeBMZ-LdMB81nm6twZiUIUiDQwun1LJx7gwXO8qHyvatg.jpg",
-      "posted_at": "2026-12-11T10:50:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:55:42.810Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T10:55:45.815Z",
-          "price": 7675.09
         }
       ]
     }
