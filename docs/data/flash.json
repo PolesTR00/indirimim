@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T05:25:47.536Z",
+  "updated_at": "2026-12-11T05:31:07.700Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary Camp Mug Termos Bardak 0.35…",
+      "url": "https://www.amazon.com.tr/dp/B0FZVHKQNC?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1036.92,
+      "image_url": "https://cdn4.telesco.pe/file/day_URxAjK9CYOJHNt3_b5XEC6bozWWEE-Jvm8V8EeuXoGZVc9aPwsTZdvQw-8qlkrBguCBO09tFPNi0I3Ox9bzt5CFKPEUo-TZnBzoxdtwxc0JLBsanuT-HjRL0my81Kj3OvqRYWHYvrR9V1GPk4dexTvvV0lT7pKVfwZjVfenr-Wqx0eQmlGxkUb491malLzXdaCc8xRi8dZ4IR3WO98k3wCkZo0xreet1XTUtk26d2cAgiIYoE9ZK7z0MUO15IvLGxLaDfquawoxcbnwqlQsSKgL7wY8A_abXBmtEjJaq1wgiwnfX30_ltwyW0cL7piDHJ43NX-FKKMgzmVtf7w.jpg",
+      "posted_at": "2026-12-11T05:27:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T05:31:04.680Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T05:31:07.692Z",
+          "price": 1036.92
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Ntc Metal Ömür Boyu Paslanmaz Yapışkanlı 3 Katlı Banyo…",
@@ -3463,23 +3480,6 @@
         {
           "at": "2026-12-09T09:35:45.485Z",
           "price": 80045.17
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 55 inç QLED Q8F 4K Vision AI Smart TV",
-      "url": "https://www.amazon.com.tr/dp/B0FQ631ZM5?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
-      "price": 32695.36,
-      "image_url": "https://cdn4.telesco.pe/file/mMqoTduOoyu8iZQpdgaIqWhb6KFXENj1WkkfCQXEKlxPq7h_r9aCGv0efxvbivabarVSIySZIDURonhKaUzV4L65DuNZKyXH7e1SZR8dq_wCNiA2ILivqGvX8ugdauEnvCWxCyp253UnvnoKb9SsoV8g8wQf2iU6y743CVk6gFLbvjU9gfUsAwjBvvbAVCTjgZfD14SQUHqZYqD_iHO-QMrnVzSb_Ugih_FKG6FM-i-k1XYObMeX8_7Hv8t6FtWw7qORE614wC_1QDo_z8Vvvbnb2mMgb1gY6-WEHdQItAVOE0TvilrLhL4koPoknBmko06p1FZRwO9Xc6HJb9pFkQ.jpg",
-      "posted_at": "2026-12-09T09:24:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T09:25:47.458Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T09:25:50.469Z",
-          "price": 32695.36
         }
       ]
     }
