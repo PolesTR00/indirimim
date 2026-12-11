@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T11:09:01.488Z",
+  "updated_at": "2026-12-11T11:11:11.145Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "HP OMEN",
+      "url": "https://www.amazon.com.tr/dp/B0G8LR5RN5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 57000,
+      "image_url": "https://cdn4.telesco.pe/file/fXHhEKBxipgyxWFadRnPi0u5HttGmFc0vfjqO6hKHeTcOozOf4wAA-esaGTfwIHfBVe2i5bqrzJEBOLVih-fhqKNmXcTlgEsrlbEzsa84925cCfTMjB5mR5UgXaBYK9tn4bQenM7G2dWAVX47I3r7p4ue6yrX2rNvvLp9YWgWq7RulSjUi6knIcRTAzgihS3ihyodAHJNE0VP2IjjD0wDQbDnX8_bIzw_u7STwR2Wh6QeoO-w_o5kFpXLb_ELnASfkxKie3cCr86iAoLgnWv5KmKPuUKyjY1WRV-CAbLd_GQ_0pfW43sKQcI_olqirbGsixZu9wmwRJaModaygdOcw.jpg",
+      "posted_at": "2026-12-11T11:10:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T11:11:08.127Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T11:11:11.139Z",
+          "price": 57000
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Thermotechnik Air 4000 Hava Temizleyici",
@@ -3458,23 +3475,6 @@
         {
           "at": "2026-12-09T20:01:16.232Z",
           "price": 793
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SteelSeries Arctis Nova 3X Wireless Siyah Gaming…",
-      "url": "https://www.amazon.com.tr/dp/B0F6CW9ZCX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3999,
-      "image_url": "https://cdn4.telesco.pe/file/rHPHK6QvOEcNw1h-bMJj1iZbtKc5mUyEkzHsnIoSPItl7kMjvYEgVCJMTJqjLRsUeHSlN4cXa2R9o9RXG88lbVzrf_Lldc9_WuhWGA7TURjKKyubMylR1EoFhpOPMK-IB8g6rW0UoF51x7bEZ8-LaRJhaV_sU0R6PagTuU2z1fU9wcwB4r44PtFlA9Y504u2SHELUusaGzlkKxaazDiyp_pfk_M3W7ibu7hBZIioqk_aAmAzz_xMgR0SzG6d6RtCe1YnF-pxSmOSDV7NVdgQV4cUtTKsRrIBR_irDYwOrDrksfSLzCkOLUOPptMfIB7-SXR7WWICP0tuS8AoBVYFSg.jpg",
-      "posted_at": "2026-12-09T19:34:14+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T19:35:48.345Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T19:35:54.561Z",
-          "price": 3999
         }
       ]
     }
