@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T09:50:51.746Z",
+  "updated_at": "2026-12-11T09:55:57.197Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung 65 inç OLED S90F 4K Vision AI Smart TV",
+      "url": "https://www.amazon.com.tr/dp/B0FB9763LG?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
+      "price": 96850.13,
+      "image_url": "https://cdn4.telesco.pe/file/KOhURspMuqOOR3bOnXAgZ3IEgtAfh3RQB5KfAiRWECmK06EWASXI2RLhRgDEQ6IElUOYTpgT1J9LizVL6gG_dcXAbAgj0u_Meba4RHCrMfj41F1Gp4hD1_cQy2OVQgV_kyJNUxrydkX54Cl7fE5bG1sRgSxk0Bt3lFSndZVLCISWVwGKokFgOb9vD16kFtdnOtR4q8woKQfiQqliUzzf-Q2C4hTyQBakruPis8Y_k4HdLqHDUd0Syt5it1CAy9k7EggAKI0aAIC8NnY_EQKvk9wEgqfHWU1p3y2B7j8Fs4iuLPCv-1vGBFIJbj6U3zOukd7Za_uQPOq55FI2hIIWnA.jpg",
+      "posted_at": "2026-12-11T09:49:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:55:54.176Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T09:55:57.190Z",
+          "price": 96850.13
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fairy Platinum Fresh Bulaşık Makinesi Kapsülü 50 Yıkama",
@@ -3451,23 +3468,6 @@
         {
           "at": "2026-12-09T18:05:49.077Z",
           "price": 174.2
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC…",
-      "url": "https://www.amazon.com.tr/dp/B0DYPGW2KB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66776.82,
-      "image_url": "https://cdn4.telesco.pe/file/Ca2xYURCEoSd6Fm8hRgPw5BDtJZVqzCgkc0Stj9uif1zDXzOUoM5u857msHdY7IIOnJMMNVE6kPTZGIYYtAHoYwFNwBLIO9KLE5_fUCRwmteJ4YpNHrrwUTJHnKtavNI33VdnAgMkR5FKN7WLc9tQ_3LuzI6okBmzSw-PXURjfMRSwVk1HGhQCcUUX8pKpcTknLq90HPhbCKJmw6Hk5RL-lYb8BuU-sFntq8Xp6fBkLbcwGIn6_58ihrVcaVVBx4oiFRgBwYJ8EAlrT2mFf-cG4SUEWduxLBMZH0csxAMjgwpbJR-uo5wiUD4a7HqbmoSsc2UXE9el7ROaQxG_h6Qw.jpg",
-      "posted_at": "2026-12-09T17:35:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T17:37:05.351Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T17:37:08.362Z",
-          "price": 66776.82
         }
       ]
     }
