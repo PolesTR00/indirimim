@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-11T12:45:57.657Z",
+  "updated_at": "2026-12-11T12:50:55.394Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple Watch Ultra 4 GPS + Cellular",
+      "url": "https://www.amazon.com.tr/dp/B0HJB5FWLY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/aKLRR40fYONRjLoTIclvjAKVogWpzS6X_dvsq0k7iLfr6YDUHJ1bM7oAC9Of-quNBqQFhtmShdyJ1CVe9joOzbBqV-KPUe1p4geqzaXHe3dM0q4jJvvvqGumYXP3Qg8xkXwzp4LSUE4y-0847UICY8McYa9TAfyv-CPocvx8Xfm_Xm6DX6hfDTKM6J25s4k8EiRMfwCalHzZagmK17Mjlulf9MZQJpy5NhwMPXecbYkrFoskQugdsi-cdW-F01kAnjtXi3WRMJBKYTSLdI3utEB_4QrUYjsgZa0CN_rLus0bkGPd3FLCjfXTIghG8xappMqHhxAopcZOyoJpSC85uw.jpg",
+      "posted_at": "2026-12-11T12:48:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:50:52.373Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Grimelange Judy Kadın Slim Fit Beli Lastikli Bağlamalı…",
+      "url": "https://app.hb.biz/kK70xNuQ60k5",
+      "price": 88.88,
+      "image_url": "https://cdn4.telesco.pe/file/rg0w98FjW-6Jb4_4EGON0KQXgav8E3NhXcbw78njNdN6Q6qyqI2yAKA_SMSH4-bn-kcOJiD0bXD_zRzskOzQhS9vJcof7VYwP9MSrTtNFFVxxOh341vzBERAxEGYkN-p1hgFFF848XRf5Rx1H1y-w1AfFRudcgR4IDgXO46FL_kqLfEl9H-6zog4i51Vn7iX51uFpI7MVecy8ARyHf8UeVbmOFD830O5dSOlqiPf1w8lIcd-zH3J-v1VbBibsFeQSUUK3A1bG9mQe2uxJEaHobPIPYB9wuW4miwBhxpeo9EwOlEFX96J_c17NFgRDv1qtAHndZDmzbIp6dV416CCmQ.jpg",
+      "posted_at": "2026-12-11T12:48:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:50:52.373Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T12:50:55.386Z",
+          "price": 88.88
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fusetea Kavun ve Çilek Aromalı Soğuk Çay Kutu 12x330 ml",
@@ -2833,8 +2862,8 @@
       "title": "GIGABYTE VGA NVIDIA 16GB GDDR7 RTX5080 AORUS XTREME…",
       "url": "https://www.amazon.com.tr/dp/B0DT9WRP5M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 125000,
-      "image_url": "https://cdn4.telesco.pe/file/iE_OicxCzM5mIueEjIzCcyQ7an6DWVoI0_Rnh2wK_TpkOS2RY4lYIGeMDt0A16OoLDo64PINLFpUsI-DQD1eQiMbbR2G1kDSE5cv74up-SsqgNCThE-SIlcKARFQXVtmbi6X9nZRj_PXH0T1ISY7yrufr-unzmVT5krlM14J1KR53dK7mfiEfiiJ2gpYcZGD3I0v6gRdLug0Vv9UJyATzkCdewrzi-Bhpb-jbwfR93hkn5YdxPWi8G9eUiNmnq6UIiNVSuNeqeYZjJEfX4EZS4EqQel2H4GfXSjjViwGrc9PFBBot59PI1bOQUA0gnaPPplsJJoqoH2sWcHA_WQCWg.jpg",
-      "posted_at": "2026-12-10T18:16:53+00:00",
+      "image_url": "https://cdn4.telesco.pe/file/Og02_pArq4-4SakHIngGTEeMqwPlDHD_QmEOMfu3OQaGnjnBVnQt8-r9dZqELa97wfO2Jt0yZstJoeZg3UDOTUJlCWkVnKJViLLeIkcOjqxVawx1xWCNzhVU2aSuCzU5iIABbtTYH9gWj2JlHj6NCNBFmmU9rhcThegBDZpEj5eutdjSjpTCUZtthNdbyqFpPIphN6Zv1u_md2jEBXxcbipx4Amzw6rlpUwXZQWYxrJ9OOwFlU86vHxvmcgmhHCmPHkiIERltjOElRah60R-JISlGH3hdbzSjqpt3TsLMXQJt3PGdWsdwI2EKHM8DTylSn-h_XZ5qKPm3mOXIpb26Q.jpg",
+      "posted_at": "2026-12-11T12:46:07+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-10T12:45:53.847Z",
       "coupon": null,
@@ -3429,46 +3458,6 @@
       "history": [
         {
           "at": "2026-12-10T09:25:56.652Z",
-          "price": 199
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Homend Functionall 2848H Mutfak Robotu",
-      "url": "https://sl.n11.com/n/vDod0WO",
-      "price": 2828,
-      "image_url": "https://cdn4.telesco.pe/file/X3HrYNd9jaliOMWe0_17GGNY9yrO3d2s5EnOF_eHb0ZICkVUFNEYveHza_bju7lY1O11nswejELy7mCKi-VsqiAjOdn3rQy2kh0X7pZZgM2tO_fJ17YeUS8XKwCs0kql1aUIegSuKnlBVqlouUcuyhfV9WafEu1xlz3Tx8OoPE3_L0h-7g6JGFZuThs-bCqkfZBeqsDAOeistTcv9QoKV_fCeeUPQSL8wM0J_SZlvMrMfwrFrzCzVjzbiWVQgLylSr70ANRfpbnq8F_sfNL6POlcHY5JyWyVBQDQzMqKN4pfz7MtJKfhWbKxZOWX5WrdFHdW2lH2ub8FaAMNgayO6w.jpg",
-      "posted_at": "2026-12-10T09:17:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T09:20:49.831Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T09:20:52.841Z",
-          "price": 2828
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Mavi Logo Baskılı Lacivert Tişört 0611714-84371",
-      "url": "https://app.hb.biz/0EuC2CzTpQoU",
-      "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/AOTkn7yBmtR7GJssJch148-qORAk-BS5eO1GyiQqTnvE6Jkvt92jBsJetXraC4Krf2CLoksOUYo9rmDwGiJZVyol6qL9nuPb-VZyfbIYsVquupUvLodasezHcxDmmY61VCCPfayHx5GUrSKEUCpT7micjHFLe8fLwTcPOemdwPpg9heOiDN1waDkn3UeKSAR029HPs5ZHuP60REZuNO46-3OVucryhM9k89MR-SKdKWdrPtLOUO0gmHa-hp6a-TrtgLEWj8eNol0MSrxPEy82GjxDmgPCrHgEPM6aFrT8MTGJYAY9qVTX1ywilyNZ37srpZmH2oniy5iEuVjkiI4UQ.jpg",
-      "posted_at": "2026-12-10T09:08:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T09:10:49.547Z",
-      "coupon": {
-        "code": "VİBE100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T09:10:52.557Z",
           "price": 199
         }
       ]
