@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T18:06:02.574Z",
+  "updated_at": "2026-12-11T18:11:00.586Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Beypazarı Karadut Frenk Aromalı Maden Suyu",
+      "url": "https://www.amazon.com.tr/dp/B08YK1NW98?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 215,
+      "image_url": "https://cdn4.telesco.pe/file/pBG0UBfk7DpPkNRu5tUaYiJNWS9azRND9Yd-Wg6Fqc7u3_ihlQbxopD1ex3GtDwDJGKd1v5ISCs6ZkuvXUy1xqp4gSX4z0_7gceoBq0vHwL5OGdNUDGjZVnh-2WlHCJ9lcUhE7gdsmWgZVAyGtGaijKKtMB_qM2ot_etSuabd5ASOPIGZYVTXEhGV3GnOSLYQe_agSqVP97qnTBpVn0oPU8d-ii6sePkE2P5mA0A98eboYUF5EEygyLd8FJRlA9r19HwH8ttUq7uiOZKFd3JtJSSfW0wPObSi3WG7JyeYsmQsIGGy0km1gqUXeOyJFL5H5Wxyqg7PC5C7mystUuZnA.jpg",
+      "posted_at": "2026-12-11T10:16:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T18:10:54.312Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:11:00.581Z",
+          "price": 215
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Pınar Kahveli Laktozsuz Protein Süt 500 ml 26g Protein",
@@ -2871,6 +2888,14 @@
         {
           "at": "2026-12-11T18:06:02.569Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T18:11:00.581Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T18:11:00.581Z",
+          "price": 300
         }
       ]
     },
@@ -3580,23 +3605,6 @@
         {
           "at": "2026-12-11T10:25:51.673Z",
           "price": 689.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KARACA PRO-MULTIMAX 6 IN 1 ÇOK AMAÇLI MUTFAK R. SPACE…",
-      "url": "https://www.amazon.com.tr/dp/B0CNH3MGDZ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1820.05,
-      "image_url": "https://cdn4.telesco.pe/file/K2Fskk0doGgtfg8lvFJ7Urxga0Ri7o7XblOIoflMv5WnLRBfy84TgQj4jziBDLT3_tlOwOXeOv-dmgWr6uR4ktoR21dOU4E_0yxarhg3cIplw74krM3HXEYV3yZrZQAVqvH_M2Nacky0Rq0AVrMd024B3EcBn2KPiBsJuIvCmvOFBJHbdg1kouf7TBm1QwQaLQUyWc3r9FEQ7Csc9rtDn6zMQwWXW2LI-QXGbPsf0lV6S_pSOYBuEzfXWKxcDLjYxxHp31WI7YPKSFJSaWj0HEx2KX5zwes_I77E5Qq1olDgMH8UVhj3gcS6u1Tvy7PIukIUuGIsIbnclc0dIwQ1jQ.jpg",
-      "posted_at": "2026-12-11T10:17:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:20:54.718Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T10:20:57.728Z",
-          "price": 1820.05
         }
       ]
     }
