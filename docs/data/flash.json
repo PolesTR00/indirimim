@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-11T16:10:57.842Z",
+  "updated_at": "2026-12-11T16:15:53.996Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Selpak Kaşmir Katkılı 3 Katlı Tuvalet Kağıdı 32'li",
+      "url": "https://www.amazon.com.tr/dp/B0GFBD5LS2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 222,
+      "image_url": "https://cdn4.telesco.pe/file/lmUXYJ1xknXsRB4Dqn1qG-k8phLDcwoBEIWp16dI9Y1hhUdDTEO3xEDNJ7HMQhIhKx5f1xIrrGBHEDtbzERSDXGvmFvqLwXx2nG9dnnLJlHBWrSLgdKIVmuBK0ZW_jAwKjwsvitFazno3ezvfZNHvl5sclL4iX6c3VEtVPv29ZJmqpUlqnCvdQ7wgz43Ek2mjNXGGS4q-yKIjw0PuPZIWVOEWwk0F2LjI2GNizWLLWQ5E8A2ftsxeYPIRISRfXlOVbJG4guwYM9Czk8m0dxU5zAoxBb98zzrAUw8aLjBoBDU4KMZGUT6kL-h64_kLN-rqeSQQmo008eWznPOLSEauA.jpg",
+      "posted_at": "2026-12-11T16:14:00+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T16:15:47.748Z",
+      "coupon": {
+        "code": "STOK100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T16:15:53.990Z",
+          "price": 222
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "COSORI 5.5 L Yağsız Fritöz",
@@ -2423,19 +2443,23 @@
       "store": "Amazon",
       "title": "📣",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "price": 400,
-      "image_url": "https://cdn4.telesco.pe/file/gJDzg3KtrxuI-41nBp1p1gxXf8sPFinIpTiGS8FrsDym9akmbUXXbV895XiRr_zS8a-0S1zJ62ZcbkbhgwDZEXepHV3Z7S--2h6uNv5CFbbaUege_YwByvT5f9zfy06QHILc-4AVjTmJQLPryQwfVqkQV3sCNiBDYjX_JwKACkD9ZSO_eq6OPYHajUTEkSObb7vLGlHuMq9uFTWVCAJJS7Es9dwZ30oCPl5FtePrz3QRcdEh_JZfQ3DfipLCtXTiR744eH7zofQEgEjLm9QlLG7n-M-66ilMB2jmHWD9ed0cBb1EteZT7V_ytXh7HHwyS9IUAfRWvKusAqBLAaV-ig.jpg",
-      "posted_at": "2026-12-11T12:23:08+00:00",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/opaa5TznO9aSkZ7-tTMyx0O5ZbU9baV0dvoRBhMdn5xbEp40gWfJSWNY1k6Hpl5S7YAqGeJEF9qgcvd1OSlGzqsPWGH9SjA9emUQJ9D2Y64nWReIYL_bWfuu6951cSpTuIXGiBwDucckyIhalLK6Ryef16kd1jLPKXafUyvTu3v3xxfiJDecP5aCdyCzHyDQwSzH-a6EpBaeof2hElZXGOTrEQWGNIzf74i6MQUNoTCS6uBfSuPi_focSAdLX8roJv5aAgW3kh_xsVaz-N2sVs1tfKs6F2PjK21vVDCM-GIjpthdP0ienn-E9RkCgquXznE3JaqJjOXe9wkxFlbQvg.jpg",
+      "posted_at": "2026-12-11T16:12:39+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-11T12:25:45.726Z",
       "coupon": {
-        "code": "LEZZET100",
+        "code": "STOK100",
         "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
       },
       "history": [
         {
           "at": "2026-12-11T12:25:52.057Z",
           "price": 400
+        },
+        {
+          "at": "2026-12-11T16:15:53.990Z",
+          "price": 300
         }
       ]
     },
@@ -3386,23 +3410,6 @@
         {
           "at": "2026-12-11T09:40:54.203Z",
           "price": 449
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Efsane Düdüklü Tencere 8 Lt",
-      "url": "https://app.hb.biz/qt4fMg4Prkb4",
-      "price": 1298,
-      "image_url": "https://cdn4.telesco.pe/file/NuwEhRF20IOp-C2TXgq83rx9T0lbYId35ayw_jPdrT18_3vKQhMP1t-UWhvucLw9NXAe9figlQjDwQusil2TKDp5KTfT9Zy1Q1sjePLaI0n2ImqkXLozy5zFWklQlgR3UXtKOlMQ3NM7x6W5ZqEuZ7Ud6IFPT_JufDtRZEkMwX9hrqs0SNSo1uWQaE8TNglZfRVo7eJF3vhpu8RBDKwPMAEMkk9D80M63VdTuWPgczQQedwAtX0A8yrHnzQKWk2qYuA6Wnbem8aebZApK5K_AjwtuS_iAJha_m7EI7356K7rTwoaKop1HukESkJf7F3R18CifdCL8mPg76pq8GVjHg.jpg",
-      "posted_at": "2026-12-11T09:39:26+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T09:40:47.925Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:40:54.203Z",
-          "price": 1298
         }
       ]
     }
