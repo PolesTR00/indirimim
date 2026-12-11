@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T05:20:52.575Z",
+  "updated_at": "2026-12-11T05:25:47.536Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Ntc Metal Ömür Boyu Paslanmaz Yapışkanlı 3 Katlı Banyo…",
+      "url": "https://sl.n11.com/n/vDt6MqW",
+      "price": 149,
+      "image_url": "https://cdn4.telesco.pe/file/VC467sV1tOzklTopsu5u4UQLxh9AeOgUnpT5-g8kIq_qEnx6Ye4aCMFQJZiZflQxCRIixbyhGKea1ZX5-CIo_Dmj8yFBqlI-6IKf2S64s6g2mORfNTdkFJU2y0j98a3ezRTcGWu1VjjcG62DTrmsCqR52nyRJ__3NGnN9qmtHGz2GNpZeUs8okyF3TojOJXhaiNEx7WwLK7Dw2U583hvNPVlgPLceZgpup9QYw8GfUfduvW22YmxKUCuaQWzfKSTDkZfdQVot-MIdGjpTCfB2-7IDV7C18-Xj6ZIGY36qnt8U6VJG4tOnppAVt3LD69dq9fihJ3ppcftJvY3xW5JYg.jpg",
+      "posted_at": "2026-12-11T05:23:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T05:25:44.516Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T05:25:47.528Z",
+          "price": 149
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Mastermaid Power Essential Red Gıda Hazırlama…",
@@ -3463,26 +3480,6 @@
         {
           "at": "2026-12-09T09:25:50.469Z",
           "price": 32695.36
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Kuvars 3 Parça Döküm Tava Seti",
-      "url": "https://app.hb.biz/web389q5dQCg",
-      "price": 1079,
-      "image_url": "https://cdn4.telesco.pe/file/kGHEhI1BMH4jWMEVXuLBOS0QjLCdPoMXC7TODlj0sUJLNwqAd89O6GuR_vUCZa9cWmTP20xpK6VfZh5qpujOMJA-NL9gCPZF-r1Tx5UI5Pr9P2_2442xMCO2mKBO2bFkc9V2yKdKofYqflnCW8cWfwRiDyBKzJ3Fw9aEL3IbtEDBIvR_znoS0hZgzJ6dMVS5iiQKAk77YJJPS8KUhQLnHzWqZey-8Ml8pJgtYDuCOirKjNfg3k0skxcC-WaPTIw0GHn6j1uN9cEJQKVc-ejIfj6o_eukw_XXRBKm_CyPHFgO48EsgakEzef4meXB2sZUTLhGuedh5ByjUPQKkuB_og.jpg",
-      "posted_at": "2026-12-09T08:59:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T09:01:15.353Z",
-      "coupon": {
-        "code": "AMBOSS250",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T09:01:18.361Z",
-          "price": 1079
         }
       ]
     }
