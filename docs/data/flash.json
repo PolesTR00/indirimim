@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:05:55.516Z",
+  "updated_at": "2026-12-11T11:09:01.488Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2481,9 +2481,9 @@
       "store": "Amazon",
       "title": "XDRIVE Hira Profesyonel Bel ve Boyun Yastıklı Döner…",
       "url": "https://www.amazon.com.tr/dp/B0CL1D81LN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 7814.54,
-      "image_url": "https://cdn4.telesco.pe/file/BCAWtG99KqQMCg-ePBv8KmEHfkfJILn2PcjNrbDa2e-O7itkp0cJN0wlsRfyazCHb1CHbApTS0x1LU8FqN8IugeTkUdsfNo7HTv_OkndzqibOtZQ4yKMD5RzY4tGJ3U1Fe4Ef4TUzhi8wQplWOvF8q_tFRyfzrW_9JTYTcdL24_8mxk_TJgWO7Ac7KjCD0B1G58DzmUnyexZMdPIikXaOY0Dw3QZu6q1Ua_yTw0xwvzWk3BUrEbb8Hy-nobnK1-pT7VZN1dpmBxh1Ez7g86wH13gujPYKbnBDS-rI0_6ThcsAJEr34hghqP3yrZJmoYpfiDut720xYkt1J_cT6gTkw.jpg",
-      "posted_at": "2026-12-10T10:35:04+00:00",
+      "price": 7814,
+      "image_url": "https://cdn4.telesco.pe/file/o29-uI7mWFmHIsGu268jQaFuhYX9NMFQiZp3Suk7ETr3-dhJMr7JGwFxZ0iyznEzWSO66DD0zWkRkwZJdAoooo0gNaR_u-QUwFu9JfnHNoy9LFOeHSeuCfcR0Ww03goY6022Hx8zryj-xykLRjZwelGq9_70j07krodvXcfY1ALoGgU1o2w01K2PUDWYpxOCf6z7Dz3kiywYJbsCqXcj9tqFfPM9qaSshMzFDgMPaEtnx7jPFTE0nJrT7Tm4F0v_P2FG4GgyYVJhU5z-mYToCasc9w--syRKyEFABWVpaJzgXxtd4DaTJvFo6fcfry1rJY86xthER0nKQ3abXE5Wsg.jpg",
+      "posted_at": "2026-12-11T11:06:22+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-10T10:35:43.439Z",
       "coupon": null,
@@ -2491,6 +2491,10 @@
         {
           "at": "2026-12-10T10:35:46.448Z",
           "price": 7814.54
+        },
+        {
+          "at": "2026-12-11T11:09:01.482Z",
+          "price": 7814
         }
       ]
     },
