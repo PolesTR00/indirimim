@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-11T08:55:51.556Z",
+  "updated_at": "2026-12-11T09:01:23.774Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Jack & Jones Erkek 5'li Boxer Paketi",
+      "url": "https://app.hb.biz/maTYg3VWelTe",
+      "price": 572,
+      "image_url": "https://cdn4.telesco.pe/file/RwICpLsyWSZOwPhpheEGF1Via2RX1-xbaM_cIYM0MOeyqTM4mErYWwIpuj24Ms5Td9TKODUszd26OUi_UJ5gngedkIZwtv1FqhJHxEOm-2j6c9_ajI3pyT-olu7zo6YeuDps0QB5U8QG0fWL97h-QPANubA0V_pqmJBizF0owIMLOPxEdfvS1HYJbE9YtqgIEVmzvC6Vnhi-u2j81XLXIlseBhfUJiOWvy6LDuNUeE6YWHAK-LqT2ZlzhHxFsvI--njmcAyJ9obsKGxQQwAlgStclFtgx11TR2-oWbwzZMAjLSqZrz5StEhwOiT7ZTnw0hPTV6oJrIbDxxTzv6f8ww.jpg",
+      "posted_at": "2026-12-11T09:00:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:01:20.756Z",
+      "coupon": {
+        "code": "CUMAMODA572",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T09:01:23.766Z",
+          "price": 572
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Professional GPO 950 Polisaj Makinesi",
@@ -3455,23 +3475,6 @@
         {
           "at": "2026-12-09T13:40:52.054Z",
           "price": 578
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çiftçi Kuru Fasulye 1 Kg",
-      "url": "https://www.amazon.com.tr/dp/B09GS63PWW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 127.56,
-      "image_url": "https://cdn4.telesco.pe/file/AZa19K2yb3tLxcCARlSAoGQktrXqPVLgtFbI96R2g9G-Erikk5eLZDhAjrYZG08BF2PL0t3__cfIr5Q2WakU8Xe6ITmiQWppRViwE3XB_b9V_ralUH-VcRsG-SpP0ostN0pI3RloieTtBWXsRRZswgI6wNyOZEq1SPdPUN66RaDjGAI4zaMgynPPlspgcDgpELNfbQu1FCkN2czccRIgyORIsCtWgN1mNifa1BjyWYjSTjZDelKeoT0X1Jrbl4dPynADSyvCFqgdbsJHxRnBELfhw5shtiAkgKOaznYuz6KyfO39vthyrQc20ABF4A5W7gKGaMS8braJ0NwGogVe6g.jpg",
-      "posted_at": "2026-12-09T12:41:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T12:45:49.128Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T12:45:52.133Z",
-          "price": 127.56
         }
       ]
     }
