@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-11T09:31:11.368Z",
+  "updated_at": "2026-12-11T09:35:49.118Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/HgLWS4sLipKf",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/SbjnMv0eKwzp9cIgAWFc-_fTbPau5MuqrkCqnwWYS2oDC9pW0RM644xdlvZsj3s7zMKPasVlMY90taQRjHOXukk_xLK3u_Atow1IGh8Fvz_sPP1CjMUj4vPJQhUG3PN6mBWZkIOi4oSkDQtDJzBX0krh2bSjIbKs3HnyzMTzUiCb0NbQ2qA9xZ-RU7Q-dUxEHlV1zYPq8acaiT7HHjR5-0cp_0difsk_tzva669jj8pUHLZOeXqYR_RWxH8wYhUrLu9Sh7wQrLu5fLJfLnLzJ_G7_ck6KVHbAesyrzRLvQW_kdL04CvqN2WlCwAEtfSBVX-rnwJRGuVeJNZBNC76cw.jpg",
+      "posted_at": "2026-12-11T09:31:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:35:46.097Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T09:35:49.110Z",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Aragon Maxi İndüksiyon Tabanlı Paslanmaz Çelik…",
+      "url": "https://app.hb.biz/9sMejbV1MFvP",
+      "price": 399.98,
+      "image_url": "https://cdn4.telesco.pe/file/per4juwP2fW9calA11kRkS-6CoCfQ7CeYePL-GmVio_el4DO-KAN4eo2k3ztcLfJEys4xe5uzBIlqBQaK4_xckqlFxnt3I53s4_yeunpcmazgX4A2CB9EQwY-ZauLrmY0Cchjid4j2I167hOp4sSHDwuqqP64CidvjlB8-tFVSGgQAKb-je865KpWiheIvwIEP9PIs43l91nV4OMdR7rXPye0Qzkhhh2FzGiUCWx89gVjQcru59lWx6m7F7h9FxdgI3ZTOGZj8UbvHhf5bojqsZ6q6HcciLRAq_AQLg2SPehZ99II74G4fN9AOUtdFmqTXMCjLYXcGABZfHM8CV0LQ.jpg",
+      "posted_at": "2026-12-11T09:32:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:35:46.097Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T09:35:49.110Z",
+          "price": 399.98
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Halley Paslanmaz Çelik Çaydanlık Kırmızı",
+      "url": "https://app.hb.biz/p7tgDPTHBmYS",
+      "price": 379.98,
+      "image_url": "https://cdn4.telesco.pe/file/s5kiUZR87qyziny3SlkfJyYudBCj1IC6wND4QsIqsnDTueT1BpVvb-5-oBUml8BpY-ov4svknp2IamAqSMkZuhYHxGIj4GrrKZ4Dpv2kGLxo9n7eL0ukc2e_1tYEy1zkkttx9JLvA-7yClpenDKb2QIOdbH4P39yrsdxjI1NaI8GjeO8OH0DkZKc5ovjjLJSvR1bsZfaznuShG6i8t80d009y2r7x0u0moYqz4fdcjZNln8J_J8hGfnbg_mJBe2PlNI93lvImtWHG02Eu6bpx1mfNFr5crvwy2Utp2U7a2EU8cLcSN3_rhAlB5JyLmuQrHsMrDFkG4qqyk6lLtk2oQ.jpg",
+      "posted_at": "2026-12-11T09:34:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:35:46.097Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T09:35:49.110Z",
+          "price": 379.98
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
@@ -3420,63 +3474,6 @@
         {
           "at": "2026-12-09T14:31:09.297Z",
           "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Men Erkek Sprey Deodorant Fresh Sensation 250ML",
-      "url": "https://app.hb.biz/TplCKwyNWHLX",
-      "price": 108,
-      "image_url": "https://cdn4.telesco.pe/file/FV8V9LmpPCyWT2rqpD1toi1R5eESFfBrvITeZe7ZPSCY06iy-XC4L67qrZ4vuxN0jl-u-42DgVXcb5m9L7mcWP9uuB1um8FMIw5AVJlbyd3qbF6CdHvFY7hDfsDFyS4jfbgNdVptpWX2FIPjt3n1F6WYmw3h9Tt-DOXz3ewsKQDyAVMucpCmhJVmCqeZqYUudowXflMr_4JAyM92mBu6v_ein10h6SI1s3Lwf6HxI53KuV-xNXQOdSTy_R-CDlsGF0AqwOIzG5p-AXzti31-jYoi6Cc7QQblGNd_PSkwowpvY80Qlqu3zIQXgHvZgrbECDWUqXXCIlYSovIHyvWX0A.jpg",
-      "posted_at": "2026-12-09T14:21:34+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T14:25:45.244Z",
-      "coupon": {
-        "code": "DEO100",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-09T14:25:51.546Z",
-          "price": 108
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE MO34WQC2 34\" OLED WQHD 3440x1440 240Hz 0.03ms…",
-      "url": "https://www.amazon.com.tr/dp/B0D7Q5HMHP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 38999,
-      "image_url": "https://cdn4.telesco.pe/file/mB1T6GUcOfZigr2nTz9h2-14eI_BjYY4CD0PASIjykqadvqmMPtgRzBtQs-ujgB2ngMHKaMxYIdXF2Yu1W2jCTka_3YBR9UdlgrUYj8m3yEvFWUfCWbHLVfgCXuYY8x4ndHxcex9SHY70YcKhoKvkeo7jkQs0lBAxJLj2DblV98yThKYA6T1UkPdtFBtx-Uq8x74rcmH6ta0rCkokPDdxpAZFXMvNL_MgbPW_go4efQaZ-N2eAO3bKYEkZrtzpIEt_igw4SH9Dl1umeCiLx59OV3qaJ_jfia7Th3W5ZKxWT9fjYhJGyyN7OUIA8R54QAnCnfuGr2yGbeA0AZCJtpgA.jpg",
-      "posted_at": "2026-12-09T13:56:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T14:01:15.935Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T14:01:18.945Z",
-          "price": 38999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tchibo Professional Espresso Çekirdek Kahve 1 kg…",
-      "url": "https://app.hb.biz/IVVUThNaQibd",
-      "price": 614,
-      "image_url": "https://cdn4.telesco.pe/file/KuPjkLplcncJ2kSinafwk_yofjrpZm2dIlub1zAtKgv-7W0PObHeyc9L_FcTpWeXI9ogxUNt12g1soT7dTji9-CkQZj06NRVXBN7Ckt77Uh1gAIos8X8ASclngKpL02-zOxE1binQsomnu_lU9vq1nTxos9hUc7Ivc_yXVk9HKH4c6VeJpRcLxQCiBhytToSQSeyoHmUSM5q8E7i_eBLDd-KZCqWgYkcZF1yPxzNtq456TviBrYt_uD37rQG16bqdfu_xPstyAZty0hqWcYaFrugO8NxJxHUbUcvyZGX9pme8Lz_RzJki2zDSxGjfh6yNRM2pEp6OK2LmVejBeEFuA.jpg",
-      "posted_at": "2026-12-09T14:00:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T14:01:15.935Z",
-      "coupon": {
-        "code": "DOYURAN100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T14:01:18.945Z",
-          "price": 614
         }
       ]
     }
