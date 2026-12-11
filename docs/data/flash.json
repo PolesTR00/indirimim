@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T18:40:55.718Z",
+  "updated_at": "2026-12-11T18:46:10.937Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Pour Over Kahve Demleyici 1-6 bardak",
+      "url": "https://www.amazon.com.tr/dp/B08BCRDQB8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 623,
+      "image_url": "https://cdn4.telesco.pe/file/aQyh_roHlP3cGlISELrQjkzFsgCVdOwIFkXrpy-F-FKpWyzmcEoAropeIviUQSm2Yt487aT3aivNZXh4MO7-y6d_hj5KDMO5mlQvJaOmKGn1a1QpyC-vzcbBBx2pHQ80HNYrbNg3U4MsWMNjctZoN1zY3LIKYsVWjhVVCJ8y9bEEP1LB93GMr4IcjGYI2ibqHH7Vtazexwkwrag-SdIStEj1qITVINGdD-tf-lGR49YVb4hh2Hza9kyxpZ3GSXIzsf8Mi9L8jMoQI_r4GOyX36r_PQCZph1CvCUcIEI1hmXD9NaNJjUhVoKQvunIVDgxijdijpzgbJ3Nv16v43Zs6A.jpg",
+      "posted_at": "2026-12-11T18:40:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T18:46:07.919Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:46:10.931Z",
+          "price": 623
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "D5805 Sapphire Luxe Saç Kurutma Makinesi 2200W",
@@ -2749,14 +2766,6 @@
       },
       "history": [
         {
-          "at": "2026-12-11T16:20:54.301Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-11T16:20:54.301Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-11T16:25:49.745Z",
           "price": 400
         },
@@ -2986,6 +2995,14 @@
         },
         {
           "at": "2026-12-11T18:40:55.713Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-11T18:46:10.931Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T18:46:10.931Z",
           "price": 300
         }
       ]
@@ -3622,26 +3639,6 @@
         {
           "at": "2026-12-11T10:55:45.815Z",
           "price": 7675.09
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Enc Home 180x50 Ayaklı Boy Aynası Gold",
-      "url": "https://sl.n11.com/n/vDunt1o",
-      "price": 1208,
-      "image_url": "https://cdn4.telesco.pe/file/ayFSVRNh4tqHohKcb2tq0BfYxneVAYOMk8eDwQ6XXWn1GZCLNzyuw5vlTrSF-ROsx4o9M1BohAu0zim1QmG7Zsp4Zcwu5zZCmWtVnydGKDG9IYWg8q_PtzgTuFm_UX5pzA4FrqqOhl-4eYz1iE9IzRm7UjNiHb5m7xDcZg2RBLpZfawibZt_r-vWTySEJRSyUsSScuS-izVCW8ebAslj5nQDtYcyYYwtwB3XrQWDI4EcXtkVzkM40cz7jWxm5D7a6F1w2dbT8Vi40OD3wm9Rwnl7JW3RZZe3nRLUkFFk2ly6InQWRAN4u8moDN2x8WpP5mjzKO2-MlT8peklN1uItg.jpg",
-      "posted_at": "2026-12-11T10:36:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:41:07.353Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T10:41:10.365Z",
-          "price": 1208
         }
       ]
     }
