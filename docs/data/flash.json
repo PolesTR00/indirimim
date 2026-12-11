@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-11T13:55:49.798Z",
+  "updated_at": "2026-12-11T14:01:19.140Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Siyah Relaxed Fit Bisiklet Yaka Sweatshirt…",
+      "url": "https://app.hb.biz/X43iDS2eAEFO",
+      "price": 501,
+      "image_url": "https://cdn4.telesco.pe/file/eWwxFw5LpijTZ6Bc4hlxI3gXXCIhpR6sdKlP2gkMLr4iN5akxW2Z_RMiVEtFgnnD9ms6Dcv-jTA3zWogeDTPd7jUphwtfD15N_Yc74YSxViq9scOQpl-NDeORuE4__PsBLGJomaraCFwCdS5rqgrpM_MYHqGrR-LyqfNSIz3GKjer75CZZ-8zP9q2dJ5rkYOTkkzRZ_aVN5_jvkTs9dQYJa87_bKyr-3hxmugZgxH5GpCFkWDveV2oD6d7n0JbLOWXikA5PlXbxcQ1gKLg2eJB9YFXeMKWs-G8Egqb1_Mqk3zoJ43-_uY2FrkQdHq6cu6mMSLYE1GpJj0pWeP9RUiQ.jpg",
+      "posted_at": "2026-12-11T13:55:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:01:16.129Z",
+      "coupon": {
+        "code": "METALIC250",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T14:01:19.136Z",
+          "price": 501
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASRock Z890 Taichi EATX Anakart",
+      "url": "https://www.amazon.com.tr/dp/B0DJRNZWGN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 32786.5,
+      "image_url": "https://cdn4.telesco.pe/file/CLMP09GMeJsp15_ebSLkjnDULru5-2k195Iy12glx1fBCbGZYtWXALAKOsvSKJsR1xuRVWV2dYJ9TMw3A3qOPrPxgCySQJt5fR1xHOcylvgzCwrpJWZ2Afb-OYfsUK4WVGJGXitjYsIhIVfPob9mAoOl3AWQ5ac9Zqqm_YRDUDKTAu4AvYCwQC55kz1VQaBBceZ8HHZA4c3VCB4Ww-bdYyr_HJBse0H-yK13dKjfvG4lRfF-I75W8niIhMNBPNWdV_sZ_E3-S5nQyYLCFjp2tMsuYEt3yvCVIMZJ9fW4IZS8WaCFJmliu2QCaOR5AiLrnVWhd9vbmtliURmRFN76iw.jpg",
+      "posted_at": "2026-12-11T13:59:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:01:16.129Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T14:01:19.136Z",
+          "price": 32786.5
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung LS34BG850SUXUF Smart Odyssey OLED G8 34\" 0.1ms…",
@@ -3382,40 +3419,6 @@
         {
           "at": "2026-12-11T07:15:54.418Z",
           "price": 3240
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gillette Series Yatıştırıcı Tıraş Jeli",
-      "url": "https://www.amazon.com.tr/dp/B000IAHWE4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 168,
-      "image_url": "https://cdn4.telesco.pe/file/mvn4bYraVX1aLgdX_09bcLXRhWAFd_oAqfxto5NyETePYWhoBBM23K5FdMr7EAK-e0JDc219uM1vL554KAw7MHACdGFW9FA5uZUl5u7pzXbH11MjaEU0VMeBZLxr-DHmPCAHeJ_xIMWnBJbHYnKJkah2ZBj_e4GPYCxeMIc018Qke4GuiA1fK8tuw-_TzQPZ0AnvaDiKoXfG2musMrbYkOWN4zHcEvj-Pdd8QC0HbXnZ2W_KZKEOkU_T1kLYZFO8W9_KFMN28B5O8CpzoW_Iek0f95YE92FWQVkD_atRzYxDjSGYg8R0Rw9kJIsWHiiaXNTG9tIkk9aFV3Orktbw3g.jpg",
-      "posted_at": "2026-12-11T07:06:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T07:10:55.646Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T07:10:58.656Z",
-          "price": 168
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Cecotec Bamba SurfCare Curly Sphere Saç Maşası",
-      "url": "https://www.amazon.com.tr/dp/B0C7HL2P1X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 689.04,
-      "image_url": "https://cdn4.telesco.pe/file/FtVRNG2W_pJmTGO2p3yh7GKXSwB3NRyJ5r7FeeKFf7uOVOXtTYznfOI_oO0rqX9nxVmCCOXxYETA4ccu02tbTNjdtp57U2B-tlkNArUxI6a0XrH-dpw2U4Upl_RjMQ-mpHKX5eJ8wvq-nRZwo4txWmmj260b3Y-yDglIf6QdC52fHck2HraN4Z6pw1wlYFwQ0qQEmPoq0aSh7WIncSbOumYK5zX0VfkDciPQgfaJOydIuYtEFgQ5S7wRTmIfyXjacozh_WyL1rpm7PfIsknAL00oV3CL8FE9eGhbUKQeSVw8e7SRv9kZZWZj9e92-aP_yMJxObbVmWaqF4mzhI7nqw.jpg",
-      "posted_at": "2026-12-11T07:10:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T07:10:55.646Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T07:10:58.656Z",
-          "price": 689.04
         }
       ]
     }
