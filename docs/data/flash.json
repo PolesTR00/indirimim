@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T12:01:19.908Z",
+  "updated_at": "2026-12-11T12:05:47.225Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karcher KST 2 + cloth set 3.2 Bar Buharlı Temizlik…",
+      "url": "https://www.amazon.com.tr/dp/B0FQ642SG9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 44.81,
+      "image_url": "https://cdn4.telesco.pe/file/Aur2-qIYW1H5aCyTVSms0kakRJwptVcGuT-E9xCBNn5iJ7gAMdtAoGWz3Cr8BbNfZnAtMJQKdK1NqX875ksPLFupAlg54Z-zTHUnkJfsVQC7_usIcxihazxTDsf8hniaPPTRF98-s1cNiYyaKnqVcfYe2CNJ7huwEwsjNITo1_PM33d73jZgRgB7Kw-TmYBnv_8FRZRRgd290OxkFvfiPz7UvA113_j_EVEAVj-_0vVsiaUJbj_BoTj-aMrnG7tJX2rvYo2_73AmPmYA6GMORuQRzv5WB0rauuD2qAzb3htaWCelt3zRaqQ36lJY6oXOMreGKjXWsktHA1PJKWsOFw.jpg",
+      "posted_at": "2026-12-11T12:02:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:05:44.206Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T12:05:47.218Z",
+          "price": 44.81
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mmetalic Erkek Pamuklu Regular Fit Rahat Kesim Cepli…",
@@ -3456,26 +3473,6 @@
         {
           "at": "2026-12-10T08:16:00.827Z",
           "price": 168
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 g",
-      "url": "https://app.hb.biz/N8CN3Ej6HD94",
-      "price": 151,
-      "image_url": "https://cdn4.telesco.pe/file/FxlBle5WvNjndFZTGhWs65z-1ks2ppMebtRVwcQkYo5njpkDPnIeZCc-tusE0OQxkdx385xeuBM80K9F0f6in0QFCAkr5j5vlr3UUj1yUUrCr6uH957sUVudcoxkaR1VGRXVs_Wq7-dNAl-ODjGPvmJR3WkdKC6Ud77RDuN5dOdJXo2K31LwAp9NvzkG5o5MlhbBtqIwgGUQwBuLRgpKhzkHSegafftBWV4V0Q4keT1S2963iiMp9VrAUWW8WSfAJGYd-vkye2vhl6B7XvNv4edsqpb2t_xvek7-UmJOrDpCnt8-h09nHPkGP0qHQeHUHlEKWxLm50GRGrfC0Sa7PQ.jpg",
-      "posted_at": "2026-12-10T07:58:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T08:01:14.908Z",
-      "coupon": {
-        "code": "KAHVE200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T08:01:17.917Z",
-          "price": 151
         }
       ]
     }
