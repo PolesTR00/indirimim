@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T09:11:09.205Z",
+  "updated_at": "2026-12-11T09:15:57.012Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Asus TUF-GAMING-550B 550W 80 Plus Bronze 135mm Gaming",
+      "url": "https://www.amazon.com.tr/dp/B08KFGRPR5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3619,
+      "image_url": "https://cdn4.telesco.pe/file/MQ08NjgL3vVcUE0eQ1c_QjoF00RLvUgxHfNoxlJo8y8gsQ0ixGGOyKyUB0IB2W6-NWN1Y7PWc1Z6ZZ1ayZjkVXVvCO8Ge4yTQxEfNxkGu5MRDwrMuV2gaD_GQWcjPHIZ315atpwPshKE64Y8lQyqwRLt3wpoi2bceGJNkfnNury-AMpcQ0DRgYEXOBvTIVEChavg8DwbrwdqgFlZvI4Mb7F4dFtbVAxtbPSJc1QNisq6qxM6lC1FrZO8K-cf8fkFn3HyCdf7fbyJLjx7JGas3r4VIELI3ZrNw2Y18-21v6q8U9uizow5c19WWjGAx7F5y6FPpiiJzJpEH6PHv-uufg.jpg",
+      "posted_at": "2026-12-11T09:11:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T09:15:53.992Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T09:15:57.004Z",
+          "price": 3619
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Orkid Platinum Hijyenik Ped Gece Esktra Plus",
@@ -3454,26 +3471,6 @@
       "added_at": "2026-12-09T13:55:56.002Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Çaykur Rize Turist Çay 1000 gr",
-      "url": "https://app.hb.biz/vUJQ9w9GKHWY",
-      "price": 330,
-      "image_url": "https://cdn4.telesco.pe/file/g5h9LsxQRMplBR_glJFpUy1R3-A4jJvQfpicDjeXPPRNbUMEZclqziz5MVxtWyCHmVpuiAekfTOjSruVpCuas20j_lU9OAM_J5XlS19rSEotd1gNpgrYzeZUm6uXEn2fpXleF_1EE6aVt2KrGixDuXcubeVxlvLMH7Hsq4lYJPJs1pVvjerQUxOuXC3EtzIFukD3cpYRTKnbjb3R0I7fqlcI7idS6dBnoYLVpC2C_wGqnKCDLeYtkZrUo4P-U5-J0gVgyR4ZKJoGzcVjSwyMI5VmSRJ2CS12doRugyXFKtyElbioJ2Qa2jVwHyVgsFCnm6U_oRogsNXqJhUoPTsNLQ.jpg",
-      "posted_at": "2026-12-09T13:54:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T13:55:56.002Z",
-      "coupon": {
-        "code": "DOYURAN100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-09T13:55:59.013Z",
-          "price": 330
-        }
-      ]
     }
   ],
   "coupons": []
