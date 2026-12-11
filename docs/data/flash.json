@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-11T11:21:02.073Z",
+  "updated_at": "2026-12-11T11:25:45.955Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo Yoga 7 2-in-1 14AKP10",
+      "url": "https://www.amazon.com.tr/dp/B0GLP5XZJR?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 65422.94,
+      "image_url": "https://cdn4.telesco.pe/file/H-nyQcrJhmqv2sX8ob0x48bdhEFCDiqkNEX8-0ReDUqm2Fy3L8ikNUh8bUjRDVIo2Bx7222H_WQ5apHRkOSheN-jWr2e_xE0HvsxNKyIy2Em1mLnrJ_MVIwxmjndRDY5hEY07b-mBFTlaMkT5Xro7iouxUoFOqG5qALUa9DevLIXuUFu_8gWORfDFIFrgNokybF_v3MofohKUimZrlgeXWzXM-7PnAhetXTO9j4UtqXqI4Leq2k71VDTozwIYPpCJ8WAKyyKgHhyQY9KQ96mPrLYZOg0lZc9kGKaSrkWSSFMgmXe_C2NYvQyPXospJoFpFjsn8ogP9xxDOjcvNz2RA.jpg",
+      "posted_at": "2026-12-11T11:22:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T11:25:42.942Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T11:25:45.949Z",
+          "price": 65422.94
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger 3P BOXER BRIEF DTM Boxer Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0FFZQSNRQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 799.1,
+      "image_url": "https://cdn4.telesco.pe/file/U5zJfr39u7hkrDzSdRuQdseFGTTarXCr-5wxRiYtyBy781EW4exvId1kK0RMrUr7bUfBDTrY31lxYQ20RW7qG0hxUvWVxWd4JiijEVsSUdGeBK3yRStAV63O9sb-9TdfcsvtnlooR7uk8Rprvhod_VQ89znyr8BF4A2nBi9CWeKGihZLoLZyTISsnir3nRJI7XTOMNKmEij108bunFC0817XdOYsQqyG1xuS78H_BKwLN6-lOE2xuRlbh1Ez5Nvfne63inWjr0mZ12-9sWtg-8WuM_0z1RNcIIftxARF-9tjT_1cliienv88A7FVvU0xXgzpaUzv0WfcHXDAStmiNA.jpg",
+      "posted_at": "2026-12-11T11:23:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T11:25:42.942Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T11:25:45.949Z",
+          "price": 799.1
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo Ideapad 3 Dizüstü Bilgisayar",
@@ -3438,40 +3472,6 @@
         {
           "at": "2026-12-09T21:05:52.382Z",
           "price": 42
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doritos Taco Baharatlı Mısır Cipsi Süper Boy 135 g",
-      "url": "https://www.amazon.com.tr/dp/B0BXCMJWCD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 34,
-      "image_url": "https://cdn4.telesco.pe/file/vkfTc5-9JvYR8oVvLMcnwH8bAkQMbfOlXRGkLlIqO9Y5WdvNaIz4F-nDNQ7SnaCeNv9BANmOoON9PyHQqbVtyps7AxwSm5Go9eS4aE3Gc5Mx7qcjEqaTe-QtC_z0lPxiM5-qfUgc1O_fIafxn3gCU2jJzaY7V3bjg1EBy_pLUM-U2R9JZkGqjRJdfyJ9gOofbC1zaY0ddgLWoNgu7SpgDZuYnKqFmkjsOYn3Zr60xlIMmOWJnaDbiGeFcfS51jkGklDaz0UDwGrwWl-Zzz-VKZDqy9ktOMRJxvuKfpLhmMN5lrOS3yD0U0CVQ7L_oG6EoRHTElvNmQOBGUHCvM5u2g.jpg",
-      "posted_at": "2026-12-09T21:04:34+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T21:05:46.103Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T21:05:52.382Z",
-          "price": 34
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fruko 2.5 L",
-      "url": "https://www.amazon.com.tr/dp/B0F1YPMDHR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 30,
-      "image_url": "https://cdn4.telesco.pe/file/PNMeKWLCXRmg_O291Q7RroiNNxDHJ2CXy5Xcau7_Vbibk9EXp1P8xBo5cSpIHeIWbxI0RqaC8_ND4mT1a5KpDioQuZJ_NpTmXqj7nqeG4nG9i6TAxa1svO2B-igfR6qOZkYZwkij6WJn9gsXa7TgaEl7rmBstGZxAuzh23TFgk849sf0xmiZvhlqBbImCtqF8osTYvtmE_70y3-QakUUwz_qqYzwGp8ZBWzmdeNlBohmRofEcvhi965XvwMFJQfcfB_jy5xXjIWIgmykJPJOIdnJcaa7Zb6Nk8BcYfIdxLJAZ_WONea8aOybfA4Jl3AQsyBKY3aL8rBBsp2nkPpWcw.jpg",
-      "posted_at": "2026-12-09T21:04:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T21:05:46.103Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T21:05:52.382Z",
-          "price": 30
         }
       ]
     }
