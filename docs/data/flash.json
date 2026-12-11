@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T14:05:47.277Z",
+  "updated_at": "2026-12-11T14:10:52.766Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KingCamp Ash Compact Katlanır Kamp Sandalyesi Black",
+      "url": "https://www.amazon.com.tr/dp/B07YBTYJSP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5134,
+      "image_url": "https://cdn4.telesco.pe/file/MGvkCDPqCNkePRKx0lSNDGmPjMAhB8-IzCN0--CvY-BFXHM-1jmWl8ag0L3O4daFI1JwY-jRR-MgkmlfG37RxBARK72jWmmr-QXCS8Dfuz6NHbZFm7EdShwOFp0aSaajseoWTml8FU3dgBcBzLEf6PY_oF42v6d9mgQN5ullIfeiIsPhOP_dRIHxOY_ClE-PvGdUtP7kT8J3-S8stlrX_Osf22TsbvVl4C8MUGX-6hIjZ91_9Vwi1Xhbw18feHg2b8hzT7_dRvUn65PsW66Uv97C0-q2ahr0B0v_UqrURuV64xRgN7Bex_7Eytn79urpIKo8ihInmv8fOnBty6oOYQ.jpg",
+      "posted_at": "2026-12-11T14:07:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:10:49.753Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T14:10:52.761Z",
+          "price": 5134
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mmetalic Siyah Relaxed Fit Bisiklet Yaka Sweatshirt…",
@@ -3402,23 +3419,6 @@
         {
           "at": "2026-12-11T07:20:55.443Z",
           "price": 70.32
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
-      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
-      "price": 3240,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
-      "posted_at": "2026-12-03T21:38:02+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T07:15:41.203Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T07:15:54.418Z",
-          "price": 3240
         }
       ]
     }
