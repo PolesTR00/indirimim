@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-11T18:01:15.741Z",
+  "updated_at": "2026-12-11T18:06:02.574Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pınar Kahveli Laktozsuz Protein Süt 500 ml 26g Protein",
+      "url": "https://www.amazon.com.tr/dp/B08QRHKG33?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 74.21,
+      "image_url": "https://cdn4.telesco.pe/file/r3kcUYVc7tjsEnbDqhZxHAKhE4lyWWdjZ_kLWI9f69sLiL41eu-uRvWP-v96hCbh440MmO5pXEgFgc4fxTyHqWpRYtI5hAapJMy6yPZS1g5vU5ju-P6iHIy-O8QDlIZn-X78dQb_us6vV_SBDXwEua98Uboj6bJwDO89vSt4khbZCpSXuyv0Qz0bAD-Xp0g80zTTvWNNWvrkF2bILK7sh6J2i-9l5Bsu2ddP7Plr82pdkBsGAVrjFpbPc2g4Bn5KeGYKHWdayDG1MCtBMh82S5wDLwygQ4qOHc921n_e1SK18BlMADjOFVhSDGAcJhjwOJK1y5l_lX9lFjMSfVcEfQ.jpg",
+      "posted_at": "2026-12-11T18:00:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T18:05:59.557Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:06:02.569Z",
+          "price": 74.21
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Kurabiyeli Beyaz Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0BYDN4KT3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 310.05,
+      "image_url": "https://cdn4.telesco.pe/file/nT7mlYi2ktjxt2-iOH8SZH8RSP7digFREeRCi1_oSLwvxSgyBf-cy7nzhFfqVQJotDtQQ1Zq3IhoMFPwAX2XYmV6uInO5dw9gPzsaZV2LI_mRvbJgm0nO0tJeORRxOzjjLzCH2ZpzsK6nY3IQrEtVySlDoJ4IohOhNZNx0ERTqHOeH5P9iOmS4LamG3VZwTkbb3obWJLURY_ujnpAo-kagWFTQsrjO8sG5pRyQHhXyfGpY1XG7_d8kuTlh_qiWAM0-PhIUeIH3PiMwK34-26MMeBBVHzzK5jnaVBqMjAsphA9j1XFGMDRuWNffTd0oZxXSt9U5qdCPRTieT0a12-aQ.jpg",
+      "posted_at": "2026-12-11T18:01:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T18:05:59.557Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:06:02.569Z",
+          "price": 310.05
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Derinlemesine Temizlik Şampuan Yoğun…",
+      "url": "https://www.amazon.com.tr/dp/B0C4P9MWH8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 115.12,
+      "image_url": "https://cdn4.telesco.pe/file/cMouZRHb3iWBNyNT3dRheMReKfwqinCEmM8XsK8vdSTdWeMWwqE-lhKFmq3Qv23dcPhoElg12cGLITU0cBx8k1vVS4_xPdtSPWpAbNhFRvqg-9QXxCVnR97oIqhsIECzG2GQchtN11oSIxoSr2HUVeBz6ClKqKsn6Qi--KqJdu1-3rwgK60CvDSEgvMf9t2Z2s4qnDiK9Uf7oNUgj-BHkqV1F7mrECZXbQX7Oas_9CwzABwVtr3JTVyMzqUHmwv8mEO_aOq0_oTecrwr5q7RCdUCu2cSr2woBDVx1TE00K92Ij4PHVjOinbPZemtP65aqV0c7QKTQkqq1s7-MaaBgQ.jpg",
+      "posted_at": "2026-12-11T18:01:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T18:05:59.557Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T18:06:02.569Z",
+          "price": 115.12
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Pınar Yer Fıstıklı ve Muz Aromalı Protein Süt 500 ml…",
@@ -2812,6 +2863,14 @@
         {
           "at": "2026-12-11T18:01:15.737Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T18:06:02.569Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T18:06:02.569Z",
+          "price": 300
         }
       ]
     },
@@ -3538,57 +3597,6 @@
         {
           "at": "2026-12-11T10:20:57.728Z",
           "price": 1820.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Beypazarı Karadut Frenk Aromalı Maden Suyu",
-      "url": "https://www.amazon.com.tr/dp/B08YK1NW98?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 215,
-      "image_url": "https://cdn4.telesco.pe/file/pBG0UBfk7DpPkNRu5tUaYiJNWS9azRND9Yd-Wg6Fqc7u3_ihlQbxopD1ex3GtDwDJGKd1v5ISCs6ZkuvXUy1xqp4gSX4z0_7gceoBq0vHwL5OGdNUDGjZVnh-2WlHCJ9lcUhE7gdsmWgZVAyGtGaijKKtMB_qM2ot_etSuabd5ASOPIGZYVTXEhGV3GnOSLYQe_agSqVP97qnTBpVn0oPU8d-ii6sePkE2P5mA0A98eboYUF5EEygyLd8FJRlA9r19HwH8ttUq7uiOZKFd3JtJSSfW0wPObSi3WG7JyeYsmQsIGGy0km1gqUXeOyJFL5H5Wxyqg7PC5C7mystUuZnA.jpg",
-      "posted_at": "2026-12-11T10:16:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T10:20:51.402Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T10:20:57.728Z",
-          "price": 215
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Revox Biotin & Collagen Şampuan",
-      "url": "https://www.amazon.com.tr/dp/B084LGVHL2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 222.11,
-      "image_url": "https://cdn4.telesco.pe/file/X4CAlzGJXH4aUMMWhGHBXdqgB2GK93V6wMOBzHD8DGaHxwK0g4-MueIG6K0YDVhEd_YZV0HLP3CV-TAkHwCEdsVnv8IAm-VrTptF3E839R_Xzk5F2Y5jgMmfc5ko9vPtv9eemHSK0pdL27gnCLLJwtBgxay-HwUUbiCZL5fqX_RwU3NlGQ49Y_E7J1zFTe5ZYnc_F74GB2dlx_li89kpbYKG3yOVAFV3WTOd7eEx9t6H7QxJmgbRZ_GXc35rf-CvsMAyXB34IAyhcvPTV0FEzvzaHfJ2GJojz2Bk8WgUpLSqT4kEYBNiJ3agRCDUrfg__3M6f9gO9GsmPd-bLvEDXg.jpg",
-      "posted_at": "2026-12-11T10:14:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:15:50.431Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T10:15:53.438Z",
-          "price": 222.11
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson Big Ball Turbine Kablolu Süpürge Turbo Başlık…",
-      "url": "https://app.hb.biz/wFuTOsmF34z4",
-      "price": 13999,
-      "image_url": "https://cdn4.telesco.pe/file/AizmUk5p-6nH6jBhra1U_47eXZRPsP6KnBGHmx0Uxb-p2z_sA5ilzoAbOFdPnaPjlPsehPYMnYnsop5Kpqdy4FeOwwVK476iFoqQmHC-oYNZ5Q9Hl1eEGtRAErX-lWonAzYqVMyD5fmiktLtItJNfaPhu-1Cq9VjfjOR-xjotmsyw8KEYob00LoaJ5rMNF5OL-r072YCskdKDlrI4nZk_NDZc5o9YcNpOcjXiWuhCKO0FOa6_TAYAvKoL--e8X0BzKtFslNe-quoidxw6FLwOcjZkualPppy7Ix2ECaD4XszdH3uPvhPLVClXA1qK9OMZACWHBzzGyYe5cXPzZZZow.jpg",
-      "posted_at": "2026-12-11T09:56:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T10:01:15.722Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T10:01:18.739Z",
-          "price": 13999
         }
       ]
     }
