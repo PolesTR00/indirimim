@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T17:31:05.685Z",
+  "updated_at": "2026-12-11T17:35:57.036Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Yüksek Basınçlı Yıkama AdvancedAquatak 150",
+      "url": "https://www.amazon.com.tr/dp/B01N7K7QQK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 11782,
+      "image_url": "https://cdn4.telesco.pe/file/qTHe0nCY7ebsRvmBxSE-b3t6DVlB0Rt-sc7OeN3zllcdN0C3RoQjw3VAO0hUqduJ8FykfsV6XS0yuIMIheKUfSbj_Hs6wtqO6-z18EmAqhLNjLDk4K5DwQBdW7VBnPo0sQ0zgKzcURF99Ql3fvG5UjBvu78X6GcNYcmzVxmPWTv6DOoKGq0s5AmeZ6VFHPeC9cxo2J3j6EuczcsLBpZFmeSOHZJ7afTAMIihRiv8DdWguobTh-ml6AVQ-RReCAUhS3HOe1ckkurUWgT_CgE0Vz5gCJykpuu_MwNAn_g7wvlQ6trFspJs9-joaHXwXjSRhrWm_7XwaxjYw0GwlYpSuw.jpg",
+      "posted_at": "2026-12-11T17:34:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T17:35:54.023Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T17:35:57.031Z",
+          "price": 11782
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "OGX Brazilian Keratin Smooth Düzleştirici Bakım Kremi…",
@@ -2651,6 +2668,14 @@
         {
           "at": "2026-12-11T17:31:05.680Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T17:35:57.031Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T17:35:57.031Z",
+          "price": 300
         }
       ]
     },
@@ -3513,23 +3538,6 @@
         {
           "at": "2026-12-11T09:40:54.203Z",
           "price": 449.98
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Demre 24 cm Çelik Derin Tencere",
-      "url": "https://app.hb.biz/xsDC8S8LEuMb",
-      "price": 799.98,
-      "image_url": "https://cdn4.telesco.pe/file/a0VHz4lC0LacAEBUBjevnF89gvybT77nJVH32qc636MULXEa4ChrYR7uUFPrzJZK4yHiIugKq23UxG_GDyYo3CqHGFSjn4eSApFZZ8kYBdnbeLMgbQaKVU9yKWQXElbPcdS5gxcJFWVz2pRST5olA8up5Jq_hbnaQUxyGrX1NEAQpWLVlxgRqsMdSP6cYmSyTCJ6kKlU1AAiFPkRgirIWQQUaZb8TRa4DyR4hxnAJ3hP2PfaI_zAyTGlHmWk86WD8YIPPKMJq8bUsHyitwMm7P4DJMlISynKi7DSc4_BpXP9cwgjzaxGcYb1fNppLCdJspt387zELCCVFgsm-uBDeA.jpg",
-      "posted_at": "2026-12-11T09:36:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:40:51.196Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:40:54.203Z",
-          "price": 799.98
         }
       ]
     }
