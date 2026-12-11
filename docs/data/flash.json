@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T07:45:55.933Z",
+  "updated_at": "2026-12-11T07:50:52.611Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
+      "url": "https://www.amazon.com.tr/dp/B0GR6CTTSX?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 37093.01,
+      "image_url": "https://cdn4.telesco.pe/file/WTsPRn3k4Q_Ut9koaydM0CZCn_cyDaz9h6dqQCS7dox57f1k5-T0aQMYvz7pphPcnqpN4b4VEw5o2eFpoliu-wtOJWLvWqRBkEpsLQp-KM2Fbi0sMvumqH97c5XWexgmUVUWQoWwS1ptpfMnjQLkqxJkpDnjmyHPoC1j1HAaT1_Pexd16SqLzZzKaar6uArcJulVknyt9aC4zPpOORLn7FDR_DLlOmkCVQVn5Mwtrw45y2PoTxPaTS05Kjjni4vR8gX9WYcOG1IzRppNnSJOlNEX_748GZjlGCUkZct1KpXm_vFNN5hs9AWlTMqxfeFiWBnHdTnOICpFeplbg1Aoxg.jpg",
+      "posted_at": "2026-12-11T07:47:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T07:50:49.596Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T07:50:52.605Z",
+          "price": 37093.01
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Le Petit Marseillais Duş Jeli Vanilya Sütü",
@@ -3459,23 +3476,6 @@
         {
           "at": "2026-12-09T18:35:57.589Z",
           "price": 180
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "yayla Koçbaşı Nohut 1 kg",
-      "url": "https://www.amazon.com.tr/dp/B07SVMJWJT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 77.67,
-      "image_url": "https://cdn4.telesco.pe/file/qzZ6mOQNLwWqsHsVKgM2Bdf6Sqc01BcGsq0GxAdbOV-MH98fK8m0pnFnCRD7h9qeKWDLTr2CDDecZHxXvqAwsha5jPrdCYIHIeYT-HLMl3NP_rgSzHKXpcWRVyJYWhaH05sHHfKatpfQRB4Ztx56Fbx9YZlV_d7BdreQhobvop7JQX7k-cW5TuiZwgQCfMh1u1rPWUv26UYMnDUDS_aV0-fT5-rMPjGFkDwNa17d-g9fsW2pa8TMu73sIPfFH_lK_ek8Gc9R7LoU5Fa_Dn3z68FEsoTA8OhCw0q_jGsHY6ZWt1VKS0mkFtmWmbcP9eH28GroPppcYbV_oTLtPlHmtQ.jpg",
-      "posted_at": "2026-12-09T12:37:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-09T12:41:01.561Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T12:41:04.576Z",
-          "price": 77.67
         }
       ]
     }
