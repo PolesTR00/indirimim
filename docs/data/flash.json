@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-11T10:31:15.400Z",
+  "updated_at": "2026-12-11T10:36:04.911Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Madame Coco Leonce Çift Kişilik Yorgan & 2'li Yastık…",
+      "url": "https://sl.n11.com/n/vDunccp",
+      "price": 889,
+      "image_url": "https://cdn4.telesco.pe/file/bOW4LW_RCrZ1N6VZPjFlItvBuMQWFTzlYEJRX6eWeXI6SvWb-ckGNHmUh-xf_u7k9GRCCtqZZN_PE-sQhggLy8iI31xtKn_AhYwdNXjwaLhq0PZ16O52EUShwkXvEjnmfrnEhPncfsbRqLsN6nI9yvO_Ifo3qdS7vhNEF5z_IySSK7Y1en_4h2_eS36qxU3610AMqxmDvp0MlAf4GazVkK49ypqYWYV6-d6D_z2-mNx7H19BCggaq_jkYV8AoYTOvFfUm_qdCAeXaQ5IN8rMVhihEZf-G26UhWm6XdcfHBIJz5uGa7P96-X3TgsdJAillrcUYh1T1g38LO05FD0Etw.jpg",
+      "posted_at": "2026-12-11T10:35:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T10:36:01.894Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T10:36:04.906Z",
+          "price": 889
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Xiaomi TV A Pro 65 2026 65 İnç 164 cm 4K UHD QLED…",
@@ -3448,23 +3468,6 @@
         {
           "at": "2026-12-09T18:51:10.103Z",
           "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Topkek Fındıklı Kakaolu Kek 35 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B07MCVYNDC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 173,
-      "image_url": "https://cdn4.telesco.pe/file/mqCe2G4aSmxnuoPFD1TnsGMwIh1mbUngVbao6UUp784MBxaSaofmLPXCfV6nX7i8H7bPEwAmGdCOjgEpnb5NFiNBvZDkPpBTdDV_VFnA411kKxMqjAsy7RypKI2f5D7tZfajX81aQasgLj9jTuuIWEeqEWhmqrF4-ENvzpdVq99UH6iIVgyfV6tRqzx44qMkvVMFFtZ3u0yPW-quBgtFWls_kD7MqCv9gwIY_cQbKSubNw4NNqL-snNKffKo3Zf7O2X3s434rBHeoCsjL2XhLrjoIacUO_8EMcaY4qTnG_hy01Dd2HkaXi3Rb-nLgns5hrleV22Q2p8Sk3ev146Xeg.jpg",
-      "posted_at": "2026-12-08T09:01:16+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-09T18:51:03.743Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-09T18:51:10.103Z",
-          "price": 173
         }
       ]
     }
