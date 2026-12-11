@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-11T15:55:47.635Z",
+  "updated_at": "2026-12-11T16:01:19.604Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "COSORI 5.5 L Yağsız Fritöz",
+      "url": "https://www.amazon.com.tr/dp/B0832WY12L?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1452.47,
+      "image_url": "https://cdn4.telesco.pe/file/tT5PfmmNZond5mA9JqU8WHYJUyOl_dIX7D-Pfc-Wyu9OmSfmaXBQMKfHKS3xEoVPr9Y83fIPT_fXROSGN-gd_UvyXezMd_kPxX-V4Qi_ZLSJgrTq_m1DZTZKW70EJ6yURLqYeD5YDW5osx-uP-fGkwDsUxTywyd5xUJTqpFVFP_aC0-KPM4iLTnVIK2_2URtnY83CnR5eP2BZ8CY4pUmyq2fz4nwxSohGXXPYPdF-Gj8u3ikxsZLGwXSveVN-aFQdYhHeXILYVMAk_1563vyZVgfv6q2m7w2Je2Cg2Vv7Q5LQYZT_YsYCIQwBGRoaSs46xBZNypsvTqDFXCiSo2bCg.jpg",
+      "posted_at": "2026-12-11T15:55:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T16:01:16.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T16:01:19.597Z",
+          "price": 1452.47
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0DCC2YQP7?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 11969.37,
+      "image_url": "https://cdn4.telesco.pe/file/RXiK9TvjR-eJN06-BxMWl4p7JvmGVYok-rVK6RvP-4kcqBikJN0Dmoy1Oc12Tje0bUIJlaH-bAYY35UT9gvwss3tmG8EG5SsG6c5AmfcX5udp3ZwbHqtNwGBIDK7oU1QlJ2vkE2pXOGGwR8w6LI3-ZKty1B-xrSNZ1eNC6j9PWEZTRI1E3G7b2nf0h-qZkLgfjaNMeDKI3lMao2iYknfKiArNguaZp2CCq5TyTKGCirW9NXpLS7B0q3Dcc6yOeQyzdwwq2Dpr52-QiKxcN8MOZUrwunPujBAbEeNkbE1ClU0hMTcI2XNVMQYWo7OmiiSX82OviHpWnIvvTS_5dmVsg.jpg",
+      "posted_at": "2026-12-11T15:59:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T16:01:16.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T16:01:19.597Z",
+          "price": 11969.37
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fellas Granola Antep Fıstığı ve Kakao 200 gr",
@@ -3369,43 +3403,6 @@
         {
           "at": "2026-12-11T09:40:54.203Z",
           "price": 1298
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟️",
-      "url": "https://app.hb.biz/HgLWS4sLipKf",
-      "price": 400,
-      "image_url": "https://cdn4.telesco.pe/file/SbjnMv0eKwzp9cIgAWFc-_fTbPau5MuqrkCqnwWYS2oDC9pW0RM644xdlvZsj3s7zMKPasVlMY90taQRjHOXukk_xLK3u_Atow1IGh8Fvz_sPP1CjMUj4vPJQhUG3PN6mBWZkIOi4oSkDQtDJzBX0krh2bSjIbKs3HnyzMTzUiCb0NbQ2qA9xZ-RU7Q-dUxEHlV1zYPq8acaiT7HHjR5-0cp_0difsk_tzva669jj8pUHLZOeXqYR_RWxH8wYhUrLu9Sh7wQrLu5fLJfLnLzJ_G7_ck6KVHbAesyrzRLvQW_kdL04CvqN2WlCwAEtfSBVX-rnwJRGuVeJNZBNC76cw.jpg",
-      "posted_at": "2026-12-11T09:31:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:35:46.097Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T09:35:49.110Z",
-          "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Aragon Maxi İndüksiyon Tabanlı Paslanmaz Çelik…",
-      "url": "https://app.hb.biz/9sMejbV1MFvP",
-      "price": 399.98,
-      "image_url": "https://cdn4.telesco.pe/file/per4juwP2fW9calA11kRkS-6CoCfQ7CeYePL-GmVio_el4DO-KAN4eo2k3ztcLfJEys4xe5uzBIlqBQaK4_xckqlFxnt3I53s4_yeunpcmazgX4A2CB9EQwY-ZauLrmY0Cchjid4j2I167hOp4sSHDwuqqP64CidvjlB8-tFVSGgQAKb-je865KpWiheIvwIEP9PIs43l91nV4OMdR7rXPye0Qzkhhh2FzGiUCWx89gVjQcru59lWx6m7F7h9FxdgI3ZTOGZj8UbvHhf5bojqsZ6q6HcciLRAq_AQLg2SPehZ99II74G4fN9AOUtdFmqTXMCjLYXcGABZfHM8CV0LQ.jpg",
-      "posted_at": "2026-12-11T09:32:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:35:46.097Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:35:49.110Z",
-          "price": 399.98
         }
       ]
     }
