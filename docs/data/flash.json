@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T12:10:56.294Z",
+  "updated_at": "2026-12-11T12:15:57.837Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Jacobs Dubai Chocolate Style Cappuccino Özel Kahve…",
+      "url": "https://www.amazon.com.tr/dp/B0FH4WTKH2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 194.25,
+      "image_url": "https://cdn4.telesco.pe/file/L8EeRG0qJSHOLrvFq50yE-y6f88JzflhuQsImU-0CLw8YHwoV2tbZxnpKgdmcR7Lg1QtBsozjhCsFHZbmVZbF_ckqsMIWFMjNooGHPx-Hj7URkDoBCFmUdAJiKOGyrjhArXh6dascKTYbTawDTUqWm-0mcaWwNJKnNHFz37Jjjq0G5eLmYZ2Nb8JP-wjND81zCsRyatXwMLqo0_ePc5P1Xveqfukev46LvrRPRIzWopEpga-eKrNSJG_5ZDz45Gg1MdKZCgjD6lYljKFbB892E29oU75zUJhLxn4-YoGVAbkJNF80NTddoZqWYeL6JkNeqdKqN3AlgwmtMvqDZ6CcA.jpg",
+      "posted_at": "2026-12-11T12:14:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T12:15:54.816Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T12:15:57.829Z",
+          "price": 194.25
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karcher KST 2 + cloth set 3.2 Bar Buharlı Temizlik…",
@@ -2767,7 +2784,7 @@
       "title": "Araç Oto Süpürgesi Şarjlı 120W 6.000Pa",
       "url": "https://www.amazon.com.tr/dp/B0H2G8N15V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 300,
-      "image_url": "https://cdn4.telesco.pe/file/F3DpBTRQmMKqMQy3m9Fe-Ryje6zCG9VQ-TvumiswcZdRR1DCdQ3-xna-ZUaBif_wCtidBhpI1d_gn3iBEn6-X8EfpfG0DgB92bBAw4HnkIdbAKDOD6jJEt6uRmoH51BYIt3pBa9wTwx80dAG9mBLANev9fFIGCaiDeVgYmOpiVrVh4rFGJCP9RRWmUVotsfdrpRzN20jBCLtkhnXpovWBf5vWa2YbVa8ObUxKLq4oqVd_cUsMN_G_00gFqj-q-j43-1o2KrM0q602wl0lTSHQkD7OAI6ETRnTE8XrsyjnV1styL8JN3CS-Hnmr9KJcBy3T32AjQ7sSlZ6J6BrR5yxA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/EEbPMOB_0ym7x1JRwXltYp2xLvKsqLtaubQCEwh4p-TzHIv3qLeseM4Vu5g5v8dJu9LhpiGE-1oZmDyOVpgFhn21jBf2PxyAhSCKXL4Kl-MmECG7Q2Sscr2GzWVOiawlZwXaeOw3Xyy_MVsjpXklXZ5MGUNsgbl4fgEioIOcECIe3Wu1kqdGVtGGwAlD6m93uLkWqTgOUj2U9BpYJKzFK5htwRsmBIXBt3_c3EVMrn1ide0VyaxW2TZJAvqzWCByfrMTjmzk4c3IBhuJneahKGeijE_0egxRbq2ZduQXc4HDWLGwytKBUiw4WGd-DoR3eP4UOIcultHUCid5kXQBUA.jpg",
       "posted_at": "2026-12-10T12:28:50+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-10T12:31:03.325Z",
@@ -3453,26 +3470,6 @@
         {
           "at": "2026-12-10T08:16:00.827Z",
           "price": 350
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Orta Kavrulmuş Türk Kahvesi 250 gr %100…",
-      "url": "https://app.hb.biz/Q2ITXZPK9ywV",
-      "price": 168,
-      "image_url": "https://cdn4.telesco.pe/file/AgvTeie4XyMalxtKedEPbPgt7z55iuVhAkvcVYXU5_17K8Tiox5NbR_RfzeJeRVVekuTRehl5zjQhLURG01BvkTPhR8plhzQV4BdfGfxvbPla68_r-JUCTtAWUhjw3VXx64v4kjezg23G91BhA_U9zmkJRjiD5ekspndx1lYH1IdbPaLQvRE5J7YnS5x_cV-YM1PkU61qinglAZIv8lsLgVGHaCQLX54BTjxuQT8X4N4jJObQpmpc9xCEE50yhV0uhmJGvgaEqYXnfH2Bc_iEfwOGA2JySc5iKzi9orEylUT7FP0nxfKp2zDfhdzFrO-Jzx56fpaJ-0G1liM9tjOAA.jpg",
-      "posted_at": "2026-12-10T08:14:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-10T08:15:57.820Z",
-      "coupon": {
-        "code": "KAHVE200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-10T08:16:00.827Z",
-          "price": 168
         }
       ]
     }
