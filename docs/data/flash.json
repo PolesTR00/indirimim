@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-11T16:15:53.996Z",
+  "updated_at": "2026-12-11T16:20:54.309Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Selpak Kaşmir Katkılı 3 Katlı Tuvalet Kağıdı 32'li",
+      "url": "https://www.amazon.com.tr/dp/B0GFBD5LS2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 222,
+      "image_url": "https://cdn4.telesco.pe/file/ieqQeca3w662NCp3Cr0F8PVyhFuRwqSz4exn-ZQ17IpWD7pCydXrbmkSswHzCcxWUf2V6Vg5TaHDoZuDdRO4kGMoQvZF4UKkTsbhSb9ZtaoLsSOXNH3ckYmmlK2Orvu6vjKjhMbTM9d8EtG_oD0FymTOeRv4UeSD-GsSVW-yslWiBZvGfgdDTjJ2wc6bpBuNgGLVHchxWdVkYSU8ub3fHA7znLNmTik1YWEQ4s64KaCB2wHM47yJHcN-okegShACgeqAFckAtZpnyOyeXh1YWPtK7OjgSmSJrcRnuWwvoG4dDowQZjM6Q-oF3bBIVGGqrK0rfr6_kSrJ6-i05SaL8w.jpg",
+      "posted_at": "2026-12-11T16:16:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T16:20:51.289Z",
+      "coupon": {
+        "code": "STOK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T16:20:54.301Z",
+          "price": 222
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Selpak Kaşmir Katkılı 3 Katlı Tuvalet Kağıdı 32'li",
@@ -2460,6 +2480,14 @@
         {
           "at": "2026-12-11T16:15:53.990Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-11T16:20:54.301Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-11T16:20:54.301Z",
+          "price": 300
         }
       ]
     },
@@ -3386,23 +3414,6 @@
       "price": 449,
       "image_url": "https://cdn4.telesco.pe/file/klj2bOAC9hrkTdCDzXpZygHC-xXeW1GfmcQYAivnwyVNLnV2ACVVt_TMSJDOBpkgLsVG6g42ihLVF4rSgH_6sED0LdaQKouk3887dGn4qG8c4C1bx6LQ9JXqmh8S50mjEdO-mzFlC015HKwikA344--fnkvz0E0vsH8NMW7J41-7YQljCglOsxuDpVBnLeKhSiHbvrP0HrcGsZ1YKp8KbNFG7_RmTih2C-rzUG588UVvwVnevw1urEdbd_-3uWp-_awi4DPe3-GnkPj5PUesc9Y7SqwsqaatFlYUIWxRXg12b0KktEZMaTVeexk_devkc77kNVp7qJlZANx0qXe7Lg.jpg",
       "posted_at": "2026-12-11T09:35:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T09:40:47.925Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:40:54.203Z",
-          "price": 449
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Moon Alba Sw 86 Parça Yuvarlak Porselen Yemek…",
-      "url": "https://app.hb.biz/QmCViJQNYG93",
-      "price": 449,
-      "image_url": "https://cdn4.telesco.pe/file/peMGhfHgzo5AFToiQ-WXhXf2XrMmFE28CkQ3fTFeU8qBhjZ9lIcw0P6p7mOIosifHfNVP98QGHysalUl-6tgUAhSWzWiWKlYkgf8rhDumQUOsXD5Ip2P9SadzlhMm3LZKmH79JJpgfl4UnV7LuBpFU0IjNWzrqwXxnh7RSHMYz9xNTjeTxNxgC6R8sxfpdh42Hk_m_lo23RP-PKB-jNRDhVYo-0GUpL0AoREpjVFJ5ODq7NboUjJ8zTvNzsfdWmwlFERdA1V0eYoSxWfeneqQ9N3A6uUNm6cmtEvd4skxfghAcV7w2ZYC72p8CWfhpuyEXWQ9OGUEt2w9cHfWrYEqg.jpg",
-      "posted_at": "2026-12-11T09:37:30+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-11T09:40:47.925Z",
       "coupon": null,
