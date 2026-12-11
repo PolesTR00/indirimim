@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-11T14:50:57.739Z",
+  "updated_at": "2026-12-11T14:55:45.680Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Kadın Bordo Mont 50312102-VR014",
+      "url": "https://app.hb.biz/bL1Lt8f4I0eP",
+      "price": 1177,
+      "image_url": "https://cdn4.telesco.pe/file/vCiTXJ3n1-ip38W_MPpfgaT0rNsNe9O4tgI_-Y4pw3O6Phk1zv7h39lM52X2PAnI1rVSNfniYAgyniVDgeU0_3hykjaJ33n0Ic4GO-M8Cl4psoUneZyaOnhzWaxXylpuwu5Xyg89WXfj_1E5enB79QlIV_LN0-YMDW9ZA9t8v42KSWReSI15Szl85BLAVhA6WJ-_SQJNH7KpkWnBuinZzlVuiT4XIxumHfUQO3KOfptMPUguaw6UGyTTKSw0BESTRJJVs62ZHMNoiIKlMOpoiP4TgF5jwr-9xwfzyYD4PlSX_N0AthyRH7jrdxx9tF7ztqmTrSuQenK3xuuxT8RjmA.jpg",
+      "posted_at": "2026-12-11T14:50:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:55:42.668Z",
+      "coupon": {
+        "code": "BUZ500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-11T14:55:45.675Z",
+          "price": 1177
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Remington CB9800 PROluxe You Adaptive Sıcak Fırça",
+      "url": "https://www.amazon.com.tr/dp/B0F7LVTL4T?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5629.26,
+      "image_url": "https://cdn4.telesco.pe/file/qQLMNp8RD-WjOkCrqXGjF1gu72o7RM5K1vkO3qRz3s34FRhO2vHI7ZCTaDLs6EBoKdfiVHb7GwclYZu6S_4Y0yWrPrg4EJSvCJo-rU2T3A3oLY3C-i6sia9om1HUiMR7bZx5GArbuYYO8dm02jwCz2kW4N0QYSLq8EwrRIcvmELYKiSe5ZaFyAf0Z8x1_jMLh6HSJsPkXLJkJgj3sx1FzKCNA-8DihiMov8oA7lOrpLtxcaQDqJhDcUtfb0mNb4x5xbQsFd9dlNgujGDMjghx7zGWmIBEFdv9wrucVJ9OdktcFGmFD4S1DZ-Zc7Bknl1oCh6hJQrrTf89M3RzgFlYg.jpg",
+      "posted_at": "2026-12-11T14:51:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:55:42.668Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T14:55:45.675Z",
+          "price": 5629.26
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "SteelSeries Apex Pro TKL Kablosuz Mekanik Gaming Klavye",
+      "url": "https://www.amazon.com.tr/dp/B0BFFT7X3G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7999,
+      "image_url": "https://cdn4.telesco.pe/file/Bw92lbSFvScc5cDBt8HXNgi0h8aHiWvmkTNwQn949uH_TZE6-3QC9cz-3IZg29cf8aUS7bTylIaAVlTcmem6vXYUA3Yu5MNcX902OFLfkt_1rx4a2Fs3S3lMQSQJoPVUojo-T2RthBiDXr7D4WiWSbhbE9suSKqbqZ3xNCEghAU_ou5X2Zhhg0sFSb7mp9qN5Pq_wtsDVtJzT8WVUziYFC446rvtW9kCF-NRndV29b1kqna9NSUfmT7DTZD_glvaN6471OeXD7nBXz5BigXeM4O9r-botoRhVHEfdD7vD2Km0jKofm7kuqh5c-NAppuHunWBKZZLP336h0ewnCW5LQ.jpg",
+      "posted_at": "2026-12-11T14:54:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-11T14:55:42.668Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T14:55:45.675Z",
+          "price": 7999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GIGABYTE ANAKART AMD AM5 MATX B840M H",
@@ -3355,60 +3409,6 @@
         {
           "at": "2026-12-11T09:15:57.004Z",
           "price": 3619
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Orkid Platinum Hijyenik Ped Gece Esktra Plus",
-      "url": "https://www.amazon.com.tr/dp/B0FGK2GWKS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 55.96,
-      "image_url": "https://cdn4.telesco.pe/file/rYs20SEMh6N7ZCBU914FvA-2ePlwvum1rj2NU9Z96qJz-pJSaZ7N-8EwfGlhznAwqIfaSo2tZN8H0lU_fArMubwzC472gygZCbY8X8PAdonHvTv5jpFrFXkq92DrcWd7lEUj4SuN49C9Ae_b3deTHF7u7A7A0HJwoNDXOuLPs8nYXyRmWO1TsZnfF64Vyc7UwxHZOEycQkgHBtLEtqAgc0hMnGHYWu_qyGlXS9D2daNOqR6j5XRmjw-Xn4mQFgJKaL-19ISpcn9x5hPMcIqLMjyrf9Cfg4Qdz3ItDs4dYGlfFQhtNmRH0T_AwJpHnX3ZVgzHkliIwTxIMgmQ13Ix5w.jpg",
-      "posted_at": "2026-12-11T09:05:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:11:06.189Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:11:09.199Z",
-          "price": 55.96
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Jack & Jones Erkek 5'li Boxer Paketi",
-      "url": "https://app.hb.biz/maTYg3VWelTe",
-      "price": 572,
-      "image_url": "https://cdn4.telesco.pe/file/RwICpLsyWSZOwPhpheEGF1Via2RX1-xbaM_cIYM0MOeyqTM4mErYWwIpuj24Ms5Td9TKODUszd26OUi_UJ5gngedkIZwtv1FqhJHxEOm-2j6c9_ajI3pyT-olu7zo6YeuDps0QB5U8QG0fWL97h-QPANubA0V_pqmJBizF0owIMLOPxEdfvS1HYJbE9YtqgIEVmzvC6Vnhi-u2j81XLXIlseBhfUJiOWvy6LDuNUeE6YWHAK-LqT2ZlzhHxFsvI--njmcAyJ9obsKGxQQwAlgStclFtgx11TR2-oWbwzZMAjLSqZrz5StEhwOiT7ZTnw0hPTV6oJrIbDxxTzv6f8ww.jpg",
-      "posted_at": "2026-12-11T09:00:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:01:20.756Z",
-      "coupon": {
-        "code": "CUMAMODA572",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T09:01:23.766Z",
-          "price": 572
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Professional GPO 950 Polisaj Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B07MWB1CYT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7199,
-      "image_url": "https://cdn4.telesco.pe/file/blyz5NNKpwJZzIrDGmAd26uo2FvjtHcQgmktw-IeI4NxtF7R5wz4UOyvw2Ydptq6AW6Tp1GSN8I8RzJve4Q_2r-S4YCu6arKFjiCFPpZ4VI5fWHOMocnWX7jUur1PUeOt51K3ksL9LXn_bod2-KldzQ190cswHRrqtJMZs8BmRi5ReIqZMuZNQNOBQR0mgBOwR7UTSG48a0zVBt9e14jWh22HokLMqeF4ObPxjmc2z2Dxx--MDij-o4pL80kGSAwML-bLXVppaMBKC_pTiMdUGoTE43TxfURqXccH04a21sLM_C5RYapobLFPBO7UlGVLoK5E-wdgam9KpjgBGmXCw.jpg",
-      "posted_at": "2026-12-11T08:16:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T08:20:52.730Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T08:20:55.740Z",
-          "price": 7199
         }
       ]
     }
