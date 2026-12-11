@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-11T15:50:58.049Z",
+  "updated_at": "2026-12-11T15:55:47.635Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fellas Granola Antep Fıstığı ve Kakao 200 gr",
+      "url": "https://www.amazon.com.tr/dp/B0DRVZHS6V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 116,
+      "image_url": "https://cdn4.telesco.pe/file/qQeo0XOPjNdt5ZwUH7-c6VmZxdhk3Sh4sACfgfISmcQFKTY685vbHvfYIAKubLhQStM_S85k1ANY4sGDDv-CF5iJcsvq_Cdaim_hcapDU3O3aTaYazv4Y8pxbu9nlNaxZpZ-eHoJ4PT0brJZgRr-tqE_Y5fQ_tewme2wcJa7e8lDO0UiBc9UfTII21zcFwG08wI4vpzBgYOPy-v_-xkFCWtYVt8ft70bs9b4vw9bv6jpx5IQh9MTLcPvfz-mmdTQMw_umSSmk9qEHyNKZGiBVTO0VsPthBQDA26QAGeWJ8wdr-R8PZPHGH7k6WrvjKmeVwX-ZnZg6kYqjG_3WVPkMQ.jpg",
+      "posted_at": "2026-12-11T15:50:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-11T15:55:41.344Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-11T15:55:47.629Z",
+          "price": 116
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası 2'si 1 Arada Klasik Hazır Kahve 16'li…",
@@ -3389,23 +3406,6 @@
         {
           "at": "2026-12-11T09:35:49.110Z",
           "price": 399.98
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Halley Paslanmaz Çelik Çaydanlık Kırmızı",
-      "url": "https://app.hb.biz/p7tgDPTHBmYS",
-      "price": 379.98,
-      "image_url": "https://cdn4.telesco.pe/file/s5kiUZR87qyziny3SlkfJyYudBCj1IC6wND4QsIqsnDTueT1BpVvb-5-oBUml8BpY-ov4svknp2IamAqSMkZuhYHxGIj4GrrKZ4Dpv2kGLxo9n7eL0ukc2e_1tYEy1zkkttx9JLvA-7yClpenDKb2QIOdbH4P39yrsdxjI1NaI8GjeO8OH0DkZKc5ovjjLJSvR1bsZfaznuShG6i8t80d009y2r7x0u0moYqz4fdcjZNln8J_J8hGfnbg_mJBe2PlNI93lvImtWHG02Eu6bpx1mfNFr5crvwy2Utp2U7a2EU8cLcSN3_rhAlB5JyLmuQrHsMrDFkG4qqyk6lLtk2oQ.jpg",
-      "posted_at": "2026-12-11T09:34:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T09:35:46.097Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T09:35:49.110Z",
-          "price": 379.98
         }
       ]
     }
