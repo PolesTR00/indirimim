@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-12T11:40:59.059Z",
+  "updated_at": "2026-12-12T11:44:13.134Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple Watch SE",
+      "url": "https://www.amazon.com.tr/dp/B0CHX5JHF1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 16999,
+      "image_url": "https://cdn4.telesco.pe/file/f1kf0wgBlWu4Y3ukuAx8GdTWNeRskvM-YwU69FpW6pJeAqvuBp9iJE0zUcFg-pgL_7pZKGXUdl2lO2MZMQv-YM1DP86rbehcV-OIYFLX4A1_saWXWWfz0vz-8Kr-WK_XXlHX8zPJMfHXmArwFfY2eXLtSvO1CSV9XwfTSci3Q2nt4z1T1rk6P28sRSa57UFzURAdq5xgkIikIWYkTtadgo6xLvmOzRGZKuTsing3i-kQ0nu8W7ulpzNo1pNQ1FISH41nVHitj-8x0OYWaGvK8OF5qrOjyXQUI6QYHT1FzfZh2zc9XwCH-38Zu1nYVqoNGNb0LJb47JRFRbtOnmvurg.jpg",
+      "posted_at": "2026-12-12T11:42:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T11:44:10.120Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T11:44:13.129Z",
+          "price": 16999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tefal FV2844 Express Steam Kırışıklık Giderici 2400…",
+      "url": "https://www.amazon.com.tr/dp/B0BH1C6KZL?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1369.12,
+      "image_url": "https://cdn4.telesco.pe/file/FdPrldFgrCgPV2MIR2WjRK7d9h4Eg2KmYdjFvLxDhlYvjWXdCORkd07ddiOlEj8bclPW9wroSk7xHcFFhsKVUgjTeHzqHGf-cI-hrveyx-yERUgK-0jGYS_O12Gzp47S0cmbT2O034DasfralFvsNlx4K7Q7BfJvRPfPW-O-xMiAX3IFLbD5U1RUAsLjgT8JGpcrQjoFDaI5hRxhhJ7rLodiwkfsJWdBkOvL6EF5ujRISOyCHqAouq54fBa0jlpMs_27Gz1WK0RRCo0TweyxwCIRsi58QPJr9p0H3e9iofSxI7kRTFuNr7dQFR0kv9n-C47jLEmmHyeH7VYz0BlD-g.jpg",
+      "posted_at": "2026-12-12T11:43:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T11:44:10.120Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T11:44:13.129Z",
+          "price": 1369.12
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell Akülü Dikey Süpürge TE-SV 18 Li",
@@ -3600,43 +3634,6 @@
         {
           "at": "2026-12-12T09:21:06.248Z",
           "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sirma Doğal Maden Suyu 24x200 ml",
-      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 5,
-      "image_url": "https://cdn4.telesco.pe/file/FRVr-NwQu2mA7TXw4DPf95kLd-HPep6qZ9qjk2JMegoq4SdmZdzcYMGFyga6CtqwkOjdRuVaIOyrmOjnyZBoAcFcye2Y4DhAmQBAHqoAoLJ3ljjIqDQ34MnqdjpH5j7WujIa8xbJzuscAeV5Sug65qrzNVi36Zz4qHBztAr2S7ImDBlcENq40Atcvo3qRep4mVEYHgpqTs9J15UP6kIElQO5vS2O-kACSKkmvVGhfBuNEbYq-mWDFnu20LTdywnVxBJNmLxp8VmzPdH9n873Fz67WiYLPVjkULYw5SPkhaz5TX3R5VwMfvlTTJbgoBEIh5H1YeOJ_I8ht4qb9xZq0w.jpg",
-      "posted_at": "2026-12-11T12:24:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T12:25:45.726Z",
-      "coupon": {
-        "code": "LEZZET100",
-        "text": "ödeme adımında kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-11T12:25:52.057Z",
-          "price": 5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Dubai Chocolate Style Cappuccino Özel Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B0FH4WTKH2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 194.25,
-      "image_url": "https://cdn4.telesco.pe/file/L8EeRG0qJSHOLrvFq50yE-y6f88JzflhuQsImU-0CLw8YHwoV2tbZxnpKgdmcR7Lg1QtBsozjhCsFHZbmVZbF_ckqsMIWFMjNooGHPx-Hj7URkDoBCFmUdAJiKOGyrjhArXh6dascKTYbTawDTUqWm-0mcaWwNJKnNHFz37Jjjq0G5eLmYZ2Nb8JP-wjND81zCsRyatXwMLqo0_ePc5P1Xveqfukev46LvrRPRIzWopEpga-eKrNSJG_5ZDz45Gg1MdKZCgjD6lYljKFbB892E29oU75zUJhLxn4-YoGVAbkJNF80NTddoZqWYeL6JkNeqdKqN3AlgwmtMvqDZ6CcA.jpg",
-      "posted_at": "2026-12-11T12:14:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:15:54.816Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:15:57.829Z",
-          "price": 194.25
         }
       ]
     }
