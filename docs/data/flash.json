@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-12T07:25:45.626Z",
+  "updated_at": "2026-12-12T07:31:11.226Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS BE249QG 24 İnç 1080p 120Hz Kurumsal Monitör",
+      "url": "https://www.amazon.com.tr/dp/B09C3L4P9Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 8764.31,
+      "image_url": "https://cdn4.telesco.pe/file/HDRpO9mgw0mGwUvo31OcyLQL1PgTB-0g7_O5d9jOR5Z9BQ2yvyVP5fQkmpaLE0mJ3Xd9cZoY27wRidRVMqNRlScQe6xGlvIVbfb_ms4k3cpCoiltefuovwje8tmsYM0u-x-T77b1zKZgByf4lK4eVwb6PHe3kWXacZ8jyi9I2sKiMN3p7NfjogZmaOuVIDWs_iktShKGo-DBclEmsZ_ruBEGNCx1k-xwyLsMGNZ58QjY6LMftgShwkKOoxk6O8b4XYkcgJyb6EWphgRwwZG9Vwuf6kKb-FppZ1q_4Exm-uZprYpf026MXj2QulA5nEppbkp9f2ndDKl92pN0AGpC0w.jpg",
+      "posted_at": "2026-12-12T07:27:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:31:08.208Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T07:31:11.218Z",
+          "price": 8764.31
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips PerfectCare 6000 Serisi Buhar Kazanlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B0B1MXJN36?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 6462.5,
+      "image_url": "https://cdn4.telesco.pe/file/ke4OIjO-0FIiFaagn822MSb3gnHlBH0Ik2ra7ZwRZ3W8kIEQ86dXiWyeRGIqDhvJeU1kwUX2GbAOmV096KCNnfdBLeCUZ6jrX774RofOaClrUkkbSl4uC6LbXIJXigK1_---H8qcHIRKYQaQPc4a2LQ_D4bn_LoHl3p_l45no8Xdc4-IN4QDLa_GDWJJZXEwLIoUefw4F1DYPDeDPYdpEgR7UUSBCvg0jQp3jC5YqJcUsb9mp7FCc3f4ZmlDXvPtpGZ1ohGBHZJj01RkmwsI0S7Xaxr_Un4bFFo16s4nd9HoaiV5D0n4zHvmJg5orLXit8viSscJosFm11vsdt46Aw.jpg",
+      "posted_at": "2026-12-12T07:28:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:31:08.208Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T07:31:11.218Z",
+          "price": 6462.5
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Worx WX709 2350Watt 230mm Profesyonel Dönebilir Tutma…",
+      "url": "https://www.amazon.com.tr/dp/B0CZ791P6Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6049.21,
+      "image_url": "https://cdn4.telesco.pe/file/RDe_wX75f9foPxP440eGB0gxvcgUEIAm3SdUlNOfPrZlEA-TZUkN_KhalmYMrBNDVyjVroiJkn9Q-YSvn-kThc_psQLCVUXhnv8w_h1NPaXqOQceeVZ5Sr0n39fKVVw6YoX6eEq6SVkb5jsqJ1YXbcqY88HXoyNPbH1ZWopDpxnWqPSNqaAheaHRcLIS__p2XHkK-oOA80g_TqAE9nh21mBbIyWBfDBW1ha4mdhX3P3_wDu61DdKLgaz7GgC5tN9jJW2NmiYT-VyqtQiZBG4ZEpr6xtKXbnqrDw-bz5egSpxjb9oOVXueOe4Cvekug6w2npsmCOlX3SwTlm3vSE5Wg.jpg",
+      "posted_at": "2026-12-12T07:28:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:31:08.208Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T07:31:11.218Z",
+          "price": 6049.21
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "DURACELL BASIC AA Alkalin Kalem Pil",
@@ -2800,14 +2851,6 @@
       },
       "history": [
         {
-          "at": "2026-12-12T05:05:55.444Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T05:05:55.444Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-12T05:10:53.774Z",
           "price": 400
         },
@@ -3037,6 +3080,14 @@
         },
         {
           "at": "2026-12-12T07:25:45.621Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-12T07:31:11.218Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-12T07:31:11.218Z",
           "price": 300
         }
       ]
@@ -3588,57 +3639,6 @@
         {
           "at": "2026-12-11T11:25:45.949Z",
           "price": 65422.94
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tommy Hilfiger 3P BOXER BRIEF DTM Boxer Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0FFZQSNRQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 799.1,
-      "image_url": "https://cdn4.telesco.pe/file/U5zJfr39u7hkrDzSdRuQdseFGTTarXCr-5wxRiYtyBy781EW4exvId1kK0RMrUr7bUfBDTrY31lxYQ20RW7qG0hxUvWVxWd4JiijEVsSUdGeBK3yRStAV63O9sb-9TdfcsvtnlooR7uk8Rprvhod_VQ89znyr8BF4A2nBi9CWeKGihZLoLZyTISsnir3nRJI7XTOMNKmEij108bunFC0817XdOYsQqyG1xuS78H_BKwLN6-lOE2xuRlbh1Ez5Nvfne63inWjr0mZ12-9sWtg-8WuM_0z1RNcIIftxARF-9tjT_1cliienv88A7FVvU0xXgzpaUzv0WfcHXDAStmiNA.jpg",
-      "posted_at": "2026-12-11T11:23:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:25:42.942Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:25:45.949Z",
-          "price": 799.1
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo Ideapad 3 Dizüstü Bilgisayar",
-      "url": "https://www.amazon.com.tr/dp/B09QQ963XG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 52008.08,
-      "image_url": "https://cdn4.telesco.pe/file/WqNZV4A49mZQJfcofxFhlSao0XEGmuOxBcSfCOHx9600GRPelFBojTcomxAH6iIE6CJtbEqC7TF5LljDPt3y97YK2aNQdDGFjpM6BADoe6BIxa-LqhGCl0emLcI9_gtUKCRgGvufcLI0CnHATrbR7nrCp2gGm12-mDCRC8fT93TrPHUybsvgtiM4My50Wuu2Jm4-yE5NvT0D-ULGM_v53lNNJcygtOFkxBpbDA23Viz_t8NNk6dhgOGbla8g_oBNW6x6aS7dvJQqhVhL8rAhNSzUKpYBgtREeGn1Kz7MPNfqNbvi-22T9Z2ZvOXXIYRqsIFFqzWEXFpnsbq3TCFPpg.jpg",
-      "posted_at": "2026-12-11T11:10:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:15:51.861Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:15:54.870Z",
-          "price": 52008.08
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE AERO X16 Slim Gaming Notebook",
-      "url": "https://www.amazon.com.tr/dp/B0GYFLQV4P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 73993.13,
-      "image_url": "https://cdn4.telesco.pe/file/Jy0qqaf1mDH3jvkoeM1r_ymV7lIzGBU74zJ1kAAQlym7l1sUAMzVCWiyuxKkYWs27vS-aBqr6jg-fFIULXVJV38MgiywDZaHHf_VQdoUpPP8VPwd0j-r-bFB_h2fau4q4imESmLPfFiBKbtecUGgbrALUG8IL_wKHncwZaHeBwRBNApb4rh8W6VQIORAZCNhYkp_g4ivV1RyAAEXcJQGrMsPG1Gg-DjRmf-19YqNlacYvvNe_55IPsU3ylEqAhI1kCo5_lzC-Kt2-5VrXrbnzuWDIhe_KOlSPs2-pB3fgYNo6t2W2b6YQbkxu16eROCSZmNRMsjqroTverJj_09ZIg.jpg",
-      "posted_at": "2026-12-11T11:15:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:15:51.861Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:15:54.870Z",
-          "price": 73993.13
         }
       ]
     }
