@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T13:10:53.881Z",
+  "updated_at": "2026-12-12T13:15:51.819Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "HP Omen",
+      "url": "https://www.amazon.com.tr/dp/B0G6ZMGTQ2?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 60705,
+      "image_url": "https://cdn4.telesco.pe/file/oAXYdwyxJW90QWi4HMupqTzahr-MBd_MDyPcqTbCocklLgDZaggVS2Xh4GTH45ABRNzvzVqlAzUnMynw4cWTqIAFXBhX739EfIaQBTeqiFB71HRnWOwWata4D461wOlozBmCiCvfYxh2rXrXEoJaVWb4swB8PLnrYFg0T6I3Gp9b64jCFnDahnqt29MDLV9GweQTyPZC6kZ8OasQqVbHJ4OpiBMiCMvwVvGUtj6VRaw_NVacytgBoErrQnqPM5ydsL17FKs6C-o2Xjcrfi4g54RLFNDW12n0FDCloHtnL6a5ZhT02SR-rcnneuQ_4-rYq71wTvCKH_Zci__RG1vuQA.jpg",
+      "posted_at": "2026-12-12T13:11:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:15:48.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:15:51.812Z",
+          "price": 60705
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS TUF Gaming A16-FA608UM-RV016 Gaming Dizüstü…",
@@ -3373,23 +3390,6 @@
       "added_at": "2026-12-11T13:05:44.638Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Balen's Beeauty Saç Bakım Kremi",
-      "url": "https://www.amazon.com.tr/dp/B0GHZJJB4R?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 38,
-      "image_url": "https://cdn4.telesco.pe/file/E2cTWv9ink28hdzUUQ41QOilGHfS35g_aGpjUrv1wHsOKsUg7k3Mri2vRjXO6Nrj17zR4SoD2oBViHLgGeXntSrbe5YsEjEu7Uw0LETB1q1XZiMCJ2y_2j-MCX679DGIsnO9G1oJe3xrcy1KE-xkWhTDyrzVeUqyZtUmbVkX_8GoKlQkMTpeq8DRbWCHqKvDpLgMim0lwkOVyKXibWhfxrWeuB3dy71LlvkF6t1-Ras9NL43EPynJJuHKxSkPpDqEV1pulXjb4XJ_YoBfjeWdEPjevRTJYhtiy1mXzFHpfemi04NeUNIHSgTrqmQ7gXS5XmaqNlUgDtwoaZ_WAVP9A.jpg",
-      "posted_at": "2026-12-11T13:05:00+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:05:44.638Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 38
-        }
-      ]
     }
   ],
   "coupons": []
