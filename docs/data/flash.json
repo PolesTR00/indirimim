@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-12T07:31:11.226Z",
+  "updated_at": "2026-12-12T07:35:46.225Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Old Spice Captain Tıraş Sonrası Losyon 100 ml",
+      "url": "https://www.amazon.com.tr/dp/B08F7V44PL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 207.14,
+      "image_url": "https://cdn4.telesco.pe/file/k8hqk-cdABhm108wSzl3y7ExQQazbNssVFgdVcY0rt9bdI8X4MRE_2kDCB2iLfKKRqYnC93wyMsrwD-mzSUQh-WyBsA0hpfdWqANByRzyMu9VIYyopOrs1jSMbRtfBXG7sDC1cbUkstOsDP5up7L-B-ttyjoUl1GYa-N9HNeAee-u5E77BqBmL57QletcougEVnuqKpJWSHRcIXHUDlkj_VLvlUQGw_xbvZtw0FkbSHbz1RhNCqVhybyfcvFLsp5TtPATaIHT3_XMRKm7GTllZGgE9ADr9JiFjSpdlW_C7RIyw9Rzt9kq4MuQVhVrUA3brZs1Gow2UP11GnclEI21Q.jpg",
+      "posted_at": "2026-12-12T07:31:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:35:43.209Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T07:35:46.219Z",
+          "price": 207.14
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tefal SV4111 Express Mini Kırışıklık Giderici 2200…",
+      "url": "https://www.amazon.com.tr/dp/B0D5BPLW17?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2000.96,
+      "image_url": "https://cdn4.telesco.pe/file/HEZ8D5IQtn-b082g5gBQjxJAzuy0Wfb8WKggeZpGS9-9NYV_Kau3YU1afTWG6UIg8jZp77_aDajt9M79cT50UIwOCYBrnTIVx8JKiwExxm1Djc6y7C6SBbh5Z_1pzm--4fUFw2K93AC23MKT0NN09c7LQS3GH1vhZIvuzFvyegnIbTHsDTNGpFtQePMNPsWDadAbERanxOzdoe0PHffKTectiF752I7dcCbyNtmjm78fikoE4G_b6FcYc2I4MlZdCmhgaNyjDzIEpGfNH6rLMDAiQ3PkWPDoRLu6NjNKgg0gB4iabAydptUokoqEzVrWpp2K71EAOdI3Za94_rQj9w.jpg",
+      "posted_at": "2026-12-12T07:32:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:35:43.209Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T07:35:46.219Z",
+          "price": 2000.96
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "LEGO Speed Champions Daha Hızlı Daha Öfkeli Nissan…",
+      "url": "https://www.amazon.com.tr/dp/B0BBRXC9HN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1094.96,
+      "image_url": "https://cdn4.telesco.pe/file/jGiHCPI8V7K4eKHM9JYQ7Ov9B2pTGUm4gCIDpv8rN4-VB-LVxFba6DWRqFpOnJEGMYfRY2G7qyZCCQkumFS_C4mMiWlUFwz6mhvc_T7mwB9RTc8Ykx8agY4yRVLZnzkP-o-fINpRfhkzFMsZUIQ2tKMYVw--IizzX_ywO4weZzu-8ZgmHVR1PRTTQpHPRVXAnHXj5kG2teDcbztCckOXbwq90KiKdJMbgkURHtSPg7kf4iOmRGVZaenfOQ5ogwsvYKBuB_57QWgpyE2ILyMzW3smzuanW11ZaqPgYPz77_6e25WuXLgJCkT8dSIqtnuBvnfcP0qMR5c08Y1evjHXmQ.jpg",
+      "posted_at": "2026-12-12T07:34:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:35:43.209Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T07:35:46.219Z",
+          "price": 1094.96
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS BE249QG 24 İnç 1080p 120Hz Kurumsal Monitör",
@@ -2851,14 +2902,6 @@
       },
       "history": [
         {
-          "at": "2026-12-12T05:10:53.774Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T05:10:53.774Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-12T05:15:55.480Z",
           "price": 400
         },
@@ -3088,6 +3131,14 @@
         },
         {
           "at": "2026-12-12T07:31:11.218Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-12T07:35:46.219Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-12T07:35:46.219Z",
           "price": 300
         }
       ]
@@ -3588,57 +3639,6 @@
         {
           "at": "2026-12-11T11:31:08.136Z",
           "price": 491.02
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doritos Taco Baharatlı Mısır Cipsi Süper Boy 135 g",
-      "url": "https://www.amazon.com.tr/dp/B0BXCMJWCD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 34,
-      "image_url": "https://cdn4.telesco.pe/file/vkfTc5-9JvYR8oVvLMcnwH8bAkQMbfOlXRGkLlIqO9Y5WdvNaIz4F-nDNQ7SnaCeNv9BANmOoON9PyHQqbVtyps7AxwSm5Go9eS4aE3Gc5Mx7qcjEqaTe-QtC_z0lPxiM5-qfUgc1O_fIafxn3gCU2jJzaY7V3bjg1EBy_pLUM-U2R9JZkGqjRJdfyJ9gOofbC1zaY0ddgLWoNgu7SpgDZuYnKqFmkjsOYn3Zr60xlIMmOWJnaDbiGeFcfS51jkGklDaz0UDwGrwWl-Zzz-VKZDqy9ktOMRJxvuKfpLhmMN5lrOS3yD0U0CVQ7L_oG6EoRHTElvNmQOBGUHCvM5u2g.jpg",
-      "posted_at": "2026-12-09T21:04:34+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T11:31:01.879Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:31:08.136Z",
-          "price": 34
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fruko 2.5 L",
-      "url": "https://www.amazon.com.tr/dp/B0F1YPMDHR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 30,
-      "image_url": "https://cdn4.telesco.pe/file/PNMeKWLCXRmg_O291Q7RroiNNxDHJ2CXy5Xcau7_Vbibk9EXp1P8xBo5cSpIHeIWbxI0RqaC8_ND4mT1a5KpDioQuZJ_NpTmXqj7nqeG4nG9i6TAxa1svO2B-igfR6qOZkYZwkij6WJn9gsXa7TgaEl7rmBstGZxAuzh23TFgk849sf0xmiZvhlqBbImCtqF8osTYvtmE_70y3-QakUUwz_qqYzwGp8ZBWzmdeNlBohmRofEcvhi965XvwMFJQfcfB_jy5xXjIWIgmykJPJOIdnJcaa7Zb6Nk8BcYfIdxLJAZ_WONea8aOybfA4Jl3AQsyBKY3aL8rBBsp2nkPpWcw.jpg",
-      "posted_at": "2026-12-09T21:04:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T11:31:01.879Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:31:08.136Z",
-          "price": 30
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo Yoga 7 2-in-1 14AKP10",
-      "url": "https://www.amazon.com.tr/dp/B0GLP5XZJR?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 65422.94,
-      "image_url": "https://cdn4.telesco.pe/file/H-nyQcrJhmqv2sX8ob0x48bdhEFCDiqkNEX8-0ReDUqm2Fy3L8ikNUh8bUjRDVIo2Bx7222H_WQ5apHRkOSheN-jWr2e_xE0HvsxNKyIy2Em1mLnrJ_MVIwxmjndRDY5hEY07b-mBFTlaMkT5Xro7iouxUoFOqG5qALUa9DevLIXuUFu_8gWORfDFIFrgNokybF_v3MofohKUimZrlgeXWzXM-7PnAhetXTO9j4UtqXqI4Leq2k71VDTozwIYPpCJ8WAKyyKgHhyQY9KQ96mPrLYZOg0lZc9kGKaSrkWSSFMgmXe_C2NYvQyPXospJoFpFjsn8ogP9xxDOjcvNz2RA.jpg",
-      "posted_at": "2026-12-11T11:22:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:25:42.942Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:25:45.949Z",
-          "price": 65422.94
         }
       ]
     }
