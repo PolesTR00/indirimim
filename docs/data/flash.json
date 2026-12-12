@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T11:31:03.698Z",
+  "updated_at": "2026-12-12T11:35:58.097Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1491,
+      "image_url": "https://cdn4.telesco.pe/file/AeyBMa8ULau2R8ZEhYrn_6S59NcmkiA7k6fcR_ppltSxh5oG5VzB5EjprrYr1lhk8CeAbnFGWCL-pe4V1ReqNLljHBeMkjDHSkanRDe8FgHV-lG8Mzfnilt9rUFMFbg_mMulKEDKuvI9pMO-8FY_PopqGrSE9byakhP4ev6dYgLU7AGL_eoURpslKhve7XivT9agZ-kb1cBIJldVXUsjNeTKGr7xU_kdVFOvcfRmxOz7Lkm-0eWjJI1V6ZPwqIzZhx57A1yiQPyZZ_6om89PgL25kNJNqmTSNmrpDVrJAb3ZjYFWBBiY4W9di5iQv2_jbp9lqAxW0N2jtWWonvr-nw.jpg",
+      "posted_at": "2026-12-12T11:31:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T11:35:55.081Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T11:35:58.092Z",
+          "price": 1491
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KARACA PRO-MULTIMAX 6 IN 1 ÇOK AMAÇLI MUTFAK R. SPACE…",
@@ -3620,26 +3637,6 @@
         {
           "at": "2026-12-11T12:05:47.218Z",
           "price": 44.81
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Erkek Pamuklu Regular Fit Rahat Kesim Cepli…",
-      "url": "https://app.hb.biz/FCrR6M3jhJoX",
-      "price": 513,
-      "image_url": "https://cdn4.telesco.pe/file/IvuQOm_pdx793QRtqDUXA5847ha4x6Zx21DofZJGX8mZNkkLYXIuDs8wP52cbNpSOW2pbUpOPS5UzeTvDWQA_7HQ8lcLLdbO8GPdyJ3KFLCbBPPam6mZk4Gf17EyJpXFGyKu4sYfdjre3a7zEgRgvHhs2f0VtLKyyhFGbjLXIQUIQfuBnMsHRS-jgIxkWhwR4F1NV-1IssYpvWD58T76JVmZeUOPrkCmkZtEHxHM2KspIZ9BuJKixRPCW3QrytzsJZ9aCtg8XDgd7q3G5Rjvg03vNwuEtDRaSzRvgCR6zidGfMIl0EPB2gwvqzPsaOJWn7vJgEUnb8NkB8fKqqqvTg.jpg",
-      "posted_at": "2026-12-11T11:58:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:01:16.896Z",
-      "coupon": {
-        "code": "METALİC250",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T12:01:19.904Z",
-          "price": 513
         }
       ]
     }
