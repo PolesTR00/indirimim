@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T13:31:04.930Z",
+  "updated_at": "2026-12-12T13:35:52.007Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI MAG CoreLiquid I360 360mm Beyaz İşlemci Sıvı…",
+      "url": "https://www.amazon.com.tr/dp/B0D54QF24R?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 4688.75,
+      "image_url": "https://cdn4.telesco.pe/file/Qjd_fQtSQsKZwbeJYwFN-dZK_zl76Mj7eu1IOVIKXS6zzsAPpSmd8FHUGoeVqF4dEC2BeDFSC76owZ9VB123XQDNfI-wUaiJKQMQXMjHXEQFDSk6YGkYEP8__iXxO1FLNa-pk_XCux6ucThSjGDjk6EsCkDztoby31jg0U_a9Rx96pEMbYR-vHFc7-jnwHXpdcu1vPMp3j4zofI4sGTG3G3POYcRAlAN1AKpN201tClDuIK1o6UX9bHi2QArSp0k4k5vfThkZd9C_-rftBwlGz0S9yGKB7vn3h8BB9x2kyzh3Kd71JhDvEy0M_zISn4S6z1aRaRjFo3I2WDU5knoXA.jpg",
+      "posted_at": "2026-12-12T13:32:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:35:48.984Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:35:52.000Z",
+          "price": 4688.75
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "📣 Seçili ürünlerde 2 al 1 öde",
@@ -3371,23 +3388,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 2182.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Balen's Beeauty Saç Bakım Kremi",
-      "url": "https://www.amazon.com.tr/dp/B0GHZJJB4R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 38.33,
-      "image_url": "https://cdn4.telesco.pe/file/FdcHtXO2bpYYRFteEtf4N5AhCedqGLxIUBPjh9pMfTeipmR2AOQQvbIgYW6W1HHQU63mrDuiHluKke1KOSz9pTvSFkUgSgIkKfb2kcNSNGw8JEc8zaPN-Qlb2NTe8L6glaA3UUV7V5veS6bJrf03XO_3MhpaRDbCZWt6FUCAGTLfFqJIwbq8Am896A_HzBWXla0C80fLyPBSqnFma5s9GXT_RIgZEuMGV6ypsRZGxGAWLfwkYlfHPPuxaEMy6QhcjefzVe-ETSRLh4bD2vPCp6sc_dhkl4tecdQUvrUUpjxOuDAy-AenGnt8FQqx2SxsUobMDyoIh6wI1gkFtD_vkA.jpg",
-      "posted_at": "2026-12-11T13:04:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 38.33
         }
       ]
     }
