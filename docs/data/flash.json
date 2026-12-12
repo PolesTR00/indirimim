@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-12T12:25:47.796Z",
+  "updated_at": "2026-12-12T12:31:07.057Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fusetea Kavun ve Çilek Aromalı Soğuk Çay Kutu 12x330 ml",
+      "url": "https://www.amazon.com.tr/dp/B0DXFR7W9V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 326,
+      "image_url": "https://cdn4.telesco.pe/file/c3YJxWwqB8VRfySJE-hPru91bwzMi2LDZiKn3cwPUBn4mEcEapOzu_-enuYfn5jngDslMDSm0mu8_Bwo9NPM4ms63SKBjwZnOZcr_6uyXR24mhnxJJofGd4k8h2TEvRIfCEBjad9PEC6nAAo3shfQ9Eg_vdTfKl9Bj6f3FlMTphMilpo0E-SnXZesVRlyGEVKfcFcPzLlyHFHr4GCWaVexR34qWT3eEib-OiANfFGYVmtkSN1SUYi_E6P-_FiSl8m9hsjrRcvG4vftHi98nX8CvGw5IW1qdQwOFUY6o7SXUaHk2FIppIeGcORzbUOHTY5P77PE1k4JYF3p0pQOa8Cw.jpg",
+      "posted_at": "2026-12-11T12:36:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T12:31:00.810Z",
+      "coupon": {
+        "code": "LEZZET100",
+        "text": "ödeme adımında kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-12T12:31:07.049Z",
+          "price": 326
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI KATANA 15 HX B14WFK-448XTR Dizüstü Bilgisayar",
@@ -3374,23 +3394,6 @@
       "added_at": "2026-12-11T12:50:52.373Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grimelange Judy Kadın Slim Fit Beli Lastikli Bağlamalı…",
-      "url": "https://app.hb.biz/kK70xNuQ60k5",
-      "price": 88.88,
-      "image_url": "https://cdn4.telesco.pe/file/rg0w98FjW-6Jb4_4EGON0KQXgav8E3NhXcbw78njNdN6Q6qyqI2yAKA_SMSH4-bn-kcOJiD0bXD_zRzskOzQhS9vJcof7VYwP9MSrTtNFFVxxOh341vzBERAxEGYkN-p1hgFFF848XRf5Rx1H1y-w1AfFRudcgR4IDgXO46FL_kqLfEl9H-6zog4i51Vn7iX51uFpI7MVecy8ARyHf8UeVbmOFD830O5dSOlqiPf1w8lIcd-zH3J-v1VbBibsFeQSUUK3A1bG9mQe2uxJEaHobPIPYB9wuW4miwBhxpeo9EwOlEFX96J_c17NFgRDv1qtAHndZDmzbIp6dV416CCmQ.jpg",
-      "posted_at": "2026-12-11T12:48:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:50:52.373Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:50:55.386Z",
-          "price": 88.88
-        }
-      ]
     }
   ],
   "coupons": []
