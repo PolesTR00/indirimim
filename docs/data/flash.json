@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-12T13:21:00.285Z",
+  "updated_at": "2026-12-12T13:25:48.790Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Anisah Coffee",
+      "url": "https://www.amazon.com.tr/dp/B0D2BR9KMV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 425,
+      "image_url": "https://cdn4.telesco.pe/file/h__xyGAeOyPHQV1gaAZ0gjdq7DF_LAeVxHQyMKi8enVsrt8W9urqmZ98J8PpsHJZSLHgl_7g70tx63Yzv621z4GWwRD1_Q8QJzugk9PNWxoyQNygdjaisDBJ7o5n1MMEjtbmN0138YMQVpxQSEpG4tHnwRW-ee9A_67LaK-to3D1wL62XIGf-v3eWfVBA9peZ-Rb1Hg5eoirC_jRE6fVxBeLohrvFilliKXnVYgJrdUw18lrVH0IfPtZDvN5skB7ipD2bSCL_EsPHZmTTDxpRRAwypMTAF-YcweGyGi5JrlcSTMvMKPXgmAcWoqSiclAoQf8AnDBSdQvJdSIoSZF2g.jpg",
+      "posted_at": "2026-12-11T13:03:11+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T13:25:42.448Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:25:48.784Z",
+          "price": 425
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "📣 Seçili ürünlerde sepette %50 indirim!",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2P7A6QPMNX6ML?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/axDeHFXlm97csDIatGw0MEg6JVdFEFNuk3rbGM3TcHipzW53-BQfe4HZiK3VW6QABp6KH3QFvm3v-wcgNxya69WDHuuBtEJayZ2DMXQWDnnSLYUMYHNGcPB8qqNEXUhZSsXgieqKO2Aci6ILba4zyc5YvptVY0SjbGcr7I8IlkfJQBIxyfppNC4nfuHqgbNFRIdQAnRC-SxsG_jzWM4oqUy6DYgJDf5j6DArGyY4rjLmEVl3U881_Uc_baAVfrugF2tnSzCQDR5zf8_nQAOsybdtIqpTwa4O06tg8pCY6kVeWlFSuy6zWGLXsbiQqvRmEvy-KunSWdgPIUiwNRcRsA.jpg",
+      "posted_at": "2026-12-11T13:04:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T13:25:42.448Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "ASUS TUF Gaming F16-FX608JPR-QT071 Gaming Dizüstü…",
@@ -3366,35 +3395,6 @@
           "price": 219.01
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eyüp Sabri Tuncer Kolonyalı Mendil Klasik Limon 150 Li…",
-      "url": "https://www.amazon.com.tr/dp/B087N3TKXD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 200.79,
-      "image_url": "https://cdn4.telesco.pe/file/dx3ZgY9aRij34TQHmdREQ98YZhOf0WryUBqx3c-kCyuS7F3v3olcoQrz0BSse6WSLo3YnPC7v6bi67kiVZYKYTW0tdBM0eJMAZ3lFATb9sKg9SX0LP1BPNGXgDgvlhvsVH-pdAaybx9VQUz2LhFcH22aWnj7lACkDViEgK52wYE9MxMdYIoDYkzquw1rdyWFuuQLGH-IXEekPQuaQYGfDGBPGw0fIFOr5-gxIbAQ_4Q7dYkdJRiEgATBB0WiLgODT8aMLrcnvJ3N0Gu8ETcwv5dKaMETGH-vg59RlE1WPEAktq0_GFY7efbJsEQFVBd3JNj9DkEiQIdu1bavy7hXaw.jpg",
-      "posted_at": "2026-12-11T13:05:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 200.79
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "📣 Seçili ürünlerde 2 al 1 öde",
-      "url": "https://www.amazon.com.tr/promotion/psp/A22ZDFL8HJFCE6?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/Cr4nhqyc7KZZiZj6xHeXqijgi6kwAFfcAiNC1RRIXZMh8Cn7BHSmDgiRsN7-L9n-8MfXwloin67cMAvNxrON__9V46JuVdTgCXKaz_-8To-32rqZVLQ9ZbqHuXEboQOC-TJ1H1jxG-QV0dn1izzfVEO-W22WFT6jlKrEbTR_eqoxS8kbiG2rW2w73AfrHD9oXgejjw8WRNWzJK8nDF6xXBAzBLnzKKUfA8_zxz673f_z0EM3vCn4-ybdIQUiNYPkbZnvFxwjUrnPErjDSnlOECmBnLK-XI44Nlw5HawUEDF6lKVd3IgYJZryslf3tI10hQnaSam_zGBGkSCZrd9c5w.jpg",
-      "posted_at": "2026-12-11T13:02:02+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:05:44.638Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
