@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-12T10:35:47.358Z",
+  "updated_at": "2026-12-12T10:40:53.155Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI CYBORG 15 A13VE-2269XTRNN Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0GHR4L88D?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 45959.27,
+      "image_url": "https://cdn4.telesco.pe/file/lhwWEGqS4MiWJ9F3L1jpDhADnEdeQNQ9aP-bB_HAdLZTTZ_DEruT2Ul2kcaOrO3tiaiQmBeYGfenfEOFPcLBXuN1Xtwgo9dGA4pqyVrCwhqI5t_EtYZvMFPTG6pJJlU1kFAdfwRQA3rTYNvuW89RodwrGvMrEIpz_Pkf64FVi1DYBKFgEy1Gzbq_iIg4rTRN15i_y3fa11NlmNdm0FpIP1YhMawjvGspw5EL4lbt5kXMkvKuFeMKajqxbDT0ewoKGpcARcvy6ElXbYG37YKHT9imphSdDjP6lepXRSyojeaBDm9EmsY5eUxLfNmjUlfIwftRbWSPEJldY6vqoff3gA.jpg",
+      "posted_at": "2026-12-12T10:38:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T10:40:50.135Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T10:40:53.147Z",
+          "price": 45959.27
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD…",
+      "url": "https://www.amazon.com.tr/dp/B0HCYVGLS3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 37460.15,
+      "image_url": "https://cdn4.telesco.pe/file/NaLJmaDFOvt6l6BR7eZ6u4coiP6-p66QD1JLRNzWGkYhBd1iKsYIYmtXwYOwk3vCu4rJVgV7h0gto_nnr0Cd24fRYGFrQ9uTVvGE4mL5HZUFjYlUCTYy_giLpw32oLg9PrJvlZOfY4L3MvO3VworQnel-0puv-kZrnnwCLdm1FMXV-94_UYgLCHKwizwKkA3axYhS2_X-PEVbf5iR8ec8hdiEaENtQJFyt3nSfxX9ls0-uIWDwuOp_3j_lx9IS8eVG78Iy36my69ewbMm9Xo28pnmArVludJuqVQ1vJzakjDjoCL3OSvSzrC2ECW5chTNE7PzTBV6Qk9N1iw76tNyQ.jpg",
+      "posted_at": "2026-12-12T10:39:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T10:40:50.135Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T10:40:53.147Z",
+          "price": 37460.15
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fairy Platinum Fresh Bulaşık Makinesi Kapsülü 50 Yıkama",
@@ -3606,40 +3640,6 @@
         {
           "at": "2026-12-11T12:01:19.904Z",
           "price": 20
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Faber-Castell Pastel Okul Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
-      "price": 478,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
-      "posted_at": "2026-12-06T16:18:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T12:01:06.698Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:01:19.904Z",
-          "price": 478
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
-      "posted_at": "2026-12-06T12:30:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T12:01:06.698Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:01:19.904Z",
-          "price": 664
         }
       ]
     }
