@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-12T10:40:53.155Z",
+  "updated_at": "2026-12-12T10:45:51.941Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Faber-Castell Pastel Okul Sırt Çantası",
+      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
+      "price": 478,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
+      "posted_at": "2026-12-06T16:18:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T10:45:38.886Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T10:45:51.936Z",
+          "price": 478
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
+      "price": 664,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
+      "posted_at": "2026-12-06T12:30:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T10:45:38.886Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T10:45:51.936Z",
+          "price": 664
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI CYBORG 15 A13VE-2269XTRNN Dizüstü Bilgisayar",
@@ -3606,40 +3640,6 @@
         {
           "at": "2026-12-11T12:01:19.904Z",
           "price": 4000.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Hatır Perfetto Espresso ve 5 Fincan Kapasiteli…",
-      "url": "https://www.amazon.com.tr/dp/B0G6G19XGK?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 6207,
-      "image_url": "https://cdn4.telesco.pe/file/sb450kxKzY8aHljNezHpwwTqHowMtCCrRc0LJf2FPQXVavaIw7oiWWafenasYd_ymQzX8xuxZ5GSLdRdjgyblvu5aI12HBBYZlKLWCcuf3EY1vT2jLwrLjyeZJRijHcW0VtX_tupgFml26-F5i_N2E8OsV0liBF8SiiqA0poAPxLN5OO2AyljUQAgw-ylCmggCPysTPKD3YZNey17jQBc3bnHs0vKld-0ztuTQzpPoOJRb4ep1MXUVap7xE43pOzWhq-PsL6f9JzAB0pCTJs3AepOwHMVN9xymjdBKvI-yQdFd15ymiIJq8hKbKt-kRYYEl9JyDfhUspU6TuxbVSyA.jpg",
-      "posted_at": "2026-12-11T12:00:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:01:16.896Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:01:19.904Z",
-          "price": 6207
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çerezza TV Süt Mısır Aromalı Mısır Çerezi Süper Boy…",
-      "url": "https://www.amazon.com.tr/dp/B00H7QI43A?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 20,
-      "image_url": "https://cdn4.telesco.pe/file/HoLtddX_UEBWEPHJ_ffhS2wtq-LK3HF_Yp6hLkNUvqOPonDwKAHWCHKD58Ke5tqhFLWEhNyIJsWYFz7L63kBjyzJsz879DNIAQxeokrRkxyVvmCgBnR9QD0RtImxBYm7xVhbsEJMJUW9UFZqx2aYfdlbGdzSG6Y2P64HxA2m16oWurYIK9VZtRnAJJPZLrw3NsF4kpSiJtP_GYYyAd_0YaJjrZWZ7fUblFgDgMfY9QFAtOE39Wk2bt-XdmMD83mXPBgZLs1-sXs6FYDO1xd1eFSi_jXKrhERKfUYZGg_mkAefymq5ICCM29pW4fntoqBkpzv23mcEYChCL-OLOvmbw.jpg",
-      "posted_at": "2026-12-09T21:13:02+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T12:01:13.657Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:01:19.904Z",
-          "price": 20
         }
       ]
     }
