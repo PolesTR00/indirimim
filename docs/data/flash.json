@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T17:25:51.066Z",
+  "updated_at": "2026-12-12T17:31:04.411Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Alberto Taccini Nepenthe Kadın Parfümü 50ml 1 Paket",
+      "url": "https://www.amazon.com.tr/dp/B08524759S?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 117,
+      "image_url": "https://cdn4.telesco.pe/file/DWo1TKcyB3k8X5xiMlLTpSHRy2P8NsTHDo1mv_FMBpwT9pokDUCpsdfATNuUilzk-bl2Xng0i5aZ1gotNt_5rtySbfOwDeNj_Zh5S0EaYivBbTKv7k6F6GRJ7mJzARSPeklnOAJj-b-SOwg915k_9Q7pnstaF5fb7vwzLoSlqkV83v6RfvBiOofPWlMInV_yr91Iv77AWO3CG2wCEKk9V2JGwrHxY-inuZu-XVAGDcsmG-bFTSwf9VPsoROyabIvpV-go_noXHdhPVVySUSsBk5VFGc75OYDBFYK1Jn2cbo-lxaZMzvke1YDBT-HTDVmKhu3y6ZzLZDFW6EyIkMefg.jpg",
+      "posted_at": "2026-12-11T13:05:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T17:30:58.166Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:31:04.406Z",
+          "price": 117
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Mahmood Tea Super Opa Seylan Çay 800 Gr",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 43.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Simple Nutritions Magnesium Bisglycinate 100 mg 120…",
-      "url": "https://www.amazon.com.tr/dp/B0H6GZLV5S?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 174,
-      "image_url": "https://cdn4.telesco.pe/file/s4pDAA5UuANHhzJTJj3nJ2kB0Ql8vvLzR2GaRK5PVIRli49tpMY_JM0KqIPN2lKw_X2M_NxBflvkFd7jKdZ9SHkkTkfcI3Tp2lH0AjAx6dxvQmbApaI9K75eBmX0XU2lF3RvQGa_HPWuiwEnsJ9u3lTghomvJ7Th_trXWVp0hJrSnRuy_nRk9X0c_lzDYizpLfNY7f2pK_LL1VJ338LLTerolGgmzMKQ-VuZUIXs2LphnO5Hk8LNPtFG3jVOpUmgJOD6M7I6W3gLMd0jJxzbgs_A1kwch3x6mYgTI1dDc5mZ7K8JFLZlWUUzishvo_KFuzDIlRs2CWAyACfqq2Nspw.jpg",
-      "posted_at": "2026-12-11T13:05:46+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:10:56.954Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 174
         }
       ]
     }
