@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T12:06:01.208Z",
+  "updated_at": "2026-12-12T12:10:52.930Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "HP OMEN",
+      "url": "https://www.amazon.com.tr/dp/B0G8LR5RN5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 57000,
+      "image_url": "https://cdn4.telesco.pe/file/h4zj_QuYTO17vu7yA_GwmBFEQWAoidWzfi8TkuRfusoAJvJj5KbcCqS700dj5c4f9ZVcIx2Zss00ajumD-B6x5dgHDYUJvmkoa10LL6H4gqDo-QSJG0kGGEJ2UpwzQ1sXc9_AiJvM3ePmGt_zo21s1iKVEY_sJVGMeTX7qbtVvLj03vQCOUB7mNrDo2pbTB85Dj1ZtLpkGoaYVWlpKoSUS5cHrA2fD4t9n3hLQBmT4P_H1Hadks7i0j_MwE25mMrf9Sok4DHcPIX43wmOEKQydpTio8xnmLPaicYFr-5fr1AuqflQuC3fEWRZhCxjpY8QftF_T87q6joWPwioK_BEw.jpg",
+      "posted_at": "2026-12-12T12:05:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T12:10:49.910Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:10:52.922Z",
+          "price": 57000
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple Watch SE",
@@ -3378,262 +3395,6 @@
         {
           "at": "2026-12-11T12:25:52.057Z",
           "price": 999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "📣",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "price": 300,
-      "image_url": "https://cdn4.telesco.pe/file/opaa5TznO9aSkZ7-tTMyx0O5ZbU9baV0dvoRBhMdn5xbEp40gWfJSWNY1k6Hpl5S7YAqGeJEF9qgcvd1OSlGzqsPWGH9SjA9emUQJ9D2Y64nWReIYL_bWfuu6951cSpTuIXGiBwDucckyIhalLK6Ryef16kd1jLPKXafUyvTu3v3xxfiJDecP5aCdyCzHyDQwSzH-a6EpBaeof2hElZXGOTrEQWGNIzf74i6MQUNoTCS6uBfSuPi_focSAdLX8roJv5aAgW3kh_xsVaz-N2sVs1tfKs6F2PjK21vVDCM-GIjpthdP0ienn-E9RkCgquXznE3JaqJjOXe9wkxFlbQvg.jpg",
-      "posted_at": "2026-12-11T16:12:39+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T12:25:45.726Z",
-      "coupon": {
-        "code": "STOK100",
-        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
-      },
-      "history": [
-        {
-          "at": "2026-12-12T07:06:00.708Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:06:00.708Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:10:50.528Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:10:50.528Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:15:55.960Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:15:55.960Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:20:51.206Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:20:51.206Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:25:45.620Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:25:45.621Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:31:11.218Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:31:11.218Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:35:46.219Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:35:46.219Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:40:56.130Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:40:56.130Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:45:56.606Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:45:56.606Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:47:27.926Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:47:27.926Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:50:55.485Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:50:55.485Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T07:55:46.210Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:55:46.210Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:01:18.186Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:01:18.186Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:05:56.143Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:05:56.143Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:10:52.932Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:10:52.933Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:15:56.826Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:15:56.826Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:20:52.245Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:20:52.245Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:25:44.138Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:25:44.138Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:31:12.392Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:31:12.392Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:35:47.163Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:35:47.163Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:40:50.476Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:40:50.476Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:45:53.821Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:45:53.821Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:51:04.684Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:51:04.684Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T08:55:46.501Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T08:55:46.501Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T09:01:18.091Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T09:01:18.092Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T09:05:58.976Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T09:05:58.976Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T09:09:03.974Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T09:09:03.974Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T09:10:55.806Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T09:10:55.806Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 300
-        },
-        {
-          "at": "2026-12-12T09:21:06.248Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T09:21:06.248Z",
-          "price": 300
         }
       ]
     }
