@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T17:15:57.703Z",
+  "updated_at": "2026-12-12T17:20:49.630Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hugo Boss The Scent Parfum Edp 100 ml Erkek Parfümü",
+      "url": "https://www.amazon.com.tr/dp/B09NS3DJY4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2484,
+      "image_url": "https://cdn4.telesco.pe/file/iiEqUYrns8RbDX78e2aP5zYZwYoBbp_dAY4zymgrpmIQfkepNo6iNqC6NFnhzEnAv6ekoONoIXiWyZbQaOJ7pbjFU_sHxCFhyaoMQUWdHFKgCx7kHx6oD9iY_fL9HPJ5k0AeguPF7Curp1iMp0eM5BtSuzYQkHnj5wQofOsPC_MN1s_LPwqLBMaCSBXJK_auYfDIZupNKqDvJ2CyLp2OOU3c_Y9op6ZF2koy4LIUMlHOtn9UmF611vCx67_HCA_xybuQaE9UW3XTRxjJv0DY5iAurRFC3lzwRe0TD7Ult9WPJQJdCYVF_rnOv-TxvL09Z1DDap7O6Lhx0cFeQPMWNg.jpg",
+      "posted_at": "2026-12-11T13:08:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T17:20:43.376Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:20:49.624Z",
+          "price": 2484
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Burberry Hero EDP Erkek Parfümü 150 ml",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 117
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mahmood Tea Super Opa Seylan Çay 800 Gr",
-      "url": "https://www.amazon.com.tr/dp/B09VPVQ7BF?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 423,
-      "image_url": "https://cdn4.telesco.pe/file/el-FTd-q4psZHtqmrWVoFctEly_xpU-bcWd5OnamT0_jR-CIWTPlp4qN-dex3sifZ0Xf1pXjBBSWmxbpRV0ID_IlZAJrySFSfnOZlbN8cgOuCMB9AalMiFh4-PNY6yuQuX48ItVZJuKdUPHbA3YwryD9otLqVNUvTLD_bA_rKdp80GobONzoA35EGbf6nSPPaMDJiPcJSI_i0GJ1PNIXP_IASxlioCvl6eyL-pf_lViuazuH5MRS_HI95a2dVZZ3FbXe3MMXpr77neKB3W8RABSPPBVe04lFe8ZdahiFAyqqB65Of3BV-9ZU5IRPf3rCwkqD3l2ZUxZ8qgpYEHvaew.jpg",
-      "posted_at": "2026-12-11T13:08:12+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:10:56.954Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 423
         }
       ]
     }
