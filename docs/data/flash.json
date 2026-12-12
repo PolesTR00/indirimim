@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-12T13:50:52.270Z",
+  "updated_at": "2026-12-12T13:55:56.198Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary Food Jar with Spork Yemek…",
+      "url": "https://www.amazon.com.tr/dp/B08BCS1R66?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/enB2UiXy_nA3OwjOkQe3rXOBCV6bLN2eAOsZWaQBqmjXtAkeeqS_zFGacbjIpfj6yDjg40zpNgNTHhwTkxKkYQ-bdL0H8KnYzmX0IxGB2vlk2ICqB5z7iQxdSYUBJeHxBVGVqOlwSv_0VJ0fnIhPmQUh6J8EsATCJUsD2YUJrjo4IK8eE09FMIMNqkOQJLTFqlElkwLfFGJH1wXlthk3Vl-rhQ-C2bEwFfEQw--9umqYdV5FsJSfUt1Zh8SRGK7bvKZoHtUUUpbpiZ7C0gtUQODiK9MKdjgJ91CB_mIdbRG2BZCPAHReSRe45RTtd1sototWUN84w4-wVEjReE0TQQ.jpg",
+      "posted_at": "2026-12-12T13:51:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:55:53.183Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy Tab S10 Lite",
+      "url": "https://www.amazon.com.tr/dp/B0FP5L2DT5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 11795.15,
+      "image_url": "https://cdn4.telesco.pe/file/gVTehpojGsqJ5mXD5WCVAFJl6M7Fu-vHF_w619qaNb7ptQ2fMifj3w2NE4u4t-92AFPg6Shdghx5D1dVmO7_CmovnrDxmZXqf__qEjEn90jWWcEV3sDiUc2ACINjuet_p3zGA9ZSsyNJweAeNjGPIQi0kGs5eSTcNheOQGhEDuPdYXlPVIGhGg7VgUFZv0RaII7tTR7bNWas8IBjBggN9X_dVf3TQbkRe_G9OyZwqMQqyWlZli5TBXtDYTkizr-Pw6-CdHc19siSOgzxYoJTyqAGG9kkJIzxtnGo7QtAQui5pcABlhKDLdiTfm1eTFb89Cn8NpkvjMAjZ5FE__lMoA.jpg",
+      "posted_at": "2026-12-12T13:51:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:55:53.183Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:55:56.193Z",
+          "price": 11795.15
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KIOXIA EXCERIA PLUS G2 2TB Taşınabilir SSD",
@@ -3352,40 +3381,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 25.76
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Burberry London Women EDP Kadın Parfümü 100 ml",
-      "url": "https://www.amazon.com.tr/dp/B0089HMWCA?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1771,
-      "image_url": "https://cdn4.telesco.pe/file/meMnj7FcFpysizD0AKkCYkawWtIX2u6sQUf0x-cwl7EAk6mRos4fw04qJcK2NvB66k474OPV27v9z8mrB3hUXrnDmmoamlymfj8_rIgHYTeq6L1Fto4ejG_Gl_8hyhkDHekIzdK3B87lqGN7INi7KGrZZRGYzFsA7yuyE5WfbBLad92gC7c8-bPXzXEvb3jKdNQaVcnJXLCCBXSVgsLTSj-KY14Fds2hlKpWV3Cpamd-kic8kx4t1tGG-QWkPEiikItVmeP7F-PApCqZaqoKH7yiDMsDHURgX3JW2hk3azbmAo1AJv5xS3013VRyBdz38LiH2rtXXQFsR0Is7whyZA.jpg",
-      "posted_at": "2026-12-11T13:04:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 1771
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "CİRE ASEPTİNE Radiance Eye Contour Göz Çevresi Serumu…",
-      "url": "https://www.amazon.com.tr/dp/B0DJWGYGP8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49.5,
-      "image_url": "https://cdn4.telesco.pe/file/e3Ub1KIt1DMdnchFldOoAmMbnIN8nsZKGcXsKdtXW614RCRLFjiyO12ronvez-K9_VjjQj2fg9CzqT8rx95euY5T-RI9VsJWo3HGsAj9vX3JnnpGrYy9g51k2Nl16iVcx_Cra6vPIKQMmIjlAztQW_26e53KpaBA-rCKdZalVEGJEJNBmDQUIb0hhll8FfcxZNlNmMPOMb3GRJSidH9QGNMBHrircJ3YWOdUY-lN8Rx_i783aHoxLy9l4EZ2H0ANV7nzheNdVoFJ-nImtheUnxWItYjLUzgYddvGBAmBzDYhRpOzngpDtLavSLYePPksPBD4Pz2ggRfWxm21oy6sqg.jpg",
-      "posted_at": "2026-12-11T13:04:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 49.5
         }
       ]
     }
