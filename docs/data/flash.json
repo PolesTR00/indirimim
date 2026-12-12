@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-12T15:11:02.879Z",
+  "updated_at": "2026-12-12T15:15:50.813Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo LOQ 15ARP10E Gaming Laptop",
+      "url": "https://www.amazon.com.tr/dp/B0GLNW91TW?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 33105.6,
+      "image_url": "https://cdn4.telesco.pe/file/Ymgtqzjuncbf6Z8147rqtgqfI9i6_IeByNnC2hTooe2douF5IY2UzqhR9cvL8998o_ppblvw738lYf5SdlNjM473WKY7wpqMPVrd4bFVxZaghoci1RNCkSBE72WVqw8YdbcSNqV8-2vW6itWFbvX-VZpbbAvtbGcHWj36GLGh1aylm8mEHdK2EnZVStIV3gGIzu7IAzEgRMFbxkaCxHORsMT0MdiSMA6ejEbccAxem1W-6AgGspe1mrGk3MtoKWSWVGEiDYHSp4MsiY5lFCY_6Fm2HFCBvCMGG1rKhyrtI8DO57s2Muoi4j0CYEau5bjry-bCW0avCIKanEdcV7xjA.jpg",
+      "posted_at": "2026-12-12T15:12:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T15:15:47.791Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T15:15:50.806Z",
+          "price": 33105.6
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lenovo Yoga 7 2-in-1 14ILL10 Notebook",
+      "url": "https://www.amazon.com.tr/dp/B0GLP66R2W?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 56242.06,
+      "image_url": "https://cdn4.telesco.pe/file/XAg2ksMIwUUv0nRe4OmaKn46HnM0Y-WCvI_VEiIZvzBu-b3WMFIqpb-Ji_6a6U-IW_o65i8x_FsSeb4c8O48vCVtleboq-pBpxyavZ4ESDFz7UrvZEfme9AdjbpfINCrvLB7CIqUGiJ0ms_RgYCLMswhFPs9T9pgM8l03brU62wmS7WBQVSr4gQZX33P9toOZsx60ntX4oXKt7eEolIjyMzz278HIKLwsv8N9A238c-NYwEKnurh6vrLYL3V6_lENOC8NHaPZ7-kkq-NIUu2VFatXLMPaU_XmS4NoJ5BMpbDpiATAYVfhTC80tNLJMq47kaaIW_7hI29uHNka9UgbQ.jpg",
+      "posted_at": "2026-12-12T15:13:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T15:15:47.791Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T15:15:50.806Z",
+          "price": 56242.06
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Signal White Now 14 ml Diş Macunu ve Seyahat Seti 2li…",
+      "url": "https://app.hb.biz/RSzv4lqfpZV6",
+      "price": 102,
+      "image_url": "https://cdn4.telesco.pe/file/cehzHq5j9X6jr_0j3-EZhw7jlMDmQjdkHpaTJgcIPhulw3M3d6coqlyF39haWcgeA4m2HXtvY-VcVqQ_pMTnXXOJmKsuWJFnlw9nA5Fi2TFQT_DuTcgiC6JYt84aFArXzWUjE2sV6epIyY5wYi-JmMTd7CmymiZ194y5qR424XVUHX3HlG6mQ3fZd6IKbs9orPIt95Q2i2pdGcU4hxCiu2BgoyztS2ooLUFygozuzj3EkcrzXSBxKO-mXGElIndy4uhICBP6--JPZzs477p19Gz-SfIIZLhU3k0FW4Pbqhcugo9Gs30qybSaQpEg0aAlGzjbxj_9pZPwG-UZZCMIgg.jpg",
+      "posted_at": "2026-12-12T15:13:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T15:15:47.791Z",
+      "coupon": {
+        "code": "FRESH100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-12T15:15:50.806Z",
+          "price": 102
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3333,57 +3387,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 164
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Patlatmalık Mısır",
-      "url": "https://www.amazon.com.tr/dp/B08QKQTCH7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 30.88,
-      "image_url": "https://cdn4.telesco.pe/file/Cu8D_mzCIWPvvloiAPKIYFKM5cbmmG5h2K5s7ojrjUBjiDKz5SPMI9VWMk8SbUOY2lpDOGMLuSSUas0MvDZWEa9i7V4iIcC4tB1_AlKCqupPTFT02VoAtBeqKiAqbLFvSdqnnphHcdybW4w7lxZ4-PEdLusAXhvEreP4j4fOOh3bQ6cSQ-UHS4tpWkuP9VvjTJj-QEGDiclPeMvR80EPrautOpJueQKd7jj5RawNXQ9XM6jsJwvMCL2zynXVzxLv4Wur-Gmnm5dNZ4vc7rlw8ocqoqOOTcJvjEcdhPEOdWas34NEe7DOPoEi9X7jsSZg8aZt7br9FrVOYiXq714n0g.jpg",
-      "posted_at": "2026-12-11T13:03:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 30.88
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Pilavlık Bulgur 1 kg",
-      "url": "https://www.amazon.com.tr/dp/B008BKPV2S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43.96,
-      "image_url": "https://cdn4.telesco.pe/file/Ya66zQAM3xXfQEuEhgy8Ybs0c5baKRSxbMrq2AXVu3IzskcEb6IyLP1kv13RFCfFiJMM9OhI2D8Vt6hibAPmAStFeCPCUaYi1Lqs26Iv2QPcDq2sFCZ9GWRU2If2wuBmvI_0B4VA6lLpqcT2tCPeqBr2WZNoveyFPWY8VQbQE0KD5SqYzx7YkK_7mpkYzxaINADjOePV002apQZebLejyPij_2fuav3LnmBefjWkJnU8AjwZqAhR7gN6EKZSBgjAu2dEc0DnvUaQD7rQDoo9bD91_AyI5QOvSBNRipeL-V25_LZ8Cs2MGz3PoEDy5Fvv-R9GfMSy7TgFidsxjkqhXw.jpg",
-      "posted_at": "2026-12-11T13:03:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 43.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Guerlain La Petite Robe Noire Brow Duo 10 Light Kaş…",
-      "url": "https://www.amazon.com.tr/dp/B078BD4L5K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 444.51,
-      "image_url": "https://cdn4.telesco.pe/file/B1MWr6EnYtFtQ5_yPFk6FFSAurvPr8Xh_JUzR281Yn8uOCwiXl39zCLFhn8r7r30lYbyDFRSciQl3Gcw-0-zlsJMkFZwRZFB2HqQws5F-OFMZ4gk22Wg5UwLWqm0TlbdGkqwcdSnmw3tCqxntuunPgOIr8vDzxe17pIxch5EoWcMc7H80UcNFWgppyfzG_TyePymIK2LENnB8SFKTZy9aZnHkF27ab4h1UiTMI10QEQzBBaSLxVWHaECLiiXVNYv5cOF7tHhppNRDby2q8xzYq4V_mmfPLvZ5pWiyw_NbHDOFV3-otvMkUqdz7omKUS46c3J6FkmzVTWpoHuLkXRNw.jpg",
-      "posted_at": "2026-12-11T13:03:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 444.51
         }
       ]
     }
