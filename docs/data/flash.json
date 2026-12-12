@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T12:20:53.861Z",
+  "updated_at": "2026-12-12T12:25:47.796Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI KATANA 15 HX B14WFK-448XTR Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0FHWLNTV9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 63963,
+      "image_url": "https://cdn4.telesco.pe/file/EL1AKZIslPRhxTwRVi38nBil_4nWqBNpuPgo3dfAXyQJdaHMMuYRxMIuoxGMPKkCNJHv7SSID5Q9lc_99R15v57ZpXcYUBzZ9BU8GkQ5-8CrHAQ2-cVHhodS7ETxTVIiBf45xv6aMFI880SUtqAgcusjd3pSdLWpoBsKRkUcFaI9pH_Lzd-LaUzpwgSTh5iV_vFhtC6VP0DzPDPb8ODsl0j8UEzPKMLKWOUjD_O9g2bYTyQXfxJlavSPIcFwqOG9aHKEVXuk5uq1xBUAImNoai19oJgQgNWK0NpA3RIFZIA8UTjx1oR1dV1-lzMRjoDnNmGlyKHHiIz_NcaDYQzQiA.jpg",
+      "posted_at": "2026-12-12T12:22:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T12:25:44.778Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:25:47.790Z",
+          "price": 63963
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo Yoga 7 2-in-1 14AKP10",
@@ -3372,26 +3389,6 @@
         {
           "at": "2026-12-11T12:50:55.386Z",
           "price": 88.88
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fusetea Kavun ve Çilek Aromalı Soğuk Çay Kutu 12x330 ml",
-      "url": "https://www.amazon.com.tr/dp/B0DXFR7W9V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 326,
-      "image_url": "https://cdn4.telesco.pe/file/ca30PDBqle-cWVlSZAYbuase6Bbad9L4v7rKj9qewJzZSsf9i9vonHrQ1waqdN2ZE8eFpDf5p1xCa7f79M0Pmq5LBP1wN-kTrKsaNpsk7FosXJrMghSJfk8uJUxiZYuzOBLuGC7_F9deUlS8n6uG0aLB9dBwCecYM4kmpsE3TGB_rNHQHT_AAq7Z7FOakjO41zyJApYQVmjhqeBRJs593WW_ktqL4GZ5um86MPUh5FgY9Z2LlcTBh7AnjfjnHyElvXM7wsBRiJWBqU4Y1V5UbTNioJOxKRs6NrCrCumrUpYFm-EGUDFjpfZPohmON8R6_XCb-OJvRMBRnZK4uw45Rw.jpg",
-      "posted_at": "2026-12-11T12:36:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T12:38:26.118Z",
-      "coupon": {
-        "code": "LEZZET100",
-        "text": "ödeme adımında kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-11T12:38:32.360Z",
-          "price": 326
         }
       ]
     }
