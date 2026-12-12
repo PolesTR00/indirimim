@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T11:35:58.097Z",
+  "updated_at": "2026-12-12T11:40:59.059Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Einhell Akülü Dikey Süpürge TE-SV 18 Li",
+      "url": "https://www.amazon.com.tr/dp/B0FQNP451J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12900,
+      "image_url": "https://cdn4.telesco.pe/file/uzuDN2RAFGF2F2K1h9YOFKCR5KXC5DQk7O6fc2wwFFEPHj-8CAXP6FUiCu65dx0kH5lZlmpBCuyDHdW7FwlGiAtfVHaHCbqjAaqvpCG1R0Va8huiMyImSJu33oKcuuURcq6SOhjcEXhH53EULrl9Ls3WFJreBbNVILYDYPcfGEREaqFv725Z-TpSsinQ8iFIT8B0mEhmM2Se6atM-LZZbj9xTx9UzNPxJMjMhH3VxVwbc7Dc41PCr1eMH-zOiRg5W9ZCZ4jaF4V5kH-00KZxsp3iqfVncUegFiI15NOQdxxv2gBGwyXNJ3GdZpjqqtgs2exwcgYphVCG1vPzvOoQaw.jpg",
+      "posted_at": "2026-12-12T11:37:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T11:40:56.038Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T11:40:59.052Z",
+          "price": 12900
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
@@ -3620,23 +3637,6 @@
         {
           "at": "2026-12-11T12:15:57.829Z",
           "price": 194.25
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher KST 2 + cloth set 3.2 Bar Buharlı Temizlik…",
-      "url": "https://www.amazon.com.tr/dp/B0FQ642SG9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 44.81,
-      "image_url": "https://cdn4.telesco.pe/file/Aur2-qIYW1H5aCyTVSms0kakRJwptVcGuT-E9xCBNn5iJ7gAMdtAoGWz3Cr8BbNfZnAtMJQKdK1NqX875ksPLFupAlg54Z-zTHUnkJfsVQC7_usIcxihazxTDsf8hniaPPTRF98-s1cNiYyaKnqVcfYe2CNJ7huwEwsjNITo1_PM33d73jZgRgB7Kw-TmYBnv_8FRZRRgd290OxkFvfiPz7UvA113_j_EVEAVj-_0vVsiaUJbj_BoTj-aMrnG7tJX2rvYo2_73AmPmYA6GMORuQRzv5WB0rauuD2qAzb3htaWCelt3zRaqQ36lJY6oXOMreGKjXWsktHA1PJKWsOFw.jpg",
-      "posted_at": "2026-12-11T12:02:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:05:44.206Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:05:47.218Z",
-          "price": 44.81
         }
       ]
     }
