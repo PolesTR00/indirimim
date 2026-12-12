@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T09:15:53.539Z",
+  "updated_at": "2026-12-12T09:21:06.253Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
+      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
+      "price": 1649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
+      "posted_at": "2026-12-04T11:18:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T09:20:52.730Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T09:21:06.247Z",
+          "price": 1649
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIMIKE JJCARTER JJ 244 Kot Pantolon Erkek",
@@ -3107,14 +3124,6 @@
       },
       "history": [
         {
-          "at": "2026-12-12T07:01:16.058Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T07:01:16.058Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-12T07:06:00.708Z",
           "price": 400
         },
@@ -3344,6 +3353,14 @@
         },
         {
           "at": "2026-12-12T09:15:53.531Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-12T09:21:06.248Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-12T09:21:06.248Z",
           "price": 300
         }
       ]
@@ -3623,23 +3640,6 @@
         {
           "at": "2026-12-11T11:50:56.607Z",
           "price": 31
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doritos Nacho Peynirli Mısır Cipsi Süper Boy 130 g",
-      "url": "https://www.amazon.com.tr/dp/B0BXCKW6GJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 36,
-      "image_url": "https://cdn4.telesco.pe/file/aoyrRG76cs0Un8VRgTWS9byRJuxq7W0v30dPhUJ-ww3iC4nQsjdHSADsHXToNaX_hmMZXG6qCC1YHB39kJW9e-iqwnANMPLs7URiVbRfTR9egKuOv__82i-1dJreWdOQ3y4sUcsEpDQ6n98u-prT4-klB-4y-AhJNRSq2wpVOxesS4T1KPbIyW25dnoGmB85Wb3UpkfR-SWdFlY37IjWaVEOupLj9O1k7lS-ZrEwcJMDtUNGwGYZJqsFxQMIGcUizAPaPZ-0-C36z9mQNnM_2U7uaPuipc2Fgvpn9Hwq5hxQTZz5lE8gexmaUDlvyCXce0ejxiNJH9-0iuv8wjSC9g.jpg",
-      "posted_at": "2026-12-09T21:05:41+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T11:50:50.371Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:50:56.607Z",
-          "price": 36
         }
       ]
     }
