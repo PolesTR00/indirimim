@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-12T15:45:53.158Z",
+  "updated_at": "2026-12-12T15:50:54.205Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Denna Spor Ayakkabı 900811-2001",
+      "url": "https://app.hb.biz/4EhQvCekYzGR",
+      "price": 849,
+      "image_url": "https://cdn4.telesco.pe/file/V9VKvZ_tcMee2YNGoBZbGjFbTgICB-vQFWpgpWwZogG4fDN_ry9CbNH-PKZqavkriyQmZRez6xpwsi4aLwCkzj-efPOpu5nmFaaYi_KoNvEGw3M5TXNi-quq1W4wNIphCbXYVYDwv12DdXI798qmashZAah5S4n2wCuFUzOvuXFhpp7vTxiTATgpNEVmhYODcKodK92mp17zKKMAvrwAS_EH0qNhlN_GrnVER5RQ7ssd8nXYaFJ8OaInSmJXgozw01C51nkgD7_Ycxig9Rmipjd9Hp5jG4df_gJPk6PptaRCdZQTTzz5QpTI8lkLoO0eLyPTnjpeVJTSTC-yJL0PnA.jpg",
+      "posted_at": "2026-12-12T15:48:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T15:50:51.189Z",
+      "coupon": {
+        "code": "HIZLI150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-12T15:50:54.199Z",
+          "price": 849
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Kiraz Çiçekleri Kutlama Hediyesi 40725",
@@ -3373,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 423
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Genoa Espresso Çekirdek Kahve",
-      "url": "https://www.amazon.com.tr/dp/B0D96LW3KS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 236.25,
-      "image_url": "https://cdn4.telesco.pe/file/WftiI2E1gFuRuNob4blPpqrbmPCEPacnypctA_4oZqC7dlyGRKTjLFQ2qneQimB6ieiok7c8XEaBp1QPY9L8w256CGV9Qy8CIhK5jpl6boGZhWi-4eDMkfXBw0Jgw2ZQiKWQ-GNWdudRvq-0bVSQo_qYdOdBpBxAvNwwRBLDa7u6FjaUjBhGWgFchRC6ZpCc8SSYfNXQWqgybtVhijqBL2YKnJ4sQDHVXJEYwOM-Yk-yrDm52uw5ZMsGDryeBr-Ycu5M0wz37KhCKINUF5w99ZCNaEbi6EFdCUdvPv4nIWBq44fjiUbJ5Ib0BzaxB9aZoCwqJhCtAIDDqMj29AcpNA.jpg",
-      "posted_at": "2026-12-11T13:00:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 236.25
         }
       ]
     }
