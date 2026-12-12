@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-12T13:15:51.819Z",
+  "updated_at": "2026-12-12T13:21:00.285Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming F16-FX608JPR-QT071 Gaming Dizüstü…",
+      "url": "https://www.amazon.com.tr/dp/B0BSLJD5GN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 90250,
+      "image_url": "https://cdn4.telesco.pe/file/P8d6BHo6FvI87BELAkdotT5zDnsm90tZskVcn3kTmoUsiWL9bz9RpFrTUv-ywvnqtyLqewCwVecTJq1W1B31gWfmzRCeul5YbfbDzIYU9mf7qCCeSLNgZPM52LBv3T39dIJyjKZkb7kzXrAWjY1Ely8jjNHFju43bIFNZ0ded5gc7rxLepg6apUJwwHInfzseyR7Rw4i4ZDyWSIrMEVu8f6qQ_5ZXiF5q5ogZGIqWK7NYTZLdwFrzS6Hxe5W4DK4ZJJNTHYB__pHw_dZaCkK8RBaHVYqDxn3oIVuiryIveLSR-qGUItxo2qvSQe19m5OtPPHv7h0v0qdVJo7CGrwLA.jpg",
+      "posted_at": "2026-12-12T13:18:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:20:57.267Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:21:00.279Z",
+          "price": 90250
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Balen's Beeauty Saç Bakım Kremi",
+      "url": "https://www.amazon.com.tr/dp/B0GHZJJB4R?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 38,
+      "image_url": "https://cdn4.telesco.pe/file/E2cTWv9ink28hdzUUQ41QOilGHfS35g_aGpjUrv1wHsOKsUg7k3Mri2vRjXO6Nrj17zR4SoD2oBViHLgGeXntSrbe5YsEjEu7Uw0LETB1q1XZiMCJ2y_2j-MCX679DGIsnO9G1oJe3xrcy1KE-xkWhTDyrzVeUqyZtUmbVkX_8GoKlQkMTpeq8DRbWCHqKvDpLgMim0lwkOVyKXibWhfxrWeuB3dy71LlvkF6t1-Ras9NL43EPynJJuHKxSkPpDqEV1pulXjb4XJ_YoBfjeWdEPjevRTJYhtiy1mXzFHpfemi04NeUNIHSgTrqmQ7gXS5XmaqNlUgDtwoaZ_WAVP9A.jpg",
+      "posted_at": "2026-12-11T13:05:00+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T13:20:54.042Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:21:00.279Z",
+          "price": 38
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HP Omen",
@@ -3357,35 +3391,6 @@
       "price": null,
       "image_url": "https://cdn4.telesco.pe/file/Cr4nhqyc7KZZiZj6xHeXqijgi6kwAFfcAiNC1RRIXZMh8Cn7BHSmDgiRsN7-L9n-8MfXwloin67cMAvNxrON__9V46JuVdTgCXKaz_-8To-32rqZVLQ9ZbqHuXEboQOC-TJ1H1jxG-QV0dn1izzfVEO-W22WFT6jlKrEbTR_eqoxS8kbiG2rW2w73AfrHD9oXgejjw8WRNWzJK8nDF6xXBAzBLnzKKUfA8_zxz673f_z0EM3vCn4-ybdIQUiNYPkbZnvFxwjUrnPErjDSnlOECmBnLK-XI44Nlw5HawUEDF6lKVd3IgYJZryslf3tI10hQnaSam_zGBGkSCZrd9c5w.jpg",
       "posted_at": "2026-12-11T13:02:02+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:05:44.638Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee",
-      "url": "https://www.amazon.com.tr/dp/B0D2BR9KMV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 425,
-      "image_url": "https://cdn4.telesco.pe/file/h__xyGAeOyPHQV1gaAZ0gjdq7DF_LAeVxHQyMKi8enVsrt8W9urqmZ98J8PpsHJZSLHgl_7g70tx63Yzv621z4GWwRD1_Q8QJzugk9PNWxoyQNygdjaisDBJ7o5n1MMEjtbmN0138YMQVpxQSEpG4tHnwRW-ee9A_67LaK-to3D1wL62XIGf-v3eWfVBA9peZ-Rb1Hg5eoirC_jRE6fVxBeLohrvFilliKXnVYgJrdUw18lrVH0IfPtZDvN5skB7ipD2bSCL_EsPHZmTTDxpRRAwypMTAF-YcweGyGi5JrlcSTMvMKPXgmAcWoqSiclAoQf8AnDBSdQvJdSIoSZF2g.jpg",
-      "posted_at": "2026-12-11T13:03:11+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:05:44.638Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 425
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "📣 Seçili ürünlerde sepette %50 indirim!",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2P7A6QPMNX6ML?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/axDeHFXlm97csDIatGw0MEg6JVdFEFNuk3rbGM3TcHipzW53-BQfe4HZiK3VW6QABp6KH3QFvm3v-wcgNxya69WDHuuBtEJayZ2DMXQWDnnSLYUMYHNGcPB8qqNEXUhZSsXgieqKO2Aci6ILba4zyc5YvptVY0SjbGcr7I8IlkfJQBIxyfppNC4nfuHqgbNFRIdQAnRC-SxsG_jzWM4oqUy6DYgJDf5j6DArGyY4rjLmEVl3U881_Uc_baAVfrugF2tnSzCQDR5zf8_nQAOsybdtIqpTwa4O06tg8pCY6kVeWlFSuy6zWGLXsbiQqvRmEvy-KunSWdgPIUiwNRcRsA.jpg",
-      "posted_at": "2026-12-11T13:04:35+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-11T13:05:44.638Z",
       "coupon": null,
