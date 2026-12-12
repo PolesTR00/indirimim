@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T16:55:43.234Z",
+  "updated_at": "2026-12-12T17:01:20.674Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150112-726a3f62",
+      "price": 580,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150112-726a3f62.jpg",
+      "posted_at": "2026-12-10T15:01:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T17:01:07.537Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:01:20.667Z",
+          "price": 580
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 379
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
-      "price": 204,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95.jpg",
-      "posted_at": "2026-12-10T15:01:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:10:49.914Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 204
         }
       ]
     }
