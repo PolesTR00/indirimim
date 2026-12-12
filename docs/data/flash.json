@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-12T15:31:08.502Z",
+  "updated_at": "2026-12-12T15:35:50.342Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Puretex Yüzey Temizlik Havlusu Pembe Çiçekler 6X100",
+      "url": "https://app.hb.biz/coZ6vYBLo2t7",
+      "price": 333,
+      "image_url": "https://cdn4.telesco.pe/file/u90gSQ0aqZNjCIabJMCweC8tJcMKBsnfslGixm_x0Yxk4HjgclLzkJ2DxIGIxtBtpcVK50Aj2yhx5O8kRXdzP_NBWfW7rhoeir_AC6JUG3ZYz6tTAuIjXTP64KWAERdwLEC-ST_fR0QDb_3DT5XYbFp2aVzibtYa_gg6IvlntUt6ftAccKqWmzU-gmOmA2peXPqyLO35KXX7k-WrztohgHl16f_2W3w313BdtFzKSuU8PZBg1-uBVMotPVcN3L74zFCA9mfTRHvttl9OFzm2mqWx0VVZEIGr5BZBchnhWgrMSNhUbImkaETpkVOymh0cPQb_uzooiWD02B7KNnn3Pg.jpg",
+      "posted_at": "2026-12-12T15:30:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T15:35:47.319Z",
+      "coupon": {
+        "code": "TEMİZ100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-12T15:35:50.334Z",
+          "price": 333
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lenovo IdeaPad Slim 3 15AMN8 │ AMD Ryzen 3 7320U │…",
+      "url": "https://www.amazon.com.tr/dp/B0DW93RHH8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 18999,
+      "image_url": "https://cdn4.telesco.pe/file/oHuQ-OHm8ObpHUqFqFyzAVbyhvW-nySyCxqcxoK3AEBDy53yLQN9Q4R0SKsCBO6dpKr-LmZIanF6hupLhWXv_086eNvC9uEWDiso09uCxBy9YGs-i3CPKNZLMC5qR-lJXfzanjOXrRGfRV8ohB7ZrjdjzCGg99lGugXozNbxd5Ao2jr84ABe4Xkpjfyw_A212jUF2HdJIKI-Os42XhoY3onAA2kpGQXVf58S3_fPtwWSULKnnH6QRbPcakX54jdUzXKewRJ22T5qNV-iK8P5bbFfU6m70SGOB3QiDyHDI6YrP_nLwzvcItcYLP79_7HiYF2VfLsI5vYix8kvHtfXjw.jpg",
+      "posted_at": "2026-12-12T15:33:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T15:35:47.319Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T15:35:50.334Z",
+          "price": 18999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo IdeaPad Slim 3 15AMN8",
@@ -3353,40 +3390,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 408.72
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hermès Terre d'Hermès Eau Intense Vetiver EDP Erkek…",
-      "url": "https://www.amazon.com.tr/dp/B07FKQ4C8V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2544.38,
-      "image_url": "https://cdn4.telesco.pe/file/Wq9bO7jCFWI5-4I4zVeOUWvHtXGGZYtBmGBMW5rQu__jtrbqPMeTeivmsG1CRyndX2_H-1GYDX768C7UV2tD777lVK8cNqO-CZc0l3L1jL26EbTlddCcfd_KtghShk1cZWeydCfYGfUNxl9RYgul0obCCPsgOxMI_uZK2wI0D4K3Ma7ycOHbTriYetq44Kk1mU5Laxv2_75oDD_FflOb_RkFT2rb7fuiuU01JDPx5BRmrYzZBWyiFHEUnFgjwu2_rjLVzy-kbss2m4arljbTTZBB7uYoWONQLIU8bHRd83ybJjthjmBucq9FjK7CCx9S94EdEsrA-_cuHkn5mt_FFQ.jpg",
-      "posted_at": "2026-12-11T13:01:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 2544.38
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Burberry Touch EDT Erkek Parfümü 100 ml",
-      "url": "https://www.amazon.com.tr/dp/B00DUVMGL2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1543.5,
-      "image_url": "https://cdn4.telesco.pe/file/R4Bi4ntDEw8Qt4HAIpjCsZB0JmfaCqqUGVQE1ogEsSCzZexgv-CEnV0UQPgORSwBhbifCDLeu5CZS4RIdf5EpPUQA6OT9HNLdEoqti75_IZteW222Mtl2UpTnnoJj8igWe0WY3GVQNpWlp20i66RUHIikHrlqhiMZOTxxJ53X4uiIAEhgde0S6aeP9VX1c9GaUKlmTtVbDdBCz48DKNOZtSj_L-P6BNDKHf8Tr1H0Y-QvNXfbv50ryxuPf_PJ6iIK9Q6qv7uDk3VXUB71OK-08NLP0ogonLqqmwXJuTLPaZlr_6rUCQdNhNTr4HIXVfvx-qT0yMv9zS4s2m1HJ0UEw.jpg",
-      "posted_at": "2026-12-11T13:02:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 1543.5
         }
       ]
     }
