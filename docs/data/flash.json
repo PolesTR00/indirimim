@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T10:55:47.748Z",
+  "updated_at": "2026-12-12T11:01:19.341Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KARACA PRO-MULTIMAX 6 IN 1 ÇOK AMAÇLI MUTFAK R. SPACE…",
+      "url": "https://www.amazon.com.tr/dp/B0CNH3MGDZ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1820.05,
+      "image_url": "https://cdn4.telesco.pe/file/YYObS2q9JOjJITtrnA8arkEFejEs2KTxSntWQjub_4UucNQTAt8NXMGmmQVAz9_3OBlDySFz6540T0soWoyZxS_UjnM4WIe7dU5vVHYOICyk6RJdHQtDfsIw6odz2aQKpnyrcbExOAARZcy4Ipvz3swY7ktyKyrPIY8OdDh5KCseg_925DQQ4DNlyegtiqhto-VSjQzjjBR85fsnRatzHcojY0xxUovp0Vmce3ktHoV8CC-0gWvez0EtI6y7UzbDXtzAqFEYtrFPJN29fsWzS3tp1Auu0aSRMbK8ryQYvc00ZGeXxZ73dhHlTdd6ziLiZ3zlRaX2BTIPKYfXIgemag.jpg",
+      "posted_at": "2026-12-12T10:56:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T11:01:16.320Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T11:01:19.333Z",
+          "price": 1820.05
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Faber-Castell Pastel Okul Sırt Çantası",
@@ -3623,23 +3640,6 @@
         {
           "at": "2026-12-11T12:01:19.904Z",
           "price": 513
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kumtel Piliç Çevirmeli 70 Litre Midi Fırın LX-9645",
-      "url": "https://www.amazon.com.tr/dp/B0845P3ZRP?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 4000.9,
-      "image_url": "https://cdn4.telesco.pe/file/WYqNhBYdHUBaKY54KFlt4abIyFFu7FUpA6pRwNiGEc057bPFXwQ6h6BKRjEqWIcCE4vUze1EseRWZYKUMLkWEBAJOdDfFyHiPz1oShT9JlPZdKP6naZ4K9KljcqvV1gv9talGP7k3ieCpd5m1W2Kjku_9hkYWLVDpFpLTNuyUi9lGhjI5D-nlj5WsFNi9OiY4JLpLQ013qUB4zHfwOoUc9PCwJHPGAHEMkEduyjDKO3zO-KZt6n1qGpu4j_Ese-SHY3JjrwcNUEl8hcZWqmk1lb5XJaAgUbBsV2gDZn7sm29YyptFSPGXiXt8iqgcCaDNBQLyAJi_H6FmeH4VEObcQ.jpg",
-      "posted_at": "2026-12-11T11:59:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:01:16.896Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:01:19.904Z",
-          "price": 4000.9
         }
       ]
     }
