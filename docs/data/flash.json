@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T07:10:50.536Z",
+  "updated_at": "2026-12-12T07:15:55.966Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DURACELL BASIC AA Alkalin Kalem Pil",
+      "url": "https://www.amazon.com.tr/dp/B089R1CMP5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 185.4,
+      "image_url": "https://cdn4.telesco.pe/file/qZJgl2E5XqhdNMBa71KGVjBpLzY8MAP7eQ0pZck3NjOkiu3e8d-dE01qfl6Yh9SeKBmX4RhvoWP5gsz4lvEHksYA81xliVosb4P-XnQBn1MfcdM_1qiyx-ZjahTOQmCw0yN6RNaOLgjZa7xJ1zcC4_5bioFXGO56MazbF7L6bsVSYN3ZRFXjarIK1d2LiNOI4pxpo56Kg-ty76oRPMVPx1NPt_Wui2pi6QbfsVD8ADIVmxjfGRwGs8uh-xintM8f46Hp3GzkxsZQF7PrSeR4bXmTzzUJxhyaiA7rEYwoeFtOv2oL7KXqBLK8fLidm6lY64MbI9DCC831IfA5Kw9fjw.jpg",
+      "posted_at": "2026-12-12T07:13:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:15:52.949Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T07:15:55.960Z",
+          "price": 185.4
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Maestrochef Stella Siyah 1500W",
@@ -2783,14 +2800,6 @@
       },
       "history": [
         {
-          "at": "2026-12-12T04:50:50.931Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T04:50:50.931Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-12T04:55:43.817Z",
           "price": 400
         },
@@ -3020,6 +3029,14 @@
         },
         {
           "at": "2026-12-12T07:10:50.528Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-12T07:15:55.960Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-12T07:15:55.960Z",
           "price": 300
         }
       ]
@@ -3622,23 +3639,6 @@
         {
           "at": "2026-12-11T11:15:54.870Z",
           "price": 73993.13
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HP OMEN",
-      "url": "https://www.amazon.com.tr/dp/B0G8LR5RN5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 57000,
-      "image_url": "https://cdn4.telesco.pe/file/fXHhEKBxipgyxWFadRnPi0u5HttGmFc0vfjqO6hKHeTcOozOf4wAA-esaGTfwIHfBVe2i5bqrzJEBOLVih-fhqKNmXcTlgEsrlbEzsa84925cCfTMjB5mR5UgXaBYK9tn4bQenM7G2dWAVX47I3r7p4ue6yrX2rNvvLp9YWgWq7RulSjUi6knIcRTAzgihS3ihyodAHJNE0VP2IjjD0wDQbDnX8_bIzw_u7STwR2Wh6QeoO-w_o5kFpXLb_ELnASfkxKie3cCr86iAoLgnWv5KmKPuUKyjY1WRV-CAbLd_GQ_0pfW43sKQcI_olqirbGsixZu9wmwRJaModaygdOcw.jpg",
-      "posted_at": "2026-12-11T11:10:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:11:08.127Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:11:11.139Z",
-          "price": 57000
         }
       ]
     }
