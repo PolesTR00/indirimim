@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-12T12:43:56.836Z",
+  "updated_at": "2026-12-12T12:45:52.230Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Ultenic T10 Pro robot süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0C6KD3Z5J?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 8088.43,
+      "image_url": "https://cdn4.telesco.pe/file/WK1tw6hr4KtnWR72eK6uFrx-jyLnyZgGSpDfG6oTgtfT5wpAyWQdJsc6Ac4lHhXVPoAdXbRtk9qbluymxSZaO9GCL9iWKmLwROnVHT5-f9k8M5D5nan4UmYGuMaqflqjG1RxCPTnKvQjjrMt19jRlI7C_JBpsy5uMWlxO1odHrPeH1wJy5YUFsrIOkKDNmeiKJKlhGosZ92zI3WvCurRDc_9KHP1T4LXb89z7plBq-LUrWmed0be-MQWzFk4RwP_FNClUds-al4Pi9AgEo_Mqd5zU5mC_NEsbqRdFISGyzviHN0KLcyqPR-SKKeBJUK0d_Amqfmegyrad4lSGAXx2A.jpg",
+      "posted_at": "2026-12-12T12:44:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T12:45:49.208Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:45:52.222Z",
+          "price": 8088.43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Fakir Freelander RC7088 Toz Torbasız Elektrik Süpürgesi",
+      "url": "https://www.amazon.com.tr/dp/B09WYZHM3J?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 4823.53,
+      "image_url": "https://cdn4.telesco.pe/file/nVZEOR3dosoi9jonP9T4YxQKaHZ6TQTeqWs_v2goePrqDllfEk9G_zwoD8XoHb_8mtFn7FtgquSb76GOzpXJNdZK012A4gqEzY88ok-SlcW5iuSVYuzwUQGVzZCnCcU4yMe5PfrG8Mls9ILhG-KMZKlvQG_8ty_lGWNer2Eh-pTzdQAVOWZoKElyf4iJ4fXqq2X9S2nrx7xZrpZUZ62WkiEKeFxvFmVR6XtJav7_Y8v3A9m7M-gPebjTsMat4DTmyVdvgctpLqW8xOm_OjrYAVQqFV1ZxpjHZrhvH07A5IOgpv4d12E1F0EfX83zJk28lNIJV-O99W8D2gMuXGaMGQ.jpg",
+      "posted_at": "2026-12-12T12:45:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T12:45:49.208Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:45:52.222Z",
+          "price": 4823.53
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fusetea Kavun ve Çilek Aromalı Soğuk Çay Kutu 12x330 ml",
@@ -3362,38 +3396,6 @@
           "price": 4688.75
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson V10 Konical Kablosuz Süpürge",
-      "url": "https://app.hb.biz/trLYmutOZxvA",
-      "price": 16999,
-      "image_url": "https://cdn4.telesco.pe/file/hG5Bhk9Mdq4F7qF8bKESdwxmoTU23o44FdXnDmvs2e7kDmDRBd1fNfEInx_zznp0xg3TQC2_gpEOh6QfO8trJNRIoz79Ykz7SC-cDrlft1zr_2fgFMBugUWZ3KCHlsKMtl7qhmHZuCjHDoBAkEWxK9fDUiO0An-Dl4wCeEnyc7HK6qzO_rPEkNQAL1ZKJENjvm9L6MJ1fBesqUdLNo9AHgZltebWjAw-r0I-6gOrGd7o_Aa5JfgMkoLG7kgrTwM8dnNMO2LIekSIpRYkB3sOPegOPbHt1AqOkCpK-1TJMfQWhY5_nJ89LHYJMQBzobWsyV5JZjtvEwbHhJ1xpOSJvw.jpg",
-      "posted_at": "2026-12-11T12:54:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:55:42.955Z",
-      "coupon": {
-        "code": "DYSON1000",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T12:55:45.962Z",
-          "price": 16999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Watch Ultra 4 GPS + Cellular",
-      "url": "https://www.amazon.com.tr/dp/B0HJB5FWLY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/aKLRR40fYONRjLoTIclvjAKVogWpzS6X_dvsq0k7iLfr6YDUHJ1bM7oAC9Of-quNBqQFhtmShdyJ1CVe9joOzbBqV-KPUe1p4geqzaXHe3dM0q4jJvvvqGumYXP3Qg8xkXwzp4LSUE4y-0847UICY8McYa9TAfyv-CPocvx8Xfm_Xm6DX6hfDTKM6J25s4k8EiRMfwCalHzZagmK17Mjlulf9MZQJpy5NhwMPXecbYkrFoskQugdsi-cdW-F01kAnjtXi3WRMJBKYTSLdI3utEB_4QrUYjsgZa0CN_rLus0bkGPd3FLCjfXTIghG8xappMqHhxAopcZOyoJpSC85uw.jpg",
-      "posted_at": "2026-12-11T12:48:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:50:52.373Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
