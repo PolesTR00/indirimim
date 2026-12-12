@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-12T15:01:20.510Z",
+  "updated_at": "2026-12-12T15:05:44.405Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/3QYaOdrqvIEL",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/dAsFkkzlA_jwAxdTyu0aZzPDsTB45Vr0HrSGX418erCfotwwFAPJno8tv9MrR1oIShxvB1z2DAvts2xboR-Zg_CCYb9g3zvqLj8snLTiOXJzDp7fwbzz_zFcZmWnMt7OL-ld42yc4lLZQVYYcKG8zIulZVw1OiqzPNuEXjnOBoPeKG4fIh9NDt4rim0zVkal5_-JtTtsP6y073PCfHYu97H8xpvnBQfZk6pqnfOlbC1bSpBzzP_VXhnTfztADd7tmM_7dZrNdUTtCPsBtKfmGKnVtHgxLtYoiE-fTPzzHKV9UsGOtxuCU5_TOBYWlmTWuZUh6npsBlBltoQrcR9Qdg.jpg",
+      "posted_at": "2026-12-12T15:01:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T15:05:41.388Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-12T15:05:44.400Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo LOQ 15AHP10 Notebook",
@@ -3364,23 +3384,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 444.51
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Simple Nutritions Magnesium Bisglycinate 100 mg 120…",
-      "url": "https://www.amazon.com.tr/dp/B0H6GZLV5S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 174.5,
-      "image_url": "https://cdn4.telesco.pe/file/v15gtsDe8k17oxoEEEd6PNaNpQf5wOLijjAUpnrXxMKYhChQveadCVtIHkerozOkvsdb0ShF6JJMD7WEdfwx546dE0Y_0LAVlOudoNKUWlNGNjG9glUICUTK_2_vO9XQ2RYan_EDroTLtYyH4rHOm2SnAJ3KEnZaw09urdqFGl_iuOtLEOUv1rajD9pVYLZvfoeiowKeuyituN_8HxcIB-dMpGMoB2MqOzEIYsyH0JPEJzVXTqG9B8-usSWQKN1azL_4lF5qx2lCxOxEQqyfkx8xk_hk0gTSPFY24rKsPMg7mTE2VQAP0dgnYxQvjQRsRw7OyCKWKyKXWMKrJaKzXQ.jpg",
-      "posted_at": "2026-12-11T13:03:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 174.5
         }
       ]
     }
