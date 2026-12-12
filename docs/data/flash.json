@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-12T13:46:04.271Z",
+  "updated_at": "2026-12-12T13:50:52.270Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KIOXIA EXCERIA PLUS G2 2TB Taşınabilir SSD",
+      "url": "https://www.amazon.com.tr/dp/B0DRDFQB84?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/iVz9X6CM1H7p5_FO520L1_JxKubQj23EPXFEPBoYVxS-WELCZm4m5wG4cakqBFknvNYyj04rRWjVzkF9EHGeNPFZViEsX-YBfyMpVS9bjnS2SoqgLK3cHrZ5O8L29FUKZR8lMjhTtAA6xu_ljdt9CojsZ1McS_Re_Su_s4b_XnD5U5Pe34XmFZ2OybodVSlZKGdeZBEuQb-Yerb_YQ84fa75h86t4A8IKV6TpNxk7GBXNKOWoc8MsaqVBRt-sMoEvZFgURnSG3soucfnP82v5G8jgPwxa9jJwGVfPmBNrnSYxr7uhf5DUmY5lbYoNhrXlZaC5Khl2itkrfSPv3aK7g.jpg",
+      "posted_at": "2026-12-12T13:49:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:50:49.256Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 1.5QT Vakumlu Termos 1.4…",
@@ -3374,23 +3386,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 49.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Extra Aroma Espresso Çekirdek Kahve",
-      "url": "https://www.amazon.com.tr/dp/B0D97NR5G6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 242.02,
-      "image_url": "https://cdn4.telesco.pe/file/U71YkUpcARLGxHCBCjMo3ZUvuL6lIL4whPVgiPPY5ijElTm5ivMzVFhDnEy5VVfYYBHM27boSfUrj59NaS2v4IMht2G7_whiPU_u273Raxij6JRA5aCQHScOQNBziiDfaedVMY9NEWDN6THLmwjwP1hiyirG9gXW_2Ic5jaGU6557DX-hIe3TqaykacdX0FKFjYAgIIjiDI1eXJu_Y5u4fya1YozyKxXUoAuQtSL3VbHQUSK43O6TmP7WpW9H1gNlf1r3fOpEN7SoO8wbmuvJAktfjB3WozlRinC2O65kZAX_yTdCVj5JfanqIEu51a11QkrUqpFwnFd3LCo5CCb6Q.jpg",
-      "posted_at": "2026-12-11T13:04:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 242.02
         }
       ]
     }
