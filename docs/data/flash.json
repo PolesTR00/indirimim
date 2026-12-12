@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T09:31:10.479Z",
+  "updated_at": "2026-12-12T09:35:44.699Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T09:35:31.432Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T09:35:44.693Z",
+          "price": 1290
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "DJI Osmo Mobile 8P Creator Combo",
@@ -3623,23 +3640,6 @@
         {
           "at": "2026-12-11T11:55:44.987Z",
           "price": 44.81
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Şeftali Pet 1 Lt",
-      "url": "https://www.amazon.com.tr/dp/B0091RAHCE?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 21,
-      "image_url": "https://cdn4.telesco.pe/file/lpyYkbINu8h3DVy7s4W2p8HGYRenQcIetm0nOjrBN1bYUcSORkYM1VfBu1BB2nGN6oMJkGCtxXyTOlnWk8tOOrW_oK3Lx29L5KiL5Zy7kQyfVpddzlqd1ywarRFYk9zdp7408iwkS3ARo5_Kz2uCJ20XaRRJh1LRBtgi8b9niLYrQkb_CrZ20qjgeG0GbkUC17zQPTsmblOMDwdPYCDpnkErUcwAitWguH5i-JM7uBzs3cZBzlGTcMBIte7VXo_rjd9fgvtkDfWtIims-NKtF7CWL6tXjnf6QsV7-_sIOlhH2TiYKaPFlM_4YGKJm6fJmYmDjksMFehr50Nb1P0o4w.jpg",
-      "posted_at": "2026-12-09T21:05:14+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T11:55:38.747Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:55:44.987Z",
-          "price": 21
         }
       ]
     }
