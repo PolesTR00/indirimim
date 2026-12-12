@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T17:01:20.674Z",
+  "updated_at": "2026-12-12T17:05:48.778Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
+      "price": 204,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95.jpg",
+      "posted_at": "2026-12-10T15:01:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T17:05:35.643Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:05:48.772Z",
+          "price": 204
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 3307
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
-      "price": 379,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
-      "posted_at": "2026-12-10T15:01:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:10:49.914Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 379
         }
       ]
     }
