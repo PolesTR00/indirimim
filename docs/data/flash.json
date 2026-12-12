@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-12T12:10:52.930Z",
+  "updated_at": "2026-12-12T12:15:56.428Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE AERO X16 Slim Gaming Notebook",
+      "url": "https://www.amazon.com.tr/dp/B0GYFLQV4P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 73993.13,
+      "image_url": "https://cdn4.telesco.pe/file/kAqcHKfAtnWxAB9VYl2Rs1ya7p2FBOi4GXRycC2fViqV22Gy9ucyhNQWdN2VMmYM0ORley076ax34-vTCb3BRGr_Wz9rc8M3xe0hhAEO-sUhL7lq-p1IhyPHqRzTrA3-5kDhA_vRxW2SCUfN5e_KDRP8xrzmualRpy0x7OJB_NgbKwtEenSeLVB2TNlwqkJngp_IjtCRth3DQQQ7RjzyPc62jGYeHgXohNgF8HONYg6W0tP88LA_E3SK9GUR8nFdttjtUk0G4aMjDLkhAEqrPLyV4NwY2gxgpFSme-v7wLpwJvVFttG9Qxm6cOcB-iFZvT6DoKckuae0A9CvjcecFg.jpg",
+      "posted_at": "2026-12-12T12:13:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T12:15:53.410Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:15:56.422Z",
+          "price": 73993.13
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "📣",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/opaa5TznO9aSkZ7-tTMyx0O5ZbU9baV0dvoRBhMdn5xbEp40gWfJSWNY1k6Hpl5S7YAqGeJEF9qgcvd1OSlGzqsPWGH9SjA9emUQJ9D2Y64nWReIYL_bWfuu6951cSpTuIXGiBwDucckyIhalLK6Ryef16kd1jLPKXafUyvTu3v3xxfiJDecP5aCdyCzHyDQwSzH-a6EpBaeof2hElZXGOTrEQWGNIzf74i6MQUNoTCS6uBfSuPi_focSAdLX8roJv5aAgW3kh_xsVaz-N2sVs1tfKs6F2PjK21vVDCM-GIjpthdP0ienn-E9RkCgquXznE3JaqJjOXe9wkxFlbQvg.jpg",
+      "posted_at": "2026-12-11T16:12:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T12:15:50.080Z",
+      "coupon": {
+        "code": "STOK100",
+        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
+      },
+      "history": [
+        {
+          "at": "2026-12-12T12:15:56.422Z",
+          "price": 300
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HP OMEN",
@@ -3361,40 +3398,6 @@
         {
           "at": "2026-12-11T12:31:09.295Z",
           "price": 350
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
-      "price": 224,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
-      "posted_at": "2026-12-06T18:49:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T12:30:56.098Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:31:09.295Z",
-          "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fisher Price Imaginext DC Super Friends Işıklı Ve…",
-      "url": "https://www.amazon.com.tr/dp/B09P9PDLX2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 999,
-      "image_url": "https://cdn4.telesco.pe/file/k-qzUa8kQYf1F5oc0WHyl0q93bmcq4JW_FLzVPuuFAmO0h-SBEuCW5HlHVDWPQFSkfhiTsuhGpeYijv7xUHOWmCoZD-UZplv_mRG3lcfdSbIcpwfhTgVQ5Wqri5qXrTrNPU-NJoH-BJcwjvsSWizuRT8pxK1thlbxwTnd14LAhrN8zjyLK9Tielmwoht2geIhjzz3vVQaltsCXB_V2YUSeUAFFAc45hYmoVuEZqtS8xeu3UxgUDiuVE2zE_Dd1CeLf0BrYan5VSTZmCAK0uhkpPaVOQBys-9qEy0FiL5AC2pfAxgfN2m32VAsDdOIm6v6Lt3wWQXLoySyl6GiiRnbg.jpg",
-      "posted_at": "2026-12-11T12:20:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T12:25:49.040Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T12:25:52.057Z",
-          "price": 999
         }
       ]
     }
