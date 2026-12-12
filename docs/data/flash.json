@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-12T12:15:56.428Z",
+  "updated_at": "2026-12-12T12:20:53.861Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo Yoga 7 2-in-1 14AKP10",
+      "url": "https://www.amazon.com.tr/dp/B0GLP5XZJR?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 65422.94,
+      "image_url": "https://cdn4.telesco.pe/file/Li33yJHMs8CuRjjeXBMzLjKgbzBHseLPjuxqwgeiW3xacZIDi5k6gc9c0kRMFphcwnTNRJtCH-3p412PJCs-sD-HP516fhTQPzhRtmFkfiyXMIcZOWVRTAIvFJA33wfnvNMWg0eZGpzgF_GQ4SDoMuJuhniCtuNDFTInl9YM5RvmhzDdqHLiOivzjwJpzcO6h1jfQ0s6FiCBTjdIvlwJvJOepFxZPYayEO3GwGbcoYhmXFXdxXcQS7EqyOIRPuLhTDuBSMnlZp1AbFVTFDakFLejVf1KmUx0-Y_xIVLmPsaNO1iJkZk9Oe9lMBLd-I3wFCwBmUIv8laF56YXkEJLLQ.jpg",
+      "posted_at": "2026-12-12T12:19:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T12:20:50.845Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:20:53.855Z",
+          "price": 65422.94
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
+      "price": 224,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
+      "posted_at": "2026-12-06T18:49:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T12:20:40.726Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T12:20:53.855Z",
+          "price": 224
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GIGABYTE AERO X16 Slim Gaming Notebook",
@@ -3358,46 +3392,6 @@
         {
           "at": "2026-12-11T12:38:32.360Z",
           "price": 326
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fusetea Mango ve Ananas Aromalı Soğuk Çay Kutu 12x330…",
-      "url": "https://www.amazon.com.tr/dp/B0B5RHBQNB?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 390,
-      "image_url": "https://cdn4.telesco.pe/file/b6vVRG2sTEb131f7BxduCuvUOq4hjeqso5DqePoqPkOLibmbGnothRPotSKyVIHm_ySKoYx9lhawgyPLIosT1dnusMNZk2ERIIw9h3qRTsvciYXfcc75iMU8SZ_4_RsEqYZyDcG_UenOdhRvw_M_D4s_kVFHQXef989bYXRHGGxWvjuSh2CVQ3lV06WYvq4F4v5buVNOAmBa4hZPWs_YXbK2bPwHDQO6L8ubNbBKbBbO0MOvApDxfRhjIV6QwFA-YZcT7Gf473jUf3T7Nqe3PlnGSPuE7zIRzctbCJdpAhXX656RBSxx01DP_zIDIiQTm7oJeHZO_0VCE7twFekiYw.jpg",
-      "posted_at": "2026-12-11T12:37:03+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T12:38:26.118Z",
-      "coupon": {
-        "code": "LEZZET100",
-        "text": "ödeme adımında kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-11T12:38:32.360Z",
-          "price": 390
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Balparmak Çıtkapak Yayla Çiçek Balı 600 g",
-      "url": "https://www.amazon.com.tr/dp/B07D8Y1K3C?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 350,
-      "image_url": "https://cdn4.telesco.pe/file/gVybvcI4IKFFf0d_THk0GqNrWyGmqP_le-t3uuYDsY_HIWY_tqpcnbT51TABIb2QmeY684LVpPhh-MEBgM9ZLAcp5F51XYkqOIW9QT-YbHtLvDyWpyKHv4RX2Espru19iDh1s8ByqDuH76QODg1ukwBv86YaF0ot6NchZQASq49MGU3OdKLJ9IIdPKpi6r7yf7KZqbi7Bno1jEiS0x_X3g3gFYZU_oT0CfbKmnG4KYNINiE22FbyZTQMOKWdwAzVxJH_b0KcVhp4GZ1q0pd208MopnyKKgRZL-Ope3KUK42ncbgvX7fiC9m38awHjAu0ql3GB8Xo0BMd0jPCQxRFdg.jpg",
-      "posted_at": "2026-12-11T12:25:55+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T12:31:03.042Z",
-      "coupon": {
-        "code": "LEZZET100",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T12:31:09.295Z",
-          "price": 350
         }
       ]
     }
