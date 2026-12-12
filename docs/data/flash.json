@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T18:05:49.616Z",
+  "updated_at": "2026-12-12T18:10:53.929Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23…",
+      "url": "https://www.amazon.com.tr/dp/B0G5QJKQBC?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 939.67,
+      "image_url": "https://cdn4.telesco.pe/file/Zc7PAGruBWYR_tWsWWast2Cs-8NReJUBSk-hVmj9BqfNKh_IXIXq1GE33Ty-7PCnQldqlpbGpW84U5W8MpOGiRO-GxRKlFt_ax8stnrgctvovXp_qGOOx6CTLuWjUS2rAWGlEoiPWGDiRsi8Cd4j5fpg5P_E3zsm_Li1PTGTazQxkb0SbLyGPyHiVb5NE-jy2S40rNs8spCfhkX5NbszJdUhg38vlmcziNENqdnfPXpgca-abwQo6RxhW2ppQhH2XHr_dyZcAk6Y6au6WtC27ImZIXbukEX7aLggKcLfpAp5uwk2Y8NlEizw-vKYXlpn8wzqvXW4KJAkVk_Jyl2Cbw.jpg",
+      "posted_at": "2026-12-12T18:05:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T18:10:50.907Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T18:10:53.922Z",
+          "price": 939.67
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Simple Nutritions Magnesium Bisglycinate 100 mg 120…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 82.41
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eyüp Sabri Tuncer Kolonyalı Mendil Japon Kiraz Çiçeği…",
-      "url": "https://www.amazon.com.tr/dp/B085W4781H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 207,
-      "image_url": "https://cdn4.telesco.pe/file/XTDSif142u27nuvnY2EmfJ1ZaDYn2EyzDM63JAcQnkMkvegV6GuhYThBz-gnHJ4DqCWNySnXvSrtugaIkLNqyl7RAWV8Hh9_JOeWYMn8WPbUxLHgRcI7adBPU07WDPVFxFDAhaqRjHKcB1T0JWdsfd3p8LHy6_McpCLqKI-GW83SaT5iOvcocUyzoOu6OvhDIWbRtoguDwZLVx-BA5oSRZWFUeshEXrI4MiAGkayyB-1DDHQmRGOAJIPzlRzzD9kbNCq1nN_4RjjAGI2OGgq499OfoVh3Fw0jYIueW3E1AtMcTI2_QZydeOUY4Om_EcapvcfeGNrRdrx-GPiTvDDPg.jpg",
-      "posted_at": "2026-12-11T13:10:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 207
         }
       ]
     }
