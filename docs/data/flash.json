@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-12T13:41:04.497Z",
+  "updated_at": "2026-12-12T13:46:04.271Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 1.5QT Vakumlu Termos 1.4…",
+      "url": "https://www.amazon.com.tr/dp/B0FQV8GM9D?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1282.93,
+      "image_url": "https://cdn4.telesco.pe/file/DNfBC_dWmyw-Dwhdo80A11sMBJSHZ7gQ4-P1pivSAxY9EMUMKifyzyg7QBlQyXMFnR3yFgl3Z5r4Nw_TvK19fXHo2U_qf63Fx-emhloqyHk9cRnglDCShrDkkH5hubQfoLe6hDIFv0kkDPWCZpEXYEfeoHX41R6e8VMN38Ww9cHn0MmQuews-c1x14tdXdJV1st1b9Kio_DV5R7SFYfGHEiNasn4La5Cnvl8OuFylihG4p7cjoBiRk4azacsmZM8I9-kyc-9xfy52tJpfdkcAWnGRqr3mUjjL8JEdElfZPuLCqnwoQ7rguGxnm7swoV2AAWAhhQMG7LDZ-Q7R--MFQ.jpg",
+      "posted_at": "2026-12-12T13:44:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:46:01.253Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:46:04.265Z",
+          "price": 1282.93
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp Pro XL Portatif Katlanır Kamp Sandalyesi",
+      "url": "https://app.hb.biz/uduh5uq2zOQd",
+      "price": 553,
+      "image_url": "https://cdn4.telesco.pe/file/mhwzO-roePFv0fyuv-LpBgVifzvPe_qoUD1QmQMqNFv95eXQ53tnmheoaZzTA8gWIje0v5x9NJUzAAkSd8pqhBLPrEkrRdvBxZ2K-sHKMeN_Wb6C4yI0k0IYQhEBwQWzUN90rOZskzRWCGv6b2sMbt9i9gbnzkGCDUYgBOXj2zWejgIHK_3gNKEW5f41onvvD9UzN4cCwfXeMIf8_zYo14ujVia5lZRGhr_qSb0j-VhAzmO2IcVTOBB8qGmgSTq7TSoBuHmyusFGcFrbmsJrjjjTylQHn3YnjIWjlvNAbEA8JRMKg4E3N0olm6BNQ4FPWHci6owq_cKXjPK6PpsmyQ.jpg",
+      "posted_at": "2026-12-12T13:45:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:46:01.253Z",
+      "coupon": {
+        "code": "HIZLI150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-12T13:46:04.265Z",
+          "price": 553
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI MAG CoreLiquid I360 360mm Beyaz İşlemci Sıvı…",
@@ -3354,40 +3391,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 242.02
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dior Joy 90Ml Edp Parfüm Kadın",
-      "url": "https://www.amazon.com.tr/dp/B07GPSHMHK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4314,
-      "image_url": "https://cdn4.telesco.pe/file/YH94nEuztoXyeIv0B5vV9008gNvrcbLY9VmlYr0CBz77FKJmbkYqg-shP314WqcD-371tXg0sSPQf0J_gu882Ju-bWFwmImTJkHSYnQnwyKfwznyOkGSTsCefPhNX7YmjqPvHZ60swkO5UVdb5H4SYvtD4-yGlO-Ev-WxGF7n4939l62oHNG6SWadbExNWQ9owV9-7KpycOknHFfQme-iojAzp5nAKa0w7eZuD8a4Ka0RXxq23748g7zWyn8J8Q9JaWIVfa0I1X4lI1wMcmLdxyGd7ux7kOn54NUpLjD4RC6pjbu_MhkqtlrUJHTLrEikKvH1LsI8iE9Yl56zzCPig.jpg",
-      "posted_at": "2026-12-11T13:04:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 4314
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sobo Cam Kaplumbağa Bahçesi Filtre-Lambalı 60x35x25",
-      "url": "https://www.amazon.com.tr/dp/B07ZV5JX46?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2182.5,
-      "image_url": "https://cdn4.telesco.pe/file/I9kATzhW5ZyB1cVBIUTq9ddbQxkFaldk7-RgpUy0tIpqbqAWOyOnMg0j5C8BHSe40Rl3AOUaeexEFLYdMF3dkLZGgYBdc4NTAwiPGfV1q1ybXXqQY7ND25SDw3diM-s8RH33cQZ4J8epZnWsVbhg_rp2ozd72E72JehQw-eCl9iZPcp4IKszQL0LrVHeVJozcqxm8kWiegd5xN06-ZutQtr5msBA59fQP0Y8xHRokUXHSrBunAcwVxf8bMir3nGNMOkIWCi1L4Eas-KHOUL0eLPHv9bf0MMoe2dlizv-5Cznx3eBYKuGXOS7Gw7dcgzThIyzZFYLk0vxuiQK4vdQig.jpg",
-      "posted_at": "2026-12-11T13:04:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:05:47.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:05:50.873Z",
-          "price": 2182.5
         }
       ]
     }
