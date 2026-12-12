@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T10:33:05.213Z",
+  "updated_at": "2026-12-12T10:35:47.358Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fairy Platinum Fresh Bulaşık Makinesi Kapsülü 50 Yıkama",
+      "url": "https://www.amazon.com.tr/dp/B0GQYVWJDV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 399,
+      "image_url": "https://cdn4.telesco.pe/file/uK_j5ILai75puBQKSW3fvDI1YvIoyM9ZWGOBFkcbt1_LDnD_Ph-23pRh_fQLw2HsH5dYymQahzx4CCjBrr8uDXuDeF1s3HR9hRqFxFXHhBCWSKOFH76NRO2nxhYt0mUzTk8pVxr2zYr8j29Vs9gAGiXZupkmK3w1CIfAni14YKgmczb3Jcacg1C2d_xRUTyPGXpGALq8WPw3pwNUF5NhSoCJ0K-JfLMiz59LSc19sTIKY6MjIlDtct4b_05DT6IRJKzgL54waSobNTqYnf8NafzCnVRPAtz44n4kkDvJVHVH1g_qG28gz_Ql0kQMqSfTJZMuNYPXjI9bpdwgPGvehg.jpg",
+      "posted_at": "2026-12-12T10:33:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T10:35:44.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T10:35:47.352Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "DARDANEL Kalite Tonla Zeytin Yağlı Ton Balığı 2x140 gr",
@@ -3623,23 +3640,6 @@
         {
           "at": "2026-12-11T12:01:19.904Z",
           "price": 664
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi LatteGo Pro Café Aromis Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B0FV3G645G?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 34308.99,
-      "image_url": "https://cdn4.telesco.pe/file/Na8BlwWqUg8PDf4oZwWHVHwObnPFEhklJPNa8ReM_ofBqfp13UXscIU-dD-xJgvdXr5T24M7oEWZ2q9mYKQKuOTvKpdAwZ6IAfSGqyXyfA7pBzVoSoQbxpDxVWVmN4HrUXMcdiQH_LhaZHjHkR6gcdCOYM_AdP2FPHXhlzgVf9P2wL__iAWl6SJPUIw4nyybFLrb-OR_Cy-a3TjN3VjVWOGeC5L6kC4uZFVNo5IXjUu6E3ONPOdGF1GrYLUizZmmL3XNJ5hk5JiYohzSov9JW0JCyXxl74wNgCX0Ozm8dsLhTUz6PhGLbektIxKuEfeGwUbBhgxGWIRGn-3Ff03DfQ.jpg",
-      "posted_at": "2026-12-11T11:54:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:55:41.975Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:55:44.987Z",
-          "price": 34308.99
         }
       ]
     }
