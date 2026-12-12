@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T09:05:58.982Z",
+  "updated_at": "2026-12-12T09:09:03.980Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JACK & JONES JJIGLENN JJORIGINAL CB 815 NOOS Kot…",
+      "url": "https://www.amazon.com.tr/dp/B07NJ7VYZW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1110,
+      "image_url": "https://cdn4.telesco.pe/file/QSpLatYDqUnCKaKcNyY1vwhJypF4b_ft1Q1xSBmh5or5HxGm13j0C51aS8CxkTZhabA-6ec6KFhTzHRRgLe5T9UoAJ0FUY88x7hVzahOycbbTRnpPxaXhNOzRqMF71ZF6DmXNk1jjrxKiAvrAoVL-_zwAyi1sOCe1a9imhikOeLnj78mWYV3ji0fEOHF4wD1kQScCuca7cjiMrsZEIIKELybLWmim3NpGtKVdOz7TAgajC4LWiqHjvk4iUKWQ1Q4cvCWjnfbcCwhJeoMvqjbstZbRlm5YdQqI6LOG7GFyEXRVWXDY82kBIF4rFA0UJPZEnHiiQE7nL-M9dF5d2ZqEg.jpg",
+      "posted_at": "2026-12-12T09:06:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T09:09:00.962Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T09:09:03.974Z",
+          "price": 1110
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo LOQ Ryzen 7 250 16GB 512GB SSD 15.3\" WUXGA…",
@@ -2914,14 +2931,6 @@
       },
       "history": [
         {
-          "at": "2026-12-12T06:45:55.044Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T06:45:55.044Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-12T06:50:50.531Z",
           "price": 400
         },
@@ -3151,6 +3160,14 @@
         },
         {
           "at": "2026-12-12T09:05:58.976Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-12T09:09:03.974Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-12T09:09:03.974Z",
           "price": 300
         }
       ]
@@ -3617,23 +3634,6 @@
         {
           "at": "2026-12-11T11:35:45.719Z",
           "price": 42
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Calvin Klein Archive Jersey Crew Tee EU Shirt Kadın",
-      "url": "https://www.amazon.com.tr/dp/B0F4NX7NQC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 463.34,
-      "image_url": "https://cdn4.telesco.pe/file/AmfhkXp5Dpq88KT2hWSRcN0BuFFpKhUiZ1TG48h8gO4ERWEcg7HGxZs3wkoqfVloi1bHDFSUO8VGdvEUlpObxFYc8V1bounrTka7rR6fRXY-YdiK_JRBuPGI7IIGwdf04bS8gG7MJggvHyeXF7d5ZgviGtNlRAtIksMdb74jjOOINtHTZsU6JCZHvTvHWBU2NFZgxI2XWC5xKk1jR6sxm1stFchovcDO0dq4E9IAaudANi3CSagdcN_ksAgsSVOyEkvAV1uRl6a8JexN2QwUDudQdT2GIcquT4P5PWvR8QRLGl90383knPSCQ7jHPUcoVJKMUUFuOY7oGAwoQxYoxA.jpg",
-      "posted_at": "2026-12-11T11:27:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:31:05.124Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:31:08.136Z",
-          "price": 463.34
         }
       ]
     }
