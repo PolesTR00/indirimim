@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-12T07:35:46.225Z",
+  "updated_at": "2026-12-12T07:40:56.137Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo LOQ Ryzen 7 250 16GB 512GB SSD 15.3\" WUXGA…",
+      "url": "https://www.amazon.com.tr/dp/B0HCZ4NQ68?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/sh5y935j07MXu0z0qVIct5xDhJaF0s1LSg_NWU_DGycBSMsc35daLVkn5K2Wh8d9-Qwn2NrneAt9JVXx8xIBIJ_INYUjBamRaOrIqqMw43X6LyGIwEI5VKa_keAWDAlj_Lty-89Tmu9UNB0uUCzOQfNX3PjE3sUajI03jDgEHgcESUXv99mwTr8QWHqQPlfp3bYnc6riBlj-kxiwz035KCEj94_WT1BLi32AM2WWT9gYEelWzrYB0lJrXql4Y5z3oCRyca301KUAOMcnPaR7PRJYfPunHPMvocRLdsWV7e4OdamA1rW88gkvykys8kojLHUUCqY3Hk0l7Z7z9t4QGw.jpg",
+      "posted_at": "2026-12-12T07:35:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T07:40:53.118Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Old Spice Captain Tıraş Sonrası Losyon 100 ml",
@@ -2902,14 +2914,6 @@
       },
       "history": [
         {
-          "at": "2026-12-12T05:15:55.480Z",
-          "price": 400
-        },
-        {
-          "at": "2026-12-12T05:15:55.480Z",
-          "price": 300
-        },
-        {
           "at": "2026-12-12T05:20:56.080Z",
           "price": 400
         },
@@ -3139,6 +3143,14 @@
         },
         {
           "at": "2026-12-12T07:35:46.219Z",
+          "price": 300
+        },
+        {
+          "at": "2026-12-12T07:40:56.130Z",
+          "price": 400
+        },
+        {
+          "at": "2026-12-12T07:40:56.130Z",
           "price": 300
         }
       ]
@@ -3622,23 +3634,6 @@
         {
           "at": "2026-12-11T11:31:08.136Z",
           "price": 463.34
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ONLY ONLKENDELL LIFE REG SK ANKLE BB TAI855 Kot…",
-      "url": "https://www.amazon.com.tr/dp/B08BG4DGLV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 491.02,
-      "image_url": "https://cdn4.telesco.pe/file/OnHlvW5vqU3vVgMMPYn3HRPDXHkbX5KfFHbKEHWHEoBSBSpqBilko9GtBbV4Ar__bcMEVHv9bUxeRf-CCLBdRpmsM1kiX3YlUFaCjLAgOYAvQcgFMhPX24cferQalU4pgkdJMQ7UcBXSnoOZtAKtQX9wK38wWfI9BbABS6yw9Xj-HdalV6qRHTsrvLk_UDgcytzp4IyjLPm-4Vu1SiF13k-h4Zu67_LNvWJEoHkUVTXmtSmiFSH5TWJ1z5eowyZaU1rIGtmDgRe3DtX0uPcKzo236K4veGgyRIfDclosIv1LcvRG3bzIz-HwjNABrAGEM2ce_qO9mNAT5IefB6t22A.jpg",
-      "posted_at": "2026-12-11T11:27:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T11:31:05.124Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T11:31:08.136Z",
-          "price": 491.02
         }
       ]
     }
