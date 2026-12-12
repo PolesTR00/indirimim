@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T17:05:48.778Z",
+  "updated_at": "2026-12-12T17:10:57.179Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
+      "price": 379,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
+      "posted_at": "2026-12-10T15:01:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-12T17:10:43.519Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:10:57.172Z",
+          "price": 379
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 2484
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Burberry Hero EDP Erkek Parfümü 150 ml",
-      "url": "https://www.amazon.com.tr/dp/B0B8NK58YZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3307,
-      "image_url": "https://cdn4.telesco.pe/file/gT7dNDr8qfKzjrLen_f3T5QqfJF1nnSH01_8ZsOp7N-mVi8VdNv1sTeEJLyJvSe3V4Ivl6zzpaJMtBO0j0h8f07exC9Neg-beiWYhk_1Gs0thRoccHWwTuCDzIWaE7vnyMhXRucne_LFMmAnXD43ur-6eRux4dZJurqvSAmSMA7sVnTFXZt-WllrgqmhDmctNrF_IiJG1XeP5vaDMVfODDNQYUkV-THyBhtpgTJjnzmHIz9ziadFcQiI8sK_53-0ICQDDBrm2l6A8UAcrAsl4BHQi86GNSwphmVa3APpYOZrmHt6BrEDrDLwekMUZ5bVq7exEfGjLGQKBq_2T9zfaA.jpg",
-      "posted_at": "2026-12-11T13:09:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:10:56.954Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 3307
         }
       ]
     }
