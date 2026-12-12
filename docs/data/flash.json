@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T13:05:44.497Z",
+  "updated_at": "2026-12-12T13:10:53.881Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming A16-FA608UM-RV016 Gaming Dizüstü…",
+      "url": "https://www.amazon.com.tr/dp/B0GGQR4KML?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 55289.99,
+      "image_url": "https://cdn4.telesco.pe/file/iyaOqMOIVNeKHj5YfpQWf_ScqEMsRSIcn1YcWowMw9BKNxbfoVJj1XMpYRK-zoo21ByAoe5ch5ny9wEF4bKZz-ZbSV_WTol6mhAcn_yXlKkKZUNrwLX1pXyyywFVp7dM8xGeii5QwVcn9NUuxPIeA8SjfrcYyAxeZWC6QvSy6bxg4WNP1sIwvFBkmbH0RF2SOnoHmrO5na_X-WB367CvGMj_Pui3ofyXpFv_B4LAUS6UMRiC0YsIEqX9UicTlCvFGlPYUkjr2Ai60fCURq-N0K8cjmOMjW3r3ikI5hM0tdVWRo19ZvqP3f3qDvHLwvKjojPrYj8jKEjTkvoBs6jwgQ.jpg",
+      "posted_at": "2026-12-12T13:08:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-12T13:10:50.866Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T13:10:53.875Z",
+          "price": 55289.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GIGABYTE VGA NVIDIA 16GB GDDR7 RTX5080 AORUS MASTER…",
@@ -3371,26 +3388,6 @@
         {
           "at": "2026-12-11T13:05:50.873Z",
           "price": 38
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "🎟",
-      "url": "https://app.hb.biz/uALI9xuC8POH",
-      "price": 400,
-      "image_url": "https://cdn4.telesco.pe/file/RbU5FO8Yih2wPd4gVDfeQh-Kzb-EcdkRINkl6SkkpWKgomxK2RA1cpWt46ifek4oyKc56_lrA2EA8GvuxDOFcgc7M7EIMDCn4frFJUSJ1U7HupzZVajJS_tFEO_LxkXFczxDlx4Jx2qfNc7fgEbf5vIpziSHTn1Qj4mlLdnvrhv0FKjphxBTOPeKPqzfEJt-hcQjV2I57-UBJOADloa0G4fVFTYdYK094dYYV5SZvyyIMpnGt_-GifKHrLYtrHIG2Tofqzzg_c3om-0eBMi3-VmfcFnA7kD0OqUJKg15FX3eYhrW1HxG8-DC6EnyvsWRxdqXV07Xm75zw8v_nIYnWA.jpg",
-      "posted_at": "2026-12-11T12:57:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:01:25.769Z",
-      "coupon": {
-        "code": null,
-        "text": "🎟 HEPSİBURADA İNDİRİM KUPONU 🎟 ━━━━━━━━━━━━━━"
-      },
-      "history": [
-        {
-          "at": "2026-12-11T13:01:28.781Z",
-          "price": 400
         }
       ]
     }
