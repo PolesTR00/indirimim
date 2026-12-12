@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T17:10:57.179Z",
+  "updated_at": "2026-12-12T17:15:57.703Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Burberry Hero EDP Erkek Parfümü 150 ml",
+      "url": "https://www.amazon.com.tr/dp/B0B8NK58YZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3307,
+      "image_url": "https://cdn4.telesco.pe/file/gT7dNDr8qfKzjrLen_f3T5QqfJF1nnSH01_8ZsOp7N-mVi8VdNv1sTeEJLyJvSe3V4Ivl6zzpaJMtBO0j0h8f07exC9Neg-beiWYhk_1Gs0thRoccHWwTuCDzIWaE7vnyMhXRucne_LFMmAnXD43ur-6eRux4dZJurqvSAmSMA7sVnTFXZt-WllrgqmhDmctNrF_IiJG1XeP5vaDMVfODDNQYUkV-THyBhtpgTJjnzmHIz9ziadFcQiI8sK_53-0ICQDDBrm2l6A8UAcrAsl4BHQi86GNSwphmVa3APpYOZrmHt6BrEDrDLwekMUZ5bVq7exEfGjLGQKBq_2T9zfaA.jpg",
+      "posted_at": "2026-12-11T13:09:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T17:15:51.361Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:15:57.697Z",
+          "price": 3307
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 423
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hugo Boss The Scent Parfum Edp 100 ml Erkek Parfümü",
-      "url": "https://www.amazon.com.tr/dp/B09NS3DJY4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2484,
-      "image_url": "https://cdn4.telesco.pe/file/iiEqUYrns8RbDX78e2aP5zYZwYoBbp_dAY4zymgrpmIQfkepNo6iNqC6NFnhzEnAv6ekoONoIXiWyZbQaOJ7pbjFU_sHxCFhyaoMQUWdHFKgCx7kHx6oD9iY_fL9HPJ5k0AeguPF7Curp1iMp0eM5BtSuzYQkHnj5wQofOsPC_MN1s_LPwqLBMaCSBXJK_auYfDIZupNKqDvJ2CyLp2OOU3c_Y9op6ZF2koy4LIUMlHOtn9UmF611vCx67_HCA_xybuQaE9UW3XTRxjJv0DY5iAurRFC3lzwRe0TD7Ult9WPJQJdCYVF_rnOv-TxvL09Z1DDap7O6Lhx0cFeQPMWNg.jpg",
-      "posted_at": "2026-12-11T13:08:58+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:10:56.954Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 2484
         }
       ]
     }
