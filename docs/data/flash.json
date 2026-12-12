@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T17:31:04.411Z",
+  "updated_at": "2026-12-12T17:35:45.703Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Simple Nutritions Magnesium Bisglycinate 100 mg 120…",
+      "url": "https://www.amazon.com.tr/dp/B0H6GZLV5S?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 174,
+      "image_url": "https://cdn4.telesco.pe/file/s4pDAA5UuANHhzJTJj3nJ2kB0Ql8vvLzR2GaRK5PVIRli49tpMY_JM0KqIPN2lKw_X2M_NxBflvkFd7jKdZ9SHkkTkfcI3Tp2lH0AjAx6dxvQmbApaI9K75eBmX0XU2lF3RvQGa_HPWuiwEnsJ9u3lTghomvJ7Th_trXWVp0hJrSnRuy_nRk9X0c_lzDYizpLfNY7f2pK_LL1VJ338LLTerolGgmzMKQ-VuZUIXs2LphnO5Hk8LNPtFG3jVOpUmgJOD6M7I6W3gLMd0jJxzbgs_A1kwch3x6mYgTI1dDc5mZ7K8JFLZlWUUzishvo_KFuzDIlRs2CWAyACfqq2Nspw.jpg",
+      "posted_at": "2026-12-11T13:05:46+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-12T17:35:39.389Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-12T17:35:45.696Z",
+          "price": 174
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Alberto Taccini Nepenthe Kadın Parfümü 50ml 1 Paket",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 207
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis İnce Pilavlık Bulgur",
-      "url": "https://www.amazon.com.tr/dp/B00Q77BPSG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43.96,
-      "image_url": "https://cdn4.telesco.pe/file/vvzEg25_CSWRk8Nu831pBwO0EgZKdRkJggRA0Ok_qswXlK-e1R-vb0ZB75e80am8hoOGNm39uoV5y1F6_wa6t43PiN6KUgovmrXPUe6jQDY1QeoHrsELddrzVtjo3RDxZShEvAwbo4UgOj_O4FRO8nyjHuvzVgNmQQWjZsSBe8JAyXrBLOXhiafk_6EG_p_nT-4ZL09XFxCMXdc98zjCldDZCavgfDrxY_UV21F0yB0-nrSuh1bX9GTPjPU2wmMfgcczmzJhD1QFTm9QXBr92A6bijhF2nwm7YKaEkgisFcqoYeBGwHCEaqgLSsAOC71G5DMDWoMi3MjVF3DDnAVdA.jpg",
-      "posted_at": "2026-12-11T13:10:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 43.96
         }
       ]
     }
