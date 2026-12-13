@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T07:55:45.308Z",
+  "updated_at": "2026-12-13T08:01:18.188Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KOMİLİ LEZZETLİK YUMUŞAK ZEYTİNYAĞI 1 LT",
+      "url": "https://www.amazon.com.tr/dp/B07H75VVFC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 292.11,
+      "image_url": "https://cdn4.telesco.pe/file/afur1C53uoc0PDHnq2OVz9Vwm5h-6eZa8k1n4dOyB7xRJaYe2IC9xKpgFAe3NBHdcnpEMxuir6uAk1uOTAz2u0jXahrnzDA2zHUUCsuHvDLgGuAo9dEKJAlLkYtVZHDaRsvduppKSz2DbZKAnxOg_xPiVFdCoH97HR8f6NuGUNT8_Q_p36juArkw5mAVfnQtB_BYAnLdCW6vZG_jS1_75iHa936mfBayA39Au34W18-czvW_2fAar5AhOCVpGS8o2Bcf0Y9bVsQyur9OaXEgr33WaOpPaoPPWJ7gWj7BvMZXPz6QAXz2LevdlwqEnXOfAVH-Jm8CGPLTcCm5hzyyWw.jpg",
+      "posted_at": "2026-12-13T07:56:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T08:01:15.175Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T08:01:18.183Z",
+          "price": 292.11
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Oral-B Diş Macunu Diş Eti Bakımı Derinlemesine…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 43.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex Multi Temizlik Firçası Orta Boy",
-      "url": "https://www.amazon.com.tr/dp/B0DWT39B17?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 136.12,
-      "image_url": "https://cdn4.telesco.pe/file/MzWRt1-pp-rm25Kr4P25wm2GG1CUJtpycN_iFDAIxpTtUClFAtajS0FIg8YjoTLWsaAyvSMjHcPQ8l8nxiBAYd6u6r0uYl8DGAQp5C-vHSps_8VP2urEz5AmHRPi7kn_ieM8Pi-7e-mcMAqiWbv4zKtqTy7qrSxy6aCaIaRfsbPRsNIXEJRP3KQsJln8h10misSiK_PuUKUHfETgYkzK9-3JpAftIPlV5HrueDxoRYkTjzb6gERiMdUBd5zitBK3s0frrQWWt9xV_scQQ_rStsR0nv75AUMUNtk7bRRFOvi29O96jxObnRGr5Mhe4Ai44SRvFzbVf5TYNjwaslpe3Q.jpg",
-      "posted_at": "2026-12-11T13:08:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 136.12
         }
       ]
     }
