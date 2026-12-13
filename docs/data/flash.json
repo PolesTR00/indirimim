@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-13T16:45:52.729Z",
+  "updated_at": "2026-12-13T16:50:53.677Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/wy9E4bSTaLt1",
+      "price": 800,
+      "image_url": "https://cdn4.telesco.pe/file/lyxUjs-3tBmzr3kBaioY_IYYcLVTsmu7tHYg1RJBpzow_GF6fmIPbdAdwvMuQSK4Ee_IDeUlHa67YebLMZZlF76xUPalxD_WRydJpz3lygV6Bng4ytuysiDxae3sV0vNPl3sr7G-HykGgV9xZB0ndw9VlW1685eUiWPYckgPcDjV1BVKkp8CEXb7zGHtb72owz_ulGrXOBGQB9nHOXZDwi8QMhafNrx_L4WUky_eo7bVJGIyIIuUjjcfAeAowofculmZeyIeCKmEOhA34nsjxrLohPSHfeLZTkemz04kCD7Ci_pnCgqNOcjJaWdHI1n0yosjglqlnmqaJ214OnoW8g.jpg",
+      "posted_at": "2026-12-13T16:47:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T16:50:50.662Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-13T16:50:53.671Z",
+          "price": 800
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS DUAL Radeon RX 9060 XT 16GB GDDR6 Gaming Ekran…",
@@ -3382,23 +3402,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 1284.66
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "K-Paw Ki-LitterBox Akıllı Kedi Tuvaleti Beyaz",
-      "url": "https://www.amazon.com.tr/dp/B0G13V47WQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 9989.46,
-      "image_url": "https://cdn4.telesco.pe/file/ddas-tHTqSnauwV69x3Dr-bMSwGc8lW_wklOs5VU3gEAjF69LFxe2-28BbXVmIKlUpu0wJYZI0Z8LsKvxqRdiXAkujTzHRAJJ_A_MMtv0LfcrvHdQKKbfA7wjvrEp9WZiqCRxujOZDaQx4BkFDx2Di-z7gNYdoihe4qnmsWLPVYvyJHkgmH-bcsh519lV8y9LQJ-DGeWXC9sLeKWomwN5CkvEwjSowXcvr9_ymO1p3KMiYZyY2btXrVnnPOo4afYClQhGSjQr9ZHwrfxMU2E4ATkE7KwO22VRJ-evGYlG1jyypeI8t8i0t9zPaxG92DS8zrCQezVa1Qb6Ko0cN3jfQ.jpg",
-      "posted_at": "2026-12-11T13:06:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 9989.46
         }
       ]
     }
