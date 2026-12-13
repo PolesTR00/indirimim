@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-13T16:50:53.677Z",
+  "updated_at": "2026-12-13T16:55:46.934Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/oujpvTyEIuQS",
+      "price": 900,
+      "image_url": "https://cdn4.telesco.pe/file/cfMsW-qwAXuJnpkh-7Jy8t5BI4KRcLfpyyI4lb3c2CEXcgnsl9-TKOyOwpHhutkjDIBZpPiKrNwpDrK3_Re1sXelguJsOzPmhOLy5nIrGkAYxtoNYxGiQv8zOppJ1ZlV9VnGX5_iflMO7oh_c5u9jSyZ5O4ylM_uYRPBO4uGG1nfkdkg0bAvMdYmKH7mPEOVZVE2aqd-lco4cSMinyZSTRS2OowzjRWeoTV1rmbnGewUqbTYJ4N7Z8aBsejXvQARjRKpiBGk4PICJL61L3GVo5eZJKMzTY4tu0fgSO4umdnllKFgS4fWTNvn51C8gGtuywtbabhfo_miqo9ZHdkWJA.jpg",
+      "posted_at": "2026-12-13T16:51:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T16:55:43.916Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-13T16:55:46.929Z",
+          "price": 900
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "adidas FUKASA RUN Spor AyakkabıKadın",
+      "url": "https://www.amazon.com.tr/dp/B0CB1N1V9D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3094,
+      "image_url": "https://cdn4.telesco.pe/file/jekNmTfB39x00D4Ld5tcE7VzlVVjQgTG5bB0Iyi3Hpd24IlAAzcqbGTSfmwzxTwktNW6VbxhSkfjpQqmcu2AHq60Na_5NKS1_4Mev_he5pzJk2MSkWuBv-YmxILzxOLjL1BaGnXF3zzGTqx8DLMS49YwXIi2iqe6Et3jodSqpT6c_eaanP1zlIZ5BqeounSIQeM1fLomYL2-sX6x_XJvXC3BbGSE2y_w5-hJ9fm5XYgsFRMHAsx_uILaQgVM8-mzkOtooJjW1USQGpayb_70RXKs_hoRv4B78LlpPPzmL9PTOheCrA1pi5CZ3oRXMUu8mHVAe9EDejt1vPPqFA0LJw.jpg",
+      "posted_at": "2026-12-13T16:54:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T16:55:43.916Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T16:55:46.929Z",
+          "price": 3094
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "7a6 Turbo Boost Şarjlı Hava Pompası 150 Psı…",
+      "url": "https://sl.n11.com/n/vDHBPPf",
+      "price": 699,
+      "image_url": "https://cdn4.telesco.pe/file/VvBQ1SvVNCoiIKXHyBcQ4T35UOGgaXu8_6SAJH_hHw6r56FiYWaDeOFXPktUQl21Mnr0ZZ278rUTatk8yqmiEV73KZdX7E0ZXaT903Ohg57yudsYRADW2Ib8wLt4Sq7irp2Vx6nBAfjfeHpawVDwNDTSt2VIZF7EJKURf7bPkLlHIHVC0kpFAhmYKBXM6jrf3xApbAbE0KrBLYYTbTvT3oB2h425m2XMSwWi2B9dwLc0xc0jBUbZsNR3B9cA9Rzr8CxYK6F-YSRSRPcEk8PK3gYaGm1gT0LC18jPxO5GBrAQqd2HvAmJHzhmqZBGFkvzpFJmnM0F2FGKC6H_eSBsIg.jpg",
+      "posted_at": "2026-12-13T16:54:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T16:55:43.916Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T16:55:46.929Z",
+          "price": 699
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "🎟️",
@@ -3351,57 +3405,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 117.75
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Trio Move Çikolata Kaplı %33 Hi Protein Bar Çilek…",
-      "url": "https://www.amazon.com.tr/dp/B0HHMNW93T?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39.39,
-      "image_url": "https://cdn4.telesco.pe/file/TvGFK7xyY1FXSFhv-OnNyqBFo5OxjdL5gJ3RYhJz7pLDCnPnTKzPuHIt2QJ0AaqeQkCwXn5-Ms5S-0DmOAADB7ZNg67GKiiWJlb_f0b-CpA30gZlAezkNHe8dbVupw9bfgT8Sqx4fNb8c-C8r_umHYHNbhAk7oJm4EO7txOx-qkNEveftAP6I5_3-Cd6YIH8zDXPnxzm_ghMCV5jN5RiKwx3qqNooKaV8TCUqvnUdc--wOQwiic9T_nNJ_oDcdQv-uazSnQOw0a6Dfte60thwkKp4JeSRBduzaYaBRP14ckd57dX4ynsr4_i4S1UIc1NNlLypgqIvDEbsBHtBvPOog.jpg",
-      "posted_at": "2026-12-11T13:05:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 39.39
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hardline Nutrition Whey 3Matrix Protein Tozu Çikolata…",
-      "url": "https://www.amazon.com.tr/dp/B07HSP9BK2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2783.33,
-      "image_url": "https://cdn4.telesco.pe/file/PqrVt0vM_iTgLXlB7b-l3loGnLQbSarTh_8ZRcEG_oyRamjqYqXIdb7gOqHfWj6BRrR78DRQr8f4ttbIratyHvNiMfU2bqbQA2o1E3c7vzlSGWIHxNeuCn-EwgZaPBKKfezRsME5xp7U4oBZ8JrvpwdZRGDVMl_pH1YSeIt-M9jhypnJpz0ef2eZiXZh4T3ka-WSyryZdc7u-bZ2amf43I4cWHigH452KTjfkLtEwpmFLQfgVdbFEVP57Oa8pqMN09vzLSmcIFFTxPvcUBu9zMrFtzyH7bm3BeslTvEAtl2tcERkPuDaiDmBUFXBqMerH9dxxpIxUJ9Zeh5mVgBPKA.jpg",
-      "posted_at": "2026-12-11T13:06:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 2783.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex Wondero Otomatik Temizlik Seti Yedek Mop Hediyeli",
-      "url": "https://www.amazon.com.tr/dp/B0GK9S41LV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1284.66,
-      "image_url": "https://cdn4.telesco.pe/file/WQdsCwXnhbyka81eGpEJDR4gHIctIC3dO8J_LXWrNhj6SZaMB4OJCGz2iPFKm3PGW4TcyyNj4c4kKGwKZCLPkiLJhFndhLb2Y8b4Z3tAajhAu2kJdirohVVAZK1WWuD8Wc4GWIgu5jKGvxr72jBmR0KbxBDMGjQm_P6rWBhRLSm1l63Wl9NZ1ral5f64b_9jAXlAzNSbgFVrzgwv_zjDINodtO3j2LEM0nS7r2euMnWLNieU7sAo62QgFkO-VB-LlLrQvq4M9B_61ScapHr17nRYnaiH2bK2LHeUJO4nImOPLInsS5iqTnWNPueC3Z9NTjcQhcZtcGJfj0IjWJlFdg.jpg",
-      "posted_at": "2026-12-11T13:06:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 1284.66
         }
       ]
     }
