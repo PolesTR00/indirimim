@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T10:45:54.055Z",
+  "updated_at": "2026-12-13T10:51:00.033Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS DUAL Radeon RX 9060 XT 16GB GDDR6 Gaming Ekran…",
+      "url": "https://www.amazon.com.tr/dp/B0BYZFH47F?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 26073.73,
+      "image_url": "https://cdn4.telesco.pe/file/vWahR-UcwysPbCLa165kGbyCR99qqwb5SlYYixLy_H4Vi0qh5TZW4Waxk56BQXfspD9r6S0Qlzh57XiWUnx12wsMx7tZK68IpGZUEDrg7u7x7nXx6J5rm63NeMm1SBxy0drJn4Y_mSxgdfgxWOAlrqq6MkRbCFD9n09fKF8f95v2OpNW3sYpncp-8dVwduuxWgOuZ4KxPZHr2k0-AmOIxLuK2Z2jOUzIXRvEwB8yiAuZczjPzmIAmP8pqqHKmlI-TJoKxYjZ-xYFGTbxU7ur1n5tu68lFbaM-cF0S_cvRYt6kdQc7iSCmnFVWEhakbpkVz366JRgFx-hAmmHZ27vCg.jpg",
+      "posted_at": "2026-12-13T10:46:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T10:50:57.019Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T10:51:00.028Z",
+          "price": 26073.73
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JBL BAR 1000M2",
@@ -3382,23 +3399,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 9989.46
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lindt Excellence Dark%85 100Gr.",
-      "url": "https://www.amazon.com.tr/dp/B00PQCABD8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 224.5,
-      "image_url": "https://cdn4.telesco.pe/file/K6ezc87g7RoLazW2O8hVrzpNZP1-HLP0IDxKcVVdxt8OX_FMkCaErMA1uPyopzth_A3Fx1ZE_6MghEqxsvsFZ98NTueR47Bbe4bV2HVx7fHS3MH5pwvFLaYeJybX37VdixRC_HmjDTZ6iLuBYd9mgSNE8NobM6Jwe-wFRKxVxjGwSP-_cLZr3dIy6mAxIdgaGK-NkvCVD8Un223W6VHNNXBr5MW8JAZM7Aq95nyBENRhKtpM2bRYXGG9qToEdEckaP6-5qiGH8fq9h_-UQBQ-qJU_5Ee6Jy-9FQVoFqOrKujjk6xi7EkroCN2E-slt0FFaa2LvG5eYq7CpGbTfp4og.jpg",
-      "posted_at": "2026-12-11T13:06:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 224.5
         }
       ]
     }
