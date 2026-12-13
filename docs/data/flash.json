@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T07:10:55.059Z",
+  "updated_at": "2026-12-13T07:15:55.355Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Einhell GE-CL 36/230 Li E",
+      "url": "https://www.amazon.com.tr/dp/B08WBH3CDG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 14728,
+      "image_url": "https://cdn4.telesco.pe/file/cvpXNgHdB9wb6yewly-B8PIDbghkOdtPp2K4JLZ6OF3fggOVtlcF1A69q7DDzeKVblDuSSC-zj9fhzMrtd36VexM0cdTc4zqIjDAJWNzZXgOTr0Gtmag9Gy8ZtfT2LDLqzXxF8nWNPdXsW-dy_qOkGCIlDuzPe964f0-xR_6CYJvJ43Q1yDOFoOPpCQfqWk9NKI23z3AvGa6a0DM5qq7FSPLoaTeLVMoTcDNWwiKwCRMqh78597OLQv_bMvTaM_33Gjwie90xCSiEsZV9glIZgHNXq05f-a7k5bmSVWQQO9uJTyBNmmIwBUlOD7VGJwJK4t4GVeHvgH2vOmLj_o5gQ.jpg",
+      "posted_at": "2026-12-13T07:10:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T07:15:52.333Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T07:15:55.348Z",
+          "price": 14728
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KIOXIA EXCERIA PRO G2 2TB NVMe SSD",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 3958.07
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eyüp Sabri Tuncer Çeşme Limonu Doğal Zeytinyağlı Sıvı…",
-      "url": "https://www.amazon.com.tr/dp/B096W5LDGK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 561,
-      "image_url": "https://cdn4.telesco.pe/file/pHa3-NG6IpHYNAcNjuvpEK5960QRDudISMyGYAL4qBX7htVv_3d7u7q0sqk4ZUiBXQp2BDzXAgObdxP1M5PMXF3O3tS_0SAFYxl5J6QYM3o0rPxOuoP1MLhVADM1CFxjoMpWuDBM5VFBteWTAcH8nzHFWE7HnuOfLMwI0Ie20JjIMIlFlwt8T6MwtCsR6KVLQ1FW8PTDOpIv6FMIYdv6pS_SEphIefMOhCpR0JfPOkP2dRphitCjqXzd9LLInBYf-h1iFbA_g6qfUIcJnsLBBpksQ_Wco_ZBGs6ixfc4BGjPyn1Xa94pYcNETDogM0ORiOj3v13UVL8vaVpHvXWmCA.jpg",
-      "posted_at": "2026-12-11T13:08:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 561
         }
       ]
     }
