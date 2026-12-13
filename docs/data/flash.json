@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T06:55:44.331Z",
+  "updated_at": "2026-12-13T07:01:13.125Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Gillette Blue3 Comfort Kullan At Erkek Tıraş Bıçağı 8…",
+      "url": "https://www.amazon.com.tr/dp/B07PXPWG2D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 239.68,
+      "image_url": "https://cdn4.telesco.pe/file/AdpAMQRzMvg-DHxXb4U1yX53B20JzyBINq6ZkhyH58-cF7o3AcTolzeb6tqanaFW_Nd_kQN_48O4YswuLy9iwKbzWIgWge5khR7IAv0EggNCj6BcR_UvWjZ0GJ-tXOJW9ndhhO-q9oUDJlY3H1rysEuasZK-GO4hLMa9AJLTUSMIwDGnpxAnl9MYEacYDrvmvE3Fim_xbAHdul_XDccGl-Ys1OuJV96RnzRl07l0jyWNx4OSYYDKkX6qxOOS2TKYFEuGX9aWpAzJGlD5dyNpyTHMDTOo8gwu7vJItA8HehUAAhIEwlv6gMu7nPby4czTNH8tLO0sT1ORGaFBuVtnpA.jpg",
+      "posted_at": "2026-12-13T07:00:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T07:01:10.109Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T07:01:13.119Z",
+          "price": 239.68
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 531.22
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Baby Turco Doğadan 1 Beden Newborn Bebek Bezi",
-      "url": "https://www.amazon.com.tr/dp/B08M54TQTV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 82.41,
-      "image_url": "https://cdn4.telesco.pe/file/i31jUwFyPBqlwlvKp7dE0O7lp_g1NR8_GB3j-uWlKH0_JXGcCntbcF8oioKsdcPAKSr-2GPhAQCO7tmuUsBbbs7IQqruR4S_n7K4KOBxh0iEVYhlYs1lyB0IlxYv3d3jzR-fbmnHE5eQhLFYQGzQgfEfTuJCV2SlWfB4YnbEp1kQBNHQR7zWz3Hep96I3udHIKUA8u8FOMUsbc8jXWsEEeuX-JAQvg2ybHX9paao6Dt32Fx-BthTb92VEZVgf3EDdQ4mQQO9hFgvwyP6B80H0rMjUu40SUuIvI3idX6QUc46jDDNUeGUaJsDhxxa5CLsfxseoepndh3kk9a_pcm8eQ.jpg",
-      "posted_at": "2026-12-11T13:09:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 82.41
         }
       ]
     }
