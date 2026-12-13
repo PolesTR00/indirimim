@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T19:31:07.580Z",
+  "updated_at": "2026-12-13T19:35:54.499Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Acura 9080K Koldan Tansiyon Aleti Türkiye Menşeli…",
+      "url": "https://yakaladin.com/firsat.php?id=20261213223451-2775b3cc",
+      "price": 494,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261213223451-2775b3cc.jpg",
+      "posted_at": "2026-12-13T22:34:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-13T19:35:41.100Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T19:35:54.491Z",
+          "price": 494
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Acefast 60W USB-C + USB-A 2 Port Hızlı Araç Şarj Aleti…",
@@ -3394,23 +3411,6 @@
         {
           "at": "2026-12-11T13:15:58.089Z",
           "price": 249.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eyüp Sabri Tuncer Doğal Zeytinyağlı Köpük Sabun Bodrum…",
-      "url": "https://www.amazon.com.tr/dp/B0C1FMVSXC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 174.5,
-      "image_url": "https://cdn4.telesco.pe/file/kNFBM4_IH_1dOjpo7r8ly-5RIoLdTqyBVTgZ8EX9uvGgtAT-9Yfk-1JoyKz73eY2iCDsO6NAlBCgYzRUAsu2L2WKhOIwemf2hR5wSKxxKbCPGFWDbBo71vl6x-U-pqjvcb3t-KCVuosRdw41BGOw5I9fdeOivXH4gpKMCuCwmzK8gx87Ik-7xrlJrTG_h6lcqTwCM0Ol3Kzo8IC-06BJa2MW7mtpAPhbYfDdPaTPWJuF9i9InJuhP2pSASWka8kVQVwpeC6mEZJizhaMnH0uFihM-0gMr5En5kQcQm2JMUysk9ONZjwf0pg48wn54GYjaGMsJZvdAfSETU0Gw6kULw.jpg",
-      "posted_at": "2026-12-11T13:12:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 174.5
         }
       ]
     }
