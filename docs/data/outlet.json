@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:15:27.101Z",
+  "updated_at": "2026-12-13T14:29:07.360Z",
   "products": [
     {
       "store": "troy",
@@ -164,17 +164,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myya3zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-kot-rengi-638621787663910748.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "MagSafe özellikli Beats iPhone 16 Pro Max Kılıfı",
-      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-max-kilifi-mor-gun-batimi_216355",
-      "price": 1799,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfu4lla-beats-iphone-16-pro-max-case-with-magsafe-sunset-638621745155282808.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
@@ -657,6 +646,17 @@
       "url": "https://www.troyestore.com/iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-siyah_216700",
       "price": 1399,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myy93zma-iphone-16-plus-icin-magsafe-ozellikli-silikon-kilif-siyah-638621786775914003.jpeg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "MagSafe özellikli Beats iPhone 16 Pro Max Kılıfı",
+      "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-max-kilifi-mor-gun-batimi_216355",
+      "price": 1799,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfu4lla-beats-iphone-16-pro-max-case-with-magsafe-sunset-638621745155282808.jpeg",
       "availability": "SOLD_OUT",
       "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
