@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-13T17:46:00.348Z",
+  "updated_at": "2026-12-13T17:50:55.072Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Uni Baby 3'lü Çamaşır Yumuşatıcı 4500 ml Çocuk ve…",
+      "url": "https://app.hb.biz/iH4qh40vPQWO",
+      "price": 321,
+      "image_url": "https://cdn4.telesco.pe/file/RmkrcDH_96D7DDVEhMNHhAERHdOzi0wDSW22ecGQdre_nY2Vopxoi4N0far4P28kLTW3CqYqVDEV1yCihcP46VyEHJLFkvONIlld606ukru2U6E5fEbpNUAjLrOXiQ7ddJuUiKicOZbqkICangT1cWZEmqGHfyH_yUTdD6y16cJM1ZAEgUdUeGFqSIBUpY16NPNO8-SXLWViHQoBvoA9Fk5kmQEBej6ekCLCYPTzqy0YizRQpuSJvVw7n9u95qa8W_YTCURTgmmq6mCBWAvO-T5oaonLqaYKint1u0FBtaB-a2Uy6dwS9MIu6zdevr2a_55LF7ZgYL8No0Q_8gXiig.jpg",
+      "posted_at": "2026-12-13T17:49:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T17:50:52.057Z",
+      "coupon": {
+        "code": "IHTIYAC100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-13T17:50:55.066Z",
+          "price": 321
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "The Humble Co. Diş Beyazlatma Bandı",
@@ -3388,23 +3408,6 @@
         {
           "at": "2026-12-11T13:15:58.089Z",
           "price": 1459.84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Schar Chocotti Glutensiz Damla Çikolatalı Kurabiye 70…",
-      "url": "https://www.amazon.com.tr/dp/B0F5SKQ8PW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 113.32,
-      "image_url": "https://cdn4.telesco.pe/file/Auw3-bt4UdrNSyQVLO_bk1Dgmj1J3Yucwm6Qe-vbuKFdNZ5VoqZdvxiSziTYQTdEinLD5G2lW9xD-HAfHSynrXLXnwKpLeLhwOp8wfrbJXQc1Mf0tO16e55ijZrTnyefa7gSSKwC_m1Rm41aksx3opq9NIZeYUZrfm1e0-qCZbTgGQPOwWOuqWhY3UZUv2xlwz3gjPQG8JqWNn9WWEkfxfWN-mI9uV34q3TDbReyxA8Xu3MimB4qgXixjYFjDRKwCVsdBIiyQBdqMDaegCD3qmgoqWGhrM1QecWo4T0zJnWtU2e0i1N2LtU4ZrGVCgKxc4WpSYIMKk4NGwpK2w8p-w.jpg",
-      "posted_at": "2026-12-11T13:13:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 113.32
         }
       ]
     }
