@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T23:05:46.884Z",
+  "updated_at": "2026-12-13T23:10:53.484Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sığır Parça Etli Yetişkin Kedi Konserve 400 Gr",
+      "url": "https://www.amazon.com.tr/dp/B09BJ1FYSM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 33,
+      "image_url": "https://cdn4.telesco.pe/file/KXBkf1dRAH5DXrLwl58l8s0YuPAqH71DuwtRnGUyXuxETeJSnIxT9s4Ok82Ai4t35t563ho7V6V3skyoMy6V1au8srNFbOrbUIVYEZd-BFUoyV1abseAcKtawj6EuLvVUNOWUSNs1j4V6CkmMuSkoh5QqF_gzbGayI7eYNFQd96Zs3kII5NNsRWzrWnKy7A2lds7Kdv-rQLLm1XY1_SsVaKuSRO5RWu9Y4yVgmLFA5MMLrA0ewU8Pmyas3RFC3LgXpLSOY2bZ0e0x7Fe4ZDo9_4t9ZMjiQbr4ysqlpuXnB7glLvf5abf_8XRP3Eb5y8kamVXNcd9LOarWDPQS2pNYw.jpg",
+      "posted_at": "2026-12-13T23:05:37+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-13T23:10:47.232Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:10:53.480Z",
+          "price": 33
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Milka Çikolata Rüyası Tablet 100g",
@@ -3389,23 +3406,6 @@
         {
           "at": "2026-12-11T13:20:53.689Z",
           "price": 7289
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 10000MAH 10.5W Çift Usb-A Çıkışlı Powerbank…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126133039-9eda6f9e",
-      "price": 369,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126133039-9eda6f9e.jpg",
-      "posted_at": "2026-11-26T13:30:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:20:40.528Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:20:53.689Z",
-          "price": 369
         }
       ]
     }
