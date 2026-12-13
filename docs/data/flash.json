@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T17:01:16.703Z",
+  "updated_at": "2026-12-13T17:05:53.855Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Anisah Bolivar Espresso Kahve 1 KG",
+      "url": "https://yakaladin.com/firsat.php?id=20261208100111-7dd642a7",
+      "price": 650,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261208100111-7dd642a7.jpg",
+      "posted_at": "2026-12-08T10:01:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-13T17:05:40.253Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T17:05:53.848Z",
+          "price": 650
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Levi's Original Housemark Tee Tişört Erkek",
@@ -3385,26 +3402,6 @@
         {
           "at": "2026-12-11T13:15:58.089Z",
           "price": 371.36
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "The Humble Co. Diş Beyazlatma Bandı",
-      "url": "https://www.amazon.com.tr/dp/B0FPQV3HDJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 290,
-      "image_url": "https://cdn4.telesco.pe/file/Mr1jPutMMstermy8FQyu2fUgdpemO_sVp0s78eA9_5No3IZ1GcX9fip5QtanhcO2n6jU6DwC6AC4JLsCFQh0SZRtlvHCzr133hKVAPx4tWIRb8VCsEVGN2n9263NgAJsb8X6t52eH8hIn5Oh8zTzEWCrLl6WEBr8yRD1P-HmyU302UEiah_YxekggYaYichfJHacKH9IiPmzf5cuCnB0tAHqVcPoYLGzGmj_yRCx0PCCe4EAcDfOkRR54QNBM14irrgN5OXuxhj1fWRg-GpmfNWoCu__Ot9tf5NA9zMKmoKYSyqYc5idi87gNtCTuZBllCVcy7VbsZwgjtTICXbbsQ.jpg",
-      "posted_at": "2026-12-11T13:12:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T13:15:51.819Z",
-      "coupon": {
-        "code": null,
-        "text": "sayfasındaki 250 TL kuponu kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 290
         }
       ]
     }
