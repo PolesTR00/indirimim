@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-13T18:05:50.400Z",
+  "updated_at": "2026-12-13T18:11:03.804Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Tek Fısta Ultra Güçlü Yağ Çözücü Sprey 900 ml",
+      "url": "https://app.hb.biz/D9CMkzH6yKwU",
+      "price": 63,
+      "image_url": "https://cdn4.telesco.pe/file/DePQTazKqX3vaJwClb2eGo-CTQv9biUyVfgvSTPz_GpfQmf4F9NR9RJ0jMOJN3yfJPDxmC7RpesuJdjD2F0JbCB1GrqjG_9xYSLiddb8m-9ks2Tm8uWTMTcgQ61vWj16phYU-3uJ4aUjT5SZvE79O72ZNt6VKE46BrcWwbjoCDOT0xFRPWSn_7xJbPuSDpa-P6-oqjdCcjiAx3nXTSviAaDJgWsbj97X2jw3EIYLl3crajuBGgT3XhIK1q05kG_3qJZv26ecoNnBue-26kI3OGggbqV1pDuIcPeC5sQMwSeTqgW6d6Q3RB333lPYe7UXzxVwoa-3D3f_4K9LBk27tw.jpg",
+      "posted_at": "2026-12-13T18:07:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T18:11:00.786Z",
+      "coupon": {
+        "code": "IHTIYAC100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-13T18:11:03.798Z",
+          "price": 63
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uni Baby 3'lü Çamaşır Yumuşatıcı 4500 ml Çocuk ve…",
@@ -3391,23 +3411,6 @@
         {
           "at": "2026-12-11T13:15:58.089Z",
           "price": 1367.52
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "adidas RESPONSE 2 W Spor Ayakkabı Düşük Bilekli",
-      "url": "https://www.amazon.com.tr/dp/B0F335M1P9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1459.84,
-      "image_url": "https://cdn4.telesco.pe/file/d-LSPmGZolJOs3njTRxGyx6EEwJ6uor5BxwbVlw19VWKGfCL48Rj2-QDeGudVuIGH_w7Pll14vVgpPw9cj6r-k-h4i0X35_QYRFDO53k8JxUXod5pTBJaUuzVj_jIMGl4eUfE7_HmuJQjL_Prvj3R5cMCNITswGfGXhkbYcix_2R4BEsTZtwrRBf7PmWgQz_GZ1KH1oFgzvr0YfQM3WhbGsRo0asLvL0AoMCvU0TVQYz_Rm2Ja00JXrVluG9HodLUE0HvyLcsxsLGFL3hXuJDe9mRFzFq0yuUP9xpLbIygJc-nC6ohjdUhOoSw01rgvYGupQpV2lHW2nfLqekjDhoQ.jpg",
-      "posted_at": "2026-12-11T13:13:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 1459.84
         }
       ]
     }
