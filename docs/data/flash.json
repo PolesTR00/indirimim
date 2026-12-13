@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T07:05:42.545Z",
+  "updated_at": "2026-12-13T07:10:55.059Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KIOXIA EXCERIA PRO G2 2TB NVMe SSD",
+      "url": "https://www.amazon.com.tr/dp/B0GD5Y8XWG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 19183.27,
+      "image_url": "https://cdn4.telesco.pe/file/VHdrkOdRQkKtPyTm-B2g5p8umAw_yfVqr6BKHZ8Lf91ZWJuY4IlJL7I7g_12gyDvaKuH8zW-Mioo0sBXrn5RmPa2CoNh_squdG0qfnRyn6K28cYAB8T8rVukIDeT1wb9tfO-5yboP7e_DX2pEXgxlDpiIStvSCdmln-zimGeTopddoktvFj3MkEqrpv_XKT9MwtQhXD3RJNDBCZGsw0jbo2flkiADTMxxBNOB8ihhb2JiiaJXB6SaLZdShilnIa59pERzkj-wE1VuvYW-7BlCshQKQuZuQAr108sC368ZLbHlBA6kp1FviHBxj5qU839ZwvEZjJTLrSLLFQQ8-1srA.jpg",
+      "posted_at": "2026-12-13T07:06:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T07:10:52.042Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T07:10:55.054Z",
+          "price": 19183.27
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Jacobs Origins Guatemala Intensity 7 Nespresso Uyumlu…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 561
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "turco doğadan pratik temizlik Yüzey Havlusu Lavanta…",
-      "url": "https://www.amazon.com.tr/dp/B0D49RSY3Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 65.71,
-      "image_url": "https://cdn4.telesco.pe/file/q83OGZjRIHssDVYu4wS1RRNRMh6zt9mCL5y4ldbuna2BatSqalQE50bQNzf1dqf-wHXjGCMmX0J0khks2DTcQtnC27eeiaEcT4OrhcTkAbfoByRumypHfY9bk2W2pP_5Zj0ug2VCiXZpVbvcxejD424SnSQS_sE-Kp9DlbV653h8xqkYrJWCS8CAJoaJjNROdEAtzXdZsxqlRkHBIDV2NZw6ePX9RKqJQcQZAgFGPmKW-rzOSvaDynQMwLwH3mlV2FnUrnBT35gqToanl9h_QZtpyRXn7-lxJ2-S9HagzHRQRz_wSizul-sJUaa9IR4MY4AxK6IxvpRnTsnuRMGytg.jpg",
-      "posted_at": "2026-12-11T13:08:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 65.71
         }
       ]
     }
