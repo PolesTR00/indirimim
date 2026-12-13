@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T10:35:43.317Z",
+  "updated_at": "2026-12-13T10:40:50.897Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Gillette Permatik Banyo Kullan At Erkek Tıraş Bıçağı…",
+      "url": "https://www.amazon.com.tr/dp/B07L7QSX5B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 95.2,
+      "image_url": "https://cdn4.telesco.pe/file/jMZhaia_fa5BXXU1d_zBlSt5ULdm6_hvbp972k_ue2wyt5qG5vgyk7h4V_WtUATflMMw2MtV7GAPOsiP3VdJ1-bMsE7C8Cv6VPnLSnT_LBuEZX7cftvL0TeRL95I7zQwe6IOmcoZDHsjtBHA7178YySQ97s2EPaf7kJNRV1YKKzl7JEA60I5GW1Sb2N8aYibie-rb80wnAuYcOagDQ6wZ_wzb2FPcTwAxsH2OG2W5_XgQUL6nEPaBJLulr5CHQiu-Kb3lkMJnOxVSeQyqgi4C_2Sl6hcRzTtENxdP5iRa16gymbZNWMupWm6cOaUJwG2mMVSQRs2KGdeiSh4-ad08g.jpg",
+      "posted_at": "2026-12-13T10:35:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T10:40:47.875Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T10:40:50.890Z",
+          "price": 95.2
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Selpak Kaşmir Özlü 32'li Tuvalet Kağıdı",
@@ -3382,23 +3399,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 4861.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee",
-      "url": "https://www.amazon.com.tr/dp/B0D63CKWHK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 276.21,
-      "image_url": "https://cdn4.telesco.pe/file/LnfPANuHZlyL-MzughKHoDJ5XTLgHeX5hIkt1atcfC1XHDNnVwb1aYxQ713fw98UfpE_x3m7eaQX8KhItrP8AfF8pVnGX0kDQROOCQ7-T2z_Qr-6lgrVOQBMG9eZqgbUIAk2LMr6MPEgoi1EIaXyQOjd-FGMN8DJ53GkvFPPRBkkaPExYbMf1bDUd4mmUJ95ARXq1G07sWw569rlBgk5Prk-bg3eAeV3ZXQfrGpAtu7KTaq3BY1i4UY5BEsLlA9jt_egsbsCMrFUCJbdFSQN84I7M5-UTRKC8IZkfc-OHV2Zl5TbORAZdXT1eMQrWC48FehoxxM55ZCJAlPO58Aj6Q.jpg",
-      "posted_at": "2026-12-11T13:07:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 276.21
         }
       ]
     }
