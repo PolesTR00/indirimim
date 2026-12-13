@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T07:15:55.355Z",
+  "updated_at": "2026-12-13T07:20:53.153Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Diş Macunu Diş Eti Bakımı Derinlemesine…",
+      "url": "https://www.amazon.com.tr/dp/B097JV4G2S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 70.32,
+      "image_url": "https://cdn4.telesco.pe/file/GyzW3b5wxf0WthA3bYRDvaWooZkZx1x4UJyD1ZgR7QEAqIFEpxn6LLVS_a5pMoQ6m7z8XWhvr8nFCngLd-boeeW7Jxsiy6_9BVWFTynTIz18IS6HpbmAr6HMZbLbDJ3CWa-MrC-hs6qluSr_9sSmOZGNy9GvSH4JdtuLBo18gsj1yI0qHPFLPEUefL8Q-iI1A6ULItXw2dUvxnnH02lQ4Ey4vmt3tlFsTwQ6TJpYcCH1q0q6VfhFmOky5besfBzIouXmU4T9lbGN5PjtsMCWFfQtQV2jcuKaCfbgwpH1jf2ZoW4gXHBILkdS-hJ0gVNoR2A3hYaiwRim6njiACfS-A.jpg",
+      "posted_at": "2026-12-13T07:15:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T07:20:50.139Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T07:20:53.148Z",
+          "price": 70.32
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell GE-CL 36/230 Li E",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 136.12
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Remington AIRvive CI8930 iyon teknolojili saç maşası",
-      "url": "https://www.amazon.com.tr/dp/B0F9YSFNR5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3958.07,
-      "image_url": "https://cdn4.telesco.pe/file/dGW9Fi3AZxz6g7eFIJkiS6bgKWcN1sOXXt6W2JS0hdvKugDKLC6GkbHvenCyZrOwQmK8TDwhHFOaBuKCouufJCzYyIhwnA3GgycKJioCpoO-0aqHoTLjINMvh2_RbHDCwamSyMCDeBmux8ehkJjpAJ7x7EYVDXie7Zjo3hwwTuxaFh-8r7jImYSOyDWPnmaAR29BfhNjPt52T1rpCYIil4X1__VFCbmovpPTbsPCe1bBU6Oc4JTgjMTztpnl-wcNnMAK05QfRgRRNTfRzrkb0tw1ihWPA9Cnu8ukke4w8ypLjwG6XHJ3VuSEwDPyWboKncm23nKRyql0EQNnPXGgRg.jpg",
-      "posted_at": "2026-12-11T13:08:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 3958.07
         }
       ]
     }
