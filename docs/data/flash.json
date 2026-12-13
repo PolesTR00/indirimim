@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-13T21:01:38.701Z",
+  "updated_at": "2026-12-13T21:04:57.630Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "📣 Süpermarket ürünlerinde 3 al 2 öde",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2H4VWE7I67PKH?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/BAXNEmDfQFRkK-a857USM5va9WRjnYPi1axJhXtO1NBn8ezjplSXlC3m_nJde_hUBFUx4UB1Bp1uvcuUN89Cyzcr2A0w7kSz3P3EWS8UKuThFErHosXgk4jC2Ya4vaEqzzQchoIeHohXs3DIZLcwMoE2bDdITY6oK2MoOBLq0e1qhENidTahGfpJDrakkex44ZGrgm7NmHNaipJwLYF57DhvpPV_NzT6yAa7puukhvu_MBbLxmXlkyea5JZLNifTE0TTdGz0Q0wC0m7WqK8kZku82osHnNm0fRjesaxA7G1vqSng_e2GzzfnuOTVqvtI8ecjVmcdfABftHPsiUvnFw.jpg",
+      "posted_at": "2026-12-13T21:01:37+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-13T21:04:51.367Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Milka Üzümlü Fındıklı Tablet Çikolata 80g",
+      "url": "https://www.amazon.com.tr/dp/B0BN42XMJH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59,
+      "image_url": "https://cdn4.telesco.pe/file/NXNHt-ZdKalbNNSORFEYjTynLKqEBoWykh27K9f9reAPaOMhkfDtQO6-cfPeJKUSH8SzoQXyOlYEGLStxcOsgP-3ONvDj919JNLLfKC4b1NfrsKZDu5uZj1HN9zaCJ4bzBr8CNZpDlPDGSRQQOZTlgfFaCd_aJtIB2XfS4b16_--OIgiwSvOUhOokeps-0AcO5RsA4IK0G7Wrb05DxLDfarKfCqEr7qrvYd8ove7DNytOJJUljRXfnkByqe1qlTmcua0fq6lb52FTDmhzQ9RA-dwQtlIuT5-tkOv7uqX5uHnc6lFkXARJOkO1pRzNocfXXTSXFpKbqhHDeqYWGfyVg.jpg",
+      "posted_at": "2026-12-13T21:02:51+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-13T21:04:51.367Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T21:04:57.626Z",
+          "price": 59
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Milka Çilekli Tablet Çikolata 100g",
+      "url": "https://www.amazon.com.tr/dp/B07XVM9D29?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59,
+      "image_url": "https://cdn4.telesco.pe/file/tXIYcU3dbjUTCCfSyaQl3jKmP0g2RNcSe4neE7uCofmgSK1UNJV1flpJpCUhLsrN933PwsgDQ2PrCoCg4AB7F8UJH99rK7OKZxlC3G8uQLfoWgG5Bk2j8FCFGHOPFmA8TOLt6t1XhsVMtg8-rK_sJKR0NlhUD7SHPmHDuq-Uctcnpo19Nen_ImnOFnmopHk8NAASrFOkD1drJPsxB7_W1N616ehuLUqDvhK8r35c2zLAxFGbJW5rJS33hSVdrKa4a4oP5I3WupRd-C52e9cVcfJw4qS-2E2toFvRsoPjDzgISsUjAug_wATZ8cCMmhfJ5Klir4KbSPG_b49xyNasEw.jpg",
+      "posted_at": "2026-12-13T21:03:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-13T21:04:51.367Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T21:04:57.626Z",
+          "price": 59
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Acura 9080K Koldan Tansiyon Aleti Türkiye Menşeli…",
@@ -3360,57 +3406,6 @@
         {
           "at": "2026-12-11T13:15:58.089Z",
           "price": 67.46
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eyüp Sabri Tuncer Doğal Zeytinyağlı Köpük Sabun Hawaii…",
-      "url": "https://www.amazon.com.tr/dp/B09D8NQ2F2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 98.7,
-      "image_url": "https://cdn4.telesco.pe/file/sWrXyRNsb70MlF4gOSqmBKFllQO5XGyjKDOZmNQab4R2LE3ZVB5h47A4-j67jLiGyKInyT5_m8JHwk_brjQUQ8xiuLZbNqh__D0WoP1GLrmQRiOwemVJSvkbquBkz5u_CP-FzSo7Ss8jb-4roegXOVC_tqM8thRKZZ3ixq1n0nmdZNz4lL0aGF64iF0pBm-LuMy3xmsvf8NPs0kmbqljNC1-Yrn2A3qCd68pC0CWoj-jupb5kzjdgRXZWBlbhkNDI2sZK0_pfHF3hWsxXHmiRlAeFV1YZf90PtOTzgnCJwD0RbUFxGBZGNBOY7HGKztJ1MeWJzW45MljbPPcjg0EeQ.jpg",
-      "posted_at": "2026-12-11T13:11:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 98.7
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eyüp Sabri Tuncer Kolonyalı Mendil Okyanus 150'li…",
-      "url": "https://www.amazon.com.tr/dp/B08C82K26L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 187.45,
-      "image_url": "https://cdn4.telesco.pe/file/etXbhGdgR84w20y9lLuiP3JAoHr9IRDy3rakzu1VFD9_Cr9AFr7dkF9vBYSRUo5JspFHbLvckR218-Sk5Kz-lovlSSxIb7wiTt68sPOE8cvTO2nVdWO871hv0SpqjUutghIXbrQ1Xyp66pSPNSuXPFPxjmPWgujHyiVasHx1hYCu5Y3hQW8mNp5NhAgWoGYE3z4rPQ49n8LNMGNVwks3_yVvFLPFeB4Io19wsMz1VLzl0Z30xfFTmPvYhfeQOGNGfC2wv4twJHPcD35KhsO25OYdIxb7BG9n-xjy3fuH0bWY1-rbacM0eWbx-bZsvrnAiW3C4ye_i1gpYF7fi3oQKw.jpg",
-      "posted_at": "2026-12-11T13:11:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 187.45
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Osmancık Pirinç 2.5 Kg",
-      "url": "https://www.amazon.com.tr/dp/B08QKPZ7N8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 249.95,
-      "image_url": "https://cdn4.telesco.pe/file/Sf1C1DnUWDlmZH4trzuTkOwBU9n0qqf3l3vVHny_sj7baOVvLCD1_uzHLP0qS1bEr-DglBrZR_kc50CQplFYZKRGR46v2nUfCEgJR_gEjFsUtZUkInk-FHHM2NJZQB-NMFMkbFb0sIkizD_4H4oR7bf0ruCGSp7o_r6-1oG01eAxBb1mE12K7CRqPMPPD6RYLF0Q5Kc1eetL3GY2I_V4UoTsck8UIbJjHhIbG5RIb9eF1JHBrla8R1MZbp59te7D7DglcyoLm9YO2OvxT1ZpT-ycPQFDw0JOHibWxpsvZcb3BiE3_uVQNA5Dy4UgPpfsz_0ioK2teGUr6OqVS_mpcQ.jpg",
-      "posted_at": "2026-12-11T13:11:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 249.95
         }
       ]
     }
