@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-13T17:05:53.855Z",
+  "updated_at": "2026-12-13T17:10:57.086Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "The Humble Co. Diş Beyazlatma Bandı",
+      "url": "https://www.amazon.com.tr/dp/B0FPQV3HDJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 290,
+      "image_url": "https://cdn4.telesco.pe/file/Mr1jPutMMstermy8FQyu2fUgdpemO_sVp0s78eA9_5No3IZ1GcX9fip5QtanhcO2n6jU6DwC6AC4JLsCFQh0SZRtlvHCzr133hKVAPx4tWIRb8VCsEVGN2n9263NgAJsb8X6t52eH8hIn5Oh8zTzEWCrLl6WEBr8yRD1P-HmyU302UEiah_YxekggYaYichfJHacKH9IiPmzf5cuCnB0tAHqVcPoYLGzGmj_yRCx0PCCe4EAcDfOkRR54QNBM14irrgN5OXuxhj1fWRg-GpmfNWoCu__Ot9tf5NA9zMKmoKYSyqYc5idi87gNtCTuZBllCVcy7VbsZwgjtTICXbbsQ.jpg",
+      "posted_at": "2026-12-11T13:12:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-13T17:10:50.655Z",
+      "coupon": {
+        "code": null,
+        "text": "sayfasındaki 250 TL kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-13T17:10:57.080Z",
+          "price": 290
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Anisah Bolivar Espresso Kahve 1 KG",
@@ -3385,23 +3405,6 @@
         {
           "at": "2026-12-11T13:15:58.089Z",
           "price": 113.32
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ritter Whole Almonds 100Gr.",
-      "url": "https://www.amazon.com.tr/dp/B0140EJYNU?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 371.36,
-      "image_url": "https://cdn4.telesco.pe/file/RUiQN-k7G_uw_BZjF4UH0OJyERTxe6GqKkiByL9CD9Q7JHu1cxYbEIBAKhJPPAtvnxw9jqN8QxhDax_32TChhQ0ZeEJCA3hJQDODYEgbh61fmb47u5zy3PspeA24ptFPxxTA0FVYSUy0tC9DJtsH4xm3n_OPdgIGefafN5bJk1zAyHsLlc4hg-_z0GMoHxnRvzfc0BWfD9hyU6yb8Rl1M_lEeeZcXyzrn_PPU3YJALVlnmBsQeW5b7HmCVnRubfjfY3GVm4ButplUrF_eqyeAQLdPHzaW6ZHIYzq2oUOSZhtToEvnA5Vh1J1au2DcACe6ItW8DAFA7kCmatsvGjfmg.jpg",
-      "posted_at": "2026-12-11T13:14:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 371.36
         }
       ]
     }
