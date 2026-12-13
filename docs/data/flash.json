@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-13T08:25:47.768Z",
+  "updated_at": "2026-12-13T08:31:02.488Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Selpak Kaşmir Özlü 32'li Tuvalet Kağıdı",
+      "url": "https://app.hb.biz/oR7zbgZ2fS5c",
+      "price": 227,
+      "image_url": "https://cdn4.telesco.pe/file/dyfEZ9DKvS3Lkgqf8oRJ3fxQCgktdXm37oMZ7vyTsHFYo6rN87hPbVIcWM_dXqZHX09gsvtZ5WqXM_XwEvBhPCF3A1VbiR-pDw128lPm9YNKOAK7pqeMaSIpBGK8Cu-Hod8k2cX75VIau496GOVSFu-b6kNJ4sd0s1Bb9hM_CNBIVATUVfF9qxtYytMu6ZJ0KPQ_JFBuPCBPX9fInt8paLqiIHJGTTQHBQ31qj8e0TiBXXtcD4UbwESL0elm7hGOwC2NEDppnyIry-okp90FPKFCInd_Un7lcRpDqo3DApGa9taXnUbj0TBWrcJbJ7VTJFrThCOoQYY_F7zKZzh-SA.jpg",
+      "posted_at": "2026-12-13T08:26:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T08:30:59.472Z",
+      "coupon": {
+        "code": "SOLOSELPAK75",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-13T08:31:02.481Z",
+          "price": 227
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "New Balance WS009WBR Spor AyakkabıKadın",
@@ -3379,23 +3399,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 276.21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hardline Nutrition Vitamin Mineral",
-      "url": "https://www.amazon.com.tr/dp/B07HS1XRHJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 284.33,
-      "image_url": "https://cdn4.telesco.pe/file/Caua8YIvPEXdD8b0wAAHRDpwmnEUGO_aNEAijfxeL4a88g_6jjl309T868oA0tv1RND3s4r_ZS_Kd-JggMG6c9zHeDdpBBvxqxtmSoFgCeByr3YCj0-m32vc716FlW1jUYXNks4JnasgxPU5T1yBEu0dGNsKyqAO_V2z2cWQNJ50pyuJukD8Y35rc5QiCbbqTnvDNXFbj4GLhuurON3jPzDojtliTENR-jE6bBs4fvA9iBjPuA0MziKU3j87ypOfUyZUR6lCyKIz-N6JrtN-bzkU-MhiSTsu6vXghgVgeOKBimy_E9hOSRHz6c5m3ozCBMreWQjDxGP1XFONS5ieNA.jpg",
-      "posted_at": "2026-12-11T13:07:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 284.33
         }
       ]
     }
