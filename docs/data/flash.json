@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T10:40:50.897Z",
+  "updated_at": "2026-12-13T10:45:54.055Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JBL BAR 1000M2",
+      "url": "https://www.amazon.com.tr/dp/B0FDM2LWTG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 41276.55,
+      "image_url": "https://cdn4.telesco.pe/file/kYYPtuNfXurOPt1-X2kDFdD2bVB3mxYcUIgVtOPWW4B2ejpInmFuPw52F976J72Ts38ZQJY2jJkfsunZVE5bEJJJWvQeCBoVR8a2CYldb3-P19AA_GnvjS0nZy3e34N4n7U9BSHEjAIUPCzzS5qrgqPFB39vSyDn-s_fTEOxeoBm6j_mZdNhsrqvC0WTbvxk4-IB_Ffh7gYiOibbMt7KVxlaTGyeQEiSVMhcYM9rxNftGXNoN9Gu5AF7RGR7uvs2NwTdGJJ7VGXT5mZlLj3JHP-PSonO6exDPXePliQ1wn056a4nnrlehEmh4u3RyJrSeBksBAypKh0dPA_Y0w8JBg.jpg",
+      "posted_at": "2026-12-13T10:45:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T10:45:51.035Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T10:45:54.047Z",
+          "price": 41276.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Gillette Permatik Banyo Kullan At Erkek Tıraş Bıçağı…",
@@ -3382,23 +3399,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 224.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tom Ford Grey Vetiver Parfum Erkek Parfümü 100 ml",
-      "url": "https://www.amazon.com.tr/dp/B0BX48FQHG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4861.5,
-      "image_url": "https://cdn4.telesco.pe/file/kQT4RfTZHtszngcUaMm619FTOqkjx9glkTWmosxqffA_k7u1kQRpqx3jkBD32gAmhAOOnwKtX9YPi3SGRr7dEWFsFU6C2xYN5NRBf9vl6J1rNFFx8zkerMxVHOUnpYgQnL95rSSiOaeg_WRalhItVG-vxtSc9hpfEAwqIUq8jdl80XlfK-Qu0QOtu2H0Re1ESDS9O6kY9x3VurtgXi8fhJaoYBUbMB5QVrHzL-fmoBLGdQoXWvoSF5SsthrimJO5ZlWBfDGv6MpU9WSZeP5tS0cJRhn1OlBjzkKxER3lgW-6GC66uCK-KpjpiLIVlfQZuV_rORRZXC3acIlH4PTIMw.jpg",
-      "posted_at": "2026-12-11T13:07:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 4861.5
         }
       ]
     }
