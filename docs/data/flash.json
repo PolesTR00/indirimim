@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-13T08:10:52.529Z",
+  "updated_at": "2026-12-13T08:16:00.509Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "New Balance WS009WBR Spor AyakkabıKadın",
+      "url": "https://www.amazon.com.tr/dp/B0BRNFJQW3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1096.95,
+      "image_url": "https://cdn4.telesco.pe/file/fOxbUYPBxqe3LUTYZ-GdorVXCplWRsomczyjJvzG3Sk9WHeryptfbLF_Jy1fXOLKWbqzKlrwhuhkKa1r2I_flP1XVRicJ_V7txYh7YyqtAv3NDM_WskV-2EpcjL8CCvDWB8X-gasl8-dZ2ldvFWPJ4WL1sKGLfks6V682qMh-0B6mjbazDkU1hkNIjluUIr2_V17ICvS5qCrFcTqXoU3lW4UByHn3JnCYlP-bAYHI-JKBdqUnQ74Yl0zp1gy2F3lEucTwzcaAZ8vIxsttjvgS25auNAuUu31c1It0UzMoVd9tg3EgcQKvUl878unRA_x1xMG4WA-GO6Arih8p7g7sw.jpg",
+      "posted_at": "2026-12-13T08:12:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T08:15:57.495Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T08:16:00.504Z",
+          "price": 1096.95
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Finish Temizlik ve Bakım Seti",
+      "url": "https://app.hb.biz/KWuXwmlaYQMI",
+      "price": 225,
+      "image_url": "https://cdn4.telesco.pe/file/LaP1x_Tp2MBXbEE7nKGxudL5HdIxcPpceSmVHV8QYV0KdW_M8FB2xmBri815H9GbgeveOSQh0mUZNz-mPEbujkIWfNzhzJNT3MdeEjoJSoeA7NJu2MdtMQR_a_TTX5i3Qvsp4AWfaifL6tyJv-_7QCTL93uACvIt3TVD38LKctuTo7P8QB_8OU0wU39oI-8cSKNEtRijcfhIABLxixbo-ReMQhubi4vaY_JhF-sh-AghDnL8ILBm9WP-MhA2lfnmMoH273BrQIc7oxKnMX7HGKfHPiXEORHWGSh7bLSi8PkZR6_wKKu3flpa4rd5nf0wOtydodLFooaTjimwrB-syw.jpg",
+      "posted_at": "2026-12-13T08:14:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-13T08:15:57.495Z",
+      "coupon": {
+        "code": "FİNİSH75",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-13T08:16:00.504Z",
+          "price": 225
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KOMİLİ LEZZETLİK YUMUŞAK ZEYTİNYAĞI 1 LT",
@@ -3359,40 +3396,6 @@
         {
           "at": "2026-12-11T13:11:03.215Z",
           "price": 284.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Essence Cosmetics Glossy Jelly Oje 01",
-      "url": "https://www.amazon.com.tr/dp/B0D2DPYBXW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 37.8,
-      "image_url": "https://cdn4.telesco.pe/file/rX4TE3-Mw34YEck43oQMon5dyaInd8x_NqY1fJKbRt67IUJfL4j3MJNpyPblWV0WzaHAUnCSFUNQBrjCN8y5ccs7vc5mXNftbbcjtgljekRujh_BDNy9pd_4-lBHNbjYqZtJ_W1TlzYrvZjiOHF83RG-2lFaB9EEk_L_bGx2s4zwdT61GRfRITQePO6_uzEHcLkyGEivQ8iaYJG3W7w-Oog2i1mUskBWF_Fq_tsdJukFbwYjLgh62da3rw9VmNyPgJqsn-Nmmd4aKPSeFcnjGfZ6rJvAo1A5h_nq_iuqsTuv9ZrhACy0P6FMIJXXC3BGqrjdUFzq6Gf0MBurWwLYQw.jpg",
-      "posted_at": "2026-12-11T13:07:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 37.8
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Köftelik Bulgur",
-      "url": "https://www.amazon.com.tr/dp/B008BKQ2F8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43.96,
-      "image_url": "https://cdn4.telesco.pe/file/Ww1vU9PyHq-NbjhmH3yK2sS6LHClVKpA-mb33DWiaN2CYT3o8aLnVnc8qjBFA52ZUZRReEoJ6SaTQjCVqKtAIZhPlbRM-tVrY6Twx6W30938vdkmQuUjrvqSSZsM0wwQ7HgPcMAcHfKJv3UmGoKbwPN0pKuYwKIM77A94doSeoYQc2pvqDK5XTkoKWYAURbnfGgUcafvzrIuFuwbKGXu3X3XMAUxIJFhgUrMTwgEh5qpUDRM2jHOLhJEhwcVtfRfsQ6vL4zFcHlViqf48cGHoFfWmnV5O0gx9W_Gak9MpdBopMGMEtLaV0XIQW4azqCWlCCnfs5fbhEHTWMA43F7jQ.jpg",
-      "posted_at": "2026-12-11T13:07:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:11:00.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:11:03.215Z",
-          "price": 43.96
         }
       ]
     }
