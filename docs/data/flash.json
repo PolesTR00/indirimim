@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-13T18:11:03.804Z",
+  "updated_at": "2026-12-13T18:15:52.757Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Acefast 60W USB-C + USB-A 2 Port Hızlı Araç Şarj Aleti…",
+      "url": "https://yakaladin.com/firsat.php?id=20261213211242-fdb73f32",
+      "price": 232,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261213211242-fdb73f32.jpg",
+      "posted_at": "2026-12-13T21:12:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-13T18:15:39.391Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-13T18:15:52.752Z",
+          "price": 232
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Tek Fısta Ultra Güçlü Yağ Çözücü Sprey 900 ml",
@@ -3394,23 +3411,6 @@
         {
           "at": "2026-12-11T13:15:58.089Z",
           "price": 174.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA Park LT Spor AyakkabıUnisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0G7619BXX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1367.52,
-      "image_url": "https://cdn4.telesco.pe/file/U3eF9B1TNgGsz9UNwXXu0oC8UTHBhiQ-kw_wrzxh-Z9YKjYQqhkRJAyizVXSUtb6SYSjXGPDcCzkS9vh8tDjjRUEKVec4o5MZ0vK98sYVuRLGpVeccjG0Psnfw7CYbDwaWefr-XKW4g5q7hWMNdsa9e-hLE_zMd7ITR5bVMngublA9wy7bjJOrS_v0LtiT_owGfwI0M9QGm6r-Xk17yCuE5JPQccU4vT2jlZCc6FkRXBq5PeuVbNa7X734t-04qiEBXFR2yikzO3g5xZjReoM_FBv8ifHs7KW0UnLnZbzGilsIczfGHkWbyeAyFj2ylc_py4275sjcyt1tFsskRrYw.jpg",
-      "posted_at": "2026-12-11T13:12:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:15:55.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:15:58.089Z",
-          "price": 1367.52
         }
       ]
     }
