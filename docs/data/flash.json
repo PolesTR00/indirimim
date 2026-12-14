@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T16:52:51.558Z",
+  "updated_at": "2026-12-14T16:55:47.311Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Vanish Multipower Toz Beyaz 480 gr",
+      "url": "https://www.amazon.com.tr/dp/B0DHXNPJS4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 169.91,
+      "image_url": "https://cdn4.telesco.pe/file/bfxcStfFWIPudS7WRy9JGNt_5lb8ifmqazejAos1pYR9F2oIzvHg1tyyqY2PTLe5I93AM5-ijGYVqbm1dsZGtqNUCt8xWxyaS61yoqmWYYrf_IEFLvvkeXujTBkG9alk2qOFsdjydMc_74k8UFGriXgHPRZYaaIC57WtfJr67VD0vnLTxnfS6Nu-zvfthSeA9ZWiTS7020K3GzYikbBKdWhmB73AIRFhmqWhW3CZTq7cv6pE_nPKlYXjzZCdjwI133uWrVJGL3V6WDK2TtrVaupxn8EHYxbn5vPmeo0MOgk5uvcRvl21jogLET_b5jzu3PooUUlFbzS3MmwQ_zZn1g.jpg",
+      "posted_at": "2026-12-14T15:40:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T16:55:44.298Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:55:47.307Z",
+          "price": 169.91
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tchibo Professional Espresso Çekirdek Kahve 1kg",
@@ -3416,23 +3433,6 @@
           "price": 317
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Finish Quantum 40 Kapsül Bulaşık Makinesi Deterjanı…",
-      "url": "https://www.amazon.com.tr/dp/B07N39Y66D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 334.56,
-      "image_url": "https://cdn4.telesco.pe/file/L_oUSipgs7B-Yk2IUiSeC51DrtseBRKBihM2ZjrBqk0b_RUceZPhZYwH_n4N0Tx7W5exXdXI9S7B7bxtwn842tV9SYcTt9LQlgbWUf3Toi4KBKTk3Kl3xg7ktU7F0embId5U0UztT7hhqRzlMv1OPNDsTJPG9f5Ahz_qbf4x64XWYiGuBSbtJ-Uq0sV9IYcUZ0rA8E55dBo0U0Wn7lNM7Yvsq7bRu1WlNZ8TAl0DunxF1bTNSpTVGXhKZfxz5AtZrkAqEbtR0_qjLsELtdxkRk2_dOJ-PAkmoAShuj48chy-mQ8NZfzH9aA5R4t1QMadAJqZYdpnDaGz8bThHtQVYQ.jpg",
-      "posted_at": "2026-12-14T10:01:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:05:46.727Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:05:49.737Z",
-          "price": 334.56
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3442,7 +3442,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T16:50:45.698Z"
+      "added_at": "2026-12-14T16:55:40.968Z"
     },
     {
       "store": "Hepsiburada",
@@ -3466,7 +3466,7 @@
       "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:50:49.005Z"
+      "added_at": "2026-12-14T16:55:44.298Z"
     },
     {
       "store": "Amazon",
@@ -3474,7 +3474,7 @@
       "text": "Amazon'da Gıda kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:50:49.005Z"
+      "added_at": "2026-12-14T16:55:44.298Z"
     }
   ]
 }
