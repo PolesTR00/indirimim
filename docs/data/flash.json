@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T11:50:55.776Z",
+  "updated_at": "2026-12-14T11:55:53.837Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Botanicals Mini Bonsai Ağaçları 10373",
+      "url": "https://www.amazon.com.tr/dp/B0DWDDNK1J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1992.51,
+      "image_url": "https://cdn4.telesco.pe/file/LRfs0eoJLahtQIsagCvofCDiSqboBR-i67Q37rdQpD41KqK668nW_ybzir7Bg_fodnDrSbfYJtXONuCZx5kyMUneGEjPHBGTKd-8svuOhAWkBk_Qy7qZt_av6lyyRSg7owUygr1eoN-PW99uu49e9UEuVMbNsqOS3p-KK3cAMPTAbAwos_v64PxcSD6JaHsiSUjLyA5ivDflLgpCRNMs7hQt2jJSCr8bYDcYu0gk09LmuRQEo2my5II7MZMxY3bhdzAmPwxAMM7Y8Fy1qiYG1jAiw2DcrOrrXxPC3Pkb4pov1ktZ8cpNTd2Po438N3dEuJMNcRHWyQ3Yhy8Cnaf49A.jpg",
+      "posted_at": "2026-12-14T11:55:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T11:55:50.814Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T11:55:53.830Z",
+          "price": 1992.51
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin Surge Plus 4'lü Priz",
@@ -3410,23 +3427,6 @@
         {
           "at": "2026-12-14T06:05:57.915Z",
           "price": 5065.36
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Bitki Çayı Yemek Sonrası",
-      "url": "https://www.amazon.com.tr/dp/B0FRST2142?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 41.33,
-      "image_url": "https://cdn4.telesco.pe/file/p260Lvr-2u8ZNWAc4k1_jL-6VE4FHkS75tcrbrYdp2ioEySPO3k5rvdLKCHQ77FTuLBmEtJi_vewPsSwJEdDZDRxyqwXu55RETP31JCvJNkC2jfT4BQZzNjb0nN6rfCUjMl90q4qDB6DaIbKZJSK0dZB46NTurLE2m3pFxYWMwGFTZS3BwcP-1p1hR1hnRB77I-xhDg4N0xQtmJapRkDBDI_VY_UW4IvwgAGhSQ5sSDRer6vw5YIzbYU2Xd-2grIBkEvKUHrP7XoYTyvv3ZnuoCvLubI8TWY4k1bihQRhLeFRvbI5t8RDTYc5GsC-5h5yhAWpoRmrcNuRwlRVqcQYw.jpg",
-      "posted_at": "2026-12-14T06:02:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:05:54.903Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:05:57.915Z",
-          "price": 41.33
         }
       ]
     }
