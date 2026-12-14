@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T18:15:54.628Z",
+  "updated_at": "2026-12-14T18:17:49.419Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Acura Ac-9080K Koldan Ölçer Tansiyon Aleti",
+      "url": "https://onual.com/urun/acura-ac-9080k-koldan-olcer-tansiyon-aleti-tyc00482718497-p-2909155",
+      "price": 416,
+      "image_url": "https://m.media-amazon.com/images/I/51JYL2ca6eL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T18:17:49.419Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T18:17:49.419Z",
+          "price": 416
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Acura AC-9080K Koldan Ölçer Tansiyon Aleti",
@@ -1789,23 +1806,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BarbieNin Tatil Evi",
-      "url": "https://onual.com/urun/barbie-nin-tatil-evi-p-949722",
-      "price": 4736,
-      "image_url": "https://m.media-amazon.com/images/I/81EI7gEFETL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 4736
         }
       ]
     },
