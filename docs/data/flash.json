@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T08:25:46.733Z",
+  "updated_at": "2026-12-14T08:31:17.708Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V10 Konical Kablosuz Süpürge",
+      "url": "https://app.hb.biz/PWQT6IyEzK7M",
+      "price": 16999,
+      "image_url": "https://cdn4.telesco.pe/file/SWfi8VaNdfUPSCz-qv8iy4bPa63TCFnASHM78wncdHuT4Kaa7_h7ZFMg1osOANd7AqSaHyQPtgAv9M9b4aczfAER7B6j68KGIp-9ajxPtnLiNgrN4j4eLjqccZZnmPSUy70rzUlgq8V-hzIfb9aGGIWe7SYuW5KR3HjDK2VXXsNnjr6Lq0ToTUvZiDWtToV9xaxmvd5PBmfDXMd7JKSgUYMq-SmoZ8s58auhM1SCiLYXX70pGFN2FC8DdNQfmBW5KYAxRjj7LL-GsPUMPqSMjocmbgNdk_bvJcstFz_S0JxUkk1dqTJqSdGbGhWLFwoc9ixFO0I9BBh53r5Z5aOjlQ.jpg",
+      "posted_at": "2026-12-14T08:27:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:31:14.692Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T08:31:17.702Z",
+          "price": 16999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Danone Disney Muzlu Süt 6X180 ML",
@@ -3392,23 +3412,6 @@
       "added_at": "2026-12-12T13:25:42.448Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS TUF Gaming F16-FX608JPR-QT071 Gaming Dizüstü…",
-      "url": "https://www.amazon.com.tr/dp/B0BSLJD5GN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 90250,
-      "image_url": "https://cdn4.telesco.pe/file/P8d6BHo6FvI87BELAkdotT5zDnsm90tZskVcn3kTmoUsiWL9bz9RpFrTUv-ywvnqtyLqewCwVecTJq1W1B31gWfmzRCeul5YbfbDzIYU9mf7qCCeSLNgZPM52LBv3T39dIJyjKZkb7kzXrAWjY1Ely8jjNHFju43bIFNZ0ded5gc7rxLepg6apUJwwHInfzseyR7Rw4i4ZDyWSIrMEVu8f6qQ_5ZXiF5q5ogZGIqWK7NYTZLdwFrzS6Hxe5W4DK4ZJJNTHYB__pHw_dZaCkK8RBaHVYqDxn3oIVuiryIveLSR-qGUItxo2qvSQe19m5OtPPHv7h0v0qdVJo7CGrwLA.jpg",
-      "posted_at": "2026-12-12T13:18:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T13:20:57.267Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T13:21:00.279Z",
-          "price": 90250
-        }
-      ]
     }
   ],
   "coupons": []
