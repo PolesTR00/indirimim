@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T09:46:03.886Z",
+  "updated_at": "2026-12-14T09:50:56.526Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "📣 Amazonda Mobil Uygulamaya Özel 500 TL Kupon Kazanma…",
+      "url": "https://publicis.link/amzn-38063-31i6c3f",
+      "price": 500,
+      "image_url": "https://cdn4.telesco.pe/file/AdPMjWFoO47hOw7IQmsUSRq74qbdEFXWv2GJ_adS5KYAVK6GVyRQz4PW6j28q7yTW6hvL5FXC8QgJQTJ5zGYdS9_d2UotzPlyTodd_L97TUK-gtD4lLgmCyoiQdc75OeFaIdhefONLSkOtKaV0C98fGECqJ8lg6s5RpjTe5Jrnkmy2tw1037isUOmIxejLeORwf_YNn86_GClycSiaZ67aj9pMlfgv00dnr6U5nV_B61Mlm-bDYzNfCMdqyfc1hVdU598XPxHYwBQjQxTTOP9vAaehMs5cjsN2fruBSw0TmS5FVQHtrGLkIR2Wuawtk_RGrRgSvgJdzgvXJ0NdOeuA.jpg",
+      "posted_at": "2026-12-14T09:48:30+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T09:50:50.222Z",
+      "coupon": {
+        "code": null,
+        "text": "Özel 500 TL Kupon Kazanma Fırsatı!"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T09:50:56.520Z",
+          "price": 500
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Homend Jetsteam 1180H Masalı Dikey Ütü Siyah",
@@ -3410,23 +3430,6 @@
         {
           "at": "2026-12-12T15:05:44.400Z",
           "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo LOQ 15AHP10 Notebook",
-      "url": "https://www.amazon.com.tr/dp/B0GLP6CZJM?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 48638.27,
-      "image_url": "https://cdn4.telesco.pe/file/GZopiaIq32KKX7mDF63aTRSGHf4m3MiZoTXEm4Xl33_biUiJeF-8TV8QnlaGKM1bVN-wPOJX1247QhEhTOk8vUMHw7tPQvXlcPvAjhLOqgp4DbK7MuhrwfDNHWmPA8gLXWq4BFFdoMhyIc4weK7YiGYuRYmw1kClIrnbvA34dAEJSfyIRS6IHmLUkv2qwtDi0ikBjnQWxyhfKAFjDnM8d9YFJEiWquzeDg21R56P7SSQz2XNBXcSI__RX_6myqCwDT0yNyl1amZD4JW9ysmoTzIJx2B2ZEw4tZuc4RTe9opyHA7wKVY2iHNrcXaIx-7OIoupm3a5G8PLetsKtemqpg.jpg",
-      "posted_at": "2026-12-12T14:02:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T14:05:46.046Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T14:05:49.058Z",
-          "price": 48638.27
         }
       ]
     }
