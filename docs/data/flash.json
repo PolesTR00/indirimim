@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T06:23:17.488Z",
+  "updated_at": "2026-12-14T06:25:51.912Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 16oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0FQJXMT62?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1299,
+      "image_url": "https://cdn4.telesco.pe/file/aR7fCegKtXpGhoa3z_hyrrwRX6Xods80qvQGis7YN9Gjv1a_vgSVhZAoC-LunlgTBc4yAGeKU37fsCYog90QHjUkSSHTFHU4keGbzDHS-2xW-oelpsmY_74Fi6mAKsQU_iO8jahCI5bTmdVqzB3QrpWuJ95M2rcjscftTCE9QA2ZlLc4VdXFgnQqvhNrIyfjohWI2sash5EtmO-LwJLWD1Nns_8w3E1dGD-L2Df-gyP1V3FbGrUsn43b3eiKmvb8Q0smnylhUl3ZLW6mgZWiMO7fQ92ayR1VD1z07dvVDR6MoklmruhFVq952BEPOp_DjSobJ3YotTJxT4VqchksGQ.jpg",
+      "posted_at": "2026-12-14T06:23:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T06:25:48.894Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T06:25:51.906Z",
+          "price": 1299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple Watch Ultra 3 GPS + Cellular 49 mm Koşu ve Çoklu…",
@@ -3382,23 +3399,6 @@
         {
           "at": "2026-12-12T07:35:46.219Z",
           "price": 1094.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS BE249QG 24 İnç 1080p 120Hz Kurumsal Monitör",
-      "url": "https://www.amazon.com.tr/dp/B09C3L4P9Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 8764.31,
-      "image_url": "https://cdn4.telesco.pe/file/HDRpO9mgw0mGwUvo31OcyLQL1PgTB-0g7_O5d9jOR5Z9BQ2yvyVP5fQkmpaLE0mJ3Xd9cZoY27wRidRVMqNRlScQe6xGlvIVbfb_ms4k3cpCoiltefuovwje8tmsYM0u-x-T77b1zKZgByf4lK4eVwb6PHe3kWXacZ8jyi9I2sKiMN3p7NfjogZmaOuVIDWs_iktShKGo-DBclEmsZ_ruBEGNCx1k-xwyLsMGNZ58QjY6LMftgShwkKOoxk6O8b4XYkcgJyb6EWphgRwwZG9Vwuf6kKb-FppZ1q_4Exm-uZprYpf026MXj2QulA5nEppbkp9f2ndDKl92pN0AGpC0w.jpg",
-      "posted_at": "2026-12-12T07:27:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T07:31:08.208Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T07:31:11.218Z",
-          "price": 8764.31
         }
       ]
     }
