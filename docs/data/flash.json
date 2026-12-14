@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T05:36:00.481Z",
+  "updated_at": "2026-12-14T05:40:50.922Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO NINJAGO Kai’nin Ninja Yarış Arabası EVO 71780",
+      "url": "https://www.amazon.com.tr/dp/B0BBRZYFB9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 369,
+      "image_url": "https://cdn4.telesco.pe/file/A5g-Lesht567ex0uLJ6kSBJg7PcCK0MNTDzUYVBn8QmRFiNbcFanDYXomhp3dUz0Ink-lCOIAnO8ACbQqwlDT5Xy04CqHaCDva3-Xt5fAYnPrgiTeIPnfjgxyTtVq2xx_xyY8ceCSwnHPmF89vlqNXM-b9fXKIHnnlfaFiVdqvQYRiLGP1CSQSMMNz-Q7V8A7cpL-P0tqFXJqFDgEGV07WWZ0jgs1PDIAGkIuE8q_65c3WVd6t14eEn11yOOzmGAPflRBOqxEnsW5OYV6XF5T19Z2m8rLNnWSA0uSsEX5Fhvn6VZRYMGnqhh57vef0NVckiUmR_OCqaewQ2eu7cV4w.jpg",
+      "posted_at": "2026-12-14T05:38:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T05:40:47.909Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:40:50.917Z",
+          "price": 369
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin Surge Plus 4'lü Priz",
@@ -3388,23 +3405,6 @@
       "added_at": "2026-12-11T14:20:47.816Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
-      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
-      "price": 3240,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
-      "posted_at": "2026-12-03T21:38:02+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T14:15:43.150Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T14:15:56.338Z",
-          "price": 3240
-        }
-      ]
     }
   ],
   "coupons": []
