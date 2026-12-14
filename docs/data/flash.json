@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-14T04:25:50.597Z",
+  "updated_at": "2026-12-14T04:31:12.983Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Ice Tea Şekersiz Şeftali Şekersiz İçecek 1000 ml",
+      "url": "https://www.amazon.com.tr/dp/B0DVZH8HPY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 44.67,
+      "image_url": "https://cdn4.telesco.pe/file/ZnJtIv1Gu-MVDVAItukfmgK3NCLaOjqtm2zaFL3yFXkrcDRlbfzrv20fXfskHwUECFMvlNmdw9dy2jenyB_qGwymvEPQBKSymhr5I3kduTrnGh8QqebV8qCZ_2kv3-aeIRAZ4odBvm7AZ6OtcGfDopRyf3WJ1VCVscR_5EX_PPRGfZGHebDsKvM60ewFLAZGSoGzqIniNj628C5chJiSs7Rn2sbPAanKA0svnXGAC-M43IDtm3DHoGuVYc-NiuFNBGNvcKwtaub718Zwyvf8XSHDymNcuDPaPjHJSTDiRP5APwLEdd9Xn6ZTSoIdJi_48RVRYvixkis1z075JktNuw.jpg",
+      "posted_at": "2026-12-14T04:30:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T04:31:09.961Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T04:31:12.976Z",
+          "price": 44.67
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sığır Parça Etli Yetişkin Kedi Konserve 400 Gr",
+      "url": "https://www.amazon.com.tr/dp/B09BJ1FYSM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 33.99,
+      "image_url": "https://cdn4.telesco.pe/file/v-mbfof1btQ8z_v1ejctuAb87uHhEOlOp2NpVFSnuhbFW3p2wCtMyWFCGtmiB5cYuAGuCTYyMmlUdkc7jXOrcxZg1fBlp1eKQQJOEK0fg2m4V9umnP7hMktLw5SbaPUSDLUbLqJijHsWcc3BJOGtGvCjZJN4vwMWb2eb9NHwyzGHRU1AKFNjndkueWiMf1gGPMSe87gbX6Uwe0-DI8xifq67Lh4uJKcKpkM7Yg5jH7yWgRWo5RAIz9jXOpEyhIn_5jkTEX5y8kAzP6V9cFuSW70cZWkeW_M1kjonwuLBHxqWMFvhYJ0H_u1wUThMuYuhpqXC54ITRJFc-cfc1vKWTA.jpg",
+      "posted_at": "2026-12-14T04:30:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T04:31:09.961Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T04:31:12.976Z",
+          "price": 33.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sığır Parça Etli Yetişkin Kedi Konserve 400 Gr",
@@ -3372,40 +3406,6 @@
         {
           "at": "2026-12-11T13:20:53.689Z",
           "price": 393
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ds Damat Regular Fit Erkek Siyah Pamuk Karışımlı Triko…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194814-e85af242",
-      "price": 389,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194814-e85af242.jpg",
-      "posted_at": "2026-11-26T19:48:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:20:40.528Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:20:53.689Z",
-          "price": 389
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nespresso C62 Pixie Kahve Makinesi,Titan",
-      "url": "https://yakaladin.com/firsat.php?id=20261126141200-1771fb66",
-      "price": 7289,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126141200-1771fb66.jpg",
-      "posted_at": "2026-11-26T14:12:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:20:40.528Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:20:53.689Z",
-          "price": 7289
         }
       ]
     }
