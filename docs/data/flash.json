@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T16:32:49.285Z",
+  "updated_at": "2026-12-14T16:35:59.465Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS PA278CFRV 2560x1440 100Hz Monitör",
+      "url": "https://www.amazon.com.tr/dp/B09T916RQP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 14923.36,
+      "image_url": "https://cdn4.telesco.pe/file/g5t-S2b9-3GYmVsfDhO07Nr2I7BtCIqgO9kWK-QdGOiIjo0H1krQP7RmY5E6-OxYxK7arNzNlm6FxyxVfilc_5NV88E8hPILDM2EmRVwpAVvj4CPLUXNoLawupcMKnfgTZAbsLIQQy3ePSgovr4FTKSIhqX5BPjVWDG7P0IB8jDsP0ukZg4G-eYNPQ99AtrV6WAcfiUWRjSixR4WoJT_ipzCu8hdOi_2Us3hoii1CFGnHmNku1DW0Qx3AwdGkz8SjEc0OsYsFjYsNHYfqnMAUvnVbS6yh6uGRzDMXFHeLaIa9dq1b9IOhogaLF3Ew2ZJkSbZSkdEV2dT68excpu_Kg.jpg",
+      "posted_at": "2026-12-14T16:33:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T16:35:56.451Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:35:59.460Z",
+          "price": 14923.36
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Home & Garden Universal Rotak 37-555 Çim Biçme…",
@@ -3392,23 +3409,6 @@
           "price": 1039
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley 1800W SM18-TR 254 mm Gönye Testere",
-      "url": "https://www.amazon.com.tr/dp/B0B8SKSN5J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7850,
-      "image_url": "https://cdn4.telesco.pe/file/CtKdJn0W0bJAEJE06TnNx9Tkh9DMc8kfxYdimnqIqoJQN-p_vGVW5i4b0lIVRFcXsNl1A8NRLRjPLBpI9cEm4WPZXC2-h7jCABdRfqcudtumJCaQ-dQcIPCTZfESkDwd4TZz8gfAc-U7bBe-q4fDvLKELtQDJQNvstlC7k_1ppo_KpxkOzV87b2ERhjgfu4WlfFU61cYxtBZafpBOVDZj8JixQcI4hVgG_8m-l6RgmYKAnRnJmkubx5Gw10aQlnPiBNeQjSFefNvCS-PhrBB-TbIYFhuK4BZrckoIU8tFlBF0q0cHZvlY0uanCIYXbghXCDvzTfZnTapzCOjHptXnA.jpg",
-      "posted_at": "2026-12-14T08:32:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:35:47.140Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:35:50.148Z",
-          "price": 7850
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3418,7 +3418,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:31:10.468Z"
+      "added_at": "2026-12-14T16:35:56.451Z"
     },
     {
       "store": "Hepsiburada",
@@ -3434,7 +3434,7 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:31:10.468Z"
+      "added_at": "2026-12-14T16:35:56.451Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3442,7 @@
       "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:31:10.468Z"
+      "added_at": "2026-12-14T16:35:56.451Z"
     }
   ]
 }
