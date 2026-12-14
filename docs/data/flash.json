@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-14T18:12:51.005Z",
+  "updated_at": "2026-12-14T18:15:54.628Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Acura AC-9080K Koldan Ölçer Tansiyon Aleti",
+      "url": "https://www.amazon.com.tr/dp/B0G15KNQ3P?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/scMizJLt4kGn-oNjskswlohZDu-PNvIGwu7ROFTMaZRyX0FFZUTPlZE0248AH1Odv3Ut4RU0HZfirgKB4u1vmdfyFsR3fw46Oujrc-HF3uOleOqr-iz21gX1pwCzhjfm5_oOuhWtKXufg9cIcDh9WRKa7qMjwuytfOfdzCURVrWTD7Xn-SydDRWOznqdfM94k-k5rPvK6QJGVyVbhPFQiuwUj5b6b9_tPFgxaeGOMaC3ASKcJLW-e8_9lkdufG12skyiU1b_PZBbjyTObbv44QukO7RCirVfOt2qXkwVl0oAYw4ipuasCZQJxTq-rGuYB5zL1q5E_19rExNVZpdkNg.jpg",
+      "posted_at": "2026-12-14T18:13:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T18:15:51.610Z",
+      "coupon": {
+        "code": "BAKIM200",
+        "text": "Kupon"
+      },
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Bepanthol Derma 200 ml Yüz Temizleme Jeli",
+      "url": "https://www.amazon.com.tr/dp/B0G4D9V3XG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 470,
+      "image_url": "https://cdn4.telesco.pe/file/evBQQ559kO9EM5d8ZBCi-_rkD3VRG_efTpom1VIBX3DCQIqmTLTm9xcQAQtRCizaQt-eLyuhHpfVyUc8KI2VHUUNuCYINOeOINVwRaMurxw7lPDd_QT0ayomM6_HGd6PjyHrziuUzwHX6SGN94-KZHYe0tU_nYVyz5_k4q_jSRCHKsI3Dxv0_YpxB3zprpNl2C6Pc2BLMpLZ2mM7AOnhAph4IIfRfyptNwlKhwSjZ-EpmZozWt-K4D7-d3ghudHGQGNsntg4rLRnCAx4HlLHThjE03iPwQ_35GVGTWrYZSw_qyYo4ZLWG4yG2afkYrnRyE4CGtyWsKvRM5lp821P3A.jpg",
+      "posted_at": "2026-12-14T18:15:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T18:15:51.610Z",
+      "coupon": {
+        "code": "BAKIM200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T18:15:54.622Z",
+          "price": 470
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Wohler Değiştirilebilir Başlıklı Şarj Edilebilir…",
@@ -3414,35 +3449,6 @@
           "price": 1284
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Seçili ürünlerde sepette %50 indirim!",
-      "url": "https://www.amazon.com.tr/promotion/psp/A3VGP7CLCU7SHB?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/WwBDBWC4I_kuirDwKNViP9RRnwCGVES3RIGnjLTodfj1H7JW_e8cwI8klDhRHZbCCzWjDm3iOZFKO5RVMn8WtIQ0mAJY6arrJoGPW9jPIgWEV72AiXuRZPfbejCOASaOSU6yewUYj74GDJ5A2laAmP_naIb5hwkjTIHtgNh7ZumW2ANhf2z25HndA0EsoMWQ-OLFOiFlIdRuNLIcQDFFZ8kBHw33sdXJZyo-0oTbND5Bm_2iagcnQ8IIoLxBweVUM-unPw1bK2UyCUAoCiUti7zAeGxRZ3gJpOBe5OHLkj6c0l_wyYtjqtP6Ue0j1XMT6lqM8SJmtefcJT2odJnDzQ.jpg",
-      "posted_at": "2026-12-14T11:18:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T11:20:53.090Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee African Hills Öğütülmüş Filtre Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B0D97PS6PR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 228,
-      "image_url": "https://cdn4.telesco.pe/file/jBwbiQYVs98PL6Z--PgpdgTzG5KYa7B9ubTjR_jrYTDNJSpqxnp-nb9-AKKJUc6X7PpQrSIsrmkatoepPIrPDNSJRM43BAtnSAqYDGdItBHg34xLDhiw5Yg4U1GEQQe2YUqIFI6YrE1eK-WBI3f6vk56b8xoQ9HzrjFfMDb9YbuPt6ESLOkHe72LGMeLVjaKwNJa7viKerWdj66OOWid_2h4tGMgpoGgqPAqTGTqAJaw5XwCVn7FDlZx00w2tspoVbwBnZz2oGLx13OwDK9L-z_vHvlBzfpex52D8LtxbLxqqVlYiitm3xOWS3D-Bw5Sc24pSCwxq2_Sv-RyV9m88g.jpg",
-      "posted_at": "2026-12-14T11:19:18+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T11:20:53.090Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 228
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3452,7 +3458,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:11:01.920Z"
+      "added_at": "2026-12-14T18:15:48.278Z"
     },
     {
       "store": "Hepsiburada",
@@ -3476,7 +3482,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:11:01.920Z"
+      "added_at": "2026-12-14T18:15:48.278Z"
     },
     {
       "store": "Amazon",
@@ -3484,7 +3490,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:11:01.920Z"
+      "added_at": "2026-12-14T18:15:48.278Z"
     },
     {
       "store": "Amazon",
@@ -3492,7 +3498,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T18:11:07.001Z"
+      "added_at": "2026-12-14T18:15:51.610Z"
     }
   ]
 }
