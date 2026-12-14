@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-14T07:01:19.156Z",
+  "updated_at": "2026-12-14T07:06:03.910Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/iT2SV99CVPxj",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/COZLsw0oEoTkV1LYpuogXVim_zSVDQHI5lN_aglK0E55yvkSZ4iq6Mk1y1CCFhV1hIDQNyNc4tc1zy0XrCVrQbGkHevT3WPc9i8IJej5FjkmPaJ2KBEf_ORszhdO5IS5ldvQ3snD-4V1L5fspcsrBHVlN3HShljkWvE2P6zHJKp380gAMtl-KIyVwilaOcNj3PPA3zqnuhOFUqNy7ahVoZDXuDvWzk8-Tt7DXm3znQkH3XThOIZN_nNwfOAqzkYd2_BmklFKSFq0WfnC_QildGPsNWqwiVh16TK8ELfo3r3UkYLfPjmitnyhprmuED7Q5F7QuAYU-Yb99NYcw6PnQg.jpg",
+      "posted_at": "2026-12-14T07:01:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T07:06:00.894Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T07:06:03.905Z",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Kellogg's Karışık Meyveli Granola 250 Gr,%42 Yulaf…",
+      "url": "https://www.amazon.com.tr/dp/B0D3F8V6LW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 89.9,
+      "image_url": "https://cdn4.telesco.pe/file/VGr80Tykrv6xunHeFu0EqH6hZJhlnhy4QYYaCZTqeLQspW-qJ_gJ4G3C7y0q4Rt9xOlstdl6W0HUlvYKYljWhA0mFeP3dQokMJ5BmmobLg7WOGDaZIQ0tOyARYee2WpORD8EQUJNSdJwH59SB-C6z85fI2RePlY1B8ZA3mU-BD2B-0887oVbmDT1oiElml8dtonFrCi7cwl2ZDb0nymf_qfw2xLBxS6RksXq1ctp8praVJdB_gIV31xOrnuYN4cDDUSMpk01btx6aA4I0Ynedw0tuIKuq_iMmgOK3TO0Hcats8LRbwADxDp6Qy1opo_EFsLhqmRibWctvjq-brs4Pg.jpg",
+      "posted_at": "2026-12-14T07:03:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T07:06:00.894Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:06:03.905Z",
+          "price": 89.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Kellogg's Special K Gurme Kavrulmuş Hindistan Cevizi…",
+      "url": "https://www.amazon.com.tr/dp/B0BJQR986J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 122.9,
+      "image_url": "https://cdn4.telesco.pe/file/kUw1zeZHMFxZ5Gqyw1nmtKSMNAvpbWKptWKoxjQIyDu7VwBXC6rwybPvusuBLzY2f3VV8tUV9haguh681IrJGdsijU8rzYzVFDbOdIlrL6O9ZglHJBLLTkeOUPvaELVQ_IA6KDzwk4R6g0DoA3b3Edz9fLAKzzd8-q8xckWeWie2IUosSXu2DU6W7VZdKzZ6-_RLSIh-39st4SeBC3c9ySWet6tOwDORxu7yeb24Wp8DD_8dHT3P_GnPpNGAAiJhLBq68cOGqNMIFafHqD3sWwu190nl40MCPUKGVfb5FiNvJrBTLm7BVzIMnEW2F7uaychl8ua5WkeCCC_oVpyI1A.jpg",
+      "posted_at": "2026-12-14T07:03:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T07:06:00.894Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:06:03.905Z",
+          "price": 122.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Dardanel Light Ton Balığı Poşet 80 gr",
@@ -3350,57 +3404,6 @@
         {
           "at": "2026-12-12T09:25:49.482Z",
           "price": 255
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
-      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
-      "price": 1649,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
-      "posted_at": "2026-12-04T11:18:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-12T09:20:52.730Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T09:21:06.247Z",
-          "price": 1649
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JJIMIKE JJCARTER JJ 244 Kot Pantolon Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CMTXZN9D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 675.96,
-      "image_url": "https://cdn4.telesco.pe/file/JoM6d9sAXh033V1XF9DpQrYTXy6jRFVmKd0ePbWkdQmFgCTvng5CzT-utPJTzfyr69naYfqqBQeY0BvkesDWlgg3w582iTOdkl-NsXLjpLU7zE0_0e4HppYItp9x6YPnZKVMunnfFq9hF2NWH7ABrFp80S6yezNp7aSQ6FIgcFsP_7xkrwLeRV_xf678ATtAQ2DYsxE_ZgC9ig4QT9WSs7nrHF3fWJfEtuB0lclIpR5WDo7zqTSmUnKDRhQtL7zA1ISf5dEgPpiahT2U_oChbQNwjzO6Asy0DBq45Bc1bek94PI8EoOtIYp2r4yts7EKnnqUpMhI1L2ShBDti_TcmA.jpg",
-      "posted_at": "2026-12-12T09:10:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T09:15:50.521Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 675.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA Puma Rickie Classic Spor AyakkabıUnisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0FB9584MX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1849.5,
-      "image_url": "https://cdn4.telesco.pe/file/puIjse8hXjVhzdjUgI1OE39m1em9w025f--Qkv6iyc-NtXjMK4JBuITF-KVfmt5YkixQMe0FaPgEQzcliNfo90RB9NTYKegoNnQ3OBJOICXZL3xukVX6UVIm4-fdwoWPZxdacjU54y80mU99SsCv1-l1ZzuYYavLbJnfoCRb8VRc32_tRMFnNpBd472VQm5ItBy4Oc2P7kI292JrHvr4PWc2GDYc0O_jnHldJdID3MdCXtBENuu5LGWSaZbMJZUGspid35lMNxpbxy7auaDtHjT22WKYvl-_lwwiM3fpCUOVYrfoEjj8m8yBrG_I6FFi9zyW3PbxqdQ9mnCSEnoGMQ.jpg",
-      "posted_at": "2026-12-12T09:11:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T09:15:50.521Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 1849.5
         }
       ]
     }
