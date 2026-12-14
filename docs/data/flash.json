@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T13:25:47.123Z",
+  "updated_at": "2026-12-14T13:31:12.937Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Sıvı Performans Deterjanı Beyazlar &…",
+      "url": "https://www.amazon.com.tr/dp/B07N79TY2M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 125.27,
+      "image_url": "https://cdn4.telesco.pe/file/V32O6iU5omRCSFQGdlUpDhIMh_GKxh4ykDDE2jUWhRtmK6F0_P64QsGt4GDRiWt60yjwxqA3ttJ57rN9bpoXIRLVwyEe_HIFlRaDlYxgLr5cMZ6pUQhciOsRFWVzWVEuXY_sh0TGMfwsOdK5XIbJF9ZFjtGQDEA1IX6nfJR5cZEGsvoT_aIxoUbft7EMaFVkUeg8VtYxPsy52fBgPzw1l9lFB5fzxMJDEOvmqZxiEUb1bnfBpXXpphkY4U_raVuhz2cVcZbJpEizuR0K0uH0cwUrSS3O5UsNLu3Y4JRdRr-Oqil8uQGaDLWWNts4BvPNf1bJ0hE5F8LXhvF1XWKHDQ.jpg",
+      "posted_at": "2026-12-14T13:27:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T13:31:09.919Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T13:31:12.930Z",
+          "price": 125.27
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Parfumia Konsantre Yumuşatıcı Gizemli…",
@@ -3406,23 +3423,6 @@
         {
           "at": "2026-12-14T06:11:07.337Z",
           "price": 1299
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Calvin Klein DRAWSTRING PLISSE CONV MINI CB P Kadın…",
-      "url": "https://www.amazon.com.tr/dp/B0F3XTF3LG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2486.76,
-      "image_url": "https://cdn4.telesco.pe/file/HUr3Ik6tBWA0HHyItWSkPNfdP08zNc7ld9lhfUdMxfvpLnrPkXnGwkBXKw3z2ymD7Af0netR0XpiDNs3HvwVgZNaE6ykVDzX4XPvSCL5Z4YUnQDhFwbz4DhYP35pIk51yUd_3qlmRnip9hakldiJ_K6aC5LWhrML1SrvdupJIirHSxQSGcz4prerhuknnpCP3-XaI0v0nydW1rCSpRxjeA-uhFDjrmzi4M-LRxRmwP2mjrvA8unPpmQmFcM83-PMUru8IJDAXQAbHr24ISJdYu-jC7xJP3pa-FhKlPpf3Tmp1ugpl-eV3TZMdkoQe0PzLoTmEJw6_JH2hDHXGVGRwQ.jpg",
-      "posted_at": "2026-12-14T06:06:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:11:04.326Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:11:07.337Z",
-          "price": 2486.76
         }
       ]
     }
