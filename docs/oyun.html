@@ -338,9 +338,10 @@ const GROUPS = {
   ROW: { flag: '🌐', name: 'ROW (dünyanın geri kalanı)', note: 'Avrupa, ABD ve İngiltere dışındaki ülkeler için; fiyat senin hesap para biriminle yazıldı' },
   ANY: { flag: '❔', name: 'Bölgesi belirtilmemiş', note: 'Satıcının sayfasındaki bölge notunu kontrol et' },
   ACC: { flag: '👤', name: 'Hazır hesap', note: 'Kod değil: satıcı oyunun yüklü olduğu bir hesap verir' },
+  BOX: { flag: '📦', name: 'Fiziksel kutu', note: 'Kod değil: disk/kartuş kargoyla gelir, bölge kilidi yok; Türkiye\'ye gönderim satıcıya bağlı' },
   OTHER: { flag: '📍', name: 'Diğer bölgeler', note: 'Satıcının belirttiği bölgeye kilitli' },
 };
-const GROUP_ORDER = ['TR', 'GLOBAL', 'ROW', 'EU', 'UK', 'US', 'EUUS', 'LATAM', 'ANY', 'OTHER', 'ACC'];
+const GROUP_ORDER = ['TR', 'GLOBAL', 'ROW', 'EU', 'UK', 'US', 'EUUS', 'LATAM', 'ANY', 'OTHER', 'BOX', 'ACC'];
 const BRAND_COLORS = {
   'Steam Cüzdan': ['#171a21', '#2a475e'], 'PSN Cüzdan': ['#003791', '#0070d1'], 'Xbox Cüzdan': ['#0e7a0d', '#107c10'],
   'Nintendo eShop': ['#c4000f', '#e60012'], 'Battle.net': ['#0a2a5e', '#148eff'], 'EA': ['#1e1e1e', '#ff4747'],
@@ -352,8 +353,34 @@ const STORE_COLORS = { 'Steam': '#1b2838', 'PS Store Türkiye': '#0070d1', 'Xbox
 
 // Bölge mantığı: teklifteki bölge yazısı (GLOBAL, EUROPE, GIFT EU, XBOX/PC …) veya kartın ülkesi →
 // bayrak, açıklama ve seçili hesap bölgesine uygunluk (✅ uygun, ⚠️ belki, ⛔ uygun değil)
-// Dönen bilgi: g = ülke grubu (GROUPS), cur = etkinleştiği ülkenin para birimi (yoksa hesabının para birimi kullanılır)
-function regionInfo(rg, country, brand) {
+// Resmî mağazaların ülkesi adlarının sonundaki koddan anlaşılır: "PS Store US", "Nintendo eShop DE", "Xbox UK".
+// Bu mağazalarda oyun, o ülkenin hesabıyla satın alınır (konsol mağazaları ülkeye bağlıdır).
+const EU_CC = { AT: 'Avusturya', BE: 'Belçika', BG: 'Bulgaristan', HR: 'Hırvatistan', CY: 'Kıbrıs', CZ: 'Çekya', DK: 'Danimarka', EE: 'Estonya', FI: 'Finlandiya', FR: 'Fransa', DE: 'Almanya', GR: 'Yunanistan', HU: 'Macaristan', IE: 'İrlanda', IT: 'İtalya', LV: 'Letonya', LT: 'Litvanya', LU: 'Lüksemburg', MT: 'Malta', NL: 'Hollanda', PL: 'Polonya', PT: 'Portekiz', RO: 'Romanya', SK: 'Slovakya', SI: 'Slovenya', ES: 'İspanya', SE: 'İsveç' };
+function storeRegion(m) {
+  const x = String(m || '').match(/^(.*?(?:store|eshop|xbox|playstation|microsoft)[^A-Za-z]*?)\s+([A-Z]{2})$/i);
+  if (!x) return null;
+  const store = x[1].trim(), cc = x[2].toUpperCase();
+  const mk = (flag, place, zones, g, cur) => ({ flag, place, label: `${store} ${place}: oyun ${place} bölgeli hesapla satın alınır ve o hesapta çalışır`, short: place, zones, maybe: [], g, cur });
+  if (cc === 'US') return mk('🇺🇸', 'ABD', ['US'], 'US', 'USD');
+  if (cc === 'GB' || cc === 'UK') return mk('🇬🇧', 'İngiltere', ['UK'], 'UK', 'GBP');
+  if (cc === 'TR') return mk('🇹🇷', 'Türkiye', ['TR'], 'TR', 'TRY');
+  if (EU_CC[cc]) return mk('🇪🇺', EU_CC[cc], ['EU'], 'EU', 'EUR');
+  return mk('📍', cc, [], 'OTHER');
+}
+// Dönen bilgi: g = ülke grubu (GROUPS), cur = etkinleştiği ülkenin para birimi (yoksa hesabının para birimi kullanılır).
+// Teklifte bölge yazısı yoksa veya tanınmıyorsa mağaza adından çıkarılır; konsolda Amazon fiziksel kutu satar.
+function regionInfo(rg, country, brand, merchant, cat) {
+  if (!country && merchant) {
+    if (/^(ps|xbox|switch)$/.test(cat || '') && /^amazon/i.test(merchant)) {
+      return { flag: '📦', label: 'Fiziksel kutu: kod değil, disk/kartuş kargoyla gelir. Konsol oyun kutularında bölge kilidi yoktur; Türkiye\'ye gönderim satıcıya bağlı', short: 'Kutu', zones: [], maybe: ALL_ZONES, g: 'BOX' };
+    }
+    const base = rgInfo(rg);
+    if (base.g === 'ANY' || base.g === 'OTHER') return storeRegion(merchant) || base;
+    return base;
+  }
+  return rgInfo(rg, country, brand);
+}
+function rgInfo(rg, country, brand) {
   if (country) {
     const c = COUNTRY[country] || { flag: '📍', name: country };
     const steamUS = country === 'US' && /steam/i.test(brand || '');
@@ -389,7 +416,7 @@ function lockHtml(info, small) {
   if (!info || info.acc || !info.cur) return '';
   const c = compat(info);
   const g = GROUPS[info.g] || GROUPS.OTHER;
-  const only = info.zones.length === 1 ? `Sadece ${g.name} hesabında etkinleşir` : g.note;
+  const only = info.zones.length === 1 ? `Sadece ${info.place || g.name} hesabında etkinleşir` : g.note;
   const who = COUNTRY[REGION]?.name;
   const sub = REGION === 'ALL' ? `Fiyat ${info.cur} (${CUR_SIGN[info.cur] || ''}) ile yazıldı`
     : c === 'yes' ? `${who} hesabına uygun · fiyat ${CUR_SIGN[info.cur] || info.cur}`
@@ -460,13 +487,19 @@ document.addEventListener('error', (e) => {
 document.addEventListener('load', (e) => { if (e.target?.classList?.contains('cimg')) e.target.classList.add('ok'); }, true);
 const coverImg = (src, ph) => `<div class="ph">${esc(ph)}</div><img class="cimg" src="${safeUrl(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(ph)}">`;
 
-const offerList = (p) => (p.offers || []).map((o) => ({ ...o, info: regionInfo(o.rg, p.country, p.brand) }));
+// 0 € teklif fiyat değildir (çıkmamış oyun ya da PS Plus ile ücretsiz): gösterilmez
+const offerList = (p) => (p.offers || []).filter((o) => o.p > 0).map((o) => ({ ...o, info: regionInfo(o.rg, p.country, p.brand, o.m, p.cat) }));
 // Popüler listeden gelen kupürsüz kart/abonelik bağlantısı Allkeyshop'ta koleksiyon sayfasıdır (teklif tablosu yok)
 const isCollection = (p) => (p.cat === 'wallet' || p.cat === 'sub') && !p.face && !(p.offers || []).length;
 // Kartta gösterilecek fiyat: önce hesabına uygun en ucuz key, yoksa "belki", yoksa en ucuz key
 function bestFor(p) {
   const list = offerList(p);
-  if (!list.length) return p.best ? { p: p.best.p, m: p.best.m, fallback: true } : null;
+  if (!list.length) {
+    if (!(p.best?.p > 0)) return null;
+    // Teklif tablosu henüz okunmadıysa listedeki en ucuz teklif; resmî mağazaysa ülkesi adından anlaşılır
+    const inf = regionInfo(null, p.country, p.brand, p.best.m, p.cat);
+    return { p: p.best.p, m: p.best.m, fallback: true, info: inf.g === 'ANY' ? null : inf };
+  }
   const keys = list.filter((o) => !o.info.acc);
   const ok = keys.find((o) => compat(o.info) === 'yes');
   const maybe = keys.find((o) => compat(o.info) === 'maybe');
@@ -491,7 +524,7 @@ function productCard(p) {
   if (TAB === 'pop' && p.rank) tags.push(`<span class="tag rank">#${p.rank}</span>`);
   if (p.plat) tags.push(`<span class="tag">${esc(p.plat)}</span>`);
   if (p.disc) tags.push(`<span class="tag disc">-%${Math.round(Math.abs(p.disc))}</span>`);
-  const info = p.country ? regionInfo(null, p.country, p.brand) : b && !b.fallback ? b.info : null;
+  const info = p.country ? regionInfo(null, p.country, p.brand) : b?.info || null;
   const label = p.cat === 'pstr' ? 'PS Store fiyatı' : b && !b.fallback && REGION !== 'ALL' && b.fit === 'yes' ? 'Hesabına uygun en ucuz' : 'En ucuz';
   // Fiyat, kodun etkinleştiği ülkenin parasıyla: 🇬🇧 kod → £, 🇺🇸 kod → $, 🇪🇺 kod → €; Global kod → hesabının parası
   const to = p.cat === 'pstr' ? 'TRY' : curOf(info);

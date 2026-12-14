@@ -228,7 +228,8 @@ export function parsePopular(html: string): Partial<Product>[] {
         id: idOf(it.url), src: 'aks', name: clean(it.name), url: it.url, cur: 'EUR',
         cat, plat: PLAT[it.platform] ?? undefined, brand: card?.brand, country: card?.country,
         rank: ++rank, release: it.releaseDate ?? null,
-        best: typeof it.price === 'number' ? { p: it.price, m: it.merchant ?? '' } : null,
+        // 0 € fiyat değildir (çıkmamış oyun ya da PS Plus ile ücretsiz)
+        best: typeof it.price === 'number' && it.price > 0 ? { p: it.price, m: it.merchant ?? '' } : null,
         disc: typeof it.discountPct === 'number' ? it.discountPct : null,
       });
     }
@@ -249,7 +250,7 @@ export function parseCatalog(html: string): Partial<Product>[] {
       if (!url.startsWith(AKS) || !it?.name || it.type !== 'game' || isAccountUrl(url) || seen.has(url)) continue;
       seen.add(url);
       const os = String(it.operating_system?.id ?? '');
-      const o = (it.offers ?? []).find((x: any) => typeof x?.price === 'number');
+      const o = (it.offers ?? []).find((x: any) => typeof x?.price === 'number' && x.price > 0);
       out.push({
         id: idOf(url), src: 'aks', name: clean(it.name), url, cur: 'EUR',
         cat: catOf('game', os, url), plat: PLAT[os] ?? (it.operating_system?.name || undefined),
@@ -273,7 +274,7 @@ export function parseProduct(html: string): { name: string | null; image: string
     const m = clean(row.find('.offers-merchant-name').first().text());
     const link = row.find('a.offers-price-link').first();
     const p = num(link.text());
-    if (!m || p == null) return;
+    if (!m || p == null || p <= 0) return;
     const regionBox = row.find('.region-display-name').first();
     const rg = clean(regionBox.text());
     const tds = row.children('td').toArray();
@@ -296,7 +297,7 @@ export function parseProduct(html: string): { name: string | null; image: string
     const same = ids.length === list.length;
     list.forEach((o, i) => {
       const p = num(o.price);
-      if (p == null) return;
+      if (p == null || p <= 0) return;
       offers.push({ m: clean(o.seller?.name ?? '?'), p, url: same ? `https://www.allkeyshop.com/redirection/offer/eur/${ids[i]}?locale=en` : null });
     });
   }
