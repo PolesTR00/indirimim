@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T19:52:48.972Z",
+  "updated_at": "2026-12-14T19:55:47.033Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aktarloji 5 kg Çankırı Iri Kaya Tuzu / Rafine…",
+      "url": "https://app.hb.biz/FTaTi3MKX4rN",
+      "price": 165,
+      "image_url": "https://cdn4.telesco.pe/file/qM_-SWnpLS_5rO2UJC8FgN8ZzUPLya7LnBdMB21bN2gc7EC0aaYDko4xBbjsTf4eG6okNX9c-tiTK5iC7hkwuFCuD6YFJWMdsAqOMzr7jz74IAsoOxeRSJ9DRhvmEzuyL4lRP4jc1TN8AoSL1qnQSzXwrGHrGvloKIw0zsgQ7gmY9DmnjRREVr3twJ1hKsHLxtCiPiV7qVcv2tMsyo_oibKJgQoqsIWleOC-FJ4NX_ur9fGIavOmmeVmErwX3G7Hz38bud8EAZCWDSsOGeQ5Y5MZf3lrNi5e8G_do9YbyTBiZ9wFm8ZL1_eNUaP6pNyEAZGc_UZNcMq_7WKELW0nBw.jpg",
+      "posted_at": "2026-12-14T19:53:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T19:55:44.018Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T19:55:47.027Z",
+          "price": 165
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aktarloji 5 Kg Çankırı Iri Kaya Tuzu / Rafine…",
@@ -3438,23 +3455,6 @@
           "price": 84.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Special Edition Marble 50 ml Aromatik Baharatlı…",
-      "url": "https://www.amazon.com.tr/dp/B0BYJX72HS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 77.5,
-      "image_url": "https://cdn4.telesco.pe/file/PPiDZ4Zjl5alMDQGADRmqYDc4McDIqDQgPm4xZJpj_eadMauI41x7JWnG_wqB2Cw9E1w0s8MAok78Tmr8wKR7bTudmo6u9AcWA8xDvLCFtI7V-_4UaX1hd-6yybCsM0zRHio2TvwvgegpRteY0m47oj30PuyyQj81api8GSqg3_7hJk1q5BQqHi8EatgBFlCYY6jPEzOTVsa7Min2SutJWbB9A_ArphB3Cj4QIEAr3OBYOzaYN5mxtHmx2AyVCM-5WnS7Zl2J6IEXQ_dSPUFRyks4NN_-sXcm6RcQfph1P8j0ddOwDErcSHDE2ho7iL1cD00QczwqGfiAjIDGF6YJw.jpg",
-      "posted_at": "2026-12-14T11:18:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 77.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3464,7 +3464,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T19:50:57.954Z"
+      "added_at": "2026-12-14T19:55:40.722Z"
     },
     {
       "store": "Hepsiburada",
@@ -3488,7 +3488,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T19:50:57.954Z"
+      "added_at": "2026-12-14T19:55:40.722Z"
     },
     {
       "store": "Amazon",
@@ -3496,7 +3496,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T19:50:57.954Z"
+      "added_at": "2026-12-14T19:55:40.722Z"
     },
     {
       "store": "Amazon",
@@ -3504,7 +3504,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T19:51:01.271Z"
+      "added_at": "2026-12-14T19:55:44.018Z"
     },
     {
       "store": "Hepsiburada",
@@ -3512,7 +3512,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T19:51:01.271Z"
+      "added_at": "2026-12-14T19:55:44.018Z"
     },
     {
       "store": "Amazon",
@@ -3520,7 +3520,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T19:51:01.271Z"
+      "added_at": "2026-12-14T19:55:44.018Z"
     }
   ]
 }
