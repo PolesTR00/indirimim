@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T06:40:52.341Z",
+  "updated_at": "2026-12-14T06:46:04.183Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Arko Men Tıraş Sonrası Kolonya",
+      "url": "https://www.amazon.com.tr/dp/B0CY2HZRTL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 91.03,
+      "image_url": "https://cdn4.telesco.pe/file/LI-S9sAXrqpUgMRUp0E_Y3OlOeewzu838B0vMwRjmLCN0w-Rk3-n3p5AQa0TOcpE0kzT0bIH_bl6D-na17ZhrAoUtqyXtapZcPNqhtOBHsomxwQmSjSpJmYG5xm-ZZNxPLohD5p9BAwuv8E7B8LBH6Mcl8isPjGVITgj_BbtvfyYtRD7Gln9s4yHIPiPSuyyxXGzuD31c1Ea1OdKCdkfvP_ZVhpWAdkBuhPuXEfeVVeO5Aa0YD5MiQBYTdVrQ8DLPjafu7_djcBk6WWHE6_9C9eFnKFS8sU5TGyVVtVAIUpo3UOOGZL-yCmX3iAymQD_6Bzdy3WC3jULz6h4S20JOw.jpg",
+      "posted_at": "2026-12-14T06:44:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T06:46:01.166Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T06:46:04.176Z",
+          "price": 91.03
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Metabo 685212000 Combo 3.1 SB 18 LT BL Kömürsüz Akülü…",
@@ -3387,26 +3404,6 @@
         {
           "at": "2026-12-12T09:15:53.531Z",
           "price": 4291
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
-      "url": "https://app.hb.biz/BokYNgPF8npt",
-      "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/I6Dv05v7UGfbqOcoQpr4YF_Z9yjVA8nK_KKzCjaZY3TNLuyLG0HAfRMM3Q2R9yl6_WpzcuCFl5Hcad7EfFI5ZuP47iM_9mNSb_Hs3sXWlwwx1cFBjPon8tUPaLLPxX9naxynwP9a_ELyZj33vIFcibQ1G2rLjQjg3cr1nbGSnkt3EOda05JXLQsNoFZHoX02G6NsAsEYm1bq3zNHAtcMyeq2ow3l0jS3jfE3eVrAx99i4PxTKXX0kl0R8UaOhu1WvFrqGwF99UvFIi52n9n7qUuYWMJsczNH3nxUdYYHedOYkdcZlnds2tdxwtKL2psfAiwh4rj7d85wbK1MyKZ2Ew.jpg",
-      "posted_at": "2026-12-12T09:15:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T09:15:50.521Z",
-      "coupon": {
-        "code": "OUTFİT100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 499
         }
       ]
     }
