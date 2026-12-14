@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T12:50:54.774Z",
+  "updated_at": "2026-12-14T12:55:51.943Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DeFacto B8593ax Pantolon Kadın",
+      "url": "https://www.amazon.com.tr/dp/B0CQJRPQHG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 299.73,
+      "image_url": "https://cdn4.telesco.pe/file/Pm8tr5nHu2p9d3Mqtnhl6-GjeT3juvzkkhmrykV5P3CNYZiIiNaaxP3Bm0P_VmTBGhM-LqqfDTbkmQQc--IlWpuUzSHx96aXahtVxlzLWrHcaxymZ5p9lmmiNjZ6qMJFLDCZ0Q6zJwI_MJS_3hxZPaGBxGHenNC0gVm7HC37vVVTX3Qjg5mtdCxszrEGlrrl_uegL57-EuiYO4g9z3tJP1C3AWTROPNvNnx5qkmZBe8fu0Lf2NWnXp-d2b9NvbDQXmR5gBbDr38wdaoS-32eZhl5rXXej2NvvBiQnchDe5UG1WpF6eq4iffpsKgjdPFcdW2L87p7dNC_thoUmJTd9w.jpg",
+      "posted_at": "2026-12-14T12:53:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T12:55:48.921Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T12:55:51.935Z",
+          "price": 299.73
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fa Kadın Soft & Control Roll-On 50 ml Yasemin Kokulu 1…",
@@ -3413,23 +3430,6 @@
         {
           "at": "2026-12-14T06:05:57.915Z",
           "price": 4783.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "CAMPER Erkek Pix Bot",
-      "url": "https://www.amazon.com.tr/dp/B08B3YMQWD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3922.08,
-      "image_url": "https://cdn4.telesco.pe/file/XVDuUBeyH798vagSv8hWEX6Rwcj6qgH8T4PcJNVF146B_P-29C8yQdq5wyQDJBxsofOZ07vbEeKNw20GtOw_e2dP9PDoWW1u6ZiHuZVIwN-UsLAUY2QDfQfb4ejg6EcKW6G9DxKjw1VxEgCdEuMjdi_EUEzxovOCyzLNihl4QrVgzhJsAWtgyVWTZAyBSfW6pUKt0spsq2FF3m7K0bq5ThG4ynx_BiRdUgWsIK7ap6sDBtYnTzqRco-lWeh4nDCVv7rJEYcRpteDwdmp4fxd6n3EU3-fNdSRdnR_E3OkS9jxYjf6_NSdSayT3GdaQPhIWUbIQDs9-jHzKQof4SLv7A.jpg",
-      "posted_at": "2026-12-14T06:02:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:05:54.903Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:05:57.915Z",
-          "price": 3922.08
         }
       ]
     }
