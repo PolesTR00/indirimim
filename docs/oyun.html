@@ -28,7 +28,6 @@
   .hbtn { background:#fff; color:#1f2937; border:0; border-radius:8px; padding:7px 12px; font-weight:600; cursor:pointer; font-size:13px; display:inline-flex; align-items:center; gap:6px; text-decoration:none; font-family:inherit; }
   .hbtn.cal { background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; box-shadow:0 4px 12px rgba(239,68,68,.35); }
   .hbtn .count { background:#fff; color:#dc2626; border-radius:999px; padding:0 7px; font-size:12px; }
-  .regsel { border:0; border-radius:8px; padding:7px 10px; font-weight:600; font-size:13px; background:#fff; color:#1f2937; cursor:pointer; font-family:inherit; }
   #status { font-size:12px; opacity:.85; }
 
   /* Sitenin ana başlıkları (ana sayfadaki sekmelerle aynı görünüm) */
@@ -233,7 +232,7 @@
   @media (max-width:640px) {
     header { padding:10px 12px; padding-top:calc(10px + env(safe-area-inset-top)); }
     .brand-main { font-size:18px; } .brand-credit { font-size:12px; } .brand-slogan { font-size:11px; }
-    .hright { width:100%; } .hbtn, .regsel { min-height:40px; } #status { width:100%; text-align:center; }
+    .hright { width:100%; } .hbtn { min-height:40px; } #status { width:100%; text-align:center; }
     input, select, textarea { font-size:16px; }
     .hero { margin:12px 12px 0; padding:18px; } .hero h2 { font-size:20px; } .hero::after { font-size:64px; }
     .sitenav { padding:12px 12px 0; } .navtab { padding:10px 14px; min-height:40px; display:inline-flex; align-items:center; }
@@ -255,22 +254,6 @@
   <a class="brand" href="./" title="Ana sayfa"><span class="brand-row"><span class="brand-main">İNDİRİM TECH</span><span class="brand-credit">Coding by PolesTR</span></span><span class="brand-slogan">Sadece Technology</span></a>
   <div class="hright">
     <button id="calBtn" class="hbtn cal" type="button">📅 İndirim Takvimi <span id="calCount" class="count" hidden>0</span></button>
-    <select id="regionSel" class="regsel" aria-label="Hesabımın bölgesi" title="Hesabının bölgesi: kodların hesabında etkinleşip etkinleşmeyeceği buna göre gösterilir">
-      <option value="TR">🇹🇷 Hesabım: Türkiye</option>
-      <option value="US">🇺🇸 Hesabım: ABD</option>
-      <option value="UK">🇬🇧 Hesabım: İngiltere</option>
-      <option value="EU">🇪🇺 Hesabım: Avrupa (€)</option>
-      <option value="PL">🇵🇱 Hesabım: Polonya</option>
-      <option value="SE">🇸🇪 Hesabım: İsveç</option>
-      <option value="DK">🇩🇰 Hesabım: Danimarka</option>
-      <option value="CZ">🇨🇿 Hesabım: Çekya</option>
-      <option value="HU">🇭🇺 Hesabım: Macaristan</option>
-      <option value="RO">🇷🇴 Hesabım: Romanya</option>
-      <option value="CA">🇨🇦 Hesabım: Kanada</option>
-      <option value="AU">🇦🇺 Hesabım: Avustralya</option>
-      <option value="SA">🇸🇦 Hesabım: Suudi Arabistan</option>
-      <option value="ALL">🌍 Bölge fark etmez</option>
-    </select>
     <button id="themeBtn" class="hbtn" type="button" aria-label="Tema değiştir">🌙 Koyu</button>
     <span id="status">Yükleniyor…</span>
   </div>
@@ -285,7 +268,7 @@
 
 <section class="hero">
   <h2>Oyun Pazarı</h2>
-  <p>Oyun key'i, cüzdan bakiyesi ve abonelikte en ucuz mağazayı bul. Bir karta dokun, mağazaları logosu ve fiyatıyla gör, en ucuzuna tek tıkla git. Her teklifte kodun hangi bölgede etkinleştiği yazar; üstten hesabının bölgesini seç, uygun olanlar ✅ ile işaretlensin.</p>
+  <p>Oyun key'i, cüzdan bakiyesi ve abonelikte en ucuz mağazayı bul. Bir karta dokun, mağazaları logosu ve fiyatıyla gör, en ucuzuna tek tıkla git. Her teklifte kodun hangi bölgede etkinleştiği yazar; aşağıdaki "Hesap Bölgesi" seçiminden hesabının bölgesini seç, uygun olanlar ✅ ile işaretlensin.</p>
   <div class="stats" id="stats"></div>
   <div class="live" id="liveSales"></div>
 </section>
@@ -299,6 +282,22 @@
     <option value="desc">Fiyat (azalan)</option>
     <option value="disc">İndirim oranı</option>
     <option value="az">A → Z</option>
+  </select>
+  <select id="regionSel" aria-label="Hesap Bölgesi" title="Hesap Bölgesi: kodların hesabında etkinleşip etkinleşmeyeceği ve indirim sayfalarının hangi bölgede açılacağı buna göre gösterilir">
+    <option value="TR">🇹🇷 Hesap Bölgesi: Türkiye</option>
+    <option value="US">🇺🇸 Hesap Bölgesi: ABD</option>
+    <option value="UK">🇬🇧 Hesap Bölgesi: İngiltere</option>
+    <option value="EU">🇪🇺 Hesap Bölgesi: Avrupa (€)</option>
+    <option value="PL">🇵🇱 Hesap Bölgesi: Polonya</option>
+    <option value="SE">🇸🇪 Hesap Bölgesi: İsveç</option>
+    <option value="DK">🇩🇰 Hesap Bölgesi: Danimarka</option>
+    <option value="CZ">🇨🇿 Hesap Bölgesi: Çekya</option>
+    <option value="HU">🇭🇺 Hesap Bölgesi: Macaristan</option>
+    <option value="RO">🇷🇴 Hesap Bölgesi: Romanya</option>
+    <option value="CA">🇨🇦 Hesap Bölgesi: Kanada</option>
+    <option value="AU">🇦🇺 Hesap Bölgesi: Avustralya</option>
+    <option value="SA">🇸🇦 Hesap Bölgesi: Suudi Arabistan</option>
+    <option value="ALL">🌍 Hesap Bölgesi: Fark etmez</option>
   </select>
 </div>
 <div class="chips" id="chips"></div>
@@ -899,7 +898,7 @@ function drawCal() {
   };
   const dr = REGION === 'ALL' ? 'TR' : REGION;
   const deals = `<div class="calsec"><h3>🛒 Mağazaların indirim sayfaları · ${COUNTRY[dr].flag} ${COUNTRY[dr].name}</h3>
-    <p class="evnote" style="margin:0 0 8px">Üstten seçtiğin hesap bölgesine göre açılır. PS Store'daki hafta sonu teklifleri, Xbox'ın haftalık indirimleri gibi tarihi önceden yayınlanmayan kampanyalar bu sayfalarda görünür.${dr === 'TR' ? ' Türkiye\'de Nintendo eShop yok; Switch indirimleri için ABD ya da İngiltere bölgesini seç.' : ''}</p>
+    <p class="evnote" style="margin:0 0 8px">Sayfadaki "Hesap Bölgesi" seçimine göre açılır. PS Store'daki hafta sonu teklifleri, Xbox'ın haftalık indirimleri gibi tarihi önceden yayınlanmayan kampanyalar bu sayfalarda görünür.${dr === 'TR' ? ' Türkiye\'de Nintendo eShop yok; Switch indirimleri için ABD ya da İngiltere bölgesini seç.' : ''}</p>
     <div class="dealgrid">${storeDeals(dr).map((d) => `<a class="dealbtn" href="${safeUrl(d.url)}" target="_blank" rel="noopener"><b>${esc(d.store)}</b><span>${esc(d.note)}</span></a>`).join('')}</div></div>`;
   const sec = (title, arr, empty) => `<div class="calsec"><h3>${title} <span class="n">${arr.length}</span></h3>${arr.length ? arr.map(item).join('') : `<p style="color:var(--muted);font-size:13px;margin:0">${empty}</p>`}</div>`;
   $('cal').innerHTML = `
