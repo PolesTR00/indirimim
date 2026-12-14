@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-14T07:15:54.793Z",
+  "updated_at": "2026-12-14T07:20:53.742Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DARDANEL Kalite Tonla Zeytin Yağlı Ton Balığı 2x140 gr",
+      "url": "https://www.amazon.com.tr/dp/B0CMHKV6D2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 170,
+      "image_url": "https://cdn4.telesco.pe/file/kjooOAGVwdtDpLeXVkHQbKE2KGhcTU3VBMK7LP2Ma55n9r6kvP4MaJFWgrFQ9EjxJXpPoskm3gq8zC8oxH9vq_QYawMR4LQperPzNmjr-t7nENycE6hStMUG4ZURSeNQNPzZ4q40tYsV0SE5MBTvryDtgf2gMIpMHac4rF-v3NJ_GvFc2mTodtOKb4MF8NCVK-X19IDIzUOq6ahTcSrnsJz5YK1k7KQQWR4DYRVZDEEyFajXVVRtz0knmkBg8okMwWPPa0cDQZhjGJ_L34QIJe4dk1dPiWJQ8nf-CnGPTV5wCHosOnwLeyBYoZcY0v9UCg7jz6uAjnQCteajb6jPNQ.jpg",
+      "posted_at": "2026-12-12T10:07:18+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T07:20:47.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:20:53.737Z",
+          "price": 170
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T07:20:40.090Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:20:53.736Z",
+          "price": 1290
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Red Bull Enerji İçeceği Zero",
@@ -3373,40 +3407,6 @@
         {
           "at": "2026-12-12T11:01:19.333Z",
           "price": 1820.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Faber-Castell Pastel Okul Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
-      "price": 478,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
-      "posted_at": "2026-12-06T16:18:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-12T10:45:38.886Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T10:45:51.936Z",
-          "price": 478
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
-      "posted_at": "2026-12-06T12:30:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-12T10:45:38.886Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T10:45:51.936Z",
-          "price": 664
         }
       ]
     }
