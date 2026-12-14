@@ -21,7 +21,7 @@ const BRANDS = ['steam-gift-card', 'playstation-gift-card', 'xbox-gift-card', 'n
 const byCountry: Record<string, string[]> = {};
 const other: string[] = [];
 for (const l of locs) {
-  const m = l.match(/\/prepaids\/buy-(.+)-compare-prices\/?$/);
+  const m = l.match(/\/prepaids\/buy-(.+)-compare-prices\/(?:[a-z0-9-]+\/)?$/);
   if (!m) { other.push(l); continue; }
   const b = BRANDS.find((x) => m[1].startsWith(x + '-'));
   if (!b) { other.push(m[1]); continue; }
@@ -30,5 +30,5 @@ for (const l of locs) {
 }
 for (const [c, bs] of Object.entries(byCountry).sort((a, b) => b[1].length - a[1].length)) console.log(`${c} (${bs.length}): ${bs.join(', ')}`);
 console.log('eşleşmeyen', other.length);
-console.log(other.slice(0, 300).join('\n'));
+const ob: Record<string, number> = {}; for (const o of other) { const k = o.replace(/-(australia|austria|belgium|brazil|bulgaria|canada|czech-republic|denmark|finland|france|germany|greece|hungary|india|ireland|italy|japan|lithuania|mexico|netherlands|norway|poland|portugal|romania|saudi-arabia|serbia|slovakia|spain|sweden|switzerland|turkey|united-arab-emirates|united-kingdom|united-states|[a-z]+)$/, ''); ob[k] = (ob[k] ?? 0) + 1; } console.log(Object.entries(ob).sort((a, b) => b[1] - a[1]).slice(0, 120).map(([k, n]) => k + ':' + n).join(' '));
 console.log('türkiye geçen:', locs.filter((l) => /turk|turkiye|-try-|\btry\b/i.test(l)).join('\n') || 'yok');
