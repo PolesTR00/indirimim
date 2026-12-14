@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T08:16:03.005Z",
+  "updated_at": "2026-12-14T08:20:56.282Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Danone Disney Muzlu Süt 6X180 ML",
+      "url": "https://www.amazon.com.tr/dp/B08X4LWK9M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 78,
+      "image_url": "https://cdn4.telesco.pe/file/eHRbICHEjskzsDOfJK-SW8CRbJ5slM4jGEsAGWQCMNzdvCynWY0L4dD9bWJBCK9EqFXB4A4R3tgHYtqKd-dIUbuR7AkAz6D_MHuXv85M2JWhSEYjKDIc-bRhNnQ0BvuW_S5fF-YdXZrN5GTOMV8cVbZxjAHMLcgboDe_GeV9Pbv-a6nH8OvTlR1C78x_jJc_qZckQeXM7PuDG8_-TWFU16XVReH-PxVZ6uUGNs9m39_R99hLW0bBHBfHhnHIeu9Tc2DyG0PgO5CEgrKIgcCuwvcnqHQ8wdma5fVzZvbCCb3bcNT4qDecJD8buzDUxNfYgT9oE7whC3LT2wJu-OWJqA.jpg",
+      "posted_at": "2026-12-14T08:15:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T08:20:50.028Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:20:56.276Z",
+          "price": 78
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "RBT Tecnum ID-500 Darbeli Matkap 500W 13mm Anahtarsız…",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-12T13:05:44.492Z",
           "price": 139000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pınar %3.3 Yağlı Süt 1 L",
-      "url": "https://www.amazon.com.tr/dp/B005OTWZE6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 48,
-      "image_url": "https://cdn4.telesco.pe/file/BUas5yHjZcMC7UJ0UOps12vlr21uthnB_zkrFWDIyfNvqxLExd2_c2S4R-O9ps70wAUL5W1izYcgN03hcJWUrVNKCLtSilXJSLv9G0c1JBhMHUKalMkfzDdeMOw4Zd0YXsv8_kYkQ-7qnvk1FUtk1RJPRCnr46JN-lbPsKgttCi4O51dWL5xBk_5IJQa4Lo3ItO8tMftS27WVUH-Txbi6ZZWRWersbZEBEFo8tE9qTWb6Evk_lb6A1mpGV_qZAanGknATpHqfl7GCydTxOJv6buUiYpub2kZasulNkOiZhZovcG1G-Rx06R6KzYlehxMV5JPkBMFAgq0AttJpIFDFw.jpg",
-      "posted_at": "2026-12-11T13:00:51+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-12T13:05:38.229Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T13:05:44.492Z",
-          "price": 48
         }
       ]
     }
