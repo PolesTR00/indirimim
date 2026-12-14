@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-14T16:45:55.439Z",
+  "updated_at": "2026-12-14T16:47:49.633Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kahve Dünyası Lavi Sütlü Ve Bitter Dolgulu Çikolata",
+      "url": "https://onual.com/urun/kahve-dunyasi-lavi-sutlu-ve-bitter-dolgulu-cikolata-1kg-p-2238537",
+      "price": 451,
+      "image_url": "https://m.media-amazon.com/images/I/61yn9wZ5LQL._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T16:47:49.633Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:47:49.633Z",
+          "price": 451
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tchibo Professional Espresso Çekirdek Kahve 1Kg",
+      "url": "https://onual.com/urun/tchibo-professional-espresso-cekirdek-kahve-1kg-p-248935",
+      "price": 609,
+      "image_url": "https://m.media-amazon.com/images/I/61B-z8SUNKL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T16:47:49.633Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:47:49.633Z",
+          "price": 609
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Balparmak Balkovan Çiçek Balı 2 Kg",
+      "url": "https://onual.com/urun/balparmak-balkovan-cicek-bali-2-kg-p-38828",
+      "price": 789,
+      "image_url": "https://m.media-amazon.com/images/I/61bxITHrN4L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T16:47:49.633Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:47:49.633Z",
+          "price": 789
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tefal Tefal MasterChop Powelix Maxi 4 Bıçaklı 500 Watt…",
@@ -1135,57 +1186,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 1289
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Based On Basics One Size Toparlayıcı Tayt Taş",
-      "url": "https://onual.com/urun/based-on-basics-one-size-toparlayici-tayt-tas-p-1055065",
-      "price": 127,
-      "image_url": "https://cdn.dsmcdn.com/ty996/product/media/images/prod/SPM/PIM/20230910/22/9663d048-ccf0-3b44-ba5f-62f3e3f768b2/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 127
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Eragon Boyun Bel Sırt Ayak Omuz Karın Bacak Masaj…",
-      "url": "https://onual.com/urun/eragon-boyun-bel-sirt-ayak-omuz-karin-bacak-masaj-aleti-hizli-kan-dolasimi-saglayan-etkili-p-3750686",
-      "price": 349,
-      "image_url": "https://productimages.hepsiburada.net/s/51/424-600/11068450373682.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 349
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Acura 9080K Koldan Tansiyon Aleti Türkiye Menşeli…",
-      "url": "https://onual.com/urun/acura-9080k-koldan-tansiyon-aleti-turkiye-menseli-dijital-konusan-model-22-36-cm-manset-p-3559127",
-      "price": 494,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001974677861.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 494
         }
       ]
     },
