@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T17:27:49.269Z",
+  "updated_at": "2026-12-14T17:31:07.141Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "BIC Soleil Click Sensitive 1 Gövde & 2 Başlık Kadın…",
+      "url": "https://www.amazon.com.tr/dp/B08ZJLR7BF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 84.15,
+      "image_url": "https://cdn4.telesco.pe/file/b3DI6ytEt9HGekVmzJVykxOJlMXSivbxhzW1DuToacrWP7WGJ47CNw-yhOM_dzXB1JOQforoy_PgA9A_Srt4ZabQCrDXa3borNHU1ioMWM7EC1wCEFM3DyD4uaZAfLgwF1xH60A9iKfkCFrjCpCyJa7lat68gAdt4v0JJv6_nmAk5y27CJ8spDERn7xlzDHaboVv0T0LdquXjqSMgU0jg-ay0YUl5fF9A215Sgthm9D2X5M-Xl7LUcXAhtFH1gFhCehMx4rosdb1pxxJSp5zBe_o1AV3NQoBXa8qO0Bk6hq2WiuBa5rcObUz5tgtqPQuysd3nm9vVngBBnZCw-yMKA.jpg",
+      "posted_at": "2026-12-14T17:30:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:31:04.126Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:31:07.135Z",
+          "price": 84.15
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Mavi 177 Comfort Gri Jean Pantolon 0017734787 Çok…",
@@ -3422,23 +3439,6 @@
           "price": 423
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr Muscle Advanced Power Virüs Etkili Limon Kokulu…",
-      "url": "https://www.amazon.com.tr/dp/B07N1BR9SJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 78.71,
-      "image_url": "https://cdn4.telesco.pe/file/egKPodQ49rBY5h_xEK03H_SKQUuQ_1CuFl34PG5brsHjLhNDxqWhJSTuvKAyX08Sw8QRsd1j9KhLRNHyqBhZDFSpMdp-RMtLewegvM2iH59qHAOP1qFdA2e_eGwRETaoBSwIFUxPNjqI_9i153j8Z8pDMPIviu9v8SwMDRdkkk3060CIyJc3GycehM1q5ZEqNWYi2cXTtRWTNVJHLwBtttntLYOojsN2qLig9vlsjtf10LSL0-WTsPGIffrVXpyktq66Dk8GV4OZ1D2hHtPQLYJEfzkd0sEAUyhQZrXRnFaqmY7_3RDxUy-lZE_9J-ZI9-73S9wDJD8heah5dS1pqw.jpg",
-      "posted_at": "2026-12-14T10:39:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:40:51.350Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:40:54.357Z",
-          "price": 78.71
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3448,7 +3448,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T17:25:46.541Z"
+      "added_at": "2026-12-14T17:31:00.742Z"
     },
     {
       "store": "Hepsiburada",
@@ -3469,10 +3469,10 @@
     {
       "store": "Amazon",
       "code": "GIYIM750",
-      "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:25:49.918Z"
+      "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T17:31:00.742Z"
     },
     {
       "store": "Amazon",
@@ -3480,7 +3480,7 @@
       "text": "Amazon'da Gıda kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:25:49.918Z"
+      "added_at": "2026-12-14T17:31:04.126Z"
     }
   ]
 }
