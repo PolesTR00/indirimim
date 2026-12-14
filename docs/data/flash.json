@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T18:25:43.942Z",
+  "updated_at": "2026-12-14T18:27:49.642Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-Link P300 30000Mah Pd22.5W+Qc3.0 18W Siyah Lcd…",
+      "url": "https://onual.com/urun/s-link-p300-30000mah-pd22-5w-qc3-0-18w-siyah-lcd-tasinabilir-pil-sarj-cihazi-powerbank-p-3585680",
+      "price": 899,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002383699352.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T18:27:49.642Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T18:27:49.642Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "S-Link P300 30000MAH PD22.5W+QC3.0 18W Siyah LCD…",
@@ -1823,23 +1840,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 269
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sığır Parça Etli Yetişkin Kedi Konserve 400 Gr",
-      "url": "https://onual.com/urun/sigir-parca-etli-yetiskin-kedi-konserve-400-gr-p-3614202",
-      "price": 33,
-      "image_url": "https://m.media-amazon.com/images/I/41eeY9F5PSL._AC_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 33
         }
       ]
     },
