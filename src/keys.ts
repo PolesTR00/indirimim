@@ -32,7 +32,7 @@ export interface Deal {
 }
 interface CatalogEntry { at: string; items: { id: string; name: string; url: string; face: string | null }[] }
 interface Data {
-  updated_at: string; pp_at: string | null; hud_at: string | null; rates: { EUR: number; GBP: number } | null;
+  updated_at: string; pp_at: string | null; hud_at: string | null; rates: { EUR: number; GBP: number; USD?: number } | null;
   products: Product[]; deals: Deal[];
   catalog: { sitemap_at: string | null; sets: Record<string, CatalogEntry & { brand: string; cat: 'wallet' | 'sub'; country: Country; page: string }> };
   logos: Record<string, string>;
@@ -220,7 +220,7 @@ export function parsePopular(html: string): Partial<Product>[] {
 
 // Ürün sayfası: oyunlarda teklif tablosu (mağaza, sürüm, bölge, kupon, fiyat, yönlendirme linki);
 // kart sayfalarında tablo boş gelir, teklifler JSON-LD'den ve teklif kimliklerinden kurulur.
-export function parseProduct(html: string): { name: string | null; image: string | null; offers: Offer[] } {
+export function parseProduct(html: string): { name: string | null; image: string | null; offers: Offer[]; diag: string } {
   const $ = cheerio.load(html);
   const ld = ldAll($).find((x) => x?.['@type'] === 'Product');
   const image = typeof ld?.image === 'string' ? ld.image : ld?.image?.url ?? null;
@@ -259,7 +259,11 @@ export function parseProduct(html: string): { name: string | null; image: string
   }
   offers.sort((a, b) => a.p - b.p);
   const name = ld?.name ? clean(String(ld.name).replace(/^Buy\s+/i, '').replace(/\s*-\s*(Lowest price|Compare).*$/i, '')) : null;
-  return { name, image, offers: offers.slice(0, MAX_OFFERS) };
+  // Teklif çıkmazsa nedenini günlüğe yazmak için sayfanın yapısı (tablo satırı, JSON-LD teklifi, gömülü değişkenler)
+  const ldTypes = ldAll($).map((x) => x?.['@type']).filter(Boolean).join('/');
+  const vars = [...html.matchAll(/var\s+([A-Za-z]+Data)\s*=/g)].map((m) => m[1]).slice(0, 6).join(',');
+  const diag = `tablo=${$('#offerTable tbody tr').length} ld=${ldTypes || '-'} ldTeklif=${ld?.offers?.offers?.length ?? ld?.offers?.offerCount ?? '-'} değişken=${vars || '-'}`;
+  return { name, image, offers: offers.slice(0, MAX_OFFERS), diag };
 }
 
 const faceOf = (name: string) => {
@@ -340,12 +344,13 @@ async function load(): Promise<Data> {
   try { return { ...empty, ...JSON.parse(await readFile(FILE, 'utf8')) }; } catch { return empty; }
 }
 
+// Kurlar: 1 birim → kaç TL. Sayfa kodun etkinleştiği ülkenin para birimine (€, £, $, ₺) bunlarla çevirir.
 async function rates(prev: Data['rates']): Promise<Data['rates']> {
   try {
-    const r = await fetch('https://api.frankfurter.app/latest?from=EUR&to=TRY,GBP', { signal: AbortSignal.timeout(15_000) });
+    const r = await fetch('https://api.frankfurter.app/latest?from=EUR&to=TRY,GBP,USD', { signal: AbortSignal.timeout(15_000) });
     const j: any = await r.json();
-    const tr = j?.rates?.TRY, gb = j?.rates?.GBP;
-    if (tr > 0 && gb > 0) return { EUR: tr, GBP: tr / gb };
+    const tr = j?.rates?.TRY, gb = j?.rates?.GBP, us = j?.rates?.USD;
+    if (tr > 0 && gb > 0 && us > 0) return { EUR: tr, GBP: tr / gb, USD: tr / us };
   } catch { /* önceki kur kullanılır */ }
   return prev;
 }
@@ -431,14 +436,19 @@ export async function runKeysScan(): Promise<string> {
 
   // 3) En uzun süredir yenilenmeyen Allkeyshop ürünlerinin teklif tablosu
   // Sıra: hiç fiyatı olmayan kartlar → listeden fiyatı bilinen ama hiç bakılmamış ürünler → en eski bakılanlar
-  const age = (p: Product) => (p.checked_at ? Date.parse(p.checked_at) : p.best ? 1 : 0);
-  const queue = [...byId.values()].filter((p) => p.src === 'aks')
+  // Kupürlü cüzdan kartları (10 $, 20 £ …) en önce: ülke ve para birimiyle fiyat gösterebilmek için teklifleri lazım.
+  // Popüler listedeki kupürsüz kart/abonelik bağlantıları koleksiyon sayfasıdır, teklif tablosu yoktur: hiç açılmaz.
+  const collectionPage = (p: Product) => (p.cat === 'wallet' || p.cat === 'sub') && !p.face;
+  const age = (p: Product) => (p.checked_at ? Date.parse(p.checked_at) : p.face ? -2 : p.best ? 1 : -1);
+  const queue = [...byId.values()].filter((p) => p.src === 'aks' && !collectionPage(p))
     .sort((a, b) => age(a) - age(b))
     .slice(0, aksBlocked ? 0 : DETAIL_PER_RUN);
   let ok = 0;
+  const empties: string[] = [];
   for (const p of queue) {
     try {
       const r = parseProduct(await aksGet(p.url));
+      if (!r.offers.length && empties.length < 3) empties.push(`${p.name} (${r.diag})`);
       p.checked_at = new Date().toISOString();
       if (r.image) p.image = r.image;
       if (!p.brand && r.name && r.name.length < p.name.length) p.name = r.name;
@@ -449,7 +459,7 @@ export async function runKeysScan(): Promise<string> {
       ok++;
     } catch (e) { aksFail(p.name, e); if (aksBlocked) break; }
   }
-  log.push(`teklif yenilenen: ${ok}/${queue.length}`);
+  log.push(`teklif yenilenen: ${ok}/${queue.length}${empties.length ? ` | teklifsiz: ${empties.join('; ')}` : ''}`);
 
   // 4) PlatPrices API: son 7 günde indirime giren PS Store Türkiye oyunları (en yüksek indirim önce).
   //    Anahtar yoksa atlanır; kota için birkaç saatte bir yenilenir, arada eski liste korunur.
