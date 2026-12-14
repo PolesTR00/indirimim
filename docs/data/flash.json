@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T10:25:51.507Z",
+  "updated_at": "2026-12-14T10:31:22.350Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V15 Detect Absolute Kablosuz Süpürge",
+      "url": "https://app.hb.biz/W8TiSREkqzAb",
+      "price": 28999,
+      "image_url": "https://cdn4.telesco.pe/file/dTXBKuenRbaGOUzgqP0l8BGOEOsd33bUatJOXyJExjbTlZ4aDtkEUiv4Gga9yHzFIvWZAVcHkzw9wIRBPnufmyE6Z2T9dq5mcFxdt_H9jZeMW7K7iMd2jZSmA4rStUPhv0QFlC89Cz632yw11UetHvLx4A8uddjcS9XF7MjPjyO-ZciaiIpx_q1Tnpa7RGuq-FD9fPAMXWPoq7PknAXxyrWKzGS46ehQZrae-G161MKx207FP7wOB-7QnqPY7nEHOxmrYAPZTsuK17uYGrv26P39et72wIvL7FRRWOCsNSRu3lo_IR6mxWlHqMKAWnvduOioJe8BtZgyUhoJCjjjgg.jpg",
+      "posted_at": "2026-12-14T10:27:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T10:31:19.333Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T10:31:22.344Z",
+          "price": 28999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ONLY ONLFOODIE LIFE REG S/S TOP BOX JRS Tişört Kadın",
@@ -3404,23 +3424,6 @@
         {
           "at": "2026-12-12T15:40:54.047Z",
           "price": 521.4
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo IdeaPad 5 2-in-1 14AKP10",
-      "url": "https://www.amazon.com.tr/dp/B0GLP2FRKN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 47499.05,
-      "image_url": "https://cdn4.telesco.pe/file/eJG_GpYz8M52sbLcpnAPTX-tzDyAZHgjsWX0AHGsbkowgh-ZKWCmfSSOW59dlVtJtZjQHrTY6SbW9oZvo9DekxYSXNIuATVy8aJFA5ZJyrpy31OApUYPfy297mqK3Zv48udxnUVuYtBpoDNT2mDQ8Vix92hxd1rg-Fn1VJFpV2-fy4oo8KteXrsLtcfyr43cs7LFQXEQ882zIRhFOwmPbd_H9AJXjIMHqHVo_dFqVcsbg0WQZdc9o488IrvLcktP5f_lMwJP2wRTboUea_fBfM2eHqW8xF8RrlNyRm-X9oMSGnfKTy6DB5WUY4M6xmEzFNkub78J02OjsGnc8NzSgA.jpg",
-      "posted_at": "2026-12-12T15:36:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T15:40:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T15:40:54.047Z",
-          "price": 47499.05
         }
       ]
     }
