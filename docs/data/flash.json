@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:47:50.681Z",
+  "updated_at": "2026-12-14T15:50:51.015Z",
   "deals": [
     {
       "store": "Amazon",
@@ -3415,7 +3415,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:45:50.287Z"
+      "added_at": "2026-12-14T15:50:47.994Z"
     },
     {
       "store": "Hepsiburada",
@@ -3423,7 +3423,7 @@
       "text": "Hepsiburada'da Züccaciye için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/f8eB26Ge0DEZ",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:45:50.287Z"
+      "added_at": "2026-12-14T15:50:47.994Z"
     },
     {
       "store": "Hepsiburada",
@@ -3431,7 +3431,15 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:45:50.287Z"
+      "added_at": "2026-12-14T15:50:47.994Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "GIYIM750",
+      "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T15:50:44.647Z"
     }
   ]
 }
