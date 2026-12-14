@@ -182,6 +182,19 @@
   .evtitle a { text-decoration:none; } .evtitle a:hover { text-decoration:underline; }
   .evrange { font-size:13px; color:var(--muted); margin-top:2px; }
   .evnote { font-size:12px; color:var(--muted); margin-top:2px; }
+  .evtag { display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; background:#f1f5f9; color:#334155; margin:0 0 4px 4px; }
+  .evbtns { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+  .evgo, .evnews { font-size:12px; font-weight:800; text-decoration:none; padding:6px 12px; border-radius:10px; }
+  .evgo { background:#16a34a; color:#fff; } .evgo:hover { background:#15803d; }
+  .evnews { background:#eef2ff; color:#4338ca; } .evnews:hover { background:#e0e7ff; }
+  .ev.news { border-left:5px solid #a855f7; }
+  .countdown.news { background:#f3e8ff; color:#6b21a8; }
+  .dealgrid { display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:8px; }
+  .dealbtn { display:flex; flex-direction:column; gap:2px; padding:10px 12px; border-radius:12px; border:1px solid var(--line); background:var(--card); text-decoration:none; color:inherit; }
+  .dealbtn:hover { border-color:#16a34a; }
+  .dealbtn b { font-size:13px; } .dealbtn b::after { content:" →"; color:#16a34a; }
+  .dealbtn span { font-size:11px; color:var(--muted); }
+  a.live-item { text-decoration:none; } .lgo { font-size:11px; font-weight:800; background:#22c55e; color:#052e16; padding:3px 8px; border-radius:8px; white-space:nowrap; }
   .countdown { font-size:12px; font-weight:800; padding:4px 10px; border-radius:999px; white-space:nowrap; }
   .countdown.active { background:#dcfce7; color:#166534; }
   .countdown.soon { background:#dbeafe; color:#1e40af; }
@@ -211,6 +224,9 @@
   body.dark .countdown.active { background:#052e16; color:#86efac; }
   body.dark .countdown.soon { background:#172554; color:#93c5fd; }
   body.dark .countdown.past { background:#1f2937; }
+  body.dark .countdown.news { background:#3b0764; color:#e9d5ff; }
+  body.dark .evtag { background:#1e293b; color:#cbd5e1; }
+  body.dark .evnews { background:#1e293b; color:#c7d2fe; }
   body.dark .deal .cover { background:#0f1526; }
   body.dark .dfoot a, body.dark footer a { color:#a5b4fc; }
 
@@ -243,7 +259,16 @@
       <option value="TR">🇹🇷 Hesabım: Türkiye</option>
       <option value="US">🇺🇸 Hesabım: ABD</option>
       <option value="UK">🇬🇧 Hesabım: İngiltere</option>
-      <option value="EU">🇪🇺 Hesabım: Avrupa</option>
+      <option value="EU">🇪🇺 Hesabım: Avrupa (€)</option>
+      <option value="PL">🇵🇱 Hesabım: Polonya</option>
+      <option value="SE">🇸🇪 Hesabım: İsveç</option>
+      <option value="DK">🇩🇰 Hesabım: Danimarka</option>
+      <option value="CZ">🇨🇿 Hesabım: Çekya</option>
+      <option value="HU">🇭🇺 Hesabım: Macaristan</option>
+      <option value="RO">🇷🇴 Hesabım: Romanya</option>
+      <option value="CA">🇨🇦 Hesabım: Kanada</option>
+      <option value="AU">🇦🇺 Hesabım: Avustralya</option>
+      <option value="SA">🇸🇦 Hesabım: Suudi Arabistan</option>
       <option value="ALL">🌍 Bölge fark etmez</option>
     </select>
     <button id="themeBtn" class="hbtn" type="button" aria-label="Tema değiştir">🌙 Koyu</button>
@@ -311,7 +336,7 @@ const TABS = [
 const NOTES = {
   pop: 'En çok aranan oyunlar. Kartta, seçtiğin hesap bölgesine uygun en ucuz key gösterilir. Fiyat, key\'in etkinleştiği ülkenin parasıyla yazılır (🇬🇧 £, 🇺🇸 $, 🇪🇺 €; Global key\'ler senin hesap paranla). Karta dokununca tüm mağazalar ülkelere göre gruplu açılır.',
   pstr: 'PlayStation Store Türkiye\'de son günlerde indirime giren oyunlar (TL). Resmî mağaza fiyatıdır, Türkiye hesabıyla doğrudan alınır.',
-  wallet: 'Cüzdan kodu yalnızca kartın ülkesine ayarlı hesapta yüklenir: 🇺🇸 ABD kartı ABD hesabına, 🇬🇧 İngiltere kartı İngiltere hesabına, 🇪🇺 Avrupa kartı o ülkenin hesabına. Kartlar ülkelere göre bölümlendi ve fiyatlar kartın ülkesinin parasıyla (£, $, €) yazıldı; altındaki yeşil/kırmızı not, bakiyeye göre daha az mı fazla mı ödediğini gösterir. Karşılaştırma kaynağında Türkiye kartı yok. ⚠️ işaretli kartların Türkiye hesabında yüklenip yüklenmeyeceği satıcıya göre değişir; almadan önce satıcının bölge notunu oku.',
+  wallet: 'Cüzdan kodu yalnızca kartın ülkesine ayarlı hesapta yüklenir: 🇹🇷 Türkiye kartı Türkiye hesabına, 🇺🇸 ABD kartı ABD hesabına, 🇵🇱 Polonya kartı Polonya hesabına… Kartlar ülkelere göre bölümlendi (Türkiye, ABD, İngiltere, Avrupa, Kanada, Avustralya, Polonya, Suudi Arabistan, İsveç, Danimarka, Çekya, Macaristan, Romanya) ve fiyatlar kartın ülkesinin parasıyla yazıldı; yeşil/kırmızı not, bakiyeye göre daha az mı fazla mı ödediğini gösterir. 🇹🇷 Türkiye kartları (PSN TL, Xbox TL, Google Play TL, Türkiye\'de geçen Steam kodları, Valorant VP) Türk e-pin sitesi GameSatış\'tan TL fiyatıyla alınır; diğer ülkelerin kartları Allkeyshop\'tan. ⚠️ işaretli kartların hesabında yüklenip yüklenmeyeceği satıcıya göre değişir; almadan önce satıcının bölge notunu oku.',
   sub: 'Abonelik kodları da bölgeye bağlıdır: kodun bölgesi ile hesabının bölgesi aynı olmalı. Ülkesi belli olanlar o ülkenin parasıyla, diğerleri senin hesap paranla yazıldı; karta dokununca hangi kodun nerede çalıştığı ülkelere göre gruplu görünür.',
   ps: 'PlayStation oyunları: en popüler 60 PS5 oyunu ile PS5 ve PS4 kataloglarının başı, popülerlik sırasıyla. PlayStation kodları ülkeye bağlıdır: kod genellikle yalnızca kendi ülkesinin PSN hesabında çalışır. Kartta en ucuz teklifin fiyatı kodun ülkesinin parasıyla yazılır; karta dokununca teklifler ülkelere göre gruplu açılır.',
   xbox: 'Xbox oyunları: en popüler 60 Xbox Series oyunu ile Xbox Series ve Xbox One kataloglarının başı, popülerlik sırasıyla. Xbox kodlarının bir kısmı ülkeye bağlıdır; "Global" yazanlar her ülkede çalışır. Karta dokununca teklifler ülkelere göre gruplu açılır.',
@@ -323,15 +348,34 @@ const NOTES = {
 const COUNTRY = {
   TR: { flag: '🇹🇷', name: 'Türkiye', cur: 'TRY' }, US: { flag: '🇺🇸', name: 'ABD', cur: 'USD' },
   UK: { flag: '🇬🇧', name: 'İngiltere', cur: 'GBP' }, EU: { flag: '🇪🇺', name: 'Avrupa', cur: 'EUR' },
+  CA: { flag: '🇨🇦', name: 'Kanada', cur: 'CAD' }, AU: { flag: '🇦🇺', name: 'Avustralya', cur: 'AUD' },
+  PL: { flag: '🇵🇱', name: 'Polonya', cur: 'PLN' }, SA: { flag: '🇸🇦', name: 'Suudi Arabistan', cur: 'SAR' },
+  SE: { flag: '🇸🇪', name: 'İsveç', cur: 'SEK' }, DK: { flag: '🇩🇰', name: 'Danimarka', cur: 'DKK' },
+  CZ: { flag: '🇨🇿', name: 'Çekya', cur: 'CZK' }, HU: { flag: '🇭🇺', name: 'Macaristan', cur: 'HUF' },
+  RO: { flag: '🇷🇴', name: 'Romanya', cur: 'RON' },
 };
-const ALL_ZONES = ['TR', 'US', 'UK', 'EU'];
-const CUR_SIGN = { TRY: '₺', USD: '$', GBP: '£', EUR: '€' };
+const ALL_ZONES = Object.keys(COUNTRY);
+const COUNTRY_ORDER = ['TR', 'US', 'UK', 'EU', 'CA', 'AU', 'PL', 'SA', 'SE', 'DK', 'CZ', 'HU', 'RO'];
+// AB üyesi ülkeler: "Avrupa" bölgeli key'ler bu ülkelerin hesaplarında da etkinleşir
+const EU_MEMBER = new Set(['EU', 'PL', 'SE', 'DK', 'CZ', 'HU', 'RO']);
+// ROW (dünyanın geri kalanı) key'leri Avrupa, ABD ve İngiltere dışı ülkeler içindir
+const ROW_ZONES = ['TR', 'CA', 'AU', 'SA'];
+const CUR_SIGN = { TRY: '₺', USD: '$', GBP: '£', EUR: '€', CAD: 'C$', AUD: 'A$', PLN: 'zł', SAR: 'SAR', SEK: 'kr', DKK: 'kr', CZK: 'Kč', HUF: 'Ft', RON: 'lei' };
 // Teklif listesindeki ülke grupları (sıra: tek ülkeli bölgeler, sonra çok ülkeli olanlar)
 const GROUPS = {
   TR: { flag: '🇹🇷', name: 'Türkiye', note: 'Türkiye bölgeli hesaplarda etkinleşir' },
   US: { flag: '🇺🇸', name: 'ABD', note: 'Yalnızca ABD bölgeli hesaplarda etkinleşir' },
   UK: { flag: '🇬🇧', name: 'İngiltere (UK)', note: 'Yalnızca İngiltere bölgeli hesaplarda etkinleşir' },
   EU: { flag: '🇪🇺', name: 'Avrupa', note: 'Yalnızca Avrupa ülkelerinin hesaplarında etkinleşir' },
+  CA: { flag: '🇨🇦', name: 'Kanada', note: 'Yalnızca Kanada bölgeli hesaplarda etkinleşir' },
+  AU: { flag: '🇦🇺', name: 'Avustralya', note: 'Yalnızca Avustralya bölgeli hesaplarda etkinleşir' },
+  PL: { flag: '🇵🇱', name: 'Polonya', note: 'Yalnızca Polonya bölgeli hesaplarda etkinleşir' },
+  SA: { flag: '🇸🇦', name: 'Suudi Arabistan', note: 'Yalnızca Suudi Arabistan bölgeli hesaplarda etkinleşir' },
+  SE: { flag: '🇸🇪', name: 'İsveç', note: 'Yalnızca İsveç bölgeli hesaplarda etkinleşir' },
+  DK: { flag: '🇩🇰', name: 'Danimarka', note: 'Yalnızca Danimarka bölgeli hesaplarda etkinleşir' },
+  CZ: { flag: '🇨🇿', name: 'Çekya', note: 'Yalnızca Çekya bölgeli hesaplarda etkinleşir' },
+  HU: { flag: '🇭🇺', name: 'Macaristan', note: 'Yalnızca Macaristan bölgeli hesaplarda etkinleşir' },
+  RO: { flag: '🇷🇴', name: 'Romanya', note: 'Yalnızca Romanya bölgeli hesaplarda etkinleşir' },
   EUUS: { flag: '🇪🇺🇺🇸', name: 'Avrupa + ABD', note: 'Avrupa ve ABD bölgeli hesaplarda etkinleşir' },
   LATAM: { flag: '🌎', name: 'Latin Amerika', note: 'Yalnızca Latin Amerika hesaplarında etkinleşir' },
   GLOBAL: { flag: '🌍', name: 'Global', note: 'Her ülkedeki hesapta etkinleşir; fiyat senin hesap para biriminle yazıldı' },
@@ -341,7 +385,7 @@ const GROUPS = {
   BOX: { flag: '📦', name: 'Fiziksel kutu', note: 'Kod değil: disk/kartuş kargoyla gelir, bölge kilidi yok; Türkiye\'ye gönderim satıcıya bağlı' },
   OTHER: { flag: '📍', name: 'Diğer bölgeler', note: 'Satıcının belirttiği bölgeye kilitli' },
 };
-const GROUP_ORDER = ['TR', 'GLOBAL', 'ROW', 'EU', 'UK', 'US', 'EUUS', 'LATAM', 'ANY', 'OTHER', 'BOX', 'ACC'];
+const GROUP_ORDER = ['TR', 'GLOBAL', 'ROW', 'EU', 'UK', 'US', 'EUUS', 'CA', 'AU', 'PL', 'SA', 'SE', 'DK', 'CZ', 'HU', 'RO', 'LATAM', 'ANY', 'OTHER', 'BOX', 'ACC'];
 const BRAND_COLORS = {
   'Steam Cüzdan': ['#171a21', '#2a475e'], 'PSN Cüzdan': ['#003791', '#0070d1'], 'Xbox Cüzdan': ['#0e7a0d', '#107c10'],
   'Nintendo eShop': ['#c4000f', '#e60012'], 'Battle.net': ['#0a2a5e', '#148eff'], 'EA': ['#1e1e1e', '#ff4747'],
@@ -349,7 +393,7 @@ const BRAND_COLORS = {
   'Roblox': ['#222222', '#5a5a5a'], 'Google Play': ['#01875f', '#4285f4'], 'PlayStation Plus': ['#1a1a1a', '#c99400'],
   'Game Pass Ultimate': ['#0b3d0b', '#5c9e0b'], 'PC Game Pass': ['#0b3d0b', '#107c10'], 'EA Play Pro': ['#2b0a3d', '#ff4747'],
 };
-const STORE_COLORS = { 'Steam': '#1b2838', 'PS Store Türkiye': '#0070d1', 'Xbox': '#107c10', 'Epic Games': '#2a2a2a', 'Eneba': '#7b2ff7', 'Nintendo': '#e60012', 'GOG': '#86328a' };
+const STORE_COLORS = { 'Steam': '#1b2838', 'PS Store Türkiye': '#0070d1', 'PS Store İngiltere': '#0070d1', 'PlayStation': '#0070d1', 'Xbox': '#107c10', 'Epic Games': '#2a2a2a', 'Eneba': '#7b2ff7', 'Nintendo': '#e60012', 'GOG': '#86328a', 'Ubisoft': '#0070ff', 'EA': '#ff4747', 'Battle.net': '#148eff' };
 
 // Bölge mantığı: teklifteki bölge yazısı (GLOBAL, EUROPE, GIFT EU, XBOX/PC …) veya kartın ülkesi →
 // bayrak, açıklama ve seçili hesap bölgesine uygunluk (✅ uygun, ⚠️ belki, ⛔ uygun değil)
@@ -364,6 +408,8 @@ function storeRegion(m) {
   if (cc === 'US') return mk('🇺🇸', 'ABD', ['US'], 'US', 'USD');
   if (cc === 'GB' || cc === 'UK') return mk('🇬🇧', 'İngiltere', ['UK'], 'UK', 'GBP');
   if (cc === 'TR') return mk('🇹🇷', 'Türkiye', ['TR'], 'TR', 'TRY');
+  // Kendi para birimi olan ülkeler (PL, SE, DK, CZ, HU, RO, CA, AU, SA) kendi grubunda ve kendi parasıyla
+  if (COUNTRY[cc] && !['EU', 'US', 'UK'].includes(cc)) return mk(COUNTRY[cc].flag, COUNTRY[cc].name, [cc], cc, COUNTRY[cc].cur);
   if (EU_CC[cc]) return mk('🇪🇺', EU_CC[cc], ['EU'], 'EU', 'EUR');
   return mk('📍', cc, [], 'OTHER');
 }
@@ -399,7 +445,7 @@ function rgInfo(rg, country, brand) {
     : mk('❔', 'Bölge bilgisi yok; satıcının sayfasından kontrol et', 'Bölge ?', [], ALL_ZONES, 'ANY');
   if (/^(GLOBAL|WORLDWIDE|WORLD)$/.test(r)) return mk('🌍', 'Global: her bölgedeki hesapta etkinleşir (Türkiye dahil)', 'Global', ALL_ZONES, [], 'GLOBAL');
   if (/TURK|^TR$/.test(r)) return mk('🇹🇷', 'Türkiye hesaplarında etkinleşir', 'Türkiye', ['TR'], [], 'TR', 'TRY');
-  if (/\bROW\b|REST OF/.test(r)) return mk('🌐', 'ROW (dünyanın geri kalanı): Avrupa, ABD ve İngiltere dışındaki ülkeler içindir; Türkiye\'de çoğu zaman çalışır', 'ROW', [], ['TR'], 'ROW');
+  if (/\bROW\b|REST OF/.test(r)) return mk('🌐', 'ROW (dünyanın geri kalanı): Avrupa, ABD ve İngiltere dışındaki ülkeler içindir; Türkiye\'de çoğu zaman çalışır', 'ROW', [], ROW_ZONES, 'ROW');
   if (/^(EU|EUROPE)\s*\/\s*(US|USA)$|^(US|USA)\s*\/\s*(EU|EUROPE)$/.test(r)) return mk('🇪🇺', 'Avrupa ve ABD hesaplarında etkinleşir; Türkiye hesaplarında genelde çalışmaz', 'AB + ABD', ['EU', 'US'], ['UK'], 'EUUS');
   if (/EUROPE|^EU\b|EMEA/.test(r)) return mk('🇪🇺', 'Avrupa hesaplarında etkinleşir; Türkiye hesaplarında genelde çalışmaz', 'Avrupa', ['EU'], ['UK'], 'EU', 'EUR');
   if (/UNITED KINGDOM|^UK\b/.test(r)) return mk('🇬🇧', 'İngiltere hesaplarında etkinleşir', 'İngiltere', ['UK'], [], 'UK', 'GBP');
@@ -424,9 +470,11 @@ function lockHtml(info, small) {
     : `${who} hesabına yüklenmez`;
   return `<div class="lock ${c}">${ICON[c]} ${info.flag} ${esc(only)}${small ? '' : `<small>${esc(sub)}</small>`}</div>`;
 }
+// Bölge listesinde hesabın ülkesi var mı? "Avrupa" bölgesi AB üyesi ülkeleri de kapsar.
+const zoneHas = (zones, r) => (zones || []).includes(r) || (EU_MEMBER.has(r) && (zones || []).includes('EU'));
 function compat(info) {
-  if (REGION === 'ALL' || info.zones.includes(REGION)) return 'yes';
-  return (info.maybe || []).includes(REGION) ? 'maybe' : 'no';
+  if (REGION === 'ALL' || zoneHas(info.zones, REGION)) return 'yes';
+  return zoneHas(info.maybe, REGION) ? 'maybe' : 'no';
 }
 const ICON = { yes: '✅', maybe: '⚠️', no: '⛔' };
 function regionPill(info) {
@@ -458,17 +506,24 @@ function priceHtml(p, cur, old, to = cur) {
   return `<span class="price">${to !== cur ? '≈' : ''}${fmt(v, to)}${o && o > v ? `<span class="strike">${fmt(o, to)}</span>` : ''}</span>${sub.length ? `<div class="ptry">${sub.join(' · ')}</div>` : ''}`;
 }
 // Cüzdan kartı: ödenen fiyat kartın bakiyesinden ucuz mu pahalı mı (ikisi de kartın para birimiyle)
+// Kupürün para birimi: simgeden (kr hem SEK hem DKK: kartın ülkesininki seçilir)
+const signCode = (sign, prefer) => (CUR_SIGN[prefer] === sign ? prefer : Object.keys(CUR_SIGN).find((c) => CUR_SIGN[c] === sign));
 function faceCmp(p, b, cur) {
-  const m = String(p.face || '').match(/([\d.]+)\s*([$£€₺])/);
+  const m = String(p.face || '').match(/([\d.]+)\s*(\S+)/);
   const to = p.country ? COUNTRY[p.country]?.cur : null;
-  if (!m || !b || b.p == null || !to || CUR_SIGN[to] !== m[2]) return '';
+  if (!m || !b || b.p == null || !to) return '';
+  const fc = signCode(m[2], to);
+  if (!fc) return '';
+  // Hesap parası kupürden farklıysa (ör. Türkiye Steam hesabı dolar kullanır, kart TL ile satılır) kupür kurdan çevrilir
+  const face = fc === to ? Number(m[1]) : conv(Number(m[1]), fc, to);
   const paid = conv(b.p, cur, to);
-  if (!paid) return '';
-  const pct = Math.round(((paid - Number(m[1])) / Number(m[1])) * 100);
-  if (pct === 0) return `<div class="facecmp even">${esc(p.face)} bakiye, bakiye kadar fiyata</div>`;
+  if (!paid || !face) return '';
+  const what = fc === to ? `${p.face} bakiye` : `${p.face} bakiye (güncel kurla)`;
+  const pct = Math.round(((paid - face) / face) * 100);
+  if (pct === 0) return `<div class="facecmp even">${esc(what)}, bakiye kadar fiyata</div>`;
   return pct < 0
-    ? `<div class="facecmp good">${esc(p.face)} bakiye için %${-pct} daha az ödersin</div>`
-    : `<div class="facecmp bad">${esc(p.face)} bakiye için %${pct} fazla ödersin</div>`;
+    ? `<div class="facecmp good">${esc(what)} için %${-pct} daha az ödersin</div>`
+    : `<div class="facecmp bad">${esc(what)} için %${pct} fazla ödersin</div>`;
 }
 function initials(name, cls) {
   let h = 0; for (const ch of String(name)) h = (h * 31 + ch.charCodeAt(0)) % 360;
@@ -570,8 +625,7 @@ function renderChips(items) {
   const el = $('chips');
   if (TAB !== 'wallet' && TAB !== 'sub') { el.innerHTML = ''; return; }
   const brands = [...new Set(items.map((p) => p.brand).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'tr'));
-  const order = ['TR', 'US', 'UK', 'EU'];
-  const countries = [...new Set(items.map((p) => p.country).filter(Boolean))].sort((a, b) => order.indexOf(a) - order.indexOf(b));
+  const countries = [...new Set(items.map((p) => p.country).filter(Boolean))].sort((a, b) => COUNTRY_ORDER.indexOf(a) - COUNTRY_ORDER.indexOf(b));
   el.innerHTML = (countries.length ? `<span class="chip-label">Bölge:</span><button type="button" class="chip ${!CNTRY ? 'on' : ''}" data-country="">Tümü</button>` +
     countries.map((c) => `<button type="button" class="chip ${CNTRY === c ? 'on' : ''}" data-country="${c}">${COUNTRY[c]?.flag || ''} ${COUNTRY[c]?.name || c}</button>`).join('') + '<span class="break"></span>' : '') +
     `<span class="chip-label">Marka:</span><button type="button" class="chip ${!BRAND ? 'on' : ''}" data-brand="">Tümü</button>` +
@@ -630,7 +684,7 @@ function render() {
       gc[k] = cs.size === 1 ? [...cs][0] : 'maybe';
     }
     const rankOf = { yes: 0, mix: 1, maybe: 2, no: 3 };
-    const zoneOrder = ['TR', 'US', 'UK', 'EU', 'MIX'];
+    const zoneOrder = [...COUNTRY_ORDER, 'MIX'];
     list.sort((a, b) => rankOf[gc[gkey(a)]] - rankOf[gc[gkey(b)]] || zoneOrder.indexOf(gkey(a)) - zoneOrder.indexOf(gkey(b)));
     let html = '', last = null;
     for (const p of list.slice(0, LIMIT)) {
@@ -761,59 +815,131 @@ const today = () => new Date(new Date().toDateString());
 const dt = (s) => (s ? new Date(s + 'T00:00:00') : null);
 const longDate = (s) => dt(s)?.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }) || '?';
 const daysBetween = (a, b) => Math.round((b - a) / 86400000);
+// Blog duyurusu (kind: news) bitiş tarihi yazmıyorsa "duyuru" sayılır: aktif olduğu bilinmiyor
 function evState(e) {
   const t = today(), s = dt(e.start), en = dt(e.end);
   if (en && en < t) return 'past';
   if (s && s > t) return 'soon';
+  if (e.kind === 'news' && !en) return 'news';
   return 'active';
 }
 function countdown(e) {
   const st = evState(e), t = today();
   if (st === 'past') return 'Bitti';
+  if (st === 'news') return 'Duyuru';
   if (st === 'soon') { const d = daysBetween(t, dt(e.start)); return d === 1 ? 'Yarın başlıyor' : `${d} gün sonra`; }
-  if (!e.end) return 'Devam ediyor';
+  if (!e.end) return '🟢 Şu an aktif';
   const d = daysBetween(t, dt(e.end));
-  return d <= 0 ? 'Bugün bitiyor' : `Bitmesine ${d} gün`;
+  return d <= 0 ? '🟢 Aktif · bugün bitiyor' : `🟢 Aktif · bitmesine ${d} gün`;
 }
+const storeColor = (s) => STORE_COLORS[s] || (/^PS Store|PlayStation/.test(s) ? '#0070d1' : '#475569');
+
+// Mağazaların bölgeye göre indirim sayfaları (adresler Aralık 2026'da tek tek denendi, hepsi açılıyor).
+// Makinece okunur indirim tarihi vermeyen mağazalar (Xbox, Ubisoft, EA, Battle.net) için doğru bölgedeki indirim sayfası.
+const PS_LOC = { TR: 'tr-tr', US: 'en-us', UK: 'en-gb', EU: 'en-ie', CA: 'en-ca', AU: 'en-au', PL: 'pl-pl', SA: 'en-sa', SE: 'sv-se', DK: 'da-dk', CZ: 'en-cz', HU: 'en-hu', RO: 'en-ro' };
+const XBOX_LOC = { TR: 'tr-TR', US: 'en-US', UK: 'en-GB', EU: 'en-IE', CA: 'en-CA', AU: 'en-AU', PL: 'pl-PL', SA: 'en-SA', SE: 'sv-SE', DK: 'da-DK', CZ: 'cs-CZ', HU: 'hu-HU' };
+const UBI_LOC = { TR: 'tr', US: 'us', UK: 'uk', EU: 'ie' };
+const NIN_URL = {
+  US: 'https://www.nintendo.com/us/store/sales-and-deals/', CA: 'https://www.nintendo.com/en-ca/store/sales-and-deals/',
+  UK: 'https://www.nintendo.com/en-gb/Search/Search-299117.html?f=147394-5-82-6955',
+};
+function storeDeals(r) {
+  const out = [];
+  if (PS_LOC[r]) out.push({ store: 'PlayStation Store', url: `https://store.playstation.com/${PS_LOC[r]}/pages/deals`, note: 'Hafta sonu teklifleri, büyük indirimler' });
+  if (XBOX_LOC[r]) out.push({ store: 'Xbox', url: `https://www.xbox.com/${XBOX_LOC[r]}/promotions/sales/sales-and-specials`, note: 'Haftalık ve sezonluk indirimler' });
+  out.push({ store: 'Steam', url: 'https://store.steampowered.com/specials', note: 'Bölge hesabına göre açılır' });
+  out.push({ store: 'Epic Games', url: 'https://store.epicgames.com/tr/browse?sortBy=relevancy&sortDir=DESC&priceTier=tierDiscouted&count=40&start=0', note: 'İndirimdeki oyunlar' });
+  out.push({ store: 'Epic ücretsiz', url: 'https://store.epicgames.com/tr/free-games', note: 'Haftanın ücretsiz oyunları' });
+  out.push({ store: 'GOG', url: 'https://www.gog.com/en/games?discounted=true', note: 'DRM\'siz PC oyunları' });
+  if (NIN_URL[r]) out.push({ store: 'Nintendo eShop', url: NIN_URL[r], note: 'Switch indirimleri' });
+  if (UBI_LOC[r]) out.push({ store: 'Ubisoft Store', url: `https://store.ubisoft.com/${UBI_LOC[r]}/deals`, note: 'Ubisoft indirimleri' });
+  out.push({ store: 'Battle.net', url: ['US', 'CA'].includes(r) ? 'https://us.shop.battle.net/en-us/family/deals' : 'https://eu.shop.battle.net/en-gb/family/deals', note: 'Blizzard indirimleri' });
+  out.push({ store: 'EA', url: 'https://store.steampowered.com/publisher/EA', note: 'EA oyunları (Steam\'deki EA indirimleri)' });
+  return out;
+}
+// Etkinliğin "indirime git" adresi: kendi adresi, yoksa (blog duyurusu) seçili bölgenin mağaza indirim sayfası
+function evLink(e) {
+  if (e.url) return e.url;
+  const r = REGION === 'ALL' ? 'TR' : REGION;
+  if (e.store === 'PlayStation') return `https://store.playstation.com/${PS_LOC[r] || 'en-us'}/pages/deals`;
+  if (e.store === 'Xbox') return `https://www.xbox.com/${XBOX_LOC[r] || 'en-US'}/promotions/sales/sales-and-specials`;
+  return null;
+}
+const REGION_TAG = { ALL: '🌍 Tüm bölgeler', ASIA: '🌏 Asya', NA: '🇺🇸 Kuzey Amerika', EU: '🇪🇺 Avrupa', UK: '🇬🇧 İngiltere', GB: '🇬🇧 İngiltere' };
+const regionTag = (rs) => (rs || ['ALL']).map((r) => REGION_TAG[r] || (COUNTRY[r] ? `${COUNTRY[r].flag} ${COUNTRY[r].name}` : r)).join(' · ');
+const KIND_TAG = { free: '🎁 Ücretsiz', deal: '💸 Fırsat', sale: '🏷️ İndirim dönemi', news: '📰 Duyuru' };
 function drawCal() {
   const evs = SALES.events || [];
   const stores = [...new Set(evs.map((e) => e.store))];
-  const groups = { active: [], soon: [], past: [] };
+  const groups = { active: [], soon: [], news: [], past: [] };
   for (const e of evs) if (!CALSTORE || e.store === CALSTORE) groups[evState(e)].push(e);
   groups.soon.sort((a, b) => String(a.start).localeCompare(String(b.start)));
-  groups.active.sort((a, b) => String(a.end || '9').localeCompare(String(b.end || '9')));
+  // Aktifler: önce indirim dönemleri, sonra ücretsiz oyunlar, sonra tek oyun fırsatları; içinde en yakın biten önce
+  const KORD = { sale: 0, free: 1, deal: 2, news: 3 };
+  groups.active.sort((a, b) => (KORD[a.kind] ?? 0) - (KORD[b.kind] ?? 0) || String(a.end || '9').localeCompare(String(b.end || '9')));
+  groups.news.sort((a, b) => String(b.start).localeCompare(String(a.start)));
   groups.past.sort((a, b) => String(b.end).localeCompare(String(a.end)));
+  const range = (e) => {
+    if (!e.start && !e.end) return e.live ? '📆 Mağaza şu an vitrinde gösteriyor · bitiş tarihini mağaza yazmıyor' : '';
+    if (e.kind === 'news') return `📰 ${longDate(e.start)} tarihli duyuru${e.end ? ` · indirim ${longDate(e.end)} tarihine kadar` : ''}`;
+    if (!e.start) return `📆 ${longDate(e.end)} tarihine kadar`;
+    return `📆 ${longDate(e.start)}${e.end ? ` – ${longDate(e.end)}` : ' · bitiş tarihi açıklanmadı'}`;
+  };
   const item = (e) => {
-    const st = evState(e), s = dt(e.start) || dt(e.end);
+    const st = evState(e), s = dt(e.start) || dt(e.end), go = evLink(e);
     return `<div class="ev ${st}">
-      <div class="evdate"><div class="m">${s ? MONTHS_TR[s.getMonth()] : '?'}</div><div class="d">${s ? s.getDate() : '–'}</div><div class="y">${s ? s.getFullYear() : ''}</div></div>
-      <div><span class="evstore" style="background:${STORE_COLORS[e.store] || '#475569'}">${esc(e.store)}</span>
-        <div class="evtitle">${e.url ? `<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</div>
-        <div class="evrange">📆 ${longDate(e.start)}${e.end ? ` – ${longDate(e.end)}` : ''}</div>
-        ${e.note ? `<div class="evnote">${esc(e.note)}</div>` : ''}</div>
+      <div class="evdate">${s ? `<div class="m">${MONTHS_TR[s.getMonth()]}</div><div class="d">${s.getDate()}</div><div class="y">${s.getFullYear()}</div>` : '<div class="d">🟢</div><div class="m">şimdi</div>'}</div>
+      <div><span class="evstore" style="background:${storeColor(e.store)}">${esc(e.store)}</span>
+        ${e.kind ? `<span class="evtag">${KIND_TAG[e.kind] || ''}${e.disc ? ` %${e.disc}` : ''}</span>` : ''}<span class="evtag">${esc(regionTag(e.regions))}</span>
+        <div class="evtitle">${go ? `<a href="${safeUrl(go)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</div>
+        <div class="evrange">${range(e)}</div>
+        ${e.note ? `<div class="evnote">${esc(e.note)}</div>` : ''}
+        <div class="evbtns">${go ? `<a class="evgo" href="${safeUrl(go)}" target="_blank" rel="noopener">${st === 'soon' ? 'Mağaza sayfası' : 'İndirime git'} →</a>` : ''}${e.news_url ? `<a class="evnews" href="${safeUrl(e.news_url)}" target="_blank" rel="noopener">Haberi oku ↗</a>` : ''}</div></div>
       <span class="countdown ${st}">${countdown(e)}</span></div>`;
   };
+  const dr = REGION === 'ALL' ? 'TR' : REGION;
+  const deals = `<div class="calsec"><h3>🛒 Mağazaların indirim sayfaları · ${COUNTRY[dr].flag} ${COUNTRY[dr].name}</h3>
+    <p class="evnote" style="margin:0 0 8px">Üstten seçtiğin hesap bölgesine göre açılır. PS Store'daki hafta sonu teklifleri, Xbox'ın haftalık indirimleri gibi tarihi önceden yayınlanmayan kampanyalar bu sayfalarda görünür.${dr === 'TR' ? ' Türkiye\'de Nintendo eShop yok; Switch indirimleri için ABD ya da İngiltere bölgesini seç.' : ''}</p>
+    <div class="dealgrid">${storeDeals(dr).map((d) => `<a class="dealbtn" href="${safeUrl(d.url)}" target="_blank" rel="noopener"><b>${esc(d.store)}</b><span>${esc(d.note)}</span></a>`).join('')}</div></div>`;
   const sec = (title, arr, empty) => `<div class="calsec"><h3>${title} <span class="n">${arr.length}</span></h3>${arr.length ? arr.map(item).join('') : `<p style="color:var(--muted);font-size:13px;margin:0">${empty}</p>`}</div>`;
   $('cal').innerHTML = `
     <div class="dhead"><div class="dtitle"><h2 id="calTitle">📅 İndirim Takvimi</h2><div class="dmeta">Hangi mağazada hangi indirim, hangi tarihler arasında${SALES.updated_at ? ` · güncellendi: ${ago(SALES.updated_at)}` : ''}</div></div>
       <button class="x" type="button" data-close aria-label="Kapat">✕</button></div>
     <div class="dbody">
       ${stores.length > 1 ? `<div class="dfilters"><button type="button" class="chip ${!CALSTORE ? 'on' : ''}" data-store="">Tüm mağazalar</button>${stores.map((s) => `<button type="button" class="chip ${CALSTORE === s ? 'on' : ''}" data-store="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : ''}
-      ${sec('🟢 Şu an devam eden indirimler', groups.active, 'Şu an devam eden indirim yok.')}
+      ${sec('🟢 Şu an aktif indirimler', groups.active, 'Şu an devam eden indirim yok.')}
+      ${deals}
+      ${groups.news.length ? sec('📰 Mağaza duyuruları', groups.news, '') : ''}
       ${sec('🗓️ Yaklaşan indirimler', groups.soon, 'Duyurulmuş yaklaşan indirim yok.')}
       ${sec('⏱️ Yeni biten indirimler', groups.past.slice(0, 8), 'Yakın zamanda biten indirim yok.')}
-      <div class="dfoot">Steam tarihleri <a href="https://partner.steamgames.com/doc/marketing/upcoming_events" target="_blank" rel="noopener">Steam'in resmî takviminden</a>, PS Store Türkiye kampanyaları <a href="https://platprices.com/sales?region=TR" target="_blank" rel="noopener">PlatPrices</a>'tan otomatik alınır. Resmî tarih yayınlamayan mağazaların (Eneba, Xbox, Epic vb.) indirimleri duyurulduğunda eklenir.</div>
+      <div class="dfoot">Kaynaklar, iki saatte bir otomatik:
+        <a href="https://partner.steamgames.com/doc/marketing/upcoming_events" target="_blank" rel="noopener">Steam'in resmî takvimi</a> ve Steam mağaza vitrini;
+        Epic'in ücretsiz oyun listesi; GOG ve Nintendo (ABD) indirim sayfaları; <a href="https://blog.playstation.com/" target="_blank" rel="noopener">PlayStation Blog</a> ve <a href="https://news.xbox.com/" target="_blank" rel="noopener">Xbox Wire</a> indirim duyuruları${(SALES.events || []).some((e) => e.src === 'platprices') ? '; PS Store Türkiye ve İngiltere kampanyaları <a href="https://platprices.com/" target="_blank" rel="noopener">PlatPrices</a>' : ''}.
+        Tarih yalnızca mağaza yazıyorsa gösterilir; mağaza bitiş tarihi vermiyorsa "şu an aktif" yazar.</div>
     </div>`;
 }
 function openCal() { drawCal(); if (!$('cal').open) $('cal').showModal(); }
 function renderLive() {
   const evs = SALES.events || [];
-  const active = evs.filter((e) => evState(e) === 'active');
-  const soon = evs.filter((e) => evState(e) === 'soon').sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  // Şeritte önce indirim dönemleri ve ücretsiz oyunlar, tek oyun fırsatları en sonda; her mağazadan en çok 2
+  const KORD = { sale: 0, free: 1, deal: 2 };
+  const active = evs.filter((e) => evState(e) === 'active').sort((a, b) => (KORD[a.kind] ?? 0) - (KORD[b.kind] ?? 0));
+  // Yaklaşanlarda büyük indirim dönemleri (Steam mevsim indirimi, Epic Holiday Sale) tek oyunluk etkinliklerden önce
+  const soon = evs.filter((e) => evState(e) === 'soon')
+    .sort((a, b) => String(a.start).localeCompare(String(b.start)) || (a.kind === 'free') - (b.kind === 'free'));
   $('calCount').hidden = !active.length;
   $('calCount').textContent = active.length;
-  const chip = (e) => `<button type="button" class="live-item" data-cal><span class="dot ${evState(e) === 'soon' ? 'soon' : ''}"></span><span><b>${esc(e.store)}</b> · ${esc(e.title)} · ${countdown(e).toLocaleLowerCase('tr')}</span></button>`;
-  $('liveSales').innerHTML = [...active.slice(0, 4), ...soon.slice(0, 6 - Math.min(active.length, 4))].map(chip).join('');
+  // Sınır mağaza başına ve aktif/yaklaşan ayrı: Steam'in aktif fırsatları yaklaşan Kış İndirimi'ni şeritten itmez
+  const pick = (arr, n) => { const per = {}; return arr.filter((e) => (per[e.store] = (per[e.store] || 0) + 1) <= 2).slice(0, n); };
+  const s = pick(soon, 3), a = pick(active, 8 - s.length);
+  // Aktif indirim doğrudan indirimin sayfasına gider; yaklaşanlar takvimi açar
+  const chip = (e) => {
+    const st = evState(e), go = st === 'active' ? evLink(e) : null;
+    const body = `<span class="dot ${st === 'soon' ? 'soon' : ''}"></span><span><b>${esc(e.store)}</b> · ${esc(e.title)} · ${countdown(e).replace('🟢 ', '').toLocaleLowerCase('tr')}</span>`;
+    return go ? `<a class="live-item" href="${safeUrl(go)}" target="_blank" rel="noopener" title="İndirimin sayfasına git">${body}<span class="lgo">Git →</span></a>`
+      : `<button type="button" class="live-item" data-cal>${body}</button>`;
+  };
+  $('liveSales').innerHTML = [...a, ...s].map(chip).join('') + (active.length + soon.length > a.length + s.length ? `<button type="button" class="live-item" data-cal><span>📅 Tümü (${active.length + soon.length})</span></button>` : '');
 }
 
 // ---- Veri yükleme: sayfa açıkken her dakika kontrol edilir ----
@@ -861,7 +987,8 @@ $('more').addEventListener('click', () => { LIMIT += 48; render(); });
 $('regionSel').value = REGION;
 $('regionSel').addEventListener('change', () => {
   REGION = $('regionSel').value; localStorage.setItem(REGION_KEY, REGION);
-  render(); if ($('detail').open && OPEN) openDetail(OPEN);
+  render(); renderLive(); if ($('detail').open && OPEN) openDetail(OPEN);
+  if ($('cal').open) drawCal();
   toast(REGION === 'ALL' ? 'Bölge filtresi kapalı: tüm teklifler eşit gösterilir' : `Uygunluk artık ${COUNTRY[REGION].name} hesabına göre gösteriliyor`);
 });
 $('grid').addEventListener('click', (e) => {

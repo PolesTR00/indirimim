@@ -4,6 +4,9 @@ import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { getHtml, BlockedError } from './http.ts';
 import { ppApi, ppDue, PP_KEY } from './platprices.ts';
+import { fetchGs, GS, type GsItem } from './trcards.ts';
+
+const GS_EVERY_MS = 3 * 3_600_000;
 
 // "Oyun Pazarı" verisi: oyun key'leri, cüzdan (bakiye) kartları, abonelikler ve topluluk fırsatları.
 //
@@ -14,13 +17,17 @@ import { ppApi, ppDue, PP_KEY } from './platprices.ts';
 // - HotUKDeals: oyun etiketlerindeki topluluk fırsatları (İngiltere, £).
 
 export type Cat = 'pc' | 'ps' | 'xbox' | 'switch' | 'wallet' | 'sub' | 'soft' | 'pstr';
-export type Country = 'TR' | 'US' | 'UK' | 'EU';
+export type Country = 'TR' | 'US' | 'UK' | 'EU' | 'CA' | 'AU' | 'PL' | 'SA' | 'SE' | 'DK' | 'CZ' | 'HU' | 'RO';
+// Ülkenin hesap para birimi (kupür hedefleri için)
+export const COUNTRY_CUR: Record<Country, string> = {
+  TR: 'TRY', US: 'USD', UK: 'GBP', EU: 'EUR', CA: 'CAD', AU: 'AUD', PL: 'PLN', SA: 'SAR', SE: 'SEK', DK: 'DKK', CZ: 'CZK', HU: 'HUF', RO: 'RON',
+};
 export interface Offer {
   m: string; p: number; old?: number | null; ed?: string; rg?: string;
   acc?: boolean; cp?: string | null; url: string | null;
 }
 export interface Product {
-  id: string; src: 'aks' | 'pp'; name: string; cat: Cat; url: string; cur: 'EUR' | 'TRY';
+  id: string; src: 'aks' | 'pp' | 'gs'; name: string; cat: Cat; url: string; cur: 'EUR' | 'TRY';
   plat?: string; brand?: string; country?: Country; face?: string;
   image?: string | null; best?: { p: number; m: string } | null; old?: number | null; disc?: number | null;
   ends?: string | null; offers?: Offer[]; rank?: number | null; release?: string | null;
@@ -34,9 +41,9 @@ export interface Deal {
 interface CatalogEntry { at: string; items: { id: string; name: string; url: string; face: string | null }[] }
 interface Data {
   updated_at: string; pp_at: string | null; hud_at: string | null; platform_at?: string | null;
-  rates: { EUR: number; GBP: number; USD?: number } | null;
+  rates: Record<string, number> | null; gs_at?: string | null;
   products: Product[]; deals: Deal[];
-  catalog: { sitemap_at: string | null; sets: Record<string, CatalogEntry & { brand: string; cat: 'wallet' | 'sub'; country: Country; page: string }> };
+  catalog: { sitemap_at: string | null; sig?: string; sets: Record<string, CatalogEntry & { brand: string; cat: 'wallet' | 'sub'; country: Country; page: string }> };
   logos: Record<string, string>;
 }
 
@@ -45,7 +52,7 @@ const FILE = process.env.KEYS_FILE ?? join(here, '..', 'docs', 'data', 'keys.jso
 const LOGO_DIR = process.env.KEYS_LOGO_DIR ?? join(dirname(FILE), 'logos');
 // Allkeyshop'a nazik olmak için çalıştırma başına az istek ve istekler arası en az 10 sn
 // (robots.txt 5 sn istiyor; yoğun denemede bağlantı geçici olarak kesildiği için daha seyrek gidilir)
-const DETAIL_PER_RUN = Number(process.env.KEYS_DETAIL ?? 12); // her çalıştırmada en eski N ürünün teklifleri yenilenir
+const DETAIL_PER_RUN = Number(process.env.KEYS_DETAIL ?? 16); // her çalıştırmada en eski N ürünün teklifleri yenilenir
 const SETS_PER_RUN = Number(process.env.KEYS_SETS ?? 4); // her çalıştırmada en eski N kart koleksiyonu yenilenir
 const AKS_GAP_MS = 10_000;
 const HUD_EVERY_MS = 2 * 3_600_000; // HotUKDeals 2 saatte bir
@@ -77,7 +84,18 @@ const CARD_BRANDS: { key: string; brand: string; cat: 'wallet' | 'sub' }[] = [
   { key: 'xbox-game-pass-pc-subscription', brand: 'PC Game Pass', cat: 'sub' },
   { key: 'ea-play-pro-subscription', brand: 'EA Play Pro', cat: 'sub' },
 ];
-const CARD_COUNTRIES: Record<string, Country> = { 'united-states': 'US', 'united-kingdom': 'UK', ireland: 'EU' };
+// Allkeyshop'ta kart koleksiyonu olan ülkeler (prepaids-sitemap, Aralık 2026). Türkiye yok: Türkiye kartları GameSatış'tan.
+// Avro bölgesindeki diğer ülkeler (Bulgaristan, Finlandiya, Yunanistan, Slovakya, Litvanya) İrlanda ile aynı € kartlarını taşır; eklenmedi.
+const CARD_COUNTRIES: Record<string, Country> = {
+  'united-states': 'US', 'united-kingdom': 'UK', ireland: 'EU', canada: 'CA', australia: 'AU', poland: 'PL', 'saudi-arabia': 'SA',
+  sweden: 'SE', denmark: 'DK', 'czech-republic': 'CZ', hungary: 'HU', romania: 'RO',
+};
+// Yeni ülkelerde yalnızca oyun platformlarının kartları taranır: her kupürün teklifleri ayrı sayfadan okunuyor ve
+// her markayı her ülkede taramak Allkeyshop'a günde yüzlerce fazladan istek demek.
+const MAIN_CARD_KEYS = new Set(['steam-gift-card', 'playstation-gift-card', 'xbox-gift-card', 'nintendo-gift-card', 'playstation-plus-subscription', 'xbox-game-pass-ultimate-subscription']);
+const FIRST_COUNTRIES = new Set<Country>(['US', 'UK', 'EU']);
+// Kupür hedefleri ülke parasıyla: 10–100 € civarı kartlar seçilir (ör. 40–400 zł, 100–1000 kr)
+const CUR_SCALE: Record<string, number> = { CAD: 1.5, AUD: 1.5, PLN: 4, SAR: 4, SEK: 10, DKK: 7, CZK: 25, HUF: 400, RON: 5 };
 
 // Platform listeleri (6 saatte bir). Ana sayfanın listeleri neredeyse tamamen PC oyunudur; konsol oyunları için:
 //  - Bir platformun herhangi bir ürün sayfası, o platformun en popüler 60 oyununu (fiyat + mağaza) gömülü taşır
@@ -98,6 +116,7 @@ const CARD_TARGETS = [10, 20, 25, 50, 100];
 // Mağaza logoları: bilinen alan adının simgesi bir kez indirilip docs/data/logos altına kaydedilir
 // (ziyaretçinin tarayıcısı üçüncü taraf siteye istek atmaz).
 const DOMAINS: Record<string, string> = {
+  gamesats: 'gamesatis.com', // "GameSatış" (ı harfi slug'da düşer)
   kinguin: 'kinguin.net', eneba: 'eneba.com', g2a: 'g2a.com', gamivo: 'gamivo.com', difmark: 'difmark.com',
   keyekey: 'keyekey.com', driffle: 'driffle.com', instantgaming: 'instant-gaming.com', loaded: 'loaded.com',
   cdkeys: 'loaded.com', wyrel: 'wyrel.com', lootbar: 'lootbar.gg', hrk: 'hrkgame.com', gamesplanet: 'gamesplanet.com',
@@ -310,15 +329,20 @@ export function parseProduct(html: string): { name: string | null; image: string
   return { name, image, offers: offers.slice(0, MAX_OFFERS), diag };
 }
 
-const faceOf = (name: string) => {
-  const m = name.match(/(\d+(?:\.\d+)?)\s*(USD|GBP|EUR|\$|£|€)/i);
+// Kupür yazısı: tutar + para simgesi (sayfadaki CUR_SIGN ile aynı simgeler)
+const FACE_SYM: Record<string, string> = {
+  usd: '$', $: '$', gbp: '£', '£': '£', eur: '€', '€': '€', cad: 'C$', aud: 'A$', pln: 'zł', sar: 'SAR', sek: 'kr', dkk: 'kr',
+  czk: 'Kč', huf: 'Ft', ron: 'lei', try: '₺', tl: '₺',
+};
+export const faceOf = (name: string) => {
+  const m = name.match(/(\d+(?:\.\d+)?)\s*(USD|GBP|EUR|CAD|AUD|PLN|SAR|SEK|DKK|CZK|HUF|RON|TRY|TL|\$|£|€)(?![a-z])/i);
   if (!m) return null;
-  const sym = { usd: '$', $: '$', gbp: '£', '£': '£', eur: '€', '€': '€' }[m[2].toLowerCase()] ?? '';
+  const sym = FACE_SYM[m[2].toLowerCase()] ?? '';
   return { amt: Number(m[1]), text: `${m[1]} ${sym}`.trim() };
 };
 
 // Kart koleksiyon sayfası: kupür listesi (10 USD, 20 USD …). Hedef tutarlara en yakın olanlar seçilir.
-export function parseCollection(html: string, cat: 'wallet' | 'sub'): CatalogEntry['items'] {
+export function parseCollection(html: string, cat: 'wallet' | 'sub', scale = 1): CatalogEntry['items'] {
   const $ = cheerio.load(html);
   const items: { name: string; url: string; f: ReturnType<typeof faceOf> }[] = [];
   for (const d of ldAll($)) {
@@ -330,7 +354,7 @@ export function parseCollection(html: string, cat: 'wallet' | 'sub'): CatalogEnt
   if (cat === 'sub') pick = items.slice(0, 5);
   else {
     const chosen = new Set<string>();
-    for (const t of CARD_TARGETS) {
+    for (const t of CARD_TARGETS.map((x) => x * scale)) {
       const best = items.filter((i) => i.f && !chosen.has(i.url)).sort((a, b) => Math.abs(a.f!.amt - t) - Math.abs(b.f!.amt - t))[0];
       if (best && Math.abs(best.f!.amt - t) <= t * 0.25) chosen.add(best.url);
     }
@@ -391,10 +415,15 @@ async function load(): Promise<Data> {
 // Kurlar: 1 birim → kaç TL. Sayfa kodun etkinleştiği ülkenin para birimine (€, £, $, ₺) bunlarla çevirir.
 async function rates(prev: Data['rates']): Promise<Data['rates']> {
   try {
-    const r = await fetch('https://api.frankfurter.app/latest?from=EUR&to=TRY,GBP,USD', { signal: AbortSignal.timeout(15_000) });
+    const list = ['TRY', 'GBP', 'USD', 'CAD', 'AUD', 'PLN', 'SEK', 'DKK', 'CZK', 'HUF', 'RON'];
+    const r = await fetch(`https://api.frankfurter.app/latest?from=EUR&to=${list.join(',')}`, { signal: AbortSignal.timeout(15_000) });
     const j: any = await r.json();
-    const tr = j?.rates?.TRY, gb = j?.rates?.GBP, us = j?.rates?.USD;
-    if (tr > 0 && gb > 0 && us > 0) return { EUR: tr, GBP: tr / gb, USD: tr / us };
+    const tr = j?.rates?.TRY;
+    if (!(tr > 0) || !(j.rates.USD > 0) || !(j.rates.GBP > 0)) return prev;
+    const out: Record<string, number> = { EUR: tr };
+    for (const c of list) if (c !== 'TRY' && j.rates[c] > 0) out[c] = tr / j.rates[c];
+    out.SAR = out.USD / 3.75; // Suudi riyali dolara sabit (1 $ = 3,75 SAR); Avrupa Merkez Bankası listesinde yok
+    return out;
   } catch { /* önceki kur kullanılır */ }
   return prev;
 }
@@ -489,18 +518,22 @@ export async function runKeysScan(): Promise<string> {
   }
 
   // 2) Kart/abonelik koleksiyonları: adresler sitemap'ten bulunur (günde bir), koleksiyonlar sırayla yenilenir
-  if (!aksBlocked && (!data.catalog.sitemap_at || Date.now() - Date.parse(data.catalog.sitemap_at) > DAY)) {
+  // Ülke listesi değişince sitemap beklemeden yeniden okunur
+  const cardSig = Object.keys(CARD_COUNTRIES).join(',');
+  if (!aksBlocked && (!data.catalog.sitemap_at || data.catalog.sig !== cardSig || Date.now() - Date.parse(data.catalog.sitemap_at) > DAY)) {
     try {
       const xml = await aksGet(AKS + 'prepaids-sitemap.xml');
       const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
       for (const b of CARD_BRANDS) {
         for (const [cslug, country] of Object.entries(CARD_COUNTRIES)) {
+          if (!FIRST_COUNTRIES.has(country) && !MAIN_CARD_KEYS.has(b.key)) continue;
           const page = locs.find((l) => l.includes(`/prepaids/buy-${b.key}-${cslug}-compare-prices/`));
           const key = `${b.key}|${country}`;
           if (page) data.catalog.sets[key] = { ...(data.catalog.sets[key] ?? { at: '', items: [] }), brand: b.brand, cat: b.cat, country, page };
         }
       }
       data.catalog.sitemap_at = now;
+      data.catalog.sig = cardSig;
       log.push(`kart koleksiyonu: ${Object.keys(data.catalog.sets).length}`);
     } catch (e) { aksFail('sitemap', e); }
   }
@@ -509,7 +542,7 @@ export async function runKeysScan(): Promise<string> {
     .sort((a, b) => (a[1].at ? Date.parse(a[1].at) : 0) - (b[1].at ? Date.parse(b[1].at) : 0))
     .slice(0, aksBlocked ? 0 : SETS_PER_RUN);
   for (const [, s] of staleSets) {
-    try { s.items = parseCollection(await aksGet(s.page), s.cat); s.at = new Date().toISOString(); }
+    try { s.items = parseCollection(await aksGet(s.page), s.cat, CUR_SCALE[COUNTRY_CUR[s.country]] ?? 1); s.at = new Date().toISOString(); }
     catch (e) { aksFail(s.brand, e); if (aksBlocked) break; }
   }
   const cardIds = new Set<string>();
@@ -518,6 +551,37 @@ export async function runKeysScan(): Promise<string> {
       cardIds.add(c.id);
       upsert({ id: c.id, src: 'aks', url: c.url, name: c.name, cat: s.cat, brand: s.brand, country: s.country, face: c.face ?? undefined, cur: 'EUR' });
     }
+  }
+
+  // 2b) Türkiye'de etkinleşen kartlar (GameSatış, TL): 3 saatte bir. Aynı kupürün farklı satıcı ilanları tek kartta toplanır.
+  if (!data.gs_at || Date.now() - Date.parse(data.gs_at) >= GS_EVERY_MS) {
+    data.gs_at = now;
+    let n = 0;
+    for (const [pg, items] of await fetchGs(log)) {
+      const groups = new Map<string, GsItem[]>();
+      for (const it of items) {
+        const k = it.face ?? it.name;
+        if (!groups.has(k)) groups.set(k, []);
+        groups.get(k)!.push(it);
+      }
+      const ids = new Set<string>();
+      for (const [k, list] of groups) {
+        const id = `gs-${pg.path.slice(1)}-${slug(k)}`;
+        ids.add(id);
+        const offers: Offer[] = list.map((it) => ({
+          m: 'GameSatış', p: it.price, url: it.url, rg: 'Türkiye',
+          ed: [it.seller && `Satıcı: ${it.seller}`, it.label].filter(Boolean).join(' · '),
+        })).sort((a, b) => a.p - b.p);
+        upsert({
+          id, src: 'gs', name: list[0].name, cat: pg.cat, brand: pg.brand, country: 'TR', face: list[0].face ?? undefined,
+          cur: 'TRY', url: GS + pg.path, offers, best: { p: offers[0].p, m: 'GameSatış' }, checked_at: now,
+        });
+        n++;
+      }
+      // Sayfadan kalkan ilanlar silinir (yalnızca okunabilen sayfalar için)
+      for (const [id, p] of byId) if (p.src === 'gs' && p.url === GS + pg.path && !ids.has(id)) byId.delete(id);
+    }
+    log.push(`gamesatis türkiye kartları: ${n}`);
   }
 
   // 3) En uzun süredir yenilenmeyen Allkeyshop ürünlerinin teklif tablosu

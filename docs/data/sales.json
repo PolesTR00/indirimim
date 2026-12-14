@@ -1,8 +1,184 @@
 {
- "updated_at": "2026-12-14T16:42:08.803Z",
+ "updated_at": "2026-12-14T18:16:07.112Z",
  "pp_at": null,
  "steam_at": "2026-12-14T14:48:20.562Z",
+ "live_at": "2026-12-14T18:15:42.888Z",
  "events": [
+  {
+   "id": "steam-sale-nzgames2026",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "The NZGDA: Made in New Zealand 2026",
+   "start": null,
+   "end": null,
+   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/NZGames2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0047ad65436c24e64b8481a4/e60771b582e64ab70d2dff7178e4312a4950b4e2/vertical_capsule_english.jpg?t=1797030904",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-bandainamcopublishersale2026",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "Bandai Namco Entertainment: BANDAI NAMCO Publisher Sale 2026",
+   "start": null,
+   "end": null,
+   "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-choosewiselyfestival26",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "Studio Ephua: Choose Wisely Festival 2026",
+   "start": null,
+   "end": null,
+   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/ChooseWiselyFestival26",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/ac051166ec79d15f48bfec38/7086a901b9dee00d91d5c1cbd0053841e1e7601e/vertical_capsule_english.jpg?t=1796259367",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-spot-3450310",
+   "store": "Steam",
+   "kind": "deal",
+   "live": true,
+   "game": "Europa Universalis V",
+   "title": "Midweek Deal: Europa Universalis V",
+   "start": null,
+   "end": null,
+   "note": "Steam ana sayfasında öne çıkan indirim",
+   "url": "https://store.steampowered.com/app/3450310/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0bd769350c058dd2202588df/266613afe44a8e0d6b3940231e8e32d5af873b4b/vertical_capsule_english.png?t=1796668375",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-spot-3808690",
+   "store": "Steam",
+   "kind": "deal",
+   "live": true,
+   "game": "Pathogenic",
+   "title": "Midweek Deal: Pathogenic",
+   "start": null,
+   "end": null,
+   "note": "Steam ana sayfasında öne çıkan indirim",
+   "url": "https://store.steampowered.com/app/3808690/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/24fc665194f3d6275bcfdfd0/bd3c4e8fe0303a67af6f89235995f5e5401d3b00/vertical_capsule_english.png?t=1796153982",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-houseflipperfranchise2026",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "Frozen District: House Flipper Franchise 2026",
+   "start": null,
+   "end": null,
+   "note": "Franchise Sale · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/houseflipperfranchise2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/adf5e9ee5773486722ccf863/56c66552a1f7520c98d4d2eb343d8f6274977b15/vertical_capsule_english.jpg?t=1796749134",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-daily-602520",
+   "store": "Steam",
+   "kind": "deal",
+   "live": true,
+   "title": "Günün Fırsatı: NEKOPARA Vol. 3",
+   "start": null,
+   "end": null,
+   "disc": 70,
+   "note": "Steam'in 24 saatlik günün fırsatı",
+   "url": "https://store.steampowered.com/app/602520/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602520/header.jpg?t=1656892343",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "gog-winter-sale",
+   "store": "GOG",
+   "kind": "sale",
+   "live": true,
+   "title": "GOG Winter Sale",
+   "start": null,
+   "end": null,
+   "note": "GOG ana sayfasında şu an gösterilen indirim (DRM'siz PC oyunları)",
+   "url": "https://www.gog.com/winter-sale",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "nintendo-us-capcom",
+   "store": "Nintendo",
+   "kind": "sale",
+   "live": true,
+   "title": "Nintendo eShop: Capcom indirimi",
+   "start": null,
+   "end": null,
+   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/capcom/",
+   "src": "live",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "nintendo-us-untold-tales",
+   "store": "Nintendo",
+   "kind": "sale",
+   "live": true,
+   "title": "Nintendo eShop: Untold Tales indirimi",
+   "start": null,
+   "end": null,
+   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/untold-tales/",
+   "src": "live",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "epic-free-skull-and-bones--deluxe-edition",
+   "store": "Epic Games",
+   "kind": "free",
+   "title": "Ücretsiz: Skull and Bones Deluxe Edition",
+   "start": "2026-12-10",
+   "end": "2026-12-17",
+   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
+   "url": "https://store.epicgames.com/tr/p/skull-and-bones--deluxe-edition",
+   "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
   {
    "id": "steam-winter-2026",
    "store": "Steam",
@@ -12,6 +188,35 @@
    "note": "Steam genelinde mevsimlik büyük indirim (resmî takvim)",
    "url": "https://store.steampowered.com/",
    "src": "steam"
+  },
+  {
+   "id": "epic-free-b5d4165634b946f2a40e5162a7b6288f",
+   "store": "Epic Games",
+   "kind": "free",
+   "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
+   "url": "https://store.epicgames.com/tr/free-games",
+   "image": null,
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "epic-holiday-sale-2026",
+   "store": "Epic Games",
+   "kind": "sale",
+   "title": "Epic Games Holiday Sale 2026",
+   "start": "2026-12-17",
+   "end": null,
+   "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
+   "url": "https://store.epicgames.com/tr/",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
   },
   {
    "id": "steam-desktop-companion-fest-2027",

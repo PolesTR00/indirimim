@@ -4,21 +4,32 @@ import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { getHtml } from './http.ts';
 import { ppApi, ppDue, ppDay, PP_KEY } from './platprices.ts';
+import { steamLive, epicLive, gogLive, nintendoLive, blogNews } from './salenews.ts';
 
 // İndirim takvimi: hangi mağazada hangi indirim, hangi tarihler arasında.
-// Otomatik kaynaklar: Steam'in resmî takvimi (partner.steamgames.com) ve, API anahtarı varsa,
-// PlatPrices API'sinden PS Store Türkiye indirim kampanyaları. Diğer mağazalar (Eneba, Xbox, Epic …)
-// için resmî bir tarih kaynağı yok: onlar docs/data/sales-manual.json dosyasına elle eklenir, tarih uydurulmaz.
+// Otomatik kaynaklar: Steam'in resmî takvimi (partner.steamgames.com), mağaza vitrinleri ve resmî bloglar
+// (salenews.ts) ve, API anahtarı varsa, PlatPrices API'sinden PS Store Türkiye/İngiltere kampanyaları.
+// Xbox, Ubisoft, EA, Battle.net için makinece okunur indirim tarihi yok: sayfada bölgeye göre indirim sayfası
+// bağlantısı verilir, blog duyuruları eklenir; elle eklenecekler docs/data/sales-manual.json'a yazılır, tarih uydurulmaz.
 
 export interface SaleEvent {
   id: string; store: string; title: string; start: string | null; end: string | null;
-  note?: string | null; url?: string | null; image?: string | null; src: 'platprices' | 'steam' | 'manual';
+  note?: string | null; url?: string | null; image?: string | null; src: 'platprices' | 'steam' | 'manual' | 'live' | 'blog';
+  kind?: 'sale' | 'deal' | 'free' | 'news'; // indirim dönemi, tek oyun fırsatı, ücretsiz oyun, blog duyurusu
+  live?: boolean;          // mağaza şu an vitrinde gösteriyor (tarih yazmasa da aktif)
+  regions?: string[];      // ['ALL'] ya da bölge kodları (TR, GB, US, ASIA …)
+  news_url?: string | null; disc?: number | null; game?: string | null;
 }
 
 const here = dirname(fileURLToPath(import.meta.url));
 const FILE = process.env.SALES_FILE ?? join(here, '..', 'docs', 'data', 'sales.json');
 const MANUAL = process.env.SALES_MANUAL ?? join(dirname(FILE), 'sales-manual.json');
-const PP_SALES_PAGE = 'https://platprices.com/sales?region=TR';
+// PlatPrices ücretsiz planı 2 bölge: Türkiye ve İngiltere PS Store kampanyaları
+const PP_SALE_REGIONS = (process.env.PLATPRICES_SALE_REGIONS ?? 'tr,gb').split(',').map((r) => r.trim().toLowerCase()).filter(Boolean).slice(0, 2);
+const PP_REGION_NAME: Record<string, string> = { tr: 'Türkiye', gb: 'İngiltere', us: 'ABD', de: 'Almanya' };
+// Bloglardan ve vitrinlerden gelen etkinlikler 2 saatte bir yenilenir; blog duyuruları 30 gün tutulur
+const LIVE_EVERY_MS = 2 * 3_600_000;
+const BLOG_KEEP_DAYS = 30;
 // l=english: bot Türkçe dil başlığı gönderdiği için aksi halde Türkçe sayfa gelir ve tarihler okunamaz
 const STEAM = 'https://partner.steamgames.com/doc/marketing/upcoming_events?l=english';
 
@@ -90,20 +101,21 @@ export function parseSteam(html: string): SaleEvent[] {
 }
 
 // PlatPrices API satış kampanyası → takvim etkinliği
-export function ppSale(s: any): SaleEvent | null {
+export function ppSale(s: any, region = 'tr'): SaleEvent | null {
   const start = ppDay(s?.startsAt), end = ppDay(s?.endsAt);
   if (!s?.id || !s?.name || !(start || end)) return null;
   const n = Number(s.numGames);
   return {
-    id: `pp-${s.id}`, store: 'PS Store Türkiye', title: clean(String(s.name)), start, end,
-    note: n > 0 ? `${n} oyunda indirim` : null, url: PP_SALES_PAGE,
-    image: typeof s.imageURL === 'string' ? s.imageURL : null, src: 'platprices',
+    id: `pp-${region}-${s.id}`, store: `PS Store ${PP_REGION_NAME[region] ?? region.toUpperCase()}`, title: clean(String(s.name)), start, end,
+    note: n > 0 ? `${n} oyunda indirim · veri: PlatPrices` : 'veri: PlatPrices', url: `https://platprices.com/sales?region=${region.toUpperCase()}`,
+    image: typeof s.imageURL === 'string' ? s.imageURL : null, src: 'platprices', kind: 'sale',
+    regions: [region === 'gb' ? 'UK' : region.toUpperCase()],
   };
 }
 
 export async function runSalesScan(): Promise<string> {
   const log: string[] = [];
-  let prevFile: { events?: SaleEvent[]; pp_at?: string | null; steam_at?: string | null } = {};
+  let prevFile: { events?: SaleEvent[]; pp_at?: string | null; steam_at?: string | null; live_at?: string | null } = {};
   try { prevFile = JSON.parse(await readFile(FILE, 'utf8')); } catch { /* ilk çalıştırma */ }
   const prev = prevFile.events ?? [];
   const bySrc = (s: SaleEvent['src']) => prev.filter((e) => e.src === s);
@@ -114,9 +126,14 @@ export async function runSalesScan(): Promise<string> {
   if (ppDue(ppAt)) {
     ppAt = new Date().toISOString(); // hata olsa da bekleme başlar: kota korunur
     try {
-      const rows = await ppApi<any[]>('sales');
-      pp = (Array.isArray(rows) ? rows : []).map(ppSale).filter((e): e is SaleEvent => e !== null);
-      log.push(`ps store tr: ${pp.length}`);
+      const got: SaleEvent[] = [];
+      for (const region of PP_SALE_REGIONS) {
+        const rows = await ppApi<any[]>('sales', { region });
+        const x = (Array.isArray(rows) ? rows : []).map((r) => ppSale(r, region)).filter((e): e is SaleEvent => e !== null);
+        got.push(...x);
+        log.push(`ps store ${region}: ${x.length}`);
+      }
+      pp = got;
     } catch (e) { log.push(`platprices: ${(e as Error).message}`); }
   } else if (!PP_KEY) log.push('platprices: API anahtarı yok, atlandı');
   // Steam takvimi seyrek değişir: 12 saatte bir okunur
@@ -132,6 +149,30 @@ export async function runSalesScan(): Promise<string> {
     }
     catch (e) { log.push(`steam: ${(e as Error).message}`); }
   }
+  // Mağaza vitrinleri (Steam, Epic, GOG, Nintendo) ve resmî blog duyuruları: 2 saatte bir.
+  // Okunamayan kaynağın önceki etkinlikleri korunur; okunan kaynağın vitrinden kalkanları "aktif" sayılmaz, silinir.
+  let live = bySrc('live');
+  let blog = bySrc('blog');
+  let liveAt = prevFile.live_at ?? null;
+  if (!liveAt || Date.now() - Date.parse(liveAt) >= LIVE_EVERY_MS) {
+    liveAt = new Date().toISOString();
+    const prevById = new Map(prev.map((e) => [e.id, e]));
+    const sources: [string, string, () => Promise<SaleEvent[]>][] = [
+      ['steam vitrin', 'Steam', () => steamLive(prevById, log)], ['epic', 'Epic Games', epicLive],
+      ['gog', 'GOG', gogLive], ['nintendo', 'Nintendo', nintendoLive],
+    ];
+    for (const [name, store, run] of sources) {
+      try {
+        const x = await run();
+        live = [...live.filter((e) => e.store !== store), ...x];
+        log.push(`${name}: ${x.length}`);
+      } catch (e) { log.push(`${name}: ${(e as Error).message}`); }
+    }
+    const fresh = await blogNews(log);
+    const ids = new Set(fresh.map((e) => e.id));
+    const keep = new Date(Date.now() - BLOG_KEEP_DAYS * 86_400_000).toISOString().slice(0, 10);
+    blog = [...fresh, ...blog.filter((e) => !ids.has(e.id))].filter((e) => !e.start || e.start >= keep);
+  }
   let manual: SaleEvent[] = [];
   try {
     const j = JSON.parse(await readFile(MANUAL, 'utf8'));
@@ -140,9 +181,9 @@ export async function runSalesScan(): Promise<string> {
 
   // Bitişinden 21 gün geçmiş indirimler gösterilmez
   const cutoff = new Date(Date.now() - 21 * 86_400_000).toISOString().slice(0, 10);
-  const events = [...manual, ...pp, ...steam].filter((e) => !e.end || e.end >= cutoff)
+  const events = [...manual, ...pp, ...steam, ...live, ...blog].filter((e) => !e.end || e.end >= cutoff)
     .sort((a, b) => String(a.start ?? '').localeCompare(String(b.start ?? '')));
   await mkdir(dirname(FILE), { recursive: true });
-  await writeFile(FILE, JSON.stringify({ updated_at: new Date().toISOString(), pp_at: ppAt, steam_at: steamAt, events }, null, 1));
+  await writeFile(FILE, JSON.stringify({ updated_at: new Date().toISOString(), pp_at: ppAt, steam_at: steamAt, live_at: liveAt, events }, null, 1));
   return `indirim takvimi: ${events.length} etkinlik — ${log.join(' | ')}`;
 }
