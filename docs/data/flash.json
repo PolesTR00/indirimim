@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T15:05:47.303Z",
+  "updated_at": "2026-12-14T15:10:52.228Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple Mac mini Masaüstü Bilgisayar M4 çip",
+      "url": "https://www.amazon.com.tr/dp/B0DLCJ7VKJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 37091.78,
+      "image_url": "https://cdn4.telesco.pe/file/c-YPCURkyp3XlyG0vzLzo3Zz4zmxc8vzVE6vy3WxMEwhgPQwWLg2DFJq_X2T_xAonGPAw9Kw-j_dSeonDMNmE8sSxbIyi5ahoLL8rB5mhAVBEnuLp4wgAareMRYXbwjBMltJ6z4eMW5S2z8Ye1NQ1FAg-E6dy4lpCEJI0-LTABTroRqSmoHru0WtA32hI0lsjnVv7v4hnYfg4xMdS27cPeXa3RHjjqU1tikyg6V_dPGgCsr8cHBH5s45gaHoLEt74Q_9PLGmzswNgZ1x49EMO0A56XJ6O6HXWgDh-dyz3dP-1obP1PR-ZqJknCCyAoLIMMN7Nc8NuAOHskwg6c0n7Q.jpg",
+      "posted_at": "2026-12-14T15:05:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T15:10:49.212Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T15:10:52.223Z",
+          "price": 37091.78
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Speed Champions McLaren W1 Gerçek Süper Araba…",
@@ -3303,7 +3320,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:05:44.289Z"
+      "added_at": "2026-12-14T15:10:49.212Z"
     },
     {
       "store": "Hepsiburada",
@@ -3311,7 +3328,7 @@
       "text": "Hepsiburada'da Züccaciye için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/f8eB26Ge0DEZ",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:05:44.289Z"
+      "added_at": "2026-12-14T15:10:49.212Z"
     },
     {
       "store": "Hepsiburada",
@@ -3319,7 +3336,7 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:05:44.289Z"
+      "added_at": "2026-12-14T15:10:49.212Z"
     }
   ]
 }
