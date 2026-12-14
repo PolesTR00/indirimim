@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-14T07:55:49.097Z",
+  "updated_at": "2026-12-14T08:01:15.597Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS Eye Care VA24DQFR",
+      "url": "https://www.amazon.com.tr/dp/B09T98PB7K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5199,
+      "image_url": "https://cdn4.telesco.pe/file/rnPaJd_Ck-X8p8FIjbLHzrOXwFSCsK2HsxcFefMBEpjA0nh7VuJ2mc8_K2nAJ0VbcWjSqHmjLQ5vSFjuM3HXFk62owYn3TWVU_2MGOFt705lcKur_MfMCDyPmJkeGsvqI_x4N1suRymApuavnlfz-n_l9r6KhBtYWa58XQaVNuSZ1XCdVxE2Z1OqkjDmU585zPQyGVjiBE-y9jkH3aHsEKd81fCpjgZqg_TEYLnNs_9gHRarxIg4Sw0q3LR-lpi29UiJXPSGrq3UWLYGlyq5MrdkfPc70pe_uhzIzDbZsC_fBYKV3B-B_14zMb4qau7TaaINKIrrmimtqOpBIAX87w.jpg",
+      "posted_at": "2026-12-14T07:56:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:01:12.577Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:01:15.589Z",
+          "price": 5199
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI MPG Z890 CARBON WIFI SOKET 1851 DDR5 9200MHZ",
+      "url": "https://www.amazon.com.tr/dp/B0BX6L3LYB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 18999,
+      "image_url": "https://cdn4.telesco.pe/file/gzxNS0-tz-0RP8MZtL_r3Qaa4s6mECRuiL3pGcCNQWl6IhoagImF8_BnJtGnA-TTzladHo6B3FpDm0Tx6VQ27GOow_oJUrG6sCdE7Z4mbJP0IE5aPVYcvxO5nVYcKPgNiOCUI9Ic__ohZ28lyxmyan3tqc1nov_DnkedVyFLgikaPb-QgmWMQxfHrVwmvGguSS8saqgEJEdqoQnFZADA4Gbq-hy0VmTC1eK-vjEXRN3Ex4IPxLiP_971NJ_S13qvyu3-kR255PhZ-SlodQFpldso8PjGnHpfpm25zj3a95BbzwaPtOntEixKXORF4OquXn6KpPXwYZAqeeKvjrAhLg.jpg",
+      "posted_at": "2026-12-14T08:00:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:01:12.577Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:01:15.589Z",
+          "price": 18999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Barbie Kariyer Bebekleri Doktor Oyun Seti JKF76",
@@ -3370,40 +3404,6 @@
         {
           "at": "2026-12-12T12:50:52.598Z",
           "price": 1910.32
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HP OMEN",
-      "url": "https://www.amazon.com.tr/dp/B0HHNKTDNQ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 63649.05,
-      "image_url": "https://cdn4.telesco.pe/file/XvxaxcP_COeQqDZVuuJlkGLzqlbhkVIxwzhVF2Jc-WJoY-iWEIx2IKItLGsDNNlbLFfJkWN-v1ix2MyJMU-ux3zOngQIKQ3KlPc5iVrgOuC0aNYQUGTHM_ghNMCe12FdZv1QyQEhUhcatgmS_G_CPFSxgmgJ5I4GCmNPSVADIkqdiY-Bhswz-bnVDYftowY6jjyykEgjZhYh6wKfDH8RR-hubCepzkDmnGfXm9hoC4t-uZDzhd34n1Eu_TULa4-V55EofXSpYw7nRN_jGzW5o_pMp5YtnaUk8XxMU1qs0MoFjDsxoZfNvE5_AkAL9MRe6Wlm5SwSFEbO-wVve0X3og.jpg",
-      "posted_at": "2026-12-12T12:48:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T12:50:49.587Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:50:52.598Z",
-          "price": 63649.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ultenic T10 Pro robot süpürge",
-      "url": "https://www.amazon.com.tr/dp/B0C6KD3Z5J?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 8088.43,
-      "image_url": "https://cdn4.telesco.pe/file/WK1tw6hr4KtnWR72eK6uFrx-jyLnyZgGSpDfG6oTgtfT5wpAyWQdJsc6Ac4lHhXVPoAdXbRtk9qbluymxSZaO9GCL9iWKmLwROnVHT5-f9k8M5D5nan4UmYGuMaqflqjG1RxCPTnKvQjjrMt19jRlI7C_JBpsy5uMWlxO1odHrPeH1wJy5YUFsrIOkKDNmeiKJKlhGosZ92zI3WvCurRDc_9KHP1T4LXb89z7plBq-LUrWmed0be-MQWzFk4RwP_FNClUds-al4Pi9AgEo_Mqd5zU5mC_NEsbqRdFISGyzviHN0KLcyqPR-SKKeBJUK0d_Amqfmegyrad4lSGAXx2A.jpg",
-      "posted_at": "2026-12-12T12:44:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T12:45:49.208Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:45:52.222Z",
-          "price": 8088.43
         }
       ]
     }
