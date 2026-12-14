@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-14T07:31:14.453Z",
+  "updated_at": "2026-12-14T07:35:49.007Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "📣",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/kFe6sNXxoGJkJWya8C5w4YfIh0vg35R7GGNXtzrqf1KMe4xMntM9TFRTiiqblllcYkkZIEbuEBJOYJQ6CcR4pc-pBydObKG_AnrEt5G1Y9GYTcXDBGnncK-1ycB1GQ8pM4nuJvjuFZdFx2D0aCNqsschCPCvnaaniNkF4VQvhguT_U8Y447GHC_Gr9tjygzHYOw0RTjUUNy_oUCekb8vHnCFClsp6PIT4_dV6Is-SmB2dprbC1_swJrhxXm4mUrDbdnYjkifNwVmQHYn4S0i5zJ2UA3kh-RjvDmsx8hbPPoIJ_MSHVz-DQgqgYGXdIzS1CcYroZ9PVFVRQtfwt8IwA.jpg",
+      "posted_at": "2026-12-11T16:12:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T07:35:42.508Z",
+      "coupon": {
+        "code": "STOK100",
+        "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T07:35:49.000Z",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
+      "price": 224,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
+      "posted_at": "2026-12-06T18:49:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T07:35:35.442Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:35:49.000Z",
+          "price": 224
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tofifee Karamel Ve Sütlü Çikolata Kaplı Fındıklı Sütlü…",
@@ -3370,40 +3407,6 @@
         {
           "at": "2026-12-12T12:31:07.049Z",
           "price": 326
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI KATANA 15 HX B14WFK-448XTR Dizüstü Bilgisayar",
-      "url": "https://www.amazon.com.tr/dp/B0FHWLNTV9?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 63963,
-      "image_url": "https://cdn4.telesco.pe/file/EL1AKZIslPRhxTwRVi38nBil_4nWqBNpuPgo3dfAXyQJdaHMMuYRxMIuoxGMPKkCNJHv7SSID5Q9lc_99R15v57ZpXcYUBzZ9BU8GkQ5-8CrHAQ2-cVHhodS7ETxTVIiBf45xv6aMFI880SUtqAgcusjd3pSdLWpoBsKRkUcFaI9pH_Lzd-LaUzpwgSTh5iV_vFhtC6VP0DzPDPb8ODsl0j8UEzPKMLKWOUjD_O9g2bYTyQXfxJlavSPIcFwqOG9aHKEVXuk5uq1xBUAImNoai19oJgQgNWK0NpA3RIFZIA8UTjx1oR1dV1-lzMRjoDnNmGlyKHHiIz_NcaDYQzQiA.jpg",
-      "posted_at": "2026-12-12T12:22:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T12:25:44.778Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:25:47.790Z",
-          "price": 63963
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo Yoga 7 2-in-1 14AKP10",
-      "url": "https://www.amazon.com.tr/dp/B0GLP5XZJR?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 65422.94,
-      "image_url": "https://cdn4.telesco.pe/file/Li33yJHMs8CuRjjeXBMzLjKgbzBHseLPjuxqwgeiW3xacZIDi5k6gc9c0kRMFphcwnTNRJtCH-3p412PJCs-sD-HP516fhTQPzhRtmFkfiyXMIcZOWVRTAIvFJA33wfnvNMWg0eZGpzgF_GQ4SDoMuJuhniCtuNDFTInl9YM5RvmhzDdqHLiOivzjwJpzcO6h1jfQ0s6FiCBTjdIvlwJvJOepFxZPYayEO3GwGbcoYhmXFXdxXcQS7EqyOIRPuLhTDuBSMnlZp1AbFVTFDakFLejVf1KmUx0-Y_xIVLmPsaNO1iJkZk9Oe9lMBLd-I3wFCwBmUIv8laF56YXkEJLLQ.jpg",
-      "posted_at": "2026-12-12T12:19:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T12:20:50.845Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:20:53.855Z",
-          "price": 65422.94
         }
       ]
     }
