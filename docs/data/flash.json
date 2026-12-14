@@ -1,6 +1,108 @@
 {
-  "updated_at": "2026-12-14T04:55:46.806Z",
+  "updated_at": "2026-12-14T05:01:31.937Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Evvon Balkon Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261201113220-ebdcfc79",
+      "price": 6999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201113220-ebdcfc79.jpg",
+      "posted_at": "2026-12-01T11:32:20+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T05:01:18.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:01:31.931Z",
+          "price": 6999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp Eco Pratik Portatif Katlanır Kamp Sandalyesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261201095150-97ce7554",
+      "price": 284,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201095150-97ce7554.jpg",
+      "posted_at": "2026-12-01T09:51:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T05:01:18.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:01:31.931Z",
+          "price": 284
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Guess Guu1480l1m Kadın Kol Saati Metalik Gri",
+      "url": "https://yakaladin.com/firsat.php?id=20261130210448-74a2e032",
+      "price": 1281,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261130210448-74a2e032.jpg",
+      "posted_at": "2026-11-30T21:04:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T05:01:18.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:01:31.931Z",
+          "price": 1281
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Harley Davidson Colmar 025G100328 Kadın Deri Bot",
+      "url": "https://yakaladin.com/firsat.php?id=20261129145057-ed1a6501",
+      "price": 2159,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129145057-ed1a6501.jpg",
+      "posted_at": "2026-11-29T14:50:57+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T05:01:18.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:01:31.931Z",
+          "price": 2159
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Tommy Hilfiger TH 2200/S Güneş Gözlüğü",
+      "url": "https://yakaladin.com/firsat.php?id=20261129144612-958bff6d",
+      "price": 2667,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129144612-958bff6d.jpg",
+      "posted_at": "2026-11-29T14:46:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T05:01:18.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:01:31.931Z",
+          "price": 2667
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "adidas Urban Court Erkek Spor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261128225410-07bf0847",
+      "price": 1354,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261128225410-07bf0847.jpg",
+      "posted_at": "2026-11-28T22:54:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T05:01:18.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:01:31.931Z",
+          "price": 1354
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Servet Alâ Türk Kahvesi 100g 3'lü Paket",
@@ -3304,108 +3406,6 @@
         {
           "at": "2026-12-11T13:46:03.563Z",
           "price": 21849.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3300 Serisi LatteGo Tam Otomatik Espresso…",
-      "url": "https://www.amazon.com.tr/dp/B0CDCFH17J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 17599,
-      "image_url": "https://cdn4.telesco.pe/file/b52uEA6K0hhKuTTfd2p_KioJskm8B0SPqg59WFzas7esNi6UNEhOclrvxsSApAlZbqj_v6otwePCqw1YTjaP-MpqhQ29z77nPnqbp-VEaCU_bjzJvHv5auV4B1Nem6ryYFokQRSI-RVNgLvXtxxvGhmVXudG7-37AcWcpn-SiF9Qb3Ed2yeVVJcWPua8folZ7f1xiLej3oZcAH2Y4rC3kKsb_aeq5nDnVTdklMQlnkrE9wmpujqpBpYeT6TqwqNlV_CaNn6KQiq6FtLrQMWBkTMgFbxQ63ph8SySO_LhZGV_K7zTPLFpl8ALCLBQr895Wv0hkYM9RmtE9YKXJrApXA.jpg",
-      "posted_at": "2026-12-11T13:41:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:46:00.553Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:46:03.563Z",
-          "price": 17599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin Surge Plus 4'lü Priz",
-      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
-      "price": 949,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
-      "posted_at": "2026-12-05T14:46:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:35:33.144Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:35:46.571Z",
-          "price": 949
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA PUMA PHASE Wallet Unisex Yetişkin Cüzdan PUMA…",
-      "url": "https://www.amazon.com.tr/dp/B0D316JVWS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 444.63,
-      "image_url": "https://cdn4.telesco.pe/file/co9c3JjI4BuH1h5MemLURc9Cq91AwmmsZaOilBli4oii4kJdLt4-iJd8YOAPXHHjKR9sGF9QeU0raBGDHA78EE94_zfQPSKNPdVQ9X6kPMmHwIPP5EkppeSfbZ9hOrRAObnp_68z1zmRbka6KI86migZuGnfKZopGhLi372lpuxV9ttrzQvYmZ-AHkwFDhhM7YBVu_KTjBfdqbX-v_RVD8H3oI7g0PJAtPsASPiCQvGZTg5QizmTKHmZn-rQ42tAGe0Fs8USVF7NLyVBMx6e42ByDUksIlX944GKN-g_a2HdnpK8q4tTJfddtwk39_Fq7JY9psAUAT2iDRkeHSERBg.jpg",
-      "posted_at": "2026-12-11T13:27:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-11T13:31:05.703Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:31:08.713Z",
-          "price": 444.63
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
-      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
-      "price": 405,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4.jpg",
-      "posted_at": "2026-12-03T19:03:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:30:55.578Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:31:08.713Z",
-          "price": 405
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261203165034-7c1e5616",
-      "price": 1279,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203165034-7c1e5616.jpg",
-      "posted_at": "2026-12-03T16:50:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:30:55.578Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:31:08.713Z",
-          "price": 1279
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DJI Mini 5 Pro Fly More Combo RC 2 Kumandalı Drone",
-      "url": "https://yakaladin.com/firsat.php?id=20261201170125-f20a9a32",
-      "price": 54972,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201170125-f20a9a32.jpg",
-      "posted_at": "2026-12-01T17:01:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-11T13:30:55.578Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-11T13:31:08.713Z",
-          "price": 54972
         }
       ]
     }
