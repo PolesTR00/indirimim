@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T07:41:05.084Z",
+  "updated_at": "2026-12-14T07:46:01.930Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nesquik Çokokare Çikolatalı Tahıl Gevreği",
+      "url": "https://www.amazon.com.tr/dp/B0175FHBSQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 92.9,
+      "image_url": "https://cdn4.telesco.pe/file/qYew0Vz108V1InCSH8hLRwSYZxiPeLfTWIqSZsPsmcT2fT29oBkxOKsUHRvJdh5hjrvMVUUqLfysG5YMdQRX-TCEiH1wk8S2UbNEBQ7iiFloZOHEFjFtobkrQqO3jSWyryQ-G9pAkRKv9XxqXN1vOIoFVgmu9KcHxA_kHewcis9O-THyLLnh3qWiQE1Zrmzi91otHj9QYv3KLOiL7ytXO_f65qPrxtXTgzdw4zNnzCQ8TUI7DeB_h-YZxmFlNkKILN_SoTVhwmRrpseWfOVC8UF2xfi8QnklB8s9NUxxEFugNulqGCkbtO0p-UZrha1tM9uFahJ_hYnz6JIbRKJlqg.jpg",
+      "posted_at": "2026-12-14T07:40:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T07:45:58.907Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:46:01.923Z",
+          "price": 92.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "📣",
@@ -3387,26 +3404,6 @@
         {
           "at": "2026-12-12T12:45:52.222Z",
           "price": 4823.53
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fusetea Kavun ve Çilek Aromalı Soğuk Çay Kutu 12x330 ml",
-      "url": "https://www.amazon.com.tr/dp/B0DXFR7W9V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 326,
-      "image_url": "https://cdn4.telesco.pe/file/nQCHMTQMN_TcEXShPgcsTQfC8JP_bc9mnmiTO71EmZbPO93rMr0Jx7j0Dtk2SROSUltwQehW8zd2f9-sKJ__QowbUDVxpLLm4pW8sii1-hd0qT25G5kDH-tPjHZ6QO219dfmo22qLXNdDRLCzhV3djLizKGXIDhof9nad8MvzV9ynkyGY0aSbr6DpFKrcGCdTM3hU2weYFNJ-lSw0S7U65rLBLSJDZmyhhM1QFrUOPmmqDPLWO8RfEjdYI_cfS6-VID0fKeIGkngwLr52XwSiUM6rfomdV_LidpbHhRDl6IF7zmTts8zmkhKOJEh7KXIsydkbps-6lLmpv6ANzBvzA.jpg",
-      "posted_at": "2026-12-11T12:36:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-12T12:31:00.810Z",
-      "coupon": {
-        "code": "LEZZET100",
-        "text": "ödeme adımında kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-12T12:31:07.049Z",
-          "price": 326
         }
       ]
     }
