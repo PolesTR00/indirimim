@@ -26,10 +26,26 @@ const abs = (href: string | undefined, base: string) => {
   try { return href ? new URL(href, base).toString() : null; } catch { return null; }
 };
 
+// Telegram gönderilerindeki süs karakterleri: kutu çizgileri (━), oklar, emoji, değişken seçiciler.
+const DECOR = /[─-╿←-⇿☀-➿️‍]|\p{Extended_Pictographic}/gu;
+export const hasWord = (s: string) => /[A-Za-zÇĞİÖŞÜçğıöşü]{3}/.test(s);
+
 // Başlığı kısa ve öz tut: ayırıcıdan, parantezden, model/renk ekinden önceki kısmı al, en fazla ~55 karakter.
+// Parantez içi (model kodu vb.) atılır; ama parantezden önceki kısım tek başına anlamsızsa
+// ("iPad (8. nesil) için Smart Cover") parantez açılır, içerik korunur. Eskiden "iPad" diye kesiliyordu.
 export function shortTitle(raw: string): string {
-  let t = raw.replace(/[®™]/g, '').replace(/\s+/g, ' ').trim();
-  t = t.split(/\s+[-–|]\s+|\s*\(|\s*\[|,\s|\s*\|\s*/)[0].trim();
+  let t = raw.replace(/[®™]/g, '').replace(DECOR, ' ').replace(/\s+/g, ' ').trim();
+  const p = t.search(/[([]/);
+  if (p >= 0) {
+    const head = t.slice(0, p).trim();
+    t = head.length >= 14 && head.includes(' ')
+      ? t.replace(/\s*[([][^)\]]*[)\]]/g, ' ')
+      : t.replace(/[()[\]]/g, ' ');
+    t = t.replace(/\s+/g, ' ').trim();
+  }
+  const parts = t.split(/\s+[-–|]\s+|,\s|\s*\|\s*/).map((s) => s.replace(/[\s\-–|,:;]+$/, '').trim()).filter(Boolean);
+  t = parts[0] ?? '';
+  if (t.length < 10 && parts[1]) t = `${t} ${parts[1]}`;
   if (t.length > 55) {
     const cut = t.slice(0, 55);
     t = (cut.includes(' ') ? cut.slice(0, cut.lastIndexOf(' ')) : cut).trim() + '…';
@@ -39,13 +55,14 @@ export function shortTitle(raw: string): string {
 
 // Kupon kodu ve metni: "ENERJİ150 Kodunu sepette kullanın", "300 tl indirim kuponunu kullanın", "KOD: ABC123"
 export function extractCoupon(text: string): { code: string | null; text: string } | null {
-  const codeMatch = text.match(/(?<![A-Za-zÇĞİÖŞÜçğıöşü0-9])([A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]{3,})\s+[Kk]od\w*/)
+  const codeMatch = text.match(/🔑\s*([A-ZÇĞİÖŞÜ0-9]{4,})/u)
+    ?? text.match(/(?<![A-Za-zÇĞİÖŞÜçğıöşü0-9])([A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]{3,})\s+[Kk]od\w*/)
     ?? text.match(/\bkupon\s*kodu?[:\s]+([A-ZÇĞİÖŞÜ0-9]{4,})/i)
     ?? text.match(/\bkod[:\s]+([A-ZÇĞİÖŞÜ0-9]{4,})/i);
-  const clean = (s: string) => s.split(/FIRSATA|👉|🛍|🔗|📣|📝|📲|💰|🏷|#|@|\s\|\s/)[0].replace(/\s+/g, ' ').trim();
+  const clean = (s: string) => s.split(/FIRSATA|👉|🛍|🔗|📣|📝|📲|💰|🏷|#|@|\s\|\s/)[0].replace(DECOR, ' ').replace(/\s+/g, ' ').trim();
   if (codeMatch) {
     // Kod sonrası koşul: "ENERJİ150 Kodunu sepette kullanın" → "sepette kullanın"
-    const after = clean(text.slice(text.indexOf(codeMatch[0]) + codeMatch[0].length).replace(/^\s*kod(?:u|unu)?/i, ''));
+    const after = clean(text.slice(text.indexOf(codeMatch[0]) + codeMatch[0].length).replace(/^\s*kod(?:u|unu)?/i, '').replace(/\(kopyalamak için dokun\)/i, ''));
     return { code: codeMatch[1], text: after.slice(0, 60) || 'Kupon' };
   }
   const m = text.match(/(?:\S+\s+){0,3}\b(?:kupon|kod)\w*(?:\s+\S+){0,2}/i);
@@ -109,8 +126,9 @@ export function parseTelegram(html: string, channel: string): { deals: FlashDeal
     const msg = $(el);
     const body = msg.find('.tgme_widget_message_text');
     if (!body.length) return;
-    body.find('br').replaceWith(' ');
-    const text = body.text().replace(/\s+/g, ' ').trim();
+    body.find('br').replaceWith('\n');
+    const lines = body.text().split('\n').map((l) => l.trim()).filter(Boolean);
+    const text = lines.join(' ').replace(/\s+/g, ' ').trim();
     const link = body.find('a[href]').toArray()
       .map((a) => $(a).attr('href') ?? '')
       .find((h) => /^https?:\/\//.test(h) && !/t\.me\//.test(h))
@@ -118,9 +136,25 @@ export function parseTelegram(html: string, channel: string): { deals: FlashDeal
     const postedAt = msg.find('time').attr('datetime') ?? null;
     // Kanal gönderisinin kendi fotoğrafı (t.me önizlemesinde zaten açık)
     const photo = msg.find('.tgme_widget_message_photo_wrap').attr('style')?.match(/url\('([^']+)'\)/)?.[1] ?? null;
-    const title = shortTitle(body.find('b').first().text() || text.slice(0, 90));
     const storeMatch = text.match(/\b(Amazon|Trendyol|Hepsiburada|N11|Teknosa|MediaMarkt|Decathlon|Vatan)\b/i);
-    const store = storeMatch ? storeMatch[1] : channel;
+    const store = storeMatch ? storeMatch[1].replace(/^./, (c) => c.toLocaleUpperCase('tr')) : channel;
+
+    // Kupon duyurusu ("━━ 🎟️ İNDİRİM KUPONU 🎟️ ━━ / 💸 800 TL'ye 200 TL indirim / 🔑 KOD"): ürün değil, kupon listesine gider.
+    // Aksi halde başlık "🎟️" ve fiyat sepet alt limiti (800 TL) olarak yanlış görünüyordu.
+    const bold = body.find('b').first().text();
+    const rawTitle = hasWord(bold) ? bold : lines.find((l) => hasWord(l.replace(DECOR, ''))) ?? text.slice(0, 90);
+    // "800 TL'ye 200 TL" kalıbı başlıktaysa bu da bir kupon duyurusudur (amazonozel biçimi).
+    const keyLine = lines.find((l) => /^🔑/u.test(l));
+    if (/İNDİRİM KUPONU/iu.test(text) || /\d[\d.]*\s*TL['’]?ye\s+\d[\d.]*\s*TL/iu.test(rawTitle)) {
+      const code = keyLine?.match(/([A-ZÇĞİÖŞÜ0-9]{4,})/u)?.[1] ?? extractCoupon(text)?.code ?? null;
+      const desc = lines.find((l) => /^💸/u.test(l)) ?? (hasWord(rawTitle) && !/KUPONU/iu.test(rawTitle) ? rawTitle : null)
+        ?? lines.find((l) => hasWord(l.replace(DECOR, '')) && !/KUPONU|GİT$/iu.test(l)) ?? 'İndirim kuponu';
+      coupons.push({ store, code, text: desc.replace(DECOR, ' ').replace(/\s+/g, ' ').trim().slice(0, 120), url: link ?? null, source: `telegram:${channel}`, added_at: now });
+      return;
+    }
+
+    const title = shortTitle(rawTitle);
+    if (!hasWord(title)) return;
     const coupon = extractCoupon(text);
 
     if (link) {
@@ -171,7 +205,9 @@ export async function runFlashScan(): Promise<string> {
   const fresh = (iso: string | null | undefined) => !iso || Date.parse(iso) >= cutoff;
   // Aynı url tekrar gelirse yeni kaydı al, ama ilk görülme zamanını koru.
   const byUrl = new Map<string, FlashDeal>();
-  for (const d of [...prev.deals, ...newDeals]) {
+  // Eski sürümün başlıksız kaydettiği kupon duyuruları ("🎟️") listeden temizlenir; kupon olarak yeniden gelirler.
+  const isCouponTitle = (t: string) => !hasWord(t) || /\d[\d.]*\s*TL['’]?ye\b/iu.test(t);
+  for (const d of [...prev.deals.filter((x) => !isCouponTitle(x.title)), ...newDeals]) {
     const old = byUrl.get(d.url);
     // Fiyat geçmişi: sadece fiyat değiştiğinde yeni nokta eklenir. Geçmiş taramanın başladığı andan itibarendir.
     const hist = [...(old?.history ?? (d as FlashDeal).history ?? [])];

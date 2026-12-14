@@ -82,7 +82,7 @@
   .gift .gchip { position:absolute; right:12px; top:12px; width:34px; height:26px; border-radius:6px; background:linear-gradient(135deg,#fde68a,#f59e0b); opacity:.9; }
   .gift .gflag { position:absolute; right:12px; bottom:10px; font-size:26px; }
   .ph { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; padding:12px; color:#fff; font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:17px; background:linear-gradient(135deg,#312e81,#7c3aed); }
-  .tags { position:absolute; left:8px; top:8px; display:flex; gap:5px; flex-wrap:wrap; }
+  .tags { position:absolute; left:8px; top:8px; z-index:2; display:flex; gap:5px; flex-wrap:wrap; }
   .tag { font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px; background:rgba(15,23,42,.78); color:#fff; }
   .tag.disc { background:linear-gradient(90deg,#f97316,#ef4444); }
   .tag.rank { background:#fbbf24; color:#1f2937; }
@@ -116,6 +116,9 @@
   .dhead { position:sticky; top:0; z-index:2; display:flex; gap:14px; align-items:center; padding:14px 16px; background:var(--card); border-bottom:1px solid var(--line); }
   .dthumb { width:120px; aspect-ratio:16/9; border-radius:10px; overflow:hidden; position:relative; flex:0 0 auto; background:#0f172a; }
   .dthumb img { width:100%; height:100%; object-fit:cover; }
+  /* Kapak görseli, adı yazan yer tutucunun üstüne yüklenince belirir. Görsel hiç gelmezse (yavaş ağ, kaynak yanıt vermiyor) kart boş kalmaz. */
+  .cover .cimg, .dthumb .cimg { position:absolute; inset:0; z-index:1; opacity:0; transition:opacity .35s ease, transform .3s ease; }
+  .cover .cimg.ok, .dthumb .cimg.ok { opacity:1; }
   .dthumb .gift { padding:8px; } .dthumb .gift .gf { font-size:18px; } .dthumb .gift .gb { font-size:11px; padding-right:24px; } .dthumb .gift .gchip { width:20px; height:15px; top:8px; right:8px; } .dthumb .gift .gflag { font-size:16px; right:8px; bottom:6px; } .dthumb .ph { font-size:12px; }
   .dtitle { flex:1; min-width:0; }
   .dtitle h2 { margin:0 0 6px; font-size:18px; line-height:1.25; }
@@ -258,8 +261,8 @@
 <div class="empty" id="empty" hidden>Bu filtrede ürün yok.</div>
 
 <footer>
-  Fiyatlar otomatik toplanır ve birkaç dakikada bir yenilenir. Oyun key'leri, cüzdan kartları ve abonelikler <a href="https://www.allkeyshop.com/blog/" target="_blank" rel="noopener">Allkeyshop</a> karşılaştırmasından, topluluk fırsatları <a href="https://www.hotukdeals.com/" target="_blank" rel="noopener">HotUKDeals</a>'ten, PS Store Türkiye fiyatları <a href="https://platprices.com/" target="_blank" rel="noopener">PlatPrices</a> verisinden gelir. Mağaza linkleri bu sitelerin kendi yönlendirmeleriyle açılır. € ve £ fiyatların TL karşılığı yaklaşıktır; mağazanın ödeme ücreti ve kur farkı eklenebilir. Satın almadan önce kodun bölgesini ve satıcının değerlendirmesini kontrol et.
-  <div style="margin-top:8px;">Built by PolesTR</div>
+  Fiyatlar otomatik toplanır: veriler yaklaşık 30 dakikada bir yenilenir, sayfa yeni veriyi her dakika kontrol eder. Oyun key'leri, cüzdan kartları ve abonelikler <a href="https://www.allkeyshop.com/blog/" target="_blank" rel="noopener">Allkeyshop</a> karşılaştırmasından, topluluk fırsatları <a href="https://www.hotukdeals.com/" target="_blank" rel="noopener">HotUKDeals</a>'ten, PS Store Türkiye fiyatları <a href="https://platprices.com/" target="_blank" rel="noopener">PlatPrices</a> verisinden gelir. Mağaza linkleri bu sitelerin kendi yönlendirmeleriyle açılır. € ve £ fiyatların TL karşılığı yaklaşıktır; mağazanın ödeme ücreti ve kur farkı eklenebilir. Satın almadan önce kodun bölgesini ve satıcının değerlendirmesini kontrol et.
+  <div style="margin-top:8px;">Built by PolesTR · <a href="gizlilik.html">Gizlilik Politikası</a></div>
 </footer>
 
 <dialog id="detail" aria-labelledby="dTitle"></dialog>
@@ -360,8 +363,10 @@ function logoHtml(name, cls = 'logo') {
 document.addEventListener('error', (e) => {
   const img = e.target;
   if (img?.tagName === 'IMG' && img.dataset.ini) { img.outerHTML = initials(img.dataset.ini, img.className); }
-  else if (img?.tagName === 'IMG' && img.dataset.ph != null) { img.outerHTML = `<div class="ph">${esc(img.dataset.ph)}</div>`; }
+  else if (img?.tagName === 'IMG' && img.dataset.ph != null) { img.remove(); } // altındaki yer tutucu görünür kalır
 }, true);
+document.addEventListener('load', (e) => { if (e.target?.classList?.contains('cimg')) e.target.classList.add('ok'); }, true);
+const coverImg = (src, ph) => `<div class="ph">${esc(ph)}</div><img class="cimg" src="${safeUrl(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(ph)}">`;
 
 const offerList = (p) => (p.offers || []).map((o) => ({ ...o, info: regionInfo(o.rg, p.country, p.brand) }));
 // Kartta gösterilecek fiyat: önce hesabına uygun en ucuz key, yoksa "belki", yoksa en ucuz key
@@ -381,7 +386,7 @@ function cover(p) {
     const flag = p.country ? COUNTRY[p.country]?.flag || '' : '';
     return `<div class="gift" style="background:linear-gradient(135deg,${a},${b})"><span class="gchip"></span><span class="gb">${esc(p.brand || p.name)}</span><span class="gf">${esc(face)}</span>${flag ? `<span class="gflag">${flag}</span>` : ''}</div>`;
   }
-  if (p.image) return `<img src="${safeUrl(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(p.name)}">`;
+  if (p.image) return coverImg(p.image, p.name);
   return `<div class="ph">${esc(p.name)}</div>`;
 }
 
@@ -411,7 +416,7 @@ function dealCard(d) {
   const gb = parseFloat(String(d.price || '').replace(/[^\d.]/g, ''));
   const t = /£/.test(d.price || '') && DATA.rates?.GBP && gb ? `<div class="ptry">≈ ${fmt(gb * DATA.rates.GBP, 'TRY')}</div>` : '';
   return `<a class="card deal" href="${safeUrl(d.url)}" target="_blank" rel="noopener nofollow">
-    <div class="cover">${d.image ? `<img src="${safeUrl(d.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(d.title)}">` : '<div class="ph">HotUKDeals</div>'}
+    <div class="cover">${d.image ? coverImg(d.image, d.title) : '<div class="ph">HotUKDeals</div>'}
       <div class="tags">${d.temp != null ? `<span class="tag temp ${d.temp < 100 ? 'cold' : ''}">${Math.round(d.temp)}°</span>` : ''}<span class="tag">${esc(d.tag)}</span></div></div>
     <div class="body"><h3>${esc(d.title)}</h3>
       <div class="pricebox">${d.price ? `<span class="price">${esc(d.price)}</span>${t}` : '<span class="ptry">Fiyat fırsat sayfasında</span>'}</div>

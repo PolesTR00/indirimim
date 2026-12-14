@@ -24,8 +24,16 @@
   .catbtn { display:inline-flex; align-items:center; gap:8px; padding:9px 16px; font-size:15px; font-weight:600; color:var(--head); background:#fff; border:2px solid var(--head); border-radius:999px; cursor:pointer; }
   .catbtn .caret { transition:transform .25s; display:inline-block; }
   .catdd.open .catbtn .caret { transform:rotate(180deg); }
-  .catpanel { position:absolute; top:calc(100% + 8px); left:0; z-index:20; display:grid !important; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:8px; min-width:320px; max-width:min(92vw,720px); max-height:70vh; overflow:auto; background:#fff; border:1px solid #e5e7eb; border-radius:16px; box-shadow:0 14px 40px rgba(0,0,0,.18); padding:12px; opacity:0; transform:translateY(-8px) scale(.97); transform-origin:top left; pointer-events:none; transition:opacity .22s ease, transform .22s ease; }
-  .catdd.open .catpanel { opacity:1; transform:none; pointer-events:auto; }
+  .catpanel { position:absolute; top:calc(100% + 8px); left:0; z-index:20; display:grid !important; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:8px; min-width:320px; max-width:min(92vw,720px); max-height:70vh; overflow:auto; background:#fff; border:1px solid #e5e7eb; border-radius:16px; box-shadow:0 14px 40px rgba(0,0,0,.18); padding:12px; transform-origin:top left; }
+  /* Kapalı panel hiç yer kaplamasın: görünmez ama yerleşimde kalan panel sayfayı yana taşırıp yatay kaydırma çubuğu açıyordu */
+  .catdd:not(.open) .catpanel { display:none !important; }
+  .catdd.open .catpanel { animation:catIn .22s ease; }
+  @keyframes catIn { from { opacity:0; transform:translateY(-8px) scale(.97); } to { opacity:1; transform:none; } }
+  .stock { font-size:13px; font-weight:600; color:var(--muted); }
+  .stock.ok { color:#16a34a; }
+  .stock.no { color:#dc2626; }
+  .noimg { height:150px; border-radius:8px; background:linear-gradient(135deg,#eef2ff,#fdf2f8); display:flex; align-items:center; justify-content:center; font-size:40px; }
+  .price.na { font-size:14px; font-weight:600; color:var(--muted); }
   .catpanel .chip { text-align:left; border-radius:10px; padding:9px 12px; }
   .catpanel .chip.on { background:var(--accent); border-color:var(--accent); color:#fff; }
   .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); }
@@ -104,7 +112,7 @@
   /* Koyu modda seçili sekme ve kategori turuncu kalsın (genel koyu kurallar bunları ezmesin) */
   body.dark .tab.active, body.dark .chip.on, body.dark .catpanel .chip.on { color:#fff; border-color:transparent; }
   body.dark .tab.active, body.dark .catpanel .chip.on, body.dark .chip.on { background:linear-gradient(90deg,#f97316,#ef4444); }
-  body.dark .card img { background:#0f1526; }
+  body.dark .card img, body.dark .noimg { background:#0f1526; }
   body.dark .coupon, body.dark .coupon-strip { background:#052e1d; }
   body.dark .card { box-shadow:0 1px 3px rgba(0,0,0,.5); }
   body.dark .slogan, body.dark footer { color:#9aa4b8; }
@@ -140,7 +148,7 @@
     .back-btn { margin:12px 12px 4px; min-height:44px; }
     .grid { grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:10px; padding:0 12px; }
     .card { padding:9px; min-width:0; }
-    .card img { height:120px; }
+    .card img, .noimg { height:120px; }
     .card h3 { font-size:13px; min-height:0; }
     .price { font-size:17px; }
     .badge, .coupon-strip { font-size:12px; }
@@ -213,7 +221,7 @@
 </div>
 <footer>
   Fırsatlar herkese açık kaynaklardan otomatik toplanır. Fiyat ve stok değişebilir; satın almadan önce mağazadan kontrol et.
-  <div style="margin-top:8px;">Built by PolesTR</div>
+  <div style="margin-top:8px;">Built by PolesTR · <a href="gizlilik.html">Gizlilik Politikası</a></div>
 </footer>
 
 <button id="topBtn" class="topbtn" type="button" aria-label="Sayfanın başına dön" hidden>↑</button>
@@ -270,6 +278,11 @@ function toast(msg) {
 }
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const tl = (n) => n == null ? '—' : Number(n).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL';
+// Fiyatı veya görseli olmayan kartlarda boş "—" ya da kırık resim yerine anlaşılır bir yer tutucu göster
+const priceHtml = (n) => n == null ? '<div class="price na">Fiyat mağaza sayfasında</div>' : `<div class="price">${tl(n)}</div>`;
+const NOIMG = '<div class="noimg" aria-hidden="true">🛍️</div>';
+const imgHtml = (src) => src ? `<img loading="lazy" src="${esc(src)}" alt="">` : NOIMG;
+document.addEventListener('error', (e) => { const t = e.target; if (t.tagName === 'IMG' && t.closest('.card')) t.outerHTML = NOIMG; }, true);
 
 const FAVS_KEY = 'indirimim_favs';
 const favs = () => JSON.parse(localStorage.getItem(FAVS_KEY) || '{}');
@@ -294,10 +307,10 @@ function dealCard(d) {
   const coupon = d.coupon ? `<div class="coupon-strip"><span>${d.coupon.code ? `Kod: <b>${esc(d.coupon.code)}</b>` : 'Kupon'}${d.coupon.text ? ' — ' + esc(d.coupon.text) : ''}</span>${d.coupon.code ? `<button class="copy" type="button" data-code="${esc(d.coupon.code)}">Kopyala</button>` : ''}</div>` : '';
   return `<article class="card deal">
     <span class="store">${esc(d.store)}</span>${discBadge(d)}${newBadge(d)}
-    ${d.image_url ? `<img loading="lazy" src="${esc(d.image_url)}" alt="">` : ''}
+    ${imgHtml(d.image_url)}
     <h3>${esc(d.title)}</h3>
     ${coupon}
-    <div class="price">${tl(d.price)}</div>
+    ${priceHtml(d.price)}
     ${old}${left}${drop}
     ${histLine(d)}
     ${fav}
@@ -357,7 +370,14 @@ $('chips').addEventListener('click', (e) => { const b = e.target.closest('.chip'
 $('sortSel').addEventListener('change', (e) => { SORT = e.target.value; renderDeals(); });
 $('fq').addEventListener('input', renderDeals);
 // Kategori açılır paneli: düğmeye basınca açılır, seçince kapanır, dışarı tıklanınca kapanır
-document.querySelectorAll('.catbtn').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); const dd = b.parentElement; const open = !dd.classList.contains('open'); document.querySelectorAll('.catdd.open').forEach((x) => x.classList.remove('open')); if (open) dd.classList.add('open'); }));
+document.querySelectorAll('.catbtn').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); const dd = b.parentElement; const open = !dd.classList.contains('open'); document.querySelectorAll('.catdd.open').forEach((x) => x.classList.remove('open')); if (open) { dd.classList.add('open'); fitPanel(dd.querySelector('.catpanel')); } }));
+// Açılan panel ekranın sağından taşarsa sola kaydır (dar ekranda yatay kaydırma çıkmasın)
+function fitPanel(p) {
+  p.style.left = '0px';
+  const r = p.getBoundingClientRect();
+  const over = r.right - (document.documentElement.clientWidth - 8);
+  if (over > 0) p.style.left = -Math.min(over, Math.max(0, r.left - 8)) + 'px';
+}
 document.addEventListener('click', (e) => { if (!e.target.closest('.catdd')) document.querySelectorAll('.catdd.open').forEach((x) => x.classList.remove('open')); });
 document.querySelectorAll('.catpanel').forEach((p) => p.addEventListener('click', (e) => { if (e.target.closest('.chip')) p.parentElement.classList.remove('open'); }));
 function outCard(p) {
@@ -366,9 +386,9 @@ function outCard(p) {
     : '<div class="stock">Durum bilinmiyor</div>';
   return `<article class="card">
     <span class="store">${esc(p.store_name)}</span>
-    ${p.image_url ? `<img loading="lazy" src="${esc(p.image_url)}" alt="">` : ''}
+    ${imgHtml(p.image_url)}
     <h3>${esc(p.title)}</h3>
-    <div class="price">${tl(p.price)}</div>
+    ${priceHtml(p.price)}
     ${st}
     <button class="fav" type="button" data-url="${esc(p.url)}">${favs()[p.url] ? '★ Kayıtlı' : '☆ Kaydet'}</button>
     <a class="cta" href="${esc(p.url)}" target="_blank" rel="noopener">Fırsata Git</a>
@@ -405,9 +425,9 @@ function favCard(f) {
     ? `<span class="badge hot">Kaydettiğin fiyattan düştü: ${tl(f.savedPrice)} → ${tl(now)}</span>` : '';
   return `<article class="card">
     <span class="store">${esc(f.store)}</span>
-    ${f.image_url ? `<img loading="lazy" src="${esc(f.image_url)}" alt="">` : ''}
+    ${imgHtml(f.image_url)}
     <h3>${esc(f.title)}</h3>
-    <div class="price">${tl(now)}</div>
+    ${priceHtml(now)}
     ${drop}
     <button class="fav" type="button" data-url="${esc(f.url)}">★ Kaldır</button>
     <a class="cta" href="${esc(f.url)}" target="_blank" rel="noopener">Fırsata Git</a>
@@ -506,7 +526,7 @@ topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smoo
 const HERO_LINES = [
   'Mağazaları tek ekranda karşılaştır, fiyat düşünce yakala.',
   'Beğendiğin ürünü ☆ ile kaydet, fiyatı düşerse haberin olsun.',
-  'Son adetler tükenmeden kapı kapında olan fırsatları kaçırma.',
+  'Son adetler tükenmeden kapış kapış giden fırsatları kaçırma.',
   'Outlet ve teşhir ürünlerde büyük indirimler seni bekliyor.',
 ];
 let heroIdx = 0;

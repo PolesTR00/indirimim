@@ -60,9 +60,18 @@ export function parseSteam(html: string): SaleEvent[] {
   root.find('*').each((_, el) => { $(el).prepend(' | '); });
   const text = clean(root.text()).replace(/(\s*\|\s*)+/g, ' | ');
   const out: SaleEvent[] = [];
-  for (const m of text.matchAll(/(Winter|Spring|Summer|Autumn) Sale (\d{4}) \| (\d{1,2} [A-Za-z]+,? \d{4}) - (\d{1,2} [A-Za-z]+,? \d{4})/g)) {
-    const r = parseRange(`${m[3]} - ${m[4]}`);
+  // Tarih biçimi isteğin geldiği yere göre değişiyor: yerelde "17 December, 2026 - 4 January, 2027",
+  // GitHub sunucusunda (ABD) "December 17, 2026 - January 4, 2027". İkisini de parseRange okur.
+  for (const m of text.matchAll(/(Winter|Spring|Summer|Autumn) Sale (\d{4}) \| ([^|]*?\d{4}[^|]*?)(?= \||$)/g)) {
+    const r = parseRange(m[3]);
+    if (!r.start) continue;
     out.push({ id: `steam-${m[1].toLowerCase()}-${m[2]}`, store: 'Steam', title: `Steam ${TR_SEASON[m[1]]} İndirimi ${m[2]}`, ...r, note: 'Steam genelinde mevsimlik büyük indirim (resmî takvim)', url: 'https://store.steampowered.com/', src: 'steam' });
+  }
+  // Steam Next Fest: "Next Fest | June 14 - 21, 2027" (yeni oyun demoları festivali)
+  for (const m of text.matchAll(/Next Fest \| ((?:[A-Za-z]+ \d{1,2}|\d{1,2} [A-Za-z]+)[^|]*?\d{4})(?= \||$)/g)) {
+    const r = parseRange(m[1]);
+    if (!r.start) continue;
+    out.push({ id: `steam-next-fest-${r.start}`, store: 'Steam', title: 'Steam Next Fest', ...r, note: 'Yeni oyunların ücretsiz demo festivali; çıkış öncesi indirimler', url: 'https://store.steampowered.com/', src: 'steam' });
   }
   // Tematik festivaller: "2027 Fests ... | Jan 14 | Jan 18 | Desktop Companion Fest |"
   for (const block of text.matchAll(/(\d{4}) Fests(.*?)(?=\d{4} Fests|$)/g)) {
@@ -115,7 +124,12 @@ export async function runSalesScan(): Promise<string> {
   let steamAt = prevFile.steam_at ?? null;
   if (!steamAt || Date.now() - Date.parse(steamAt) >= 12 * 3_600_000) {
     steamAt = new Date().toISOString();
-    try { const x = parseSteam(await getHtml(STEAM)); if (x.length) steam = x; log.push(`steam: ${x.length}`); }
+    // Yeni okumada eksik kalan (ör. sayfa biçimi değişti) ama henüz bitmemiş eski Steam etkinlikleri korunur
+    try {
+      const x = parseSteam(await getHtml(STEAM));
+      if (x.length) { const ids = new Set(x.map((e) => e.id)); steam = [...x, ...steam.filter((e) => !ids.has(e.id))]; }
+      log.push(`steam: ${x.length}`);
+    }
     catch (e) { log.push(`steam: ${(e as Error).message}`); }
   }
   let manual: SaleEvent[] = [];
