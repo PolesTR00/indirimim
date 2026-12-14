@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:47:15.931Z",
+  "updated_at": "2026-12-14T12:57:12.929Z",
   "products": [
     {
       "store": "troy",
@@ -1192,17 +1192,6 @@
     {
       "store": "ecovacs",
       "store_name": "Ecovacs",
-      "title": "Ecovacs Outlet Deebot T90 Omni Robot Süpürge​",
-      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-t90-omni-robot-supurge-273",
-      "price": 23999,
-      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-t90-omni-robot-supurge-ve-paspas-30-000pa-guclu-emis-zerotangle-4-0-1749.webp",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:20:55.457Z"
-    },
-    {
-      "store": "ecovacs",
-      "store_name": "Ecovacs",
       "title": "Ecovacs Outlet Winbot W2S Pro Omni Cam Silme Robotu",
       "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-winbot-w2s-pro-omni-cam-silme-robotu-335",
       "price": 24999,
@@ -1309,6 +1298,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-14T07:51:08.359Z"
+    },
+    {
+      "store": "ecovacs",
+      "store_name": "Ecovacs",
+      "title": "Ecovacs Outlet Deebot N20e Plus Robot Süpürge",
+      "url": "https://www.ecovacsturkiye.shop/ecovacs-outlet-deebot-n20e-plus-robot-supurge-229",
+      "price": 10999,
+      "image_url": "https://www.ecovacsturkiye.shop/uploads/urunler/ecovacs-deebot-n20e-plus-robot-supurge-1482.webp",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-14T12:51:09.434Z"
     },
     {
       "store": "mediamarkt",
