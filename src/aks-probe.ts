@@ -105,6 +105,19 @@ function catInit(html: string) {
   out('  sayaçlar: ' + totals.join(' '));
   const firstIds = [...s.matchAll(/"link":"([^"]+compare-prices[^"]*)"/g)].slice(0, 5).map((m) => m[1].replace(/\\\//g, '/'));
   out('  ilk ürünler: ' + firstIds.join(' | '));
+  const cq = ci.appData?.cachedQueries || {};
+  for (const [q, v] of Object.entries<any>(cq).slice(0, 4)) {
+    const lines2: string[] = [];
+    tree(v, 'cq', 3, lines2);
+    out(`  sorgu: ${q.replace(/&fields=.*/, '')} (${JSON.stringify(v).length} bayt)`);
+    for (const l of lines2.slice(0, 25)) out('    ' + l.slice(0, 300));
+  }
+  const firstQ: any = Object.values(cq)[0];
+  const arr = firstQ && (Object.values(firstQ).find((x: any) => Array.isArray(x) && x.length && x[0]?.link) as any[]
+    || Object.values(firstQ?.data || {}).find((x: any) => Array.isArray(x)) as any[]);
+  if (arr?.[0]) out('  ilk ürün: ' + JSON.stringify(arr[0]).slice(0, 3000));
+  const presets = (ci.appData?.presets || []).filter((p: any) => /ps4|ps5|playstation|xbox|switch|nintendo/i.test(p.path || ''));
+  out(`  platform önayarları (${presets.length}): ` + presets.slice(0, 60).map((p: any) => `${p.path}[${p.mode}|${p.listable}|${JSON.stringify(p.filters).slice(0, 90)}]`).join(' ; '));
 }
 
 async function main() {
