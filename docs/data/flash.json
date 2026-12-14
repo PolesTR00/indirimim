@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:20:58.536Z",
+  "updated_at": "2026-12-14T14:25:52.569Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2618,19 +2618,23 @@
       "store": "Amazon",
       "title": "📣",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "price": 300,
-      "image_url": "https://cdn4.telesco.pe/file/kFe6sNXxoGJkJWya8C5w4YfIh0vg35R7GGNXtzrqf1KMe4xMntM9TFRTiiqblllcYkkZIEbuEBJOYJQ6CcR4pc-pBydObKG_AnrEt5G1Y9GYTcXDBGnncK-1ycB1GQ8pM4nuJvjuFZdFx2D0aCNqsschCPCvnaaniNkF4VQvhguT_U8Y447GHC_Gr9tjygzHYOw0RTjUUNy_oUCekb8vHnCFClsp6PIT4_dV6Is-SmB2dprbC1_swJrhxXm4mUrDbdnYjkifNwVmQHYn4S0i5zJ2UA3kh-RjvDmsx8hbPPoIJ_MSHVz-DQgqgYGXdIzS1CcYroZ9PVFVRQtfwt8IwA.jpg",
-      "posted_at": "2026-12-11T16:12:39+00:00",
+      "price": 800,
+      "image_url": "https://cdn4.telesco.pe/file/pEIpCTZIXOaPcNJ3iZcBTOGC0DESy0II8uz9netq5uqL2NWcUG8Q-rDWOwhrr9F8LEpNvuvJ8T1yrYWnrooBi5MBFqfqmKzNtYsGJRSX89qYkT0XHGr-wICn2KxF0yRC5cYlzet3rik6Ea_tvGMwlABbTEIfqbOTCx6DKa3Bzvvahy1YZRY0JKkw32vmincfOhJhR9fBweFr2dPBoGIpbCH9_w9x1fhBiCYnNqD8RlUhofrG0q4uHIwEIcnNFciHXDHSoYg-s1Se0OWT7rOJR021es4aEacONwHAqsoPgznb1R-8kzBdajOrufnsfkj_RTb_Bypj2Hjg9FkljH_avA.jpg",
+      "posted_at": "2026-12-14T14:24:22+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-14T07:35:42.508Z",
       "coupon": {
-        "code": "STOK100",
+        "code": "OYUNCAK200",
         "text": "hesabınızda aktif etmek ve kullanmak için aşağıdaki bağlantı"
       },
       "history": [
         {
           "at": "2026-12-14T07:35:49.000Z",
           "price": 300
+        },
+        {
+          "at": "2026-12-14T14:25:52.563Z",
+          "price": 800
         }
       ]
     },
