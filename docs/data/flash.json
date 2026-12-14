@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T05:40:50.922Z",
+  "updated_at": "2026-12-14T05:45:53.542Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T05:45:40.220Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T05:45:53.535Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO NINJAGO Kai’nin Ninja Yarış Arabası EVO 71780",
@@ -3393,18 +3410,6 @@
           "price": 53284.96
         }
       ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Finish Quantum Tablet 0 TL 👉",
-      "url": "https://publicis.link/tek-38063-hhgzfkk",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/VfZ_Lule0FROvQGJ0hB5QkkHysaDPGFzJG7i5rVF1yqJ24QDJeuCVTq3RTswzr-5af4yp6CAtuRncpyiX3kE6Newei-u3TRPTxcH3BE_4M_3rO4x1_NwnAFnU1ZPdGxd-fzhibbR5JCzdZ_I1osVkMEzgUFSGyHtpZp7xaJ7obpyrlZ9_bHOw8_7EEkwMl1AubNPOuZ7E3rQQjrP8pyGvW4fV5V3AO99kpv6oyqoBgMknAbUDe4eVrnCXqIN5QDi2oe5WdPBIJiDMYEDrYPo_QgP7DeSplgqdiufA1VXOCiy5VIOQ4yHhcwpuwV9e7BCIZWhshz_1q337qoz6Y2OaQ.jpg",
-      "posted_at": "2026-12-11T14:20:31+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-11T14:20:47.816Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
