@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-14T14:25:52.569Z",
+  "updated_at": "2026-12-14T14:31:28.656Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "🎟️",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "price": 800,
+      "image_url": null,
+      "posted_at": "2026-12-14T14:26:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T14:31:25.640Z",
+      "coupon": {
+        "code": null,
+        "text": "━━━━━━━━━━━━━━ 🎟️ İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T14:31:28.650Z",
+          "price": 800
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Fisher Price Masalcı Tırtıl",
+      "url": "https://www.amazon.com.tr/dp/B07C2B8V1H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 639,
+      "image_url": "https://cdn4.telesco.pe/file/Br031JoXVAXNOFj4B2n5aJLgyna6uTublOY2iTGSrlJSmFxTUqamYypdr1eOOeeaUCjRgyfbIfdGx3ked4rjJIWub_MWBsweaY5ttMB4AcAoO5umk4cfC4b7JbLvu6hA5zahRM2ZzMc7c8Ajy6XXi7-PGcrx6bHjMAjxXUZOTB68lOvJg8Iu1AdiGFjNB-jh3eB1MukeHOoJrtV7Kvk3K8sAC5dZtv1jSDedN4AurWiflMYvy_kcW8dwpS3XTE0KwXwTuSL_PnV9d40kI5GN4Ua2V3Lv1E62NL33Uq0UNugkfrmCIoN1mOr_duqClPxmmkPHwEcfHP3zdoQ1L1DiGg.jpg",
+      "posted_at": "2026-12-14T14:30:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T14:31:25.640Z",
+      "coupon": {
+        "code": "OYUNCAK200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T14:31:28.650Z",
+          "price": 639
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Emsan Emirgan 8 Parça Çelik Tencere Seti",
@@ -3396,40 +3436,6 @@
         {
           "at": "2026-12-14T06:20:53.666Z",
           "price": 66.32
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Arko Men Sensitive Hassas Ciltler için 90 gr Tıraş…",
-      "url": "https://www.amazon.com.tr/dp/B0CHB427XY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 35,
-      "image_url": "https://cdn4.telesco.pe/file/avewR2NO99Gp4FpWw2D29o_kRioDNtQWEjLjsgAXEYN67AzkAf7G9tCXW4cp5OMxj2-CI14lZfcqSowEYkcjuOMl1OgwujbMYCFeth7vdQM-nqQ1IjouR0BFJ91oqHS9vzTnGivm_b2OyNS2igsjuuEGuT4q6Ohjl-nmNzSFCqPvWtKrbJX4kBzZb2_GXQqo6NkTGf8cD8yE77jBhKPLLSvbvW0Crwu-TkUsmBBMTgE_35JjGGA7gVAg_8BKCEc9PJLktaHGoUTSaNAUktiVT7gg9YWlZ0NKNpBhF5aRLq9kt4OsBHOsiEe708RQQmNZ-Vl9ubOaDGVUme1EhdJw6A.jpg",
-      "posted_at": "2026-12-14T06:18:46+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T06:20:47.381Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:20:53.666Z",
-          "price": 35
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC Parfumia Tutkulu Dahlia 60 Yıkama Çamaşır…",
-      "url": "https://www.amazon.com.tr/dp/B07N18XX7W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 105.27,
-      "image_url": "https://cdn4.telesco.pe/file/EDWw2TfD5r4HHXIMcgmllJEEUMSjK50_Co3K1diKcbE83ZwiAx9oGyb7mu0-7AnOIZ7Xp0zqPkU7tGKggZL4tKwB6zFRpZWMJqYhbEgIlydBps85q5tLLzDdV-chDGDgNUo1teEgzHd3LWiAj_hiDzD0iZY6dwvbPyHUVFCUv_38VfFmSUU4ng1pwczKwZIinyBYld6WMvCJw7DLqKfkL4uH6nlgTwOqKW0gMujQPtg7JzVhlWHRgLAQvpeLRnx7ktMsFYT8HQiTtTKrfI5q978O-AZpuB4-uyQjQZsL4NEkvfZ3OUO4mskiTbRV5XeYxnFV5-yZJV3sCT94c1z18w.jpg",
-      "posted_at": "2026-12-14T06:10:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:15:51.958Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:15:54.967Z",
-          "price": 105.27
         }
       ]
     }
