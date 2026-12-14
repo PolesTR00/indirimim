@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T16:40:57.701Z",
+  "updated_at": "2026-12-14T16:42:50.661Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://onual.com/urun/lipton-dogu-karadeniz-dokme-cay-1kg-p-2937",
+      "price": 267,
+      "image_url": "https://m.media-amazon.com/images/I/71rrR6lxZXL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T16:42:50.661Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:42:50.661Z",
+          "price": 267
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS PA278CFRV 2560x1440 100Hz Monitör",
@@ -1075,23 +1092,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 494
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Tek Fısta Ultra Güçlü Yağ Çözücü Sprey 900 Ml",
-      "url": "https://onual.com/urun/bingo-tek-fista-ultra-guclu-yag-cozucu-sprey-900-ml-p-2543729",
-      "price": 63,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001153307797.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 63
         }
       ]
     },
