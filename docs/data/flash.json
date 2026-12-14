@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T12:46:03.468Z",
+  "updated_at": "2026-12-14T12:50:54.774Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fa Kadın Soft & Control Roll-On 50 ml Yasemin Kokulu 1…",
+      "url": "https://www.amazon.com.tr/dp/B086CMS4RC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 88.9,
+      "image_url": "https://cdn4.telesco.pe/file/DD4DGFL8EysLKqQtAnB-1cqmhZ1-Zu-Gv3WpWzbY85RN7FDoIfISHV30bYMwDA9LwQSd9T5IsQ0E9T3A8ha_gaqwrGMiLOc3MO1bnG1o-fNP2UpQt0kpPtGHdc-JB4rnrlc0bHwbP0eO0CHAIw3Bqo2ePYFiNd9IAcT0LcnI26jN9H8mwJnv3VN79_JyMavc5oUWFBkPnSgahcR9hu_sAoBNom211VVO3IG1ho_K1pUHyVv7RYdZIWU9zoEsd-JxwmudsXHRqHtWLKPTo_ZRtNyhxENVAwnLOVuNjCOFmj_rj6FytftgGykraWjJpnWMAhswXAB1VyW6kD02pqcJzQ.jpg",
+      "posted_at": "2026-12-14T12:48:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T12:50:51.758Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T12:50:54.768Z",
+          "price": 88.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "CANON 2000D+18-55MM DC III F:3,5-5,6 LENS KİT DSLR…",
@@ -3413,23 +3430,6 @@
         {
           "at": "2026-12-14T06:05:57.915Z",
           "price": 3922.08
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Zwilling Thermo Matara",
-      "url": "https://www.amazon.com.tr/dp/B08GMDWC49?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 750,
-      "image_url": "https://cdn4.telesco.pe/file/IzxaD7_ihvqLs--aB9RWy2I5fv1ib7M-okh9LViX71BMUN5yZnFlmsFCVhi9i3wNZZfzSNF9SICt8LKhSvOZcsad-tQLodd2Jw54zi_AzXOh3rwocrVwFlzTQ0o6shBIux79W3Cd5nqGXptVsOj4Kjuj5gMDfaU32Ga0QLg_km0_mpOjgMWROWGZgM9r0w6aF_kfhtpLVFNOigME2OIPQ_jqT3RKy37g_t9JUAFP7LhXzRjmfN0J1ksPTtDr941NhL7WcS-WWRcgd58-YvAVUdzCbuAxPBV90OY2-LgBuxAVoNBm1aiqb8swUcawtU_Qs403BvuWcMZZOJ74kFuXiw.jpg",
-      "posted_at": "2026-12-14T06:02:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:05:54.903Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:05:57.915Z",
-          "price": 750
         }
       ]
     }
