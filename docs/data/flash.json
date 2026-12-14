@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T15:52:49.928Z",
+  "updated_at": "2026-12-14T15:55:42.451Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION",
+      "url": "https://www.amazon.com.tr/dp/B0FKH96YTH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2809,
+      "image_url": "https://cdn4.telesco.pe/file/UvNLHyau2fFnHlRQENrAtWLDD8iN4J7vHGWELefnBeN_7zln-LCht6KIx4ZVMhZ2ImfaIFRacfGSNiu1M2dRweWEmcQjyHY8MrPHt_U54YKtrsYY5-PuzwV1WPewUoMpkRCLIpIhZ1ovTlv3MoJZpav4gJ25xzBEtQdYlC0XP64RvHoyHJVCiTLHSvHzgaTTlYjm8aIpME8uyGAo_YZ45D7WY7NNlMp7J0VDseC_oR6Kg47yLX4SYi9E9V8NMcnJgR3DzYjTNlz3GKna7zW6O6F4nb5MqVXrXwsJC0hNfVlH1uzgx0um0jN_KCv4XDXjrq53JHhBRYqb6_vdOZPHqg.jpg",
+      "posted_at": "2026-12-14T15:53:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T15:55:36.045Z",
+      "coupon": {
+        "code": "GIYIM750",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-14T15:55:42.444Z",
+          "price": 2809
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "adidas Uefa Champions League Final Club Futbol Topu",
@@ -3389,23 +3409,6 @@
           "price": 16999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Danone Disney Muzlu Süt 6X180 ML",
-      "url": "https://www.amazon.com.tr/dp/B08X4LWK9M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 78.9,
-      "image_url": "https://cdn4.telesco.pe/file/joxtuNBENI_0w4pcIU1lTnaOCpCdO1jdG-SCiwjXFuFqf9iJ4X-7VzT99T_1Mx5eae_36BCgayZS6u13X2rNiATU6LBKsgyXAyLc2ykOU74pjTxChKPfLBtujDX3JleJoAgVt8iKFdmsxSONmqkMmxSYqi0qxRPDF4npZKiqPL4SQJPPevnKbcWfH4OmBcml-gc_Sn0tcUZ22KZ2NA9_uN3NNgM5mEmbZbtaq4F-rGEPDH7iFgDaonkVrye_VgpOsGtyUjJ95cC_XwECdIhWQgj0GHjdTZjhG8ban-X6GHChX0CIg3ksJYoYm9CSLxW7G15JusqtctQpzAcWRjnUig.jpg",
-      "posted_at": "2026-12-14T08:22:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:25:43.714Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:25:46.726Z",
-          "price": 78.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3415,7 +3418,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:50:47.994Z"
+      "added_at": "2026-12-14T15:55:39.430Z"
     },
     {
       "store": "Hepsiburada",
@@ -3431,15 +3434,15 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:50:47.994Z"
+      "added_at": "2026-12-14T15:55:39.430Z"
     },
     {
       "store": "Amazon",
       "code": "GIYIM750",
-      "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T15:50:44.647Z"
+      "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T15:55:39.430Z"
     }
   ]
 }
