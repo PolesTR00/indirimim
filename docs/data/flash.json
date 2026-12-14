@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-14T17:37:49.226Z",
+  "updated_at": "2026-12-14T17:40:58.867Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Men Dökülme Karşıtı Kafein ile Kepeğe…",
+      "url": "https://www.amazon.com.tr/dp/B0GQYY8KT9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 99.33,
+      "image_url": "https://cdn4.telesco.pe/file/gMgqrpej1x7xQD25beBE12qTwCbrfXCnsWm6NTX-B1lehqBhNTItjb8NR-nQrlykgUEUlxeutuJmYoFCBsLzAePIjoB7Wl7Ur5Oi7v_knvcSW2VQke-gvjB8b4igZ8W6jqCdmQsgAiGXT_g7rNSTTR9MQl7z8klXI79Crk-mkZ13R1xOJb4DTsAxGO8zLktpvGp_9n9XSvdCrqtHt_GW9gyW7BGYltAQCioc18aik-QuA5P8I3pUowj7bpR2JKiE5uh2T1IkvyZOKh0Pq2mT4RshDMqkQTmNGgSNTAZdJcZVWlMYkQaH_KU3fyScLQO30uGWyyLbZdNWPxJVNFCHIA.jpg",
+      "posted_at": "2026-12-14T17:37:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:40:55.851Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:40:58.861Z",
+          "price": 99.33
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders İpeksi Yumuşaklık 2'si 1 Arada Kepeğe…",
+      "url": "https://www.amazon.com.tr/dp/B0DT9WSLYD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 99.33,
+      "image_url": "https://cdn4.telesco.pe/file/qU82vhHFxifOaMeG1wA6rHtrgnqPwbBFY4oIeXTsyADdIh8p4SBpfeMSBl1qOMQ4UlO9TWKfC13bvh_iTyKynYYs08cLx3LGDDsfS03gA6QWmmM5c2FKlA2Ybz1wHNo0l2c4bPRA4ypZMq8Rn7X4-On4drM192aSwJghCmrJR4zEliCg0bC8kW_CxKPSYMqmuQ2HzpEnLg7nmW1o8RrGE04_nVeOssqC5hQYyt9vW_lGEYno1lDHqR0dOIQG8RIBKzPMNsE8XiBJ7-pJB9ODgIvA6zu9t4w5k2U8e_dXwagQunmCtjVOWO-4KZGSnQYvRNJ09kXk9wvm7irh_0ptjw.jpg",
+      "posted_at": "2026-12-14T17:37:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:40:55.851Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:40:58.861Z",
+          "price": 99.33
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA Nemlendirici Vücut Losyonu Cocoa Butter 200…",
+      "url": "https://www.amazon.com.tr/dp/B0GHPVD4N6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 136.85,
+      "image_url": "https://cdn4.telesco.pe/file/sM_BfqpIT44FAMLLZHL3OAr5Y1D_zNG0OGNENGV1kANKc1FPSQQGtjRyboFUk8DrHSvvFeZEQg2xN_PXORWuKAbP8r976FyoNHP42bpVs5tpDz8ISrZngHb1AwFgB2FTo3O-RChSCi1AQ8PS0Iwr-8xe9RJ6ubUq5Kb2LkDhlx2U1K3b0zi_arQQKGAu9INL3ZjIXnPfypusin67Mwus7CSkXNlzSIkJLWVZJ_u2S4qcOJT28AYK-MV4VwhkISulrLKT8leMo8vBT7TsLPkAmQ-_vjsFGyRxDe_YpiAXgvJdeX4mhcjGF9JGSv3EuYRQ6Al8xpXqifezoyrqZDtgmg.jpg",
+      "posted_at": "2026-12-14T17:38:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:40:55.851Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:40:58.861Z",
+          "price": 136.85
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T17:40:47.977Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:40:58.861Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sirma Doğal Maden Suyu 24x200 ml",
@@ -3376,69 +3444,6 @@
       "added_at": "2026-12-14T10:50:46.348Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML",
-      "url": "https://www.amazon.com.tr/dp/B088M22GFC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1220.67,
-      "image_url": "https://cdn4.telesco.pe/file/K3OQZhFDy7qkKrkoRRpeGzTMzD9Q9pmsVwWuCO7hmSqPAVjo9vinfaZhtZmjFipbFI-Hx-FLSpO6sUOcO1MyeM8U2v7Q_ougzqkPU_kb-rknTr9AORWUWNJekLngsnFRc-sK7nlymxBG3TBUvsWTjJREjhGX5Qmx7Cm8Vkx_8e0EJP_2qSlwazJd5JCg0Su-221x-0ndHISzJHYkTpltaJHJeFENY2g2lvwNOaiDEIVOGsSEjBg1_8N7vUoESfaFKEcRilBnnEcZTsnqpkvUM68pIuwh_y6lF_xoyjH1jlE097kXnc3kAlX2PsJm9zQjFDO8gWngfsxQyMZ2aNshxw.jpg",
-      "posted_at": "2026-12-14T10:41:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:45:53.567Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:45:56.573Z",
-          "price": 1220.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Gece & Gündüz 1 Adet Yeni Nesil Elektro Isıtıcı +…",
-      "url": "https://www.amazon.com.tr/dp/B07T892GVY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 137.39,
-      "image_url": "https://cdn4.telesco.pe/file/HRiEPOcVHcQKRBDajGPQqbr3PpK_afYESxQRpwskUR-EdFTxFqMetZseYiaTjcLmEe7ThOXI_Cih2Y9WrybSbXBvR6XDcLbYlwS0DLNtjOctJiSjZgKmSRRa_8rIjMmjRrSZymd_ec_ybrF0aGw_YDrBeDOsB1rCWCcDQ0wk1-U-jjR4NjyGnbHTLbM50NgurDR2IGTmpcO18TKwKCmRUR06E4EzsRgCdcgHjKgHxioAn5GeJRpEi9nitp6mWONuuWs_EZMKy92IlPRuV38MhtBItNq42uGnAlNg_09rLMbFUm99r1Y5kHiFUsO9G1QPtlg_YDquuww3BKSH8AQNQw.jpg",
-      "posted_at": "2026-12-14T10:44:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:45:53.567Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:45:56.573Z",
-          "price": 137.39
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Off! Pro Care Sinek ve Kene Kovucu Sprey 100 ml",
-      "url": "https://www.amazon.com.tr/dp/B0H1WTFMDP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 162.47,
-      "image_url": "https://cdn4.telesco.pe/file/VqM-Bi_j7fxsQP6A5ZB71YtgBlVhI6mIywLSGViVn3G0FQL-GNBpxqkcIhsqTsY1GQScX7GUofijfRlIry6sFFQoMweYcyJPKepy-HQFWKtoIsWVKIjhHKBulf17pjuKRWHwYgGESmX3BMrRIeDgYmLH9ceby9aKct5B6A-Vq4vNqOEDUi5hLtHaQ5ORkywMF_ITAETokm5CE_Ue1AmulFhBTqYEl6xCfvayE-7zx4b-4L_GTl4tQRsMKDKOMkNBxy3yM8b5KFBAmIDSdA_ywLyINCt9DUKFxyi6oMmu8VDfrUeW19GhTZxUrku-iwInBp7280M_ix1gX_XE7GllMg.jpg",
-      "posted_at": "2026-12-14T10:44:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:45:53.567Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:45:56.573Z",
-          "price": 162.47
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Kuvars 3 Parça Döküm Tencere Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150110-9a55a56a",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150110-9a55a56a.jpg",
-      "posted_at": "2026-12-10T15:01:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T10:45:43.374Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3448,7 +3453,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T17:35:39.858Z"
+      "added_at": "2026-12-14T17:40:52.372Z"
     },
     {
       "store": "Hepsiburada",
@@ -3472,15 +3477,15 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T17:35:39.858Z"
+      "added_at": "2026-12-14T17:40:52.372Z"
     },
     {
       "store": "Amazon",
       "code": "LEZZET200",
-      "text": "Amazon'da Gıda kategorisinde 600 TL'ye 200 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:35:43.202Z"
+      "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T17:40:52.372Z"
     }
   ]
 }
