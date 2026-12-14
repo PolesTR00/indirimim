@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T16:02:49.339Z",
+  "updated_at": "2026-12-14T16:05:46.701Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SONGMICS Ofis Koltuğu",
+      "url": "https://www.amazon.com.tr/dp/B077MYVDQY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5949,
+      "image_url": "https://cdn4.telesco.pe/file/u9MoDJisf-kgaWjag5yc2vprdYfuuu7p5CYUJi4Gycalk3oTIHHH4eADS2IIXCHo4XVwB3x0aZNcs9wPQmanWGezzPAnD9rig7yFA96vfh9juTcWLrEFxGR_9MTKCnaRsRwNYLObWcy9NHveAlLQ_dMCEgyybxzYbKvrSS0ORoKMGP1wVWCOSptYhWdO8xKyK_E5ufoSYnnhRtCWtduu2pTbjLvI71sdLpE5uPusdpJ4wGHzOa42MwUVsV54TOp7Knr70GCeuv5h-os6cAYG18j5H1ylNQajPTarm02T0UbV1W3SgGXo5X5LrvG3VufDi7Yw5CRgwKKANZyDfEmFDQ.jpg",
+      "posted_at": "2026-12-14T16:01:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T16:05:43.679Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:05:46.693Z",
+          "price": 5949
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
@@ -3392,23 +3409,6 @@
           "price": 359
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Hue Flare Akıllı Duvar Aydınlatma",
-      "url": "https://www.amazon.com.tr/dp/B0F9FRTKT1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7540.2,
-      "image_url": "https://cdn4.telesco.pe/file/jND-Q8lvZ5Tt8HRhby854LuoqqTADy6_XkcrQD5j-PYH2ZPr2LDtePBznzBN3dIP3GRC6PYficrQYF5H2gacaGQLU1a7pcp4GuIV9dVaIy_UPOzu4OMeDAtqkgHD50_GJ2l6bsOwdCNbvL7ySVli-WWihj8anDdvBHoSp8ehizpR6x4xeRaaHpoxZooWLLLOJXInxlsPIT9YF0d3-Z-IIAHZKRrXH5BrPdDNIGM-2vwbWbI7Xxi9UFQXXbxBiNKWoBF5WMNYniGo2rSo7Zv6cVgBsonhMdsDxACtt4B3MjRIATVjeQpKJ-Mpt8UmqgprC4I3vh0Magom6syAYW095Q.jpg",
-      "posted_at": "2026-12-14T08:33:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:35:47.140Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:35:50.148Z",
-          "price": 7540.2
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3418,7 +3418,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:01:14.045Z"
+      "added_at": "2026-12-14T16:05:43.679Z"
     },
     {
       "store": "Hepsiburada",
@@ -3434,7 +3434,7 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:01:14.045Z"
+      "added_at": "2026-12-14T16:05:43.679Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3442,7 @@
       "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:01:14.045Z"
+      "added_at": "2026-12-14T16:05:43.679Z"
     }
   ]
 }
