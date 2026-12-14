@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T17:45:57.988Z",
+  "updated_at": "2026-12-14T17:47:49.027Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Ammar Sütlü Çikolata ,Aromalı Sos 330 Gr Waffle &…",
+      "url": "https://onual.com/urun/ammar-sutlu-cikolata-aromali-sos-glutensiz-330-gr-waffle-pankek-meyve-kek-tatli-dondurma-p-3725376",
+      "price": 79,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002130196116.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T17:47:49.027Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:47:49.027Z",
+          "price": 79
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aksüt İncir Kuru Incir 2000G Lerida Dizim",
@@ -1585,23 +1602,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 59
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Milka Fındıklı Tablet Çikolata 80G",
-      "url": "https://onual.com/urun/milka-findikli-tablet-cikolata-80g-p-3477857",
-      "price": 58,
-      "image_url": "https://m.media-amazon.com/images/I/71Ma76-qmsL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 58
         }
       ]
     },
