@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T15:57:50.865Z",
+  "updated_at": "2026-12-14T16:01:17.066Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HD7QWNT4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2644,
+      "image_url": "https://cdn4.telesco.pe/file/dUlEcUV2i7JA_L0uP6NTcnU38SvLGPwzNMK_veB3dZ0LoliMLutbxtchmrRBsdTFTyyFqugw4-Xv7LRwJkhE4tNkQC92i2bCYvmM2qdNnQIh7YYAQIkudUkIzgf9y4xuorBBc6tzjITkEIBEhmZpLimtHgsFI2x_euL47ZhWhnUMtRWKfF47x576EmsFP076HqCsNRmkUme_3nNE6PY8NM53Qouk_QMhWokJjeYyDo3UsPUjrXYHX4nrIZObpUYQ_DMgmPRufXabRLXPiCedPtli9ib5zxPd93kzEUXfHLhKL6DcnmYuo9oUAmlQAQYumpcuhpmDgyYFauCg7kLfMA.jpg",
+      "posted_at": "2026-12-14T15:59:06+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T16:01:10.576Z",
+      "coupon": {
+        "code": "GIYIM750",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T16:01:17.059Z",
+          "price": 2644
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION",
@@ -3389,26 +3409,6 @@
           "price": 7540.2
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson V10 Konical Kablosuz Süpürge",
-      "url": "https://app.hb.biz/PWQT6IyEzK7M",
-      "price": 16999,
-      "image_url": "https://cdn4.telesco.pe/file/SWfi8VaNdfUPSCz-qv8iy4bPa63TCFnASHM78wncdHuT4Kaa7_h7ZFMg1osOANd7AqSaHyQPtgAv9M9b4aczfAER7B6j68KGIp-9ajxPtnLiNgrN4j4eLjqccZZnmPSUy70rzUlgq8V-hzIfb9aGGIWe7SYuW5KR3HjDK2VXXsNnjr6Lq0ToTUvZiDWtToV9xaxmvd5PBmfDXMd7JKSgUYMq-SmoZ8s58auhM1SCiLYXX70pGFN2FC8DdNQfmBW5KYAxRjj7LL-GsPUMPqSMjocmbgNdk_bvJcstFz_S0JxUkk1dqTJqSdGbGhWLFwoc9ixFO0I9BBh53r5Z5aOjlQ.jpg",
-      "posted_at": "2026-12-14T08:27:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:31:14.692Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T08:31:17.702Z",
-          "price": 16999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3418,7 +3418,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:55:39.430Z"
+      "added_at": "2026-12-14T16:01:14.045Z"
     },
     {
       "store": "Hepsiburada",
@@ -3434,7 +3434,7 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:55:39.430Z"
+      "added_at": "2026-12-14T16:01:14.045Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3442,7 @@
       "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:55:39.430Z"
+      "added_at": "2026-12-14T16:01:14.045Z"
     }
   ]
 }
