@@ -171,7 +171,9 @@ export function parseTelegram(html: string, channel: string): { deals: FlashDeal
 
 const SOURCES = [
   { url: 'https://yakaladin.com/guncel-firsatlar.php', parse: (h: string) => ({ deals: parseYakaladin(h), coupons: [] as FlashCoupon[] }) },
-  { url: 'https://onual.com/', parse: (h: string) => ({ deals: parseOnual(h), coupons: [] as FlashCoupon[] }) },
+  // Onual bulut sunucularını 403 ile engelliyor: GitHub'da her 5 dakikada boşuna istek atılmaz.
+  // Onual verisi bilgisayardan src/onual-local.ts ile gelir (kurulduysa); önceki onual kayıtları burada korunur.
+  { url: 'https://onual.com/', skipInCloud: true, parse: (h: string) => ({ deals: parseOnual(h), coupons: [] as FlashCoupon[] }) },
   { url: 'https://t.me/s/amazonozel', parse: (h: string) => parseTelegram(h, 'amazonozel') },
   { url: 'https://t.me/s/firsatz', parse: (h: string) => parseTelegram(h, 'firsatz') },
 ];
@@ -190,7 +192,8 @@ export async function runFlashScan(): Promise<string> {
   const failed: string[] = [];
   const prevUrls = new Set(prev.deals.map((d) => d.url));
   const counts: string[] = [];
-  for (const s of SOURCES) {
+  for (const s of SOURCES as { url: string; skipInCloud?: boolean; parse: (h: string) => { deals: FlashDeal[]; coupons: FlashCoupon[] } }[]) {
+    if (s.skipInCloud && process.env.GITHUB_ACTIONS === 'true') continue;
     try {
       const { deals, coupons } = s.parse(await getHtml(s.url));
       counts.push(`${new URL(s.url).host}=${deals.length}`);
