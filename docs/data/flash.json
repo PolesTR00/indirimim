@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T18:11:10.016Z",
+  "updated_at": "2026-12-14T18:12:51.005Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Wohler Değiştirilebilir Başlıklı Şarj Edilebilir…",
+      "url": "https://onual.com/urun/wohler-degistirilebilir-baslikli-sarj-edilebilir-elektrikli-dis-fircasi-pembe-p-3752343",
+      "price": 648,
+      "image_url": "https://m.media-amazon.com/images/I/31GIg5R1MXL._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T18:12:51.005Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T18:12:51.005Z",
+          "price": 648
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bepanthol Derma Yoğun Nemlendirici Günlük Vücut Losyonu",
@@ -1754,23 +1771,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 4736
-        }
-      ]
-    },
-    {
-      "store": "Migros",
-      "title": "Kahve Dünyası Tambol Fındıklı Sütlü Çikolata 77 G",
-      "url": "https://onual.com/urun/kahve-dunyasi-tambol-findikli-sutlu-cikolata-77-g-p-2325538",
-      "price": 94,
-      "image_url": "https://images.migrosone.com/sanalmarket/product/07050278/7050278_1-b27f20.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 94
         }
       ]
     },
