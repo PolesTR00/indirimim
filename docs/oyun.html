@@ -313,6 +313,10 @@ const NOTES = {
   pstr: 'PlayStation Store Türkiye\'de son günlerde indirime giren oyunlar (TL). Resmî mağaza fiyatıdır, Türkiye hesabıyla doğrudan alınır.',
   wallet: 'Cüzdan kodu yalnızca kartın ülkesine ayarlı hesapta yüklenir: 🇺🇸 ABD kartı ABD hesabına, 🇬🇧 İngiltere kartı İngiltere hesabına, 🇪🇺 Avrupa kartı o ülkenin hesabına. Kartlar ülkelere göre bölümlendi ve fiyatlar kartın ülkesinin parasıyla (£, $, €) yazıldı; altındaki yeşil/kırmızı not, bakiyeye göre daha az mı fazla mı ödediğini gösterir. Karşılaştırma kaynağında Türkiye kartı yok. ⚠️ işaretli kartların Türkiye hesabında yüklenip yüklenmeyeceği satıcıya göre değişir; almadan önce satıcının bölge notunu oku.',
   sub: 'Abonelik kodları da bölgeye bağlıdır: kodun bölgesi ile hesabının bölgesi aynı olmalı. Ülkesi belli olanlar o ülkenin parasıyla, diğerleri senin hesap paranla yazıldı; karta dokununca hangi kodun nerede çalıştığı ülkelere göre gruplu görünür.',
+  ps: 'PlayStation oyunları: en popüler 60 PS5 oyunu ile PS5 ve PS4 kataloglarının başı, popülerlik sırasıyla. PlayStation kodları ülkeye bağlıdır: kod genellikle yalnızca kendi ülkesinin PSN hesabında çalışır. Kartta en ucuz teklifin fiyatı kodun ülkesinin parasıyla yazılır; karta dokununca teklifler ülkelere göre gruplu açılır.',
+  xbox: 'Xbox oyunları: en popüler 60 Xbox Series oyunu ile Xbox Series ve Xbox One kataloglarının başı, popülerlik sırasıyla. Xbox kodlarının bir kısmı ülkeye bağlıdır; "Global" yazanlar her ülkede çalışır. Karta dokununca teklifler ülkelere göre gruplu açılır.',
+  switch: 'Nintendo oyunları: en popüler 60 Switch / Switch 2 oyunu ile iki katalogun başı, popülerlik sırasıyla. eShop kodları bölgeye bağlıdır (Avrupa kodu Avrupa hesabında, ABD kodu ABD hesabında çalışır). Karta dokununca teklifler ülkelere göre gruplu açılır.',
+  pc: 'PC oyunları ve yazılımlar: ana sayfa listeleri ile PC katalogunun başı. Steam, Epic, EA, Ubisoft ve GOG key\'leri; bölgesi "Global" olanlar Türkiye dahil her yerde etkinleşir.',
   hud: 'İngiltere\'deki oyuncu topluluğunun paylaştığı ve oyladığı fırsatlar (°: topluluk puanı, yüksek = daha çok beğenilmiş). Fiyatlar £ ve İngiltere mağazalarınındır.',
 };
 // Her ülke bölgesinin hesap para birimi: kodun fiyatı, etkinleştiği ülkenin parasıyla yazılır
@@ -573,7 +577,11 @@ function render() {
   else if (s === 'disc') list.sort((a, b) => Math.abs(b.disc || 0) - Math.abs(a.disc || 0));
   else if (s === 'az') list.sort((a, b) => a.name.localeCompare(b.name, 'tr'));
   else if (TAB === 'wallet' || TAB === 'sub') list.sort((a, b) => fitRank(a) - fitRank(b) || String(a.brand).localeCompare(String(b.brand), 'tr') || faceNum(a) - faceNum(b));
-  else list.sort((a, b) => (a.rank || 9999) - (b.rank || 9999));
+  else {
+    // Popüler sekmesi ana sayfa sırasıyla; platform sekmeleri o platformun popülerlik sırasıyla (prank), sırası olmayanlar sonda
+    const ord = (p) => (TAB === 'pop' ? p.rank || 9999 : p.prank || (p.rank ? 500 + p.rank : 9999));
+    list.sort((a, b) => ord(a) - ord(b));
+  }
   if (!grouped) {
     $('grid').innerHTML = list.slice(0, LIMIT).map(productCard).join('');
   } else {

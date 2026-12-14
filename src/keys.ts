@@ -24,6 +24,7 @@ export interface Product {
   plat?: string; brand?: string; country?: Country; face?: string;
   image?: string | null; best?: { p: number; m: string } | null; old?: number | null; disc?: number | null;
   ends?: string | null; offers?: Offer[]; rank?: number | null; release?: string | null;
+  prank?: number | null; // platform listesindeki sıra (PS/Xbox/Nintendo/PC sekmeleri bu sırayla dizilir)
   checked_at?: string | null; seen_at: string;
 }
 export interface Deal {
@@ -32,7 +33,8 @@ export interface Deal {
 }
 interface CatalogEntry { at: string; items: { id: string; name: string; url: string; face: string | null }[] }
 interface Data {
-  updated_at: string; pp_at: string | null; hud_at: string | null; rates: { EUR: number; GBP: number; USD?: number } | null;
+  updated_at: string; pp_at: string | null; hud_at: string | null; platform_at?: string | null;
+  rates: { EUR: number; GBP: number; USD?: number } | null;
   products: Product[]; deals: Deal[];
   catalog: { sitemap_at: string | null; sets: Record<string, CatalogEntry & { brand: string; cat: 'wallet' | 'sub'; country: Country; page: string }> };
   logos: Record<string, string>;
@@ -76,6 +78,21 @@ const CARD_BRANDS: { key: string; brand: string; cat: 'wallet' | 'sub' }[] = [
   { key: 'ea-play-pro-subscription', brand: 'EA Play Pro', cat: 'sub' },
 ];
 const CARD_COUNTRIES: Record<string, Country> = { 'united-states': 'US', 'united-kingdom': 'UK', ireland: 'EU' };
+
+// Platform listeleri (6 saatte bir). Ana sayfanın listeleri neredeyse tamamen PC oyunudur; konsol oyunları için:
+//  - Bir platformun herhangi bir ürün sayfası, o platformun en popüler 60 oyununu (fiyat + mağaza) gömülü taşır
+//    (sidebar.playstation / xbox / nintendo.popular).
+//  - /blog/games/<platform>-games/ katalog sayfası, popülerliğe göre ilk 24 oyunu kapak ve en ucuz teklifle taşır.
+// Katalogun sonraki sayfaları /api üzerinden gelir; robots.txt /api'yi yasakladığı için okunmaz.
+const PLATFORM_EVERY_MS = 6 * 3_600_000;
+const FAMILIES: { cat: Cat; sidebar: string | null; catalogs: string[] }[] = [
+  { cat: 'ps', sidebar: 'buy-gta-6-ps5-compare-prices/', catalogs: ['games/ps5-games/', 'games/ps4-games/'] },
+  { cat: 'xbox', sidebar: 'buy-gta-6-xbox-series-compare-prices/', catalogs: ['games/xbox-series-games/', 'games/xbox-one-games/'] },
+  { cat: 'switch', sidebar: 'buy-the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-compare-prices/', catalogs: ['games/nintendo-switch-2-games/', 'games/nintendo-switch-games/'] },
+  { cat: 'pc', sidebar: null, catalogs: ['games/pc-games/'] },
+];
+// Hazır hesap satışları key değildir: platform listelerine alınmaz
+const isAccountUrl = (u: string) => /-account-compare-prices/.test(u);
 const CARD_TARGETS = [10, 20, 25, 50, 100];
 
 // Mağaza logoları: bilinen alan adının simgesi bir kez indirilip docs/data/logos altına kaydedilir
@@ -156,6 +173,7 @@ export function catOf(type: string | undefined, platform: string | undefined, ur
 }
 const PLAT: Record<string, string> = {
   pc: 'PC', 'playstation-5': 'PS5', 'playstation-4': 'PS4', 'xbox-series-x': 'Xbox Series', 'xbox-one': 'Xbox One', switch: 'Switch',
+  'switch-2': 'Switch 2',
 };
 
 // Popüler listedeki kart/abonelik adını ("Steam Gift Card EUR", "PS Plus Extra Subscription") katalogdaki
@@ -212,6 +230,31 @@ export function parsePopular(html: string): Partial<Product>[] {
         rank: ++rank, release: it.releaseDate ?? null,
         best: typeof it.price === 'number' ? { p: it.price, m: it.merchant ?? '' } : null,
         disc: typeof it.discountPct === 'number' ? it.discountPct : null,
+      });
+    }
+  }
+  return out;
+}
+
+// Platform katalog sayfası (/blog/games/ps5-games/ …): sayfanın içine gömülü ilk sonuç sayfası
+// (cataloginitjs.appData.cachedQueries → products[]: ad, bağlantı, platform, kapak, çıkış tarihi, en ucuz teklif).
+// Yalnızca oyunlar alınır; hazır hesap ve DLC kayıtları atlanır.
+export function parseCatalog(html: string): Partial<Product>[] {
+  const ci = jsonAfter(html, 'var cataloginitjs =');
+  const out: Partial<Product>[] = [];
+  const seen = new Set<string>();
+  for (const q of Object.values<any>(ci?.appData?.cachedQueries ?? {})) {
+    for (const it of q?.products ?? []) {
+      const url = String(it?.link ?? '');
+      if (!url.startsWith(AKS) || !it?.name || it.type !== 'game' || isAccountUrl(url) || seen.has(url)) continue;
+      seen.add(url);
+      const os = String(it.operating_system?.id ?? '');
+      const o = (it.offers ?? []).find((x: any) => typeof x?.price === 'number');
+      out.push({
+        id: idOf(url), src: 'aks', name: clean(it.name), url, cur: 'EUR',
+        cat: catOf('game', os, url), plat: PLAT[os] ?? (it.operating_system?.name || undefined),
+        image: it.assets?.cover || it.assets?.capsule || undefined, release: it.release_date ?? null,
+        best: o ? { p: o.price, m: clean(o.merchant?.name ?? '') } : null,
       });
     }
   }
@@ -401,6 +444,48 @@ export async function runKeysScan(): Promise<string> {
     for (const p of pop) upsert(p as Product);
     log.push(`allkeyshop liste: ${pop.length}`);
   } catch (e) { aksFail('allkeyshop liste', e); }
+
+  // 1b) Platform listeleri (PlayStation, Xbox, Nintendo, PC): 6 saatte bir. Her platformda önce popüler 60, sonra
+  //     katalogdaki ilk 24 oyun; aynı oyun bir kez sayılır. Sıra (prank) platform sekmelerinde kullanılır.
+  if (!aksBlocked && (!data.platform_at || Date.now() - Date.parse(data.platform_at) >= PLATFORM_EVERY_MS)) {
+    const ranked: Partial<Product>[] = [];
+    const seenIds = new Set<string>();
+    const per: string[] = [];
+    let pages = 0;
+    for (const f of FAMILIES) {
+      if (aksBlocked) break;
+      const list: Partial<Product>[] = [];
+      if (f.sidebar) {
+        // Platformun en önde gelen ürün sayfası kullanılır; yoksa bilinen bir sayfa
+        const lead = [...byId.values()].filter((p) => p.src === 'aks' && p.cat === f.cat && p.prank && !isAccountUrl(p.url))
+          .sort((a, b) => (a.prank ?? 0) - (b.prank ?? 0))[0];
+        try { list.push(...parsePopular(await aksGet(lead?.url ?? AKS + f.sidebar)).filter((p) => p.cat === f.cat)); pages++; }
+        catch (e) { aksFail(`${f.cat} popüler`, e); }
+      }
+      for (const path of f.catalogs) {
+        if (aksBlocked) break;
+        try { list.push(...parseCatalog(await aksGet(AKS + path))); pages++; }
+        catch (e) { aksFail(path, e); }
+      }
+      let r = 0;
+      for (const p of list) {
+        if (!p.id || seenIds.has(p.id) || isAccountUrl(p.url ?? '')) continue;
+        seenIds.add(p.id);
+        ranked.push({ ...p, rank: undefined, prank: ++r });
+      }
+      per.push(`${f.cat} ${r}`);
+    }
+    if (ranked.length) {
+      for (const p of byId.values()) if (p.src === 'aks') p.prank = null;
+      for (const p of ranked) {
+        // Listedeki tek teklif, teklif tablosundan bulunan key fiyatını ezmesin (tablo daha ayrıntılı)
+        const cur = byId.get(p.id!);
+        upsert((cur?.offers?.length ? { ...p, best: undefined } : p) as Product);
+      }
+      data.platform_at = now;
+    }
+    log.push(`platform listeleri: ${ranked.length} (${per.join(', ')}; ${pages} sayfa)`);
+  }
 
   // 2) Kart/abonelik koleksiyonları: adresler sitemap'ten bulunur (günde bir), koleksiyonlar sırayla yenilenir
   if (!aksBlocked && (!data.catalog.sitemap_at || Date.now() - Date.parse(data.catalog.sitemap_at) > DAY)) {
