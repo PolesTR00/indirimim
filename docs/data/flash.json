@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T14:05:47.930Z",
+  "updated_at": "2026-12-14T14:11:01.952Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Emsan Emirgan 8 Parça Çelik Tencere Seti",
+      "url": "https://www.amazon.com.tr/dp/B0GNNHTGK1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2620,
+      "image_url": "https://cdn4.telesco.pe/file/Vt3Ph4cfPP9TqwxGTLE-Z_3Hm_42yScYZ70cpswFVD5Y9XHX9-uUrSVOYv4PRRg6_IIF_8LSx5YxWIgYT9jInpFHwmcazY7k70TXkrCrxf1qy7T7ouyD6BAcfSc4wos9ugZ5Ajg5b-2y3Qw6d1cbA8K1kXyRiQwlaKiuRkFQNV2LiLYV0ujD2RbiFixeCE60xFdFcNLqsz_54gJRUk9up3wVKYg8vNq7Ccm_7ZQNxe4hFyWMF_NcH7gJrWIWGTYfuMnnScZaoO3FMrUm9Lu3rq-gtWHKl--pbE3z3HAmNFFlL5lPNHa1NRpBV8e01Ja4f28GqgG8N2jzA2xA3z19XA.jpg",
+      "posted_at": "2026-12-14T14:09:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T14:10:55.469Z",
+      "coupon": {
+        "code": "MUTFAK350",
+        "text": "ile 1500 TL'ye 350 TL İndirim"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T14:11:01.944Z",
+          "price": 2620
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Matik Canlı Renkler 6 Kg",
@@ -3406,23 +3426,6 @@
         {
           "at": "2026-12-14T06:15:54.967Z",
           "price": 105.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Arko Men Cool Tıraş Kremi",
-      "url": "https://www.amazon.com.tr/dp/B0CHB2QXMY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 35.18,
-      "image_url": "https://cdn4.telesco.pe/file/c_NcTWY4KTeXGT56KX8QL8SVdYV_69w75Yh_PhAIXNIuqtbqqPlryzS0GMf-Upvg3YD1PMVjSnDFPfZhJXylfKoOGmV1UV_wM09Tg6WqlOO0-28XUs-jRFuWGDpw_DZt0dK9HY7AABryJo-fkb6Em7ehxp8e59i2HU2qea0jbi9yewPxgXZHpjzqnhZhNPZgCiPXmt3BwJsx3bj8jK2JVEaLcYwKplthY5aHMtfZ5u0J2ooU4A66o4OBg1OxzSIh0A_B0241W-l3JGnQUSWx-5Tt69yZL_-XU1cJg8sNTBTne3uXIGCzDuN18x2xY99istPMoqx3D7WARH5lXm1Wkg.jpg",
-      "posted_at": "2026-12-14T06:12:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:15:51.958Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:15:54.967Z",
-          "price": 35.18
         }
       ]
     }
