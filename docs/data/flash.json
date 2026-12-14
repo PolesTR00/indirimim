@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-14T08:31:17.708Z",
+  "updated_at": "2026-12-14T08:35:50.154Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley 1800W SM18-TR 254 mm Gönye Testere",
+      "url": "https://www.amazon.com.tr/dp/B0B8SKSN5J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7850,
+      "image_url": "https://cdn4.telesco.pe/file/CtKdJn0W0bJAEJE06TnNx9Tkh9DMc8kfxYdimnqIqoJQN-p_vGVW5i4b0lIVRFcXsNl1A8NRLRjPLBpI9cEm4WPZXC2-h7jCABdRfqcudtumJCaQ-dQcIPCTZfESkDwd4TZz8gfAc-U7bBe-q4fDvLKELtQDJQNvstlC7k_1ppo_KpxkOzV87b2ERhjgfu4WlfFU61cYxtBZafpBOVDZj8JixQcI4hVgG_8m-l6RgmYKAnRnJmkubx5Gw10aQlnPiBNeQjSFefNvCS-PhrBB-TbIYFhuK4BZrckoIU8tFlBF0q0cHZvlY0uanCIYXbghXCDvzTfZnTapzCOjHptXnA.jpg",
+      "posted_at": "2026-12-14T08:32:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:35:47.140Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:35:50.148Z",
+          "price": 7850
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Glorious Gaming Mouse Pad GMP 2",
+      "url": "https://www.amazon.com.tr/dp/B0F2555MGK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 359,
+      "image_url": "https://cdn4.telesco.pe/file/LMcg4JePdOnI1OmR94kUBwYP1t7bLqd4DsM95_ykPiEMK2uZyllyb9b7nIKHphyH0vAl6GNZO3KALbVRMJhJCdtoiLCjIW1nm47TClRT1guegHd-wNOKlhFWCksg18eABFDFCJI4VMZDpheTT_vwBZBOmP6QCoZRq97_dNrP_wW27Rwd0ojD27H6gAsfi9jS8bVNGhMSYlwDxVCbCbxoEdtn3jCWt-GCc64A1FwuA1jHZOQ7uMkaksyf1iKr4EPLvCL80z4rhOAb_rv_lK90YFay9NGBWK4GchOEAjDrnsYwsC3cjvbjlkuriyRjGOH1MsTpUitmzslfDIDMVArhZw.jpg",
+      "posted_at": "2026-12-14T08:32:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:35:47.140Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:35:50.148Z",
+          "price": 359
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Hue Flare Akıllı Duvar Aydınlatma",
+      "url": "https://www.amazon.com.tr/dp/B0F9FRTKT1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7540.2,
+      "image_url": "https://cdn4.telesco.pe/file/jND-Q8lvZ5Tt8HRhby854LuoqqTADy6_XkcrQD5j-PYH2ZPr2LDtePBznzBN3dIP3GRC6PYficrQYF5H2gacaGQLU1a7pcp4GuIV9dVaIy_UPOzu4OMeDAtqkgHD50_GJ2l6bsOwdCNbvL7ySVli-WWihj8anDdvBHoSp8ehizpR6x4xeRaaHpoxZooWLLLOJXInxlsPIT9YF0d3-Z-IIAHZKRrXH5BrPdDNIGM-2vwbWbI7Xxi9UFQXXbxBiNKWoBF5WMNYniGo2rSo7Zv6cVgBsonhMdsDxACtt4B3MjRIATVjeQpKJ-Mpt8UmqgprC4I3vh0Magom6syAYW095Q.jpg",
+      "posted_at": "2026-12-14T08:33:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:35:47.140Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:35:50.148Z",
+          "price": 7540.2
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson V10 Konical Kablosuz Süpürge",
@@ -3371,47 +3422,6 @@
           "price": 4688.75
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "📣 Seçili ürünlerde 2 al 1 öde",
-      "url": "https://www.amazon.com.tr/promotion/psp/A22ZDFL8HJFCE6?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/JP2lkoKWX4tBYEuP60CM2AyBhdsK6xsLLXpX3z5phZzCDJxMLwy7YuA10-sIO8zlpxKAmTaq11ekBmftQ72Jdi0MDa-Q_GuN66F5TC4AN5C291x4PUuWJiEa_xMCsmHAhjRdBG3SS7SwTY6awybVoeuzgp9M9-HKYX5906Od3SG1-mn88Mjj8RSLFrjbr4LN9ac2UMutun8p0iFKXcwutLDLQ-f1qPvnZArowJSo_wXY6JkzzZiTCCU7zQKPRyt6DAv070ifNf1uRMncLOGR7whX6BGCFwIpw1eSfkf2MzwISh7kbsaCPlenxzgqGkUvGjjrqsN21A_g15JAepKQPA.jpg",
-      "posted_at": "2026-12-11T13:02:02+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-12T13:30:58.658Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee",
-      "url": "https://www.amazon.com.tr/dp/B0D2BR9KMV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 425,
-      "image_url": "https://cdn4.telesco.pe/file/kM8Voxk7hoFeDQldT5GIjpAXJldiNTJTUyF0rDH5pMBodJZZeLyGxjc-AdX9APe0AS5yj0DLDRQLws2B7CTxIhsFxO4FTDZXcpkGn5lIGAoiW91wmWa3yqNO7YX_BYHupo6Z5NI0qXoDOTgv3an2ma0SD-byejd1yCUncX5Qjig2-5JK8qt14ffMnIxwGhEcOOCMBGHPB09lD6iXdPPhtobrbWRVLdExcEM0S5mN0dCU53-WNP9O2rSfuMyNOf4vDTlAYdxA84mnp1KxKjU91t4I0opyz0sxiABM5hw3XiFqlOVITjYuZKURCQmDpmYIwZopb5NwbX9dUS6WvcRoWQ.jpg",
-      "posted_at": "2026-12-11T13:03:11+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-12T13:25:42.448Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T13:25:48.784Z",
-          "price": 425
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "📣 Seçili ürünlerde sepette %50 indirim!",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2P7A6QPMNX6ML?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/XRceHJcF98l_2Xcw26YHugj0PiPe_iZNnv9skyGLBdt-wPr4AvgGxToj0wMv2xl2KQzsRfzmhm0SOCbxpP-vjHBMSFMSRmV17C1ZJIJbf2dm5MKkPS0ETLiOV-TnSUnCeiWJ3JUCFVzGwxJ1-VTpStS7vZ8mYkeYbOv2tMIfFvG8YLDlIvx93JVC1Pml1L38jMov8Gv2iuqqTyivhDmbKkTfc5_WLqznT82gxrq_PC1HFrsHbNUJh8lb-LqKb6R9g6mxnFw5lxS5Vw41AChXFk-VdickomCB5-0d8A9eK_t0KHN_Z90XySuvq5zaPGCKv6-UTfYpb-D9_EbZGFjjeA.jpg",
-      "posted_at": "2026-12-11T13:04:35+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-12T13:25:42.448Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
