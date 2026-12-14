@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-14T12:55:51.943Z",
+  "updated_at": "2026-12-14T13:01:25.318Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Yüzey Temizleyici Beyaz İnci 900 Ml",
+      "url": "https://www.amazon.com.tr/dp/B09S3Q2SC5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 43.93,
+      "image_url": "https://cdn4.telesco.pe/file/jdmXTXCpUl-Uk7c6Y424Ne2DlKX9pgP-KRkQ0wRED_wzhIiMzlFCTGT8f3ip04u5RGY07FrDbvciMeUZ3-W-SE1pZgx0PpZQd_C1VQ1Q0K2IQkKbQuICVZXOVuC0rP7FXof4gVX5NPCvYfvrJt18mOYK3gvzqM39k-2haFwk_ZtgXlNKcoTZmjjom0KsM3CFtwkXbTy1g5y0em60xqS8eY7UZ7OZ6p1dHuVzAkVEX9UUtFp8MLh-_Oj5pGO8e00X199cEkbnA5JAwX11R2ahZ49_u4UfA5g36td3RvT1JaMDpou80BbkX0daY3eONopCUlVKPO8DNnLo-17TVCmNOA.jpg",
+      "posted_at": "2026-12-14T12:58:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T13:01:22.297Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T13:01:25.310Z",
+          "price": 43.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Çamaşır Suyu Maksimum Koruma 1 kg",
+      "url": "https://www.amazon.com.tr/dp/B089KSS1ZM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 27.27,
+      "image_url": "https://cdn4.telesco.pe/file/kt312Tr0tAnLawBtLsdsgEZxFjM9hr_2OpnSxPlMy9DYzj_W8l3Stzzn0a51SE_4sVAKuEttBmhdjkIWhp0jm0Ji6B8XvGLRbUw5Ao21lyjBeGg8lPrXewr8FGoKsSzAvH4mJlJRcPOfWcfOhwf6aSOyvEfDnyiBm93j5ci-d9lhER8c8cfEaPlk0SpKsYvyRlirgo6cP16rgpi2q8nFM9ZrIjCuFRd8T68-reMNQnH_9EnSs-bkzxZccLpOhN6Gts8LuhMVef5RUxvR6EaiI8L3V_SMWgPQZyDZ6H5gL1Xkb4VfW-WW_QSAptuV_sFzkazO5qiFFKsa2btNaMIp3g.jpg",
+      "posted_at": "2026-12-14T12:59:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T13:01:22.297Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T13:01:25.310Z",
+          "price": 27.27
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Haki Basic Polar Hırka…",
+      "url": "https://app.hb.biz/Lo0NErIniPO5",
+      "price": 522,
+      "image_url": "https://cdn4.telesco.pe/file/DSDeWYs2ZwfJBX1p8PDDZz7rnDlrnOulx4SXqKFC6v2yYKShJprImy8Fx7oUSWvl-yZ7XxwAWjQ2ta9NhFmVwj5mDG_vSs_5lEgPqf9pjUhGDBLRAsDTIKmQH2ObM_t6AudGutPguzzgbNvLCW2q19V8AGkkLurUnAxOPYKM8dsaycBw4nsz_cFoq1QLHd0fsg2n-nQ56O3MfMPCEc4-ZdG25A6L0h6LnFGEdkZi_VUfO6-qiQif0h1CWMkqG_cHX2mg1hYKvkRoBwzYUEwCnEZSzv9pXklhecgYlcbVi8tB9KSmyZnoOXlIQUa0lStdBkKC9oymnLqWll1r53kW2g.jpg",
+      "posted_at": "2026-12-14T12:59:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T13:01:22.297Z",
+      "coupon": {
+        "code": null,
+        "text": "2 ADET EKLE-USPA400 KODUYLA"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T13:01:25.310Z",
+          "price": 522
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "DeFacto B8593ax Pantolon Kadın",
@@ -3376,60 +3430,6 @@
         {
           "at": "2026-12-14T06:11:07.337Z",
           "price": 99.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Granola Antep Fıstığı ve Kakao 200 gr",
-      "url": "https://www.amazon.com.tr/dp/B0DRVZHS6V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 116,
-      "image_url": "https://cdn4.telesco.pe/file/ZUQm709GW9NHKb07F2OSvBoVTkHckXyuNjvtPyqlHK5dQNmz3Y9bcun05W7Z6r2EA-in94S35xoyqo3U0zDEt-kkv27pr8X83o-nC3avETrDBGOTaD4O_9s62dGO5iWXMN6ZqHUSejtFijrEKTQXVAX8O3CqrThLS8XyyI6HWlF5ScmKD2kkqLxNSsUZIvC29-Lwd6jdiVaLYGcVYg6Z6ejba-mOcY9tjXN-uppWqhBqEOGdZwsy9UgI4kqi0EHRFWDUF3u-cxeiLECuJk8QaDQMX-Lhp8Y2e-VF4P6q-0olwaYT6iNJBK8HbV3GETFike4KHdtNye1e_gLO2Q-3cw.jpg",
-      "posted_at": "2026-12-11T15:50:59+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T06:11:00.937Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:11:07.337Z",
-          "price": 116
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Kaşmir Katkılı 3 Katlı Tuvalet Kağıdı 32'li",
-      "url": "https://www.amazon.com.tr/dp/B0GFBD5LS2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 222,
-      "image_url": "https://cdn4.telesco.pe/file/BJBaOLBBwoxLJV49uH9byXTh6MonzQow6olH_a4g0XwXxlfkimxTOqlffVBCDQP4LkmmZFzi341RnsQkEoGxJ8YuvG9woaTRHDO9bomiKOn4Pv5qdD7EXkcpITfc_f4zmu7FAJ7iz47hwMpk8D7xwFb-xptiYWy5ofMiQBRvxuYgMbAMvom_sjxrAquwvlE_Oz3wCzpfRIP0N3FB_tkzgGA8Tp7xi5wn55K4I0b_hv5P1AjgF9H83i7kIbYfbJOBQJu3ThZ2fLyZzEiWuurtAhw1xHKbl3rDz__3ZHtVU_GS4ETw37w2uSHXGvTlDetvbq_Mg-V_xiai-b8H-TmbvQ.jpg",
-      "posted_at": "2026-12-11T16:14:00+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T06:11:00.937Z",
-      "coupon": {
-        "code": "STOK100",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T06:11:07.337Z",
-          "price": 222
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HARLEY-DAVIDSON HOLTMAN BotKadın",
-      "url": "https://www.amazon.com.tr/dp/B0D242CZBW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4783.95,
-      "image_url": "https://cdn4.telesco.pe/file/skkD9EEBZ99qCXKZTDLSQq50SLreNTNJDRhq7T3Oo8s7tm7-nQ2f2_-DoBvRqttMOHmutxgcbosHMMpv4W-lTXdyMKhpsyxC3Hd1kl-eSID0MMeIVSvIkWwRQePfrQ70DQdfi2t2q8YJDXYD3ee2pMCGrS5PtlVHhGppxKgAf7ADf2pgnZ-NP8p795pOlC_7b6P4tuxGhcbBjz2dpMcl7iKHudkEinu7tLgFWeshwkhQbMUKoxhwMmkAId-PdfCfCSxn_-NZbiOr-e1cr2P4DBva-4BWWJC1-UV7s4cJefuZBVAn1tTiB_y2dbJaaTFfHWICvVFD_JcEt8nNQusFqQ.jpg",
-      "posted_at": "2026-12-14T06:02:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:05:54.903Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:05:57.915Z",
-          "price": 4783.95
         }
       ]
     }
