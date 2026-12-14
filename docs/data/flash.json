@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T15:37:49.310Z",
+  "updated_at": "2026-12-14T15:40:50.835Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "adidas Uefa Champions League Final Club Futbol Topu",
+      "url": "https://www.amazon.com.tr/dp/B0FJ2RZ4BF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 503.57,
+      "image_url": "https://cdn4.telesco.pe/file/PJXeQoHX34BMZfv9KbJyRyx9Y6XYWy0i0aQv1UBwAEMUuuhN84fapVMBcSwrxSXGhtWQw0VLeAzcWg_SmTychq8-v48QR9h2TC7OasYyA6b7jNsTb60RYEiZsGkUsnXzAG7sT4ot-ogA79ycvc2z1PHxPAYWRVqOYfTui1Bz7HOlWT8QRmZvZx3cLMo3S3ZWkJuxHnHMCWwJGN-GPHRlBbg-brIXgjwN0ADfz9kb3KdnnWlJg6nhcLezZFdYF1SNhOvlJEhPAfUo9lFSl63r09_Atjzglbag3o0o4aoFb7jFqv6DnnHgRY14ZPcooYOUFP7l2OmQUKZtGXLt3vXLdA.jpg",
+      "posted_at": "2026-12-14T15:40:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T15:40:47.818Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T15:40:50.829Z",
+          "price": 503.57
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sırma Doğal Maden Suyu 6x1 L",
@@ -3389,23 +3406,6 @@
           "price": 78.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Danone Disney Yarım Yağlı Süt 6X180 ML",
-      "url": "https://www.amazon.com.tr/dp/B0BVW9BK1N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 105.9,
-      "image_url": "https://cdn4.telesco.pe/file/lfWEWDY6xOwcVTDsMazqZSCSM-7oqqB2uHJwRax0Tu3uKSouP2UiNWUe-oSoTZyf1xhU0MCCa0A5_Yv2VWfyCoMuWLgP9c3QdBIdiTwGFRrivRBR5uqIWw4qu4cgcl0naTBI5sFGIzRwxG_n38P8QXfIzkoF3xoJE4j-vznYI40ejiEberJCKnOsHNU-owtZcjBZiWQ34v1NGGM1RKUq_S4GlOY_ITXERU2vR5qCS8JbD9mehwCvh74GMsHggqEi3silB1pY4YzvJMnAeE1IZ7oAxe_i0PNpMnn43VjM4CJg7qwF4e6YYuFRgozP_BAn_2HgwgeyRHv4TXfkkldvsA.jpg",
-      "posted_at": "2026-12-14T08:22:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:25:43.714Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:25:46.726Z",
-          "price": 105.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3415,7 +3415,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:35:42.068Z"
+      "added_at": "2026-12-14T15:40:47.818Z"
     },
     {
       "store": "Hepsiburada",
@@ -3423,7 +3423,7 @@
       "text": "Hepsiburada'da Züccaciye için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/f8eB26Ge0DEZ",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:35:42.068Z"
+      "added_at": "2026-12-14T15:40:47.818Z"
     },
     {
       "store": "Hepsiburada",
@@ -3431,7 +3431,7 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T15:35:42.068Z"
+      "added_at": "2026-12-14T15:40:47.818Z"
     }
   ]
 }
