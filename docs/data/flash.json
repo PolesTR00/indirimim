@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T18:01:14.479Z",
+  "updated_at": "2026-12-14T18:02:49.973Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kiwi Aprilla Ahd-2151 Profesyonel Saç Kurutma Makinesi…",
+      "url": "https://onual.com/urun/kiwi-aprilla-ahd-2151-profesyonel-sac-kurutma-makinesi-2000-w-ac-motor-2-hiz-ve-2-isi-kademesi-p-3572614",
+      "price": 558,
+      "image_url": "https://m.media-amazon.com/images/I/61Re1h4d8HL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T18:02:49.973Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T18:02:49.973Z",
+          "price": 558
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Gillette Fusion Proglide Tıraş Makinesi + 2 Adet Yedek…",
@@ -1719,23 +1736,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 58
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Milka Çilekli Tablet Çikolata 100G",
-      "url": "https://onual.com/urun/milka-cilekli-tablet-cikolata-100g-p-3532385",
-      "price": 59,
-      "image_url": "https://m.media-amazon.com/images/I/61wg2xE-peL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 59
         }
       ]
     },
