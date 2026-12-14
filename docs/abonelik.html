@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap&subset=latin-ext" rel="stylesheet">
+<title>Abonelik Pazarı – Netflix, Spotify, YouTube Premium, Disney+ 1 Aylık Fiyatlar | İndirim Tech</title>
+<meta name="description" content="Netflix, HBO Max, Disney+, Prime Video, TOD, S Sport Plus, Spotify, Apple Music ve YouTube Premium için resmi Türkiye fiyatları ve pazar yerlerindeki 1 aylık üyelik ilanları tek sayfada.">
+<style>
+  :root { --bg:#f4f6f9; --card:#fff; --text:#1f2937; --muted:#6b7280; --head:#374151; --line:#e5e7eb; --soft:#f8fafc; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  body { margin:0; font-family:Inter,system-ui,sans-serif; background:var(--bg); color:var(--text); }
+  a { color:inherit; }
+  h1, h2, h3, p, div, span { overflow-wrap:anywhere; }
+
+  /* Başlık: diğer sayfalarla aynı marka ve gradyan */
+  header { position:sticky; top:0; z-index:5; color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; background:linear-gradient(120deg,#0f172a 0%,#1e3a8a 55%,#7c3aed 100%); box-shadow:0 4px 18px rgba(30,58,138,.25); }
+  .brand { font-family:Montserrat,Inter,system-ui,sans-serif; margin:0; display:flex; flex-direction:column; line-height:1.1; text-decoration:none; color:#fff; }
+  .brand-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .brand-main { font-size:22px; font-weight:800; letter-spacing:.08em; }
+  .brand-credit { margin-left:10px; font-family:"Segoe Script","Segoe Print",Allura,cursive; font-style:italic; font-size:14px; color:#f97316; white-space:nowrap; }
+  .brand-slogan { font-size:12px; font-weight:500; font-style:italic; letter-spacing:.14em; opacity:.85; margin-top:3px; }
+  .hright { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .hbtn { background:#fff; color:#1f2937; border:0; border-radius:8px; padding:7px 12px; font-weight:600; cursor:pointer; font-size:13px; display:inline-flex; align-items:center; gap:6px; text-decoration:none; font-family:inherit; }
+  #status { font-size:12px; opacity:.85; }
+
+  /* Sitenin ana başlıkları */
+  .sitenav { display:flex; gap:8px; padding:12px 20px 0; flex-wrap:wrap; }
+  .navtab { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:8px 16px; font-size:14px; font-weight:600; color:var(--head); text-decoration:none; }
+  .navtab:hover { border-color:#94a3b8; }
+  .navtab.here { background:linear-gradient(90deg,#f97316,#ef4444); border-color:transparent; color:#fff; cursor:default; }
+  body.dark .navtab { background:#161d33; color:#e5e7eb; border-color:#334155; }
+  body.dark .navtab.here { background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; border-color:transparent; }
+
+  /* Karşılama alanı */
+  .hero { margin:14px 20px 0; padding:22px 24px; border-radius:18px; color:#fff; background:linear-gradient(120deg,#111827 0%,#b91c1c 40%,#7c3aed 100%); box-shadow:0 10px 30px rgba(185,28,28,.25); position:relative; overflow:hidden; }
+  .hero::after { content:"📺"; position:absolute; right:18px; top:6px; font-size:90px; opacity:.13; transform:rotate(-12deg); pointer-events:none; }
+  .hero h2 { margin:0 0 6px; font-size:24px; font-family:Montserrat,Inter,sans-serif; letter-spacing:.02em; }
+  .hero p { margin:0; opacity:.95; font-size:14px; max-width:760px; line-height:1.5; }
+  .stats { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .stat { background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:5px 12px; font-size:12px; font-weight:600; }
+
+  /* Servis sekmeleri ve araç çubuğu */
+  .tabs { display:flex; gap:8px; padding:14px 20px 0; overflow-x:auto; scrollbar-width:thin; }
+  .tab { flex:0 0 auto; border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:8px 14px; font-size:14px; font-weight:600; cursor:pointer; color:var(--head); display:inline-flex; gap:6px; align-items:center; font-family:inherit; }
+  .tab .n { font-size:11px; background:#eef2ff; color:#4338ca; border-radius:999px; padding:1px 7px; }
+  .tab.active { background:linear-gradient(90deg,#f97316,#ef4444); border-color:transparent; color:#fff; }
+  .tab.active .n { background:rgba(255,255,255,.25); color:#fff; }
+  .toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; padding:12px 20px 4px; }
+  .search-in, .toolbar select { padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; color:var(--text); font-family:inherit; }
+  .search-in { min-width:220px; flex:1 1 220px; max-width:420px; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; padding:6px 20px 0; }
+  .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); font-family:inherit; }
+  .chip.on { background:var(--head); border-color:var(--head); color:#fff; }
+  .chip-label { font-size:12px; color:var(--muted); align-self:center; margin-right:2px; }
+  .break { flex-basis:100%; height:0; }
+  .tabnote { margin:10px 20px 0; padding:10px 14px; border-radius:12px; background:#eff6ff; border:1px solid #bfdbfe; color:#1e3a8a; font-size:13px; line-height:1.45; }
+  .warn { margin:10px 20px 0; padding:10px 14px; border-radius:12px; background:#fffbeb; border:1px solid #fcd34d; color:#92400e; font-size:13px; line-height:1.45; }
+
+  /* Resmi fiyat paneli */
+  .official { margin:12px 20px 0; padding:14px 16px; border-radius:16px; background:var(--card); border:1px solid var(--line); border-left:6px solid var(--c2,#7c3aed); display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; }
+  .official .oh { flex:1 1 240px; min-width:0; }
+  .official .oh b { font-size:15px; color:var(--head); }
+  .official .oh small { display:block; color:var(--muted); font-size:12px; margin-top:2px; line-height:1.4; }
+  .plans { display:flex; gap:8px; flex-wrap:wrap; }
+  .plan { border:1px solid var(--line); background:var(--soft); border-radius:12px; padding:6px 10px; font-size:12.5px; line-height:1.3; }
+  .plan b { display:block; font-size:15px; color:var(--text); }
+  .plan s { color:var(--muted); font-size:11px; margin-left:4px; }
+  .plan i { display:block; font-style:normal; color:var(--muted); font-size:11px; }
+  .plan.base { border-color:#16a34a; background:#f0fdf4; }
+  .ofgo { text-decoration:none; font-size:13px; font-weight:800; color:#fff; background:var(--c2,#7c3aed); padding:8px 12px; border-radius:10px; white-space:nowrap; }
+
+  /* Servis özet kartları (Tümü sekmesi) */
+  .svcgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; padding:14px 20px 10px; }
+  .svc { border:0; text-align:left; font:inherit; color:inherit; padding:0; cursor:pointer; background:var(--card); border-radius:18px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.08); display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease; }
+  .svc:hover, .svc:focus-visible { transform:translateY(-4px); box-shadow:0 14px 28px rgba(15,23,42,.16); outline:none; }
+  .svc .band { padding:16px; color:#fff; background:linear-gradient(135deg,var(--c1),var(--c2)); display:flex; justify-content:space-between; align-items:center; gap:8px; min-height:76px; }
+  .svc .band b { font-family:Montserrat,Inter,sans-serif; font-size:20px; font-weight:800; letter-spacing:.02em; text-shadow:0 1px 3px rgba(0,0,0,.3); }
+  .svc .band span { font-size:34px; }
+  .svc .sbody { padding:12px 14px 14px; display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .svc .sbody div { font-size:12px; color:var(--muted); }
+  .svc .sbody strong { display:block; font-size:18px; color:var(--text); }
+  .svc .sbody .best strong { color:#b91c1c; }
+  .svc .sfoot { grid-column:1/-1; font-size:12px; font-weight:700; color:#16a34a; }
+  .svc .sfoot.none { color:var(--muted); font-weight:500; }
+  .gtitle { margin:14px 20px 0; font-size:16px; color:var(--head); }
+
+  /* İlan kartları */
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; padding:14px 20px 10px; }
+  .card { background:var(--card); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 1px 3px rgba(0,0,0,.08); transition:transform .2s ease, box-shadow .2s ease; border:1px solid transparent; text-decoration:none; color:inherit; }
+  .card:hover, .card:focus-visible { transform:translateY(-4px); box-shadow:0 14px 28px rgba(15,23,42,.16); border-color:#c7d2fe; outline:none; }
+  .cover { position:relative; aspect-ratio:16/8; overflow:hidden; color:#fff; background:linear-gradient(135deg,var(--c1),var(--c2)); padding:12px 14px; display:flex; flex-direction:column; justify-content:space-between; }
+  .cover .sv { font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:15px; text-shadow:0 1px 2px rgba(0,0,0,.3); padding-right:70px; }
+  .cover .dur { font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:28px; text-shadow:0 2px 6px rgba(0,0,0,.35); }
+  .cover .ic { position:absolute; right:12px; bottom:8px; font-size:30px; opacity:.9; }
+  .risk { position:absolute; right:10px; top:10px; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(15,23,42,.78); }
+  .risk.safe { background:#16a34a; } .risk.mid { background:#d97706; } .risk.high { background:#dc2626; }
+  .body { padding:10px 12px 12px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .card h3 { font-size:13.5px; margin:0; line-height:1.3; min-height:35px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .kind { align-self:flex-start; font-size:11.5px; font-weight:700; padding:3px 8px; border-radius:999px; border:1px solid var(--line); background:var(--soft); color:var(--head); cursor:help; font-family:inherit; }
+  .kind.safe { border-color:#86efac; background:#f0fdf4; color:#166534; }
+  .kind.mid { border-color:#fcd34d; background:#fffbeb; color:#92400e; }
+  .kind.high { border-color:#fca5a5; background:#fef2f2; color:#991b1b; }
+  .shop { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--muted); min-width:0; }
+  .shop span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .mk { width:20px; height:20px; border-radius:5px; flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; color:#fff; }
+  .meta { font-size:11.5px; color:var(--muted); }
+  .pricebox { margin-top:auto; }
+  .plabel { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+  .price { font-size:20px; font-weight:800; color:#b91c1c; line-height:1.1; }
+  .save { font-size:12px; font-weight:700; }
+  .save.good { color:#16a34a; } .save.bad { color:#dc2626; } .save.even { color:var(--muted); }
+  .go { align-self:flex-start; display:inline-flex; align-items:center; gap:5px; font-size:13px; font-weight:700; color:#fff; background:linear-gradient(90deg,#f97316,#ef4444); padding:7px 12px; border-radius:9px; white-space:nowrap; box-shadow:0 4px 12px rgba(239,68,68,.25); }
+  .empty { margin:20px; padding:24px; text-align:center; color:var(--muted); background:var(--card); border-radius:16px; line-height:1.5; }
+  .more { display:block; margin:6px auto 20px; padding:10px 22px; border-radius:999px; border:2px solid var(--head); background:#fff; color:var(--head); font-weight:700; cursor:pointer; font-size:14px; font-family:inherit; }
+
+  /* Bot erişimine kapalı pazar yerleri: yalnızca bağlantı */
+  .others { margin:6px 20px 0; padding:14px 16px; border-radius:16px; background:var(--card); border:1px dashed #cbd5e1; }
+  .others h3 { margin:0 0 4px; font-size:15px; color:var(--head); }
+  .others p { margin:0 0 10px; font-size:12.5px; color:var(--muted); line-height:1.45; }
+  .olinks { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:8px; }
+  .olink { display:flex; flex-direction:column; gap:2px; padding:10px 12px; border-radius:12px; border:1px solid var(--line); background:var(--soft); text-decoration:none; color:inherit; }
+  .olink:hover { border-color:#f97316; }
+  .olink b { font-size:13px; } .olink b::after { content:" ↗"; color:#f97316; }
+  .olink span { font-size:11px; color:var(--muted); }
+
+  footer { padding:20px; font-size:12px; color:var(--muted); line-height:1.6; }
+  footer a { color:#4338ca; }
+  .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#111827; color:#fff; padding:10px 18px; border-radius:14px; font-size:14px; box-shadow:0 8px 20px rgba(0,0,0,.3); z-index:60; max-width:calc(100% - 32px); text-align:center; line-height:1.4; }
+  .topbtn { position:fixed; right:16px; bottom:20px; width:46px; height:46px; border-radius:50%; border:0; background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; font-size:22px; box-shadow:0 6px 16px rgba(0,0,0,.25); cursor:pointer; z-index:10; }
+
+  /* Koyu tema (diğer sayfalarla ortak tercih) */
+  body.dark { --bg:#0b1020; --card:#161d33; --text:#e5e7eb; --muted:#9aa4b8; --head:#cbd5e1; --line:#2b3654; --soft:#111a2e; }
+  body.dark .tab, body.dark .chip, body.dark .search-in, body.dark .toolbar select, body.dark .more { background:#161d33; color:#e5e7eb; border-color:#334155; }
+  body.dark .tab.active { background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; }
+  body.dark .chip.on { background:#e5e7eb; color:#0b1020; }
+  body.dark .tab .n { background:#1e293b; color:#c7d2fe; }
+  body.dark .tabnote { background:#0c1a3a; border-color:#1e3a8a; color:#bfdbfe; }
+  body.dark .warn { background:#3b2a05; border-color:#92400e; color:#fcd34d; }
+  body.dark .kind.safe, body.dark .plan.base { background:#052e16; color:#86efac; border-color:#166534; }
+  body.dark .kind.mid { background:#3b2a05; color:#fcd34d; border-color:#92400e; }
+  body.dark .kind.high { background:#3f0d0d; color:#fca5a5; border-color:#7f1d1d; }
+  body.dark .plan.base b { color:#bbf7d0; }
+  body.dark .price, body.dark .svc .sbody .best strong { color:#fb7185; }
+  body.dark .others { border-color:#334155; }
+  body.dark footer a { color:#a5b4fc; }
+
+  @media (max-width:640px) {
+    header { padding:10px 12px; padding-top:calc(10px + env(safe-area-inset-top)); }
+    .brand-main { font-size:18px; } .brand-credit { font-size:12px; } .brand-slogan { font-size:11px; }
+    .hright { width:100%; } .hbtn { min-height:40px; } #status { width:100%; text-align:center; }
+    input, select, textarea { font-size:16px; }
+    .hero { margin:12px 12px 0; padding:18px; } .hero h2 { font-size:20px; } .hero::after { font-size:64px; }
+    .sitenav { padding:12px 12px 0; } .navtab { padding:10px 14px; min-height:40px; display:inline-flex; align-items:center; }
+    .tabs { padding:12px 12px 0; } .toolbar, .chips { padding-left:12px; padding-right:12px; } .tabnote, .warn, .official, .others, .gtitle { margin-left:12px; margin-right:12px; }
+    .search-in { min-width:0; flex:1 1 100%; max-width:none; } .toolbar select { flex:1 1 calc(50% - 4px); }
+    .grid { grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:10px; padding:12px; }
+    .svcgrid { grid-template-columns:1fr; padding:12px; }
+    .card h3 { font-size:13px; } .price { font-size:17px; } .cover .dur { font-size:22px; }
+    footer { padding:16px 12px calc(16px + env(safe-area-inset-bottom)); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./" title="Ana sayfa"><span class="brand-row"><span class="brand-main">İNDİRİM TECH</span><span class="brand-credit">Coding by PolesTR</span></span><span class="brand-slogan">Sadece Technology</span></a>
+  <div class="hright">
+    <button id="themeBtn" class="hbtn" type="button" aria-label="Tema değiştir">🌙 Koyu</button>
+    <span id="status">Yükleniyor…</span>
+  </div>
+</header>
+
+<nav class="sitenav" aria-label="Site bölümleri">
+  <a class="navtab" href="./#outlet">Outlet ve Teşhir Ürünler</a>
+  <a class="navtab" href="./">Anlık Fırsatlar</a>
+  <a class="navtab" href="oyun.html">🎮 Oyun Pazarı</a>
+  <span class="navtab here" aria-current="page">📺 Abonelik Pazarı</span>
+</nav>
+
+<section class="hero">
+  <h2>Abonelik Pazarı</h2>
+  <p>Dizi, film, spor ve müzik üyeliklerinde en ucuz 1 aylık seçeneği bul. Her servisin resmi Türkiye fiyatı ile pazar yerlerindeki ilanları yan yana görürsün; her ilanda ne aldığın (resmi kod, kendi hesabına, kişiye özel profil, ortak hesap) ve ne kadar riskli olduğu yazar.</p>
+  <div class="stats" id="stats"></div>
+</section>
+
+<nav class="tabs" id="tabs" aria-label="Servisler"></nav>
+<div class="toolbar">
+  <input id="q" class="search-in" type="search" placeholder="İlan ara… (ör. 4K, kişiye özel, aile)" aria-label="Ara">
+  <select id="sort" aria-label="Sıralama">
+    <option value="asc">Sırala: Fiyat (artan)</option>
+    <option value="desc">Fiyat (azalan)</option>
+    <option value="safe">Önce güvenli olanlar</option>
+    <option value="sold">Çok satanlar</option>
+  </select>
+  <select id="durSel" aria-label="Süre">
+    <option value="1">Süre: 1 aylık</option>
+    <option value="all">Süre: Hepsi</option>
+    <option value="long">Süre: 3 ay ve üzeri</option>
+  </select>
+</div>
+<div class="chips" id="chips"></div>
+<div class="tabnote" id="tabnote" hidden></div>
+<div class="warn" id="warn" hidden></div>
+<div class="official" id="official" hidden></div>
+<section class="svcgrid" id="svcgrid" hidden></section>
+<h3 class="gtitle" id="gtitle" hidden></h3>
+<section class="grid" id="grid" aria-live="polite"></section>
+<button class="more" id="more" type="button" hidden>Daha fazla göster</button>
+<div class="empty" id="empty" hidden></div>
+<section class="others" id="others" hidden></section>
+
+<footer>
+  Resmi fiyatlar servislerin kendi Türkiye sayfalarından, ilanlar botlara açık Türk pazar yerlerinden otomatik toplanır ve birkaç saatte bir yenilenir; sayfa yeni veriyi her dakika kontrol eder. İlana tıklayınca satıcının kendi sayfası açılır; satın alma ve garanti satıcı ile pazar yeri arasındadır. Ortak hesap ve kişiye özel profil satışları servislerin kullanım koşullarına aykırı olabilir; hesap kapanırsa iade için pazar yerinin kurallarına bak.
+  <div id="srcline" style="margin-top:6px;"></div>
+  <div style="margin-top:8px;">Built by PolesTR · <a href="gizlilik.html">Gizlilik Politikası</a></div>
+</footer>
+<button id="topBtn" class="topbtn" type="button" aria-label="Sayfanın başına dön" hidden>↑</button>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = (u) => (/^https?:\/\//i.test(String(u || '')) ? esc(u) : '');
+const tl = (n) => (n == null ? '' : new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 2 }).format(n));
+const THEME_KEY = 'indirimim_theme';
+
+// Servisler: sekme sırası, marka renkleri. TOD ve beIN Sports Türkiye'de tek uygulamada (TOD) satılıyor.
+const SERVICES = [
+  { key: 'netflix', name: 'Netflix', icon: '🎬', c: ['#141414', '#e50914'] },
+  { key: 'hbomax', name: 'HBO Max', icon: '🟣', c: ['#0b1460', '#6d28d9'] },
+  { key: 'disney', name: 'Disney+', icon: '🏰', c: ['#081a4b', '#1f80e0'] },
+  { key: 'prime', name: 'Prime Video', icon: '📦', c: ['#0f171e', '#00a8e1'] },
+  { key: 'tod', name: 'TOD · beIN Sports', icon: '⚽', c: ['#1b0a33', '#8e2de2'] },
+  { key: 'ssport', name: 'S Sport Plus', icon: '🏀', c: ['#0a1f44', '#e30613'] },
+  { key: 'spotify', name: 'Spotify', icon: '🎧', c: ['#121212', '#1db954'] },
+  { key: 'applemusic', name: 'Apple Music', icon: '🍎', c: ['#2a0610', '#fa2d48'] },
+  { key: 'youtube', name: 'YouTube Premium', icon: '▶️', c: ['#1f1f1f', '#ff0000'] },
+];
+const SVC = Object.fromEntries(SERVICES.map((s) => [s.key, s]));
+// Ne satın alındığı ve riski: resmi kod hesabı senin bırakır; ortak hesapta hesap satıcınındır
+const KINDS = {
+  code: { icon: '🎟️', name: 'Resmi kod / kart', risk: 'safe', tip: 'Servisin kendi hediye kodu veya kartı: kendi hesabına girersin, hesap senin kalır. En güvenli seçenek.' },
+  own: { icon: '👤', name: 'Kendi hesabına', risk: 'mid', tip: 'Üyelik senin hesabına tanımlanır (yükseltme veya plana ekleme). Hesap senin; ama satıcının yöntemi servis kurallarına aykırı olabilir, üyelik süresinden önce bitebilir.' },
+  family: { icon: '👨‍👩‍👧', name: 'Aile planına davet', risk: 'mid', tip: 'Satıcının aile / duo planına eklenirsin. Kendi hesabını kullanırsın ama plan sahibi seni çıkarırsa üyelik biter; aynı adreste oturma kuralına aykırı olabilir.' },
+  profile: { icon: '🔐', name: 'Kişiye özel profil', risk: 'mid', tip: 'Satıcının hesabında yalnızca sana ait bir profil verilir. Hesap satıcınındır: şifre değişir veya hesap kapanırsa erişimin gider.' },
+  shared: { icon: '👥', name: 'Ortak hesap', risk: 'high', tip: 'Aynı hesabı birçok kişi kullanır. En ucuzu ama en riskli: ekran sınırı dolabilir, hesap kapanabilir.' },
+  account: { icon: '🗝️', name: 'Hazır hesap', risk: 'high', tip: 'Satıcı bir hesap verir (e-posta + şifre). Hesap satıcıya ait olabilir ve servis kurallarına aykırı olabilir; garanti süresine bak.' },
+};
+const RISK_NAME = { safe: 'Güvenli', mid: 'Dikkat', high: 'Riskli' };
+const RISK_ORDER = { safe: 0, mid: 1, high: 2 };
+const MK_COLORS = { 'GameSatış': '#ff6a00', 'İtemSatış': '#6d28d9', 'Hesap.com.tr': '#0ea5e9', 'ByNoGame': '#111827', 'Oyunfor': '#16a34a', 'GamsGo': '#7c3aed', 'Kopazar': '#1d4ed8' };
+const NOTES = {
+  all: 'Her servisin en ucuz resmi aylık fiyatı ve pazar yerlerindeki en ucuz ilanı. Bir servise dokun, tüm ilanlarını ve resmi planlarını gör.',
+  netflix: 'Netflix Türkiye\'de reklamlı plan yok. Pazar yerlerinde çoğunlukla "kişiye özel profil" (satıcının 4K hesabında sana ait bir profil) ve Netflix hediye kartı satılır.',
+  hbomax: 'HBO Max Türkiye\'de reklamlı temel, standart ve özel planlarla satılıyor; yeni abonelere ilk aylarda tanışma fiyatı uygulanabiliyor.',
+  disney: 'Disney+ Türkiye: reklamlı ve reklamsız planlar. Disney+ sitesi botlara kapalı olduğu için resmi fiyat elle girildi; güncel fiyatı resmi sitede kontrol et.',
+  prime: 'Prime Video, Türkiye\'de Amazon Prime üyeliğine dahildir (kargo avantajlarıyla birlikte). İlk 30 gün ücretsiz.',
+  tod: 'beIN Sports maçları Türkiye\'de TOD uygulamasında yayınlanır (beIN CONNECT, TOD\'a katıldı). TOD sitesi botlara kapalı olduğu için resmi fiyat gösterilemiyor; paket fiyatlarını resmi sitede kontrol et.',
+  ssport: 'S Sport Plus: aylık taahhütsüz paket veya yıllık tek çekim.',
+  spotify: 'Spotify Premium: bireysel, öğrenci, duo ve aile planları. Yeni kullanıcılara ilk aylar ücretsiz olabilir.',
+  applemusic: 'Apple Music: bireysel, öğrenci ve aile planları; yeni abonelere ilk ay ücretsiz.',
+  youtube: 'YouTube Premium: reklamsız video, arka planda oynatma ve YouTube Music. Premium Lite daha ucuzdur ama YouTube Music ve indirme içermez.',
+};
+
+let DATA = { official: {}, offers: [], markets: [], updated_at: '' };
+let TAB = 'all', KIND = '', MARKET = '', LIMIT = 48;
+
+// Resmi fiyat karşılaştırması için temel plan: en ucuz bireysel aylık plan (öğrenci, Lite, ek üye, yıllık, aile hariç)
+function basePlan(key) {
+  const o = DATA.official?.[key];
+  const ps = (o?.plans || []).filter((p) => !/öğrenci|lite|ek üye|yıllık|duo|aile/i.test(p.name));
+  return ps.length ? ps.reduce((a, b) => (b.price < a.price ? b : a)) : null;
+}
+// Bakiye kartı (ör. "250 TL Netflix hediye kartı"): süre yerine tutar yüklenir; kaç aylık temel plana yettiği hesaplanır
+const faceNum = (o) => Number(String(o.face || '').replace(/[^\d]/g, '')) || 0;
+function perMonth(o) {
+  if (o.months) return o.price / o.months;
+  const b = basePlan(o.svc), f = faceNum(o);
+  return b && f ? o.price / (f / b.price) : o.price;
+}
+function durOk(o) {
+  const d = $('durSel').value;
+  if (d === 'all') return true;
+  if (d === 'long') return (o.months || 0) >= 3;
+  return o.months === 1 || (!!o.face && !o.months);
+}
+function saveText(o) {
+  const b = basePlan(o.svc);
+  if (o.face && !o.months) {
+    const f = faceNum(o);
+    if (!f) return '';
+    const pct = Math.round((1 - o.price / f) * 100);
+    const cover = b ? ` · ≈ ${(f / b.price).toLocaleString('tr-TR', { maximumFractionDigits: 1 })} ay ${b.name}` : '';
+    if (pct >= 3) return `<div class="save good">Kart değerinden %${pct} ucuz${cover}</div>`;
+    if (pct <= -3) return `<div class="save bad">Kart değerinden %${-pct} pahalı${cover}</div>`;
+    return `<div class="save even">Kart değerine satılıyor${cover}</div>`;
+  }
+  if (!b || !o.months) return '';
+  const pm = perMonth(o);
+  const pct = Math.round((1 - pm / b.price) * 100);
+  const per = o.months !== 1 ? ` (aylık ${tl(pm)})` : '';
+  if (pct >= 3) return `<div class="save good">Resmi fiyattan %${pct} ucuz${per}</div>`;
+  if (pct <= -3) return `<div class="save bad">Resmi fiyattan %${-pct} pahalı${per}</div>`;
+  return `<div class="save even">Resmi fiyatla aynı${per}</div>`;
+}
+function durLabel(o) {
+  if (o.face && !o.months) return o.face.toLocaleUpperCase('tr');
+  if (!o.months) return 'SÜRE ?';
+  if (o.months === 12) return '1 YIL';
+  if (o.months < 1) return `${Math.round(o.months * 30)} GÜN`;
+  return `${o.months} AY${o.mguess ? '?' : ''}`;
+}
+function mkBadge(name) {
+  const c = MK_COLORS[name] || '#475569';
+  return `<span class="mk" style="background:${c}">${esc(String(name || '?').slice(0, 2).toLocaleUpperCase('tr'))}</span>`;
+}
+
+function filtered() {
+  const q = $('q').value.trim().toLocaleLowerCase('tr');
+  return (DATA.offers || []).filter((o) =>
+    (TAB === 'all' || o.svc === TAB) && durOk(o) && (!KIND || o.kind === KIND) && (!MARKET || o.market === MARKET)
+    && (!q || `${o.title} ${o.seller} ${o.market}`.toLocaleLowerCase('tr').includes(q)));
+}
+function sorted(list) {
+  const s = $('sort').value;
+  return [...list].sort((a, b) => {
+    if (s === 'desc') return perMonth(b) - perMonth(a);
+    if (s === 'safe') return (RISK_ORDER[KINDS[a.kind]?.risk] ?? 3) - (RISK_ORDER[KINDS[b.kind]?.risk] ?? 3) || perMonth(a) - perMonth(b);
+    if (s === 'sold') return (b.sold || 0) - (a.sold || 0) || perMonth(a) - perMonth(b);
+    return perMonth(a) - perMonth(b);
+  });
+}
+
+function renderTabs() {
+  const n = (k) => (DATA.offers || []).filter((o) => (k === 'all' || o.svc === k) && durOk(o)).length;
+  $('tabs').innerHTML = [['all', '📺 Tümü'], ...SERVICES.map((s) => [s.key, `${s.icon} ${s.name}`])]
+    .map(([k, label]) => `<button class="tab ${TAB === k ? 'active' : ''}" data-tab="${k}" type="button">${esc(label)} <span class="n">${n(k)}</span></button>`).join('');
+}
+function renderChips() {
+  const base = (DATA.offers || []).filter((o) => (TAB === 'all' || o.svc === TAB) && durOk(o));
+  const kinds = Object.keys(KINDS).filter((k) => base.some((o) => o.kind === k));
+  const mks = [...new Set(base.map((o) => o.market))];
+  let h = '';
+  if (kinds.length > 1) h += `<span class="chip-label">Ne alıyorsun:</span><button class="chip ${!KIND ? 'on' : ''}" data-kind="" type="button">Hepsi</button>`
+    + kinds.map((k) => `<button class="chip ${KIND === k ? 'on' : ''}" data-kind="${k}" type="button">${KINDS[k].icon} ${esc(KINDS[k].name)}</button>`).join('');
+  if (mks.length > 1) h += `${h ? '<span class="break"></span>' : ''}<span class="chip-label">Pazar yeri:</span><button class="chip ${!MARKET ? 'on' : ''}" data-market="" type="button">Hepsi</button>`
+    + mks.map((m) => `<button class="chip ${MARKET === m ? 'on' : ''}" data-market="${esc(m)}" type="button">${esc(m)}</button>`).join('');
+  $('chips').innerHTML = h;
+  $('chips').hidden = !h;
+}
+function renderOfficial() {
+  const box = $('official');
+  if (TAB === 'all') { box.hidden = true; return; }
+  const s = SVC[TAB], o = DATA.official?.[TAB], b = basePlan(TAB);
+  box.style.setProperty('--c2', s.c[1]);
+  const when = o?.checked_at ? new Date(o.checked_at).toLocaleDateString('tr-TR') : '';
+  const how = o?.how === 'manual' ? `Fiyat elle girildi (${when}).` : o?.how === 'bot' ? `Resmi siteden okundu (${when}).` : '';
+  const plans = (o?.plans || []).map((p) => `<div class="plan ${b && p === b ? 'base' : ''}"><b>${tl(p.price)}${p.was ? `<s>${tl(p.was)}</s>` : ''}</b>${esc(p.name)} · aylık${p.note ? `<i>${esc(p.note)}</i>` : ''}</div>`).join('');
+  const sub = plans
+    ? `Yeşil olan, ilanların karşılaştırıldığı en ucuz bireysel plan. ${how}${o?.note ? ' ' + o.note : ''}`
+    : (o?.note || 'Resmi fiyat şu an okunamadı; resmi siteden kontrol et.');
+  box.innerHTML = `<div class="oh"><b>${s.icon} ${esc(s.name)} resmi Türkiye fiyatı</b><small>${esc(sub)}</small></div>`
+    + (plans ? `<div class="plans">${plans}</div>` : '')
+    + (o?.url ? `<a class="ofgo" href="${safeUrl(o.url)}" target="_blank" rel="noopener">Resmi siteye git ↗</a>` : '');
+  box.hidden = false;
+}
+function renderSvcGrid() {
+  const g = $('svcgrid');
+  if (TAB !== 'all') { g.hidden = true; return; }
+  g.innerHTML = SERVICES.map((s) => {
+    const b = basePlan(s.key);
+    const offers = (DATA.offers || []).filter((o) => o.svc === s.key && durOk(o));
+    const best = offers.length ? offers.reduce((a, c) => (perMonth(c) < perMonth(a) ? c : a)) : null;
+    const pct = b && best ? Math.round((1 - perMonth(best) / b.price) * 100) : null;
+    return `<button class="svc" data-tab="${s.key}" type="button" style="--c1:${s.c[0]};--c2:${s.c[1]}">
+      <div class="band"><b>${esc(s.name)}</b><span>${s.icon}</span></div>
+      <div class="sbody">
+        <div>Resmi en ucuz<strong>${b ? tl(b.price) : '—'}</strong>${b ? esc(b.name) + ' / ay' : 'resmi sitede bak'}</div>
+        <div class="best">Pazar yerinde en ucuz<strong>${best ? tl(perMonth(best)) : '—'}</strong>${best ? esc(KINDS[best.kind]?.name || 'ilan') : 'bu sürede ilan yok'}</div>
+        <div class="sfoot ${pct > 0 ? '' : 'none'}">${pct > 0 ? `%${pct} daha ucuz · ` : ''}${offers.length} ilan · resmi planlar →</div>
+      </div></button>`;
+  }).join('');
+  g.hidden = false;
+}
+function card(o) {
+  const s = SVC[o.svc] || { name: o.svc, icon: '📺', c: ['#334155', '#64748b'] };
+  const k = KINDS[o.kind] || { icon: '❔', name: 'Türü belirsiz', risk: 'mid', tip: 'İlan başlığından ne satıldığı anlaşılamadı; satıcının açıklamasını oku.' };
+  const meta = [o.sold ? `${o.sold} satış` : '', o.rating ? `★ ${o.rating}` : '', o.stock ? `stok ${o.stock}${o.stock >= 50 ? '+' : ''}` : '', o.note || ''].filter(Boolean).join(' · ');
+  return `<a class="card" href="${safeUrl(o.url)}" target="_blank" rel="noopener nofollow">
+    <div class="cover" style="--c1:${s.c[0]};--c2:${s.c[1]}"><span class="sv">${esc(s.name)}</span><span class="dur">${durLabel(o)}</span><span class="ic">${s.icon}</span><span class="risk ${k.risk}">${RISK_NAME[k.risk]}</span></div>
+    <div class="body">
+      <h3 title="${esc(o.title)}">${esc(o.title)}</h3>
+      <button class="kind ${k.risk}" type="button" data-tip="${esc(k.tip)}">${k.icon} ${esc(k.name)}</button>
+      <div class="shop">${mkBadge(o.market)}<span>${esc(o.market)}${o.seller ? ' · ' + esc(o.seller) : ''}</span></div>
+      ${meta ? `<div class="meta">${esc(meta)}</div>` : ''}
+      <div class="pricebox"><div class="plabel">${o.face && !o.months ? esc(o.face) + ' bakiye için' : o.months ? durLabel(o).replace('?', '').toLocaleLowerCase('tr') + ' için' : 'fiyat'}</div><div class="price">${tl(o.price)}</div>${saveText(o)}</div>
+      <span class="go">Satıcıya git →</span>
+    </div></a>`;
+}
+function renderOthers() {
+  const box = $('others');
+  // Botla okunamayan siteler + okunan ama bu serviste şu an ilanı gelmeyen siteler (kategori bağlantısıyla)
+  const has = (m) => (DATA.offers || []).some((o) => o.market === m.name && o.svc === TAB);
+  const list = (DATA.markets || []).filter((m) => (TAB === 'all' ? m.status !== 'ok' : !!m.links?.[TAB] && (m.status !== 'ok' || !has(m))));
+  if (!list.length) { box.hidden = true; return; }
+  const s = SVC[TAB];
+  box.innerHTML = `<h3>Diğer pazar yerlerinde kendin bak${s ? ': ' + esc(s.name) : ''}</h3>
+    <p>Bu sitelerin ilanları şu an buraya taşınamıyor: bazıları botla okunmayı engelliyor ya da kullanım koşullarında yasaklıyor, bazılarında bu serviste okunabilen ilan yok. Bağlantı, sitenin ilgili sayfasını yeni sekmede açar.</p>
+    <div class="olinks">${list.map((m) => `<a class="olink" href="${safeUrl(TAB === 'all' ? m.home : m.links[TAB])}" target="_blank" rel="noopener nofollow"><b>${esc(m.name)}</b><span>${esc(m.status === 'ok' ? 'Bu servisteki ilanları şu an buraya gelmiyor' : m.note || '')}</span></a>`).join('')}</div>`;
+  box.hidden = false;
+}
+function render() {
+  renderTabs(); renderChips(); renderOfficial(); renderSvcGrid(); renderOthers();
+  $('tabnote').textContent = NOTES[TAB] || '';
+  $('tabnote').hidden = !NOTES[TAB];
+  const list = sorted(filtered());
+  $('warn').hidden = !list.some((o) => ['shared', 'account', 'profile'].includes(o.kind));
+  $('warn').innerHTML = '⚠️ <b>Ortak hesap, hazır hesap ve kişiye özel profil</b> ilanlarında hesap satıcınındır ve servisin kullanım koşullarına aykırı olabilir; hesap süre dolmadan kapanabilir. Satıcının puanına, satış sayısına ve garanti süresine bak. En güvenlisi 🎟️ resmi kod ya da servisin kendi sitesidir.';
+  const shown = list.slice(0, TAB === 'all' ? Math.min(LIMIT, 24) : LIMIT);
+  $('gtitle').hidden = TAB !== 'all' || !shown.length;
+  $('gtitle').textContent = `En ucuz ilanlar (${$('durSel').selectedOptions[0].text.replace('Süre: ', '').toLocaleLowerCase('tr')})`;
+  $('grid').innerHTML = shown.map(card).join('');
+  $('grid').hidden = !shown.length;
+  $('more').hidden = TAB === 'all' || list.length <= LIMIT;
+  const e = $('empty');
+  e.hidden = !!list.length;
+  if (!list.length) {
+    const any = (DATA.offers || []).some((o) => TAB === 'all' || o.svc === TAB);
+    e.textContent = any ? 'Bu filtrede ilan yok. Süreyi "Hepsi" yapmayı ya da diğer filtreleri kaldırmayı dene.'
+      : `Şu an ${TAB === 'all' ? 'hiçbir servis' : SVC[TAB].name} için okunabilen bir pazar yeri ilanı yok.${TAB !== 'all' ? ' Resmi fiyat yukarıda; aşağıdaki pazar yerlerine de kendin bakabilirsin.' : ''}`;
+  }
+  renderStats();
+}
+function ago(iso) {
+  if (!iso) return '';
+  const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+  if (m < 1) return 'az önce';
+  if (m < 60) return `${m} dk önce`;
+  const h = Math.round(m / 60);
+  return h < 48 ? `${h} sa önce` : `${Math.round(h / 24)} gün önce`;
+}
+function renderStats() {
+  const offers = DATA.offers || [];
+  const mk = new Set(offers.map((o) => o.market)).size;
+  const one = offers.filter((o) => o.months === 1).length;
+  $('stats').innerHTML = [`📺 ${SERVICES.length} servis`, `🏷️ ${offers.length} ilan · ${one} tanesi 1 aylık`, `🛒 ${mk} pazar yeri`, DATA.updated_at ? `🕒 ${ago(DATA.updated_at)} güncellendi` : '']
+    .filter(Boolean).map((s) => `<span class="stat">${esc(s)}</span>`).join('');
+  $('status').textContent = DATA.updated_at ? `${offers.length} ilan · ${ago(DATA.updated_at)}` : 'Veri bekleniyor';
+  const src = (DATA.markets || []).filter((m) => m.status === 'ok').map((m) => `<a href="${safeUrl(m.home)}" target="_blank" rel="noopener">${esc(m.name)}</a>`);
+  $('srcline').innerHTML = src.length ? `İlan kaynakları: ${src.join(', ')}.` : '';
+}
+
+async function load() {
+  try {
+    const r = await fetch('data/subs.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(String(r.status));
+    const d = await r.json();
+    if (d.updated_at && d.updated_at === DATA.updated_at) { renderStats(); return; }
+    DATA = { official: {}, offers: [], markets: [], ...d };
+    render();
+  } catch {
+    $('status').textContent = 'Veri yüklenemedi, tekrar denenecek';
+    if (!DATA.updated_at) { $('empty').hidden = false; $('empty').textContent = 'Veri henüz hazır değil. Birkaç dakika sonra sayfayı yenile.'; }
+  }
+}
+
+let toastTimer = 0;
+function toast(msg) {
+  document.querySelector('.toast')?.remove();
+  const t = Object.assign(document.createElement('div'), { className: 'toast', textContent: msg });
+  document.body.appendChild(t);
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.remove(), 4800);
+}
+function setTab(k) {
+  TAB = SVC[k] ? k : 'all'; KIND = ''; MARKET = ''; LIMIT = 48;
+  history.replaceState(null, '', TAB === 'all' ? location.pathname : '#' + TAB);
+  render();
+}
+
+$('tabs').addEventListener('click', (e) => { const b = e.target.closest('[data-tab]'); if (b) setTab(b.dataset.tab); });
+$('svcgrid').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-tab]'); if (!b) return;
+  setTab(b.dataset.tab);
+  window.scrollTo({ top: $('tabs').getBoundingClientRect().top + window.scrollY - 90, behavior: 'smooth' });
+});
+$('chips').addEventListener('click', (e) => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  if ('kind' in b.dataset) KIND = b.dataset.kind;
+  if ('market' in b.dataset) MARKET = b.dataset.market;
+  LIMIT = 48; render();
+});
+$('grid').addEventListener('click', (e) => {
+  const k = e.target.closest('.kind');
+  if (k) { e.preventDefault(); e.stopPropagation(); toast(k.dataset.tip); }
+});
+$('q').addEventListener('input', () => { LIMIT = 48; render(); });
+$('sort').addEventListener('change', render);
+$('durSel').addEventListener('change', () => { LIMIT = 48; KIND = ''; MARKET = ''; render(); });
+$('more').addEventListener('click', () => { LIMIT += 48; render(); });
+function applyTheme() {
+  const dark = localStorage.getItem(THEME_KEY) === 'dark';
+  document.body.classList.toggle('dark', dark);
+  $('themeBtn').textContent = dark ? '☀ Açık' : '🌙 Koyu';
+}
+$('themeBtn').addEventListener('click', () => { localStorage.setItem(THEME_KEY, document.body.classList.contains('dark') ? 'light' : 'dark'); applyTheme(); });
+applyTheme();
+window.addEventListener('scroll', () => { $('topBtn').hidden = window.scrollY < 500; }, { passive: true });
+$('topBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+const start = decodeURIComponent(location.hash.slice(1));
+if (SVC[start]) TAB = start;
+load();
+setInterval(load, 60_000); // sayfa açıkken veri her dakika kontrol edilir
+setInterval(renderStats, 30_000);
+</script>
+</body>
+</html>
