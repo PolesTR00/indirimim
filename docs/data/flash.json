@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T19:15:55.833Z",
+  "updated_at": "2026-12-14T19:20:54.685Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
+      "url": "https://yakaladin.com/firsat.php?id=20261214221906-c35e447f",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214221906-c35e447f.jpg",
+      "posted_at": "2026-12-14T22:19:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T19:20:43.821Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T19:20:54.679Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA Canlandırıcı Yüz Temizleme Köpüğü 150ml",
@@ -3435,23 +3452,6 @@
           "price": 228.95
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tardaş Organik Yeşil Mercimek",
-      "url": "https://www.amazon.com.tr/dp/B0FPFVY6T9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 105.5,
-      "image_url": "https://cdn4.telesco.pe/file/nZf1EXjn3j5HKFfphqb80OK6Fq7KxGKqeYgkmp0ZG9PLOkzGr1k90ARXNmibrfgtmJOb4H_m_g65te0O-h1FHjFnKXoG9LvxSqSYBBgXW0IkwDpzjYHR77ErtJgAl65YwnVE4W9NVg5SfNjkurD4WVnrSvnfHeBJvyuGeuLeU8t08FNWojVNRETGTayvM79u42myHKw7YgDQuXSdifFnbxxKXV3RFbPxMfoGLLnNr-bQ8R0UCSdGB5AHIobBO55vQEwo6053_A_Q-NDsKa7n4npQu4jXZfITCxjmtuTLo67X028prM3CVKH6jmmQF559H3x4a3iVwOPqBMMmnwjaig.jpg",
-      "posted_at": "2026-12-14T11:19:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 105.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3461,7 +3461,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T19:15:49.450Z"
+      "added_at": "2026-12-14T19:20:47.944Z"
     },
     {
       "store": "Hepsiburada",
@@ -3485,7 +3485,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T19:15:49.450Z"
+      "added_at": "2026-12-14T19:20:47.944Z"
     },
     {
       "store": "Amazon",
@@ -3493,7 +3493,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T19:15:49.450Z"
+      "added_at": "2026-12-14T19:20:47.944Z"
     },
     {
       "store": "Amazon",
@@ -3501,7 +3501,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T19:15:52.813Z"
+      "added_at": "2026-12-14T19:20:51.670Z"
     },
     {
       "store": "Hepsiburada",
@@ -3509,7 +3509,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T19:15:52.813Z"
+      "added_at": "2026-12-14T19:20:51.670Z"
     }
   ]
 }
