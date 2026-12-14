@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T06:46:04.183Z",
+  "updated_at": "2026-12-14T06:50:57.756Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
+      "url": "https://yakaladin.com/firsat.php?id=20261214094712-2d72a3b2",
+      "price": 3499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214094712-2d72a3b2.jpg",
+      "posted_at": "2026-12-14T09:47:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-14T06:50:44.660Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T06:50:57.748Z",
+          "price": 3499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Arko Men Tıraş Sonrası Kolonya",
@@ -3384,26 +3401,6 @@
         {
           "at": "2026-12-12T09:15:53.531Z",
           "price": 1038.15
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Arzum AR1189 Crust Mix Lite Stand Mikser 5L Kapasiteli…",
-      "url": "https://app.hb.biz/gmko5qL75PVY",
-      "price": 4291,
-      "image_url": "https://cdn4.telesco.pe/file/V8Dt4T074z0zzoX4PlNK0XMEn16GGwjOoIsZ7hVx0PBnOuVO3-913PmOKxV4B5pVfP09VWN6dQAwGj5_qPBL7qYXa40jUuMFSQvlfYcyoqSTlB1OWhYkZLT0xXuWZPkUBP1rQKWz1Ty5aDPAyAEQTIUpmFHSM9tW0OaSvYqmA7z9mUc1SX5QJl2h1jmZTySJP0yhKc5BHi2ZLNrcFuV2ywgX4Y3KQTbx1MDmjbRnqIDEYow1nrjAmE-yLMLLq55dWA5Wy-xsiF9QNCfyqdiN22GJs8G6RhztdiAwIVpM2NJJs8INMHsreSoPsyXGn7n6Sy7-dM03b_fZMVYuc1pvkQ.jpg",
-      "posted_at": "2026-12-12T09:14:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T09:15:50.521Z",
-      "coupon": {
-        "code": "ARZUM500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 4291
         }
       ]
     }
