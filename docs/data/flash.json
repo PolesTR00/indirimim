@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-14T13:05:52.866Z",
+  "updated_at": "2026-12-14T13:10:56.374Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/oEPYZxL11BRe",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/AeMeYvM3EDRTx0-EF-uXiOAkAh4cSNMspv8ahO1ViFQuqluOSRATIaL6h12NEcT4mR1loFxcAxRHD2O3G-o_wjQ2uZz6sVHXUJ92oW-UKvvZh6y0JO2pk5aH2jSWvzQa5PiQKrCH_Y0Ng72S91en8riEKfMzBus_1DFVx4YLxsQ45AdTq__To-060rdizmoPZHXxiMF6Z5NhmAx_naBm-8dxMmZdEPQLeti3gxGJUVkd6DmNYDJy7mB2Bks71MJo_iQFec-_PqvLgR1CzEO30axvw8iW4H01BSN9MTuEX8IuSAjfmOYAbWK_9jRNLdliWdHLElghn16K9qG8rqRE-g.jpg",
+      "posted_at": "2026-12-14T13:06:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T13:10:53.357Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T13:10:56.366Z",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "📣 Prime Üyelerine Özel: Mamaaura Ürünlerinde 2 Al 1…",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2NAMTS3772V7L?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/dQzvHsahomi8vR3-aRV5fYf7jxiyxdPm4ACB3uZDa7Ps20dUSwdNN6D1msayKLe5oPZa5vfTycUw4S1CMnUenhAjLsuuiU_W3dVOa0TZnjqnHRGhji9HjJtENOd4PRJ4120C-TpVBmt5r361m-aEsC08DxKznJGyzWuaG4NgNnDqfGXxCSFy2AhPJGPUW04nVSWkKyV2CT4z-xEG77x0ezq5RX7jSqkvw_PKyji0GgXWD7EEjooMo1NFkoQKygrZfs9LklTGapLuUFlcS6pnnVAUNQjrG-fyZRYGaJC-suiHYqNl_gFEgUoYTeL7pX4hzFE3M9v3mFcr_KE4lHCdFg.jpg",
+      "posted_at": "2026-12-14T13:06:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T13:10:49.980Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "📣 Prime Üyelerine Özel: Seçili Royal Canin mamalarda…",
@@ -3391,40 +3423,6 @@
         {
           "at": "2026-12-14T06:11:07.337Z",
           "price": 146
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Head & Shoulders Arındırma ve Parlaklık Kepeğe Karşı…",
-      "url": "https://www.amazon.com.tr/dp/B0DT9VS2Q1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99.33,
-      "image_url": "https://cdn4.telesco.pe/file/B1_uQ-POZpzcvMg-aZXWLqOtHLfWfSRNyqTfa_TqH6umRfdFBpgxjvMUzTuEc658ucOcAx89f7B5sSayhZVgF2sr8e_LtjRh_TB0eq02RluOPX1hHX8uQdofxDC8IlsKYR3T-weV1_76R4WacaKfr0O9Ze0K3CPiAuI8QXLUo8MCUlAkS3-E7s8Aw7hSAdsZvUozTzka6PPHAgzY8pLapzv6tOwUv4Exs25astQHNTm7vev8HMVr_QYo_P3P1CT6LdzwvvdzN9i3pi2poPIV97ml5hQGGWJ7Gf6HOqoQrjUst_EJU5xPJ6tQT60ktayoa2Zdc3mRAchLfS_1N5tEiQ.jpg",
-      "posted_at": "2026-12-14T06:08:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:11:04.326Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:11:07.337Z",
-          "price": 99.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B iO9 Rose Quartz Şarjlı/Elektrikli Diş Fırçası",
-      "url": "https://www.amazon.com.tr/dp/B0B5FNNZVK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 9999,
-      "image_url": "https://cdn4.telesco.pe/file/oyJjgbSBDZfz1XBWNOxV0KTEtSx83bqg3Zl8uO1VqU-p0K17-YZMH19E5ZP1PIclrb1KbvOdzWVbNcUQ-AwtOMQx1EHGsD_xyTV-PZvMABB-B-7Nx1Sl0yw4Y_uokMHQGK2DSmBVsK5CGDcUJ9w6RfNtwIRQGD0fC2COkwPD69IW3rYNCaXMThvhLIiTNZn0y-7wOXROl5DbFwLUEOEXvLEenKiGE0SBBUBXoGa5nOVeGAMm_T8df29IFyW62E2xL5UWvWl3K_3jGvDqYXE4PbRzcFuV37EuL7nPApjfTVqXiSBwYILh7XixOmiEegdVtHQ7-Rmvkl1iI3PISpB4Mg.jpg",
-      "posted_at": "2026-12-14T06:08:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:11:04.326Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:11:07.337Z",
-          "price": 9999
         }
       ]
     }
