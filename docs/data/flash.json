@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T06:50:57.756Z",
+  "updated_at": "2026-12-14T06:55:49.385Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI CYBORG 15 B13WFKG-494XTR Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0FW4QYZS6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 74529,
+      "image_url": "https://cdn4.telesco.pe/file/C6xedvxj2Zes6oK6ly0zYW6TU8BVkCD1xwFjS0-6jYnZufFCg4El3YSRT-944UAlq9SBwfe5Nlwpt6iujLxTCJKpJ2vmW8EFeEgXnM6a40HZwumqbyMNvmdAOK-ywQVTuP4MbSQqqJFkL6hweO_t9u1XzKEj2sVb85cv9hTiRGxiI94hP085C7CTx0Jb3sH2-wtt8uim4UQDa4zOxx4erc4Mv695po2TPD1W7g4aF6dqxIjMIOTSuxN_uq50CBIK-w8TifXcpzBIJaxirWWKVJhYRpor6ucnF4sy44x4LinMANaEuKxKEHS6g0naIqfBP_Exu3udb5lmCsM8wq2MWQ.jpg",
+      "posted_at": "2026-12-14T06:50:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T06:55:46.367Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T06:55:49.377Z",
+          "price": 74529
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-12T09:15:53.531Z",
           "price": 987.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JJIMIKE JJORIGINAL SBD 551 NOOS Jean Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0BHXJ2F8W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1038.15,
-      "image_url": "https://cdn4.telesco.pe/file/CAwwJndgS0Y5shHRbvh_c8-1b7icBXkBk5SDOUQHq0cEJMG2DTBzjR-CWGEnwVyQO9tbuC5JGS69qHqizAN2XGfKSejBy9oDrndRPdjPL2KCLAZmbMPYr1_IRLX-25o3H0p2DJe002dRijLty8LTXXS4mmw0Hp36J4e_hVdKdtRfhxjwBOE0wB3RWMw1l6-Lv7cVyuIgk-hixXzo-JlaUk06rm1qR9hVRQAWDovTall_bk6wyk_rzbdOGEfEK8duJLQjpFclF8f3zdAJZZr_qSlbp088egJtPZvmniV51iv9mbcjUA8Ri780YDmlfxNZ0Lnr_qo-sxueZHBbLtqaPg.jpg",
-      "posted_at": "2026-12-12T09:12:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T09:15:50.521Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 1038.15
         }
       ]
     }
