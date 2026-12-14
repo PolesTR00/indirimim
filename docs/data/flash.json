@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-14T08:01:15.597Z",
+  "updated_at": "2026-12-14T08:05:48.447Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Komili Ayçiçek Yağı Pet Şişe 1 Lt",
+      "url": "https://www.amazon.com.tr/dp/B08TNLGXV3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 114.9,
+      "image_url": "https://cdn4.telesco.pe/file/OfatgsGPAXnSaUtlLbolNAchI_8BEt7zUOKCSypP_i0UAlH_Dpht3dJM_58-TQFTsowU8v0hd5uxLEGH38nohYjTxNiHFsJXeXIWCy4NTZ1GWQSHBonHEVgt9Jv_NvZRHHzTDsrp-BrILY1YBpkovk7i-qDGTZV0x4SuZ-wc-9je8LNQxTLRYyMLiomPMxUCU5ISlz5rie3pvwRLHwpBjZbHTq-fE-RUxxcOUblWln8TZhB33LJG8uTuLs9HxT5CSyoaZs6N8HWq9OBn8uq54_jzqIt97BUyWOxIEq5pRgNltAEZTfdOb7bTUabh3SeZaE9Sg7pd6_3AkBZvk04g1g.jpg",
+      "posted_at": "2026-12-14T08:02:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:05:45.438Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:05:48.442Z",
+          "price": 114.9
+        }
+      ]
+    },
+    {
+      "store": "Teknosa",
+      "title": "Epson EcoTank L5290 Fotokopi Faks Tarayıcı Wifi Direkt…",
+      "url": "https://publicis.link/tek-4290-p8265im",
+      "price": 9997,
+      "image_url": "https://cdn4.telesco.pe/file/Nyif9xvMi-GjJNhw8CoWrJMfyn14F-OB0prVYMUuKLSTD71sNjzaYiuoP9TWWDuEEIkv8z2Y3HGP6wnGu3yrcY37pLEy1mhD8-uF4ULAwPHLkXTyghhcujNrgBWgbRAWLV95kFEbA4UXC_OYr5avZIZzr9jeURfAEXJZg-PeZFkMx9pbeQ2WmPuAoJPRIvJbq7s9HgT5fvUk1wFJznEyLQk9xvXlY_2snjvCB0Z0cUtExR2WN-CQKq8D0a8GviPkL5Vq3EBck2PvXMKdFtFE41nSsh16LSu3qDjF2TzDGCVcPn8WhU9apUJluYjNTa78I0NdQpQ6GCg0L0jIgnnTVQ.jpg",
+      "posted_at": "2026-12-14T08:03:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:05:45.438Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T08:05:48.442Z",
+          "price": 9997
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/kwtvjJ39yPy1",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/I3aiGQ9tK5rGHyJ_YZ40HcDItS6YzVLW0Vmrj5HiQ-5ORllqMn8OyrOUCLrK6YM3YwaRSRu15--IrNv--qTOlQbDuBtRbNB_IrbP2sD99_Hmknpc8QMFsc6kN1ejnKfhGyuBuB5OiYYCr1DTKmzDtz-y2JTXj4Lj8NDURIruQ0UhX4WK94PPRkyFrDkXA1Zs3TTqD95iAr3G4WScPMaU8ab7Mwj850a3U9B93pJFH7lJS9bViWJa4AZAN2uMKCz9JrfHnEueBI5wDBIFh5x6tdE0c5jgrO3dJRERfN7LQrCJH_uIYe94DeTNdy1YWdN1_EHCj-QnUFfxs7vqtXzkIw.jpg",
+      "posted_at": "2026-12-14T08:04:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T08:05:45.438Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T08:05:48.442Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS Eye Care VA24DQFR",
@@ -3353,57 +3407,6 @@
         {
           "at": "2026-12-12T13:01:20.938Z",
           "price": 17265
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo LOQ 15IRX10 Notebook",
-      "url": "https://www.amazon.com.tr/dp/B0GLNZGLY3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 56049.05,
-      "image_url": "https://cdn4.telesco.pe/file/MfrySebREmD8Ita8is_av_4J3mOQ8Y2xkrJ9sJkr6oiRm_AApRO25goNbJorvlqSzAcsf-xA7uMpib5fAAxZQsWXR6zfcPr0lAxhFD_iJi5Yv08COXGCt8xcngdVIPSS2buoO_EEWDD3z35-VicWFqbYgm48d2YTA5gRSzSV-PUsfk0PmCkCiMarX7ih9CFj3CeD_3alQm1diR2JBIaEH82azPolpjn6Zz6aK0tQJH_je8fRhRKryhJ3OvFQDSR121SfufQzWPR_JxhCOl8HVcdNGc2pfgpVt9x9vLjV6PFLVXxi9lcFg5jwso9nHhbEs8xVxxM97KMKI0_YgfjfrA.jpg",
-      "posted_at": "2026-12-12T12:56:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T13:01:17.924Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T13:01:20.938Z",
-          "price": 56049.05
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS TUF Gaming A16-FA607NUQ-RL048 Gaming Dizüstü…",
-      "url": "https://www.amazon.com.tr/dp/B0GGQQW1KQ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 45695,
-      "image_url": "https://cdn4.telesco.pe/file/P1dhw39ICqcpsouVNQVUifrLgqrShd12Qcj1uhlQucskNbAPYfkbIemATxWypkj3sEbaYT89_9PMEXRK69snj2b_0rOKlLOnp7172vSXnsdouFBXIK7yTw4eHuSPo_21Utj8jcl0Uai81Xe6TF9HZLjeucY-d2eZjMKiorIiGj1SsNoXXSu3TyKreu50FbWXdHSu2niu66nKmXFBTkxfE8p97sEeOfG09ewrrTlpRqpVBD4m8_NwkaBc3z1MGlM0tsqBfqTMmRA5GQtDtyn3XvvBaptBd5nlPnTapkxR76NkUr50w3WM0hbV95_Q1VxtlD77OpLwjTlWCo9fqPgorw.jpg",
-      "posted_at": "2026-12-12T12:57:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T13:01:17.924Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T13:01:20.938Z",
-          "price": 45695
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
-      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1910.32,
-      "image_url": "https://cdn4.telesco.pe/file/uiaRfDrZ1RhkGxS95qBF4pm-h7ML5vrDdYvoqLI1ZOsTXsje5TFjsW0cbU7XZRBldVPZUFeqeMYTR89s_GPu8msDw2oPmrGtsqVdyR9P20vTXfIFY_aVGDBuiKMLMIP8htJyxcOeSmbzhgYHgk5hMfFUJMy-ubawXSKwQlvmNevBIV-AeBi69j4HN4SV4U_l9xODiIZ1r-OqcJ-hwQGaPOERtbjvXnMtvjHQP9umsfbfRE4ulDN27zIjEbAXn5OLXyWivevkgkScepjtFRkRl_qEoTlirAh8eJrBqjU7njIYoC8yr1kEgtcwlpJXgQng9m0ScTyF3j7HzBSP7MF0rA.jpg",
-      "posted_at": "2026-12-12T12:48:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T12:50:49.587Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:50:52.598Z",
-          "price": 1910.32
         }
       ]
     }
