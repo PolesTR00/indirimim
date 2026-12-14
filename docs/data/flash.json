@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T10:15:57.026Z",
+  "updated_at": "2026-12-14T10:20:54.434Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ONLY ONLFOODIE LIFE REG S/S TOP BOX JRS Tişört Kadın",
+      "url": "https://www.amazon.com.tr/dp/B0CPM5C51Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 317,
+      "image_url": "https://cdn4.telesco.pe/file/aReiSpdDcliPRG8McfEEPTWl_0po-jMcJ8klvR2ELMJ56lVjdmc8erxIRyLflpEvECyFvIKBWrCTLzCHPZ0MOeNqLKv9vP4U_YwEoWrlyFgwCVHSvbo0JqUFuu1-GtoqOayrqhEEjYMWxpxAWE9RX-8NM15lEaqW9ibkcZDnE7AP7Lyr79olDydLdfNndH5UX30grlz1mz4MMNqD_smUVryPxfrHo4TDBanbL-NXf2N5sWQbLcF0oaB6KEYVoytE2Nta7VmVbZ_YXmE1Gv4NhGlYzTbL-9nauvvRjUr3hbHpkitH6ucdBJVm0Q2XNhc9mn6W6IOM61CWCp51if6wdw.jpg",
+      "posted_at": "2026-12-14T10:15:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T10:20:51.421Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:20:54.429Z",
+          "price": 317
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Finish Quantum 40 Kapsül Bulaşık Makinesi Deterjanı…",
@@ -3404,26 +3421,6 @@
         {
           "at": "2026-12-12T15:40:54.047Z",
           "price": 47499.05
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Puretex Yüzey Temizlik Havlusu Pembe Çiçekler 6X100",
-      "url": "https://app.hb.biz/coZ6vYBLo2t7",
-      "price": 333,
-      "image_url": "https://cdn4.telesco.pe/file/WnyByLyvb3KSkEwVfJ9IHxyEDVU6PnDyUZxYo909Sqn5d0LrEfa5Z4Z7OWjdcz0-LFRJ8sbsSn8eVHO-SDfE8r0INaNcy8bhNqxBXSWB2SaFS8eR6xZOIXHpb1fKnG4FZawZORkKWfqIEJ0N8EclffMio057nmbeO5sE9lmmRPzGQQGt8jEB7l6qSaq5KcoMDFmnIHoldWuKIJzMUlwDuqw9zK-FntlE6eQkJ_U0K-J_O19oM_cJHZLzlkEkNNCw66FS1kLXSwujaxme1KfBZJj074ov3xd__vLzKQIVKvveG-qZ7Sww3efZPoB3OyXTUQpV-hZYq92ObFfs-Gg7Mw.jpg",
-      "posted_at": "2026-12-12T15:30:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T15:35:47.319Z",
-      "coupon": {
-        "code": "TEMİZ100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-12T15:35:50.334Z",
-          "price": 333
         }
       ]
     }
