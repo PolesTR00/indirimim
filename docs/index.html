@@ -36,6 +36,10 @@
   .tabs { display:flex; gap:8px; padding:12px 20px 0; flex-wrap:wrap; }
   .tab { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:8px 16px; font-size:14px; font-weight:600; cursor:pointer; color:var(--head); }
   .tab.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+  /* Ayrı sayfaya giden menü bağlantısı (.tab değil: sekme değiştirme koduna karışmaz) */
+  .tab-link { display:inline-flex; align-items:center; gap:6px; border-radius:999px; padding:8px 16px; font-size:14px; font-weight:700; text-decoration:none; color:#fff; background:linear-gradient(90deg,#6d28d9,#db2777); box-shadow:0 4px 12px rgba(109,40,217,.3); }
+  .tab-link:hover { filter:brightness(1.08); }
+  .tab-link .new { font-size:10px; font-weight:800; background:#fff; color:#db2777; border-radius:999px; padding:1px 6px; }
   .ofilters { display:flex; gap:8px; flex-wrap:wrap; padding:10px 20px 0; align-items:center; }
   .ofilters input, .ofilters select { padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; }
   [hidden] { display:none !important; }
@@ -121,7 +125,7 @@
     #status { font-size:12px; width:100%; text-align:center; }
     .slogan { font-size:16px; letter-spacing:.18em; padding:10px 8px; }
     .tabs { padding:10px 12px 0; }
-    .tab { padding:10px 14px; min-height:40px; }
+    .tab, .tab-link { padding:10px 14px; min-height:40px; }
     .section-title { margin:16px 12px 8px; font-size:16px; }
     .toolbar { padding:6px 12px 18px; gap:8px; }
     .toolbar .search-in { min-width:0; flex:1 1 100%; min-height:44px; }
@@ -168,6 +172,7 @@
 <nav class="tabs">
   <button class="tab" data-tab="outlet" type="button">Outlet ve Teşhir Ürünler</button>
   <button class="tab active" data-tab="flash" type="button">Anlık Fırsatlar</button>
+  <a class="tab-link" href="oyun.html">🎮 Oyun Pazarı <span class="new">YENİ</span></a>
 </nav>
 <div id="outletView" hidden>
   <button class="back-btn" data-back type="button"><span class="arrow" aria-hidden="true">&#8592;</span> Geri</button>
@@ -507,7 +512,9 @@ const HERO_LINES = [
 let heroIdx = 0;
 setInterval(() => { heroIdx = (heroIdx + 1) % HERO_LINES.length; $('heroLine').textContent = HERO_LINES[heroIdx]; }, 6000);
 updateFavCount();
-refresh().catch(() => { $('status').textContent = 'Veri alınamadı'; });
+// Oyun Pazarı sayfasındaki "Outlet ve Teşhir Ürünler" bağlantısı index.html#outlet ile gelir; diğer her durumda eskisi gibi Anlık Fırsatlar açılır
+if (location.hash === '#outlet') show('outlet', false);
+else refresh().catch(() => { $('status').textContent = 'Veri alınamadı'; });
 setInterval(() => refresh().catch(() => {}), 60000);
 </script>
 </body>

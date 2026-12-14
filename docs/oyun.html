@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap&subset=latin-ext" rel="stylesheet">
+<title>Oyun Pazarı – Key, Cüzdan Bakiyesi ve İndirim Takvimi | İndirim Tech</title>
+<meta name="description" content="Oyun key'leri, Steam / PSN / Xbox cüzdan bakiyeleri ve abonelikler için en ucuz mağazayı bul. Kodun hangi bölgede etkinleştiğini gör, indirim takvimini takip et.">
+<style>
+  :root { --bg:#f4f6f9; --card:#fff; --text:#1f2937; --muted:#6b7280; --head:#374151; --line:#e5e7eb; --soft:#f8fafc; }
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  body { margin:0; font-family:Inter,system-ui,sans-serif; background:var(--bg); color:var(--text); }
+  a { color:inherit; }
+  img { max-width:100%; }
+  h1, h2, h3, p, div, span { overflow-wrap:anywhere; }
+
+  /* Başlık: ana sayfayla aynı marka ve gradyan */
+  header { position:sticky; top:0; z-index:5; color:#fff; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; background:linear-gradient(120deg,#0f172a 0%,#1e3a8a 55%,#7c3aed 100%); box-shadow:0 4px 18px rgba(30,58,138,.25); }
+  .brand { font-family:Montserrat,Inter,system-ui,sans-serif; margin:0; display:flex; flex-direction:column; line-height:1.1; text-decoration:none; color:#fff; }
+  .brand-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .brand-main { font-size:22px; font-weight:800; letter-spacing:.08em; }
+  .brand-credit { margin-left:10px; font-family:"Segoe Script","Segoe Print",Allura,cursive; font-style:italic; font-size:14px; color:#f97316; white-space:nowrap; }
+  .brand-slogan { font-size:12px; font-weight:500; font-style:italic; letter-spacing:.14em; opacity:.85; margin-top:3px; }
+  .hright { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .hbtn { background:#fff; color:#1f2937; border:0; border-radius:8px; padding:7px 12px; font-weight:600; cursor:pointer; font-size:13px; display:inline-flex; align-items:center; gap:6px; text-decoration:none; font-family:inherit; }
+  .hbtn.cal { background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; box-shadow:0 4px 12px rgba(239,68,68,.35); }
+  .hbtn .count { background:#fff; color:#dc2626; border-radius:999px; padding:0 7px; font-size:12px; }
+  .regsel { border:0; border-radius:8px; padding:7px 10px; font-weight:600; font-size:13px; background:#fff; color:#1f2937; cursor:pointer; font-family:inherit; }
+  #status { font-size:12px; opacity:.85; }
+
+  /* Sitenin ana başlıkları (ana sayfadaki sekmelerle aynı görünüm) */
+  .sitenav { display:flex; gap:8px; padding:12px 20px 0; flex-wrap:wrap; }
+  .navtab { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:8px 16px; font-size:14px; font-weight:600; color:var(--head); text-decoration:none; }
+  .navtab:hover { border-color:#94a3b8; }
+  .navtab.here { background:linear-gradient(90deg,#f97316,#ef4444); border-color:transparent; color:#fff; cursor:default; }
+  body.dark .navtab { background:#161d33; color:#e5e7eb; border-color:#334155; }
+  body.dark .navtab.here { background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; border-color:transparent; }
+
+  /* Karşılama alanı */
+  .hero { margin:14px 20px 0; padding:22px 24px; border-radius:18px; color:#fff; background:linear-gradient(120deg,#1e1b4b 0%,#6d28d9 45%,#db2777 100%); box-shadow:0 10px 30px rgba(109,40,217,.3); position:relative; overflow:hidden; }
+  .hero::after { content:"🎮"; position:absolute; right:18px; top:6px; font-size:90px; opacity:.13; transform:rotate(-12deg); pointer-events:none; }
+  .hero h2 { margin:0 0 6px; font-size:24px; font-family:Montserrat,Inter,sans-serif; letter-spacing:.02em; }
+  .hero p { margin:0; opacity:.95; font-size:14px; max-width:720px; line-height:1.5; }
+  .stats { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .stat { background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:5px 12px; font-size:12px; font-weight:600; }
+  .live { display:flex; gap:10px; overflow-x:auto; margin-top:14px; padding-bottom:2px; }
+  .live-item { flex:0 0 auto; display:flex; align-items:center; gap:8px; background:rgba(15,23,42,.35); border:1px solid rgba(255,255,255,.2); border-radius:12px; padding:8px 12px; font-size:13px; cursor:pointer; color:#fff; font-family:inherit; }
+  .live-item b { font-weight:700; }
+  .dot { width:8px; height:8px; border-radius:50%; background:#22c55e; flex:0 0 auto; animation:ping 1.6s infinite; }
+  .dot.soon { background:#60a5fa; animation:none; }
+  @keyframes ping { 0% { box-shadow:0 0 0 0 rgba(34,197,94,.7); } 70% { box-shadow:0 0 0 8px rgba(34,197,94,0); } 100% { box-shadow:0 0 0 0 rgba(34,197,94,0); } }
+
+  /* Kategori sekmeleri ve araç çubuğu */
+  .tabs { display:flex; gap:8px; padding:14px 20px 0; overflow-x:auto; scrollbar-width:thin; }
+  .tab { flex:0 0 auto; border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:8px 14px; font-size:14px; font-weight:600; cursor:pointer; color:var(--head); display:inline-flex; gap:6px; align-items:center; font-family:inherit; }
+  .tab .n { font-size:11px; background:#eef2ff; color:#4338ca; border-radius:999px; padding:1px 7px; }
+  .tab.active { background:linear-gradient(90deg,#f97316,#ef4444); border-color:transparent; color:#fff; }
+  .tab.active .n { background:rgba(255,255,255,.25); color:#fff; }
+  .toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; padding:12px 20px 4px; }
+  .search-in, .toolbar select { padding:8px 10px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; color:var(--text); font-family:inherit; }
+  .search-in { min-width:220px; flex:1 1 220px; max-width:420px; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; padding:6px 20px 0; }
+  .chip { border:1px solid #cbd5e1; background:#fff; border-radius:999px; padding:6px 12px; font-size:13px; white-space:nowrap; cursor:pointer; color:var(--head); font-family:inherit; }
+  .chip.on { background:var(--head); border-color:var(--head); color:#fff; }
+  .chip-label { font-size:12px; color:var(--muted); align-self:center; margin-right:2px; }
+  .break { flex-basis:100%; height:0; }
+  .tabnote { margin:10px 20px 0; padding:10px 14px; border-radius:12px; background:#eff6ff; border:1px solid #bfdbfe; color:#1e3a8a; font-size:13px; line-height:1.45; }
+
+  /* Ürün kartları */
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; padding:14px 20px 10px; }
+  .card { background:var(--card); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 1px 3px rgba(0,0,0,.08); cursor:pointer; transition:transform .2s ease, box-shadow .2s ease; border:1px solid transparent; text-align:left; padding:0; font:inherit; color:inherit; text-decoration:none; }
+  .card:hover, .card:focus-visible { transform:translateY(-4px); box-shadow:0 14px 28px rgba(15,23,42,.16); border-color:#c7d2fe; outline:none; }
+  .cover { position:relative; aspect-ratio:16/9; background:#0f172a; overflow:hidden; }
+  .cover img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .3s ease; }
+  .card:hover .cover img { transform:scale(1.05); }
+  .gift { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between; padding:12px 14px; color:#fff; }
+  .gift .gb { font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:15px; letter-spacing:.03em; text-shadow:0 1px 2px rgba(0,0,0,.3); padding-right:40px; }
+  .gift .gf { font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:30px; text-shadow:0 2px 6px rgba(0,0,0,.35); }
+  .gift .gchip { position:absolute; right:12px; top:12px; width:34px; height:26px; border-radius:6px; background:linear-gradient(135deg,#fde68a,#f59e0b); opacity:.9; }
+  .gift .gflag { position:absolute; right:12px; bottom:10px; font-size:26px; }
+  .ph { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; padding:12px; color:#fff; font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:17px; background:linear-gradient(135deg,#312e81,#7c3aed); }
+  .tags { position:absolute; left:8px; top:8px; display:flex; gap:5px; flex-wrap:wrap; }
+  .tag { font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px; background:rgba(15,23,42,.78); color:#fff; }
+  .tag.disc { background:linear-gradient(90deg,#f97316,#ef4444); }
+  .tag.rank { background:#fbbf24; color:#1f2937; }
+  .body { padding:10px 12px 12px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .card h3 { font-size:14px; margin:0; line-height:1.3; min-height:36px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .region { align-self:flex-start; display:inline-flex; align-items:center; gap:5px; font-size:11.5px; font-weight:600; padding:3px 8px; border-radius:999px; border:1px solid var(--line); background:var(--soft); color:var(--head); cursor:help; font-family:inherit; }
+  .region.yes { border-color:#86efac; background:#f0fdf4; color:#166534; }
+  .region.maybe { border-color:#fcd34d; background:#fffbeb; color:#92400e; }
+  .region.no { border-color:#e5e7eb; background:#f3f4f6; color:#6b7280; }
+  .pricebox { margin-top:auto; }
+  .plabel { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+  .price { font-size:20px; font-weight:800; color:#b91c1c; line-height:1.1; }
+  .ptry { font-size:12px; color:var(--muted); }
+  .strike { text-decoration:line-through; color:var(--muted); font-size:12px; margin-left:4px; font-weight:500; }
+  .shop { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--muted); min-width:0; }
+  .shop span { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .logo { width:20px; height:20px; border-radius:5px; flex:0 0 auto; object-fit:contain; background:#fff; }
+  .ini { display:inline-flex; align-items:center; justify-content:center; font-size:10px; font-weight:800; color:#fff; }
+  .empty { margin:20px; padding:24px; text-align:center; color:var(--muted); background:var(--card); border-radius:16px; }
+  .more { display:block; margin:6px auto 20px; padding:10px 22px; border-radius:999px; border:2px solid var(--head); background:#fff; color:var(--head); font-weight:700; cursor:pointer; font-size:14px; font-family:inherit; }
+
+  /* Topluluk fırsatları (HotUKDeals) */
+  .deal .cover { aspect-ratio:1/1; background:#fff; }
+  .deal .cover img { object-fit:contain; padding:8px; }
+  .tag.temp { background:linear-gradient(90deg,#f97316,#dc2626); }
+  .tag.temp.cold { background:#3b82f6; }
+
+  /* Diyaloglar */
+  dialog { border:0; border-radius:18px; padding:0; width:min(760px, calc(100% - 24px)); max-height:min(88vh, 900px); box-shadow:0 20px 60px rgba(0,0,0,.35); background:var(--card); color:var(--text); }
+  dialog::backdrop { background:rgba(15,23,42,.55); }
+  .dhead { position:sticky; top:0; z-index:2; display:flex; gap:14px; align-items:center; padding:14px 16px; background:var(--card); border-bottom:1px solid var(--line); }
+  .dthumb { width:120px; aspect-ratio:16/9; border-radius:10px; overflow:hidden; position:relative; flex:0 0 auto; background:#0f172a; }
+  .dthumb img { width:100%; height:100%; object-fit:cover; }
+  .dthumb .gift { padding:8px; } .dthumb .gift .gf { font-size:18px; } .dthumb .gift .gb { font-size:11px; padding-right:24px; } .dthumb .gift .gchip { width:20px; height:15px; top:8px; right:8px; } .dthumb .gift .gflag { font-size:16px; right:8px; bottom:6px; } .dthumb .ph { font-size:12px; }
+  .dtitle { flex:1; min-width:0; }
+  .dtitle h2 { margin:0 0 6px; font-size:18px; line-height:1.25; }
+  .dmeta { display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:12px; color:var(--muted); }
+  .x { background:var(--soft); border:1px solid var(--line); color:var(--text); width:36px; height:36px; border-radius:50%; cursor:pointer; font-size:18px; flex:0 0 auto; }
+  .dbody { padding:12px 16px 18px; }
+  .dfilters { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin-bottom:10px; }
+  .chk { display:inline-flex; align-items:center; gap:6px; font-size:13px; background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:6px 10px; cursor:pointer; }
+  .regioninfo { margin:0 0 12px; padding:10px 12px; border-radius:12px; font-size:13px; line-height:1.45; background:#f0f9ff; border:1px solid #bae6fd; color:#0c4a6e; }
+  .offers { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+  .offer { display:grid; grid-template-columns:28px 40px 1fr auto; gap:10px; align-items:center; padding:10px 12px; border:1px solid var(--line); border-radius:14px; background:var(--card); }
+  .offer.top { border:2px solid #f97316; background:linear-gradient(90deg,rgba(249,115,22,.07),transparent 60%); }
+  .offer.dim { opacity:.55; }
+  .rk { font-weight:800; color:var(--muted); text-align:center; }
+  .offer.top .rk { color:#f97316; }
+  .olog { width:40px; height:40px; border-radius:10px; object-fit:contain; background:#fff; border:1px solid var(--line); padding:4px; }
+  .olog.ini { font-size:14px; border:0; padding:0; }
+  .oname { font-weight:700; font-size:15px; display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .best-badge { font-size:10.5px; font-weight:800; color:#fff; background:linear-gradient(90deg,#f97316,#ef4444); border-radius:999px; padding:2px 8px; }
+  .osub { display:flex; gap:6px; flex-wrap:wrap; margin-top:4px; font-size:12px; color:var(--muted); align-items:center; }
+  .coupon { font-family:ui-monospace,monospace; font-size:11.5px; font-weight:700; color:#15803d; background:#ecfdf5; border:1px dashed #15803d; border-radius:6px; padding:2px 6px; cursor:pointer; }
+  .oprice { text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:4px; }
+  .oprice .price { font-size:19px; }
+  .go { display:inline-flex; align-items:center; gap:5px; text-decoration:none; font-size:13px; font-weight:700; color:#fff; background:linear-gradient(90deg,#f97316,#ef4444); padding:7px 12px; border-radius:9px; white-space:nowrap; box-shadow:0 4px 12px rgba(239,68,68,.25); }
+  .go:hover { filter:brightness(1.08); }
+  .dfoot { margin-top:14px; font-size:12px; color:var(--muted); line-height:1.5; }
+  .dfoot a { color:#4338ca; }
+
+  /* İndirim takvimi */
+  .calsec h3 { margin:16px 0 8px; font-size:15px; display:flex; align-items:center; gap:8px; }
+  .calsec .n { font-size:11px; background:#eef2ff; color:#4338ca; border-radius:999px; padding:1px 8px; }
+  .ev { display:grid; grid-template-columns:auto 1fr auto; gap:12px; align-items:center; padding:12px; border-radius:14px; border:1px solid var(--line); background:var(--card); margin-bottom:8px; }
+  .ev.active { border-left:5px solid #22c55e; }
+  .ev.soon { border-left:5px solid #3b82f6; }
+  .ev.past { opacity:.6; border-left:5px solid #9ca3af; }
+  .evdate { width:58px; text-align:center; border-radius:12px; overflow:hidden; border:1px solid var(--line); background:var(--soft); }
+  .evdate .m { background:#ef4444; color:#fff; font-size:11px; font-weight:800; padding:3px 0; text-transform:uppercase; letter-spacing:.06em; }
+  .evdate .d { font-size:22px; font-weight:800; padding:4px 0 2px; }
+  .evdate .y { font-size:10px; color:var(--muted); padding-bottom:4px; }
+  .evstore { display:inline-block; font-size:11px; font-weight:800; padding:2px 8px; border-radius:999px; color:#fff; margin-bottom:4px; }
+  .evtitle { font-weight:700; font-size:15px; }
+  .evtitle a { text-decoration:none; } .evtitle a:hover { text-decoration:underline; }
+  .evrange { font-size:13px; color:var(--muted); margin-top:2px; }
+  .evnote { font-size:12px; color:var(--muted); margin-top:2px; }
+  .countdown { font-size:12px; font-weight:800; padding:4px 10px; border-radius:999px; white-space:nowrap; }
+  .countdown.active { background:#dcfce7; color:#166534; }
+  .countdown.soon { background:#dbeafe; color:#1e40af; }
+  .countdown.past { background:#f3f4f6; color:#6b7280; }
+
+  footer { padding:20px; font-size:12px; color:var(--muted); line-height:1.6; }
+  footer a { color:#4338ca; }
+  .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#111827; color:#fff; padding:10px 18px; border-radius:14px; font-size:14px; box-shadow:0 8px 20px rgba(0,0,0,.3); z-index:60; max-width:calc(100% - 32px); text-align:center; line-height:1.4; }
+  .topbtn { position:fixed; right:16px; bottom:20px; width:46px; height:46px; border-radius:50%; border:0; background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; font-size:22px; box-shadow:0 6px 16px rgba(0,0,0,.25); cursor:pointer; z-index:10; }
+
+  /* Koyu tema (ana sayfadaki tercih ile ortak) */
+  body.dark { --bg:#0b1020; --card:#161d33; --text:#e5e7eb; --muted:#9aa4b8; --head:#cbd5e1; --line:#2b3654; --soft:#111a2e; }
+  body.dark .tab, body.dark .chip, body.dark .search-in, body.dark .toolbar select, body.dark .more { background:#161d33; color:#e5e7eb; border-color:#334155; }
+  body.dark .tab.active { background:linear-gradient(90deg,#f97316,#ef4444); color:#fff; }
+  body.dark .chip.on { background:#e5e7eb; color:#0b1020; }
+  body.dark .tab .n, body.dark .calsec .n { background:#1e293b; color:#c7d2fe; }
+  body.dark .tabnote { background:#0c1a3a; border-color:#1e3a8a; color:#bfdbfe; }
+  body.dark .regioninfo { background:#082f49; border-color:#0c4a6e; color:#bae6fd; }
+  body.dark .region.yes { background:#052e16; color:#86efac; border-color:#166534; }
+  body.dark .region.maybe { background:#3b2a05; color:#fcd34d; border-color:#92400e; }
+  body.dark .region.no { background:#1f2937; color:#9ca3af; border-color:#374151; }
+  body.dark .price { color:#fb7185; }
+  body.dark .coupon { background:#052e1d; }
+  body.dark .countdown.active { background:#052e16; color:#86efac; }
+  body.dark .countdown.soon { background:#172554; color:#93c5fd; }
+  body.dark .countdown.past { background:#1f2937; }
+  body.dark .deal .cover { background:#0f1526; }
+  body.dark .dfoot a, body.dark footer a { color:#a5b4fc; }
+
+  @media (max-width:640px) {
+    header { padding:10px 12px; padding-top:calc(10px + env(safe-area-inset-top)); }
+    .brand-main { font-size:18px; } .brand-credit { font-size:12px; } .brand-slogan { font-size:11px; }
+    .hright { width:100%; } .hbtn, .regsel { min-height:40px; } #status { width:100%; text-align:center; }
+    input, select, textarea { font-size:16px; }
+    .hero { margin:12px 12px 0; padding:18px; } .hero h2 { font-size:20px; } .hero::after { font-size:64px; }
+    .sitenav { padding:12px 12px 0; } .navtab { padding:10px 14px; min-height:40px; display:inline-flex; align-items:center; }
+    .tabs { padding:12px 12px 0; } .toolbar, .chips { padding-left:12px; padding-right:12px; } .tabnote { margin:10px 12px 0; }
+    .search-in { min-width:0; flex:1 1 100%; max-width:none; } .toolbar select { flex:1 1 100%; }
+    .grid { grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:10px; padding:12px; }
+    .card h3 { font-size:13px; } .price { font-size:17px; } .gift .gf { font-size:24px; }
+    dialog { width:100%; max-width:100%; max-height:92vh; margin:auto auto 0; border-radius:18px 18px 0 0; }
+    .dthumb { width:84px; } .dtitle h2 { font-size:16px; }
+    .offer { grid-template-columns:34px 1fr auto; gap:8px; } .offer .rk { display:none; }
+    .olog { width:34px; height:34px; } .oname { font-size:14px; } .oprice .price { font-size:16px; }
+    .ev { grid-template-columns:auto 1fr; } .ev .countdown { grid-column:2; justify-self:start; }
+    footer { padding:16px 12px calc(16px + env(safe-area-inset-bottom)); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./" title="Ana sayfa"><span class="brand-row"><span class="brand-main">İNDİRİM TECH</span><span class="brand-credit">Coding by PolesTR</span></span><span class="brand-slogan">Sadece Technology</span></a>
+  <div class="hright">
+    <button id="calBtn" class="hbtn cal" type="button">📅 İndirim Takvimi <span id="calCount" class="count" hidden>0</span></button>
+    <select id="regionSel" class="regsel" aria-label="Hesabımın bölgesi" title="Hesabının bölgesi: kodların hesabında etkinleşip etkinleşmeyeceği buna göre gösterilir">
+      <option value="TR">🇹🇷 Hesabım: Türkiye</option>
+      <option value="US">🇺🇸 Hesabım: ABD</option>
+      <option value="UK">🇬🇧 Hesabım: İngiltere</option>
+      <option value="EU">🇪🇺 Hesabım: Avrupa</option>
+      <option value="ALL">🌍 Bölge fark etmez</option>
+    </select>
+    <button id="themeBtn" class="hbtn" type="button" aria-label="Tema değiştir">🌙 Koyu</button>
+    <span id="status">Yükleniyor…</span>
+  </div>
+</header>
+
+<!-- Sitenin üç ana başlığı: mevcut iki bölüm ana sayfada aynen duruyor, Oyun Pazarı üçüncü başlık -->
+<nav class="sitenav" aria-label="Site bölümleri">
+  <a class="navtab" href="./#outlet">Outlet ve Teşhir Ürünler</a>
+  <a class="navtab" href="./">Anlık Fırsatlar</a>
+  <span class="navtab here" aria-current="page">🎮 Oyun Pazarı</span>
+</nav>
+
+<section class="hero">
+  <h2>Oyun Pazarı</h2>
+  <p>Oyun key'i, cüzdan bakiyesi ve abonelikte en ucuz mağazayı bul. Bir karta dokun, mağazaları logosu ve fiyatıyla gör, en ucuzuna tek tıkla git. Her teklifte kodun hangi bölgede etkinleştiği yazar; üstten hesabının bölgesini seç, uygun olanlar ✅ ile işaretlensin.</p>
+  <div class="stats" id="stats"></div>
+  <div class="live" id="liveSales"></div>
+</section>
+
+<nav class="tabs" id="tabs" aria-label="Kategoriler"></nav>
+<div class="toolbar">
+  <input id="q" class="search-in" type="search" placeholder="Oyun, kart veya abonelik ara… (ör. GTA 6, Steam 20)" aria-label="Ara">
+  <select id="sort" aria-label="Sıralama">
+    <option value="pop">Sırala: Önerilen</option>
+    <option value="asc">Fiyat (artan)</option>
+    <option value="desc">Fiyat (azalan)</option>
+    <option value="disc">İndirim oranı</option>
+    <option value="az">A → Z</option>
+  </select>
+</div>
+<div class="chips" id="chips"></div>
+<div class="tabnote" id="tabnote" hidden></div>
+<section class="grid" id="grid" aria-live="polite"></section>
+<button class="more" id="more" type="button" hidden>Daha fazla göster</button>
+<div class="empty" id="empty" hidden>Bu filtrede ürün yok.</div>
+
+<footer>
+  Fiyatlar otomatik toplanır ve birkaç dakikada bir yenilenir. Oyun key'leri, cüzdan kartları ve abonelikler <a href="https://www.allkeyshop.com/blog/" target="_blank" rel="noopener">Allkeyshop</a> karşılaştırmasından, topluluk fırsatları <a href="https://www.hotukdeals.com/" target="_blank" rel="noopener">HotUKDeals</a>'ten, PS Store Türkiye fiyatları <a href="https://platprices.com/" target="_blank" rel="noopener">PlatPrices</a> verisinden gelir. Mağaza linkleri bu sitelerin kendi yönlendirmeleriyle açılır. € ve £ fiyatların TL karşılığı yaklaşıktır; mağazanın ödeme ücreti ve kur farkı eklenebilir. Satın almadan önce kodun bölgesini ve satıcının değerlendirmesini kontrol et.
+  <div style="margin-top:8px;">Built by PolesTR</div>
+</footer>
+
+<dialog id="detail" aria-labelledby="dTitle"></dialog>
+<dialog id="cal" aria-labelledby="calTitle"></dialog>
+<button id="topBtn" class="topbtn" type="button" aria-label="Sayfanın başına dön" hidden>↑</button>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = (u) => (/^https?:\/\//i.test(String(u || '')) ? esc(u) : '');
+const slug = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '');
+const fmt = (n, cur) => (n == null ? '' : new Intl.NumberFormat('tr-TR', { style: 'currency', currency: cur, maximumFractionDigits: 2 }).format(n));
+
+let DATA = { products: [], deals: [], rates: null, logos: {}, updated_at: '' };
+let SALES = { events: [] };
+let TAB = 'pop', BRAND = '', CNTRY = '', LIMIT = 48, OPEN = null, CALSTORE = '';
+const REGION_KEY = 'indirimim_region', THEME_KEY = 'indirimim_theme';
+let REGION = localStorage.getItem(REGION_KEY) || 'TR';
+
+const TABS = [
+  ['pop', '🔥 Popüler'], ['pc', '💻 PC'], ['ps', '🎮 PlayStation'], ['xbox', '🟩 Xbox'], ['switch', '🔴 Nintendo'],
+  ['pstr', '🇹🇷 PS Store Türkiye'], ['wallet', '💳 Cüzdan & Bakiye'], ['sub', '⭐ Abonelikler'], ['hud', '🇬🇧 Topluluk Fırsatları'],
+];
+const NOTES = {
+  pop: 'En çok aranan oyunlar. Kartta, seçtiğin hesap bölgesine uygun en ucuz key gösterilir; karta dokununca tüm mağazalar açılır.',
+  pstr: 'PlayStation Store Türkiye\'de son günlerde indirime giren oyunlar (TL). Resmî mağaza fiyatıdır, Türkiye hesabıyla doğrudan alınır.',
+  wallet: 'Cüzdan kodu yalnızca kartın ülkesine ayarlı hesapta yüklenir: 🇺🇸 ABD kartı ABD hesabına, 🇬🇧 İngiltere kartı İngiltere hesabına, 🇪🇺 Avrupa kartı o ülkenin hesabına. Karşılaştırma kaynağında Türkiye kartı yok. ⚠️ işaretli kartların Türkiye hesabında yüklenip yüklenmeyeceği satıcıya göre değişir; almadan önce satıcının bölge notunu oku.',
+  sub: 'Abonelik kodları da bölgeye bağlıdır: kodun bölgesi ile hesabının bölgesi aynı olmalı. Teklif listesindeki rozetler hangi kodun nerede çalıştığını gösterir.',
+  hud: 'İngiltere\'deki oyuncu topluluğunun paylaştığı ve oyladığı fırsatlar (°: topluluk puanı, yüksek = daha çok beğenilmiş). Fiyatlar £ ve İngiltere mağazalarınındır.',
+};
+const COUNTRY = { TR: { flag: '🇹🇷', name: 'Türkiye' }, US: { flag: '🇺🇸', name: 'ABD' }, UK: { flag: '🇬🇧', name: 'İngiltere' }, EU: { flag: '🇪🇺', name: 'Avrupa' } };
+const ALL_ZONES = ['TR', 'US', 'UK', 'EU'];
+const BRAND_COLORS = {
+  'Steam Cüzdan': ['#171a21', '#2a475e'], 'PSN Cüzdan': ['#003791', '#0070d1'], 'Xbox Cüzdan': ['#0e7a0d', '#107c10'],
+  'Nintendo eShop': ['#c4000f', '#e60012'], 'Battle.net': ['#0a2a5e', '#148eff'], 'EA': ['#1e1e1e', '#ff4747'],
+  'Razer Gold': ['#111111', '#2f9e1f'], 'Valorant Points': ['#0f1923', '#ff4655'], 'LoL Riot Points': ['#091428', '#c89b3c'],
+  'Roblox': ['#222222', '#5a5a5a'], 'Google Play': ['#01875f', '#4285f4'], 'PlayStation Plus': ['#1a1a1a', '#c99400'],
+  'Game Pass Ultimate': ['#0b3d0b', '#5c9e0b'], 'PC Game Pass': ['#0b3d0b', '#107c10'], 'EA Play Pro': ['#2b0a3d', '#ff4747'],
+};
+const STORE_COLORS = { 'Steam': '#1b2838', 'PS Store Türkiye': '#0070d1', 'Xbox': '#107c10', 'Epic Games': '#2a2a2a', 'Eneba': '#7b2ff7', 'Nintendo': '#e60012', 'GOG': '#86328a' };
+
+// Bölge mantığı: teklifteki bölge yazısı (GLOBAL, EUROPE, GIFT EU, XBOX/PC …) veya kartın ülkesi →
+// bayrak, açıklama ve seçili hesap bölgesine uygunluk (✅ uygun, ⚠️ belki, ⛔ uygun değil)
+function regionInfo(rg, country, brand) {
+  if (country) {
+    const c = COUNTRY[country] || { flag: '📍', name: country };
+    const steamUS = country === 'US' && /steam/i.test(brand || '');
+    return { flag: c.flag, label: `${c.name} bölgeli hesaplarda etkinleşir`, short: c.name, zones: [country], maybe: steamUS ? ['TR'] : [] };
+  }
+  let r = String(rg || '').toUpperCase().replace(/\s+/g, ' ').trim();
+  let kind = '';
+  if (/^GIFT\b/.test(r)) { kind = 'gift'; r = r.replace(/^GIFT\b\s*/, ''); }
+  else if (/^XBOX\/PC\b/.test(r)) { kind = 'xpa'; r = r.replace(/^XBOX\/PC\b\s*/, ''); }
+  const pre = kind === 'gift' ? 'Steam hediyesi (satıcı oyunu hesabına hediye olarak gönderir). ' : kind === 'xpa' ? 'Xbox + PC (Play Anywhere) kodu. ' : '';
+  const tag = kind === 'gift' ? 'Gift ' : kind === 'xpa' ? 'Xbox/PC ' : '';
+  const mk = (flag, label, short, zones, maybe = []) => ({ flag, label: pre + label, short: (tag + short).trim(), zones, maybe });
+  if (/ACCOUNT/.test(r)) return { flag: '👤', label: 'Hazır hesap: kod değil, satıcı oyunun yüklü olduğu bir hesap verir', short: 'Hesap', zones: ALL_ZONES, acc: true };
+  if (!r) return kind
+    ? mk(kind === 'gift' ? '🎁' : '🟩', 'Bölge belirtilmemiş; çoğu zaman her bölgede çalışır ama satıcının notunu kontrol et', '', [], ALL_ZONES)
+    : mk('❔', 'Bölge bilgisi yok; satıcının sayfasından kontrol et', 'Bölge ?', [], ALL_ZONES);
+  if (/^(GLOBAL|WORLDWIDE|WORLD)$/.test(r)) return mk('🌍', 'Global: her bölgedeki hesapta etkinleşir (Türkiye dahil)', 'Global', ALL_ZONES);
+  if (/TURK|^TR$/.test(r)) return mk('🇹🇷', 'Türkiye hesaplarında etkinleşir', 'Türkiye', ['TR']);
+  if (/\bROW\b|REST OF/.test(r)) return mk('🌐', 'ROW (dünyanın geri kalanı): Avrupa, ABD ve İngiltere dışındaki ülkeler içindir; Türkiye\'de çoğu zaman çalışır', 'ROW', [], ['TR']);
+  if (/EUROPE|^EU\b|EMEA/.test(r)) return mk('🇪🇺', 'Avrupa hesaplarında etkinleşir; Türkiye hesaplarında genelde çalışmaz', 'Avrupa', ['EU'], ['UK']);
+  if (/UNITED KINGDOM|^UK\b/.test(r)) return mk('🇬🇧', 'İngiltere hesaplarında etkinleşir', 'İngiltere', ['UK']);
+  if (/USA|^US\b|UNITED STATES|NORTH AMERICA/.test(r)) return mk('🇺🇸', 'ABD hesaplarında etkinleşir', 'ABD', ['US']);
+  if (/LATAM|LATIN/.test(r)) return mk('🌎', 'Latin Amerika hesaplarında etkinleşir', 'LATAM', []);
+  return mk('📍', `${rg} bölgesine kilitli`, String(rg), []);
+}
+function compat(info) {
+  if (REGION === 'ALL' || info.zones.includes(REGION)) return 'yes';
+  return (info.maybe || []).includes(REGION) ? 'maybe' : 'no';
+}
+const ICON = { yes: '✅', maybe: '⚠️', no: '⛔' };
+function regionPill(info) {
+  const c = compat(info);
+  const who = COUNTRY[REGION]?.name || '';
+  const tip = info.label + (REGION === 'ALL' ? '' : c === 'yes' ? ` — ${who} hesabına uygun.` : c === 'maybe' ? ` — ${who} hesabında çalışabilir, satıcıdan kontrol et.` : ` — ${who} hesabında etkinleşmez.`);
+  return `<button type="button" class="region ${c}" data-tip="${esc(tip)}" title="${esc(tip)}">${ICON[c]} ${info.flag} ${esc(info.short)}</button>`;
+}
+
+const toEUR = (p, cur) => (cur === 'TRY' ? (DATA.rates?.EUR ? p / DATA.rates.EUR : null) : p);
+const tryOf = (p, cur) => (cur === 'TRY' ? p : DATA.rates?.[cur] ? p * DATA.rates[cur] : null);
+function priceHtml(p, cur, old) {
+  if (p == null) return '<span class="ptry">Fiyat bekleniyor</span>';
+  const t = cur !== 'TRY' ? tryOf(p, cur) : null;
+  return `<span class="price">${fmt(p, cur)}${old && old > p ? `<span class="strike">${fmt(old, cur)}</span>` : ''}</span>${t ? `<div class="ptry">≈ ${fmt(t, 'TRY')}</div>` : ''}`;
+}
+function initials(name, cls) {
+  let h = 0; for (const ch of String(name)) h = (h * 31 + ch.charCodeAt(0)) % 360;
+  return `<span class="${cls} ini" style="background:hsl(${h} 60% 42%)">${esc(String(name || '?').slice(0, 2).toUpperCase())}</span>`;
+}
+function logoHtml(name, cls = 'logo') {
+  const src = DATA.logos?.[slug(name)];
+  return src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" data-ini="${esc(name)}">` : initials(name, cls);
+}
+// Logo yüklenemezse baş harf rozetine dön
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (img?.tagName === 'IMG' && img.dataset.ini) { img.outerHTML = initials(img.dataset.ini, img.className); }
+  else if (img?.tagName === 'IMG' && img.dataset.ph != null) { img.outerHTML = `<div class="ph">${esc(img.dataset.ph)}</div>`; }
+}, true);
+
+const offerList = (p) => (p.offers || []).map((o) => ({ ...o, info: regionInfo(o.rg, p.country, p.brand) }));
+// Kartta gösterilecek fiyat: önce hesabına uygun en ucuz key, yoksa "belki", yoksa en ucuz key
+function bestFor(p) {
+  const list = offerList(p);
+  if (!list.length) return p.best ? { p: p.best.p, m: p.best.m, fallback: true } : null;
+  const keys = list.filter((o) => !o.info.acc);
+  const ok = keys.find((o) => compat(o.info) === 'yes');
+  const maybe = keys.find((o) => compat(o.info) === 'maybe');
+  return { ...(ok || maybe || keys[0] || list[0]), fit: ok ? 'yes' : maybe ? 'maybe' : 'no' };
+}
+
+function cover(p) {
+  if (p.cat === 'wallet' || p.cat === 'sub') {
+    const [a, b] = BRAND_COLORS[p.brand] || ['#312e81', '#7c3aed'];
+    const face = p.face || (p.cat === 'sub' ? 'Abonelik' : 'Kart');
+    const flag = p.country ? COUNTRY[p.country]?.flag || '' : '';
+    return `<div class="gift" style="background:linear-gradient(135deg,${a},${b})"><span class="gchip"></span><span class="gb">${esc(p.brand || p.name)}</span><span class="gf">${esc(face)}</span>${flag ? `<span class="gflag">${flag}</span>` : ''}</div>`;
+  }
+  if (p.image) return `<img src="${safeUrl(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(p.name)}">`;
+  return `<div class="ph">${esc(p.name)}</div>`;
+}
+
+function productCard(p) {
+  const b = bestFor(p);
+  const cur = p.cur || 'EUR';
+  const tags = [];
+  if (TAB === 'pop' && p.rank) tags.push(`<span class="tag rank">#${p.rank}</span>`);
+  if (p.plat) tags.push(`<span class="tag">${esc(p.plat)}</span>`);
+  if (p.disc) tags.push(`<span class="tag disc">-%${Math.round(Math.abs(p.disc))}</span>`);
+  const info = p.country ? regionInfo(null, p.country, p.brand) : b && !b.fallback ? b.info : null;
+  const label = p.cat === 'pstr' ? 'PS Store fiyatı' : b && !b.fallback && REGION !== 'ALL' && b.fit === 'yes' ? 'Hesabına uygun en ucuz' : 'En ucuz';
+  // Kart <button> değil: içindeki bölge rozeti de bir düğme ve iç içe düğme HTML'de geçersiz
+  const none = b?.p == null ? (p.checked_at ? 'Henüz satışta değil' : 'Fiyat bekleniyor') : '';
+  return `<div class="card" role="button" tabindex="0" data-id="${esc(p.id)}" aria-label="${esc(p.name)}: mağazaları gör">
+    <div class="cover">${cover(p)}<div class="tags">${tags.join('')}</div></div>
+    <div class="body">
+      <h3>${esc(p.name)}</h3>
+      ${info ? regionPill(info) : ''}
+      <div class="pricebox">${none ? `<span class="ptry">${none}</span>` : `<div class="plabel">${label}</div>${priceHtml(b.p, cur, p.cat === 'pstr' ? p.old : b.old)}`}</div>
+      ${b?.m ? `<div class="shop">${logoHtml(b.m)}<span>${esc(b.m)}</span></div>` : ''}
+    </div>
+  </div>`;
+}
+
+function dealCard(d) {
+  const gb = parseFloat(String(d.price || '').replace(/[^\d.]/g, ''));
+  const t = /£/.test(d.price || '') && DATA.rates?.GBP && gb ? `<div class="ptry">≈ ${fmt(gb * DATA.rates.GBP, 'TRY')}</div>` : '';
+  return `<a class="card deal" href="${safeUrl(d.url)}" target="_blank" rel="noopener nofollow">
+    <div class="cover">${d.image ? `<img src="${safeUrl(d.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ph="${esc(d.title)}">` : '<div class="ph">HotUKDeals</div>'}
+      <div class="tags">${d.temp != null ? `<span class="tag temp ${d.temp < 100 ? 'cold' : ''}">${Math.round(d.temp)}°</span>` : ''}<span class="tag">${esc(d.tag)}</span></div></div>
+    <div class="body"><h3>${esc(d.title)}</h3>
+      <div class="pricebox">${d.price ? `<span class="price">${esc(d.price)}</span>${t}` : '<span class="ptry">Fiyat fırsat sayfasında</span>'}</div>
+      ${d.merchant ? `<div class="shop">${logoHtml(d.merchant)}<span>${esc(d.merchant)}</span></div>` : ''}
+    </div></a>`;
+}
+
+function inTab(p, tab = TAB) {
+  if (tab === 'pop') return p.src === 'aks' && p.rank && ['pc', 'ps', 'xbox', 'switch', 'soft'].includes(p.cat);
+  if (tab === 'pc') return p.cat === 'pc' || p.cat === 'soft';
+  return p.cat === tab;
+}
+const sortVal = (p) => { const b = bestFor(p); return b ? toEUR(b.p, p.cur || 'EUR') ?? Infinity : Infinity; };
+
+function renderTabs() {
+  const count = (k) => (k === 'hud' ? (DATA.deals || []).length : DATA.products.filter((p) => inTab(p, k)).length);
+  $('tabs').innerHTML = TABS.map(([k, label]) => [k, label, count(k)]).filter(([k, , n]) => n > 0 || k === TAB)
+    .map(([k, label, n]) => `<button type="button" class="tab ${k === TAB ? 'active' : ''}" data-tab="${k}">${label} <span class="n">${n}</span></button>`).join('');
+}
+
+function renderChips(items) {
+  const el = $('chips');
+  if (TAB !== 'wallet' && TAB !== 'sub') { el.innerHTML = ''; return; }
+  const brands = [...new Set(items.map((p) => p.brand).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'tr'));
+  const order = ['TR', 'US', 'UK', 'EU'];
+  const countries = [...new Set(items.map((p) => p.country).filter(Boolean))].sort((a, b) => order.indexOf(a) - order.indexOf(b));
+  el.innerHTML = (countries.length ? `<span class="chip-label">Bölge:</span><button type="button" class="chip ${!CNTRY ? 'on' : ''}" data-country="">Tümü</button>` +
+    countries.map((c) => `<button type="button" class="chip ${CNTRY === c ? 'on' : ''}" data-country="${c}">${COUNTRY[c]?.flag || ''} ${COUNTRY[c]?.name || c}</button>`).join('') + '<span class="break"></span>' : '') +
+    `<span class="chip-label">Marka:</span><button type="button" class="chip ${!BRAND ? 'on' : ''}" data-brand="">Tümü</button>` +
+    brands.map((b) => `<button type="button" class="chip ${BRAND === b ? 'on' : ''}" data-brand="${esc(b)}">${esc(b)}</button>`).join('');
+}
+
+function render() {
+  renderTabs();
+  const q = $('q').value.trim().toLocaleLowerCase('tr');
+  $('tabnote').hidden = !NOTES[TAB];
+  $('tabnote').textContent = NOTES[TAB] || '';
+  if (TAB === 'hud') {
+    $('chips').innerHTML = '';
+    const list = (DATA.deals || []).filter((d) => !q || d.title.toLocaleLowerCase('tr').includes(q));
+    $('grid').innerHTML = list.slice(0, LIMIT).map(dealCard).join('');
+    $('more').hidden = list.length <= LIMIT;
+    $('empty').hidden = list.length > 0;
+    return;
+  }
+  const base = DATA.products.filter((p) => inTab(p));
+  renderChips(base);
+  const list = base.filter((p) => (!q || p.name.toLocaleLowerCase('tr').includes(q) || String(p.brand || '').toLocaleLowerCase('tr').includes(q))
+    && (!BRAND || p.brand === BRAND) && (!CNTRY || p.country === CNTRY));
+  const s = $('sort').value;
+  // Hesabına uygun olanlar önce: ülkeli kartlarda kartın ülkesi, diğerlerinde en iyi teklifin bölgesi belirler
+  const fitRank = (p) => {
+    const c = p.country ? compat(regionInfo(null, p.country, p.brand)) : (bestFor(p)?.fit ?? 'yes');
+    return c === 'yes' ? 0 : c === 'maybe' ? 1 : 2;
+  };
+  const faceNum = (p) => parseFloat(String(p.face || '').replace(/[^\d.]/g, '')) || 0;
+  if (s === 'asc') list.sort((a, b) => sortVal(a) - sortVal(b));
+  else if (s === 'desc') list.sort((a, b) => sortVal(b) - sortVal(a));
+  else if (s === 'disc') list.sort((a, b) => Math.abs(b.disc || 0) - Math.abs(a.disc || 0));
+  else if (s === 'az') list.sort((a, b) => a.name.localeCompare(b.name, 'tr'));
+  else if (TAB === 'wallet' || TAB === 'sub') list.sort((a, b) => fitRank(a) - fitRank(b) || String(a.brand).localeCompare(String(b.brand), 'tr') || faceNum(a) - faceNum(b));
+  else list.sort((a, b) => (a.rank || 9999) - (b.rank || 9999));
+  $('grid').innerHTML = list.slice(0, LIMIT).map(productCard).join('');
+  $('more').hidden = list.length <= LIMIT;
+  $('empty').hidden = list.length > 0;
+}
+
+function ago(iso) {
+  if (!iso) return '';
+  const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+  if (m < 1) return 'az önce';
+  if (m < 60) return `${m} dk önce`;
+  const h = Math.round(m / 60);
+  return h < 24 ? `${h} saat önce` : `${Math.round(h / 24)} gün önce`;
+}
+
+function renderStats() {
+  const shops = new Set();
+  for (const p of DATA.products) for (const o of p.offers || []) shops.add(o.m);
+  const games = DATA.products.filter((p) => ['pc', 'ps', 'xbox', 'switch', 'soft', 'pstr'].includes(p.cat)).length;
+  const cards = DATA.products.filter((p) => p.cat === 'wallet' || p.cat === 'sub').length;
+  $('stats').innerHTML = [`🎮 ${games} oyun`, `💳 ${cards} kart & abonelik`, shops.size ? `🏪 ${shops.size} mağaza` : '', DATA.rates?.EUR ? `💶 1 € ≈ ${DATA.rates.EUR.toFixed(2)} ₺` : '', DATA.updated_at ? `🔄 ${ago(DATA.updated_at)} güncellendi` : '']
+    .filter(Boolean).map((s) => `<span class="stat">${s}</span>`).join('');
+  $('status').textContent = DATA.updated_at ? `Son veri: ${new Date(DATA.updated_at).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })}` : '';
+}
+
+// ---- Ürün detayı: mağazalar, logolar, fiyatlar, bölgeler ----
+const DSTATE = { hideAcc: true, onlyFit: false, rg: '' };
+function openDetail(id) {
+  const p = DATA.products.find((x) => x.id === id);
+  if (!p) return;
+  if (OPEN !== id) { DSTATE.rg = ''; }
+  OPEN = id;
+  drawDetail(p);
+  if (!$('detail').open) $('detail').showModal();
+  history.replaceState(null, '', '#' + encodeURIComponent(id));
+}
+function drawDetail(p) {
+  const cur = p.cur || 'EUR';
+  // Hesabına uygun teklifler önce (✅ → ⚠️ → ⛔), her grup kendi içinde fiyata göre
+  const fitOrder = { yes: 0, maybe: 1, no: 2 };
+  const all = offerList(p).sort((a, b) => fitOrder[compat(a.info)] - fitOrder[compat(b.info)] || a.p - b.p);
+  const rgs = [...new Set(all.map((o) => o.info.short))];
+  let list = all.filter((o) => (!DSTATE.hideAcc || !o.info.acc) && (!DSTATE.onlyFit || compat(o.info) !== 'no') && (!DSTATE.rg || o.info.short === DSTATE.rg));
+  if (!list.length && all.length && !DSTATE.onlyFit && !DSTATE.rg) list = all; // yalnızca hesap teklifi varsa onları göster
+  const top = list.find((o) => !o.info.acc && compat(o.info) === 'yes') || list[0];
+  const srcName = p.src === 'pp' ? 'PlatPrices' : 'Allkeyshop';
+  const cardRegion = p.country ? regionInfo(null, p.country, p.brand) : null;
+  const hasAcc = all.some((o) => o.info.acc);
+  const steamNote = p.country === 'US' && /steam/i.test(p.brand || '') ? ' Türkiye Steam hesapları USD kullanır, ancak ABD kodlarının Türkiye hesabında yüklenip yüklenmediği satıcıya göre değişebilir; satıcının bölge notunu oku.' : '';
+  $('detail').innerHTML = `
+    <div class="dhead">
+      <div class="dthumb">${cover(p)}</div>
+      <div class="dtitle"><h2 id="dTitle">${esc(p.name)}</h2>
+        <div class="dmeta">${p.plat ? `<span>${esc(p.plat)}</span>` : ''}${cardRegion ? regionPill(cardRegion) : ''}<span>· ${all.length} teklif</span>${p.checked_at ? `<span>· kontrol: ${ago(p.checked_at)}</span>` : ''}</div>
+      </div>
+      <button class="x" type="button" data-close aria-label="Kapat">✕</button>
+    </div>
+    <div class="dbody">
+      ${cardRegion
+        ? `<p class="regioninfo">📍 <b>Bu kod nerede etkinleşir?</b> ${esc(cardRegion.label)}. Yüklemek için hesabının bölgesi <b>${esc(COUNTRY[p.country]?.name || p.country)}</b> olmalı.${steamNote}</p>`
+        : `<p class="regioninfo">📍 <b>Bu kod nerede etkinleşir?</b> Her teklifteki rozet kodun bölgesini gösterir: ✅ hesabına uygun, ⚠️ çalışabilir (satıcıdan kontrol et), ⛔ hesabında etkinleşmez. Rozete dokununca açıklaması çıkar; hesap bölgeni üstteki menüden değiştirebilirsin.</p>`}
+      ${all.length ? `<div class="dfilters">
+        ${rgs.length > 1 ? `<button type="button" class="chip ${!DSTATE.rg ? 'on' : ''}" data-rg="">Tüm bölgeler</button>` + rgs.map((r) => `<button type="button" class="chip ${DSTATE.rg === r ? 'on' : ''}" data-rg="${esc(r)}">${esc(r)}</button>`).join('') : ''}
+        ${hasAcc ? `<label class="chk"><input type="checkbox" data-opt="hideAcc" ${DSTATE.hideAcc ? 'checked' : ''}> Hesap satışlarını gizle</label>` : ''}
+        ${REGION !== 'ALL' && !cardRegion ? `<label class="chk"><input type="checkbox" data-opt="onlyFit" ${DSTATE.onlyFit ? 'checked' : ''}> Sadece hesabıma uygun</label>` : ''}
+      </div>` : ''}
+      ${list.length ? `<ol class="offers">${list.map((o, i) => `<li class="offer ${o === top ? 'top' : ''} ${compat(o.info) === 'no' ? 'dim' : ''}">
+          <span class="rk">${i + 1}</span>
+          ${logoHtml(o.m, 'olog')}
+          <div><div class="oname">${esc(o.m)}${o === top ? `<span class="best-badge">${REGION !== 'ALL' && compat(o.info) === 'yes' ? 'SANA EN UCUZ' : 'EN UCUZ'}</span>` : ''}</div>
+            <div class="osub">${cardRegion ? '' : regionPill(o.info)}${o.ed ? `<span>${esc(o.ed)}</span>` : ''}${o.cp ? `<span class="coupon" data-code="${esc(o.cp)}" title="Kuponu kopyala">🏷 ${esc(o.cp)}</span>` : ''}</div></div>
+          <div class="oprice">${priceHtml(o.p, cur, o.old)}
+            <a class="go" href="${safeUrl(o.url || p.url)}" target="_blank" rel="nofollow noopener">${o.url ? 'Mağazaya git ↗' : 'Teklifi gör ↗'}</a></div>
+        </li>`).join('')}</ol>`
+        : `<div class="empty" style="margin:0">Bu ürünün mağaza listesi birkaç dakika içinde yüklenecek.${p.best ? `<br>Şu an bilinen en ucuz fiyat: <b>${fmt(p.best.p, cur)}</b> (${esc(p.best.m)})` : ''}</div>`}
+      <div class="dfoot">Fiyatlar ${srcName} verisidir${cur === 'EUR' ? '; satıcının ödeme ücreti eklenebilir. TL karşılığı güncel kurla yaklaşık hesaplanır' : ''}. Kuponlu tekliflerde kuponu ödeme sırasında gir. <a href="${safeUrl(p.url)}" target="_blank" rel="noopener">Ürünü ${srcName}'ta gör ↗</a></div>
+    </div>`;
+}
+function closeDetail() { if ($('detail').open) $('detail').close(); }
+
+// ---- İndirim takvimi ----
+const MONTHS_TR = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+const today = () => new Date(new Date().toDateString());
+const dt = (s) => (s ? new Date(s + 'T00:00:00') : null);
+const longDate = (s) => dt(s)?.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }) || '?';
+const daysBetween = (a, b) => Math.round((b - a) / 86400000);
+function evState(e) {
+  const t = today(), s = dt(e.start), en = dt(e.end);
+  if (en && en < t) return 'past';
+  if (s && s > t) return 'soon';
+  return 'active';
+}
+function countdown(e) {
+  const st = evState(e), t = today();
+  if (st === 'past') return 'Bitti';
+  if (st === 'soon') { const d = daysBetween(t, dt(e.start)); return d === 1 ? 'Yarın başlıyor' : `${d} gün sonra`; }
+  if (!e.end) return 'Devam ediyor';
+  const d = daysBetween(t, dt(e.end));
+  return d <= 0 ? 'Bugün bitiyor' : `Bitmesine ${d} gün`;
+}
+function drawCal() {
+  const evs = SALES.events || [];
+  const stores = [...new Set(evs.map((e) => e.store))];
+  const groups = { active: [], soon: [], past: [] };
+  for (const e of evs) if (!CALSTORE || e.store === CALSTORE) groups[evState(e)].push(e);
+  groups.soon.sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  groups.active.sort((a, b) => String(a.end || '9').localeCompare(String(b.end || '9')));
+  groups.past.sort((a, b) => String(b.end).localeCompare(String(a.end)));
+  const item = (e) => {
+    const st = evState(e), s = dt(e.start) || dt(e.end);
+    return `<div class="ev ${st}">
+      <div class="evdate"><div class="m">${s ? MONTHS_TR[s.getMonth()] : '?'}</div><div class="d">${s ? s.getDate() : '–'}</div><div class="y">${s ? s.getFullYear() : ''}</div></div>
+      <div><span class="evstore" style="background:${STORE_COLORS[e.store] || '#475569'}">${esc(e.store)}</span>
+        <div class="evtitle">${e.url ? `<a href="${safeUrl(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</div>
+        <div class="evrange">📆 ${longDate(e.start)}${e.end ? ` – ${longDate(e.end)}` : ''}</div>
+        ${e.note ? `<div class="evnote">${esc(e.note)}</div>` : ''}</div>
+      <span class="countdown ${st}">${countdown(e)}</span></div>`;
+  };
+  const sec = (title, arr, empty) => `<div class="calsec"><h3>${title} <span class="n">${arr.length}</span></h3>${arr.length ? arr.map(item).join('') : `<p style="color:var(--muted);font-size:13px;margin:0">${empty}</p>`}</div>`;
+  $('cal').innerHTML = `
+    <div class="dhead"><div class="dtitle"><h2 id="calTitle">📅 İndirim Takvimi</h2><div class="dmeta">Hangi mağazada hangi indirim, hangi tarihler arasında${SALES.updated_at ? ` · güncellendi: ${ago(SALES.updated_at)}` : ''}</div></div>
+      <button class="x" type="button" data-close aria-label="Kapat">✕</button></div>
+    <div class="dbody">
+      ${stores.length > 1 ? `<div class="dfilters"><button type="button" class="chip ${!CALSTORE ? 'on' : ''}" data-store="">Tüm mağazalar</button>${stores.map((s) => `<button type="button" class="chip ${CALSTORE === s ? 'on' : ''}" data-store="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : ''}
+      ${sec('🟢 Şu an devam eden indirimler', groups.active, 'Şu an devam eden indirim yok.')}
+      ${sec('🗓️ Yaklaşan indirimler', groups.soon, 'Duyurulmuş yaklaşan indirim yok.')}
+      ${sec('⏱️ Yeni biten indirimler', groups.past.slice(0, 8), 'Yakın zamanda biten indirim yok.')}
+      <div class="dfoot">Steam tarihleri <a href="https://partner.steamgames.com/doc/marketing/upcoming_events" target="_blank" rel="noopener">Steam'in resmî takviminden</a>, PS Store Türkiye kampanyaları <a href="https://platprices.com/sales?region=TR" target="_blank" rel="noopener">PlatPrices</a>'tan otomatik alınır. Resmî tarih yayınlamayan mağazaların (Eneba, Xbox, Epic vb.) indirimleri duyurulduğunda eklenir.</div>
+    </div>`;
+}
+function openCal() { drawCal(); if (!$('cal').open) $('cal').showModal(); }
+function renderLive() {
+  const evs = SALES.events || [];
+  const active = evs.filter((e) => evState(e) === 'active');
+  const soon = evs.filter((e) => evState(e) === 'soon').sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  $('calCount').hidden = !active.length;
+  $('calCount').textContent = active.length;
+  const chip = (e) => `<button type="button" class="live-item" data-cal><span class="dot ${evState(e) === 'soon' ? 'soon' : ''}"></span><span><b>${esc(e.store)}</b> · ${esc(e.title)} · ${countdown(e).toLocaleLowerCase('tr')}</span></button>`;
+  $('liveSales').innerHTML = [...active.slice(0, 4), ...soon.slice(0, 6 - Math.min(active.length, 4))].map(chip).join('');
+}
+
+// ---- Veri yükleme: sayfa açıkken her dakika kontrol edilir ----
+async function load() {
+  try {
+    const [k, s] = await Promise.all([
+      fetch('data/keys.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)),
+      fetch('data/sales.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    ]);
+    if (k) DATA = { products: [], deals: [], logos: {}, ...k };
+    if (s) SALES = s;
+    renderStats(); renderLive(); render();
+    if (OPEN && $('detail').open) { const p = DATA.products.find((x) => x.id === OPEN); if (p) drawDetail(p); }
+    if ($('cal').open) drawCal();
+  } catch {
+    $('status').textContent = 'Veri yüklenemedi, tekrar denenecek';
+  }
+}
+
+let toastTimer = 0;
+function toast(msg) {
+  document.querySelector('.toast')?.remove();
+  const t = Object.assign(document.createElement('div'), { className: 'toast', textContent: msg });
+  document.body.appendChild(t);
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.remove(), 3800);
+}
+
+// ---- Olaylar ----
+$('tabs').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-tab]'); if (!b) return;
+  TAB = b.dataset.tab; BRAND = ''; CNTRY = ''; LIMIT = 48;
+  if ((TAB === 'wallet' || TAB === 'sub') && REGION !== 'ALL' && DATA.products.some((p) => inTab(p) && p.country === REGION)) CNTRY = REGION;
+  render();
+});
+$('chips').addEventListener('click', (e) => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  if ('brand' in b.dataset) BRAND = b.dataset.brand;
+  if ('country' in b.dataset) CNTRY = b.dataset.country;
+  LIMIT = 48; render();
+});
+$('q').addEventListener('input', () => { LIMIT = 48; render(); });
+$('sort').addEventListener('change', render);
+$('more').addEventListener('click', () => { LIMIT += 48; render(); });
+$('regionSel').value = REGION;
+$('regionSel').addEventListener('change', () => {
+  REGION = $('regionSel').value; localStorage.setItem(REGION_KEY, REGION);
+  render(); if ($('detail').open && OPEN) openDetail(OPEN);
+  toast(REGION === 'ALL' ? 'Bölge filtresi kapalı: tüm teklifler eşit gösterilir' : `Uygunluk artık ${COUNTRY[REGION].name} hesabına göre gösteriliyor`);
+});
+$('grid').addEventListener('click', (e) => {
+  const reg = e.target.closest('.region');
+  if (reg) { e.preventDefault(); e.stopPropagation(); toast(reg.dataset.tip); return; }
+  const c = e.target.closest('.card[data-id]'); if (c) openDetail(c.dataset.id);
+});
+$('grid').addEventListener('keydown', (e) => {
+  const c = e.target.closest?.('.card[data-id]');
+  if (c && e.target === c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openDetail(c.dataset.id); }
+});
+$('detail').addEventListener('click', (e) => {
+  if (e.target === $('detail') || e.target.closest('[data-close]')) return closeDetail();
+  const rg = e.target.closest('[data-rg]');
+  if (rg) { DSTATE.rg = rg.dataset.rg; return openDetail(OPEN); }
+  const reg = e.target.closest('.region');
+  if (reg) { toast(reg.dataset.tip); return; }
+  const cp = e.target.closest('.coupon');
+  if (cp) navigator.clipboard?.writeText(cp.dataset.code).then(() => toast(`Kupon kopyalandı: ${cp.dataset.code}`), () => toast(cp.dataset.code));
+});
+$('detail').addEventListener('change', (e) => {
+  const o = e.target.dataset.opt; if (!o) return;
+  DSTATE[o] = e.target.checked; openDetail(OPEN);
+});
+$('detail').addEventListener('close', () => { OPEN = null; history.replaceState(null, '', location.pathname + location.search); });
+$('calBtn').addEventListener('click', openCal);
+$('liveSales').addEventListener('click', (e) => { if (e.target.closest('[data-cal]')) openCal(); });
+$('cal').addEventListener('click', (e) => {
+  if (e.target === $('cal') || e.target.closest('[data-close]')) return $('cal').close();
+  const s = e.target.closest('[data-store]'); if (s) { CALSTORE = s.dataset.store; drawCal(); }
+});
+function applyTheme() {
+  const dark = localStorage.getItem(THEME_KEY) === 'dark';
+  document.body.classList.toggle('dark', dark);
+  $('themeBtn').textContent = dark ? '☀ Açık' : '🌙 Koyu';
+}
+$('themeBtn').addEventListener('click', () => { localStorage.setItem(THEME_KEY, document.body.classList.contains('dark') ? 'light' : 'dark'); applyTheme(); });
+applyTheme();
+window.addEventListener('scroll', () => { $('topBtn').hidden = window.scrollY < 500; }, { passive: true });
+$('topBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+load().then(() => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id === 'takvim') openCal();
+  else if (id) openDetail(id);
+});
+setInterval(load, 60_000); // sayfa açıkken veri her dakika kontrol edilir
+setInterval(renderStats, 30_000);
+</script>
+</body>
+</html>
