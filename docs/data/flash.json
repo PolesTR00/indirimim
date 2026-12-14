@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T18:37:50.177Z",
+  "updated_at": "2026-12-14T18:40:57.946Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "HP 15.6 Inç Siyah Notebook Sırt Çantası 9W0Z7AA",
+      "url": "https://app.hb.biz/kECqgxSGWZqA",
+      "price": 484,
+      "image_url": "https://cdn4.telesco.pe/file/mW0SYgp0TcDAyJWEkvcRpifYW6j48bDDYJAFFMH6fsjnd_Ck103zyqVchotMXc12tAe6XfZOgj4guBQZYen7dBWlZ13t928Jn1WqiDc8juU9nYt5bkFeua8sX3heo2mRZYm3m9fdZncXOB2OiBLwo4OBqSdfH7G4GZAlAFO8rraLYlZTfSACXPs9YE1b6op6woopGW4YPRYqajHR3y5dDMY9KDrhJ6emL-YAw7LRpnADOsorIlMJ9f3tE2l-Se5ajf16TjVBeizCM1DmHxUsLPHqmqtj5RQmFnTSeis2EJuzhqD7Inyr0vBo3UdoZruCrQNuynUbol0qBOGJ-ZliIg.jpg",
+      "posted_at": "2026-12-14T18:36:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T18:40:54.927Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T18:40:57.938Z",
+          "price": 484
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hp 15.6 Inç Siyah Notebook Sırt Çantası 9W0Z7Aa",
@@ -3432,23 +3452,6 @@
           "price": 1317.08
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Extra Aroma Espresso Çekirdek Kahve",
-      "url": "https://www.amazon.com.tr/dp/B0CQ3NXVS7?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 371,
-      "image_url": "https://cdn4.telesco.pe/file/uIFItaEZNUDG7gE1vHqI6E1tNWvYG221nzRCB-WWeUqorS9-dfhq8y5wEzKozBEg84iih64ahmrrblJ5prXjKxgCDxcGf5lXKFL3GBHp1e825wKVo56SEMhDTq7JUF2qyxUxUXnK6K--lGE59aeTauCqRWUGCmSsfLjJvUt6mvlC5a0roiRNF6h5qgkO-7Zm8EDjhBVjRMtNMch4WEy-il65NHDtf7BETqsmzI3W8daXtAXBTBLcEBXcvu-NzVq9Pes-BVHe-MQKKQmD6FKsNrlFmOcHsitGNxilYMjGftiiGWUfbEqiCDxxs9N3Tls3Aac9NZMHeIfKsqZCdjQfiw.jpg",
-      "posted_at": "2026-12-14T11:16:56+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T11:20:53.090Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 371
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3458,7 +3461,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:35:53.982Z"
+      "added_at": "2026-12-14T18:40:51.403Z"
     },
     {
       "store": "Hepsiburada",
@@ -3482,7 +3485,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:35:53.982Z"
+      "added_at": "2026-12-14T18:40:51.403Z"
     },
     {
       "store": "Amazon",
@@ -3490,7 +3493,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:35:53.982Z"
+      "added_at": "2026-12-14T18:40:51.403Z"
     },
     {
       "store": "Amazon",
@@ -3498,7 +3501,15 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T18:35:57.415Z"
+      "added_at": "2026-12-14T18:40:54.927Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "PREMIUMGECE75",
+      "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
+      "url": "https://app.hb.biz/eQjcNQ1cnBPA",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T18:40:54.927Z"
     }
   ]
 }
