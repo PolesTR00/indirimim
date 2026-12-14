@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T11:01:23.287Z",
+  "updated_at": "2026-12-14T11:05:47.672Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "🎟️",
+      "url": "https://app.hb.biz/t79b9KEqYfG6",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/SuOGLDs-qPTYriUHFH2Hmmb0XjmoCTpN0MKWH0JTbio4zeUYszmgaoU8YDmwWEkwCgjcsRUUyMy4_XCkIEaeZviZ8NEG1Y-O9mOPdHFvXZAme2mMjPVrWhb3JaBB5YtcjOWmGX3cqwLK-tfYu4cXJsiOAvrS3rIjra9PvN52b4UYJXUhdIDPeK6yP2By44w0ugOyUgCUmxMDY9_67LyEMV2f6riCyRVhIv6SXv3CVSqkMbRBLVKMET4Vf5i-V_roOmZEEoI-e4mpundl5F-PF3A2gNZ6C7Mbt7bMO0ojft4zHrkZzYHCkWWkL33Xnbg3dgS0OISdrCSIwrR-oM26Ow.jpg",
+      "posted_at": "2026-12-14T11:04:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T11:05:44.654Z",
+      "coupon": {
+        "code": null,
+        "text": "🎟️ HEPSİBURADA İNDİRİM KUPONU 🎟️ ━━━━━━━━━━━━━━"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T11:05:47.664Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson V15 Detect Absolute Kablosuz Süpürge",
@@ -3411,23 +3431,6 @@
         {
           "at": "2026-12-13T07:05:42.539Z",
           "price": 224.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gillette Blue3 Comfort Kullan At Erkek Tıraş Bıçağı 8…",
-      "url": "https://www.amazon.com.tr/dp/B07PXPWG2D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 239.68,
-      "image_url": "https://cdn4.telesco.pe/file/AdpAMQRzMvg-DHxXb4U1yX53B20JzyBINq6ZkhyH58-cF7o3AcTolzeb6tqanaFW_Nd_kQN_48O4YswuLy9iwKbzWIgWge5khR7IAv0EggNCj6BcR_UvWjZ0GJ-tXOJW9ndhhO-q9oUDJlY3H1rysEuasZK-GO4hLMa9AJLTUSMIwDGnpxAnl9MYEacYDrvmvE3Fim_xbAHdul_XDccGl-Ys1OuJV96RnzRl07l0jyWNx4OSYYDKkX6qxOOS2TKYFEuGX9aWpAzJGlD5dyNpyTHMDTOo8gwu7vJItA8HehUAAhIEwlv6gMu7nPby4czTNH8tLO0sT1ORGaFBuVtnpA.jpg",
-      "posted_at": "2026-12-13T07:00:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-13T07:01:10.109Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-13T07:01:13.119Z",
-          "price": 239.68
         }
       ]
     }
