@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-14T17:17:49.145Z",
+  "updated_at": "2026-12-14T17:20:56.062Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Banat Sensitive Diş Fırça Soft",
+      "url": "https://www.amazon.com.tr/dp/B0FJFSWM61?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 58,
+      "image_url": "https://cdn4.telesco.pe/file/ogDDTpaWlCKnYkwMdt1r56huQe9OPOlgI4wx9tvxOK3QOPhq6SVc1B08eXmPcmAd8fA-iB6ylpEsZYMxrrdpToq1dG3VDz8O2-2gZQD-F_CU2wNABCPxKWrZYLz4cwcKF04HXooqjFuZ0H4Magmxr5fN_teJTpdAEP5Q2rwqOP_-xW5EHjoEi-7x8vxH3QNcreaugLVY0ilAueNscWFVprRG3D7CYQk2RZ-NZ0av3knnj0eYQla70h9YvuVVMw2qK4uctM62FIl5Wwt770MpUtYiO2okpAr_BjeehlPqWgJUuTdo8qQOyQuO8Jv5qBjjuoqIHB4BByxgWPFkmiCugA.jpg",
+      "posted_at": "2026-12-14T17:15:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:20:53.045Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:20:56.056Z",
+          "price": 58
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Tefal Clean It Xs Kompakt 3 Aşamalı Koltuk Ve Halı…",
+      "url": "https://sl.n11.com/n/vDNxKW6",
+      "price": 5099,
+      "image_url": "https://cdn4.telesco.pe/file/QZ8aEa0dB5OscZWpFXd8OdiCeN4cTfUczmxL2B5zFk7HlnIwqyaqw-9GWbd11sycO2htvSJvFsNReLOb8pj6onDJ310neZ8gly8PIAlkViJl7khUnBAzgKXxX-NRGgmjXrfWNjW8Sx1WYeTqygzh3OSDvYrA7AOfiFTaHVcw4eXXdJxF3kO0fNgzi7Bnvc-0Ltz0J33pfZbhcrYcgzE5vtHkud7uFLY7k-CbVMpPtnW7ciQOR7oWUGepTIp2yAgCBoG0JNsHPm4jfpNfiLC4OidXIhI0PF-ewHyE-oboe2X3Zf5m0X3tBAE0fg1wzVR26mxuSMqj7D7mSSLkjJp6jA.jpg",
+      "posted_at": "2026-12-14T17:16:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:20:53.045Z",
+      "coupon": {
+        "code": null,
+        "text": "TL'ye 200 TL Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T17:20:56.056Z",
+          "price": 5099
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Banat Mini Travel Set",
+      "url": "https://www.amazon.com.tr/dp/B07L7QG5D1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 73,
+      "image_url": "https://cdn4.telesco.pe/file/YMS7ll1seOscPeLmHXZ4NQstP8UVQV5yL39BtB8oyHKq643zPIe0ekbAQcWS93u3xJaSrJ7dOi_MW9a-pCowr7zrBz8yH8eSxhn20gQ60X_lt4arAexEeZgwsNjJjMuAwH6Qso7q7ojAtzL4hrOfEfCzPo6FNowpdFo-5Y-4JYvZwk1JDL9juM-4AdPYVQZ6uPyLdVEi5kNgvrEWCFgKp0LnjN30-yjASZFEluFvF2e2g05PbrpAEjqTsw_n-zcoM3YqXcRtL2CWYE5XK0fqEaKL5dBx6x3Hbu4fYySfgBFwRgfvrBdJwJ3zkAVMChAr0VQyMLJqDiobCy7POf18MA.jpg",
+      "posted_at": "2026-12-14T17:16:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:20:53.045Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T17:20:56.056Z",
+          "price": 73
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Fissler Vitaquick Elemental 6 Litre Düdüklü Tencere…",
+      "url": "https://sl.n11.com/n/vDNyB3L",
+      "price": 11899,
+      "image_url": "https://cdn4.telesco.pe/file/EIje_wr1RypeB2GX_ttAWhviOkRdVQQ-7NFG2OZhfPQzz9SUG2x4N_EjR9CxCHd60rx_MXO4crBFOWTDclFAq9s2AnVwFBQemkh4LoX6-RlaCXTZH0xGbx-zC-yOfImHUWw8CgZGtEcvn3q_YkTYgjYHRdoMv3jzPbWNLJc6izbx7kv75FBBZbWCJfNjCz4EV3sP3S08g8KJvKH72HQ9488WIJspjBAEvu5ajVlldo-PndsF71vx-DkyqbAE4L8FgcBQ5PD6gMnra22WsWmFNGivnOfowNmiUWK_Nwgr87_G2gEcteZE7db-UEbPpNuRPZ-Rb8U1vr8DvM255oabeA.jpg",
+      "posted_at": "2026-12-14T17:19:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T17:20:53.045Z",
+      "coupon": {
+        "code": null,
+        "text": "Seçili Ürünlerde fissler1000 Koduyla 1.000 TL"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T17:20:56.056Z",
+          "price": 11899
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Tefal Clean It Xs Kompakt 3 Aşamalı Koltuk Ve Halı…",
@@ -3362,77 +3436,6 @@
           "price": 74.93
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma C+ Tuzlu Yeşil Erik Aromalı Maden Suyu",
-      "url": "https://www.amazon.com.tr/dp/B0HT3V2FDD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 192.9,
-      "image_url": "https://cdn4.telesco.pe/file/m8BEJbnw85G0nonpaHtwAw7C-ATVfPF5zwAIewoK8mWdM4Zt6o1AgnIF9rsDnfkPam0a10YqByhXsD0G37NZ1QG4DjRVC50Dh_RxIdbbMM1HH77vHky5x2ZkLVIaudrexqBnw1mSLfeRlOEoVok7-P4mIogTxo8lzv-QKjamae4X2wOA0mkrB8-PFhDKEkfevwlWzsyNXg_8W9N5T08Yn3rVM-d1lG1mo16iyV9AlX5hiktEvDPEcBC6gPeDkAbQOsylSw_8EDlkNRyn-ROKtMbdxeTAXxV3pu5Hamcf_5VamqR3zhwL7mAZKq0JTw2sAjyrzczTHqHtOl5PkOPvuw.jpg",
-      "posted_at": "2026-12-14T10:32:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:35:51.513Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:35:54.523Z",
-          "price": 192.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma C+ Tuzlu Yeşil Erik Aromalı Maden Suyu",
-      "url": "https://www.amazon.com.tr/dp/B0HT3V2FDD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 192,
-      "image_url": "https://cdn4.telesco.pe/file/cmoVrKc_LuxCT0G7enWe3sbgbwF2G5MMTpytaVVNpjBsv_t2h0IVhcSSqTbe61d3AwaNiiUsg0PxuvnVnos7Vxg9cD-WFCfY0KFqYFxJ4w1GrMOuM1oDabvNMg9CRBINPDSOXGbrWK6EPLjV7HGwsYHmhDPu-RptSq_1xi2nVUgvQgyPMbKxrl9UeNuqNuw1qe5PBXfWQMqbpJLlnnY16KNl-RWLr3VP_u6X37TANtMxjA-O-7dgve2N9PzNIEAWqlWd_98StbKkqCAJQE1ZTHgO4Jss_zF1fjXNDQ7a0davQMSqhw0p3-hB-LuiIAzU5r0PcTY3ECPTavuS4-GjiQ.jpg",
-      "posted_at": "2026-12-14T10:31:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T10:35:48.158Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:35:54.523Z",
-          "price": 192
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson V15 Detect Absolute Kablosuz Süpürge",
-      "url": "https://app.hb.biz/W8TiSREkqzAb",
-      "price": 28999,
-      "image_url": "https://cdn4.telesco.pe/file/dTXBKuenRbaGOUzgqP0l8BGOEOsd33bUatJOXyJExjbTlZ4aDtkEUiv4Gga9yHzFIvWZAVcHkzw9wIRBPnufmyE6Z2T9dq5mcFxdt_H9jZeMW7K7iMd2jZSmA4rStUPhv0QFlC89Cz632yw11UetHvLx4A8uddjcS9XF7MjPjyO-ZciaiIpx_q1Tnpa7RGuq-FD9fPAMXWPoq7PknAXxyrWKzGS46ehQZrae-G161MKx207FP7wOB-7QnqPY7nEHOxmrYAPZTsuK17uYGrv26P39et72wIvL7FRRWOCsNSRu3lo_IR6mxWlHqMKAWnvduOioJe8BtZgyUhoJCjjjgg.jpg",
-      "posted_at": "2026-12-14T10:27:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:31:19.333Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T10:31:22.344Z",
-          "price": 28999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ONLY ONLFOODIE LIFE REG S/S TOP BOX JRS Tişört Kadın",
-      "url": "https://www.amazon.com.tr/dp/B0CPM5C51Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 317,
-      "image_url": "https://cdn4.telesco.pe/file/aReiSpdDcliPRG8McfEEPTWl_0po-jMcJ8klvR2ELMJ56lVjdmc8erxIRyLflpEvECyFvIKBWrCTLzCHPZ0MOeNqLKv9vP4U_YwEoWrlyFgwCVHSvbo0JqUFuu1-GtoqOayrqhEEjYMWxpxAWE9RX-8NM15lEaqW9ibkcZDnE7AP7Lyr79olDydLdfNndH5UX30grlz1mz4MMNqD_smUVryPxfrHo4TDBanbL-NXf2N5sWQbLcF0oaB6KEYVoytE2Nta7VmVbZ_YXmE1Gv4NhGlYzTbL-9nauvvRjUr3hbHpkitH6ucdBJVm0Q2XNhc9mn6W6IOM61CWCp51if6wdw.jpg",
-      "posted_at": "2026-12-14T10:15:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T10:20:51.421Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T10:20:54.429Z",
-          "price": 317
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3442,7 +3445,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T17:15:47.639Z"
+      "added_at": "2026-12-14T17:20:49.700Z"
     },
     {
       "store": "Hepsiburada",
@@ -3466,7 +3469,7 @@
       "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:15:51.898Z"
+      "added_at": "2026-12-14T17:20:53.045Z"
     },
     {
       "store": "Amazon",
@@ -3474,7 +3477,7 @@
       "text": "Amazon'da Gıda kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:15:51.898Z"
+      "added_at": "2026-12-14T17:20:53.045Z"
     }
   ]
 }
