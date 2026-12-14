@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T18:02:49.973Z",
+  "updated_at": "2026-12-14T18:05:44.100Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bioderma Photoderm Cream SPF50+ Kuru Ciltler için Çok…",
+      "url": "https://www.amazon.com.tr/dp/B09SKW8BXM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 434,
+      "image_url": "https://cdn4.telesco.pe/file/kIac_cZNbccRhCLHlgrmHGxwa1JMYNOVHupcgUr6UMT5_Lle86zopSToEohtBovlMV7s8AQAhtlulNrbfway5n1GkKr6eY-eDmw9H2kyJw0PNG3iQoqPTOHrubPxV_aMbyVCMyJ23fx0QwLkPrCnVuGzMdq33uSw0Znzg6Po5AAQt1q2GQOngPHOwNdaJFTxD_j7mKkr2gq6zWv8ovyOH7HwI3b5QYw8mAVz2SvtfcJgERzeP4cBfipA4VobR_6JpkTQ9u9QQliFIFit9dzz_W8u78Mb3yior8GD9QMpSuHCgPPVgj35q5MA8zq5sIK5zRvCwcv99QRDZhCHFR1qwQ.jpg",
+      "posted_at": "2026-12-14T18:02:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T18:05:41.078Z",
+      "coupon": {
+        "code": "BAKIM200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T18:05:44.092Z",
+          "price": 434
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kiwi Aprilla Ahd-2151 Profesyonel Saç Kurutma Makinesi…",
@@ -3425,23 +3445,6 @@
           "price": 125
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Etiyopya Öğütülmüş Filtre Kahve 250gr",
-      "url": "https://www.amazon.com.tr/dp/B0B88CLBW6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 142,
-      "image_url": "https://cdn4.telesco.pe/file/ogl63a4rogC0k8JLNdQ5KY6MJ55MoTtIW-VSCSMywF502I0LUu_CRAdGMor8pxXvwLQRbZ1eCr5wqIWKVtjVtxHAcESVrLemcmhkFeDAGIW43CLT7Tg8hgPa-VNoPMZojgbiIIYv6LssicpyDk9dDfXbWDhqkGASq-mcui8Tuk4BfBuel3IWP7ZgIGfgsIfngxDuKnNBDVwPPTQQW4YqU5XBdC4CkWUi4Vq0BWVV-1ZAtHapseEmGuXBWiA59JwHtIvZp5JRjOrdKNqRKVcEdxH1oQcDlJj4nO07MTkZOtoRp0R7SvCAAydeo6Lli0-nEd-mCXNq5xkvmS8EwowGYA.jpg",
-      "posted_at": "2026-12-14T11:20:30+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T11:20:53.090Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 142
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3454,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:01:08.095Z"
+      "added_at": "2026-12-14T18:05:37.641Z"
     },
     {
       "store": "Hepsiburada",
@@ -3475,7 +3478,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:01:08.095Z"
+      "added_at": "2026-12-14T18:05:37.641Z"
     },
     {
       "store": "Amazon",
@@ -3483,7 +3486,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:01:08.095Z"
+      "added_at": "2026-12-14T18:05:37.641Z"
     },
     {
       "store": "Amazon",
@@ -3491,7 +3494,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T18:01:11.466Z"
+      "added_at": "2026-12-14T18:05:41.078Z"
     }
   ]
 }
