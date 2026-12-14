@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T19:51:04.285Z",
+  "updated_at": "2026-12-14T19:52:48.972Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aktarloji 5 Kg Çankırı Iri Kaya Tuzu / Rafine…",
+      "url": "https://onual.com/urun/aktarloji-5-kg-cankiri-iri-kaya-tuzu-rafine-edilmemis-tane-tuz-katkisiz-dogal-p-3752344",
+      "price": 165,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002094197851.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-14T19:52:48.972Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T19:52:48.972Z",
+          "price": 165
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour UA W Phade RN 3 Spor AyakkabıKadın",
@@ -1931,23 +1948,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 3499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Arko Men Cool Tıraş Kremi",
-      "url": "https://onual.com/urun/arko-men-cool-tiras-kremi-90-gram-p-3475084",
-      "price": 35,
-      "image_url": "https://m.media-amazon.com/images/I/618bWzSxbEL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 35
         }
       ]
     },
