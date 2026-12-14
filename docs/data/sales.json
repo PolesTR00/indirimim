@@ -1,17 +1,8 @@
 {
- "updated_at": "2026-12-14T14:17:09.579Z",
+ "updated_at": "2026-12-14T14:39:59.195Z",
  "pp_at": null,
+ "steam_at": "2026-12-14T14:39:58.648Z",
  "events": [
-  {
-   "id": "steam-winter-2026",
-   "store": "Steam",
-   "title": "Steam Kış İndirimi 2026",
-   "start": "2026-12-17",
-   "end": "2027-01-04",
-   "note": "Steam genelinde mevsimlik büyük indirim (resmî takvim)",
-   "url": "https://store.steampowered.com/",
-   "src": "steam"
-  },
   {
    "id": "steam-desktop-companion-fest-2027",
    "store": "Steam",
@@ -59,16 +50,6 @@
    "start": "2027-03-08",
    "end": "2027-03-15",
    "note": "Tematik festival: türe özel indirimler",
-   "url": "https://store.steampowered.com/",
-   "src": "steam"
-  },
-  {
-   "id": "steam-spring-2027",
-   "store": "Steam",
-   "title": "Steam Bahar İndirimi 2027",
-   "start": "2027-03-18",
-   "end": "2027-03-25",
-   "note": "Steam genelinde mevsimlik büyük indirim (resmî takvim)",
    "url": "https://store.steampowered.com/",
    "src": "steam"
   },
@@ -129,16 +110,6 @@
    "start": "2027-05-31",
    "end": "2027-06-03",
    "note": "Tematik festival: türe özel indirimler",
-   "url": "https://store.steampowered.com/",
-   "src": "steam"
-  },
-  {
-   "id": "steam-summer-2027",
-   "store": "Steam",
-   "title": "Steam Yaz İndirimi 2027",
-   "start": "2027-06-24",
-   "end": "2027-07-08",
-   "note": "Steam genelinde mevsimlik büyük indirim (resmî takvim)",
    "url": "https://store.steampowered.com/",
    "src": "steam"
   }
