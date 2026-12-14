@@ -79,6 +79,34 @@ function embedded(html: string) {
   }
 }
 
+// cataloginitjs ağacı: anahtarlar, dizi uzunlukları; ürün listesine benzeyen ilk diziden bir örnek
+function tree(v: any, path: string, depth: number, lines: string[]) {
+  if (lines.length > 80) return;
+  if (Array.isArray(v)) {
+    lines.push(`${path}: dizi[${v.length}]${v.length && typeof v[0] !== 'object' ? ' ' + JSON.stringify(v.slice(0, 4)).slice(0, 120) : ''}`);
+    if (v.length && typeof v[0] === 'object' && depth > 0) tree(v[0], path + '[0]', depth - 1, lines);
+  } else if (v && typeof v === 'object') {
+    const ks = Object.keys(v);
+    lines.push(`${path}: {${ks.slice(0, 25).join(',')}${ks.length > 25 ? ',…' + ks.length : ''}}`);
+    if (depth > 0) for (const k of ks.slice(0, 25)) if (v[k] && typeof v[k] === 'object') tree(v[k], `${path}.${k}`, depth - 1, lines);
+  }
+}
+function catInit(html: string) {
+  const ci = jsonAfter(html, 'var cataloginitjs =');
+  if (!ci) { out('  cataloginitjs okunamadı'); return; }
+  const lines: string[] = [];
+  tree(ci, 'ci', 4, lines);
+  for (const l of lines) out('  ' + l.slice(0, 300));
+  // compare-prices içeren ilk nesneyi bul ve göster
+  const s = JSON.stringify(ci);
+  const i = s.indexOf('compare-prices');
+  if (i > 0) out('  örnek bölge: ' + s.slice(Math.max(0, i - 700), i + 900));
+  const totals = [...s.matchAll(/"(total[A-Za-z_]*|nb_?[a-z_]*|count|found|pages?|per_page)":\s*(\d+)/gi)].slice(0, 12).map((m) => `${m[1]}=${m[2]}`);
+  out('  sayaçlar: ' + totals.join(' '));
+  const firstIds = [...s.matchAll(/"link":"([^"]+compare-prices[^"]*)"/g)].slice(0, 5).map((m) => m[1].replace(/\\\//g, '/'));
+  out('  ilk ürünler: ' + firstIds.join(' | '));
+}
+
 async function main() {
   const robots = await (await fetch('https://www.allkeyshop.com/robots.txt', { headers: { 'User-Agent': UA } })).text();
   const extraOnly = (process.env.PROBE_URLS || '').split(/\s+/).filter(Boolean);
@@ -88,7 +116,7 @@ async function main() {
         const body = await getHtml(u, GAP);
         if (/\.xml$/.test(u)) summarizeSitemap(u, body);
         else if (/\.txt$|\/api\//.test(u)) out(`\n=== ${u} (${body.length} bayt)\n${body.slice(0, 2500)}`);
-        else { summarizePage(u, body); embedded(body); }
+        else { summarizePage(u, body); embedded(body); if (body.includes('var cataloginitjs')) catInit(body); }
       } catch (e) { out(`\n=== ${u}: ${(e as Error).message}`); }
     }
     return;
