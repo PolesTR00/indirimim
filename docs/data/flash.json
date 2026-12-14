@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T07:50:54.181Z",
+  "updated_at": "2026-12-14T07:55:49.097Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Barbie Kariyer Bebekleri Doktor Oyun Seti JKF76",
+      "url": "https://app.hb.biz/73t583Hm4Es9",
+      "price": 399,
+      "image_url": "https://cdn4.telesco.pe/file/SIppTTjKgtqBPiTMYvSDj00YMFZagzQUoFlHi1-Hz8rl2v8NXsHTYbxTJsQ6USDRCafXIRuitPnp1LL_OD5RgPMo_0RiNR2ytJJKIJp6bjkLo2U-fJb9NvdWetJRddvJfJl1yU2LfFilTr7MQuCee2j445Lk-JhNhvi1RxOEPT74pX5acL3IAbv4adeMYPCdExmAK_g-OX76IyO0Bji1JsQAqQvEI7cYkfSHKtlh3xaKS55JEXCec7q8jaebY7L2IXn-CSgm40uu1bs8IO5knXHuuZjxjsljayfbCaoWMzSdEUeW37xnHJQwH6-6aB58FpwAJSwJxs3Agq_KrLZ9cA.jpg",
+      "posted_at": "2026-12-14T07:55:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T07:55:46.082Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:55:49.092Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nesquik Çokokare Çikolatalı Tahıl Gevreği",
@@ -3387,23 +3404,6 @@
         {
           "at": "2026-12-12T12:45:52.222Z",
           "price": 8088.43
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fakir Freelander RC7088 Toz Torbasız Elektrik Süpürgesi",
-      "url": "https://www.amazon.com.tr/dp/B09WYZHM3J?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 4823.53,
-      "image_url": "https://cdn4.telesco.pe/file/nVZEOR3dosoi9jonP9T4YxQKaHZ6TQTeqWs_v2goePrqDllfEk9G_zwoD8XoHb_8mtFn7FtgquSb76GOzpXJNdZK012A4gqEzY88ok-SlcW5iuSVYuzwUQGVzZCnCcU4yMe5PfrG8Mls9ILhG-KMZKlvQG_8ty_lGWNer2Eh-pTzdQAVOWZoKElyf4iJ4fXqq2X9S2nrx7xZrpZUZ62WkiEKeFxvFmVR6XtJav7_Y8v3A9m7M-gPebjTsMat4DTmyVdvgctpLqW8xOm_OjrYAVQqFV1ZxpjHZrhvH07A5IOgpv4d12E1F0EfX83zJk28lNIJV-O99W8D2gMuXGaMGQ.jpg",
-      "posted_at": "2026-12-12T12:45:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T12:45:49.208Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T12:45:52.222Z",
-          "price": 4823.53
         }
       ]
     }
