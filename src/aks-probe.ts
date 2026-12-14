@@ -51,8 +51,48 @@ function summarizePage(label: string, html: string) {
   out(`api izleri: ${api.slice(0, 20).join(' | ')}`);
 }
 
+// Sitemap: kayıt sayısı ve ürün adresinin platform ekine göre dağılımı
+function summarizeSitemap(label: string, xml: string) {
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const by: Record<string, number> = {};
+  const ex: Record<string, string> = {};
+  for (const l of locs) {
+    const m = l.match(/-(pc|ps4|ps5|xbox-one|xbox-series-x|xbox-series|xbox-360|nintendo-switch-2|nintendo-switch|switch-2|switch|ps3)-(?:compare|cd-key)/);
+    const k = m?.[1] ?? (/-cd-key-compare|-key-compare/.test(l) ? 'pc(cd-key)' : 'diğer');
+    by[k] = (by[k] || 0) + 1;
+    if (!ex[k]) ex[k] = l;
+  }
+  out(`\n=== sitemap ${label}: ${locs.length} kayıt ${JSON.stringify(by)}`);
+  for (const [k, v] of Object.entries(ex)) out(`  ${k}: ${v}`);
+  const mods = [...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]).sort();
+  if (mods.length) out(`  lastmod aralığı: ${mods[0]} → ${mods[mods.length - 1]}`);
+}
+
+// Sayfadaki büyük gömülü veri bloklarını ve içlerindeki ürün sayısını göster
+function embedded(html: string) {
+  const scripts = [...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).filter((s) => s.length > 3000);
+  for (const s of scripts.slice(0, 12)) {
+    const head = s.trim().slice(0, 140).replace(/\s+/g, ' ');
+    const urls = (s.match(/compare-prices/g) || []).length;
+    const plats = [...new Set((s.match(/"platform":"[^"]+"/g) || []))].slice(0, 8).join(' ');
+    out(`  script ${s.length} bayt, compare-prices=${urls} ${plats} :: ${head}`);
+  }
+}
+
 async function main() {
   const robots = await (await fetch('https://www.allkeyshop.com/robots.txt', { headers: { 'User-Agent': UA } })).text();
+  const extraOnly = (process.env.PROBE_URLS || '').split(/\s+/).filter(Boolean);
+  if (extraOnly.length) {
+    for (const u of extraOnly) {
+      try {
+        const body = await getHtml(u, GAP);
+        if (/\.xml$/.test(u)) summarizeSitemap(u, body);
+        else if (/\.txt$|\/api\//.test(u)) out(`\n=== ${u} (${body.length} bayt)\n${body.slice(0, 2500)}`);
+        else { summarizePage(u, body); embedded(body); }
+      } catch (e) { out(`\n=== ${u}: ${(e as Error).message}`); }
+    }
+    return;
+  }
   out('=== robots.txt\n' + robots.slice(0, 3000));
 
   const home = await getHtml(AKS, GAP);
