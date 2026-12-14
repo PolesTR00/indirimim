@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T08:55:54.237Z",
+  "updated_at": "2026-12-14T09:01:34.494Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "RBT Tecnum ID-500 Darbeli Matkap 500W 13mm Anahtarsız…",
+      "url": "https://www.amazon.com.tr/dp/B0FCNHKJCJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 532.59,
+      "image_url": "https://cdn4.telesco.pe/file/KTVePB2X9oNkpeFqYIrvQ15znEHt-NnF4yuS3BU4W35VAbIaSVTM1n-i8UsFG7wP5jlyaG4O4iEjkQKZTu_HGf2RpPTrh8M_1qI82kOpvp0P08ow1k1TZV3dbfFsQG-HQBw5oeIFes8mgj7INCukQL6tdoYGlLl7SImg2p8z9834kmkjkUeDbNTokfukYF2l4sG4TYgQINMCikm0exTUVuEedP1D_gheLqbpoS-zBRj5rxKP3Gy29Wd0wTGTdT5_oOhhIVliOvCCQupOQPL-K7IIgMH1g1Om2IbpEbfi5Hz4ZrERT6vTDCaaPp5Tzbp4wI9pphSuGFVJvEM98nNqiw.jpg",
+      "posted_at": "2026-12-14T08:55:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T09:01:31.477Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T09:01:34.488Z",
+          "price": 532.59
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JPSTKANE JJWASHED CARPENTER DEK LN…",
@@ -3407,18 +3424,6 @@
           "price": 11795.15
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KIOXIA EXCERIA PLUS G2 2TB Taşınabilir SSD",
-      "url": "https://www.amazon.com.tr/dp/B0DRDFQB84?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/iVz9X6CM1H7p5_FO520L1_JxKubQj23EPXFEPBoYVxS-WELCZm4m5wG4cakqBFknvNYyj04rRWjVzkF9EHGeNPFZViEsX-YBfyMpVS9bjnS2SoqgLK3cHrZ5O8L29FUKZR8lMjhTtAA6xu_ljdt9CojsZ1McS_Re_Su_s4b_XnD5U5Pe34XmFZ2OybodVSlZKGdeZBEuQb-Yerb_YQ84fa75h86t4A8IKV6TpNxk7GBXNKOWoc8MsaqVBRt-sMoEvZFgURnSG3soucfnP82v5G8jgPwxa9jJwGVfPmBNrnSYxr7uhf5DUmY5lbYoNhrXlZaC5Khl2itkrfSPv3aK7g.jpg",
-      "posted_at": "2026-12-12T13:49:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T13:50:49.256Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": []
