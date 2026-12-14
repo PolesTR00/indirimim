@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T16:27:49.239Z",
+  "updated_at": "2026-12-14T16:31:13.484Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home & Garden Universal Rotak 37-555 Çim Biçme…",
+      "url": "https://www.amazon.com.tr/dp/B0DN5ZR364?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6700,
+      "image_url": "https://cdn4.telesco.pe/file/HNtreP1XfXmXo4bwVwgVbkjeLT7kKh3jBI7JGTLghMOTEtAzZm7DZ7zTcuKM47fjiNFqVX-iIY471twMM2P-w6OZqpM2dR4nHHklDH_ZoSpTwhb5hIbFHGJaW_7V76aS4ZZrr_sSXEfU4w0i0ZCkwp_koaPHiiQe3At1psGeY1hu-Rea2aZEv4VeqSGEUe6-3Cn9nirx7txtQU9NkaFFMeVPs1llXpRmIWxFxzEfOnb7ra_ZvUXD7dZP9j8iIhDF7RDqvmnWqPlj35ep657s-NQrYl73VhjnyW0tDaboJaDpMBKMDytLtV_ZyVjugDe7pHOxSg9nh7CASn19G5sDUA.jpg",
+      "posted_at": "2026-12-14T16:30:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T16:31:10.468Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:31:13.479Z",
+          "price": 6700
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SONGMICS Ofis Koltuğu",
@@ -3392,23 +3409,6 @@
           "price": 7850
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Glorious Gaming Mouse Pad GMP 2",
-      "url": "https://www.amazon.com.tr/dp/B0F2555MGK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 359,
-      "image_url": "https://cdn4.telesco.pe/file/LMcg4JePdOnI1OmR94kUBwYP1t7bLqd4DsM95_ykPiEMK2uZyllyb9b7nIKHphyH0vAl6GNZO3KALbVRMJhJCdtoiLCjIW1nm47TClRT1guegHd-wNOKlhFWCksg18eABFDFCJI4VMZDpheTT_vwBZBOmP6QCoZRq97_dNrP_wW27Rwd0ojD27H6gAsfi9jS8bVNGhMSYlwDxVCbCbxoEdtn3jCWt-GCc64A1FwuA1jHZOQ7uMkaksyf1iKr4EPLvCL80z4rhOAb_rv_lK90YFay9NGBWK4GchOEAjDrnsYwsC3cjvbjlkuriyRjGOH1MsTpUitmzslfDIDMVArhZw.jpg",
-      "posted_at": "2026-12-14T08:32:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:35:47.140Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:35:50.148Z",
-          "price": 359
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3418,7 +3418,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:25:59.006Z"
+      "added_at": "2026-12-14T16:31:10.468Z"
     },
     {
       "store": "Hepsiburada",
@@ -3434,7 +3434,7 @@
       "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/oEPYZxL11BRe",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:25:59.006Z"
+      "added_at": "2026-12-14T16:31:10.468Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3442,7 @@
       "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:25:59.006Z"
+      "added_at": "2026-12-14T16:31:10.468Z"
     }
   ]
 }
