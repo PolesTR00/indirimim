@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T20:31:19.359Z",
+  "updated_at": "2026-12-14T20:35:49.210Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun Seti Hot…",
+      "url": "https://www.amazon.com.tr/dp/B0D7PVKGG7?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1299,
+      "image_url": "https://cdn4.telesco.pe/file/L_OuVyCGKkq35GS44G7AdYQDi8EC1RD_2Uzzi7PNxZePNeDveHl5nxjk9I-gEVwKTClbEIrlbss2a7_CvEw5MHYZY0eIw5bLz9Yiep4luyRwv6jjBzhhUPku4JEV1bvadqdkNh3DSJ6zWYPkLpivP1udhVjDYhFn80wn0qGd0jQ_iAf0ZREX1RN67Q230gnaRZeY_nQ-Qlz_gF7tlEVpQOvZjfbeO2BgQVjAWRa92fuqXQkgeflCzQ5InGeL4wTmcGnY7G8k8W2TJjd7HshN5Yqu5IVZrLjAqmyeS4bcvIjIMRoh9eym6B1iyyKiYZmin9MocSX_-cVY98tamGnfwQ.jpg",
+      "posted_at": "2026-12-14T20:34:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T20:35:42.904Z",
+      "coupon": {
+        "code": "OYUNCAK200",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T20:35:49.202Z",
+          "price": 1299
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aktarloji 5 kg Çankırı Iri Kaya Tuzu / Rafine…",
@@ -3438,23 +3458,6 @@
           "price": 168.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Narcose EDP Kadın Parfüm 120ml",
-      "url": "https://www.amazon.com.tr/dp/B0C37YGTTW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84.5,
-      "image_url": "https://cdn4.telesco.pe/file/EK95masacRxe-bB-6HhQMFnQuX0NBGclCg1lvVJcOZBJoyh1mBmN2R9Tct_gbgsNMnB2qRQRtTMYefvblPgykeufWBmlHyygYA0dHG78YSC_7i_iHBv2c1rfKlYV2erGE3bpi1J_MzlyJQrZhgEgkc35eRsEgNUz4iv5rSbbptc9FR4ni0RGpIio4Wq-5zpGtAKHreNx8DHXYgaPvzxLUWy-HLAZkC-72SCubMJheZuPEg1V6vEzSUlzzUXirFHwoorABuH-7dJJVoznNqGBHinfe_kP5um-vhQLwPBM5ftSMsaVeJwWYTnOUgDxZXmmOVhZ-4RWaTdaQr83hHaTrg.jpg",
-      "posted_at": "2026-12-14T11:18:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 84.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3464,7 +3467,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T20:31:13.023Z"
+      "added_at": "2026-12-14T20:35:42.904Z"
     },
     {
       "store": "Hepsiburada",
@@ -3488,7 +3491,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T20:31:13.023Z"
+      "added_at": "2026-12-14T20:35:42.904Z"
     },
     {
       "store": "Amazon",
@@ -3496,7 +3499,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T20:31:13.023Z"
+      "added_at": "2026-12-14T20:35:42.904Z"
     },
     {
       "store": "Amazon",
@@ -3504,7 +3507,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T20:31:16.344Z"
+      "added_at": "2026-12-14T20:35:46.192Z"
     },
     {
       "store": "Hepsiburada",
@@ -3512,7 +3515,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T20:31:16.344Z"
+      "added_at": "2026-12-14T20:35:46.192Z"
     },
     {
       "store": "Amazon",
@@ -3520,7 +3523,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T20:31:16.344Z"
+      "added_at": "2026-12-14T20:35:46.192Z"
     }
   ]
 }
