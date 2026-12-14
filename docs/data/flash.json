@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-14T13:01:25.318Z",
+  "updated_at": "2026-12-14T13:05:52.866Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "📣 Prime Üyelerine Özel: Seçili Royal Canin mamalarda…",
+      "url": "https://www.amazon.com.tr/promotion/psp/A1BPT1W8V8NQ0Q?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/nHMagW1Et3sVpy6ElL1nslljae7YpSOjT6vMRV4ITMwDbGguPGrkYwibRXZgFt00dV23fA-WLVSHv0VckYwhbsmvVI3EnT_soxNv1U-uN379bNaiOlmqKTm--JIr41q-ChJQ0Av3hTo_7q52YPFAi4T3Nm_9y5Baxr51rdyqYJ9zhKWDcbTUTyfHrXfBGgNO6aaSy_GE0Nwix-Yr7XpWi285xepy-rMR-uCFjSufZyi5V9LF--wTLWijq-54MmH5cHfZyNjjywi8aiyWkv0_zc1RLDouq1XYAXJwnKxHVHPFK_l0tvj4D01fIh-NE5mQTdZJlItnBZl3NCP-Qd5fDA.jpg",
+      "posted_at": "2026-12-14T13:04:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T13:05:42.876Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Yüzey Temizleyici Beyaz İnci 900 Ml",
@@ -3413,23 +3425,6 @@
         {
           "at": "2026-12-14T06:11:07.337Z",
           "price": 9999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Head & Shoulders Klasik Bakım 2'si 1 Arada Kepeğe…",
-      "url": "https://www.amazon.com.tr/dp/B0DT9WC1N1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99.33,
-      "image_url": "https://cdn4.telesco.pe/file/fXVzjNoGEw5gAhpB3MSyCXgvuOoHM1T6MTsVt-Bx0pnvgGJ8dTAwKg7MwsZJ47o4pjhxgFF8hRbvv3RgvQmdPSXYhQiQBZnmPo-RCmld5sfXyOon-A9E2IRMe5gP0Zb70OfP2bUXO9-aYyjjIRQ81LzdUIe71MNl8Ye09dubLIXCKnulqxFJ0l_kmwfDwoXmK40_jVfqzE8nlLKvxS6fTt6XJzNht8pqU4pQkUR2IDfhpT3cZnwHyiCAa8j7l704xkE0VWNC1xlfwHtLjSxyqO-YMU7gALA1_w50dNX2otQMKzemwtpFXf5h2h2EkyrVEjrL4sOGxzP7jlFMZAGSKg.jpg",
-      "posted_at": "2026-12-14T06:10:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T06:11:04.326Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T06:11:07.337Z",
-          "price": 99.33
         }
       ]
     }
