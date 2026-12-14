@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-14T16:42:50.661Z",
+  "updated_at": "2026-12-14T16:45:55.439Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal Tefal MasterChop Powelix Maxi 4 Bıçaklı 500 Watt…",
+      "url": "https://www.amazon.com.tr/dp/B07BRXB337?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2,
+      "image_url": "https://cdn4.telesco.pe/file/MupEOL2ORexIIhiMxdTF3kyV4kW0Ol1OxbpvV_6AL7PyyDm0UqvR6Cw6AqsL2bjFkwl8AegXCt_woTd20AYBtz44sluF9G7NjGQOXoyOSveT-wpQH_AAHjSZEiFIzks50oVm2x_UBz4Lts434le4rOHiYSdIbclqbQLrRmSkFljvuepLqYuupSKGnsRAL-EQd3ru7aQVlF9h96CRfSMaZA0NGXqqVB6uLnwRvCL-PR7SgHH_lXck9G9YyGmVbtjgCkGRibooR7FA5GrGkH2f6ug1kylDvFnU8FvTAE8GFTlklkDG_hM1tlpF1Pn9AhYjpWO36_Hba983GcPIifkjKA.jpg",
+      "posted_at": "2026-12-14T16:40:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T16:45:52.424Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:45:55.434Z",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Balparmak Balkovan Çiçek Balı 2 Kg",
+      "url": "https://www.amazon.com.tr/dp/B08BLSL9L8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 789,
+      "image_url": "https://cdn4.telesco.pe/file/FL30EVliWKeJHe6vz5FNcyWDJniAeNHvoiqgfrLMpR6cPQTotgseVSLwjQTqKKB-1JhhDUleQP2jzt6vy-7YkDlLGCU5insSmtc5CV-QoTHgqxVTFGn6EaRwJIU7UAZA7nDwGWkWRyBL7krL2UhiJ6z6Aomo1oOCJCfXsmZcPwiAZc-QWeV08H0aJu46YrTzcGmnRXpqs2tjuFPF_-LFYMnNJqBFa1JWr_1wHSAMhl3IvkRXD0kobKYJbff4Bwove5TCVNXcrrhwa8dfTYOFC9XvSP6FXxYACjgwcvtcDVc4ONO561P9DuvsgRnUrqQuWlsN8ZtkUghRJ8C325atOg.jpg",
+      "posted_at": "2026-12-14T16:44:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T16:45:52.424Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T16:45:55.434Z",
+          "price": 789
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Colgate Üçlü Etki 75 Ml Yeni",
+      "url": "https://www.amazon.com.tr/dp/B0CHPP24VW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 57.35,
+      "image_url": "https://cdn4.telesco.pe/file/qXmV1M7pJxMyqlSJIcx8B2R3NOX8qLxSqOZem37sNRkeue7dvVpHlX130e6TW6xvrqEEzu6bgjct2VGXp60id1J1mQdlWSQY4Gbx3hLtCNBQdTfb8EHzXqIL2QrWJUILQQmyxJ27h08k_yTqzk-WjAArDe3n7ksAmVXkslxB6tygCWVLz9s5hPd1khKXgV6M5JudNf0H0MG8w_4KnFii0PNrCwMwJTaRB-MEqxJepGl8iPhR6bmvCqNTGzTgdzQq83jGfjucoxpEhtNHYQwtWW-8MHYF1N74L1UyRZiGl7qQXWu894ZOw7HPML6mmTSYlN_YEI4RV-yVynTg-DCQDQ.jpg",
+      "posted_at": "2026-12-14T16:44:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T16:45:52.424Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T16:45:55.434Z",
+          "price": 57.35
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 267,
+      "image_url": "https://cdn4.telesco.pe/file/LNEWp8G8jkCjp4ND9lgAFg5uKbpEsKgoDvmDpAzeWVqVvl0EKoHdj0xHxF7nEYV343_wQluFPZHnn6WCOYRhHhSwqSq5nHOg2vyI-VE-AcKkoBkxnFS9gCoqbcv7n-AVAZhSzuQnrnzMyFmAZv6I7wtb7oLprFr7LMlmRzgXVsNDNCma6dYztXW16vuQGaoxK4Dr3upKYEQEBXUlIRfs8hjdPyEqXou0phlBKTxFlZVddl80nm2ultcwPjI-BiZ_8Xv8m7WzB8ZsP-cSjnLR97wiQP0jr83BS44SW9AkAJl-se5r7OEW8BVLFhfsL2jB0BX_O81cXu_40q7m4t1e4A.jpg",
+      "posted_at": "2026-12-14T16:41:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T16:45:48.994Z",
+      "coupon": {
+        "code": "LEZZET200",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T16:45:55.434Z",
+          "price": 267
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Kurukahveci Mehmet Efendi Colombia Çekirdek Kahve 1000g",
+      "url": "https://www.amazon.com.tr/dp/B08957CKRH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 581,
+      "image_url": "https://cdn4.telesco.pe/file/DkSbm7ffi1SS4keYNeNlg_Xz78WQi8JiDhgOk-RQgaIsMd_Vuj5XrFrH7uduzQT9Bo8l22AB-5CT3AMnhK75ri1BeNV4UdWzJbSXfygz4W8BoFWnwcxPPr0AmcUaZIu4CQl2MgyNulFJHj86EteAF52QnqlSyT7qZ3eNVIJNXPP6y0FUnmR2bQMxhlCIJFgAdANPCbtWGCGf4W9TqPwPstIJghAqSY-6LXTJ4rmvA5nhB4nBNI6dUV-5ta5_QdRhulqzQsKktkFo_L3oyqcvb-RgTxjoaP-zEOU-OsZWP6EpxmcRiGn5YxqItMpqS4v9BMn5VMrdp3K2YXHjeNmKGg.jpg",
+      "posted_at": "2026-12-14T16:44:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-14T16:45:48.994Z",
+      "coupon": {
+        "code": "LEZZET200",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-14T16:45:55.434Z",
+          "price": 581
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Doğu Karadeniz Dökme Çay",
@@ -3324,91 +3418,6 @@
           "price": 17949.75
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Vitality 100 elektrikli diş fırçası",
-      "url": "https://www.amazon.com.tr/dp/B07DGMWKK9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3386.36,
-      "image_url": "https://cdn4.telesco.pe/file/cJjx9Rcx81wHRraOLJBy1tutQzDIdmsP8IOMKf1C3jTCFKIX96tDeB0dgpiOnXioGu6ydJwQHkEpWhZI0x2ldMuhleZ9Kc1Vg9vHxXOdCbO4fxS-9XSdoMY6Jkbd_td1ZFoO6q12itbiH8HNrmj_f49nGuB9yOhWyVa3ujr3im-8SBvkdDk1TCWUE7yFRNE8dtcnAfIXtVOs_HnIDqvPq-zO0z_dHnyqjfL4QxdPluxrZFgQvJEbeHJpMjurEC3rByj9J-JjGbT6v3fcvLIjlc_gRrXeAAImCmJQoceC0etohFPw8Iq-5gGPbbyFh_QFuiNERzSmSaTqRhAhAbQGzA.jpg",
-      "posted_at": "2026-12-14T09:03:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T09:05:05.570Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T09:05:08.578Z",
-          "price": 3386.36
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "RBT Tecnum ID-500 Darbeli Matkap 500W 13mm Anahtarsız…",
-      "url": "https://www.amazon.com.tr/dp/B0FCNHKJCJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 532.59,
-      "image_url": "https://cdn4.telesco.pe/file/KTVePB2X9oNkpeFqYIrvQ15znEHt-NnF4yuS3BU4W35VAbIaSVTM1n-i8UsFG7wP5jlyaG4O4iEjkQKZTu_HGf2RpPTrh8M_1qI82kOpvp0P08ow1k1TZV3dbfFsQG-HQBw5oeIFes8mgj7INCukQL6tdoYGlLl7SImg2p8z9834kmkjkUeDbNTokfukYF2l4sG4TYgQINMCikm0exTUVuEedP1D_gheLqbpoS-zBRj5rxKP3Gy29Wd0wTGTdT5_oOhhIVliOvCCQupOQPL-K7IIgMH1g1Om2IbpEbfi5Hz4ZrERT6vTDCaaPp5Tzbp4wI9pphSuGFVJvEM98nNqiw.jpg",
-      "posted_at": "2026-12-14T08:55:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T09:01:31.477Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T09:01:34.488Z",
-          "price": 532.59
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JPSTKANE JJWASHED CARPENTER DEK LN…",
-      "url": "https://www.amazon.com.tr/dp/B0BRNNX863?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1109,
-      "image_url": "https://cdn4.telesco.pe/file/CZ7x-M0sq_14dSOUs3RAiIMfVqVKq-ok9TPGo2Q2-aPUDuDx8kxuT-s9NQOCrnPePSfDzod3nbi8OLralm39vI-NyL13on0qeRWsoVBO-1ZGSgrNm4bDqbIKFDl2dlFLNz1jSRRfTUmETYzDGpKZmHZCcUnTgOSTknWsZd0NlCobT21TaovLV-a4RrVPbpQ4rdWa8IBqd54StcfgSi0RRBUAl_q4bH88T-yIwN1QN9OeENCLaEORTKlfxqvrllokd-Qw2NOsyzDzTtXE7xT5lRHcUuFth9kLNOWN9QpENA-BMQBGT24I4Vd0D8epqc6QEq_AoAR4VDoQrkQistgQKQ.jpg",
-      "posted_at": "2026-12-14T08:51:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:55:51.223Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:55:54.231Z",
-          "price": 1109
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kappa PAPAKS Spor AyakkabıUnisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0CDQFFS5F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1459,
-      "image_url": "https://cdn4.telesco.pe/file/duowCB-U7rXk2xrDtOAcajfIycp1bhWSLeFdwxOT5XmZboJ7CaLyIG1X1x0J12sRrgRN3_s5DtdRUe761BFhkw8nBTr3hTVZ97fUFoU_B0CJjlxsNQZxEg7513ao6d8kcoZoXaVwiG5_x-0s84DxSseUAKVSKT4IBe8F1SPXNkFz04MD5zdHbYbMHRAXQ6oIvmWX9WkJIvFZTe-nLlhpuaGCpKlHmBbkR1sY6TQ0f2f5GvQtGtlrjjpJkp47JPxJBk_WgyD2A_WY_x8Dbs1BVNs2DjcIWSksoaBYwhiRrASBvWBLKMiQNqOnreIp3zYQsFB-_jcvA8Fswi9HZ-aOHw.jpg",
-      "posted_at": "2026-12-14T08:41:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:46:04.888Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:46:07.899Z",
-          "price": 1459
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JJITIM JJDAVIS JJ 674 NOOS Kot Pantolon…",
-      "url": "https://www.amazon.com.tr/dp/B0BRNPTD2S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1039,
-      "image_url": "https://cdn4.telesco.pe/file/NJVH1VW16bSyOVqzqysadvxKxsJfC--vaDTWNJN4XtslCXiPXsVw6_Awr14zGvi3rXgS6GeNhMHcncSh3m8_cXzr9cYViQFs7WM-dymRcxRuAPDpxV-wnyUPUw0ui4xF8KLK6YIJczN6BdF-7UVm3ZhQ0UkjTqgW8XMUT50n8ZiWe-luzJpgRmk4ddshtckIgzDhhWqddBgSCPeEdeXesTxxUugXeKbZp4weRqK3nr2F-DRWH1Yzua5SkaGsaG6ktXJ_s8QsjirffTh69CbOcTTxQ74cmBcdwAmK7k_NgV1xoWYVnvHbf0aKeb7-4oGZG_CnQzN9_iRFv2aAjGpAlg.jpg",
-      "posted_at": "2026-12-14T08:45:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T08:46:04.888Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T08:46:07.899Z",
-          "price": 1039
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3418,7 +3427,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:40:54.681Z"
+      "added_at": "2026-12-14T16:45:52.424Z"
     },
     {
       "store": "Hepsiburada",
@@ -3442,7 +3451,7 @@
       "text": "Amazon'da Moda kategorisinde 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:40:54.681Z"
+      "added_at": "2026-12-14T16:45:52.424Z"
     },
     {
       "store": "Amazon",
@@ -3450,7 +3459,7 @@
       "text": "Amazon'da Gıda kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:40:54.681Z"
+      "added_at": "2026-12-14T16:45:52.424Z"
     }
   ]
 }
