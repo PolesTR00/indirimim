@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-14T06:55:49.385Z",
+  "updated_at": "2026-12-14T07:01:19.156Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Dardanel Light Ton Balığı Poşet 80 gr",
+      "url": "https://www.amazon.com.tr/dp/B0BD62GDP1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 169.9,
+      "image_url": "https://cdn4.telesco.pe/file/VcCuzt6MRFS_cuR5kzWc-5X536ysNN1M7ep-I_oH2-w2-9sotKC_w1Ni0FkV252V5K96-KM6npcMCEis7Qwz8lQ_WxX2otBmM66LNTd3hC4rsXh77LHIMNSLsIFdWfOy4FVC1562YruI5TkkVznxFeduRiYfk7lwzk-aNjhu5lHVAklk-kSyUdJLgMY03lclrDqRancmkIesLpdorJtt3vMUEBQGorWMhkY2T622BV7wcIIs7lsHWYCpKY44O8wa0MKeRBd13IxB6Iu3M64IFtGUaxrPP7a5Z636laWUy4JpFXhYiarFI5QBasd6DGzdRLngFydSXuZQmqpATwS2qg.jpg",
+      "posted_at": "2026-12-14T07:00:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-14T07:01:16.144Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-14T07:01:19.151Z",
+          "price": 169.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI CYBORG 15 B13WFKG-494XTR Dizüstü Bilgisayar",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-12T09:15:53.531Z",
           "price": 1849.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ONLY ONLCALLIE PUFFER JACKET CC OTW Ceket Kadın",
-      "url": "https://www.amazon.com.tr/dp/B0CG62DXF3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 987.05,
-      "image_url": "https://cdn4.telesco.pe/file/CKIZRA7ubG68PjiYnznXifoBVHLTv6voI-utGhmbj8TsMT7v52nJVdT8Plde1el5cQEUA7ogcdhsnRHhK4JQ2Y_Sx9o2awzcn9tT64PcMEIn1Y1Vi-xUwjE8UuWlc9PEzuIIg8BROgf3xpqRwcxOFopDeHVsk-0LwmvQ49Uu9jJ3-PG5Ppz9Qpa1HdwrFsMRiVGjTrEMhNTyDd4tFgB2DIkLh3jGbLEIZOz7qyxWkNA8JFXCzuJRaxGS6AAb71CIGhI_M0irsJPo8cqkGjolWAKmiBujb8FJ31i8XTut8yTq3obFUM3wzAO83c1SLWnslP6p9aKwremUbVcsM1kmgQ.jpg",
-      "posted_at": "2026-12-12T09:12:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-12T09:15:50.521Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-12T09:15:53.531Z",
-          "price": 987.05
         }
       ]
     }
