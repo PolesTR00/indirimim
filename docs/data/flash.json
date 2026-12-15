@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T07:22:49.151Z",
+  "updated_at": "2026-12-15T07:25:42.535Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Speed Champions BMW M4 GT3 ve BMW M Hybrid V8…",
+      "url": "https://www.amazon.com.tr/dp/B0CFVXTCWC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3782.06,
+      "image_url": "https://cdn4.telesco.pe/file/dUKUjAZWXF8SjsoO7OmJ63OjkF6Kp1nwK2kqqh0P52vg5m4hh-K-fWEm9h0RE4Ukxq1gvHf9zvmJn5o6Qu2g8vdjNpUGiz9uej3q-CACu33pPjRtFFOySGGBq-2NxdXebahn7oqI4DgXECggNEvVO_PzfC3xP1KuzupfnRCYMCs2Lal1lsabu12IIOomZ35vY-v66UkQPndFP9RKcKKqdBX0S2plrDnJfUlLm6s_Mo8eMgjIG2xTz0GDNbast7Qi9Zj8GSifn4GT6UrMA4TZNkExls9gV0Ms52XehI3LeVzYJk5e_EYD5oGyDtCaQuwKmsWwf9c3qcDJ3w4jV45bcA.jpg",
+      "posted_at": "2026-12-15T07:20:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T07:25:39.517Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:25:42.530Z",
+          "price": 3782.06
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 5000Serisi 11in1",
+      "url": "https://app.hb.biz/zGtNrZdZc3oh",
+      "price": 1637.1,
+      "image_url": "https://cdn4.telesco.pe/file/k6NmXCmq2UhnW7CjI_ZJPsv1gzabD3g9X2CY5vfg1Gjpwa9nyI6CVoISB7wfZ2Oo5cj-Z6ytGLSt1ITxNUHzm1A0UqjpiOXwoVegJ-w6VYcHt5fjtgmCAft6js2WbJpiDCIcXlspyXeIphtxzb7LrmSMEr13-SfmSa7HrBvs2j39zXQQvqLlBTg_deuN0CaYE53gxZvGdsZl_XwGQsKvy__69Ir60JEqlSq41iRr_iBZ6M9BARpW1ksBRxwd-FWzGD_boF3QobYpMrLc1rEAaUYWy-Yv8RZg3cursjClyB9EXiHQv0ZyZLuiwmPrAKAk8APkBeInqocYSs8gSnNwfw.jpg",
+      "posted_at": "2026-12-15T07:21:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T07:25:39.517Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:25:42.530Z",
+          "price": 1637.1
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips 5000Serisi 11İn1",
@@ -3433,40 +3467,6 @@
           "price": 18.2
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kenzo 300471210-40230 Flower By Kenzo Labsolue EDP…",
-      "url": "https://www.amazon.com.tr/dp/B0BKHBBS28?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 5935,
-      "image_url": "https://cdn4.telesco.pe/file/SJ46u7cjiWsuixljV1OtluLlC7furiyTWGJDfzv1oRc_0MEmbfLO_W_zDPhPonPSlCzHSfLmJ9mnEKo5y27Dh7JTiVCCt6dNU73zQ9ayAZlIEffkgRv1DztU2dpdOTDEv5kr0C8fsnXhNDvn_quQT55TcTgb8kgJge2H6FypbDNE-Be7vemU_5pJiQoMhN3O4laovEAsVGiZs2QVvcSbjHx28Lpsc_Hd3UWrf5WLKQID2mF06IKmwlPmDloDlueg8KuCKffRRrluRyUMGdxIZqtepNhdCN2b3hbjeyWxkHMNV3CLgNrmllnJuw9aDPl4hKNHD9_t77ipxN_qj8qfvQ.jpg",
-      "posted_at": "2026-12-14T11:22:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:25:47.515Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:25:50.522Z",
-          "price": 5935
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Royal Beyaz Nohut 500 gr",
-      "url": "https://www.amazon.com.tr/dp/B0DYJW7VB2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 133.02,
-      "image_url": "https://cdn4.telesco.pe/file/MdYiAU6V2xGzmW4uEsPsl9yHU4vrhyirV4qhxMdseES0q2Kh32oUeyUrWefo-UO3ZxCDjUoTc3my2bZV66n-nF9GuE4Ilg8pjutFlyTSZE2UAeaa0-hYspLIIQ8YTz16X7Uu3onUKniR496sNQG2mt4drSIrldNbc8Ib4yPihT1R1UVd5059K3r_Afh7F94Co4EgMKtKklOnxLyVSlX1ha6ITvLcJ4haAgOaQWZfYT5kPYxiKUuZIcg0lsIG_v-QJ6sFu3TPIAXPg0zAmcIbJIzyQYb9nIvTrxoKW02OJcetWieeyHdjf_IHsmN9vOU_j2SewKMnHt1QmbwtWdpmJA.jpg",
-      "posted_at": "2026-12-14T11:24:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:25:47.515Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:25:50.522Z",
-          "price": 133.02
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3476,7 +3476,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:20:46.730Z"
+      "added_at": "2026-12-15T07:25:36.157Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3500,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:20:46.730Z"
+      "added_at": "2026-12-15T07:25:36.157Z"
     },
     {
       "store": "Amazon",
@@ -3508,7 +3508,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:20:46.730Z"
+      "added_at": "2026-12-15T07:25:36.157Z"
     },
     {
       "store": "Amazon",
@@ -3516,7 +3516,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:20:46.730Z"
+      "added_at": "2026-12-15T07:25:36.157Z"
     },
     {
       "store": "Hepsiburada",
@@ -3532,7 +3532,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T07:20:49.987Z"
+      "added_at": "2026-12-15T07:25:39.517Z"
     }
   ]
 }
