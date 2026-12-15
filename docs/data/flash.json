@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T08:20:52.432Z",
+  "updated_at": "2026-12-15T08:22:49.103Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Danone Disney Karakterli Yarım Yağlı Sade Süt 180 Ml…",
+      "url": "https://onual.com/urun/danone-disney-karakterli-yarim-yagli-sade-sut-180-ml-x6-x-4-adet-karakter-secimi-yapilamamaktadir-p-2075742",
+      "price": 305,
+      "image_url": "https://productimages.hepsiburada.net/s/454/424-600/110000489677980.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T08:22:49.103Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T08:22:49.103Z",
+          "price": 305
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Danone Disney Karakterli Yarım Yağlı Sade Süt 180 ml…",
@@ -2419,23 +2436,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex Çizmez Sünger Oluklu 4Lü",
-      "url": "https://onual.com/urun/parex-cizmez-sunger-oluklu-4lu-p-3477000",
-      "price": 46,
-      "image_url": "https://m.media-amazon.com/images/I/81rViXb9i6L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 46
         }
       ]
     },
