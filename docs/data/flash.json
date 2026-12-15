@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T12:25:44.591Z",
+  "updated_at": "2026-12-15T12:31:05.848Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MERRELL MORPHAXIS AyakkabıErkek",
+      "url": "https://www.amazon.com.tr/dp/B0GR3NFDDR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2814.08,
+      "image_url": "https://cdn4.telesco.pe/file/U3tm_ZnCt3jOxSLfLxAToi4BIkp26LB8bbiu1ZqG5c4UzLkNOVbOasPT0r1qr2tGxKxnSHZ9WT7ydBZAZsmgfZ5lewqP7jexrnBi7ON0tnzeNX4yU4oAPyaVdsCXFU5il3FP13p8oKlfwa_dEgLHAe4XryG_WPsHAsHAD9KiGjPkTf7JaQoynIn7pxUNylLsoLrEQ2iaS2iGzxWoLSdiFXHK7iGeOzczN4l3e32r_Qa1Agaq59yRD1jTgZR0Ngn1M_MPHoXOFCpgQJLn-mRkR_li7QiMvcdoS6A46G59E33v5js517xFfdoYXS5S_Y5gP4UU92v3Tu-wffaWX0mQwg.jpg",
+      "posted_at": "2026-12-15T12:29:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T12:31:02.833Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T12:31:05.842Z",
+          "price": 2814.08
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Splat Extreme White Diş Macunu 75 Mililitre",
@@ -3391,26 +3408,6 @@
         {
           "at": "2026-12-14T17:20:56.056Z",
           "price": 73
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Fissler Vitaquick Elemental 6 Litre Düdüklü Tencere…",
-      "url": "https://sl.n11.com/n/vDNyB3L",
-      "price": 11899,
-      "image_url": "https://cdn4.telesco.pe/file/EIje_wr1RypeB2GX_ttAWhviOkRdVQQ-7NFG2OZhfPQzz9SUG2x4N_EjR9CxCHd60rx_MXO4crBFOWTDclFAq9s2AnVwFBQemkh4LoX6-RlaCXTZH0xGbx-zC-yOfImHUWw8CgZGtEcvn3q_YkTYgjYHRdoMv3jzPbWNLJc6izbx7kv75FBBZbWCJfNjCz4EV3sP3S08g8KJvKH72HQ9488WIJspjBAEvu5ajVlldo-PndsF71vx-DkyqbAE4L8FgcBQ5PD6gMnra22WsWmFNGivnOfowNmiUWK_Nwgr87_G2gEcteZE7db-UEbPpNuRPZ-Rb8U1vr8DvM255oabeA.jpg",
-      "posted_at": "2026-12-14T17:19:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:20:53.045Z",
-      "coupon": {
-        "code": null,
-        "text": "Seçili Ürünlerde fissler1000 Koduyla 1.000 TL"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T17:20:56.056Z",
-          "price": 11899
         }
       ]
     }
