@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T10:51:10.494Z",
+  "updated_at": "2026-12-15T10:55:47.618Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bernardo Grandio Çelik Termos 2 Litre Paslanmaz Çelik…",
+      "url": "https://app.hb.biz/XJT50dyhTZnc",
+      "price": 415,
+      "image_url": "https://cdn4.telesco.pe/file/fZMxnS2tjDUap5h0P5sH4jS9vT8fCvZ_dhRCh0o1KrHouNOTwoMe_yD-pNfWif74GPFAb2UxBhuaL6zpykVayLC6Gdwmpubr98enU0hfiEL4PEjr4uTh_kxDy1OSNDWZnJ6d3hqaLRX-ZRhCFqrQF0H4tjXgvR9wgEWKWQP50tgyRplxur7Usnc3JHEC8b8MENmvwDY6glKhPcZPutdHgmPFnW2-JFltMrY4x9BUbEfGn4E3SGlVSPavJRSdTeynmynmKHSrX4UNFStgJZrD_83jNG55zf0LaqRRXlqdn0nAerWTqWJeTjrUSP_6l1Jghp0aCvrfbtEl_3sIVZKV-A.jpg",
+      "posted_at": "2026-12-15T10:52:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T10:55:44.598Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T10:55:47.611Z",
+          "price": 415
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Homend Steamwork 1167H Buhar Kazanlı Ütü Siyah Beyaz",
@@ -3432,18 +3452,6 @@
       "added_at": "2026-12-14T13:10:49.980Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Prime Üyelerine Özel: Seçili Royal Canin mamalarda 2…",
-      "url": "https://www.amazon.com.tr/promotion/psp/A1BPT1W8V8NQ0Q?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/nHMagW1Et3sVpy6ElL1nslljae7YpSOjT6vMRV4ITMwDbGguPGrkYwibRXZgFt00dV23fA-WLVSHv0VckYwhbsmvVI3EnT_soxNv1U-uN379bNaiOlmqKTm--JIr41q-ChJQ0Av3hTo_7q52YPFAi4T3Nm_9y5Baxr51rdyqYJ9zhKWDcbTUTyfHrXfBGgNO6aaSy_GE0Nwix-Yr7XpWi285xepy-rMR-uCFjSufZyi5V9LF--wTLWijq-54MmH5cHfZyNjjywi8aiyWkv0_zc1RLDouq1XYAXJwnKxHVHPFK_l0tvj4D01fIh-NE5mQTdZJlItnBZl3NCP-Qd5fDA.jpg",
-      "posted_at": "2026-12-14T13:04:23+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T13:05:42.876Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3453,7 +3461,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:51:04.023Z"
+      "added_at": "2026-12-15T10:55:41.173Z"
     },
     {
       "store": "Hepsiburada",
@@ -3477,7 +3485,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:51:04.023Z"
+      "added_at": "2026-12-15T10:55:41.173Z"
     },
     {
       "store": "Amazon",
@@ -3485,7 +3493,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:51:04.023Z"
+      "added_at": "2026-12-15T10:55:41.173Z"
     },
     {
       "store": "Amazon",
@@ -3493,7 +3501,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:51:04.023Z"
+      "added_at": "2026-12-15T10:55:41.173Z"
     },
     {
       "store": "Hepsiburada",
@@ -3509,7 +3517,7 @@
       "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:51:04.023Z"
+      "added_at": "2026-12-15T10:55:41.173Z"
     },
     {
       "store": "Hepsiburada",
@@ -3517,7 +3525,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/Hw4Wl3gUxwC9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T10:51:07.479Z"
+      "added_at": "2026-12-15T10:55:44.598Z"
     },
     {
       "store": "Hepsiburada",
@@ -3533,7 +3541,7 @@
       "text": "Hepsiburada'da Kozmetik için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/XNs0K7mYsnc9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T10:51:07.479Z"
+      "added_at": "2026-12-15T10:55:44.598Z"
     }
   ]
 }
