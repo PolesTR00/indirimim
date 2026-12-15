@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T07:02:49.008Z",
+  "updated_at": "2026-12-15T07:05:49.410Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Acura 9080K Koldan Tansiyon Aleti Türkiye Menşeli…",
+      "url": "https://yakaladin.com/firsat.php?id=20261213223451-2775b3cc",
+      "price": 494,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261213223451-2775b3cc.jpg",
+      "posted_at": "2026-12-13T22:34:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T07:05:39.297Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:05:49.404Z",
+          "price": 494
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Acefast 60W USB-C + USB-A 2 Port Hızlı Araç Şarj Aleti…",
@@ -3450,23 +3467,6 @@
           "price": 133.02
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hardline Nutrition Progainer Çikolatalı 1406 Gr",
-      "url": "https://www.amazon.com.tr/dp/B07JC75RL7?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 637,
-      "image_url": "https://cdn4.telesco.pe/file/uQAOwd6plwPyKzCG2D0mewIp_X0GP5fsQZn8D8o4Te_GtSScqhPb9zbIuGllIsiZxguY3B7KowK5X8osYp5CH47lxuEcFojF0U1qGunlc1fzAt6Irbwt4tQPbrLkVTZDnFU2JFw-UeQuw66iCz3S2qQ0iBvyfOXq91ezuxcqOGAaK6PjAdaMr5hrzBhAFCp3z0kZvsPXQMcqEXGp7q6i4ITWSasuzI-Y_gEyiqjGxnFXWbrnqmzyJi9xSo-37y3xtNklhVkS3pYjdfrEPneAQzql7GJ2obZ7Id-ZP2Dx9hFtqRuQ8ozJZiwI-yIyTGNuyvKTt-kmc3vcH_ID_qqxUw.jpg",
-      "posted_at": "2026-12-14T11:20:50+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T11:25:44.178Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:25:50.522Z",
-          "price": 637
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3476,7 +3476,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:01:11.237Z"
+      "added_at": "2026-12-15T07:05:43.040Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3500,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:01:11.237Z"
+      "added_at": "2026-12-15T07:05:43.040Z"
     },
     {
       "store": "Amazon",
@@ -3508,7 +3508,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:01:11.237Z"
+      "added_at": "2026-12-15T07:05:43.040Z"
     },
     {
       "store": "Amazon",
@@ -3516,7 +3516,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T07:01:11.237Z"
+      "added_at": "2026-12-15T07:05:43.040Z"
     },
     {
       "store": "Hepsiburada",
@@ -3532,7 +3532,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T07:01:14.550Z"
+      "added_at": "2026-12-15T07:05:46.393Z"
     }
   ]
 }
