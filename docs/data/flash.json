@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T20:31:10.696Z",
+  "updated_at": "2026-12-15T20:32:49.721Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Pella Premium 8’Li Temizlik Bezi 30X30 Cm",
+      "url": "https://onual.com/urun/pella-premium-8-li-temizlik-bezi-30x30-cm-mutfak-banyo-ve-toz-bezi-p-3719923",
+      "price": 199,
+      "image_url": "https://cdn.dsmcdn.com/ty2033/prod/QC_ENRICHMENT/20261126/11/8491a6e8-3e07-3146-a086-533fdb80ff05/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T20:32:49.721Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T20:32:49.721Z",
+          "price": 199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HUGO HG 1344/S Güneş Gözlüğü Erkek",
@@ -1537,23 +1554,6 @@
       "added_at": "2026-12-15T18:59:20.324Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Siyah Relaxed Fit Bisiklet Yaka Sweatshirt…",
-      "url": "https://onual.com/urun/mmetalic-siyah-relaxed-fit-bisiklet-yaka-sweatshirt-duz-paca-erkek-esofman-takimi-p-3755259",
-      "price": 383,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001192088399.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 383
-        }
-      ]
     },
     {
       "store": "N11",
