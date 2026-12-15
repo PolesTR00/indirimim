@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-15T12:33:59.044Z",
+ "updated_at": "2026-12-15T14:30:33.118Z",
  "pp_at": null,
  "steam_at": "2026-12-15T04:10:12.978Z",
- "live_at": "2026-12-15T10:48:00.040Z",
+ "live_at": "2026-12-15T14:30:30.871Z",
  "events": [
   {
-   "id": "steam-sale-nzgames2026",
+   "id": "steam-sale-houseflipperfranchise2026",
    "store": "Steam",
    "kind": "sale",
    "live": true,
-   "title": "The NZGDA: Made in New Zealand 2026",
+   "title": "Frozen District: House Flipper Franchise 2026",
    "start": null,
    "end": null,
-   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/NZGames2026",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0047ad65436c24e64b8481a4/e60771b582e64ab70d2dff7178e4312a4950b4e2/vertical_capsule_english.jpg?t=1797030904",
+   "note": "Franchise Sale · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/houseflipperfranchise2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/adf5e9ee5773486722ccf863/56c66552a1f7520c98d4d2eb343d8f6274977b15/vertical_capsule_english.jpg?t=1796749134",
    "src": "live",
    "regions": [
     "ALL"
@@ -38,16 +38,16 @@
    ]
   },
   {
-   "id": "steam-sale-bandainamcopublishersale2026",
+   "id": "steam-sale-nzgames2026",
    "store": "Steam",
    "kind": "sale",
    "live": true,
-   "title": "Bandai Namco Entertainment: BANDAI NAMCO Publisher Sale 2026",
+   "title": "The NZGDA: Made in New Zealand 2026",
    "start": null,
    "end": null,
-   "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
+   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/NZGames2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0047ad65436c24e64b8481a4/e60771b582e64ab70d2dff7178e4312a4950b4e2/vertical_capsule_english.jpg?t=1797030904",
    "src": "live",
    "regions": [
     "ALL"
@@ -87,16 +87,16 @@
    ]
   },
   {
-   "id": "steam-sale-houseflipperfranchise2026",
+   "id": "steam-sale-bandainamcopublishersale2026",
    "store": "Steam",
    "kind": "sale",
    "live": true,
-   "title": "Frozen District: House Flipper Franchise 2026",
+   "title": "Bandai Namco Entertainment: BANDAI NAMCO Publisher Sale 2026",
    "start": null,
    "end": null,
-   "note": "Franchise Sale · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/houseflipperfranchise2026",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/adf5e9ee5773486722ccf863/56c66552a1f7520c98d4d2eb343d8f6274977b15/vertical_capsule_english.jpg?t=1796749134",
+   "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
    "src": "live",
    "regions": [
     "ALL"
