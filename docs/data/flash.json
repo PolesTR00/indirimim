@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T05:10:49.728Z",
+  "updated_at": "2026-12-15T05:12:49.656Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Hascevher Cemile 8 Pcs Tencere Seti",
+      "url": "https://onual.com/urun/hascevher-cemile-8-pcs-tencere-seti-16182224krn-p-3692426",
+      "price": 1631,
+      "image_url": "https://cdn.dsmcdn.com/ty1990/prod/QC_ENRICHMENT/20261027/11/9659add6-4220-3f3b-aeb2-c16c5874a77a/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T05:12:49.656Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T05:12:49.656Z",
+          "price": 1631
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Okey Kayganlaştırıcı Jel",
@@ -1988,23 +2005,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 371
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doa Yüzey Temizleyici Hanımeli Buketi 1000 Ml",
-      "url": "https://onual.com/urun/doa-yuzey-temizleyici-hanimeli-buketi-1000-ml-p-3614644",
-      "price": 33,
-      "image_url": "https://m.media-amazon.com/images/I/61rui6vkr-L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 33
         }
       ]
     },
