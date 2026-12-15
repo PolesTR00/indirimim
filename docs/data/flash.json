@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T08:45:51.039Z",
+  "updated_at": "2026-12-15T08:47:48.875Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka Alt189 Beyaz Damla Kokolin 1 Kg Türkiye…",
+      "url": "https://onual.com/urun/altinmarka-alt189-beyaz-damla-kokolin-1-kg-turkiye-menseli-beyaz-cikolata-lezzeti-ile-tatlandirici-p-2821598",
+      "price": 248,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001225850311.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T08:47:48.875Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T08:47:48.875Z",
+          "price": 248
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Danone Disney Karakterli Yarım Yağlı Sade Süt 180 Ml…",
@@ -2419,23 +2436,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Youplus Pro Vitamin C",
-      "url": "https://onual.com/urun/youplus-pro-vitamin-c-d-cinko-propolis-15-efervesan-tablet-p-1594602",
-      "price": 99,
-      "image_url": "https://m.media-amazon.com/images/I/61rxNpmJpKL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 99
         }
       ]
     },
