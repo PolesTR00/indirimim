@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T11:55:43.080Z",
+  "updated_at": "2026-12-15T12:01:25.716Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Herby Fıt Tea,20 Poşet",
+      "url": "https://www.amazon.com.tr/dp/B08XZPGPHS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 44,
+      "image_url": "https://cdn4.telesco.pe/file/QqWd_CnzJv_yhF-fuHuV-2L2tn0jj8iyWosMeBrjVcd70N1BG7aOVls-xxGxSJU1ta3I3hJyyJNPX0nkH394cRBKidKUGQazTjmp0uBjNFuren9cTpUKqiMwAct2S3mYfHKKnisgrHH7wiFAnRo6FHuMCVD-Amt3lYiggosHKCWDgTo6tes9yQgXkeE4-Kc2fFuMO3BxAQW9I2-58QLHGzIfA4U--e6dP8jxBYpOb3Xay3Syrey3b1yOcNqPT2s176G_qmyuOPosXIng8YzOcnzOuGc7usEQ_qk3V0t9Wmn86D0WSVB5-V1yntc4zx7suuXvsnfWAMP7vJzZKiGgYg.jpg",
+      "posted_at": "2026-12-15T11:55:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T12:01:19.286Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T12:01:25.708Z",
+          "price": 44
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA Leadcat 2.0 Metallic Whisper Spor AyakkabıKadın",
@@ -3405,23 +3422,6 @@
           "price": 60
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çankırı Kaya Tuzu 1000 gr",
-      "url": "https://www.amazon.com.tr/dp/B0FQPB3J9L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 62,
-      "image_url": "https://cdn4.telesco.pe/file/RSnsSJ8LlR76N8bi4-rsOXpMYQ9KCcaRLDgahzA7RD9wuJq58ZluaHlfuE59NwAt9HlbhLYdV6BVbsJ3pRESeMZzb2ulY9OoGuhcAFjxF1OGcw9VqqsYmKPXfNAVQkrFJd0Be8l-tFVaeeMK5fNMwUVsWjQDcMK1C1tw81oACM-92SuEjanWwdsQYjw4sBeBNmhSD5WkKMATCuhR6pMsP5GmUQjtxtRUo-4HLWq6fzePBsBHG7b81E0Sz2ap1J-dcR8q4EhjoDDyaDpmKbm_YQmc9tlGn_RNkUvFsbhf8RDzMUNObeQ3vvzejVjyLROEBYxUN6wBZwJ0uoFi_oKcPQ.jpg",
-      "posted_at": "2026-12-14T16:48:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:50:49.005Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T16:50:52.017Z",
-          "price": 62
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3519,7 +3519,7 @@
       "text": "1.000 TL'ye 250 TL indirim kodu",
       "url": "https://app.hb.biz/u0D62MicJVT2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:55:40.066Z"
+      "added_at": "2026-12-15T12:01:22.695Z"
     }
   ]
 }
