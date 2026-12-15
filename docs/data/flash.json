@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-15T11:31:13.419Z",
+  "updated_at": "2026-12-15T11:35:55.605Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Preo Ep-23 LCD Ekran Ayaklı Vantilatör",
+      "url": "https://app.hb.biz/Gw3KkXTyRlIz",
+      "price": 597,
+      "image_url": "https://cdn4.telesco.pe/file/tVn3ZAH1qegI5dpjrrRan8vSv1dJmwbjyZjrzK8G08AGawCuyAI06GxxAqA4jgcLMA3b_Tr9ODTq8syyVq_38-RSzpMMOai2ET-YoPBaACjhO26Lhmf8RsOejvNjX-AUQ5RdQ__4JrRr3tdTRq_8aP4Etp2ynin1XChKjIoFYv7Gm4jTDZTbLOE2CZ7Q8by4yAyuyL7DaHh43RKT6ZoC7Bi-VKPWS150ym5_yu48LkQ4NDzzxmQvTuR6QRAupyT9gqhaeLECOMgODrglydM9aWhQl2lieAE_QrRFaJbe7j66UHdVKtVQ1LqjJ_bulFMsw2L_KKwoE-h8EpNx9e_VNA.jpg",
+      "posted_at": "2026-12-15T11:31:15+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T11:35:49.119Z",
+      "coupon": {
+        "code": "KOŞBUNA100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T11:35:55.599Z",
+          "price": 597
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Parex Wondero Otomatik Temizlik Seti Yedek Mop Hediyeli",
+      "url": "https://www.amazon.com.tr/dp/B0GK9S41LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1284,
+      "image_url": "https://cdn4.telesco.pe/file/OR-Z8y-eXqEMz4aevBcyvZnN8S7ZLLE55BO1MmtYKGoCyAY8RCfO-IwmoX3_q-dUcFzlGa2ug-zOMLzYniS1ScpAqW6nDVCIs8pgb9PXUo8fjcWgGyk3zyehEqHpWiM7GeFtUFmjDABaKduMse-x-09Snm8EYSN3zMd_oVbbWYkgCbJ5uFbyHHCT6cFud7y6F99JShII0Fs_U7m1T1wGNogX_D-5hsLFVXjaB3xVS1knPuqMkuX2QDEjuzk4k0Cqaou1lX5MsBu2X128QOVgjEWBqMmD79ZQXu82GqFIvvkdBpYXTt_wqEIPVhz00wtKxq35GhEZAGGcTgtX1u7Ldw.jpg",
+      "posted_at": "2026-12-15T11:33:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T11:35:49.119Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T11:35:55.599Z",
+          "price": 1284
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Prova Advantage Erkek Deodorant 150ml",
@@ -3394,40 +3431,6 @@
           "price": 451
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Lavi Sütlü Ve Bitter Dolgulu Çikolata",
-      "url": "https://onual.com/urun/kahve-dunyasi-lavi-sutlu-ve-bitter-dolgulu-cikolata-1kg-p-2238537",
-      "price": 451,
-      "image_url": "https://m.media-amazon.com/images/I/61yn9wZ5LQL._AC_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T16:47:49.633Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T16:47:49.633Z",
-          "price": 451
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tchibo Professional Espresso Çekirdek Kahve 1Kg",
-      "url": "https://onual.com/urun/tchibo-professional-espresso-cekirdek-kahve-1kg-p-248935",
-      "price": 609,
-      "image_url": "https://m.media-amazon.com/images/I/61B-z8SUNKL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T16:47:49.633Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T16:47:49.633Z",
-          "price": 609
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3493,7 +3496,7 @@
       "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:31:07.009Z"
+      "added_at": "2026-12-15T11:35:49.119Z"
     },
     {
       "store": "Hepsiburada",
@@ -3525,7 +3528,7 @@
       "text": "1.000 TL'ye 250 TL indirim kodu",
       "url": "https://app.hb.biz/u0D62MicJVT2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:31:10.400Z"
+      "added_at": "2026-12-15T11:35:52.592Z"
     }
   ]
 }
