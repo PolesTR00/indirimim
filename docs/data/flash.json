@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T12:50:58.542Z",
+  "updated_at": "2026-12-15T12:55:43.281Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC 12 GB",
+      "url": "https://www.amazon.com.tr/dp/B0DTGP2WMT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 54717.31,
+      "image_url": "https://cdn4.telesco.pe/file/NZIMnR1aNbPhT-IG5PsfD0UwaHwGxCIKndaTw-av5e_M5js3hpnPiTIiOZE-5Vcknc4IxxadBadCDtIaMy92fnQCaVmPJnKXoS9JehR4sNuAOfyGxuisx67RQeUb1LOw6qUNFY4HuCgXJbsEcLesWirVHYthQwjDLVTy0ozN85I4doCSlQNjcqFBpvECW4kL-X_LiUHLrAvKHesPcLm-Em7kZ4n8mU7WrMHssWN4ydLjlFa01ooq8Iqa-yNuSYvftd7bGO8YNzWg8dC2u7Puz1FrwfcA-0dpG1vbOUsgrfRdBEjnCDV7U4RruQteH7kFhJ0bL-tXYTXFeQonwJC5hQ.jpg",
+      "posted_at": "2026-12-15T12:52:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T12:55:40.266Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T12:55:43.276Z",
+          "price": 54717.31
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "JBL BAR 1000M2",
+      "url": "https://www.amazon.com.tr/dp/B0FDM2LWTG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 38811.78,
+      "image_url": "https://cdn4.telesco.pe/file/A2aArL9RgPiX8TIQlzHfYwE9CRLt-eLj61t0RJCh2SXN8VQqt6OTbzJ5HjeNibhnh_fo8HHww39FyNlMsuMhts3knKyQ_CfK8tlxmMZMvT5R_6LolnwQO2pqBHmouonhu1q9veXjnGPXqRRc1c3Yp2BUmhvgIXyAvuBTCvs-k8jfDdZ4M8o38Wv-EkPTuWKRzq6IgAENpTX4eWmSgiDbKQ_Iy-fRrT0tj9jME-3AV2v_6ijbjRV5az8IhWSAKP4PHfBYoXPJWr6Yp6MWeQoZ9srW8gypbhK43e2pcG8yQE5vc7c41MJiy_iYq2KLVMS4ZVd4RXg9EKqmDdXwYNrl2w.jpg",
+      "posted_at": "2026-12-15T12:53:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T12:55:40.266Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T12:55:43.276Z",
+          "price": 38811.78
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Werthers Original Yumuşak Şekerleme 100 Gram",
@@ -3370,40 +3404,6 @@
       "history": [
         {
           "at": "2026-12-14T17:25:52.925Z",
-          "price": 869
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Kadın Roll On Deodorant Black & White Invisible…",
-      "url": "https://www.amazon.com.tr/dp/B00BOKW85A?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99.42,
-      "image_url": "https://cdn4.telesco.pe/file/afkbZwdy4YoSwZscQG_z1KCNqEr_CQb-hKgmZ3qeb_9aKXz-mDc1LXcGieqEM1HNF3oxBCyNZVBDFZXUajS8ZeKyQvvVM-CA5gCjETz9t5R8YV8EA0niTPtUsEgCil_1VfxO7xtnNdbD3SPYBlv8szmM7yptusvxR6aelxPz3JP3P04tWKcv2s5-wzyHEGUbwqGKrBQJzF-252BrxHBTQD6w37DtyEfUcRWWZdfaaBHflerhykG4xXXFuKjcHkDJmfBR3q1ZrDeaeHsmhKq4-duoGqrJt0OfqRiGnTQdPfDS9Hp_TSG1SJeQVBDSK08ecLpG3jqdZuxHfAxzqrPE8Q.jpg",
-      "posted_at": "2026-12-14T17:24:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:25:49.918Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T17:25:52.925Z",
-          "price": 99.42
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Mavi 177 Comfort Gri Jean Pantolon 0017734787 Çok…",
-      "url": "https://onual.com/urun/mavi-177-comfort-gri-jean-pantolon-0017734787-cok-renkli-p-1499060",
-      "price": 869,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/11/47/70/02/IMG-3128320870384811122.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T17:22:49.413Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T17:22:49.413Z",
           "price": 869
         }
       ]
