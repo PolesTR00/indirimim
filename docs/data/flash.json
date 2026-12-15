@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T13:40:59.401Z",
+  "updated_at": "2026-12-15T13:46:12.078Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T13:46:01.397Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T13:46:12.073Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA Nemlendirici El ve Vücut Bakım Kremi Cocoa…",
@@ -3388,23 +3405,6 @@
         {
           "at": "2026-12-14T17:40:58.861Z",
           "price": 99.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Nemlendirici Vücut Losyonu Cocoa Butter 200…",
-      "url": "https://www.amazon.com.tr/dp/B0GHPVD4N6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 136.85,
-      "image_url": "https://cdn4.telesco.pe/file/sM_BfqpIT44FAMLLZHL3OAr5Y1D_zNG0OGNENGV1kANKc1FPSQQGtjRyboFUk8DrHSvvFeZEQg2xN_PXORWuKAbP8r976FyoNHP42bpVs5tpDz8ISrZngHb1AwFgB2FTo3O-RChSCi1AQ8PS0Iwr-8xe9RJ6ubUq5Kb2LkDhlx2U1K3b0zi_arQQKGAu9INL3ZjIXnPfypusin67Mwus7CSkXNlzSIkJLWVZJ_u2S4qcOJT28AYK-MV4VwhkISulrLKT8leMo8vBT7TsLPkAmQ-_vjsFGyRxDe_YpiAXgvJdeX4mhcjGF9JGSv3EuYRQ6Al8xpXqifezoyrqZDtgmg.jpg",
-      "posted_at": "2026-12-14T17:38:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:40:55.851Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T17:40:58.861Z",
-          "price": 136.85
         }
       ]
     }
