@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T10:16:13.384Z",
+  "updated_at": "2026-12-15T10:21:09.292Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Servet Alâ Türk Kahvesi 100g 3'lü Paket",
+      "url": "https://yakaladin.com/firsat.php?id=20261127222443-6f3dc36f",
+      "price": 82,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127222443-6f3dc36f.jpg",
+      "posted_at": "2026-11-27T22:24:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T10:20:58.582Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T10:21:09.287Z",
+          "price": 82
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Beko 176478 EI Gardırop Tipi No Frost Buzdolabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261127204206-50d3e9ac",
+      "price": 44998,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127204206-50d3e9ac.jpg",
+      "posted_at": "2026-11-27T20:42:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T10:20:58.582Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T10:21:09.287Z",
+          "price": 44998
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
@@ -3418,40 +3452,6 @@
           "price": 2159
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tommy Hilfiger TH 2200/S Güneş Gözlüğü",
-      "url": "https://yakaladin.com/firsat.php?id=20261129144612-958bff6d",
-      "price": 2667,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129144612-958bff6d.jpg",
-      "posted_at": "2026-11-29T14:46:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:45:42.495Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:45:56.108Z",
-          "price": 2667
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "adidas Urban Court Erkek Spor Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261128225410-07bf0847",
-      "price": 1354,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261128225410-07bf0847.jpg",
-      "posted_at": "2026-11-28T22:54:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:45:42.495Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:45:56.108Z",
-          "price": 1354
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3461,7 +3461,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:16:07.053Z"
+      "added_at": "2026-12-15T10:21:02.836Z"
     },
     {
       "store": "Hepsiburada",
@@ -3485,7 +3485,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:16:07.053Z"
+      "added_at": "2026-12-15T10:21:02.836Z"
     },
     {
       "store": "Amazon",
@@ -3493,7 +3493,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:16:07.053Z"
+      "added_at": "2026-12-15T10:21:02.836Z"
     },
     {
       "store": "Amazon",
@@ -3501,7 +3501,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:16:07.053Z"
+      "added_at": "2026-12-15T10:21:02.836Z"
     },
     {
       "store": "Hepsiburada",
@@ -3517,7 +3517,7 @@
       "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:16:07.053Z"
+      "added_at": "2026-12-15T10:21:02.836Z"
     },
     {
       "store": "Hepsiburada",
@@ -3525,7 +3525,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/Hw4Wl3gUxwC9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T10:16:10.367Z"
+      "added_at": "2026-12-15T10:21:06.278Z"
     },
     {
       "store": "Hepsiburada",
@@ -3533,7 +3533,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 300 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/Ne9El9mjKJoa",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T10:16:10.367Z"
+      "added_at": "2026-12-15T10:21:06.278Z"
     },
     {
       "store": "Hepsiburada",
@@ -3541,7 +3541,7 @@
       "text": "Hepsiburada'da Kozmetik için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/XNs0K7mYsnc9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T10:16:10.367Z"
+      "added_at": "2026-12-15T10:21:06.278Z"
     }
   ]
 }
