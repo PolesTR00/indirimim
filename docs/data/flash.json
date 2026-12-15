@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-15T11:21:30.713Z",
+  "updated_at": "2026-12-15T11:25:48.757Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Prova Bravo EDP Erkek Parfüm 120 ml",
+      "url": "https://www.amazon.com.tr/dp/B099JV4WGM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 78,
+      "image_url": "https://cdn4.telesco.pe/file/aGHlyHbGJjoBnLQZ83dbsEgERapNoL3tuIoBwM3HNwh2nsGkJWSnzP-jgwwoyb4nFoD4eScwGMzIDHiM3S1clLt3F4LbhcTbxsJYOAI3UW2s0Qd6PGZdWlXRomTWgGEUVKvfB4WJQ0DymyjfVq0R72YSiPWSW4vmPk95C2qXh94OFnclIAcA4vHEoykiycwVLVEoQ9WKmAM0NL0WUFS2Wkn5AZq7g0VmEqJeNESmTeGGeusDiOJXAFa9vq5FOjSsdVfg1iDjuad1n6trDSRdvl54C7qaLsBpIqsjV3UhNnZqytJG0OKTwxPWw-x9D2_vTWbHThYccmcCGDgcDGrknQ.jpg",
+      "posted_at": "2026-12-15T11:23:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T11:25:45.738Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T11:25:48.751Z",
+          "price": 78
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Prova Bravo EDP Erkek Parfüm 120 ml",
+      "url": "https://www.amazon.com.tr/dp/B099JV4WGM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 78,
+      "image_url": "https://cdn4.telesco.pe/file/MHs96x-_apLzzHQ9sMiadKrWUdpBPZCHwexmLj9ilCEc_HvFeAokcAeZB__MS-EEC3HzWrm7Kt9FaekpcHbF8soGgS8AO_Ssw36cyejdDHRZycZoYEknm_QwQVdfIZXuh6DYUQ1A9UpNCm5jKV8nPFSjhL_rPkGFSDPRfaePXSuIyYJ6OiXygEgwVkbD0Ndgpv7nu5OfqFzGfA52NSW5rk580K_1Ugp-AoTby4203XQKOIupnZMax4VxuQdd47qMKwo2z0XgPBFVbgyPqd8JYLKPEmPbENkY8sjil-4OTSFNkoqY9TlhbLfAssFN723HT3Nq6sQ6y0H9UuMmGoExrQ.jpg",
+      "posted_at": "2026-12-15T11:22:27+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T11:25:42.441Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T11:25:48.751Z",
+          "price": 78
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "CLASYCARE Akne Karşıtı Yüz Temizleme Jeli",
+      "url": "https://www.amazon.com.tr/dp/B0FCY94Q6F?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 58,
+      "image_url": "https://cdn4.telesco.pe/file/GschCi_kheuANet_zDgDhKOaQSnzy3bsXeGLRhuhQM63ZyfFEyRHCvxhiGDOwPMRq17EewWUDA25qaNjXJ8DOfVB0c6mqcz0xjXRKvoXwGPzhFejJdhUit2AcD7am79dhTagexL45bY2iV8D26-UmhsUSo0BvvRtY3fkHLge0e-vWuPq1-x8DYEq4KZ0aW86yna4K5fxFEjHnS96PmtZc70UHlDgkLujPgMz64OlwrpdjJWsTXBwsvs1P4KczPGPfjo0O77FUDPgMU92lBLmgtUz9gC0B4aIrUoOvfrkgGoXuJbkwTlVULnCIstv07AAbszFZ__ny_54m6aTk4DuVg.jpg",
+      "posted_at": "2026-12-15T11:24:21+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T11:25:42.441Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T11:25:48.751Z",
+          "price": 58
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
@@ -3380,63 +3431,6 @@
           "price": 57.35
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Doğu Karadeniz Dökme Çay",
-      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 267,
-      "image_url": "https://cdn4.telesco.pe/file/LNEWp8G8jkCjp4ND9lgAFg5uKbpEsKgoDvmDpAzeWVqVvl0EKoHdj0xHxF7nEYV343_wQluFPZHnn6WCOYRhHhSwqSq5nHOg2vyI-VE-AcKkoBkxnFS9gCoqbcv7n-AVAZhSzuQnrnzMyFmAZv6I7wtb7oLprFr7LMlmRzgXVsNDNCma6dYztXW16vuQGaoxK4Dr3upKYEQEBXUlIRfs8hjdPyEqXou0phlBKTxFlZVddl80nm2ultcwPjI-BiZ_8Xv8m7WzB8ZsP-cSjnLR97wiQP0jr83BS44SW9AkAJl-se5r7OEW8BVLFhfsL2jB0BX_O81cXu_40q7m4t1e4A.jpg",
-      "posted_at": "2026-12-14T16:41:08+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T16:45:48.994Z",
-      "coupon": {
-        "code": "LEZZET200",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T16:45:55.434Z",
-          "price": 267
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kurukahveci Mehmet Efendi Colombia Çekirdek Kahve 1000g",
-      "url": "https://www.amazon.com.tr/dp/B08957CKRH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 581,
-      "image_url": "https://cdn4.telesco.pe/file/DkSbm7ffi1SS4keYNeNlg_Xz78WQi8JiDhgOk-RQgaIsMd_Vuj5XrFrH7uduzQT9Bo8l22AB-5CT3AMnhK75ri1BeNV4UdWzJbSXfygz4W8BoFWnwcxPPr0AmcUaZIu4CQl2MgyNulFJHj86EteAF52QnqlSyT7qZ3eNVIJNXPP6y0FUnmR2bQMxhlCIJFgAdANPCbtWGCGf4W9TqPwPstIJghAqSY-6LXTJ4rmvA5nhB4nBNI6dUV-5ta5_QdRhulqzQsKktkFo_L3oyqcvb-RgTxjoaP-zEOU-OsZWP6EpxmcRiGn5YxqItMpqS4v9BMn5VMrdp3K2YXHjeNmKGg.jpg",
-      "posted_at": "2026-12-14T16:44:39+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T16:45:48.994Z",
-      "coupon": {
-        "code": "LEZZET200",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T16:45:55.434Z",
-          "price": 581
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Doğu Karadeniz Dökme Çay",
-      "url": "https://onual.com/urun/lipton-dogu-karadeniz-dokme-cay-1kg-p-2937",
-      "price": 267,
-      "image_url": "https://m.media-amazon.com/images/I/71rrR6lxZXL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T16:42:50.661Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T16:42:50.661Z",
-          "price": 267
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3486,7 +3480,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:21:24.407Z"
+      "added_at": "2026-12-15T11:25:42.441Z"
     },
     {
       "store": "Hepsiburada",
@@ -3502,7 +3496,7 @@
       "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:21:24.407Z"
+      "added_at": "2026-12-15T11:25:42.441Z"
     },
     {
       "store": "Hepsiburada",
@@ -3534,7 +3528,7 @@
       "text": "1.000 TL'ye 250 TL indirim kodu",
       "url": "https://app.hb.biz/u0D62MicJVT2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:21:27.698Z"
+      "added_at": "2026-12-15T11:25:45.738Z"
     }
   ]
 }
