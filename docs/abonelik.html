@@ -72,6 +72,10 @@
   .plan i { display:block; font-style:normal; color:var(--muted); font-size:11px; }
   .plan.base { border-color:#16a34a; background:#f0fdf4; }
   .ofgo { text-decoration:none; font-size:13px; font-weight:800; color:#fff; background:var(--c2,#7c3aed); padding:8px 12px; border-radius:10px; white-space:nowrap; }
+  .bund { flex:1 1 100%; border-top:1px dashed var(--line); padding-top:8px; font-size:12.5px; color:var(--muted); }
+  .bund summary { cursor:pointer; color:var(--text); font-weight:700; }
+  .bund ul { margin:6px 0 0; padding-left:18px; line-height:1.5; }
+  .bund a { color:var(--text); font-weight:700; }
 
   /* Servis özet kartları (Tümü sekmesi) */
   .svcgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; padding:14px 20px 10px; }
@@ -250,18 +254,18 @@ const KINDS = {
 };
 const RISK_NAME = { safe: 'Güvenli', mid: 'Dikkat', high: 'Riskli' };
 const RISK_ORDER = { safe: 0, mid: 1, high: 2 };
-const MK_COLORS = { 'GameSatış': '#ff6a00', 'İtemSatış': '#6d28d9', 'Hesap.com.tr': '#0ea5e9', 'ByNoGame': '#111827', 'Oyunfor': '#16a34a', 'GamsGo': '#7c3aed', 'Kopazar': '#1d4ed8' };
+const MK_COLORS = { 'GameSatış': '#ff6a00', 'İtemSatış': '#6d28d9', 'Hesap.com.tr': '#0ea5e9', 'Klasgame': '#be123c', 'Turkcell Pasaj': '#1e3a8a', 'epinline': '#0d9488', 'dundle': '#0369a1', 'Hepsiburada': '#ea580c', 'Trendyol': '#f27a1a', 'ByNoGame': '#111827', 'Oyunfor': '#16a34a', 'GamsGo': '#7c3aed', 'Kopazar': '#1d4ed8' };
 const NOTES = {
   all: 'Her servisin en ucuz resmi aylık fiyatı ve pazar yerlerindeki en ucuz ilanı. Bir servise dokun, tüm ilanlarını ve resmi planlarını gör.',
   netflix: 'Netflix Türkiye\'de reklamlı plan yok. Pazar yerlerinde çoğunlukla "kişiye özel profil" (satıcının 4K hesabında sana ait bir profil) ve Netflix hediye kartı satılır.',
-  hbomax: 'HBO Max Türkiye\'de reklamlı temel, standart ve özel planlarla satılıyor; yeni abonelere ilk aylarda tanışma fiyatı uygulanabiliyor.',
-  disney: 'Disney+ Türkiye: reklamlı ve reklamsız planlar. Disney+ sitesi botlara kapalı olduğu için resmi fiyat elle girildi; güncel fiyatı resmi sitede kontrol et.',
-  prime: 'Prime Video, Türkiye\'de Amazon Prime üyeliğine dahildir (kargo avantajlarıyla birlikte). İlk 30 gün ücretsiz.',
+  hbomax: 'HBO Max Türkiye\'de reklamlı temel, standart ve özel planlarla satılıyor; yeni abonelere ilk aylarda tanışma fiyatı uygulanabiliyor. Hesap ilanları yalnızca botlara çoğunlukla kapalı sitelerde (Hesap.com.tr, İtemSatış, Hepsiburada) var: aşağıdaki bağlantılardan bakabilirsin. HBO Max, Turkcell One paketlerinde de var.',
+  disney: 'Disney+ Türkiye: reklamlı ve reklamsız planlar. Disney+ sitesi botlara kapalı olduğu için resmi fiyat elle girildi; güncel fiyatı resmi sitede kontrol et. Hesap ilanları botlara kapalı sitelerde olduğu için burada Klasgame\'in "Android Türkiye" Disney+ kartları listelenir; diğer siteler aşağıda.',
+  prime: 'Prime Video, Türkiye\'de Amazon Prime üyeliğine dahildir (kargo avantajlarıyla birlikte). İlk 30 gün ücretsiz. Hesap ilanları yalnızca botlara çoğunlukla kapalı sitelerde var: aşağıdaki bağlantılardan bakabilirsin. Prime, Turkcell One paketlerinde de var.',
   tod: 'beIN Sports maçları Türkiye\'de TOD uygulamasında yayınlanır (beIN CONNECT, TOD\'a katıldı). TOD sitesi botlara kapalı olduğu için resmi fiyat gösterilemiyor; paket fiyatlarını resmi sitede kontrol et.',
   ssport: 'S Sport Plus: aylık taahhütsüz paket veya yıllık tek çekim.',
   spotify: 'Spotify Premium: bireysel, öğrenci, duo ve aile planları. Yeni kullanıcılara ilk aylar ücretsiz olabilir.',
   applemusic: 'Apple Music: bireysel, öğrenci ve aile planları; yeni abonelere ilk ay ücretsiz.',
-  youtube: 'YouTube Premium: reklamsız video, arka planda oynatma ve YouTube Music. Premium Lite daha ucuzdur ama YouTube Music ve indirme içermez.',
+  youtube: 'YouTube Premium: reklamsız video, arka planda oynatma ve YouTube Music. Premium Lite daha ucuzdur ama YouTube Music ve indirme içermez. Hesap ilanı olan site botları çoğunlukla engellediği için burada Google Play TL kodları da listelenir: Android\'de YouTube uygulamasından Premium alırken Google Play bakiyesiyle ödenebilir; her kartta kaç aylık Premium\'a yettiği yazar.',
 };
 
 let DATA = { official: {}, offers: [], markets: [], updated_at: '' };
@@ -361,9 +365,15 @@ function renderOfficial() {
   const sub = plans
     ? `Yeşil olan, ilanların karşılaştırıldığı en ucuz bireysel plan. ${how}${o?.note ? ' ' + o.note : ''}`
     : (o?.note || 'Resmi fiyat şu an okunamadı; resmi siteden kontrol et.');
+  // Operatör paketleri (Turkcell One): servis başka servislerle birlikte, faturalı hatta taahhütle
+  const bs = (DATA.bundles || []).filter((x) => x.svcs?.includes(TAB)).sort((a, b) => a.price - b.price);
+  const bund = bs.length ? `<details class="bund"><summary>📦 Turkcell One paketlerinde de var: aylık ${tl(bs[0].price)}'den başlayan fiyatlarla</summary>`
+    + `<ul>${bs.map((x) => `<li><a href="${safeUrl(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> · ${tl(x.price)}/ay: ${esc(x.platforms)}</li>`).join('')}</ul>`
+    + 'Turkcell faturalı hatla ve 12 ay taahhütle alınır; erken iptalde cayma bedeli var. Pakette başka servisler de olduğu için birkaçını birlikte kullanıyorsan karşılaştır.</details>' : '';
   box.innerHTML = `<div class="oh"><b>${s.icon} ${esc(s.name)} resmi Türkiye fiyatı</b><small>${esc(sub)}</small></div>`
     + (plans ? `<div class="plans">${plans}</div>` : '')
-    + (o?.url ? `<a class="ofgo" href="${safeUrl(o.url)}" target="_blank" rel="noopener">Resmi siteye git ↗</a>` : '');
+    + (o?.url ? `<a class="ofgo" href="${safeUrl(o.url)}" target="_blank" rel="noopener">Resmi siteye git ↗</a>` : '')
+    + bund;
   box.hidden = false;
 }
 function renderSvcGrid() {
@@ -393,7 +403,7 @@ function card(o) {
     <div class="body">
       <h3 title="${esc(o.title)}">${esc(o.title)}</h3>
       <button class="kind ${k.risk}" type="button" data-tip="${esc(k.tip)}">${k.icon} ${esc(k.name)}</button>
-      <div class="shop">${mkBadge(o.market)}<span>${esc(o.market)}${o.seller ? ' · ' + esc(o.seller) : ''}</span></div>
+      <div class="shop">${mkBadge(o.market)}<span>${esc(o.market)}${o.seller && o.seller.toLocaleLowerCase('tr') !== o.market.toLocaleLowerCase('tr') ? ' · ' + esc(o.seller) : ''}</span></div>
       ${meta ? `<div class="meta">${esc(meta)}</div>` : ''}
       <div class="pricebox"><div class="plabel">${o.face && !o.months ? esc(o.face) + ' bakiye için' : o.months ? durLabel(o).replace('?', '').toLocaleLowerCase('tr') + ' için' : 'fiyat'}</div><div class="price">${tl(o.price)}</div>${saveText(o)}</div>
       <span class="go">Satıcıya git →</span>
