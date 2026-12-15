@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T11:35:55.605Z",
+  "updated_at": "2026-12-15T11:46:06.979Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Himalaya Since 1930 Deep Cleansing Derin Temizleme…",
+      "url": "https://www.amazon.com.tr/dp/B0CP55DZWH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 52,
+      "image_url": "https://cdn4.telesco.pe/file/s7WgrVJprb-SVc9rSAEcclWsWRu_A8srsSCgn9CiekUZ7jA9eOyMBFobXp2D4XZR0f6MFe5D3i95X2T2we-W9_DCCr2E3Go1JgA7ZqaQO83KzgUtYqZHh9mBiiqZNGrt-6KGbWgmmDS9sMo9RagAo8iPG73lXtIf6k3cCUSAFuNK0CIWkwwYG3SxkWcLLImmsEMg3IL30Ud1WGK7XM_FgaJLUkLsPyHUtgInIelA4cRFczXUQtUekSm2-rV7YH8bhoFMvaM4Lny85evTPwHu1cIZtJ6x-8KtY5TnPShmDrcO_1ZdUzRYxdJyin7NmdvWbrBGnczt5ygSLGv_gzh9mQ.jpg",
+      "posted_at": "2026-12-15T11:41:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T11:46:00.580Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T11:46:06.974Z",
+          "price": 52
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Dermokil Detoks Etkili Pembe Kil Maskesi 2x 7.5 ml",
+      "url": "https://www.amazon.com.tr/dp/B0F7S2FYK1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 19,
+      "image_url": "https://cdn4.telesco.pe/file/Db7YVHsLIpfiZjBAAhPDxMlVbD6Xy4CK9suoxU59RIhKGQZPg7RLhnnDqDpx63OH-6AOxWMPrWG-KIeBe4Cg1GxoxevLuX1Mu_Q2QoRjbEu16OBdxmvgwitAWPV9hnfbz4XDs-DSWr27WeKNbPt9Ift8UGWBzGV6hbJSpEXz2vyAu4NZClMGn34OK5NYoDyhCZ0-ipDde6e30S8Te0pQMmJrhLbsiediIMkxIfmSaBmPoFhHcBAPqSs_pbNBBFzvg8w7eGKz1eA6D3GY7DaDniEtwr7lAyI5cq8tTg6HaDCdlQ03FRKp15rxQ9z0y-MzZyd0YE3lf7LXT0ljZUteew.jpg",
+      "posted_at": "2026-12-15T11:43:02+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T11:46:00.580Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T11:46:06.974Z",
+          "price": 19
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Preo Ep-23 LCD Ekran Ayaklı Vantilatör",
@@ -3391,46 +3425,6 @@
           "price": 745
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kurukahveci Mehmet Efendi Caffe Espresso 1000 gr…",
-      "url": "https://www.amazon.com.tr/dp/B0CGLRZD5Q?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 567,
-      "image_url": "https://cdn4.telesco.pe/file/PECRVGuIxNyrc8G9HEN7seEt7R9Hy0XYUpbwOtR4BtEdZUm_cb0kyyuMqdpd0cTBfyIFpOEzY7xxveuW6Qlry4SLRqM9LdFXn1WbG1y94CGIllzOaZbhMJyvUDK-rD1LMICSLEweY_ErwOe9rS7cubclOo5cZwkDAyywqHxc_2OEqksfIseL8MPXtSKB6nYTAh8SJ5bxiTxQ7nm3yQ4C0P2UYnnlS8O3xl3JBHxq7AwHEypaDg0qpzljGzbyq7QNYL4YRvdO7AUHs5SDnDbMdAfWu5dLiF6OMQX3VECX4iKJHzTDrq8wMk6Bvxj2IimixX723qZznRW21QskgsABOw.jpg",
-      "posted_at": "2026-12-14T16:45:12+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T16:50:45.698Z",
-      "coupon": {
-        "code": "LEZZET200",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T16:50:52.017Z",
-          "price": 567
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0CN733719?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 451,
-      "image_url": "https://cdn4.telesco.pe/file/KHUnyZ5kiL0lYq_DR-sjE2DG-9iCtHm0ETni5bWd7vN7WMfpUzhbDA3BMg5qIvsnPglv8j4kNHH4ojtItFzsOMlRG-3UsnnqH46tdrxxO6I-rR1Mcrors_kFpiBTWI0K-5SGKDgvo4L-z9gD6lzMqe4H2EtHxZ-G7sp8jqtiDL0KiuOOhymLcZSFHfR4VOFCur2wHAtOp0YfQ1o7AZRe6I4UCN6aeIpzqb-s05K8wkV1azsOrqn7Dbyn-PA154gprBIJbxx-s7VQdjLxqaVwgREwZMSetD8oHdCExecNG4OTFkUkSxIsgH23bocNGeMKZREjU1DTPwNNKMO8KIkPBQ.jpg",
-      "posted_at": "2026-12-14T16:46:47+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T16:50:45.698Z",
-      "coupon": {
-        "code": "LEZZET200",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T16:50:52.017Z",
-          "price": 451
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3528,7 +3522,7 @@
       "text": "1.000 TL'ye 250 TL indirim kodu",
       "url": "https://app.hb.biz/u0D62MicJVT2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:35:52.592Z"
+      "added_at": "2026-12-15T11:46:03.964Z"
     }
   ]
 }
