@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T05:35:55.344Z",
+  "updated_at": "2026-12-15T05:37:50.061Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Antep Pazarı Harnup Keçiboynuzu Pekmezi",
+      "url": "https://onual.com/urun/antep-pazari-harnup-keciboynuzu-pekmezi-620g-p-2895851",
+      "price": 125,
+      "image_url": "https://cdn.dsmcdn.com/ty1832/prod/QC_ENRICHMENT/20260227/19/4d7ecd2b-443a-37d5-b668-f6679c94b44c/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T05:37:50.061Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T05:37:50.061Z",
+          "price": 125
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Hascevher Cemile 8 Pcs Tencere Seti",
@@ -1988,23 +2005,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 450
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Extra Aroma Espresso Çekirdek Kahve",
-      "url": "https://onual.com/urun/anisah-coffee-extra-aroma-espresso-cekirdek-kahve-1000gr-p-1855961",
-      "price": 371,
-      "image_url": "https://m.media-amazon.com/images/I/818tgvI3M8L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 371
         }
       ]
     },
