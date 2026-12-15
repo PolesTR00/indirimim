@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T22:01:14.582Z",
+  "updated_at": "2026-12-15T22:05:45.534Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
+      "url": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13,
+      "image_url": "https://cdn4.telesco.pe/file/WmIK51N18fi2yX-qxYh7nzrTqwOYb4EEHY_ocy5bfdIcbYtk59eo7fKzWdVselcdHRHEz7ZYPMYhDuvig_3klFaCOUYyBz45VYiLLsEG-pLsHRlHJSHhv2TQ4BMvm1SgPCefAc7CoEQzvmzvbrA6Vs1-w2QwS9E8dflAkPfU0IjrcNa8iFppvtAgUM9OYpl3IeCOP_rB9vv5fHTGE_vrFpO9JoI_vG_-2S14Eo64mUes5L71H7h8mEPXcQgHqtZSW4kEePNlQrdJwf9ghIWzMXlTYpm2t9Y8WHt-XzTDzYz6AhAYfbsTAyqZPo-d_LZwSDCQWhxciTRzhseH_uJcVw.jpg",
+      "posted_at": "2026-12-15T22:05:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T22:05:39.230Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T22:05:45.528Z",
+          "price": 13
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Schafer Gurme 4 Litre Kuşkonmaz Ve Kızartma Tenceresi…",
@@ -3422,23 +3439,6 @@
           "price": 100.88
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Kutu Mendil Beyaz 50'li",
-      "url": "https://www.amazon.com.tr/dp/B00H4YV63A?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 61,
-      "image_url": "https://cdn4.telesco.pe/file/u9w9xPMGllJkV5fhrwFqsv91FZtGc0IwtIHmFZV6Jdv6rKl_5EFSeFrDK2_RCwvhxLkRzWobmEdkYkSWLRWGcg190XTbcufndk019bPd12GA_umGslnV41P9zfBBwXKXoA0OrDuJUMgc7XtgWBGp081E0oKwdUieU2galcv1FGpj5CK5lPsxK2DlTv2hEE3pkSDMyijXw7t3wy6-sKM2xX_4ctrZzFw4z1jwbHBDZvf_Sw2AmAmccl5LhdalJBxHAn2_YN99SNQD_lTIsI2D5Ez4jXDWU34GozU0twaeRUgIZ4NiqK9Oc7OirHNGpqCI7OTrRzBVMHYrs6OeOb4oCQ.jpg",
-      "posted_at": "2026-12-15T11:10:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 61
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T22:01:11.561Z"
+      "added_at": "2026-12-15T22:05:42.516Z"
     }
   ]
 }
