@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T15:31:10.693Z",
+  "updated_at": "2026-12-15T15:35:51.742Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
+      "url": "https://yakaladin.com/firsat.php?id=20261214221906-c35e447f",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214221906-c35e447f.jpg",
+      "posted_at": "2026-12-14T22:19:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T15:35:41.084Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T15:35:51.737Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Teno Pudra Kokulu Tuvalet Kağıdı 32 Adet",
@@ -3388,26 +3405,6 @@
       "history": [
         {
           "at": "2026-12-14T20:40:53.314Z",
-          "price": 1299
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun Seti Hot…",
-      "url": "https://www.amazon.com.tr/dp/B0D7PVKGG7?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1299,
-      "image_url": "https://cdn4.telesco.pe/file/L_OuVyCGKkq35GS44G7AdYQDi8EC1RD_2Uzzi7PNxZePNeDveHl5nxjk9I-gEVwKTClbEIrlbss2a7_CvEw5MHYZY0eIw5bLz9Yiep4luyRwv6jjBzhhUPku4JEV1bvadqdkNh3DSJ6zWYPkLpivP1udhVjDYhFn80wn0qGd0jQ_iAf0ZREX1RN67Q230gnaRZeY_nQ-Qlz_gF7tlEVpQOvZjfbeO2BgQVjAWRa92fuqXQkgeflCzQ5InGeL4wTmcGnY7G8k8W2TJjd7HshN5Yqu5IVZrLjAqmyeS4bcvIjIMRoh9eym6B1iyyKiYZmin9MocSX_-cVY98tamGnfwQ.jpg",
-      "posted_at": "2026-12-14T20:34:26+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T20:35:42.904Z",
-      "coupon": {
-        "code": "OYUNCAK200",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T20:35:49.202Z",
           "price": 1299
         }
       ]
