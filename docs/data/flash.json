@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T20:57:51.056Z",
+  "updated_at": "2026-12-15T21:01:14.006Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Lumea 9900 Serisi BRI953/01 IPL Tüy Alma",
+      "url": "https://www.amazon.com.tr/dp/B0DZCPT6ZL?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12320,
+      "image_url": "https://cdn4.telesco.pe/file/Cn0qEOpoDmaFfeeBnoJKe5D-I3bdhTLpu5MRHLLV-cwjpwrvDk4p4zvZuAna53OiYvaM4Nkz7uvvI83_lxpBnTF7H0wzgy3xfhE0uEEtD5nsfnHMB497y2MYP3jeTHv4JTknp7CFjS1215wbcg6dtWhKpMwGWKFvUiwKoTjffRfX01KUh8bnllVhEbCjORnFo3hzcCkKC7zSwmns78g5xduqK-09ZegE96Lr7k-o353EtDAOPsBGjM3-Pb1eNk_Uzpmi3FpgH_K2NatcyluxUXiRMl9uPvLcwlCSi-tNNc9QTXCpvvi65oAVKYlGFfnsshsSp2ZGMy2twBk5P4x5cA.jpg",
+      "posted_at": "2026-12-15T20:58:38+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T21:01:07.763Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T21:01:14.001Z",
+          "price": 12320
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
@@ -3419,23 +3436,6 @@
           "price": 99
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fondante Sütlü Fudge 500 Gr.",
-      "url": "https://www.amazon.com.tr/dp/B087GNLVYT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 100,
-      "image_url": "https://cdn4.telesco.pe/file/i4-_nI3qOa1f9wlk3kIl3T2ENtgGqnzTapfjNNHIoBm2O7nCwlQRLp2lUbZikHEH6Jien98hPaOX9sebC2cLjFnkgNwr-ZM8e_WTtyjhMF55iFbPF_BExPBq9jUjGWQIaCbxokgnvUL0JddQ1ky5TnTJx9j7NuNqG8eAg6zaxrfmGlRtMkrsYAT3QJ6wYrz-FG0I36YcV9kXqmoD0hIJMh7HedWDk-t1-C09j7Mvs3lg_SO46J6fp4Yze5Ql_4p3AVrnllYWQf5i49_FYLBCQKuvxtJ7Vq-V0XQyfTcGEQ9OEgpBAh1kl0RTdo7TE-ibkYwec1-GWU6oe5szDbIiqw.jpg",
-      "posted_at": "2026-12-15T11:08:42+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:11:24.378Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 100
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3541,7 +3541,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T20:55:38.883Z"
+      "added_at": "2026-12-15T21:01:10.990Z"
     }
   ]
 }
