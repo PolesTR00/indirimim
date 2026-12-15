@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T07:50:57.997Z",
+  "updated_at": "2026-12-15T07:52:48.980Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Jasmin Yapışkanlı Siyah Kare 3'Lü Banyo Seti Tuvalet…",
+      "url": "https://onual.com/urun/jasmin-yapiskanli-siyah-kare-3-lu-banyo-seti-tuvalet-kagitligi-solo-havluluk-yuvarlak-havluluk-p-3755253",
+      "price": 149,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/08/84/57/43/IMG-894073856222493380.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T07:52:48.980Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:52:48.980Z",
+          "price": 149
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Speed Champions BMW M4 GT3 ve BMW M Hybrid V8…",
@@ -2317,23 +2334,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 46
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee African Hills Öğütülmüş Filtre Kahve…",
-      "url": "https://onual.com/urun/anisah-coffee-african-hills-ogutulmus-filtre-kahve-500gr-dogu-afrika-blendi-medium-roast-100-arabica-p-2106550",
-      "price": 228,
-      "image_url": "https://m.media-amazon.com/images/I/61DX7lKN27L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 228
         }
       ]
     },
