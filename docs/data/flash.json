@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T07:20:53.009Z",
+  "updated_at": "2026-12-15T07:22:49.151Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 5000Serisi 11İn1",
+      "url": "https://onual.com/urun/philips-5000serisi-11in1-erkek-bakim-seti-yuz-sac-vucut-sakal-tiras-makinesi-islak-kuru-mg5932-15-p-3456205",
+      "price": 1637,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001546753825.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T07:22:49.151Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:22:49.151Z",
+          "price": 1637
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lego Icons Retro Radyo 10334",
@@ -2283,23 +2300,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 228
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ceremony Dökülme Karşıtı Saç Spreyi Toniği 250Ml",
-      "url": "https://onual.com/urun/ceremony-dokulme-karsiti-sac-spreyi-tonigi-250ml-p-2742997",
-      "price": 52,
-      "image_url": "https://m.media-amazon.com/images/I/61UWcGA7WqL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 52
         }
       ]
     },
