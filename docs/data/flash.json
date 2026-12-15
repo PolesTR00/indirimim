@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T06:55:43.701Z",
+  "updated_at": "2026-12-15T06:57:48.757Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pure Baby Organik Pamuklu Islak Havlu 12×90",
+      "url": "https://onual.com/urun/pure-baby-organik-pamuklu-islak-havlu-12-90-1080-yaprak-p-391660",
+      "price": 281,
+      "image_url": "https://productimages.hepsiburada.net/s/490/424-600/110000537422183.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T06:57:48.757Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:57:48.757Z",
+          "price": 281
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "27693 Siyah Erkek Sneaker Günlük Spor Ayakkabı",
@@ -2232,23 +2249,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 1284
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dermokil Kolajen Ve Siyah Sarımsak Sağlıklı Uzama…",
-      "url": "https://onual.com/urun/dermokil-kolajen-ve-siyah-sarimsak-saglikli-uzama-etkili-sampuan-1-l-p-3478664",
-      "price": 53,
-      "image_url": "https://m.media-amazon.com/images/I/51sp8O6ZoZL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 53
         }
       ]
     },
