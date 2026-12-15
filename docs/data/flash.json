@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T20:50:55.875Z",
+  "updated_at": "2026-12-15T20:52:49.742Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
+      "url": "https://onual.com/urun/glade-cubuklu-oda-kokusu-cherry-bloom-100-ml-p-2845513",
+      "price": 86,
+      "image_url": "https://m.media-amazon.com/images/I/71sm+qwKv2L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T20:52:49.742Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T20:52:49.742Z",
+          "price": 86
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 ml",
@@ -1576,18 +1593,6 @@
           "price": 697
         }
       ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Preo Fa14 Beyaz Masa Üstü Fan",
-      "url": "https://onual.com/urun/preo-fa14-beyaz-masa-ustu-fan-p-2410358",
-      "price": null,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/115190122/115190122_0_MC/102932450.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": []
     },
     {
       "store": "N11",
