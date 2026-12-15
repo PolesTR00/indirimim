@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T16:32:18.412Z",
+  "updated_at": "2026-12-15T16:36:04.209Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher 9 Pcs Saklama ve Karıştırma Seti Rendeli",
+      "url": "https://app.hb.biz/fFjFFZwjYcf4",
+      "price": 572,
+      "image_url": "https://cdn4.telesco.pe/file/WQQy5KmRMmYYOYFGVXsoB__kcSNMODtI5OUDGbnJ7bD8Ifb61sLu7Kkkj1yCIzIEeUWoQ2bs_7NiKUxBaiqpS9AzN9L-v6qe6jzl-aIBKylxTD3Eaq_3fAC277FKs1iFDcxT5DAqxe1bey-RixZFIdT2lQ4HrDbvsYkT-3bDAbcgu9nt9311XcF3zi9hpjKhFEPpE30yZRCFs6G_qew7qjpTp28mXyWax5FNDL7ULZk8mAJqKXYuYtPRS7LU-HDR3-74qtJuOMng7PW78MxnAsw_FwxMEI6WDbMDqlKB1TO6bBEi2ZfRg6HAdw6QW1MeYZiPg66znt8X-4sANG7g2w.jpg",
+      "posted_at": "2026-12-15T16:35:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T16:36:01.195Z",
+      "coupon": {
+        "code": "SUNUM150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T16:36:04.204Z",
+          "price": 572
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Emsan Shinex Inox 5 Parça Baharatlık Gri",
@@ -3389,23 +3409,6 @@
         {
           "at": "2026-12-14T22:17:51.034Z",
           "price": 191
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Omaze Taşınabilir Akü Takviye Cihazı Ve Lastik Şişirme…",
-      "url": "https://onual.com/urun/omaze-tasinabilir-aku-takviye-cihazi-ve-lastik-sisirme-kompresoru-dijital-ekranli-led-fenerli-p-3724391",
-      "price": 2413,
-      "image_url": "https://cdn.dsmcdn.com/ty2035/prod/QC_PREP/20261127/12/aa6f6c0a-248b-3057-b4d2-0d51f4068426/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 2413
         }
       ]
     }
