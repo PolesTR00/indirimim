@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-15T10:55:47.618Z",
+  "updated_at": "2026-12-15T11:01:38.564Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Prime Üyelerine Özel: Seçili Royal Canin mamalarda 2…",
+      "url": "https://www.amazon.com.tr/promotion/psp/A1BPT1W8V8NQ0Q?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/nHMagW1Et3sVpy6ElL1nslljae7YpSOjT6vMRV4ITMwDbGguPGrkYwibRXZgFt00dV23fA-WLVSHv0VckYwhbsmvVI3EnT_soxNv1U-uN379bNaiOlmqKTm--JIr41q-ChJQ0Av3hTo_7q52YPFAi4T3Nm_9y5Baxr51rdyqYJ9zhKWDcbTUTyfHrXfBGgNO6aaSy_GE0Nwix-Yr7XpWi285xepy-rMR-uCFjSufZyi5V9LF--wTLWijq-54MmH5cHfZyNjjywi8aiyWkv0_zc1RLDouq1XYAXJwnKxHVHPFK_l0tvj4D01fIh-NE5mQTdZJlItnBZl3NCP-Qd5fDA.jpg",
+      "posted_at": "2026-12-14T13:04:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T11:01:31.636Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Bernardo Grandio Çelik Termos 2 Litre Paslanmaz Çelik…",
@@ -3440,18 +3452,6 @@
           "price": 137.27
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prime Üyelerine Özel: Mamaaura Ürünlerinde 2 Al 1 Öde",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2NAMTS3772V7L?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/dQzvHsahomi8vR3-aRV5fYf7jxiyxdPm4ACB3uZDa7Ps20dUSwdNN6D1msayKLe5oPZa5vfTycUw4S1CMnUenhAjLsuuiU_W3dVOa0TZnjqnHRGhji9HjJtENOd4PRJ4120C-TpVBmt5r361m-aEsC08DxKznJGyzWuaG4NgNnDqfGXxCSFy2AhPJGPUW04nVSWkKyV2CT4z-xEG77x0ezq5RX7jSqkvw_PKyji0GgXWD7EEjooMo1NFkoQKygrZfs9LklTGapLuUFlcS6pnnVAUNQjrG-fyZRYGaJC-suiHYqNl_gFEgUoYTeL7pX4hzFE3M9v3mFcr_KE4lHCdFg.jpg",
-      "posted_at": "2026-12-14T13:06:14+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T13:10:49.980Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3461,7 +3461,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:55:41.173Z"
+      "added_at": "2026-12-15T11:01:31.636Z"
     },
     {
       "store": "Hepsiburada",
@@ -3485,7 +3485,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:55:41.173Z"
+      "added_at": "2026-12-15T11:01:31.636Z"
     },
     {
       "store": "Amazon",
@@ -3493,7 +3493,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:55:41.173Z"
+      "added_at": "2026-12-15T11:01:31.636Z"
     },
     {
       "store": "Amazon",
@@ -3501,7 +3501,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:55:41.173Z"
+      "added_at": "2026-12-15T11:01:31.636Z"
     },
     {
       "store": "Hepsiburada",
@@ -3517,7 +3517,7 @@
       "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T10:55:41.173Z"
+      "added_at": "2026-12-15T11:01:31.636Z"
     },
     {
       "store": "Hepsiburada",
@@ -3525,7 +3525,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/Hw4Wl3gUxwC9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T10:55:44.598Z"
+      "added_at": "2026-12-15T11:01:35.550Z"
     },
     {
       "store": "Hepsiburada",
@@ -3541,7 +3541,7 @@
       "text": "Hepsiburada'da Kozmetik için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/XNs0K7mYsnc9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T10:55:44.598Z"
+      "added_at": "2026-12-15T11:01:35.550Z"
     }
   ]
 }
