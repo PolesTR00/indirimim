@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T09:41:29.299Z",
+  "updated_at": "2026-12-15T09:45:53.896Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Dynamıc Walk Mini Koşu Bandı 34X79 Cm Minimal Yürüyüş…",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194838-124fc9c7",
+      "price": 2990,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194838-124fc9c7.jpg",
+      "posted_at": "2026-11-26T19:48:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T09:45:43.568Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T09:45:53.891Z",
+          "price": 2990
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
@@ -3456,23 +3473,6 @@
           "price": 38999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194854-22863f0d",
-      "price": 32999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194854-22863f0d.jpg",
-      "posted_at": "2026-11-26T19:48:54+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:35:35.293Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:35:48.723Z",
-          "price": 32999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3482,7 +3482,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:41:22.896Z"
+      "added_at": "2026-12-15T09:45:47.475Z"
     },
     {
       "store": "Hepsiburada",
@@ -3506,7 +3506,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:41:22.896Z"
+      "added_at": "2026-12-15T09:45:47.475Z"
     },
     {
       "store": "Amazon",
@@ -3514,7 +3514,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:41:22.896Z"
+      "added_at": "2026-12-15T09:45:47.475Z"
     },
     {
       "store": "Amazon",
@@ -3522,7 +3522,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:41:22.896Z"
+      "added_at": "2026-12-15T09:45:47.475Z"
     },
     {
       "store": "Hepsiburada",
@@ -3538,7 +3538,7 @@
       "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:41:22.896Z"
+      "added_at": "2026-12-15T09:45:47.475Z"
     },
     {
       "store": "Hepsiburada",
@@ -3546,7 +3546,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/Hw4Wl3gUxwC9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T09:41:26.285Z"
+      "added_at": "2026-12-15T09:45:50.880Z"
     },
     {
       "store": "Hepsiburada",
@@ -3554,7 +3554,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 300 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/Ne9El9mjKJoa",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T09:41:26.285Z"
+      "added_at": "2026-12-15T09:45:50.880Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Kozmetik için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/XNs0K7mYsnc9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T09:41:26.285Z"
+      "added_at": "2026-12-15T09:45:50.880Z"
     }
   ]
 }
