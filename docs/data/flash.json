@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-15T19:01:23.186Z",
+  "updated_at": "2026-12-15T19:02:55.309Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Cem Car Care Cam Suyu 5 Lt Antifriz İçerikli -20 Derece",
+      "url": "https://onual.com/urun/cem-car-care-cam-suyu-5-lt-antifriz-icerikli-20-derece-p-2001173",
+      "price": 91,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001400327861.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T19:02:55.309Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T19:02:55.309Z",
+          "price": 91
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
+      "url": "https://onual.com/urun/my-story-lastikli-carsafli-cift-kisilik-nevresim-takimi-marrakech-krem-p-3755258",
+      "price": 447,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002041145742.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T19:02:55.309Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T19:02:55.309Z",
+          "price": 447
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka Alt189 Beyaz Damla Kokolin 1 Kg Türkiye…",
+      "url": "https://onual.com/urun/altinmarka-alt189-beyaz-damla-kokolin-1-kg-turkiye-menseli-beyaz-cikolata-lezzeti-ile-tatlandirici-p-2821598",
+      "price": 248,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001225850311.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T19:02:55.309Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T19:02:55.309Z",
+          "price": 248
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nish Türk Kahvesi 250 Gr",
@@ -3371,57 +3422,6 @@
         {
           "at": "2026-12-15T10:11:12.952Z",
           "price": 11999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115811-a53c45e4",
-      "price": 11499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115811-a53c45e4.jpg",
-      "posted_at": "2026-11-27T11:58:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T10:11:02.097Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T10:11:12.952Z",
-          "price": 11499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mager Işıklı Vidalama Şarjlı Matkap 27 Parça Set Çift…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115810-69052e22",
-      "price": 698,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115810-69052e22.jpg",
-      "posted_at": "2026-11-27T11:58:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T10:05:45.712Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T10:05:55.773Z",
-          "price": 698
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Prime Granit 3 Parça Tava Seti Kapaksız…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115808-efa10b97",
-      "price": 668,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115808-efa10b97.jpg",
-      "posted_at": "2026-11-27T11:58:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T10:05:45.712Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T10:05:55.773Z",
-          "price": 668
         }
       ]
     }
