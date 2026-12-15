@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T04:31:15.442Z",
+  "updated_at": "2026-12-15T04:32:49.716Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Okey Kayganlaştırıcı Jel",
+      "url": "https://onual.com/urun/okey-kayganlastirici-jel-cilek-ozlu-100-ml-p-940884",
+      "price": 107,
+      "image_url": "https://m.media-amazon.com/images/I/51v7oVGNyvL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T04:32:49.716Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T04:32:49.716Z",
+          "price": 107
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Penti Erkek Çocuk Capy&Dino Together Pamuklu Uzun…",
@@ -1988,23 +2005,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doa Sprey Bulaşık 500 Ml",
-      "url": "https://onual.com/urun/doa-sprey-bulasik-500-ml-p-2657780",
-      "price": 37,
-      "image_url": "https://m.media-amazon.com/images/I/71RZTWG1oYL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 37
         }
       ]
     },
