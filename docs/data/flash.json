@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T12:11:12.170Z",
+  "updated_at": "2026-12-15T12:15:52.199Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Splat Extreme White Diş Macunu 75 Mililitre",
+      "url": "https://www.amazon.com.tr/dp/B00AC4HROG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 105,
+      "image_url": "https://cdn4.telesco.pe/file/oxqgwzGZxvHv9375N-z0HGZmyO9XbnRw3pCznvU5chUB8OFyIK47QI8rcLZhcC_LT_9cXYSY7xGybqY_bSsdXrm-1ha9aX8OWtAT96mJnkXb6GQfscjLI1jWBWSblQKTUOm3cJwnF2VgEreiAxEvASkdeWr40FVMXYaB66DiHHOLAm24Z1koBzdeMzah_03r0OIhbkW5PB-XkPaXc-4H5TLR6tsFYafUOeYtj72YrlWdJPdmMjuJN3XBS6PfJOqHYGSTjmbEVUcY6OiQskAh0gaKXEm2BVw34ptC47bpidTJFgaeuB5jBadmfccE4StMw_7kK8WWeQhoaLWbSFefEA.jpg",
+      "posted_at": "2026-12-15T12:11:47+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T12:15:45.819Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T12:15:52.192Z",
+          "price": 105
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Wiky Watch 4S Akıllı Çocuk Saati Pembe",
@@ -3394,23 +3411,6 @@
         {
           "at": "2026-12-14T17:20:56.056Z",
           "price": 11899
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Tefal Clean It Xs Kompakt 3 Aşamalı Koltuk Ve Halı…",
-      "url": "https://onual.com/urun/tefal-clean-it-xs-kompakt-3-asamali-koltuk-ve-hali-yikama-makinesi-p-3706563",
-      "price": 5099,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/06/25/67/48/IMG-2083178586062631993.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T17:17:49.145Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T17:17:49.145Z",
-          "price": 5099
         }
       ]
     }
