@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T06:57:48.757Z",
+  "updated_at": "2026-12-15T07:01:17.570Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Acefast 60W USB-C + USB-A 2 Port Hızlı Araç Şarj Aleti…",
+      "url": "https://yakaladin.com/firsat.php?id=20261213211242-fdb73f32",
+      "price": 232,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261213211242-fdb73f32.jpg",
+      "posted_at": "2026-12-13T21:12:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T07:01:07.260Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:01:17.563Z",
+          "price": 232
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Anisah Bolivar Espresso Kahve 1 KG",
+      "url": "https://yakaladin.com/firsat.php?id=20261208100111-7dd642a7",
+      "price": 650,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261208100111-7dd642a7.jpg",
+      "posted_at": "2026-12-08T10:01:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T07:01:07.260Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:01:17.563Z",
+          "price": 650
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pure Baby Organik Pamuklu Islak Havlu 12×90",
@@ -3433,40 +3467,6 @@
           "price": 637
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Youplus Pro Vitamin C",
-      "url": "https://www.amazon.com.tr/dp/B09RV5GSWY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99,
-      "image_url": "https://cdn4.telesco.pe/file/Ly6moo_oHgBtPAMQeKc-PHg-R_GznlMJCAAY-kKzlFHsPirf885G3S6z7nQS1NYHoddKMSt0y9GQZknIwzOpKTmFlXrqyscSOCvNcNUl2xYUTGPUMg9-GFDqK_K4sIyYnMObn3DLpfzAlsSfo5iUyTOzMdKh-S8OTSMf7RKNVlgbAibkPK_NPuGtICegP0oDblhk7aCJI3qbBqv3iPCNFkFTsGn4NBRgDq66aPwuMTmD6u-_y4iEZa0SEmPC7IOn_GDq5cAgAALHKFnYmmYlUm4FE0g3jOuYo3V3087MDsHM3yOC1TGTRpnS1t-aZGRLOgsjPMP4XAYFPTIEQ0oyBg.jpg",
-      "posted_at": "2026-12-14T11:21:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T11:25:44.178Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:25:50.522Z",
-          "price": 99
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Acura 9080K Koldan Tansiyon Aleti Türkiye Menşeli…",
-      "url": "https://yakaladin.com/firsat.php?id=20261213223451-2775b3cc",
-      "price": 494,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261213223451-2775b3cc.jpg",
-      "posted_at": "2026-12-13T22:34:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:25:37.043Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:25:50.522Z",
-          "price": 494
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3476,7 +3476,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:55:37.410Z"
+      "added_at": "2026-12-15T07:01:11.237Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3500,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:55:37.410Z"
+      "added_at": "2026-12-15T07:01:11.237Z"
     },
     {
       "store": "Amazon",
@@ -3508,7 +3508,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:55:37.410Z"
+      "added_at": "2026-12-15T07:01:11.237Z"
     },
     {
       "store": "Amazon",
@@ -3516,7 +3516,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:55:37.410Z"
+      "added_at": "2026-12-15T07:01:11.237Z"
     },
     {
       "store": "Hepsiburada",
@@ -3532,7 +3532,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:55:40.685Z"
+      "added_at": "2026-12-15T07:01:14.550Z"
     }
   ]
 }
