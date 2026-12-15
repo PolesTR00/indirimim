@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T06:22:49.461Z",
+  "updated_at": "2026-12-15T06:25:48.517Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Efor Prime Label Demlik Poşet Çay 48X3,2 g",
+      "url": "https://www.amazon.com.tr/dp/B0FHQJM7FB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 56,
+      "image_url": "https://cdn4.telesco.pe/file/TKgM6NAy2yH3Ht4NJL69j9SYtM7WwEsufnqPG9N5wXxgI-sCAQ3EzLvakQFYIT2SdOzchUbrMj56YQfP5gV2g4_bxZ1ebDDFi1vdcBkvtbfCA1llgPjoYb0H9yFrMKU_VNAGE7ZN1UUCr3XTSk4sPCk347zFlxU-vC19LlNkpPzsCyA-hbyOOP550RbRvG86PzpK5II4uKU6PLZVoPy6QcnICwePGWdJ2fYdpOaMk-o9O2L_h-M7nGr518389P3tNTYcE3ewAU1TfAJiNlg2Css5X9PA1t55WGkN3oaf2afwODdkzxzoidDnbWkDYhsedTtz5MGaYOUiC5VZNqHfQQ.jpg",
+      "posted_at": "2026-12-15T06:21:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:25:45.496Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:25:48.510Z",
+          "price": 56
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Bebe Bisküvi",
@@ -3444,23 +3461,6 @@
           "price": 92.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dermokil Kolajen ve Siyah Sarımsak Sağlıklı Uzama…",
-      "url": "https://www.amazon.com.tr/dp/B0F7RYZNXT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 53.5,
-      "image_url": "https://cdn4.telesco.pe/file/uA1ouEgsXYq76Y04WBUNFwktnrtgdRWdC5o2vvsQxHchwW4u3JXWXeWebCZC1CAnBi--QtL6cZxTG1Ev_-RQI-HuA0LWsGX6qAlWR9brlPtDCfXcOQ8BxFWph8k-rYdMQ6OP5cetYlDY3imjqKgJAdABbdCWcfXy-uHODoF-LzLM1GyWd--BgV9wHddQWQciTdCk4DQft9cxpjPPhDYzYFG9B2KjMSUh36eesdkjRJFjmtlN_OpXszMFLBeXCkdpUTpLYzTfvtkaTeFSzkTYJtIbI-NlaFa-DtoRjBXVHvtQgxsf9NfHw8RX0tzTQbfUXe1EbRipbtu8E3PMKbyxGA.jpg",
-      "posted_at": "2026-12-14T11:17:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 53.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3470,7 +3470,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:20:51.236Z"
+      "added_at": "2026-12-15T06:25:42.183Z"
     },
     {
       "store": "Hepsiburada",
@@ -3494,7 +3494,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:20:51.236Z"
+      "added_at": "2026-12-15T06:25:42.183Z"
     },
     {
       "store": "Amazon",
@@ -3502,15 +3502,15 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:20:51.236Z"
+      "added_at": "2026-12-15T06:25:42.183Z"
     },
     {
       "store": "Amazon",
       "code": "BAKIM200",
-      "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:20:54.640Z"
+      "text": "sepette kullanın.",
+      "url": null,
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T06:25:42.183Z"
     },
     {
       "store": "Hepsiburada",
@@ -3518,7 +3518,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:20:54.640Z"
+      "added_at": "2026-12-15T06:25:45.496Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3526,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:20:54.640Z"
+      "added_at": "2026-12-15T06:25:45.496Z"
     }
   ]
 }
