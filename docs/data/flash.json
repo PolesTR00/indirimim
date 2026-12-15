@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T05:51:42.954Z",
+  "updated_at": "2026-12-15T05:52:49.406Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Defacto Slim Fit Dik Yaka Fermuarlı Suni Deri Ceket",
+      "url": "https://onual.com/urun/defacto-slim-fit-dik-yaka-fermuarli-suni-deri-ceket-p-3755254",
+      "price": 609,
+      "image_url": "https://cdn.dsmcdn.com/ty2059/prod/QC_ENRICHMENT/20261212/04/dcbd7c69-4656-3069-a3cb-563112532b74/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T05:52:49.406Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T05:52:49.406Z",
+          "price": 609
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Antep Pazarı Harnup Keçiboynuzu Pekmezi",
@@ -1988,23 +2005,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 53
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Caffè Crema Çekirdek Kahve",
-      "url": "https://onual.com/urun/anisah-coffee-caff-crema-cekirdek-kahve-1000gr-100-arabica-p-3213986",
-      "price": 450,
-      "image_url": "https://m.media-amazon.com/images/I/617-xVNFAmL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 450
         }
       ]
     },
