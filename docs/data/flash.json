@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-15T06:52:48.865Z",
+  "updated_at": "2026-12-15T06:55:43.701Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "27693 Siyah Erkek Sneaker Günlük Spor Ayakkabı",
+      "url": "https://www.amazon.com.tr/dp/B0B221TPX9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 570.9,
+      "image_url": "https://cdn4.telesco.pe/file/H_1xCHjJjm2smvy48mnWlSQwf1WLOQ-DAWssxjJ7crPOuNlL5jfTalEVWr3iYvu6Lk5ytMQifaVZK3pH-HBYM88HcnB1wVkV5wo86OmzZhXCSARn5BKqeD7ZF9XGlrvwc7_1RHt7jIVo_KDGQ_qHFkjKRO3pVGeRanIc_NZ9T1Cc_k3E4_mnCZUeC4A1zd_H43GFQYDMS8Xmp1A6RNZy7WHVqsOdxRR7CpUYQlF8TBRHE3YUjwvyGfcU5gpc0VgwnQdLFwvWQLJeKEMwodj0UmeVDtQrhadteJPFQMW6HlTjWCA-y6tWu2aUruNgT-LRn03G3pxaF40-8XUIxZq-gQ.jpg",
+      "posted_at": "2026-12-15T06:53:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:55:40.685Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:55:43.696Z",
+          "price": 570.9
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Pure Baby Organik Pamuklu Islak Havlu 12×90",
+      "url": "https://app.hb.biz/3kyOOgmVrhMx",
+      "price": 281,
+      "image_url": "https://cdn4.telesco.pe/file/vn9kgJp4f6oqO88-8dXvDG-c9cby6Y9N3r80W8jorXcMvIncsuXVWd_cYIuVqe-9Ph8JA0b_ZzicW5k-58JcKsDAOrfM1XFutXNhDYIc0_7QM_aiMQG78cTC4-Vr7pfZvTzCnstkTYSY5Q_2hFeDm-UKSGi6w5WPbpR_n3Ua0ZVKfSo4if9AdhPAphXoSSMkVaAB-alJII7mdyw9LvJfMD-GcMl3tB0RtzLDmEZLTlk_IaWV_ctE0s_o8B42nndCPe2_hhJDWBa6Eio-6Qq5kRpofYJR_Nvx_ayP4JBSAMRbeld85QKk_kqLwguWFOm6snmEftBLC3e_oT1zVoQJTQ.jpg",
+      "posted_at": "2026-12-15T06:54:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:55:40.685Z",
+      "coupon": {
+        "code": "PUREBABY200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T06:55:43.696Z",
+          "price": 281
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Okey Zero Kayganlaştırıcı Jel Zero 100 ml",
@@ -3430,40 +3467,6 @@
           "price": 494
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Acefast 60W USB-C + USB-A 2 Port Hızlı Araç Şarj Aleti…",
-      "url": "https://yakaladin.com/firsat.php?id=20261213211242-fdb73f32",
-      "price": 232,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261213211242-fdb73f32.jpg",
-      "posted_at": "2026-12-13T21:12:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:25:37.043Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:25:50.522Z",
-          "price": 232
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Anisah Bolivar Espresso Kahve 1 KG",
-      "url": "https://yakaladin.com/firsat.php?id=20261208100111-7dd642a7",
-      "price": 650,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261208100111-7dd642a7.jpg",
-      "posted_at": "2026-12-08T10:01:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:25:37.043Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:25:50.522Z",
-          "price": 650
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3473,7 +3476,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:50:51.925Z"
+      "added_at": "2026-12-15T06:55:37.410Z"
     },
     {
       "store": "Hepsiburada",
@@ -3497,7 +3500,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:50:51.925Z"
+      "added_at": "2026-12-15T06:55:37.410Z"
     },
     {
       "store": "Amazon",
@@ -3505,7 +3508,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:50:51.925Z"
+      "added_at": "2026-12-15T06:55:37.410Z"
     },
     {
       "store": "Amazon",
@@ -3513,7 +3516,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:50:51.925Z"
+      "added_at": "2026-12-15T06:55:37.410Z"
     },
     {
       "store": "Hepsiburada",
@@ -3529,7 +3532,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:50:55.281Z"
+      "added_at": "2026-12-15T06:55:40.685Z"
     }
   ]
 }
