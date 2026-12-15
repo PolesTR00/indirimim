@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T19:47:49.477Z",
+  "updated_at": "2026-12-15T19:50:50.392Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Perfectcare Buhar Kazanlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B09FF8GFBX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12999,
+      "image_url": "https://cdn4.telesco.pe/file/KthHvBrlQsG1B1ZEzTa5JK8W1yoC5yQ50ky6qNL-LFoJTSIz8JtMxLDIPRR0SOnDLJbQt6MbUGxMrd0FppW9e1PIqxuGiMm1JJLXkuD44AqyWi7LW8nmqX0UD8ARSMXBzi3eMy9kD47QsESVAKm4vVGw9qLxCxVePvi1we6N-khCG5JfGZ9eRtOGN85j8oDXe3f4Q7dgsxlB_uOwmGJXpwBSz_Qm6DNTC6Px2ML5fY2K-qoAQ4RBhJPMsukRVtl3v4tTseDneuD7P60YILdaVBP8xq9AuYLnDPISgEJ25giPQ669Ls31Yg51hz5T45sZbnAmSwXcYOn5L0aijd_klg.jpg",
+      "posted_at": "2026-12-15T19:46:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T19:50:47.372Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T19:50:50.385Z",
+          "price": 12999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Teno Peçete Tek Katlı Beyaz 200 Adet",
+      "url": "https://www.amazon.com.tr/dp/B00K0PL6K8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.95,
+      "image_url": "https://cdn4.telesco.pe/file/OGF90ebTKgJmdg74B8VMweHd3vENq0T0ZDKqF7JvPH-bt-hREfPYUZJ3KCrWy0AHQv3MY-jQqTu4DVyfdDJZmHO73Tz7N-BeOKU5rT0lsxW5_LCeUVWNpCFIFp6am35Ionr7kVUl0Vc-JzFW0IC2HF7yGD7nsib5gosfOVgbdXFX5z8aPhX9q7LxjXlktR3tN-QMnOn5PAV2SGBEBqQUQTOQ-17zc-W_A1J16FbkXsysRRFEhBUy39-w7fVZobKwUtl_Fis0q69AXr8DCl-kMslrq1kkH3cDDbJdFvca8XjuJLLovpC4K8n1s8k6UDQQy23uTtvB8yqyNEHn9_Dg8w.jpg",
+      "posted_at": "2026-12-15T19:47:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T19:50:47.372Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T19:50:50.385Z",
+          "price": 59.95
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin Surge Plus 4'lü Priz",
@@ -3397,40 +3431,6 @@
           "price": 33.37
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Aşurelik Buğday 1 Kg",
-      "url": "https://www.amazon.com.tr/dp/B002MNX9JC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 33,
-      "image_url": "https://cdn4.telesco.pe/file/JcLBU9VJuzrtcuP0hSRS31cr0nT0hhpS_07cGwOryQop8xFE3rzzwxi4RHdSNHHl5cMXxZ2gbiyosoWwTruFFOW5LexXtJ9IjTsvVDTc9onfW-yay5gNatQDErpHv8PIsf5MzxyuwCI7snI9fnlAcuwQOI16Rt9vd3ncBTA5C4g39_ZdvSUvyp-rad_N4pZLTYGwHW0Q6AXUo4DF_CubrKimmk5lOdIIMn5WGJrSm08GviPNxU1hk6D2tDH3eJfUFnQr1ulOdfcGXWoeLhneECB031qzvhFCEBkoa0bjfYV8netek0kR_QQtjQdJBpqDyZPT6uQGQ_bM__DqQPJ7WA.jpg",
-      "posted_at": "2026-12-15T11:01:46+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:05:52.999Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:05:59.404Z",
-          "price": 33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee",
-      "url": "https://www.amazon.com.tr/dp/B0B88CB7SM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 125,
-      "image_url": "https://cdn4.telesco.pe/file/gO4QHOkrugU7TAb1fX5hZ1efjZPlw5_j3dSYW9Cyy6rY8DQhDx0l2502gV1IukbA6fJFRuZgxhCr1aanTwkVkcUuLHWBTRVa1nF5dGycOeoLfEtUXUCEbT6M2z7aoKAu3ljFXq4gbVO-4LnytanPqXxaC7xQF0QeUq02a0TBWm4lx0PiQoYfc-15O6ShvXAhSCC78zlNaxJRAKFp2sDPrZDKWpFYnVpxk1fQKVZgNSOHNKoVbjVXfsgPvnB5d_M32Q8LK4YJ9a5QEwa2m7xCkXEAzdZEWBLl886Zvyk_-ZpFiGdsc1wjUbkwCS-j6QVbtE3juc7lxdgfM5IaBt3M9g.jpg",
-      "posted_at": "2026-12-15T11:03:27+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:05:52.999Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:05:59.404Z",
-          "price": 125
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3536,7 +3536,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T19:45:52.490Z"
+      "added_at": "2026-12-15T19:50:47.372Z"
     }
   ]
 }
