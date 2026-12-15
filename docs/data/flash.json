@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T14:40:58.702Z",
+  "updated_at": "2026-12-15T14:46:33.062Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
+      "url": "https://app.hb.biz/OU8zJB8GnHIi",
+      "price": 329,
+      "image_url": "https://cdn4.telesco.pe/file/PXafQ4tj947Ex--UO9P1un52MyVVjatN0bn3o75Qw75yVRYI5_amiHOg_Fzj2GiyzHNrGpvLX4koGCvOgL2IASnGRaWtHdakOELh4H1ji7SdoD9_6Rs_ntx6VIgz6pLSnY04NWa-LbgSonluBDg9KS6bEN2hQzKwFgixdkYXd44Gp6OURuLAE2HLdc4Ce7WufxVvGPviwjs2funF_jHewUyljDk7dAI6aohUbWFlKQgEqSH4k-MTXhwNuFH0OohG_YxzY9LOhGSG6dXbRfBKOMX1G7i-TSUsz-VimramLzNWxJJH2JfaMJcj6PEIXZPZRO8N4FkBK9auNXXIg-xN6Q.jpg",
+      "posted_at": "2026-12-15T14:43:28+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T14:46:26.424Z",
+      "coupon": {
+        "code": "PREMİUMGIDA100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T14:46:33.056Z",
+          "price": 329
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Addis Ababa Coffee",
@@ -3386,21 +3406,6 @@
           "price": 648
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bepanthol Derma Yoğun Nemlendirici Günlük Vücut Losyonu",
-      "url": "https://www.amazon.com.tr/dp/B09GDMD537?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/aR68ZuOF2yvBupsvMfZQUO4enuvAidjxxqGHB9E0X3hnw04i_apA630sDXJE6ZZUeUjjdkYPhlqtwTzCQRoe1dMf0Idz771vUmk2mjAT4TkjfR0qigNiprOOWbq9o9rIAoFJMwImx2KlBPFwU2kCzVcLUpf5OGgkCJpytkzrQsuGAP8fBeMb86jwLQsBUtARmu-GpMzNEEsp9geWzFAEvIV74_3WGWA2tKTSFf15l6AD4BWRuu5AZGmuQeVN-1UJCpNfqMnYowzpREhwIFCv5YcSPkq6ljpDOLwi_93DCYW5bkcZXfj_CABdnrnosSuVzvXxdKDnokaahLRwCEjMfg.jpg",
-      "posted_at": "2026-12-14T18:07:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T18:11:07.001Z",
-      "coupon": {
-        "code": "BAKIM200",
-        "text": "Kupon"
-      },
-      "history": []
     }
   ],
   "coupons": [
