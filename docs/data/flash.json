@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T12:31:05.848Z",
+  "updated_at": "2026-12-15T12:35:45.471Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Ritter Whole Almonds 100Gr.",
+      "url": "https://www.amazon.com.tr/dp/B0140EJYNU?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 149.38,
+      "image_url": "https://cdn4.telesco.pe/file/EDV6kZI3wZ-qsBxsbj-C-8VIlb5CMdpa3_Mx7wylZgiE16tsxikPXAWYMnRfsXun1N5X18wGb09FpvIsf6BkTBb5XC_1MhwfZ9H_ub6j0eXrK3MKLfDtcZdbYfOY47cdf_-A1_A0-2LPWXY69iVzOs11iGWnmyLCqXScHvLb0Sz5jijW6XxYoTzg6TjYhCEOxmDFJxiDJbGAbjf4T3aC2GBYdF2Dkd9PiMUnzUruvflc3FCdRjjL2sOHQ1SmHPSxkipwUVJxEcMMTrs4LeqOjE8VvZxEbgwC41mJMDaOeCzF5z074aUBUz6dRfsb702NSuYcAogGpBDNz_52pvON7g.jpg",
+      "posted_at": "2026-12-15T12:32:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T12:35:42.448Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T12:35:45.463Z",
+          "price": 149.38
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lestello Çörekotlu Mısır Patlağı 65 Gram",
+      "url": "https://www.amazon.com.tr/dp/B0H25LT1XK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 63,
+      "image_url": "https://cdn4.telesco.pe/file/sxRp1xCSXKdw8dPeCSkVvlH4yzoe7y8V2Tjy8KeH2g9Pz672sM5BMCv2H1c94uwarMHqbRRzOnP4UA_YmUooJVI6OEPuhtrBkr1RKT8bt-f1Fch6Eo98MyTqPI-yFmXbfEhDJS63_SSmlakiicPHXmQvWBo_TBdqzJk1mk_fljpaH1Th1ouyi0dxhPwcVm0-ulkx-_GIEekZyTTQlHOPbh-bRRRGS1eYLB2vhl2fRL_qDw5YLbuPb7etBVdsh-KbACVqD6u-dsDVrH1apTJCdGpQxiOAAxgLTaE99doR8D21DpyPKW1ipBWNaqw93S62KCOijZuYVCzZJQ3GWPdocA.jpg",
+      "posted_at": "2026-12-15T12:34:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T12:35:42.448Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T12:35:45.463Z",
+          "price": 63
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MERRELL MORPHAXIS AyakkabıErkek",
@@ -3371,43 +3405,6 @@
         {
           "at": "2026-12-14T17:20:56.056Z",
           "price": 58
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Tefal Clean It Xs Kompakt 3 Aşamalı Koltuk Ve Halı…",
-      "url": "https://sl.n11.com/n/vDNxKW6",
-      "price": 5099,
-      "image_url": "https://cdn4.telesco.pe/file/QZ8aEa0dB5OscZWpFXd8OdiCeN4cTfUczmxL2B5zFk7HlnIwqyaqw-9GWbd11sycO2htvSJvFsNReLOb8pj6onDJ310neZ8gly8PIAlkViJl7khUnBAzgKXxX-NRGgmjXrfWNjW8Sx1WYeTqygzh3OSDvYrA7AOfiFTaHVcw4eXXdJxF3kO0fNgzi7Bnvc-0Ltz0J33pfZbhcrYcgzE5vtHkud7uFLY7k-CbVMpPtnW7ciQOR7oWUGepTIp2yAgCBoG0JNsHPm4jfpNfiLC4OidXIhI0PF-ewHyE-oboe2X3Zf5m0X3tBAE0fg1wzVR26mxuSMqj7D7mSSLkjJp6jA.jpg",
-      "posted_at": "2026-12-14T17:16:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:20:53.045Z",
-      "coupon": {
-        "code": null,
-        "text": "TL'ye 200 TL Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T17:20:56.056Z",
-          "price": 5099
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Banat Mini Travel Set",
-      "url": "https://www.amazon.com.tr/dp/B07L7QG5D1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 73,
-      "image_url": "https://cdn4.telesco.pe/file/YMS7ll1seOscPeLmHXZ4NQstP8UVQV5yL39BtB8oyHKq643zPIe0ekbAQcWS93u3xJaSrJ7dOi_MW9a-pCowr7zrBz8yH8eSxhn20gQ60X_lt4arAexEeZgwsNjJjMuAwH6Qso7q7ojAtzL4hrOfEfCzPo6FNowpdFo-5Y-4JYvZwk1JDL9juM-4AdPYVQZ6uPyLdVEi5kNgvrEWCFgKp0LnjN30-yjASZFEluFvF2e2g05PbrpAEjqTsw_n-zcoM3YqXcRtL2CWYE5XK0fqEaKL5dBx6x3Hbu4fYySfgBFwRgfvrBdJwJ3zkAVMChAr0VQyMLJqDiobCy7POf18MA.jpg",
-      "posted_at": "2026-12-14T17:16:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T17:20:53.045Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T17:20:56.056Z",
-          "price": 73
         }
       ]
     }
