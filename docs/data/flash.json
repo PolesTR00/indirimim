@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T20:07:49.583Z",
+  "updated_at": "2026-12-15T20:10:57.826Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0DCC2YQP7?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 11887.06,
+      "image_url": "https://cdn4.telesco.pe/file/BUl-NNbYto84HBBll1R5oWoxt1PSB4xXTzGXWQPbhgzC3OfYuPUQkDECi67fCP_ehZOc-mjHYpeirtEgI5P9TlqdjlkkaWF0fnrmodzeEenX9jKofonvrJDwjlHN_l36eIkW47tKXqfaF9MYjsAkYm9fYSX5iVvpysP9jQwZh-Av4ehfkl17FQEKBPQ4RmcB_hTBPAU9VpRa6owSlaHQ3VVhmSwu8f--_E5NbpeWSU4NLYyEd9DWYij9UawxKBQ4Adnky_7TSfKUb7XV_u2N5qLdBbW9czL2kp8FX0QzxzdKro__xCfSP8hCHB-UD2lNrDj5kqRhYjfwTyEyZQNsCw.jpg",
+      "posted_at": "2026-12-15T20:06:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T20:10:54.806Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T20:10:57.819Z",
+          "price": 11887.06
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Perfectcare Buhar Kazanlı Ütü",
@@ -3414,23 +3431,6 @@
           "price": 39.56
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Aşurelik Buğday 1 Kg",
-      "url": "https://www.amazon.com.tr/dp/B002MNX9JC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 33.37,
-      "image_url": "https://cdn4.telesco.pe/file/bkGjV2L2EVCAT91MVrRKMdecGx-B4xpItB_O3uUEOhjgvuDq5ohqtpUhMQQv74dNFQSGLRlXgIMHwQV6L_rgtK39h2ht4tLQu4wGVb2CffoMG2HBGICVMkS6bt6DmMKMiBX5GKX_dn4xo9ZX79ta11l6VT_yHhsI9ZEwJzT9WzjeQCW1bo4poZOpncNgxeptPqGH8qmleUV2nYTDxwfyAJMDSuRKJIfaQqAjIMvWcCeuVLsZdGR5u5sGpVJJG9iRS2o6lK8sGhyQ1tCJzzzcP8VDjEx5n5xOLM10YxmsY7bRL-DtzrqyhXPbfBDaed5g7dyX_wpXw5iPIZFZ-XFUPw.jpg",
-      "posted_at": "2026-12-15T11:03:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:05:56.395Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:05:59.404Z",
-          "price": 33.37
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3536,7 +3536,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T20:05:43.154Z"
+      "added_at": "2026-12-15T20:10:54.806Z"
     }
   ]
 }
