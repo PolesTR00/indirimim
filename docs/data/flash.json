@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T05:57:51.152Z",
+  "updated_at": "2026-12-15T06:01:18.105Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare Üzümlü Fındıklı Sütlü Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827D1VG4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 48.33,
+      "image_url": "https://cdn4.telesco.pe/file/UuZiBSS9xCzBsIkfKi1OMeS9c3FXUSBdONUYodilNAIHBvqwj0f8wcCuLy7I2TffMHviOmRwmcmQWQm6P6CnEf_QmaZBcvPKTcYI0jypGHNxZ1oZv_g_-28kRWYIS5rRgdaUAnrkYrtzgmEx6TKue1tg4AYzMP6LWBS71JPSeGyPUnhdxHuFsUaf6ZYv3G8zvMO6C-S0e6mkFw2VUIKbW_5vjN_OMQa9yfZP1EOfP3TnDeRpoiTXprEPRtmA6qyaEEFAdNVqN8mHbw3zB1cTxK9JbFnn5w65RtsGHKZb1cqtP4KzAmtR2yIxc4COY0JfzmSFefbh6KMFFHvEURdqJA.jpg",
+      "posted_at": "2026-12-15T05:58:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:01:15.084Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:01:18.097Z",
+          "price": 48.33
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Defacto Slim Fit Dik Yaka Fermuarlı Suni Deri Ceket",
@@ -3444,23 +3461,6 @@
           "price": 85
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova My Road EDP Meyveli Çiçeksi Kadın Parfüm 120 ml",
-      "url": "https://www.amazon.com.tr/dp/B0C2JLHGFR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84.5,
-      "image_url": "https://cdn4.telesco.pe/file/L9FK5m7EKD-H-i1qj5kN4VxcXlSKeSDfPoPv5_WuQH-oe4-T8WCjH1wdDAFD6p6EVVgCtgwfX7xApb2gUf6ywbn68kappOeEeiyYdVFkkUL1wYPoP-MtxUsoVAvu0WthBolhA_zkOIC3xjeUCnlYt7nKFMag47xRve5N5o0D6M6R89CmjLjacSjgQ_jkSvbQL6F-1O8Yws4e6AeLQg6UYGv-R3WwnV7ZAxMmJCpv2-h8bELo6uDGMbon1Ri8aPNPgg3qivlO4J2lgV8-DhG6Vf99gQk-To5P1DxbL5CYM19Zs1SPiCHM0z4deXgOilsOxmgOqcPsedqCKLg4ho5ICQ.jpg",
-      "posted_at": "2026-12-14T11:18:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 84.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3470,7 +3470,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T05:55:38.893Z"
+      "added_at": "2026-12-15T06:01:11.674Z"
     },
     {
       "store": "Hepsiburada",
@@ -3494,7 +3494,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T05:55:38.893Z"
+      "added_at": "2026-12-15T06:01:11.674Z"
     },
     {
       "store": "Amazon",
@@ -3502,7 +3502,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T05:55:38.893Z"
+      "added_at": "2026-12-15T06:01:11.674Z"
     },
     {
       "store": "Amazon",
@@ -3510,7 +3510,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T05:55:42.148Z"
+      "added_at": "2026-12-15T06:01:15.084Z"
     },
     {
       "store": "Hepsiburada",
@@ -3518,7 +3518,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T05:55:42.148Z"
+      "added_at": "2026-12-15T06:01:15.084Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3526,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T05:55:42.148Z"
+      "added_at": "2026-12-15T06:01:15.084Z"
     }
   ]
 }
