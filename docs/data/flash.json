@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T06:07:52.139Z",
+  "updated_at": "2026-12-15T06:10:47.656Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare Fındıklı Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827CZG3F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 48.33,
+      "image_url": "https://cdn4.telesco.pe/file/f8GGqvfXlfzG44GzPFJR5pC-OsMp863tbAiOAHGuPSzsBwmZ5qe2323yjuotzUWyOf_pail39grhx8BbUj4-0ocfqh98vgF7-7Q1CUN4CJweEyKlVTLyJg0iBkxFMPyxNz152NDU9GgZP3Vuly2Cu-Nt-RuSB9rjzrc_vKUMhzdpLVp5trpu7osB-gt0kMqbgvTFrOzH7yICMrPAizIQIVItKDrpRfQxCBtrtdh4ZkO3Sqj65bh1_wRAJKysl7QrO3FqvbQmnWdFbkPh5jHTbBBk9zdEYYGvq1YnJow8Os3SPtv5h2QoIdj4FHCvxLae-WNPuU5Ask4kcartzBJswQ.jpg",
+      "posted_at": "2026-12-15T06:05:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:10:44.637Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:10:47.650Z",
+          "price": 48.33
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Halley Karadut Dolgulu Bisküvi",
+      "url": "https://www.amazon.com.tr/dp/B08236QHMD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 71.67,
+      "image_url": "https://cdn4.telesco.pe/file/VmcKQsg9IFs1ChN46aFkl_4E4PuRN_Gr4NhX17XJ10BnGP21KekoefDjYHGkEjR61J9Ri43tZqvL_vA64k9HK_ibEzyWOe9CAZ13ip_sQvVfBR0g2O85um8y4x-mlEuM2VOoHYC-1aldvPTypfWK5EBzT2XlECCl1c81uMRi1p-v2p5A7GP20aEm5mXCY0PtsuL8WqZfuAOO93hDBl8Q1f2ouTo-BZQP25Mm1tkSaLzlHkglGHKPQVj1TmsaX9wan4pMLlCHFJtzE5isIuI2xIaajQDhe7RjiJU7p0BtzhVZDNOWk4wZko99w9l9KzkiFsUdB9zUh6I2FI6BklBIbQ.jpg",
+      "posted_at": "2026-12-15T06:06:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:10:44.637Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:10:47.650Z",
+          "price": 71.67
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Kare Üzümlü Fındıklı Sütlü Çikolata",
@@ -3427,40 +3461,6 @@
           "price": 79
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Fındık Aromalı Öğütülmüş Filtre Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B0B88CQF1S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 136.71,
-      "image_url": "https://cdn4.telesco.pe/file/GHA2Clt1fTsTQBmgTP_-coj6V_82eFFKUUrgiZbczB5ceQnlKAaH74VeXCVUZIA7Kh0aUdfK712z6Vz3qn75o8Wp_knnBabFQh2tOJBdSL1Jfq4UUTYfWPM9_0UH5NIRfEU0TA3dlN5rRu42Mi8xD3i5kIRXBufRB-y8kmi2gAK4Sg0cZx4cKSxc3E9W_1KLv1lg4FQOL6sXZoqzOhgkMW-DWzBChbuDgChYLg6m8G4qPqECK9f5rWO6L14ICgIiNi1m60-Sw9OWAo7oJzNyww9STlEEY4e9o-BKKUdgoswuaytByM2sztBjy_cCGH_Tp0TyMb2pAdNzUwwskF3Tig.jpg",
-      "posted_at": "2026-12-14T11:17:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 136.71
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Pass Battle EDP Erkek Parfüm 120 ml",
-      "url": "https://www.amazon.com.tr/dp/B099K6ZFWG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 85,
-      "image_url": "https://cdn4.telesco.pe/file/KtGT7pbpQrM-hXs9J1TRnR0-8eX76KATWC2nyIVpfussOratKge4hjaXFKB8Fo-nwXJuBfTmh2CGkkZQcPbF5x8tb__N7iWCCA53jPCRgwjfYAp6OUDXt3oZIomvO_YaWikft3TmXB7HEYk1v3ACXgfHEI9blirLcBOifikT5IxvrdESc6M2MTVwYgD8TRk1jsUOFG1OOsr6Lo_PUMOvsCgVjWxi2up-UGnhBDin4cXcl_reTAES8yACDdkNhDN6D-hKStrrjDwvHgf8GsBw2YwKajxZpo3Owr_GyfduQZ-vevqRqTfAURuGMtN6fjWxKuzWIUrUeLBePumN6qnvQw.jpg",
-      "posted_at": "2026-12-14T11:18:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 85
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3470,7 +3470,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:05:36.017Z"
+      "added_at": "2026-12-15T06:10:41.321Z"
     },
     {
       "store": "Hepsiburada",
@@ -3494,7 +3494,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:05:36.017Z"
+      "added_at": "2026-12-15T06:10:41.321Z"
     },
     {
       "store": "Amazon",
@@ -3502,7 +3502,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:05:36.017Z"
+      "added_at": "2026-12-15T06:10:41.321Z"
     },
     {
       "store": "Amazon",
@@ -3510,7 +3510,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:05:39.335Z"
+      "added_at": "2026-12-15T06:10:44.637Z"
     },
     {
       "store": "Hepsiburada",
@@ -3518,7 +3518,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:05:39.335Z"
+      "added_at": "2026-12-15T06:10:44.637Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3526,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:05:39.335Z"
+      "added_at": "2026-12-15T06:10:44.637Z"
     }
   ]
 }
