@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T07:11:18.376Z",
+  "updated_at": "2026-12-15T07:12:49.169Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lego Icons Retro Radyo 10334",
+      "url": "https://onual.com/urun/lego-icons-retro-radyo-10334-vintage-transistorlu-radyo-meraklisi-yetiskinler-icin-model-yapim-seti-p-2393105",
+      "price": 3770,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000860449475.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T07:12:49.169Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T07:12:49.169Z",
+          "price": 3770
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Acura 9080K Koldan Tansiyon Aleti Türkiye Menşeli…",
@@ -2283,23 +2300,6 @@
         {
           "at": "2026-12-14T15:11:06.191Z",
           "price": 52
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex Wondero Otomatik Temizlik Seti Yedek Mop Hediyeli",
-      "url": "https://onual.com/urun/parex-wondero-otomatik-temizlik-seti-yedek-mop-hediyeli-p-2995441",
-      "price": 1284,
-      "image_url": "https://m.media-amazon.com/images/I/612brFZ2L2L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T15:11:06.191Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T15:11:06.191Z",
-          "price": 1284
         }
       ]
     },
