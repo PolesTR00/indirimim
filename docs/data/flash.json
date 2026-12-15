@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T06:12:48.801Z",
+  "updated_at": "2026-12-15T06:15:50.974Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Old Spice Captain Seyahat Boy Erkek Hediye Seti :…",
+      "url": "https://www.amazon.com.tr/dp/B0HFW9NQ4W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 231.2,
+      "image_url": "https://cdn4.telesco.pe/file/MUbK395EhlTHYvivu-TR7eY-bXySoJ4au7dYF0iowJ1cM1OhG-NuWmH9LvAQWGhmwdIU7c0gEBxJiVdrnK9VuWr1nyGeV2f1SGrRqef832aZMhyzLpHetnZNdD0KXl-FMHAr50vb3J2pwNo6S1a4rHcXfZEfEtNegr6cvZTS7LWymcprEn9CPXDB-8hjX8gE5A2xyYbuGL7NR7hieOfGkK1TM5icvKKxwt51wefRtwS226U-tK1tDPtl6uHMdDvHw-cvAlq24umv-ZApWCAGa1RCjl7YE-k2En08NnIBbOKWBG3dNPv7BhfpN6txA1b-bm2EXMT3zmRNvTekDp1OpQ.jpg",
+      "posted_at": "2026-12-15T06:10:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:15:47.952Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:15:50.967Z",
+          "price": 231.2
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Kare Fındıklı Çikolata",
@@ -3444,23 +3461,6 @@
           "price": 1284.66
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Nohut 1 kg",
-      "url": "https://www.amazon.com.tr/dp/B002MNWOMA?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 79,
-      "image_url": "https://cdn4.telesco.pe/file/M-ieIrGsZ9632VEgcbnlzAcVWaZVB8lgjs3Ex6mHibtgYM9BIdcaowXBQamK2cDVDYZFsWF3tXmz5u9IhXXfENAQFNbFnmmv3Kr8Mb7tL6FOkdHyUPCR-F0NRAWloI3aM4ccxy_6z0FvdvXp2AFlARhDg7_-0L_bQSNUVHHCy_C-yJ_kl1PASDAK98uxQHRpCIwPyfaU-Ayh1foSbRhkn_auRr9L-V4EDrS8825NK9stWOwLR8tamJp0bynRIuNjocmf-8tcykGMNh8SK_Fbu9EMyTHCxuxJJhG2QPRPWEGTMGGIkkBUJbjwROUVY1KSGisLvKBhqPxhKAJPbLcoyQ.jpg",
-      "posted_at": "2026-12-14T11:17:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 79
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3470,7 +3470,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:10:41.321Z"
+      "added_at": "2026-12-15T06:15:44.693Z"
     },
     {
       "store": "Hepsiburada",
@@ -3494,7 +3494,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:10:41.321Z"
+      "added_at": "2026-12-15T06:15:44.693Z"
     },
     {
       "store": "Amazon",
@@ -3502,7 +3502,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:10:41.321Z"
+      "added_at": "2026-12-15T06:15:44.693Z"
     },
     {
       "store": "Amazon",
@@ -3510,7 +3510,7 @@
       "text": "Amazon'da Kozmetik & Kişisel Bakım kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:10:44.637Z"
+      "added_at": "2026-12-15T06:15:47.952Z"
     },
     {
       "store": "Hepsiburada",
@@ -3518,7 +3518,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:10:44.637Z"
+      "added_at": "2026-12-15T06:15:47.952Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3526,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:10:44.637Z"
+      "added_at": "2026-12-15T06:15:47.952Z"
     }
   ]
 }
