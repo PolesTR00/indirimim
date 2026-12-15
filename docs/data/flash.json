@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T14:55:52.344Z",
+  "updated_at": "2026-12-15T15:01:23.653Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Preo PR-85 HV Şarjlı El Süpürgesi",
+      "url": "https://publicis.link/tek-38063-009gv2w",
+      "price": 377,
+      "image_url": "https://cdn4.telesco.pe/file/hXNvCuHB71q09GwyHK6ytXC6zZyKrINOmRJxaM6mgTgRfHQev9b0m5K64soMFdo52yAiYVQOi4ORZLnxJ5mXQn76uTygn3BFboL7UWT_W55Ew7wBNPRUjS33j094STE50lkLOzCQKO_23Lfm9VieG2YgoLVFUJKpBfzv0YcAkkkWuzICIf4I3EbGxZ_I5_wmqO14sRXk3sXw-IdteWDxUiW9dsQWiWBE0rEDuotyZt_w_ZwMweseizbbSa4QzV51MZUSHU0_dec-PQV6B1DkscqOzEwWF0GJ5w5xxiZwBJaIn62GfdwXDeeuTL-xMYvcNqGN8e25iE353Mf77ZwClw.jpg",
+      "posted_at": "2026-12-15T15:00:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T15:01:16.900Z",
+      "coupon": {
+        "code": null,
+        "text": "Sepette %5 kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-15T15:01:23.649Z",
+          "price": 377
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Proteus Protein Bar Çilekli Chialı",
@@ -3389,23 +3409,6 @@
         {
           "at": "2026-12-14T18:25:43.936Z",
           "price": 899.29
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SanDisk 256GB Ultra Slider USB Type-C Flash Sürücü",
-      "url": "https://www.amazon.com.tr/dp/B0CP62S615?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1085,
-      "image_url": "https://cdn4.telesco.pe/file/DsrmPygbi880Cb4u9lvmqkT--Ym_I8DE1UuVbcqUZE2cg8uGN25hYxunsPXz03R1FwAfICy7XbTLqttHdZigOSSHDvosl1aPLDxY5nEKq5I25Q4_QUw2u1JMRlUpVugpBqsxN8iZM05bPkP6vMiGzRNymN86LFlZJXb9X_Aogx81LtrS4ac2sx-gD-G3b9I8Phn-Rav64sMLp_9Gd_pGedwnoalsO03SFDFiU5_W93ewOB2J1V5E6Qqx8s-_Ilsyg3ntRwyPe1vdrD_oba5DpdpTWdknKKFDYAoJhj1VKBcwwtd8tJQSTHeEiFMF8IuUtx64Rh4C7_S34hd03DhJ3w.jpg",
-      "posted_at": "2026-12-14T18:22:04+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-14T18:25:37.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T18:25:43.936Z",
-          "price": 1085
         }
       ]
     }
