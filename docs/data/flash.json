@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T18:25:43.179Z",
+  "updated_at": "2026-12-15T18:31:07.998Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Defacto Dik Yakalı Deri Görünümlü Fermuarlı Su İtici…",
+      "url": "https://sl.n11.com/n/vDTGXPh",
+      "price": 490,
+      "image_url": "https://cdn4.telesco.pe/file/Xp_3m6lsaVV3JlS2lnctvwxb42xSaiU_7Jt4sbpWAHIMiPp5aGluMaAZ3mRCM20_4Lkfmb1VwOQHvlus6It1m3lnujCJNXQ69vfrDV7fkzrIozhQSwncHRowd_fqAIVIrqsK4dJpCgDRb8V2lr8y4rt0EGIfeIkTEfCk0lDsmw06sUF4CCiPfq4pktf7KAC5c6FG_gsyttKNFEr78EI5WPTytgHFoGQCMqUFmKEIo7n-4ngIMmh4Cfy3cCIDynElrCAMq9NOQmpO6Gp8yRzb57HR32TNX_HK8lX1QNZ7BTD2iPfWa_JsIE8QrPtpy-NBP8T2yhobZgWajN8COwT34A.jpg",
+      "posted_at": "2026-12-15T18:30:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:31:04.982Z",
+      "coupon": {
+        "code": null,
+        "text": "sayfasındaki 150 TL kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T18:31:07.993Z",
+          "price": 490
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Defacto Dik Yakalı Deri Görünümlü Fermuarlı Su İtici…",
@@ -3401,23 +3421,6 @@
         {
           "at": "2026-12-14T22:17:51.034Z",
           "price": 474
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Penti Navy Tartan 3'Lü Erkek Boxer",
-      "url": "https://onual.com/urun/penti-navy-tartan-3-lu-erkek-boxer-p-3752416",
-      "price": 224,
-      "image_url": "https://cdn.dsmcdn.com/ty2064/prod/QC_ENRICHMENT/20261214/08/7683cc99-8e33-30fe-a71a-965e02ce9692/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 224
         }
       ]
     }
