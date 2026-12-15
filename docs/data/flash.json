@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T14:35:59.079Z",
+  "updated_at": "2026-12-15T14:40:58.702Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Addis Ababa Coffee",
+      "url": "https://app.hb.biz/nCmGOa2xIEn5",
+      "price": 459,
+      "image_url": "https://cdn4.telesco.pe/file/lel607PU0QkrIN4Koq23HthvFlAHHFrsonKj8aVbA-yLxyqcq73x-jLxiUnweR4cHrHJUXullWvs4aYD-sSxzjZp82asgGrti4U9OczKu9g1YAZWZDPyCxG1500om7ehiu3N4tvx76z24lYIRO3pJdyGtK-3Wl85hNp06PHeJja0Oa7VVs291xxabpw9Xhsf4RxgHX4bElFOg1MTgmibC5tordWxmD_Lv2eKudVyN3MGDCAW3tGAnhw0OTqJG53Jqv7jNhqm8MSB1VKtS_Nw6gqBIGXs260qIENt8ZaeGJ3hV2R-fqn4CcXr7Rjt_bUw4du9hCPqZEGxWzG1wiuuhA.jpg",
+      "posted_at": "2026-12-15T14:37:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T14:40:55.680Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T14:40:58.695Z",
+          "price": 459
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LTB Hemosa Kumaş Pantolon Erkek",
@@ -3381,23 +3401,6 @@
         "text": "Kupon"
       },
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Durex Maraton Geciktiricili 30Lu Prezervatif Kokusuz",
-      "url": "https://onual.com/urun/durex-maraton-geciktiricili-30lu-prezervatif-kokusuz-lateks-p-1958661",
-      "price": 242,
-      "image_url": "https://m.media-amazon.com/images/I/61MoY0CUafL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T18:07:50.015Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T18:07:50.015Z",
-          "price": 242
-        }
-      ]
     }
   ],
   "coupons": [
