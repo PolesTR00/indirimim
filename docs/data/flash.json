@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-15T06:47:48.991Z",
+  "updated_at": "2026-12-15T06:50:58.300Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Okey Zero Kayganlaştırıcı Jel Zero 100 ml",
+      "url": "https://www.amazon.com.tr/dp/B08YPC5W4Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 107.9,
+      "image_url": "https://cdn4.telesco.pe/file/OoftIZIGXH0pIjRWwCeNyFTtMoxEKttqZGrK99uvcFzvSDHq28LZivgmLoe93e6vzdVk_hkX9NdnPfF5-6jQhKNuMah2Lv46UfL_mDvDgWSIajEio537EAkiEOEQMFaE0t9lGdAT4tk-TohXvwNp4eF65szkMWN4M7WuoiKFiTrWi4McbL6-XWJM6W48fgJ1Zbu166b3xerG9Z41Rjarq-1cVqLBBSBqyAZWnCH287ad5Lw8V6p3tntYjjm2CscjIjnxzK-yRE2HOFUMV7XGJaU3DYBH5ke0rBR8VK9rnasGIhSVeYCzHH4ZgCvzwUhmQNqIzqMNoQHmi058fJxViA.jpg",
+      "posted_at": "2026-12-15T06:47:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:50:55.281Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:50:58.293Z",
+          "price": 107.9
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Pure Baby Organik Bambu Özlü Islak Havlu 12×90",
+      "url": "https://app.hb.biz/DiHKzqEWSYNe",
+      "price": 277,
+      "image_url": "https://cdn4.telesco.pe/file/umHCLJvaZBY40nd6sj6EcKKVftFtONXE8ILqRQQBlmFtDzHagUUMNZf4KFnnMk0PGZtO0Zwt2d3VcjBK_mJ1eQR9RC_HmDk5O57z_phQCzaxUaysI887Qe82MO-Czkmckwm-eaUzjK3ErcvXyNzg6tP3aOPGzp3UnnQkIEnkn8-GHNhWpNb9PKyRigpa0owl8IERozqD7F6lkybVklZwEx-DWLnxr_-CnFP9feS_dQU_dqMn2CwG-jGYec_GJz8qvulB2M0kOSlG9xFO0mkI0OGb_Ok0b6a6Gz2fjlIIwUxeaCL0Mka7SfJHLlHX7OiYkEfEIFZv2f2kXzfvXMlfkw.jpg",
+      "posted_at": "2026-12-15T06:47:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:50:55.281Z",
+      "coupon": {
+        "code": null,
+        "text": "ADET EKLE -PUREBABY200 KODUYLA"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T06:50:58.293Z",
+          "price": 277
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Fakir Veyron Turbo Xl Toz Torbasız Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B07BNXCSC5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4165.59,
+      "image_url": "https://cdn4.telesco.pe/file/rtI_VuClu9jv4cucZyqAysZg349W6WNnqZaPcOM-lrw4_IqF4AUPevW6xHwYr1CXCf4RnYKf4JmZTU_9b9FF7UhHMsnKs4Vtxh-ZkoDHOb5duy6x4vDfkI3wA6AUCp9336RS1di2Lu232Q6Knjv2iqJq2GDM8jZ-H8M8k3Aqspl1e6zYmWlmxcirMMsMmK29h6LrsYIIJEFkYwxoexC2Lnrp1apky0Iyik82RiWFFBWAyAY8AGsZHiP9JBMKB0PLluYcQN56JutQH-Knzb3Jax9bMZqYxnyiQgFdP4qXmygBX3XVKHoHoMUziZY_OWNKOs52Cyv3B_ZojIrQ11UXUA.jpg",
+      "posted_at": "2026-12-15T06:47:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T06:50:55.281Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T06:50:58.293Z",
+          "price": 4165.59
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pure Baby Organik Bambu Özlü Islak Havlu 12×90",
@@ -3410,57 +3464,6 @@
           "price": 650
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Jasmine Pirinç",
-      "url": "https://www.amazon.com.tr/dp/B00PWBFE3K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 116.55,
-      "image_url": "https://cdn4.telesco.pe/file/TYJownMDOa-VEu7TZB5kUvtux8OADuZRFDyPRQa2xks2SG6Wcz1P5NelCLxHx5oBz3YBma8J44BPn8yY4r-CNwN6sZ_6WUQ1ty23U1MsDIIxdHMGgaxJm1JCIXTCv54q-5e1QTAMD14LKJxJbUHAnvEv4TNr6JKFnI6mls8czgUpbKPkKKgJN6jIziBUqCNdr2lbuPxx2KlJgOg4tO6X0HiOmMs0o5S8YfkWyyVsLUXkq04ucs0phILP8r5-y98vexxndd7lQxW0OjMg6a-SFbrS2oU29M8CKc-hX0SSudLNsu83xlaCqs6xodp5fE2rWFQfn2XumenTKA2rOQKjSQ.jpg",
-      "posted_at": "2026-12-14T11:16:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 116.55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Verdure Deepest Blue Deodorant 150ml",
-      "url": "https://www.amazon.com.tr/dp/B094RFP9XZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84,
-      "image_url": "https://cdn4.telesco.pe/file/s5BARQ-y-NhxRsdT_344Oz7FEQTgvV2vIHk5u-Zt4echoX0QNy_6xoIf2rxlwRDbcIyAOWi3q133EocI2d1vj1yirU1z19ELnXSRNOwlmVOHDCtMMQ3FEFN2NUfkD0y-tuQfv__6h4CgjbduEIlNtPCoqkV2D6uzBAq5SRYAWwSJ1KABCXjEf3sbXp9LkkiKFGbjtRpIOy1tdpOJ3MJdPrPc24-glV_osUSarY6zIXP2XQra3745ThOGzO5jl2ycwsrn9-eAuGwk4XDOWylAfUx0zXo8VnvIOphUikEMXSrBMDUcQsIKCuSn3y4KqDTgMmNBUplcEBA99B0SLpLx5A.jpg",
-      "posted_at": "2026-12-14T11:16:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Caffè Crema Çekirdek Kahve",
-      "url": "https://www.amazon.com.tr/dp/B0GYFSSRR2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 450.8,
-      "image_url": "https://cdn4.telesco.pe/file/LeZi5cVP17p3loow5XeI9_6zlRIWwB1fRM5VxN-5m4ZgvXxHUbi8aqOj4WM8gxoy6ZCKIyvpUwQqU5jXrAuRKmaVYAdCAq_wbjDuQjj_Biu3aiQ9ZXYbLJgLoeoLl7KyNtOmgKiNBAzxxa8L8_wYfti5-NPmBEnYCEX_X_czmjYpjskI8jGm-8B2pf5OZM8swbRjdLe4b2j2DrEEg1beoR9fQ6CT688PRG4Gxa1zLWX3K8QdHaFmbCOhWrobjxWHXkNayjBInndNDp0NvaMUG-dFkoVQZaV0M_csV4ycEKeoI1ogKj7vcPukJ3H4yThNfZEcGHL2gVHpTfnOLQQORw.jpg",
-      "posted_at": "2026-12-14T11:16:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T11:20:56.709Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:20:59.721Z",
-          "price": 450.8
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3470,7 +3473,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:45:50.599Z"
+      "added_at": "2026-12-15T06:50:51.925Z"
     },
     {
       "store": "Hepsiburada",
@@ -3494,7 +3497,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:45:50.599Z"
+      "added_at": "2026-12-15T06:50:51.925Z"
     },
     {
       "store": "Amazon",
@@ -3502,7 +3505,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:45:50.599Z"
+      "added_at": "2026-12-15T06:50:51.925Z"
     },
     {
       "store": "Amazon",
@@ -3510,7 +3513,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T06:45:50.599Z"
+      "added_at": "2026-12-15T06:50:51.925Z"
     },
     {
       "store": "Hepsiburada",
@@ -3518,7 +3521,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/eQjcNQ1cnBPA",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:45:54.009Z"
+      "added_at": "2026-12-15T06:50:55.281Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3529,7 @@
       "text": "Amazon'da Moda kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:45:54.009Z"
+      "added_at": "2026-12-15T06:50:55.281Z"
     }
   ]
 }
