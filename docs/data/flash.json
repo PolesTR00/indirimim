@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T23:25:45.500Z",
+  "updated_at": "2026-12-15T23:31:08.660Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA Soft Krem 75 ml",
+      "url": "https://www.amazon.com.tr/dp/B07L7PTFHK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 30,
+      "image_url": "https://cdn4.telesco.pe/file/a5YilNQG73IKWNkd4remKob14M8q5F5bHbZ8LPlD_wdxCS4ecZixh1iaS1Bqnx8LWFaFEibW8E2_6hkBVJhjg5gBV2DIbJZZ_rR4QNhgpozsvZbuJkpKK0w3hrLrP_kxzBOnBAWMyVOIV9iEKRm87JAqpY-jktY7LmfaL9i6F-inpt8i3IU5PDcwbe8cwFEkyt6xzA6V2Tpo1TUO-ExBBdV70k7QX_MS3wagAJUIG1llZyRzhqg0zf-NvMqK47AsRXVsWbyG6TFnE6Jh6XhbvpYSscfIScfN8ErNpCPI_dVnSxIDEgTRGzDBHKQdIlCjEzXiGw_gNoudAHsptyvMkw.jpg",
+      "posted_at": "2026-12-15T23:29:28+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T23:31:02.420Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T23:31:08.654Z",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA MEN Erkek Pump Sprey Deodorant Fresh Active 75ml",
+      "url": "https://www.amazon.com.tr/dp/B00BBCXWJC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 67,
+      "image_url": "https://cdn4.telesco.pe/file/XmUQYYvu0bxUV9N55E8MGpqTtXILSHUeFTnK9WXxeEpYfbQan1oPmmYPtVf37kB58G881kpxGdvWzCJbzVirzo8FFM9onNrUuulKU6IgJDyttlHiwxyr7MKsYKVtsQZmWLSoHi2ryBTdEMIhzTgWdB8x8pWka3JSu9VYLiVm-muq_K2LIuKJo_zJHXJHkAx6X13eMgwF1rbWa9Kf-RuOa7sbA9pc7cxbBzDNxlflWfZjfJRohHsdfQyztcVa7qn9rirW1kiAzasFrpswhAtpthMvv41ivJZsMLnsyegUEHvCbYECzsR0zKjRlWssVRXQUkAWCcwMOKU2SVsUvuiVwA.jpg",
+      "posted_at": "2026-12-15T23:30:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T23:31:02.420Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T23:31:08.654Z",
+          "price": 67
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hayat Doğal Mineralli Su 6x1,5 L",
@@ -3405,40 +3439,6 @@
           "price": 37.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Baby Turco Doğadan 2'li Fırsat Paketi Külot Bez 4…",
-      "url": "https://www.amazon.com.tr/dp/B0CQ4T6ND8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 204.84,
-      "image_url": "https://cdn4.telesco.pe/file/ewoaKy_oe49gceSKofMrgaS82X_VNT5fCYE0uXndNJSEb2cJGXGUjzsNT7FNxAIW-WbVsa_mjL12qR6UCzNXi61t6N5V-6fYxFo5z6wLQdZv1QlzvBL1s6eaqM6O3CHLirr0dB-2Cgo1AEFbMDrTDY7MCezskMznkk3_UY_1ec2drNKZBIfSu9z02FeMxl5hGtylgDDsqa_ZTiFDk7J-kbOiGpgS2FV9vy6tUfsfNJECyHQ0kAzCWH-hWJKO0b2dMlMGILDeTwXN6Ij0o8WsV8bZUEY0GF3nZCmC2_9JfY4JuAP7CDFYxu_aA6ju2KIxKYTlQBPzQh7FO1v5vVTikA.jpg",
-      "posted_at": "2026-12-15T11:09:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 204.84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fondante Sütlü Fudge 500 Gr.",
-      "url": "https://www.amazon.com.tr/dp/B087GNLVYT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 100.88,
-      "image_url": "https://cdn4.telesco.pe/file/RwhoXdKHgjegxM5IDGGl_RHBflfAqBzGg-ILImI87owVhdecVvGLKCO6I92dDHYgBj0ZZP72JSADk_o9XZ0URq6aQqOp96Dn1V7nlu4sQYtDVRaLI7YrJ5BOy3So5T1ZNmSTo3WRYVqTck1-KD_T4oB8n37OxH6xP4P5jJ0nHQi2qPMcKiIZzM5uWYjc9UcoTrR-cefeSlMu6Xv6xO8bEMDCJlyhl7VFZMXcRTDqXl_YG3S3QCpGtMVPGqJ2tXd4AFXp5iRt97KX-KJ-5l9ntQvkTom6gkhDpljJlcE4unzLDwLGfxoqY4_K2gLknDfbKLS6ro1_yuoNwhsE-KqmDQ.jpg",
-      "posted_at": "2026-12-15T11:10:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 100.88
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T23:25:42.484Z"
+      "added_at": "2026-12-15T23:31:05.643Z"
     }
   ]
 }
