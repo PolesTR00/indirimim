@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-15T18:31:07.998Z",
+  "updated_at": "2026-12-15T18:36:04.757Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Defacto Su İtici Rüzgar Geçirmez Kapüşonlu Çıtçıtlı…",
+      "url": "https://sl.n11.com/n/vDTH490",
+      "price": 649,
+      "image_url": "https://cdn4.telesco.pe/file/v-daoOY0qQ48pXn1C5isX0WZDmxfJpAfv-xFA_Q4JdugZELYYeQWq9Fa-pgjuFGi2zLF7l9-6t3aHzZXhVcxrv2gRcAjpnhMKZBWGEvY4LCz1qk8jeJ43hlbGvSSPALL35yCZZ9crBAR2HBotJEl0LteggLTUYS-Rh_2E7J7afRVg5v_lzN3jig_TQBTg23bwZdfYYzWGrjFFVhzKkREaOQgzhaku3xXSXqL3w5m-8Q08hAf722FxaB842VrEq5IddIsZI31HGtPnJy_PjTB7Ci_dUmN98yyDiQbmqyPEQRDUcJ_5UML8mJwqVzk1Uj1HMusoafH0LlVS-3rY3neig.jpg",
+      "posted_at": "2026-12-15T18:30:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:36:01.740Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T18:36:04.752Z",
+          "price": 649
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Defacto Kapüşonlu Yağmurluk Kız Çocuk H1659a826aubg759…",
+      "url": "https://sl.n11.com/n/vDTH8My",
+      "price": 649,
+      "image_url": "https://cdn4.telesco.pe/file/cU5Sl5E-Hx48gW9Idz7qdLICkOdYpgl3nnQR0nJr-PrvOSNtg19OS_MtoMtAodOvxExYxBfcISqG6_VtyxIVoncg21szvwYFsuE2KUmSMDzV-26A5VFzizvaFe4bDsB9RIQFZpTSLeUKvOLSTDBFTgCJ1eHEmBw60wVDXUnR99OkOTCWwIk4u4sBbcnzjfOrPPCaBblr7i9mZZQ9u0ZEbgsx1KRM1fwBedVigNZfu-i3GHo9aAAfw98XU8PmeJ7CTUff8aW_lW6eUjUK2cMNTX4E5klA2Z_ccx0v04cyJ-br_1A6LTvpmagA86eZ8TZAV2DRxMTdz0tVzP_BGjRo8A.jpg",
+      "posted_at": "2026-12-15T18:31:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:36:01.740Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T18:36:04.752Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Defacto Dik Yakalı Deri Görünümlü Fermuarlı Su İtici…",
@@ -3389,40 +3429,6 @@
           "price": 107
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Penti Erkek Çocuk Capy&Dino Together Pamuklu Uzun…",
-      "url": "https://onual.com/urun/penti-erkek-cocuk-capy-dino-together-pamuklu-uzun-kollu-2-li-pijama-takimi-p-3508307",
-      "price": 474,
-      "image_url": "https://cdn.dsmcdn.com/ty1973/prod/QC_ENRICHMENT/20261007/13/3d82d0a6-4ff8-3ad1-9e97-994eb7451478/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 474
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Penti Layla Polar Pantolon Pijama Takımı",
-      "url": "https://onual.com/urun/penti-layla-polar-pantolon-pijama-takimi-p-3752426",
-      "price": 474,
-      "image_url": "https://cdn.dsmcdn.com/ty2062/prod/QC_ENRICHMENT/20261214/08/45976e81-9a85-3392-b11b-12c8e7030125/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 474
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3521,6 +3527,14 @@
       "url": "https://app.hb.biz/u0D62MicJVT2",
       "source": "telegram:firsatz",
       "added_at": "2026-12-15T12:01:22.695Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "SÜRPRİZ75",
+      "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
+      "url": "https://app.hb.biz/2hOZ0KW6sU3K",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:36:01.740Z"
     }
   ]
 }
