@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T19:11:00.348Z",
+  "updated_at": "2026-12-15T19:12:49.453Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "King Max Cam Suyu 5 Lt -20 Derece",
+      "url": "https://onual.com/urun/king-max-cam-suyu-5-lt-20-derece-p-3755268",
+      "price": 89,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001730770135.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T19:12:49.453Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T19:12:49.453Z",
+          "price": 89
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tommy Hilfiger TH 2200/S Güneş Gözlüğü",
@@ -316,23 +333,6 @@
         {
           "at": "2026-12-15T19:02:55.309Z",
           "price": 91
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
-      "url": "https://onual.com/urun/my-story-lastikli-carsafli-cift-kisilik-nevresim-takimi-marrakech-krem-p-3755258",
-      "price": 447,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002041145742.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T19:02:55.309Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T19:02:55.309Z",
-          "price": 447
         }
       ]
     },
