@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T11:46:06.979Z",
+  "updated_at": "2026-12-15T11:50:54.419Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "PUMA Leadcat 2.0 Metallic Whisper Spor AyakkabıKadın",
+      "url": "https://www.amazon.com.tr/dp/B0F7Y4RYS2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 488.64,
+      "image_url": "https://cdn4.telesco.pe/file/n3S8oCXu0zp4vH7oOJ7WlyYQG6hGsaOr2P6tta71uG9LMmEUhQlej0h9iNK-7lTUwgbTLHzamL7a-oWf9EpoXIfMV30XPFZsEvvjM-HsajwJb0JSVA0t474fvmj1LqDB3Ru0_nKDhgmTQViya6wIOspPvYovX8mhSu6O7JlCsXs4xrDUkLZnG5eC5MaWakiSjRJ43nzEzs_9DSvr-3s0PUSOfRbnT9haL_dKGttI49B_O6zP4Cl-LwKAjUUbTdbV_Ih-bKGzKU6IY5WXgUW2b_od3wew0hQxDMXy_zDij7JjGfUwzoddfrvnebWKtanq-_LldXnYN9e4gTJBDtEkOw.jpg",
+      "posted_at": "2026-12-15T11:47:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T11:50:51.405Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T11:50:54.414Z",
+          "price": 488.64
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Himalaya Since 1930 Deep Cleansing Derin Temizleme…",
@@ -3405,26 +3422,6 @@
           "price": 62
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Origins Uganda & Kenya Çekirdek Kahve 1 kg",
-      "url": "https://www.amazon.com.tr/dp/B00V3H0L0S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 745,
-      "image_url": "https://cdn4.telesco.pe/file/Ehi1Bqn5UsSkZ-YuSJAgMnPKORVpodDrL64Lyel-0lBB3ySbfBIr4KY0qpH_LACD7TpHxoyjvCBbp7-lcKYk3-xF2DbLTtCYtVhbuI_cVnThZ6vWvHWbvHa68FWUk7BrzaNFXWhkn1D7__MX1qaGsWdaHuYOuyH49HY32jlCQP5HWqzm9WHuW-GVdC-hvHsVHE0iXXt0Eu1dNfnRHzSVoyvCCUFh8EgKTVYyI2SgiLrYZEUXzWYlHMdM8Hj-whcZ3T2w-iTotMWOK5IufD8nmy5U04W89KCt_Vlo1gKAroR-mKMK9aJjB2mXna_McDz8Vx91hafwE6RkkawvPUzaJw.jpg",
-      "posted_at": "2026-12-14T16:48:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:50:49.005Z",
-      "coupon": {
-        "code": "LEZZET200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T16:50:52.017Z",
-          "price": 745
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3522,7 +3519,7 @@
       "text": "1.000 TL'ye 250 TL indirim kodu",
       "url": "https://app.hb.biz/u0D62MicJVT2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:46:03.964Z"
+      "added_at": "2026-12-15T11:50:51.405Z"
     }
   ]
 }
