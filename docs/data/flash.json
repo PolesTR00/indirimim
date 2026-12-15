@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-15T09:27:49.664Z",
+  "updated_at": "2026-12-15T09:31:06.199Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SONGMICS 2Li Set Kadife Bar Tabureleri",
+      "url": "https://www.amazon.com.tr/dp/B08D94SP98?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4524.71,
+      "image_url": "https://cdn4.telesco.pe/file/R6hcnfV6oZ9xCoPJ3PTYTwc78Pw7kWR_w2DgqtovH0FGTHNrIGr-9ol8T5v0LQR99HeFSEDyBeQnbN0X0rgrzf94TFDfW8rqPDwEcPZBpxgKtLBrpnAPjFqyeePhEn56jj-vytNODPWhHeIlO225FAfYw2KUtE7QCkWFvnR6vAmaC1ekTIlbVfSB8ZMlAXLdxMNh6xehv8BEVKVlqVTBGVKJDtlNNZbKNtfa3UFF4tmrUqwx_B_p4rx1fZ0xoZYHl__4hcNWXHMq43KLs_lHrKF6BTwFV-ig-PWMjKwPuojmoO3M0vw5_Ma3nGzpGUHJI_p2UYO1zVT9TAHFjT_2YA.jpg",
+      "posted_at": "2026-12-15T09:26:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T09:31:03.182Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T09:31:06.194Z",
+          "price": 4524.71
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Özdilek Ditsy Havlu 10 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194816-066d17fd",
+      "price": 980,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194816-066d17fd.jpg",
+      "posted_at": "2026-11-26T19:48:16+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-15T09:30:55.784Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T09:31:06.194Z",
+          "price": 980
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Formeya Orta Boy Lüks Pencereli Kazak-Pike-Battaniye…",
@@ -3439,40 +3473,6 @@
           "price": 500
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
-      "price": 484,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:30:54.086Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:31:07.433Z",
-          "price": 484
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
-      "price": 275,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-14T11:30:54.086Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T11:31:07.433Z",
-          "price": 275
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3482,7 +3482,7 @@
       "text": "Amazon Oyuncak Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:25:46.033Z"
+      "added_at": "2026-12-15T09:30:59.716Z"
     },
     {
       "store": "Hepsiburada",
@@ -3506,7 +3506,7 @@
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:25:46.033Z"
+      "added_at": "2026-12-15T09:30:59.716Z"
     },
     {
       "store": "Amazon",
@@ -3514,7 +3514,7 @@
       "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:25:46.033Z"
+      "added_at": "2026-12-15T09:30:59.716Z"
     },
     {
       "store": "Amazon",
@@ -3522,7 +3522,7 @@
       "text": "sepette kullanın.",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:25:46.033Z"
+      "added_at": "2026-12-15T09:30:59.716Z"
     },
     {
       "store": "Hepsiburada",
@@ -3538,7 +3538,7 @@
       "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T09:25:46.033Z"
+      "added_at": "2026-12-15T09:30:59.716Z"
     },
     {
       "store": "Hepsiburada",
@@ -3546,7 +3546,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/Hw4Wl3gUxwC9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T09:25:49.282Z"
+      "added_at": "2026-12-15T09:31:03.182Z"
     },
     {
       "store": "Hepsiburada",
@@ -3554,7 +3554,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 300 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/Ne9El9mjKJoa",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T09:25:49.282Z"
+      "added_at": "2026-12-15T09:31:03.182Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Kozmetik için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/XNs0K7mYsnc9",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-15T09:25:49.282Z"
+      "added_at": "2026-12-15T09:31:03.182Z"
     }
   ]
 }
