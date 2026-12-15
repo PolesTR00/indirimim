@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T21:01:14.006Z",
+  "updated_at": "2026-12-15T21:02:49.692Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Lumea 9900 Serisi Brı953/01 Ipl Tüy Alma",
+      "url": "https://onual.com/urun/philips-lumea-9900-serisi-bri953-01-ipl-tuy-alma-skinai-uygulama-vucut-yuz-ve-bikini-3-baslik-canta-p-3591773",
+      "price": 12320,
+      "image_url": "https://m.media-amazon.com/images/I/71+3j0Ia1dL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-15T21:02:49.692Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T21:02:49.692Z",
+          "price": 12320
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Lumea 9900 Serisi BRI953/01 IPL Tüy Alma",
@@ -1591,23 +1608,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 138
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Preo Pr1D 2600W 1 Çubuklu Infrared Duvar Tipi Isıtıcı",
-      "url": "https://onual.com/urun/preo-pr1d-2600w-1-cubuklu-infrared-duvar-tipi-isitici-p-2186990",
-      "price": 697,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/115190039/115190039_0_MC/97511660.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 697
         }
       ]
     },
