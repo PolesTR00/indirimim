@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-15T14:46:33.062Z",
+  "updated_at": "2026-12-15T14:50:57.186Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
+      "url": "https://app.hb.biz/icVbGUDGVfsW",
+      "price": 329,
+      "image_url": "https://cdn4.telesco.pe/file/Teeo8fbWwIg3dZB2_LgJGKnza5dQWf58emFGyXzZND_PvgGbuZcX2L_xL--oR_auVkm1oBGYAd840Boiis2ug3joBUbmbpRnrMFAVOEONHxx63fa0muwi-43NZbnh-v_drWqM7iNqXgqRTPvbo0pq5YGHEK2fDJifBr5S01VJdKAeymiq86M7NoVZ52uB54KndgloPU3vDUcKITpMjw7C5ZX2ej1jgli34_bFHn9fCIMrSLmAK2NU80m9cOj2m4ID5wZEBR7x7Wr5CBWhW9WGtO7lDwSASR_X8pgUPhw2EWDK32Nsl6pzV9ggsDGDh8_iMes29zWjP9TA24WvzwMSw.jpg",
+      "posted_at": "2026-12-15T14:50:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T14:50:54.164Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T14:50:57.179Z",
+          "price": 329
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "RBT Tecnum ID-500 Darbeli Matkap 500W 13mm Anahtarsız…",
+      "url": "https://www.amazon.com.tr/dp/B0FCNHKJCJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 532,
+      "image_url": "https://cdn4.telesco.pe/file/Slq5oPh9DpNGOfLHHIzfNQeNoJfFykhB6--HWh2W5qJiQkG_ocKGzz6J2bzgf-98v3XFPE5xWb7FiVqTq8W5mJeD-hOvP6foL4hR2NOZ0SUTmpSd6It0V1HRYNzr4FDKhqZfE2a8vea76Sdm8T4F5btAk32rRP0cB2VZpYb3gYw5jqCQqXUtQ5Ybgdfe_gV55QrZpiWfINrqH3IZYnsn87clYgblUMRlWZa93HXdYDc0453LXeyQLnJKvhHrqInPwJN7Ek09SdCplZBP2QzO6SImOuwA5tip7SsZWl2_Jq2rW7lg5MJvXoiqgjdMgQb38lkApFymkeVNg05kPRnlnA.jpg",
+      "posted_at": "2026-12-15T14:47:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-15T14:50:50.435Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T14:50:57.178Z",
+          "price": 532
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
@@ -3369,43 +3406,6 @@
         "text": "Kupon"
       },
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Bepanthol Derma 200 ml Yüz Temizleme Jeli",
-      "url": "https://www.amazon.com.tr/dp/B0G4D9V3XG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 470,
-      "image_url": "https://cdn4.telesco.pe/file/evBQQ559kO9EM5d8ZBCi-_rkD3VRG_efTpom1VIBX3DCQIqmTLTm9xcQAQtRCizaQt-eLyuhHpfVyUc8KI2VHUUNuCYINOeOINVwRaMurxw7lPDd_QT0ayomM6_HGd6PjyHrziuUzwHX6SGN94-KZHYe0tU_nYVyz5_k4q_jSRCHKsI3Dxv0_YpxB3zprpNl2C6Pc2BLMpLZ2mM7AOnhAph4IIfRfyptNwlKhwSjZ-EpmZozWt-K4D7-d3ghudHGQGNsntg4rLRnCAx4HlLHThjE03iPwQ_35GVGTWrYZSw_qyYo4ZLWG4yG2afkYrnRyE4CGtyWsKvRM5lp821P3A.jpg",
-      "posted_at": "2026-12-14T18:15:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T18:15:51.610Z",
-      "coupon": {
-        "code": "BAKIM200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-14T18:15:54.622Z",
-          "price": 470
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Wohler Değiştirilebilir Başlıklı Şarj Edilebilir…",
-      "url": "https://onual.com/urun/wohler-degistirilebilir-baslikli-sarj-edilebilir-elektrikli-dis-fircasi-pembe-p-3752343",
-      "price": 648,
-      "image_url": "https://m.media-amazon.com/images/I/31GIg5R1MXL._AC_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T18:12:51.005Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T18:12:51.005Z",
-          "price": 648
-        }
-      ]
     }
   ],
   "coupons": [
