@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-15T18:20:56.796Z",
+  "updated_at": "2026-12-15T18:25:43.179Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Defacto Dik Yakalı Deri Görünümlü Fermuarlı Su İtici…",
+      "url": "https://sl.n11.com/n/vDTEITv",
+      "price": 490,
+      "image_url": "https://cdn4.telesco.pe/file/TC5tOTXvlGeG7ctMgSfCpCIGrnY4RVvStr9bBzhmqVAnIJBMzJCKTwwEDbnH9-qy0nE7ky_-w1DmTIFpVKni7Wb2fLb6U20h7ZYiJj-R8vzCh_FVu3bybOAbtHi8KqENFfE1ELK1Abw1qywtxCy5HdJ3JOSuoh9UXhAQ-QNiCzOIe2XrHqD1Z26SNy6lutZDIy5lLAq0n91sIcuFYbR5kSqG4HWHrckgtm0xOXRtKKA2lSK1tzGuSHAcbR79dpGcfgVVnClQF1MbKLwnfJL0d8iijuuBJi2zp4ir0Lb3XCplSisVjXIRmWjak3IplriHzUJ-3lfKc_WCS0Q-_LqeXg.jpg",
+      "posted_at": "2026-12-15T18:21:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:25:40.162Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T18:25:43.173Z",
+          "price": 490
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Moliendo Hawaii%80 Kakao Tablet Çikolata 50 g",
+      "url": "https://www.amazon.com.tr/dp/B0HSYS59V7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 125,
+      "image_url": "https://cdn4.telesco.pe/file/CgYxGWGY5GODDwhXvQEQHIy-X-Al7zuNBpHYDObkSd7tk69SosfgKiYpoyldTpBMD3SGG2tWU2arIgkC5kLd9EPd0bvke9k4MDDeLicI1hn_xVjcvfVioAoqG9Fqh7jhNPb8jjp-0w4uH-qHugCeqM4y4bpVhL07yADYN8opMISglbL2Zr2n8qvtgCNOyg3LYCudNckcMP-AaUMx21UgDnjyoTDG46sbCLwpAI-zla9-YVGU35ndNBqEyyYastrhTq81dp14BIFKVxzqQRWVf76o96YN-rrce04L1GT8ei5E2p1VzHpd1afImv9KBBEBVMS0ghjx4vEs9IVvP_nZPg.jpg",
+      "posted_at": "2026-12-15T18:22:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:25:40.162Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T18:25:43.173Z",
+          "price": 125
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Tefal SimplyClean 1X Difüzyon Tabanlı Tava",
@@ -3381,40 +3418,6 @@
         {
           "at": "2026-12-14T22:17:51.034Z",
           "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Penti Erkek Gri Glacier Grey Pantolon Uzun Kollu…",
-      "url": "https://onual.com/urun/penti-erkek-gri-glacier-grey-pantolon-uzun-kollu-pijama-takimi-p-3734291",
-      "price": 499,
-      "image_url": "https://cdn.dsmcdn.com/ty2039/prod/QC_ENRICHMENT/20261202/16/2b6fdbe2-d2f3-338c-beec-8233dff57ad6/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 499
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Robberto Antonio Love From Barcelona Erkek Parfüm Edt…",
-      "url": "https://onual.com/urun/robberto-antonio-love-from-barcelona-erkek-parfum-edt-100-ml-yasemin-badem-kayisi-sedir-p-3752393",
-      "price": 75,
-      "image_url": "https://cdn.dsmcdn.com/ty2064/prod/QC_ENRICHMENT/20261213/00/3366df2a-e148-32c9-924f-d7a2f40b7d25/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 75
         }
       ]
     }
