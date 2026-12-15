@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T00:12:53.120Z",
+ "updated_at": "2026-12-15T02:17:22.751Z",
  "pp_at": null,
  "steam_at": "2026-12-14T14:48:20.562Z",
- "live_at": "2026-12-14T23:43:56.484Z",
+ "live_at": "2026-12-15T02:17:20.723Z",
  "events": [
   {
    "id": "steam-sale-houseflipperfranchise2026",
@@ -15,6 +15,55 @@
    "note": "Franchise Sale · Steam ana sayfasında şu an öne çıkan indirim",
    "url": "https://store.steampowered.com/sale/houseflipperfranchise2026",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/adf5e9ee5773486722ccf863/56c66552a1f7520c98d4d2eb343d8f6274977b15/vertical_capsule_english.jpg?t=1796749134",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-nzgames2026",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "The NZGDA: Made in New Zealand 2026",
+   "start": null,
+   "end": null,
+   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/NZGames2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0047ad65436c24e64b8481a4/e60771b582e64ab70d2dff7178e4312a4950b4e2/vertical_capsule_english.jpg?t=1797030904",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-spot-3450310",
+   "store": "Steam",
+   "kind": "deal",
+   "live": true,
+   "game": "Europa Universalis V",
+   "title": "Midweek Deal: Europa Universalis V",
+   "start": null,
+   "end": null,
+   "note": "Steam ana sayfasında öne çıkan indirim",
+   "url": "https://store.steampowered.com/app/3450310/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0bd769350c058dd2202588df/266613afe44a8e0d6b3940231e8e32d5af873b4b/vertical_capsule_english.png?t=1796668375",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-choosewiselyfestival26",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "Studio Ephua: Choose Wisely Festival 2026",
+   "start": null,
+   "end": null,
+   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/ChooseWiselyFestival26",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/ac051166ec79d15f48bfec38/7086a901b9dee00d91d5c1cbd0053841e1e7601e/vertical_capsule_english.jpg?t=1796259367",
    "src": "live",
    "regions": [
     "ALL"
@@ -38,38 +87,6 @@
    ]
   },
   {
-   "id": "steam-sale-choosewiselyfestival26",
-   "store": "Steam",
-   "kind": "sale",
-   "live": true,
-   "title": "Studio Ephua: Choose Wisely Festival 2026",
-   "start": null,
-   "end": null,
-   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/ChooseWiselyFestival26",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/ac051166ec79d15f48bfec38/7086a901b9dee00d91d5c1cbd0053841e1e7601e/vertical_capsule_english.jpg?t=1796259367",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "steam-sale-nzgames2026",
-   "store": "Steam",
-   "kind": "sale",
-   "live": true,
-   "title": "The NZGDA: Made in New Zealand 2026",
-   "start": null,
-   "end": null,
-   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/NZGames2026",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0047ad65436c24e64b8481a4/e60771b582e64ab70d2dff7178e4312a4950b4e2/vertical_capsule_english.jpg?t=1797030904",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
    "id": "steam-sale-bandainamcopublishersale2026",
    "store": "Steam",
    "kind": "sale",
@@ -80,23 +97,6 @@
    "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
    "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "steam-spot-3450310",
-   "store": "Steam",
-   "kind": "deal",
-   "live": true,
-   "game": "Europa Universalis V",
-   "title": "Midweek Deal: Europa Universalis V",
-   "start": null,
-   "end": null,
-   "note": "Steam ana sayfasında öne çıkan indirim",
-   "url": "https://store.steampowered.com/app/3450310/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0bd769350c058dd2202588df/266613afe44a8e0d6b3940231e8e32d5af873b4b/vertical_capsule_english.png?t=1796668375",
    "src": "live",
    "regions": [
     "ALL"
