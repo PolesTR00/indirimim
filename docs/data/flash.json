@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T15:01:23.653Z",
+  "updated_at": "2026-12-15T15:06:07.696Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kiwi KCC-4317 Kiwi Koltuk ve Halı Yıkama Makinesi 450…",
+      "url": "https://app.hb.biz/YhvGGI2rOCBY",
+      "price": 2449,
+      "image_url": "https://cdn4.telesco.pe/file/aUg1hj-z-YvbvWJso9WcW0Q_XaHKb4z6ZtH30SHUxD7mqSq60qIfeFZ_vry8z5ZPBl1mGjxqnlYt7nEOyYfX3SvN_TIQGFHkTf39z0n_ifACB8MLGd6O4kTJwM76tcu4uL88hhldGmCYY_vZYty7fZeH_6LEoX939NMaBvVaiTloPmWR0-loFfOw2Aygre3X-e-8wIlB2n4puFOysJGUbNq-4XrkW5dSv_wmbs9IhVSqOM3rzT2olio5JqB9DuC_89-YzzNL6Clph2Zo_XY-sC3iVKQQYnm9wQWD6hLOE9JMwplD8oLCropnq05QjoIphCLJO7eKxxrsDi8O9bVu-g.jpg",
+      "posted_at": "2026-12-15T15:05:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T15:06:04.678Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T15:06:07.691Z",
+          "price": 2449
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Preo PR-85 HV Şarjlı El Süpürgesi",
@@ -3392,23 +3412,6 @@
         {
           "at": "2026-12-14T18:27:49.642Z",
           "price": 899
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "S-Link P300 30000MAH PD22.5W+QC3.0 18W Siyah LCD…",
-      "url": "https://app.hb.biz/3croHgeN4mlH",
-      "price": 899.29,
-      "image_url": "https://cdn4.telesco.pe/file/qICbi-QDRliBBfJZLzrf94nqoiWgy4Hlr4QQMqi6HzC4CRvaz9TRTZEJObnHA2QD_cedd3Fma8DOn0YmUGWPhXTQ6FPzYAbitfJEaQMA0cxUDXdquhXp64xd1g_HRVaebYr_gMZ5ZzbjwftuctG2aTRuFIbSubcLxddSKBxTeXdlJDd-Xm-COeDw0QPeoiZLEr5diySg5kc7dU2Rq0ge1sy6DwHAKjG38LGxFhys_9iHwjoiKvErM7QmfU0F46Qii2qJTuLVyB0dEYmDw8OQaqagqEQcGHULl0AoApyVxucq_bJNX1OxdPp9crGGT6Bn1OixBtPFM09rIWbq6XglIQ.jpg",
-      "posted_at": "2026-12-14T18:24:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T18:25:40.926Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T18:25:43.936Z",
-          "price": 899.29
         }
       ]
     }
