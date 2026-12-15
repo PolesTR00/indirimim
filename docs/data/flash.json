@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-15T18:01:18.921Z",
+  "updated_at": "2026-12-15T18:05:52.207Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tefal SimplyClean 1X Difüzyon Tabanlı Tava",
+      "url": "https://app.hb.biz/xHTeUQOWgWvq",
+      "price": 649,
+      "image_url": "https://cdn4.telesco.pe/file/cwDM3DEBOUDQhIw8nf14uFCd02pAp02w6W0cMhNgX80hXcTCfyGYOCehTZU-9Z7IjtVZ_oNYXqEhLbiqq9115Yz_kSTzyMyj-1Uj1JIhHljsBep1EVnYr2vGUXhJqEpuxTUj-nTt5y4arrAfnzK4vT2st-I3NpzBqM1pfhTm-49RC5bWapVSqu0yegnKdjqHT4zGBYv58OvPDC5dk1IsQd_9qCWseh48HeOCo9F3AlmveFUQ_uuIs602gyUjNeKYPdrPRUlPtf1Q1o_C1VL2fqiJOUM0SEe1QFqJG0xGdv4V3YQyV4pOUDm3Bipcz0IPi5j0Ej8_F34Yd1y-J4qnBw.jpg",
+      "posted_at": "2026-12-15T18:04:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:05:49.193Z",
+      "coupon": {
+        "code": "SUNUM150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-15T18:05:52.201Z",
+          "price": 649
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "GameBooster M16 Myth Rgb Aydınlatmalı Beyaz…",
+      "url": "https://app.hb.biz/hAKzopFL2jcw",
+      "price": 359,
+      "image_url": "https://cdn4.telesco.pe/file/pq-3sXelDlU_FjEuIpJR6pQBdvNhy2ynI4Ne_vLeBnMCk6XeYs-oNeaJCpu4lLb8LSzGaFDGwU4RyIbQVCxg9Pysa1lHwzMaJJIFhajJJR8jcDBSY7LWzSWTVTtahA_tLASG6bGjcwJfspvSXnc1lU-DdgjfVRjpDehq_p3C1DrBHsaMgbZa9WGoGTVRXePQqzyk73OQpBjR9x6WtHySd4-MbTe_HB-NQHXr4TLiov3c7-QnWSsZZE8klUJTxDDvdyx4h8B3cnO3WTtTZFtOM-zj5gzK5loRV4iilrvqgX_oiKUAJrpaZ-ZIsape5xK6Hyk2Mxv6isuhkGBS5wUd3Q.jpg",
+      "posted_at": "2026-12-15T18:04:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T18:05:49.193Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T18:05:52.201Z",
+          "price": 359
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC…",
@@ -3378,40 +3415,6 @@
         {
           "at": "2026-12-14T22:17:51.034Z",
           "price": 75
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Assisi Lavanta & Bergamot + Yabani Çiçekler 2'Li…",
-      "url": "https://onual.com/urun/assisi-lavanta-bergamot-yabani-cicekler-2-li-cubuklu-oda-kokusu-seti-p-3752359",
-      "price": 82,
-      "image_url": "https://cdn.dsmcdn.com/ty2050/prod/QC_ENRICHMENT/20261206/21/d16f08a0-b1b2-3460-a3be-6116e49f0563/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 82
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Robberto Antonio Love From Amsterdam Kadın Parfüm Edt…",
-      "url": "https://onual.com/urun/robberto-antonio-love-from-amsterdam-kadin-parfum-edt-100-ml-bergamot-paculi-ciceksi-p-3746563",
-      "price": 62,
-      "image_url": "https://cdn.dsmcdn.com/ty2052/prod/QC_ENRICHMENT/20261206/13/3f851bed-a79e-3362-8900-58dcb5f31706/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 62
         }
       ]
     }
