@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T04:13:37.806Z",
+ "updated_at": "2026-12-15T06:24:00.044Z",
  "mk_at": "2026-12-15T02:21:12.893Z",
  "official": {
   "netflix": {
@@ -1292,5 +1292,9 @@
    "note": "Kuralları fiyat listesi çıkarmayı yasaklıyor"
   }
  ],
- "log": []
+ "log": [
+  "GameSatış /netflix-hesap-satisi: HTTP 403 — site isteği engelliyor",
+  "Hesap.com.tr /ilanlar/netflix-hesap-satin-al: HTTP 403 — site isteği engelliyor",
+  "pazar yerlerinden ilan okunamadı; eski ilanlar korundu"
+ ]
 }
