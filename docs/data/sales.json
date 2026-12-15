@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-15T16:11:33.633Z",
+ "updated_at": "2026-12-15T17:58:59.897Z",
  "pp_at": null,
  "steam_at": "2026-12-15T16:11:32.953Z",
- "live_at": "2026-12-15T14:30:30.871Z",
+ "live_at": "2026-12-15T17:58:55.751Z",
  "events": [
   {
-   "id": "steam-sale-houseflipperfranchise2026",
+   "id": "steam-sale-bandainamcopublishersale2026",
    "store": "Steam",
    "kind": "sale",
    "live": true,
-   "title": "Frozen District: House Flipper Franchise 2026",
+   "title": "Bandai Namco Entertainment: BANDAI NAMCO Publisher Sale 2026",
    "start": null,
    "end": null,
-   "note": "Franchise Sale · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/houseflipperfranchise2026",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/adf5e9ee5773486722ccf863/56c66552a1f7520c98d4d2eb343d8f6274977b15/vertical_capsule_english.jpg?t=1796749134",
+   "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
    "src": "live",
    "regions": [
     "ALL"
@@ -32,6 +32,38 @@
    "note": "Steam ana sayfasında öne çıkan indirim",
    "url": "https://store.steampowered.com/app/3808690/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/24fc665194f3d6275bcfdfd0/bd3c4e8fe0303a67af6f89235995f5e5401d3b00/vertical_capsule_english.png?t=1796153982",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-houseflipperfranchise2026",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "Frozen District: House Flipper Franchise 2026",
+   "start": null,
+   "end": null,
+   "note": "Franchise Sale · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/houseflipperfranchise2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/adf5e9ee5773486722ccf863/56c66552a1f7520c98d4d2eb343d8f6274977b15/vertical_capsule_english.jpg?t=1796749134",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-choosewiselyfestival26",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "Studio Ephua: Choose Wisely Festival 2026",
+   "start": null,
+   "end": null,
+   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/ChooseWiselyFestival26",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/ac051166ec79d15f48bfec38/7086a901b9dee00d91d5c1cbd0053841e1e7601e/vertical_capsule_english.jpg?t=1796259367",
    "src": "live",
    "regions": [
     "ALL"
@@ -65,38 +97,6 @@
    "note": "Steam ana sayfasında öne çıkan indirim",
    "url": "https://store.steampowered.com/app/3450310/",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0bd769350c058dd2202588df/266613afe44a8e0d6b3940231e8e32d5af873b4b/vertical_capsule_english.png?t=1796668375",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "steam-sale-choosewiselyfestival26",
-   "store": "Steam",
-   "kind": "sale",
-   "live": true,
-   "title": "Studio Ephua: Choose Wisely Festival 2026",
-   "start": null,
-   "end": null,
-   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/ChooseWiselyFestival26",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/ac051166ec79d15f48bfec38/7086a901b9dee00d91d5c1cbd0053841e1e7601e/vertical_capsule_english.jpg?t=1796259367",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "steam-sale-bandainamcopublishersale2026",
-   "store": "Steam",
-   "kind": "sale",
-   "live": true,
-   "title": "Bandai Namco Entertainment: BANDAI NAMCO Publisher Sale 2026",
-   "start": null,
-   "end": null,
-   "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
    "src": "live",
    "regions": [
     "ALL"
