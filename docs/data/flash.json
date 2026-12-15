@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-15T17:50:54.538Z",
+  "updated_at": "2026-12-15T17:55:45.696Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC…",
+      "url": "https://www.amazon.com.tr/dp/B0DYPGW2KB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 64751.91,
+      "image_url": "https://cdn4.telesco.pe/file/u2KPPvA5Xad9f81PmhV-vQmDb7egOB9O9gsIifC2LQZHNkTB2mJXDPMPRb-VsY6Wq0CT2Mfuru1VgHrgvqUlcZQb5cH501wiKFeWesmgfRn7b7YITLUD0RfnUxOYbSNCJ9iWLPMWMlML1Gqq5_7kAvo2D_HnbJ4oCTqu_TfBuPnxQbcsxiam1t6vm_QbmnzmajhdaLjt-E9z0QD8mCeHKRSsd6ww0I7nA54ynxVH9OkPL8ubQwo8LEoH5sZm2TTy6l6yhYrXITW9zZc_hRpQR4RT4_hpPFBv5Zffy-Rs-gI2sbvJak_HcmoTo9UwidmVxXZIC4g26pzn4Gnaq--JjA.jpg",
+      "posted_at": "2026-12-15T17:51:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-15T17:55:42.676Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-15T17:55:45.689Z",
+          "price": 64751.91
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Emsan Clark Termos Inox 2 L",
@@ -3395,23 +3412,6 @@
         {
           "at": "2026-12-14T22:17:51.034Z",
           "price": 62
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hot Wheels T-Rex Ve İtfaiye İstasyonu Oyun Seti Hot…",
-      "url": "https://onual.com/urun/hot-wheels-t-rex-ve-itfaiye-istasyonu-oyun-seti-hot-wheels-t-rex-ve-itfaiye-istasyonu-oyun-seti-ve-p-2315564",
-      "price": 1299,
-      "image_url": "https://m.media-amazon.com/images/I/81wV02o0GuL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-14T22:17:51.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-14T22:17:51.034Z",
-          "price": 1299
         }
       ]
     }
