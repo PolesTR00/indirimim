@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-16T13:42:49.235Z",
+  "updated_at": "2026-12-16T13:46:08.292Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bernardo Grandio Çelik Termos Kırmızı 2 Litre",
+      "url": "https://app.hb.biz/3MJC0Z3zaPLk",
+      "price": 384,
+      "image_url": "https://cdn4.telesco.pe/file/KqHmi5auYAjt3znqokeA0zthoNEokVoisWAk7qLyfX24_OrzKKrS03ziIIPXzVaPYs72R2Td9PJ1ipIMVC2-CiEnTTFPw11sWq3_3T6FHDXoygdMLwY5FoNa9Uo0t25omKPWAfzOoCExn1JVfGSb9Xamc4d1CPz-oZJnjjOsmg2faYuszkOjUCHOmCSgWWQi8mxYUK8dXmuzCG9oSZ_2XxZhr1jAhHKBoC3cE0Lgopryf7mJ3jCy9FlUXFRC-LB8SV7Q3rjKM_sjx-BWri9NwGBNnEdDdbsjWFU9aeEDeogKMka6enmHfI36EF7RTItkFYz_D0xKrxajPBPHdP_Ybg.jpg",
+      "posted_at": "2026-12-16T13:41:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T13:46:05.278Z",
+      "coupon": {
+        "code": "SOFRA150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T13:46:08.287Z",
+          "price": 384
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kısmet Zagori 60 Parça Paslanmaz Çelik 12 Kişilik…",
+      "url": "https://app.hb.biz/0PBVMDlVLQaO",
+      "price": 372,
+      "image_url": "https://cdn4.telesco.pe/file/MMHnSvoEuad6BOK9b2Bmv39QsS8zAZHL-NgJMohJATveXYU03yiz_Hc19zbhxFbB7-Bnyx99R6p8IGjXXtOoIAs5rWz3MPC5TDBf5yjn9W0MfzqnK5IE_h8W7P9-gUcCzKYnl32XJvFUraGsmErZVD5cVfaMDyfKy3FtzyrudM0M1hQgW7QoOvElIYRY698030UPWBax6tItqYNt1lBEcVZanVDBtB-N7aUTo-ToY1TgeMrEWZwoZt3Bd-3cLL3NY6IwKbjSAAbAHdWK-iht4EcUVmK2IZRlvRPZOoTkP4kAteWHDUl3m7wwix_lwdgNvWEnOruFS2wYHgHWTaP8xw.jpg",
+      "posted_at": "2026-12-16T13:43:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T13:46:05.278Z",
+      "coupon": {
+        "code": "SOFRA150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T13:46:08.287Z",
+          "price": 372
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bernardo Grandio Çelik Termos Kırmızı 2 Litre",
@@ -3412,40 +3452,6 @@
           "price": 869
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Familia Plus Natural Tuvalet Kağıdı 16 Lı",
-      "url": "https://www.amazon.com.tr/dp/B0CY5LRK6M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 166.9,
-      "image_url": "https://cdn4.telesco.pe/file/llKQuiCSr8iWsM68bvdRnbFz_nTMlhN3Klbj9z0xvRr0Zy7aGH9u7Szgp7YFQU2XCdHOBDhQCgOMoXL6wFb5TkTcAUPSxMDY2ZydZUiWagaTqhvZ9r5StoyftH4stNjyyxHN8r08mBuq-DkF38Isge8EflC1P5dppwNvw1G0yuwFvT2r4qtLEwONaUGxIwtYcePtBuvIVlsVxgykFSzuKCDwC1uvKKZiJLPdEPH_XJHROt11zihqdd8L1F-KGy1QpxHSAWs4e56-Y5Vp5LPGJ4u83YatA2eC3UfPjgaQVKUQxDbBBrK51MymZ4u6MoHV46IinFZlLzZWCtKE4Ex-9Q.jpg",
-      "posted_at": "2026-12-15T15:22:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T15:25:47.416Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:25:50.426Z",
-          "price": 166.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Proteus Protein Bar Bademli Mandalinalı",
-      "url": "https://www.amazon.com.tr/dp/B0HS87S2FX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 622.9,
-      "image_url": "https://cdn4.telesco.pe/file/KeSeXQRekGmxADaDX0cxv4yv-3cPQ5WbieTHP1nbYnS05uEOYjHG15el4a5J2zDgBd-z5plV3AtRRuTLQSAxWNtL_PaOC7ZCzQOV2ut9kksrtxryBFtWDeSuAAUuFXIijpVxRXIzjuzdhfifIry-Dg205g47_tq1Gm4gzC_bkQ_wAvq9leaxdnrIIr6PJEEfhS1xDR65QCPwOKxkFk1TKiLSMd6ghyH2p1JUJk09ASrs-BCyAf2IIRV7GVdlCnzfp-ozLdRpz-GwgIzN3b9j9ymt92UcDc2DaiDiKQ3xtYcfH4DphGcKOZVtY0-hAFhCHSgjCpR0y3C_MDgEPAzt5A.jpg",
-      "posted_at": "2026-12-15T15:24:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T15:25:47.416Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:25:50.426Z",
-          "price": 622.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3599,7 +3605,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:41:10.584Z"
+      "added_at": "2026-12-16T13:46:05.278Z"
     }
   ]
 }
