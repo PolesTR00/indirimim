@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T19:37:48.983Z",
+  "updated_at": "2026-12-16T19:41:40.199Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
+      "url": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 80.8,
+      "image_url": "https://cdn4.telesco.pe/file/i0rMcZ2--YBfdzsUNpjPfWUwRBLnVTu0GX_-ztqF2YBzgSTIV5TMPRw8quFKZzxi-FS8o-Gi7JDlUbu4soh2PV_5VgWkLLdmOI8eazPJ_7SA4iWSi3N9T78cZ8YO_daZuMx5vlEBzV-DrK6bj5qMhYqdpM7bI14sgbbTLUdt8E08Y3kNJ2wbLWpAtFUoGFFRL72i53Hq0Bg4rxF1SSe-BiF0WFa8q3KsJKgcQ0zs2dA4Yf3gilNU7pi-bmywUmQZEBvPYs7TgNssLAZrCKUwg0WLMKiRIIog41Ct437guCofYtfaJ_gZxMq9NTcFGERHP3cdKw_NeuJ2gBTdpCFMKQ.jpg",
+      "posted_at": "2026-12-16T19:35:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T19:41:37.182Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T19:41:40.194Z",
+          "price": 80.8
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hayat Doğal Mineralli Su 6X1,5 L",
@@ -3421,23 +3438,6 @@
       "added_at": "2026-12-16T11:10:49.993Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Splat Extreme White Diş Macunu 75 Mililitre",
-      "url": "https://www.amazon.com.tr/dp/B00AC4HROG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 105,
-      "image_url": "https://cdn4.telesco.pe/file/qmONTyw3cx2yfYBi3Tfone9VGNWsfcLlsggG7Tb3E50h8DeM-EBXQf6B-cYvY0M94n67069195-XBzv4rJi-mFr7Tv7AcO7wIPCxYpLj_RaPsg783kykoa8sWqCpdxuVs1mnQHof3c-wfS32p1AzlSKi5Z3L6NOE-HRrS_JexPhkcwZObzu8Yg5JjJulSi0gZcdTe9O00BSCX5tdXQnK-8OPBlWw9F-iY2bdVVnaJHeMEKRJ3eGL-Avxr9f2bkrSO1l1vlh7E2lrWVmpNcghBGTbycE9vHA7G51U9peZ3UwILD9tJ7kiMjp6z7pwjf8934EnMoCJelZnGLNHI_PRZA.jpg",
-      "posted_at": "2026-12-15T12:11:47+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T10:45:52.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:45:59.243Z",
-          "price": 105
-        }
-      ]
     }
   ],
   "coupons": [
