@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T14:22:49.280Z",
+  "updated_at": "2026-12-16T14:25:56.861Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Schafer Ada 4 Parça Büyük Boy Çaydanlık Inox Malzeme…",
+      "url": "https://app.hb.biz/zGEy9CbuqO7Q",
+      "price": 1323,
+      "image_url": "https://cdn4.telesco.pe/file/e3Pv4U-nfCsnNYTg_nvcpWDNA7xDwYVPk8U5WUX7YS5WQwZH5JoJ6MJAsEdgX3WzL4q47BZHSEOyHmEk3DD_pH91j3cVLEJJkEBM67nnR8g4N3DPwMKCY-5Abg6TDYlUqw484qdu3gZC_CJ1AcntRfibTeA3tNZE_m3BE3V8nH7RmrWVfhbst_XpzhNe6zskPTrtXTcLtJueQhgb50jNzZGoGwSmvvNnV4bKH7009iQiEtWVnAc9uoGF9vzx_8xcAp6Z_rZLsyaD6GutXtfBiljmmUHHtyS9bbbZMHH6lxs10RPzTm3OFPj7laa5X0p34rxMzPNbLeB7nkKeKPz4XA.jpg",
+      "posted_at": "2026-12-16T14:22:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T14:25:53.841Z",
+      "coupon": {
+        "code": "SOFRA150",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T14:25:56.854Z",
+          "price": 1323
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Schafer Ada 4 Parça Büyük Boy Çaydanlık Inox Malzeme…",
@@ -3432,23 +3452,6 @@
           "price": 135.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Papia Bio Care 6'LI Havlu",
-      "url": "https://www.amazon.com.tr/dp/B0CH1WJZ51?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 168.9,
-      "image_url": "https://cdn4.telesco.pe/file/fDWiZ81TCdqdYIfdNoMl9wu2Zm93AShDhGBOHpSXsINrHrKAjTGYwzJ08ZUIkoAUer38I16UByO-MPzRP7jJo0N6P-_xf6xm5yq1moEmqYJkTHEfhigQrmpP5abXyO5s4ctUSjh_iPSVegYnOL7u6hSd4SlLPvusK-zSusn0DmFcWCi8yYUmHDCppLvCVE3g2eMMQVVLfGsc_39KmrRgF_B8oaOgu_mVZNFrtRQ7FURxTUTVoByfSiDk94frQshnynLB9mQP3go1Pohcc_cql63MXDNEpqo1iT9cSZ1r95ji8hYxIFQ7FImfIFGA1TCLWFeiYrAQA0m54iahcp2tjw.jpg",
-      "posted_at": "2026-12-15T15:29:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T15:31:07.678Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:31:10.687Z",
-          "price": 168.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3602,7 +3605,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:20:57.699Z"
+      "added_at": "2026-12-16T14:25:53.841Z"
     },
     {
       "store": "Hepsiburada",
@@ -3610,7 +3613,7 @@
       "text": "Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/2InivqFnvafR",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:20:57.699Z"
+      "added_at": "2026-12-16T14:25:53.841Z"
     }
   ]
 }
