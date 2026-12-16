@@ -100,6 +100,7 @@
   .cover .sv { font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:15px; text-shadow:0 1px 2px rgba(0,0,0,.3); padding-right:70px; }
   .cover .dur { font-family:Montserrat,Inter,sans-serif; font-weight:800; font-size:28px; text-shadow:0 2px 6px rgba(0,0,0,.35); }
   .cover .ic { position:absolute; right:12px; bottom:8px; font-size:30px; opacity:.9; }
+  .cover .new { position:absolute; right:10px; top:34px; background:#facc15; color:#422006; font:800 10.5px/1 Inter,sans-serif; letter-spacing:.04em; padding:4px 8px; border-radius:999px; box-shadow:0 1px 3px rgba(0,0,0,.25); }
   .risk { position:absolute; right:10px; top:10px; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:999px; background:rgba(15,23,42,.78); }
   .risk.safe { background:#16a34a; } .risk.mid { background:#d97706; } .risk.high { background:#dc2626; }
   .body { padding:10px 12px 12px; display:flex; flex-direction:column; gap:6px; flex:1; }
@@ -170,7 +171,7 @@
 </head>
 <body>
 <header>
-  <a class="brand" href="./" title="Ana sayfa"><span class="brand-row"><span class="brand-main">İNDİRİM TECH</span><span class="brand-credit">Coding by PolesTR</span></span><span class="brand-slogan">Sadece Technology</span></a>
+  <a class="brand" href="./" title="Ana sayfa"><span class="brand-row"><span class="brand-main">İNDİRİM TECH</span><span class="brand-credit">Coding by PolesTR</span></span><span class="brand-slogan">Just technology</span></a>
   <div class="hright">
     <button id="themeBtn" class="hbtn" type="button" aria-label="Tema değiştir">🌙 Koyu</button>
     <span id="status">Yükleniyor…</span>
@@ -198,6 +199,7 @@
     <option value="desc">Fiyat (azalan)</option>
     <option value="safe">Önce güvenli olanlar</option>
     <option value="sold">Çok satanlar</option>
+    <option value="new">Önce yeni ilanlar</option>
   </select>
   <select id="durSel" aria-label="Süre">
     <option value="1">Süre: 1 aylık</option>
@@ -333,6 +335,7 @@ function sorted(list) {
     if (s === 'desc') return perMonth(b) - perMonth(a);
     if (s === 'safe') return (RISK_ORDER[KINDS[a.kind]?.risk] ?? 3) - (RISK_ORDER[KINDS[b.kind]?.risk] ?? 3) || perMonth(a) - perMonth(b);
     if (s === 'sold') return (b.sold || 0) - (a.sold || 0) || perMonth(a) - perMonth(b);
+    if (s === 'new') return String(b.first || '').localeCompare(String(a.first || '')) || perMonth(a) - perMonth(b);
     return perMonth(a) - perMonth(b);
   });
 }
@@ -394,12 +397,15 @@ function renderSvcGrid() {
   }).join('');
   g.hidden = false;
 }
+// Bot bu ilanı son 24 saat içinde ilk kez gördüyse "yeni" sayılır
+const NEW_MS = 24 * 3_600_000;
+function isNew(o) { return !!o.first && Date.now() - Date.parse(o.first) < NEW_MS; }
 function card(o) {
   const s = SVC[o.svc] || { name: o.svc, icon: '📺', c: ['#334155', '#64748b'] };
   const k = KINDS[o.kind] || { icon: '❔', name: 'Türü belirsiz', risk: 'mid', tip: 'İlan başlığından ne satıldığı anlaşılamadı; satıcının açıklamasını oku.' };
   const meta = [o.sold ? `${o.sold} satış` : '', o.rating ? `★ ${o.rating}` : '', o.stock ? `stok ${o.stock}${o.stock >= 50 ? '+' : ''}` : '', o.note || ''].filter(Boolean).join(' · ');
   return `<a class="card" href="${safeUrl(o.url)}" target="_blank" rel="noopener nofollow">
-    <div class="cover" style="--c1:${s.c[0]};--c2:${s.c[1]}"><span class="sv">${esc(s.name)}</span><span class="dur">${durLabel(o)}</span><span class="ic">${s.icon}</span><span class="risk ${k.risk}">${RISK_NAME[k.risk]}</span></div>
+    <div class="cover" style="--c1:${s.c[0]};--c2:${s.c[1]}"><span class="sv">${esc(s.name)}</span><span class="dur">${durLabel(o)}</span><span class="ic">${s.icon}</span>${isNew(o) ? '<span class="new" title="Son 24 saatte eklendi">YENİ</span>' : ''}<span class="risk ${k.risk}">${RISK_NAME[k.risk]}</span></div>
     <div class="body">
       <h3 title="${esc(o.title)}">${esc(o.title)}</h3>
       <button class="kind ${k.risk}" type="button" data-tip="${esc(k.tip)}">${k.icon} ${esc(k.name)}</button>
@@ -455,9 +461,10 @@ function renderStats() {
   const offers = DATA.offers || [];
   const mk = new Set(offers.map((o) => o.market)).size;
   const one = offers.filter((o) => o.months === 1).length;
-  $('stats').innerHTML = [`📺 ${SERVICES.length} servis`, `🏷️ ${offers.length} ilan · ${one} tanesi 1 aylık`, `🛒 ${mk} pazar yeri`, DATA.updated_at ? `🕒 ${ago(DATA.updated_at)} güncellendi` : '']
+  const fresh = offers.filter(isNew).length;
+  $('stats').innerHTML = [`📺 ${SERVICES.length} servis`, `🏷️ ${offers.length} ilan · ${one} tanesi 1 aylık`, fresh ? `🆕 son 24 saatte ${fresh} yeni ilan` : '', `🛒 ${mk} pazar yeri`, DATA.mk_at ? `🔎 ilanlar ${ago(DATA.mk_at)} tarandı` : '', DATA.updated_at && !DATA.mk_at ? `🕒 ${ago(DATA.updated_at)} güncellendi` : '']
     .filter(Boolean).map((s) => `<span class="stat">${esc(s)}</span>`).join('');
-  $('status').textContent = DATA.updated_at ? `${offers.length} ilan · ${ago(DATA.updated_at)}` : 'Veri bekleniyor';
+  $('status').textContent = DATA.updated_at ? `${offers.length} ilan · ${ago(DATA.mk_at || DATA.updated_at)}` : 'Veri bekleniyor';
   const src = (DATA.markets || []).filter((m) => m.status === 'ok').map((m) => `<a href="${safeUrl(m.home)}" target="_blank" rel="noopener">${esc(m.name)}</a>`);
   $('srcline').innerHTML = src.length ? `İlan kaynakları: ${src.join(', ')}.` : '';
 }
@@ -468,8 +475,12 @@ async function load() {
     if (!r.ok) throw new Error(String(r.status));
     const d = await r.json();
     if (d.updated_at && d.updated_at === DATA.updated_at) { renderStats(); return; }
+    const had = DATA.updated_at ? new Set((DATA.offers || []).map((o) => o.svc + '|' + o.url)) : null;
     DATA = { official: {}, offers: [], markets: [], ...d };
     render();
+    // Sayfa açıkken bot yeni ilan eklediyse haber ver
+    const added = had ? (DATA.offers || []).filter((o) => !had.has(o.svc + '|' + o.url)).length : 0;
+    if (added) toast(`🆕 ${added} yeni ilan eklendi`);
   } catch {
     $('status').textContent = 'Veri yüklenemedi, tekrar denenecek';
     if (!DATA.updated_at) { $('empty').hidden = false; $('empty').textContent = 'Veri henüz hazır değil. Birkaç dakika sonra sayfayı yenile.'; }
@@ -523,7 +534,8 @@ $('topBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 
 const start = decodeURIComponent(location.hash.slice(1));
 if (SVC[start]) TAB = start;
 load();
-setInterval(load, 60_000); // sayfa açıkken veri her dakika kontrol edilir
+setInterval(() => { if (!document.hidden) load(); }, 60_000); // sayfa açıkken veri her dakika kontrol edilir
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
 setInterval(renderStats, 30_000);
 </script>
 </body>

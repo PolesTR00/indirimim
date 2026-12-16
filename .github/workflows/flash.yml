@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write # Abonelik Pazarı taramasını başlatmak için
 concurrency:
   group: flash
 jobs:
@@ -34,3 +35,14 @@ jobs:
             git fetch -q origin && git reset -q --hard origin/main
             FLASH_FILE=docs/data/flash.json node src/flash-once.ts
           done
+      - name: Abonelik Pazarı taramasını başlat (yarım saatte bir)
+        # GitHub zamanlanmış işleri saatlerce geciktirebiliyor; bu iş 5 dakikada bir çalıştığı için
+        # son abonelik taraması 25 dakikadan eskiyse yenisini başlatır.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list --workflow subs.yml -L 1 --json createdAt -q '.[0].createdAt' 2>/dev/null || true)
+          if [ -z "$last" ] || [ $(( $(date +%s) - $(date -d "$last" +%s) )) -ge 1500 ]; then
+            gh workflow run subs.yml && echo "abonelik taraması başlatıldı" || echo "abonelik taraması başlatılamadı"
+          fi

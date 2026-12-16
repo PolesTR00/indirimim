@@ -15,7 +15,7 @@ import { fetchOfficial, priceNum, type Official } from './subs-official.ts';
 // (bot isteğini reddediyor) okunmaz; sayfada yalnızca bağlantıları verilir.
 
 const OUT_FILE = process.env.SUBS_FILE ?? 'docs/data/subs.json';
-const MARKET_EVERY_MS = 2 * 3_600_000; // pazar yerleri 2 saatte bir
+const MARKET_EVERY_MS = 25 * 60_000;    // pazar yerleri her turda (iş yarım saatte bir tetiklenir)
 const MAX_PAGES = 3;                   // kategori başına en fazla 3 sayfa
 const KEEP_MS = 30 * 3_600_000;        // okunamayan sayfanın ilanları en fazla 30 saat gösterilir
 
@@ -25,8 +25,9 @@ export interface Offer {
   seller?: string; kind: Kind; months: number | null; mguess?: boolean; face?: string | null;
   rating?: string | null; stock?: number | null; note?: string;
   src?: string; seen?: string; // okunduğu kaynak sayfa ve zaman
+  first?: string;               // ilanın ilk görüldüğü zaman (sayfada "Yeni" etiketi için)
 }
-interface Market { name: string; home: string; status: 'ok' | 'blocked' | 'terms'; note: string; links?: Record<string, string> }
+interface Market { name: string; home: string; status: 'ok' | 'blocked' | 'terms'; note: string; links?: Record<string, string>; read_at?: string | null }
 // Operatör paketi (Turkcell One): birden çok servis tek aylık fiyata, faturalı hatta 12 ay taahhütle
 export interface Bundle { name: string; price: number; platforms: string; svcs: string[]; url: string; seen: string }
 interface Data {
@@ -177,6 +178,13 @@ export function faceOf(text: string): string | null {
 // Ayrıştırıcıların ortak satır tipi
 interface Row { title: string; price: number; url: string; label?: string; seller?: string; rating?: string | null; stock?: number | null; region?: string }
 
+function urlHash(u: string): string {
+  let h = 0x811c9dc5; // FNV-1a
+  for (let i = 0; i < u.length; i++) { h ^= u.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h.toString(36);
+}
+const offerKey = (o: Offer) => `${o.svc}|${o.url}`;
+
 function mkOffer(p: Page, svc: string, raw: Row, seen: string): Offer {
   const text = `${raw.title} ${raw.label ?? ''}`;
   const kind = p.kind ?? kindOf(text);
@@ -184,7 +192,8 @@ function mkOffer(p: Page, svc: string, raw: Row, seen: string): Offer {
   const face = kind === 'code' ? faceOf(raw.title) : null;
   // Hesap ilanlarının çoğu 30 günlüktür; süre yazmıyorsa 1 ay varsayılır ve kartta belirtilir
   if (months == null && !face && kind !== 'code') { months = 1; mguess = true; }
-  const id = `${MK[p.market].id}-${(raw.url.match(/(\d{3,})(?:[^\d]*)$/)?.[1]) ?? raw.url.replace(/^https?:\/\/[^/]+\//, '').replace(/[^a-z0-9]+/gi, '-').slice(-60)}`;
+  // Kimlik ilan adresinden türetilir (adresin sonundaki 100/250 gibi tutarlar farklı ilanlarda çakışıyordu)
+  const id = `${MK[p.market].id}-${svc}-${urlHash(raw.url)}`;
   return {
     id, svc, market: p.market, title: raw.title, price: raw.price, url: raw.url, seller: raw.seller || undefined,
     kind, months: face ? null : months, mguess: mguess || undefined, face, rating: raw.rating || null, stock: raw.stock ?? null,
@@ -453,7 +462,12 @@ export async function runSubsScan(now = new Date()): Promise<string> {
     const { offers: got, okPages } = await scanMarkets(log, now.toISOString(), pagesAt);
     // Okunamayan sayfanın eski ilanları bir süre korunur; okunan sayfalar tamamen yenilenir
     const keep = offers.filter((o) => o.src && !okPages.has(o.src) && PAGES.some((p) => p.url === o.src));
-    if (got.length) { offers = dedupe([...got, ...keep]); mkAt = now.toISOString(); }
+    if (got.length) {
+      // Önceki taramada olmayan ilan yenidir; ilk kez veri oluşuyorsa hiçbiri "yeni" sayılmaz
+      const firstBy = new Map((prev?.offers ?? []).map((o) => [offerKey(o), o.first]));
+      const stamp = (o: Offer): Offer => ({ ...o, first: firstBy.has(offerKey(o)) ? firstBy.get(offerKey(o)) : prev ? now.toISOString() : undefined });
+      offers = dedupe([...got.map(stamp), ...keep]); mkAt = now.toISOString();
+    }
     else log.push('pazar yerlerinden ilan okunamadı; eski ilanlar korundu');
     try {
       const b = parseTcOne(await getHtml(TC_ONE, MK['Turkcell Pasaj'].gap), now.toISOString());
@@ -477,6 +491,7 @@ export async function runSubsScan(now = new Date()): Promise<string> {
         const has = offers.some((o) => o.market === name);
         return {
           name, home: MK[name].home, status: has ? 'ok' : 'blocked',
+          read_at: PAGES.filter((p) => p.market === name).map((p) => pagesAt[p.url] ?? '').sort().pop() || null,
           note: has ? MK[name].note : 'Şu an okunamıyor (site bot isteğini reddetti ya da sayfa değişti)',
           links: Object.fromEntries(PAGES.filter((p) => p.market === name && p.svc !== 'auto').reverse().map((p) => [p.svc, p.url])), // servis başına ilk sayfa
         };

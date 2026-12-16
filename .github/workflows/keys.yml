@@ -1,6 +1,6 @@
 name: Oyun Pazarı
-# Oyun key'leri, cüzdan kartları, abonelikler, topluluk fırsatları, indirim takvimi
-# ve Abonelik Pazarı (Netflix, Spotify vb. ilanları + resmi fiyatlar).
+# Oyun key'leri, cüzdan kartları, abonelikler, topluluk fırsatları ve indirim takvimi.
+# (Abonelik Pazarı ayrı iştir: subs.yml)
 # Allkeyshop istekler arasında bekleme istediği için her çalıştırma az sayıda ürünü yeniler;
 # ziyaretçinin sayfası ise veriyi her dakika yeniden okur.
 on:
@@ -25,16 +25,15 @@ jobs:
         env:
           KEYS_FILE: docs/data/keys.json
           SALES_FILE: docs/data/sales.json
-          SUBS_FILE: docs/data/subs.json
           # İsteğe bağlı: PlatPrices API anahtarı (repo Settings → Secrets → Actions). Yoksa PS Store Türkiye adımı atlanır.
           PLATPRICES_API_KEY: ${{ secrets.PLATPRICES_API_KEY }}
       - name: Değişiklik varsa kaydet
         run: |
           git config user.name "indirimim-bot"
           git config user.email "indirimim-bot@users.noreply.github.com"
-          git add docs/data/keys.json docs/data/sales.json docs/data/subs.json docs/data/logos
+          git add docs/data/keys.json docs/data/sales.json docs/data/logos
           git diff --cached --quiet && exit 0
-          git commit -q -m "oyun ve abonelik pazarı güncellendi"
+          git commit -q -m "oyun pazarı güncellendi"
           # Bu dosyalara yalnızca bu iş yazar; diğer botların commit'leriyle çakışmaz, sadece üstüne alınır
           for i in 1 2 3; do
             if git pull -q --rebase && git push -q; then exit 0; fi

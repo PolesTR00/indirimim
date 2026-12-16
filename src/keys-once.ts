@@ -1,8 +1,8 @@
 import { runKeysScan } from './keys.ts';
 import { runSalesScan } from './sales.ts';
-import { runSubsScan } from './subs.ts';
 
-// Oyun Pazarı (fiyatlar + indirim takvimi) ve Abonelik Pazarı. Biri hata verirse diğerleri yine çalışır.
-for (const job of [runSalesScan, runKeysScan, runSubsScan]) {
+// Oyun Pazarı (fiyatlar + indirim takvimi). Biri hata verirse diğeri yine çalışır.
+// Abonelik Pazarı ayrı iştir: src/subs-once.ts (.github/workflows/subs.yml)
+for (const job of [runSalesScan, runKeysScan]) {
   try { console.log(await job()); } catch (e) { console.error(`${job.name} hata:`, e); process.exitCode = 1; }
 }
