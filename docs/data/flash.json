@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T19:45:51.586Z",
+  "updated_at": "2026-12-16T19:47:49.372Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Go Toys Mini Magnetic Blok Seyahat Tipi Cep Boy…",
+      "url": "https://onual.com/urun/go-toys-mini-magnetic-blok-seyahat-tipi-cep-boy-manyetik-oyuncak-39-parca-p-3567233",
+      "price": 384,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002671669224.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T19:47:49.372Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T19:47:49.372Z",
+          "price": 384
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hayat Doğal Mineralli Su 6x1,5 L",
@@ -792,23 +809,6 @@
         {
           "at": "2026-12-16T15:26:12.360Z",
           "price": 85.79
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Evolis Kitchen 1 Adet Krem Lavabo Kötü Koku Giderici…",
-      "url": "https://onual.com/urun/evolis-kitchen-1-adet-krem-lavabo-kotu-koku-giderici-onleyici-silikon-mat-sizdirmaz-tikaci-lavabo-p-3721764",
-      "price": 27,
-      "image_url": "https://cdn.dsmcdn.com/ty2020/prod/QC_PREP/20261114/14/866abdde-3b8b-3ad8-8ee4-41eadaec3112/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:22:49.673Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:22:49.673Z",
-          "price": 27
         }
       ]
     },
