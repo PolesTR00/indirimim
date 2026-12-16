@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T08:27:58.348Z",
+  "updated_at": "2026-12-16T08:31:11.939Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Nextstar YE-65IDWG11 65'' 165 Ekran Uydu Alıcılı 4K…",
+      "url": "https://app.hb.biz/g19ZjOlxASHl",
+      "price": 31999,
+      "image_url": "https://cdn4.telesco.pe/file/UDO4tHivhEhmHgfbCWRnxSiZeNXWcauzr6rz3VZ0KLyyQNAOQUXlJ423pQN2Dp3qHwJfaei4HVLmoElpDjBqSBL5BK2CxECTu_yU1Bp-svgbigEA7FAfM7X2RziKRUHYX_f_iZ5PAdVdTewO0tOHfPoUEwvIFu_vNS8UYLXxX2wFTpYO8zgvcz84IbGOCca4h473gSRei3nxE2Wq7CyjYmaTPC0v_pawW6GnNNSmtKZ1KVKge1gcaN160YA5OkmtRpCzxcmzXDBywYb534y48L0O5kcly_plCoZbgMftj1SUn8VqkfGmP_2Hp5uer_Dkn4nPOTh9xbkWaO1T8aYv3Q.jpg",
+      "posted_at": "2026-12-16T08:30:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T08:31:08.918Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:31:11.932Z",
+          "price": 31999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Danone Disney Karakterli Yarım Yağlı Sade Süt 180 ml…",
@@ -3426,23 +3443,6 @@
           "price": 334.36
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mahmood Coffee 3ü1 Arada Hazır Kahve 48 Adet X 18 Gram",
-      "url": "https://www.amazon.com.tr/dp/B07MJM16P2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 176.35,
-      "image_url": "https://cdn4.telesco.pe/file/fmU-LuElWI6hu_cXmK_HeyfAR3d0JNivUXEulApnJl2Zzen2bESg1tYz_pLykE-FMV97vlL-ff9NuQwzsOrFceYGGbpAxiqEDlL5bdRruMwU1VFpYopoWhl_eXdVLLVbhpI6YzUrlT4xdatbn8VRiP4xlaDrYpiYIx9Cd8gXI49EzfHxyYSGOvyrwTZNIVzy7PBLSM8Jw7pjALDLvnwtRLPr8Q1yiCBh5-Ya1V0xcyjr1Zrf0KLEtXFOxq35plvaofkIrwaQWX4vFb1VBY1xomYS5yNTPTskzutCfsK6vdMJRzXlix2FkE--0oZbglgR_CKMkCbhyGqDhwvRxYTChw.jpg",
-      "posted_at": "2026-12-15T11:18:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:20:49.290Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:20:52.300Z",
-          "price": 176.35
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3556,7 +3556,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:27:55.335Z"
+      "added_at": "2026-12-16T08:31:08.918Z"
     },
     {
       "store": "Hepsiburada",
@@ -3564,7 +3564,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:27:55.335Z"
+      "added_at": "2026-12-16T08:31:08.918Z"
     }
   ]
 }
