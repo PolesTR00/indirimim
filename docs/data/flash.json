@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T15:50:55.872Z",
+  "updated_at": "2026-12-16T15:52:49.705Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Trendgar Lacivert Ve Siyah 2Li Dik Yakalı Yarım…",
+      "url": "https://onual.com/urun/trendgar-lacivert-ve-siyah-2li-dik-yakali-yarim-fermuarli-oversize-unisex-sweatshirt-p-3340908",
+      "price": 459,
+      "image_url": "https://cdn.dsmcdn.com/ty1728/prod/QC_ENRICHMENT/20250819/12/3a0dbd57-173a-3aa0-b97a-2f0381fe3fc2/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:52:49.705Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:52:49.705Z",
+          "price": 459
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Fressi Ysb-Gc02 Eiffel Beyaz 600Ml Elektrikli Cam Su…",
@@ -1742,23 +1759,6 @@
         {
           "at": "2026-12-16T14:52:49.250Z",
           "price": 649
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Luis Bien Organik Aktif Karbonlu Diş Beyazlatıcı Macun…",
-      "url": "https://onual.com/urun/luis-bien-organik-aktif-karbonlu-dis-beyazlatici-macun-75-ml-x-2-adet-p-2903549",
-      "price": 169,
-      "image_url": "https://cdn.dsmcdn.com/ty1940/prod/QC_ENRICHMENT/20260731/17/b3f2066f-f765-3ac0-ac47-af8eeb1130fa/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:52:49.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:52:49.250Z",
-          "price": 169
         }
       ]
     },
