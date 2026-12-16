@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T15:55:48.250Z",
+  "updated_at": "2026-12-16T15:57:49.583Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Defacto Erkek Dikişsiz 3Lü Bambu Patik Çorap…",
+      "url": "https://onual.com/urun/defacto-erkek-dikissiz-3lu-bambu-patik-corap-c0109axnskr1-cok-renkli-kr1-p-3430408",
+      "price": 75,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/07/76/10/19/IMG-9137405596006892628.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:57:49.583Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:57:49.583Z",
+          "price": 75
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Trendgar Lacivert Ve Siyah 2Li Dik Yakalı Yarım…",
@@ -1742,23 +1759,6 @@
         {
           "at": "2026-12-16T14:52:49.250Z",
           "price": 63187
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tefal Simplyclean 1X Difüzyon Tabanlı Tava",
-      "url": "https://onual.com/urun/tefal-simplyclean-1x-difuzyon-tabanli-tava-20-cm-p-164340",
-      "price": 649,
-      "image_url": "https://productimages.hepsiburada.net/s/55/424-600/11224052334642.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:52:49.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:52:49.250Z",
-          "price": 649
         }
       ]
     },
