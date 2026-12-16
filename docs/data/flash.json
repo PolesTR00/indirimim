@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T13:46:08.292Z",
+  "updated_at": "2026-12-16T13:47:49.912Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kısmet Zagori 60 Parça Paslanmaz Çelik 12 Kişilik…",
+      "url": "https://onual.com/urun/kismet-zagori-60-parca-paslanmaz-celik-12-kisilik-catal-kasik-takimi-sik-tasarim-p-381186",
+      "price": 372,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002367074299.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T13:47:49.912Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:47:49.912Z",
+          "price": 372
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bernardo Grandio Çelik Termos Kırmızı 2 Litre",
@@ -3117,23 +3134,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 176
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips Oneblade Qp2724/10 Yüz Hibrit Tıraş…",
-      "url": "https://onual.com/urun/philips-oneblade-qp2724-10-yuz-hibrit-tiras-makinesi-sakal-sekillendirici-islak-kuru-3-sakal-taragi-p-1309459",
-      "price": 969,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001646707504.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 969
         }
       ]
     },
