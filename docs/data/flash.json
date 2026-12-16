@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T18:17:49.569Z",
+  "updated_at": "2026-12-16T18:20:42.874Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Peros 1440 ml Konsantre Yumuşatıcı Mavi Orkide",
+      "url": "https://app.hb.biz/fjsdMLFpZRq4",
+      "price": 88,
+      "image_url": "https://cdn4.telesco.pe/file/azHJV6_e_-qVsaCwROCiE27yOGpGYdlOxX6t_1KrevnB9CN0whV_SEsinTK_pUf_lE8cYySZQ6kopT_A4zTvSOxjxDVQywFmojt8xDzkY_X8C7zAxthbqZjcs3sfWuaVTo3bOH4B4kLrHdFLACZDujRhiVGv1s4X_IVip8R5NMB_g5JLIxnmr0XIviP341Xw7Z7OrfAvoMpHCF0MkGsoU-gGJWHAPMpaiFVPZvrOHH4J6A-O6Ii0lnNj3yQBdNuK6I1HOLqFZP0S-PjeLdXYhXaPQ6fXIRRhMXIDUQ8vox-_5ajRr6BpJAaMugF4bP8qAjPqIzre7lyK69vhhzgs9g.jpg",
+      "posted_at": "2026-12-16T18:17:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T18:20:39.852Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T18:20:42.866Z",
+          "price": 88
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Peros 1440 Ml Konsantre Yumuşatıcı Mavi Orkide",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-16T10:40:59.223Z",
           "price": 1519.97
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek",
-      "url": "https://www.amazon.com.tr/dp/B07L7RCGJC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 119,
-      "image_url": "https://cdn4.telesco.pe/file/nWyIaD4QmlRqwMlv1maoGU5pSF_gnTBla1ynaDYF5PXYj2-eZhNZWpMFsUCr1-MlJx44OsaYqK5rSXsjxxh0Vra7guGEps9AX29s0zdVnTGye5AelmtVsILNnO_FvxJDuNGZEOSBURkBNNnyJACcpA0-5ETtV_sCIwGzER29X7wFNYt_DNBgrOJhyUFpkKpT8Fwxxu6hEcBhdQyET14g_fECxt00LSFReDcXA9tpmsOlrzIznxmUXQpGCW47m_4KUSQpfLV2pHOKKr0nuln9RyKH7nnrsr38N8XHlJLWDeHwUWDIg-wXSxihnPoBKEb1jIABxE5nJ47cUmwFQYqJOQ.jpg",
-      "posted_at": "2026-12-15T12:06:31+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T10:35:43.277Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:35:49.624Z",
-          "price": 119
         }
       ]
     }
