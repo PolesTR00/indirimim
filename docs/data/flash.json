@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T13:22:49.425Z",
+  "updated_at": "2026-12-16T13:25:43.990Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Preo PR-85 HV Şarjlı El Süpürgesi",
+      "url": "https://publicis.link/tek-38063-009gv2w",
+      "price": 377,
+      "image_url": "https://cdn4.telesco.pe/file/hXNvCuHB71q09GwyHK6ytXC6zZyKrINOmRJxaM6mgTgRfHQev9b0m5K64soMFdo52yAiYVQOi4ORZLnxJ5mXQn76uTygn3BFboL7UWT_W55Ew7wBNPRUjS33j094STE50lkLOzCQKO_23Lfm9VieG2YgoLVFUJKpBfzv0YcAkkkWuzICIf4I3EbGxZ_I5_wmqO14sRXk3sXw-IdteWDxUiW9dsQWiWBE0rEDuotyZt_w_ZwMweseizbbSa4QzV51MZUSHU0_dec-PQV6B1DkscqOzEwWF0GJ5w5xxiZwBJaIn62GfdwXDeeuTL-xMYvcNqGN8e25iE353Mf77ZwClw.jpg",
+      "posted_at": "2026-12-15T15:00:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T13:25:37.565Z",
+      "coupon": {
+        "code": null,
+        "text": "Sepette %5 kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-16T13:25:43.983Z",
+          "price": 377
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Melwiss Chocolate Sütlü Tatlı Sosu 330 Gr",
@@ -3423,23 +3443,6 @@
           "price": 169.54
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Proteus Tablet Çikolata Sütlü Fındıklı",
-      "url": "https://www.amazon.com.tr/dp/B0HS8YHWP3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1077.9,
-      "image_url": "https://cdn4.telesco.pe/file/eHSYclxgLZ5zGkqjWzvxqqJ3zAcyXs-7IsXD8JoqWwTD9_e8xNIpKNTi5l56mmi_moMbPwexuBew7uoxyZHtLO_bhfIosyErCr40AyxHb5DuyhZa8EHf1P7njTRBmiOnR9cdWaH15j1gQlmM8fYwmTWCOSf3PGvv8CVecBSRLAj7xfPrf9Y0HgqDSLE6i5oHPCRm_2XgGhb6rbAOH-GTEiGV2rgFkKPUoAmMQF6CQfk8NBMI3gPdlx6bH9HqO82Nf5f0zdjbEe5GV17aw3XWg0hzD0N_l-_HZXj94AQwj0Dg97qFWuRx88jsUwMDHPV58HwB9xwRNBqgk_2I1vE1-g.jpg",
-      "posted_at": "2026-12-15T15:13:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T15:15:50.230Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:15:53.240Z",
-          "price": 1077.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3593,7 +3596,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:20:54.504Z"
+      "added_at": "2026-12-16T13:25:40.971Z"
     }
   ]
 }
