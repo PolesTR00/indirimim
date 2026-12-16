@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T14:40:51.904Z",
+  "updated_at": "2026-12-16T14:42:49.305Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lego Botanicals Kozmos Çiçekleri 11514",
+      "url": "https://onual.com/urun/lego-botanicals-kozmos-cicekleri-11514-9-yas-ve-uzeri-cocuklar-icin-renkli-cicekler-iceren-oyuncak-p-3244917",
+      "price": 403,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001746543756.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T14:42:49.305Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T14:42:49.305Z",
+          "price": 403
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
@@ -3222,23 +3239,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 2449
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fisher-Price Sevimli Dj",
-      "url": "https://onual.com/urun/fisher-price-sevimli-dj-p-3510616",
-      "price": 2299,
-      "image_url": "https://m.media-amazon.com/images/I/619W7369xsL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 2299
         }
       ]
     },
