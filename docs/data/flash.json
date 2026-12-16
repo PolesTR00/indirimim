@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T12:10:52.216Z",
+  "updated_at": "2026-12-16T12:12:50.531Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koçtaş Katlanır Kamp Masası 71 Cm Yeşil Suya Dayanıklı…",
+      "url": "https://onual.com/urun/koctas-katlanir-kamp-masasi-71-cm-yesil-suya-dayanikli-kumas-malzeme-ile-kolay-tasinabilir-p-3684037",
+      "price": 449,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001806315950.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T12:12:50.531Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T12:12:50.531Z",
+          "price": 449
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Koçtaş Katlanır Kamp Masası 71 cm Yeşil Suya Dayanıklı…",
@@ -2584,23 +2601,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 58
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Bravo Edp Erkek Parfüm 120 Ml",
-      "url": "https://onual.com/urun/prova-bravo-edp-erkek-parfum-120-ml-p-1614661",
-      "price": 78,
-      "image_url": "https://m.media-amazon.com/images/I/51Tkn8t2AQL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 78
         }
       ]
     },
