@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T15:11:01.516Z",
+  "updated_at": "2026-12-16T15:12:49.422Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
+      "url": "https://onual.com/urun/roborock-qrevo-l-pro-akilli-robot-supurge-18-500-pa-beyaz-p-3180529",
+      "price": 32499,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001653076546.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:12:49.422Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:12:49.422Z",
+          "price": 32499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA Soft Krem 75 ml",
@@ -1311,23 +1328,6 @@
         {
           "at": "2026-12-16T14:52:49.250Z",
           "price": 529
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Iceflow Flip Straw Tumbler Pipetli Termos Su…",
-      "url": "https://onual.com/urun/stanley-iceflow-flip-straw-tumbler-pipetli-termos-su-sisesi-0-89-litre-beyaz-frost-paslanmaz-celik-p-2615373",
-      "price": 1341,
-      "image_url": "https://m.media-amazon.com/images/I/61GOjEiVISL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:52:49.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:52:49.250Z",
-          "price": 1341
         }
       ]
     },
