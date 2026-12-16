@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T20:31:09.197Z",
+  "updated_at": "2026-12-16T20:32:49.166Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sirma Doğal Maden Suyu 24X200 Ml",
+      "url": "https://onual.com/urun/sirma-dogal-maden-suyu-24x200-ml-p-2173",
+      "price": 159,
+      "image_url": "https://m.media-amazon.com/images/I/71cHxHuTjHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T20:32:49.166Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T20:32:49.166Z",
+          "price": 159
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Go Toys Mini Magnetic Blok Seyahat Tipi Cep Boy…",
@@ -775,23 +792,6 @@
         {
           "at": "2026-12-16T15:27:49.557Z",
           "price": 350
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Roza's Home 6 Adet Mutfak Banyo Dolap Askılığı…",
-      "url": "https://onual.com/urun/roza-s-home-6-adet-mutfak-banyo-dolap-askiligi-havlupan-askiligi-pratik-aski-p-3267807",
-      "price": 33,
-      "image_url": "https://cdn.dsmcdn.com/ty1789/prod/QC_PREP/20251114/18/c70b4fe5-09b7-35a6-8938-e256e5584c8b/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:27:49.557Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:27:49.557Z",
-          "price": 33
         }
       ]
     },
