@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T09:57:49.379Z",
+  "updated_at": "2026-12-16T10:01:20.226Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Yedigün Portakal Meyveli Gazoz Pet 4x1 L",
+      "url": "https://www.amazon.com.tr/dp/B08Q98W5D9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 199,
+      "image_url": "https://cdn4.telesco.pe/file/PqRvuL-1OpUm94Y5ry7AfmChdZPFVnDaZ5CiqqOoRQaOCN6qltdtioaQkJtLBfbc1t0bP293BoqquSboZeyOUwcEpIYEa1P0pxxEqIEYbT1X_ALF-3DmX6RlsjGiJhT_CqCBIipiqmuNWBBB9H6tklezcKmhOvgkjJzVMfZt6enKoeRNd9VlJyozb7iYWBtEYUdrUvyZCDdweW6D2wxR3s6YFK_uPdqVfv7KyTMG1O_XTXm-waEzW_L_YHQZQ0-SgFqdgY7yKY-1WgYfjyu8kGIYlyBtyr1UPeGo7KOYrRcKnvVXwyttkpzGwOiO0w3g9yuPvNMDEKtLVybIbhQ1OQ.jpg",
+      "posted_at": "2026-12-16T10:00:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T10:01:17.206Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T10:01:20.218Z",
+          "price": 199
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Preo PTM09 1,8 LT Çelik İnox Çay Makinesi",
@@ -3424,23 +3441,6 @@
           "price": 597
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex Wondero Otomatik Temizlik Seti Yedek Mop Hediyeli",
-      "url": "https://www.amazon.com.tr/dp/B0GK9S41LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1284,
-      "image_url": "https://cdn4.telesco.pe/file/OR-Z8y-eXqEMz4aevBcyvZnN8S7ZLLE55BO1MmtYKGoCyAY8RCfO-IwmoX3_q-dUcFzlGa2ug-zOMLzYniS1ScpAqW6nDVCIs8pgb9PXUo8fjcWgGyk3zyehEqHpWiM7GeFtUFmjDABaKduMse-x-09Snm8EYSN3zMd_oVbbWYkgCbJ5uFbyHHCT6cFud7y6F99JShII0Fs_U7m1T1wGNogX_D-5hsLFVXjaB3xVS1knPuqMkuX2QDEjuzk4k0Cqaou1lX5MsBu2X128QOVgjEWBqMmD79ZQXu82GqFIvvkdBpYXTt_wqEIPVhz00wtKxq35GhEZAGGcTgtX1u7Ldw.jpg",
-      "posted_at": "2026-12-15T11:33:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:35:49.119Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:35:55.599Z",
-          "price": 1284
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3554,7 +3554,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:55:38.973Z"
+      "added_at": "2026-12-16T10:01:17.206Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:55:38.973Z"
+      "added_at": "2026-12-16T10:01:17.206Z"
     },
     {
       "store": "Hepsiburada",
@@ -3570,7 +3570,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:55:38.973Z"
+      "added_at": "2026-12-16T10:01:17.206Z"
     },
     {
       "store": "Hepsiburada",
@@ -3578,7 +3578,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:55:38.973Z"
+      "added_at": "2026-12-16T10:01:17.206Z"
     }
   ]
 }
