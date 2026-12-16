@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T12:27:50.122Z",
+  "updated_at": "2026-12-16T12:31:21.897Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T12:31:11.074Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T12:31:21.892Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Preo MM25 Kablosuz Karaoke Kule Hoparlör 10 W Güçlü…",
@@ -3434,23 +3451,6 @@
           "price": 49.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PANTENE Dökülme Karşıtı Şampuan 400 ml",
-      "url": "https://www.amazon.com.tr/dp/B08F7SGLQ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 89.6,
-      "image_url": "https://cdn4.telesco.pe/file/ky5a5P785dpou6SXGKNv2k3MIYV09qiizny64_deqEktQTboNkQQ_idqmyvldv0sSLay-PMqS7e3OGbrND6zSOOgeswoyaM5jggPbUEfaXeo8U9sVGGLAbKhXA1_xstBe8NJYqUH353gsMpJk_BzaDZbwRICeuVwl6PCuv-lAbhylT5Y7vNzY_FYgCKjaKUl0GAciyb-1VOJymlFhtiJtq6RsuTioHmQJnn2-Z8xrDW9tCceUcWr4tpHI3uZzBh_gO9gMim4j4DequuQ9AW0__1JqJwJplNVGMsYwGZAqxhMDhz9OQkpO7Wt2K7PM1P67r8auA4GCngfCusx9JMQYQ.jpg",
-      "posted_at": "2026-12-15T14:09:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T14:11:02.760Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T14:11:05.774Z",
-          "price": 89.6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3588,7 +3588,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T12:25:49.691Z"
+      "added_at": "2026-12-16T12:31:18.884Z"
     },
     {
       "store": "Hepsiburada",
@@ -3596,7 +3596,7 @@
       "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T12:25:49.691Z"
+      "added_at": "2026-12-16T12:31:18.884Z"
     }
   ]
 }
