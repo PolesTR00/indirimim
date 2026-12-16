@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T07:01:14.344Z",
+  "updated_at": "2026-12-16T07:05:44.051Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Preo Pn06a Ayaklı Vantilatör",
+      "url": "https://www.amazon.com.tr/dp/B0FWW1NMRC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 347,
+      "image_url": "https://cdn4.telesco.pe/file/LRCRQEAJesyBG4y0ZDhmkDYOf2iLIFgn0pjRNOpZdVJ3hbVt7r14-GBa2rOMN2deuNhJA2pHy79ZtxHR8XJ2KN0tf2r_cXMc_VJ_p0xw3ZLi-RoHgMRRNss6i8KZBER06KO5o97vcUNGITpC6OR1bVQvr4UbuIvVDiFsXH0ogIycxzOojgJUNGPuKrfZI1wRuiXZUeaORIePAsbtsMHOZzj2vqWD5wZ03DwEPxvL4WIvTNpDnb1oUGl31xgeXND-C7wLLnccKLWxsISgnjxiUioIB9Ov8W6Q_-1l04m8Tg1Ip30Nt_QzW_yGKY_szeLJoEVbkV_a3at4Y7gbfvtrZQ.jpg",
+      "posted_at": "2026-12-16T07:02:42+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T07:05:37.754Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T07:05:44.044Z",
+          "price": 347
+        }
+      ]
+    },
     {
       "store": "amazonozel",
       "title": "Yudum Yudum Egemden Yumuşak Lezzet Sızma Zeytinyağı…",
@@ -3422,23 +3439,6 @@
           "price": 72
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Esmer Köftelik Bulgur 1 kg",
-      "url": "https://www.amazon.com.tr/dp/B08QKQCC5W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39.56,
-      "image_url": "https://cdn4.telesco.pe/file/AuAmwfnw6FHmFLZUOyu5Y2fJnLK1Lir84Q-bmbp5eF--DTk7Tm3BshcfGl4d_iFhcZ_z8VjPuOTjl8IMzOJydFLyVK-x2jmqxCd_-bO-soJTTDwUtUs5BepBA9hkWNbUyU446-mPklP-PurShxg0GCsZ74hzod8UESpQN0camVBA7yX5wrYcS2VTi8JzRfDw_LRKZPcLg_QQkV_p8LeaQLHLJpivMQJNV0-QSaJT7Fv-io9ZZFV7u663QqAPbcnfYEhSEx2sg5mNi3EkeZoPwGHJsg_57urTiYDm6ex_wkNRGgcGE2DPGfKHdHd12qoiFbaMthVSfL6j2O-f4tSjXg.jpg",
-      "posted_at": "2026-12-15T11:07:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 39.56
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T07:01:11.323Z"
+      "added_at": "2026-12-16T07:05:41.029Z"
     }
   ]
 }
