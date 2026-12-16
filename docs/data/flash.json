@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T14:21:00.722Z",
+  "updated_at": "2026-12-16T14:22:49.280Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Schafer Ada 4 Parça Büyük Boy Çaydanlık Inox Malzeme…",
+      "url": "https://onual.com/urun/schafer-ada-4-parca-buyuk-boy-caydanlik-inox-malzeme-ile-kalabalik-aileler-icin-ideal-p-2768126",
+      "price": 1323,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001739082757.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T14:22:49.280Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T14:22:49.280Z",
+          "price": 1323
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Karaca Cam Inox Bitki Çayı Makinesi Ve Su Isıtıcı…",
@@ -3134,23 +3151,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 2299
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Addis Ababa Coffee",
-      "url": "https://onual.com/urun/addis-ababa-coffee-lemmu-blend-dark-roast-sert-icim-1000-gr-v60-hediyeli-p-1484982",
-      "price": 459,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001336153045.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 459
         }
       ]
     },
