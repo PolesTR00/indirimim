@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-16T16:01:27.342Z",
+  "updated_at": "2026-12-16T16:02:49.515Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Adidas Adistar Control 3 Unisex Kahverengi Spor…",
+      "url": "https://onual.com/urun/adidas-adistar-control-3-unisex-kahverengi-spor-ayakkabi-hq2723-kahverengi-p-3699383",
+      "price": 2500,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/01/54/14/89/IMG-1345126571589345994.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T16:02:49.515Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:02:49.515Z",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Shelly Wellsoft Tv Battaniyesi Kiremit 140X190 Cm",
+      "url": "https://onual.com/urun/shelly-wellsoft-tv-battaniyesi-kiremit-140x190-cm-p-3757153",
+      "price": 347,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/11/64/03/02/IMG-2975331889325558686.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T16:02:49.515Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:02:49.515Z",
+          "price": 347
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Dyson Hushjet Kompakt Hava Temizleyici Siyah",
+      "url": "https://onual.com/urun/dyson-hushjet-kompakt-hava-temizleyici-siyah-turkuaz-p-3530591",
+      "price": 14499,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/01/69/26/42/IMG-1531167171647225814.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T16:02:49.515Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:02:49.515Z",
+          "price": 14499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Razer Goliathus Mobile",
@@ -1480,23 +1531,6 @@
       ]
     },
     {
-      "store": "Hepsiburada",
-      "title": "Karaca Teri 6 Kişilik Desenli Kahve Fincanı New Bone…",
-      "url": "https://onual.com/urun/karaca-teri-6-kisilik-desenli-kahve-fincani-new-bone-malzeme-90-ml-12-parcali-renkli-set-p-3563335",
-      "price": 529,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001565976727.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:57:49.510Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:57:49.510Z",
-          "price": 529
-        }
-      ]
-    },
-    {
       "store": "Amazon",
       "title": "Mr Muscle Lavanta Kokulu Konsantre Yüzey Temizleyici…",
       "url": "https://www.amazon.com.tr/dp/B088L5JZWR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
@@ -1799,40 +1833,6 @@
         {
           "at": "2026-12-16T14:52:49.250Z",
           "price": 3199
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Wendore Komşu Çatlatan Sihirli Küre Ve Tüm Koku…",
-      "url": "https://onual.com/urun/wendore-komsu-catlatan-sihirli-kure-ve-tum-koku-makinelere-uyumlu-genis-alan-koku-makinesi-parfum-p-3755267",
-      "price": 62,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003183187412.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:52:49.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:52:49.250Z",
-          "price": 62
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo Loq Ryzen 7 250 16Gb 512Gb Ssd 15.3\" Wuxga…",
-      "url": "https://onual.com/urun/lenovo-loq-ryzen-7-250-16gb-512gb-ssd-15-3-wuxga-165hz-rtx-5050-8gb-gddr7-freedos-83tn0097tr-p-3536740",
-      "price": 63187,
-      "image_url": "https://m.media-amazon.com/images/I/7121xFx5n1L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:52:49.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:52:49.250Z",
-          "price": 63187
         }
       ]
     },
