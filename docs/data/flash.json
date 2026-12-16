@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T11:35:52.361Z",
+  "updated_at": "2026-12-16T11:37:49.884Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aydın Ticaret Ecotape Şeffaf Koli Bandı 45X100 6 Lı…",
+      "url": "https://onual.com/urun/aydin-ticaret-ecotape-seffaf-koli-bandi-45x100-6-li-super-kalite-renkli-paketleme-icin-p-283292",
+      "price": 262,
+      "image_url": "https://productimages.hepsiburada.net/s/26/424-600/10169769689138.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T11:37:49.884Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T11:37:49.884Z",
+          "price": 262
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aydın Ticaret Ecotape Şeffaf Koli Bandı 45X100 6 Lı…",
@@ -2476,23 +2493,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 78
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Temizlik Bezi Renkli-8Li",
-      "url": "https://onual.com/urun/temizlik-bezi-renkli-8li-p-31791",
-      "price": 84,
-      "image_url": "https://m.media-amazon.com/images/I/71Ri3+zItNL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 84
         }
       ]
     },
