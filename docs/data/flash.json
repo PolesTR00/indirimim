@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T19:35:46.366Z",
+  "updated_at": "2026-12-16T19:37:48.983Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su 6X1,5 L",
+      "url": "https://onual.com/urun/hayat-dogal-mineralli-su-6x1-5-l-p-3476264",
+      "price": 80,
+      "image_url": "https://m.media-amazon.com/images/I/61LH9TroacL._AC_SL1000_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T19:37:48.983Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T19:37:48.983Z",
+          "price": 80
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Baseus GoTrp DP1 C+C 30W Arç Şrj Chz-Syh",
@@ -775,23 +792,6 @@
         {
           "at": "2026-12-16T15:22:49.673Z",
           "price": 27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nıvea Men Erkek Pump Sprey Deodorant Fresh Active 75Ml",
-      "url": "https://onual.com/urun/nivea-men-erkek-pump-sprey-deodorant-fresh-active-75ml-ter-ve-ter-kokusuna-karsi-48-saat-koruma-p-2053211",
-      "price": 67,
-      "image_url": "https://m.media-amazon.com/images/I/616nhwT7hCL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:22:49.673Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:22:49.673Z",
-          "price": 67
         }
       ]
     },
