@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-16T11:32:52.783Z",
+  "updated_at": "2026-12-16T11:35:52.361Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aydın Ticaret Ecotape Şeffaf Koli Bandı 45X100 6 Lı…",
+      "url": "https://app.hb.biz/GQ0p9PPvVO1N",
+      "price": 262,
+      "image_url": "https://cdn4.telesco.pe/file/MDlmMYw7ONw4yBSLiloCiiCRdETYGJicKc5EZt9p9bL8u6wdIQrWoWfAD2hRkahw0B24nc5BqLxATrvfS3kJOAzaciSrM3Hn2PSi7ilMRvGud9o_MfB84C00eg3g4EqyO8jtHQEPcSjYbNzir1KDLn-Pt3qwEfEOSMDTzKiQZ_9NIzPkX0GiwHej41mp4LASTvSr--Mss4q2zB0kTRVv9HiDM0qrtiC3djWD18_FVCgsIWkWMILMb3QrAoD3mKbxx3k7o6eo5jl0__DD13pTXXFPCWh1nFkPVIfi716CYZCkeI15zkRf_V0djgUncohj4GyzP2tPA7eA7GEDrmGYKg.jpg",
+      "posted_at": "2026-12-16T11:34:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T11:35:49.347Z",
+      "coupon": {
+        "code": "SAYFA75",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T11:35:52.356Z",
+          "price": 262
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Palamidas 5 lt Özel Harman Soğuk Sıkım Naturel Sızma…",
+      "url": "https://app.hb.biz/EGRe2ZuQ1LXK",
+      "price": 1469,
+      "image_url": "https://cdn4.telesco.pe/file/XjBKViTcuKmewWKXuB5yZaKGjP81sa2qAYkx50m92p_GJAVAw1NJrXnCoX7G3h-M0eM1umORw41TOrw8o0LA-yryhG-MnPBmFPCVz3dVDJSGCo-k_z1MnU5qZ-JikhDXDrTihTU1UqzrFy2wleYhq75uUZB73O1Rdc3X6F-C2EKxUvMecR-VmmARDnNGDAK_YE0cjqW9anBFvuF5fn09koUJ8MeRUzPsoWHYryEYHQGwK8NQImapQs1pwLaIgbRApXC-T9frD9qC71-HDkd8yCWQTgysCD7pawl124BTUy3m0MLlwJyvEh9WLbyEeQl0dVpF_W526nyHGE-4CalCEg.jpg",
+      "posted_at": "2026-12-16T11:35:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T11:35:49.347Z",
+      "coupon": {
+        "code": "PALAMIDAS400",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T11:35:52.356Z",
+          "price": 1469
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Anisah Coffee Extra Aroma Espresso Çekirdek Kahve",
@@ -3408,40 +3448,6 @@
           "price": 143.78
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Sporcu Kapak Su 12x750 ml",
-      "url": "https://www.amazon.com.tr/dp/B0BWYP7XXS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 159.9,
-      "image_url": "https://cdn4.telesco.pe/file/bHY1CQxh1Bmibt4cj65tURv8qm9ITOABl9HXXceQLE_EsEYxLCUtzF4upM8xHczQ9a72iRa20aSyRWOmAGWdUVRxxmItvlUAv5rq6zq62ZaWEtpuNiNMzqzy4EUhFe4u-2c0Qa0iknnQ5qkyukbyB9Yk-CojR2_maLbMX1VSVZMPvpX4vTgRZ3S1jprT8WFIvHwrJHlBc8gLjgubcHy1rj8b0guHaN41QVpDBFSSLqiDMAZXuEVxrRMSFkuVA1uJFUCRnGOj3mWk1HBNEUewD7gXJiJeGWBePwGNz8OGD2u3NEwgi4yIfo1RdA-JIS9q6Uz3YIAN0MvEwghvBsjJTQ.jpg",
-      "posted_at": "2026-12-15T12:36:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:40:52.064Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:40:55.072Z",
-          "price": 159.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lotus Karamelize Bisküvi 156,25 Gram",
-      "url": "https://www.amazon.com.tr/dp/B074P71NV6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 247.71,
-      "image_url": "https://cdn4.telesco.pe/file/lz8teig55ehLr58rm8GbuM47S8z2riQ1w5TIk_PIGwkgmwZwSWmszdJMTRmDvws3ttab4imnvAjrGWngWhHZsw-yTwLjbIMeQen6tBvCB7Dd82uleRP9HQIaDRz0_C5L8jJug41_SrNAzOdpBLS-8TbUR6v5Vwyf3RZtGaIfHc8mBN58RN3hoNo0bt2yWFAXI2ycXeWXiPp1dSFupo5QIphCTiVUnYQlJupWkIQZKF6rl5Z7GV7unUjPJ8Jr_5U8hcI2c8FYlap2aJWBXvjGWR3VWHv9A7PUuJnovRUzIfJ6qmcgWjO1B2Lmz10D0wGZ7Z_sneczLbsJ9uARKBdKbw.jpg",
-      "posted_at": "2026-12-15T12:36:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:40:52.064Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:40:55.072Z",
-          "price": 247.71
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3571,7 +3577,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:31:04.975Z"
+      "added_at": "2026-12-16T11:35:49.347Z"
     },
     {
       "store": "Hepsiburada",
@@ -3579,7 +3585,15 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:31:04.975Z"
+      "added_at": "2026-12-16T11:35:49.347Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "GLAM150",
+      "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
+      "url": "https://app.hb.biz/QdBd0mkWuqg2",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T11:35:49.347Z"
     }
   ]
 }
