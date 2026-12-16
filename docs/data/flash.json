@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T13:08:27.595Z",
+  "updated_at": "2026-12-16T13:10:54.934Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
+      "price": 379,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
+      "posted_at": "2026-12-10T15:01:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T13:10:44.158Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:10:54.928Z",
+          "price": 379
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
+      "price": 204,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95.jpg",
+      "posted_at": "2026-12-10T15:01:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T13:10:44.158Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:10:54.928Z",
+          "price": 204
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
@@ -3406,46 +3440,6 @@
           "price": 532
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
-      "url": "https://app.hb.biz/OU8zJB8GnHIi",
-      "price": 329,
-      "image_url": "https://cdn4.telesco.pe/file/PXafQ4tj947Ex--UO9P1un52MyVVjatN0bn3o75Qw75yVRYI5_amiHOg_Fzj2GiyzHNrGpvLX4koGCvOgL2IASnGRaWtHdakOELh4H1ji7SdoD9_6Rs_ntx6VIgz6pLSnY04NWa-LbgSonluBDg9KS6bEN2hQzKwFgixdkYXd44Gp6OURuLAE2HLdc4Ce7WufxVvGPviwjs2funF_jHewUyljDk7dAI6aohUbWFlKQgEqSH4k-MTXhwNuFH0OohG_YxzY9LOhGSG6dXbRfBKOMX1G7i-TSUsz-VimramLzNWxJJH2JfaMJcj6PEIXZPZRO8N4FkBK9auNXXIg-xN6Q.jpg",
-      "posted_at": "2026-12-15T14:43:28+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T14:46:26.424Z",
-      "coupon": {
-        "code": "PREMİUMGIDA100",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T14:46:33.056Z",
-          "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Addis Ababa Coffee",
-      "url": "https://app.hb.biz/nCmGOa2xIEn5",
-      "price": 459,
-      "image_url": "https://cdn4.telesco.pe/file/lel607PU0QkrIN4Koq23HthvFlAHHFrsonKj8aVbA-yLxyqcq73x-jLxiUnweR4cHrHJUXullWvs4aYD-sSxzjZp82asgGrti4U9OczKu9g1YAZWZDPyCxG1500om7ehiu3N4tvx76z24lYIRO3pJdyGtK-3Wl85hNp06PHeJja0Oa7VVs291xxabpw9Xhsf4RxgHX4bElFOg1MTgmibC5tordWxmD_Lv2eKudVyN3MGDCAW3tGAnhw0OTqJG53Jqv7jNhqm8MSB1VKtS_Nw6gqBIGXs260qIENt8ZaeGJ3hV2R-fqn4CcXr7Rjt_bUw4du9hCPqZEGxWzG1wiuuhA.jpg",
-      "posted_at": "2026-12-15T14:37:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T14:40:55.680Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T14:40:58.695Z",
-          "price": 459
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3592,6 +3586,14 @@
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
       "source": "telegram:firsatz",
       "added_at": "2026-12-16T13:08:24.576Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "YUMMY100",
+      "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
+      "url": "https://app.hb.biz/DJyWkNb1tzWi",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T13:10:51.916Z"
     }
   ]
 }
