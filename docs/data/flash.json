@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T07:15:57.174Z",
+  "updated_at": "2026-12-16T07:20:50.147Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE GAMING A18 Slim Gaming Notebook",
+      "url": "https://www.amazon.com.tr/dp/B0HFKHSHNP?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 84003.75,
+      "image_url": "https://cdn4.telesco.pe/file/CGY4iHSDKdstVJacAVWeFHeeLbYs0NS6qehEr8NHJ1AcoNbgCgFRHQnpR0ZZkeOb_OGH_bKWy5UOhP9nUyP8EUyLUYx89PLQ4snTwk8dMnpG9iZ8405PN9b-AMWgwVP9WgejkG2w_WsOCqUTHJ-42_OiUviqILF_qV8OMVfz4PpmXh7zvEwnQJQfduTO8o425eVeKF8z5UkjjwlEoy5e2cyJqeBDorIotT9g_RJq0-bXAOAhmQHvERU3WP8yOs_OZ3oPguAikAxGQUpZfJviyd0jAIstLLLuueNxqdCwAaxsmg6G-NpgbywcuQiifEpolvA78yPJWDOPLCwPvq-mNQ.jpg",
+      "posted_at": "2026-12-16T07:16:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T07:20:47.132Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T07:20:50.142Z",
+          "price": 84003.75
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Preo Pn06a Ayaklı Vantilatör",
@@ -3422,23 +3439,6 @@
           "price": 45.86
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "komili 1878 Rich Aroma Nourish ve Relax Kalıcı Parfüm…",
-      "url": "https://www.amazon.com.tr/dp/B0D547VW4J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 72,
-      "image_url": "https://cdn4.telesco.pe/file/NQNOHZwkaGGwWOUMqR-fDMIGSZoYPIN3s2wOr9Mx0YonbLz8Rd-wds4UOpA5cqx_MAdncgBeq8AMQCBSM0RYssZwVNrhcpPbDzNLk-ClWzPaio7zLFGWLsJrgdAMxrH9osADfaQmlFsSbi7cYi_Z1Rsn9dbNppP3ZspFxNYq13wyVE3fR_E3eb2Qp7vvNOXFDmuftK7cz84nxBy7P1oOVj8s0lg-iCiRh4YKKtyi60wyB5z3kj2OYz-XqUA_6TN6h2_Hwut7CswxlmzbFiqskl28msEXv0dGUqlkeYykoee8h2K6qezFi2MMtzfRxvbWO_whf9U1g8pOnOZGnpbKrw.jpg",
-      "posted_at": "2026-12-15T11:07:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 72
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T07:15:54.151Z"
+      "added_at": "2026-12-16T07:20:47.132Z"
     }
   ]
 }
