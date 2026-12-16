@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-16T15:12:49.422Z",
+  "updated_at": "2026-12-16T15:15:56.416Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
+      "url": "https://app.hb.biz/GLrcZXpF99iZ",
+      "price": 32499,
+      "image_url": "https://cdn4.telesco.pe/file/fvzbSQfDM8Qgi9QxbymZpWhJaneXeXT_5EEg3MxGeVM4rM5QHOlPgi-kxHqa5x8rS-TD_K6q_-EMXbiUU54XmheFaOvtN6t0YmzPvp5TVPXGh38fVltKkjl28SBYxsKl1Au4SSDYIJ9Y-zwMCFDG1yf08ff08ZWX0L3qYspx71yhfuIwuelqifoQV6oo6FL8kmcEVv9NiiI8JIr1KVw43o9oJG47PPYfTdlTcsGbG4tWIkFeYI_k4LqJz17lxFHUJhqgNGkHHqT2DNECLC0fx7U_lMoqOK3jCDrrZS-kQXWdxvLgDR_URqloUhrSlJWibVsVyndxHNM4E2WDIqBWdw.jpg",
+      "posted_at": "2026-12-16T15:13:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T15:15:53.397Z",
+      "coupon": {
+        "code": "ROBOROCK1500",
+        "text": "uygulayın ve ödeme aşamasında Visa kart bilgilerinizi girin"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T15:15:56.410Z",
+          "price": 32499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:15:46.050Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:15:56.409Z",
+          "price": 1290
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
@@ -3396,40 +3433,6 @@
         {
           "at": "2026-12-16T08:41:27.785Z",
           "price": 67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nıvea Soft Krem 75 Ml",
-      "url": "https://onual.com/urun/nivea-soft-krem-75-ml-nemlendirici-bakim-kremi-yuz-vucut-el-jojoba-yagi-ve-e-vitamini-ile-cilt-p-3477294",
-      "price": 30,
-      "image_url": "https://m.media-amazon.com/images/I/51cNVZZ7uoL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 30
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Robo Şarjlı Yemek Termosu",
-      "url": "https://onual.com/urun/robo-sarjli-yemek-termosu-p-3438901",
-      "price": 1652,
-      "image_url": "https://cdn.dsmcdn.com/ty1955/prod/QC_PREP/20260909/11/cf19aeef-621f-336d-bd83-7392217b62fd/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 1652
         }
       ]
     }
