@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T23:56:35.902Z",
+ "updated_at": "2026-12-16T01:19:53.281Z",
  "mk_at": "2026-12-15T23:56:35.902Z",
  "official": {
   "netflix": {
@@ -48,7 +48,7 @@
      "price": 199
     }
    ],
-   "checked_at": "2026-12-15T12:38:13.630Z",
+   "checked_at": "2026-12-16T01:19:53.281Z",
    "how": "bot"
   },
   "youtube": {
@@ -94,7 +94,7 @@
      "price": 149.99
     }
    ],
-   "checked_at": "2026-12-15T12:38:13.630Z",
+   "checked_at": "2026-12-16T01:19:53.281Z",
    "how": "bot"
   },
   "prime": {
@@ -129,7 +129,7 @@
      "was": null
     }
    ],
-   "checked_at": "2026-12-15T12:38:13.630Z",
+   "checked_at": "2026-12-16T01:19:53.281Z",
    "how": "bot"
   },
   "ssport": {
@@ -146,7 +146,7 @@
      "note": "Aylık karşılığı; yıllık tek çekim 2.799 TL"
     }
    ],
-   "checked_at": "2026-12-15T12:38:13.630Z",
+   "checked_at": "2026-12-16T01:19:53.281Z",
    "how": "bot"
   },
   "disney": {
@@ -2079,8 +2079,7 @@
  "log": [
   "resmi fiyat netflix: sayfada fiyat bulunamadı, eski değer kaldı",
   "resmi fiyat youtube: sayfada fiyat bulunamadı, eski değer kaldı",
-  "resmi fiyat prime: sayfada fiyat bulunamadı, eski değer kaldı",
-  "Hesap.com.tr /ilanlar/amazon-prime-hesap-satin-al: HTTP 403 — site isteği engelliyor"
+  "resmi fiyat prime: sayfada fiyat bulunamadı, eski değer kaldı"
  ],
  "pages_at": {
   "https://hesap.com.tr/ilanlar/hbo-max-hesap-satin-al": "2026-12-15T06:35:31.361Z",
