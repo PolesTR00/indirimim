@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T14:35:49.576Z",
+  "updated_at": "2026-12-16T14:40:51.904Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
+      "url": "https://yakaladin.com/firsat.php?id=20261214221906-c35e447f",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214221906-c35e447f.jpg",
+      "posted_at": "2026-12-14T22:19:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T14:40:41.608Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T14:40:51.898Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Steelseries SteelSeries Rival 3 Wireless Gen 2 Gaming…",
@@ -3435,23 +3452,6 @@
           "price": 579
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo LOQ Ryzen 7 250 16GB 512GB SSD 15.3\" WUXGA…",
-      "url": "https://www.amazon.com.tr/dp/B0HCZ4NQ68?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 72419,
-      "image_url": "https://cdn4.telesco.pe/file/aEq0HNPCSbEgqdMJpb3vXCfmMHC9ZA9axubbWPSNNzoWiSXVgv0cDBRChppd9uvEJJJuev8dCa_SVNIw_51ON4varokzIHaeisHNx-G-T3pt4NpPHwk-M6L6IYOC-q3mDoQFdNkNMoCcbpb7eO7HHBnlBdsoo89lBMHOlu0gCJpP9BQSnH-26_DXui7DFotVMoPLU8i3l3NEAp_NcrutOuX0yy0eDFtwVB7ROj6ehwz0r-HTEEGZ9neG7CXu5Y6kBDywcbWjgC0GcIpZCkWDV92rvoOU1LPvoaxyUjEwPHEfpYHfosyT0tzfJ2VKhqKRvn71GXvJEFbBevNRIyncUQ.jpg",
-      "posted_at": "2026-12-15T16:00:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T16:05:41.395Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T16:05:44.409Z",
-          "price": 72419
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3605,7 +3605,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:35:46.562Z"
+      "added_at": "2026-12-16T14:40:48.888Z"
     },
     {
       "store": "Hepsiburada",
@@ -3613,7 +3613,7 @@
       "text": "Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/2InivqFnvafR",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:35:46.562Z"
+      "added_at": "2026-12-16T14:40:48.888Z"
     }
   ]
 }
