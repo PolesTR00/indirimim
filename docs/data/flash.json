@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T04:20:56.461Z",
+  "updated_at": "2026-12-16T04:25:47.881Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bose Smart Ultra Sinema Sistemi,Dolby Atmos,Black",
+      "url": "https://www.amazon.com.tr/dp/B0CD2RCML4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 54900,
+      "image_url": "https://cdn4.telesco.pe/file/SrjGed4bnAhjg0sZdNB43tqcPwdw_SQ9ppCVxrEcBBjYoLxeg2grfbw0LoCmiCQh5ual2Bvu1PbqWgP7GDDmX_6SgTWiCA00fPXL3DPYLS3oRB-TB7HZcaya_ezkOgzNCAF8hpYAuBSRF3xTrZxPES5grwEClCeIBIIOyYSj1U5e26GMQ-x4ktM6JsjfYYluppaDTatQES8sfPjjSIMB7wOAu1jXqMGB9SfpSebqZ3lSb69vLSeEgqKHzksCqeLwlSIdi3zs2c4QgTHs15Bbf8ujf3r2fw-dG3f5gfmC31ZBAgkK9xB-DadWYWfMzjn1gfna0-avTmix50OgcuabDg.jpg",
+      "posted_at": "2026-12-16T04:24:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T04:25:44.871Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T04:25:47.877Z",
+          "price": 54900
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -3422,23 +3439,6 @@
           "price": 85.48
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Himalaya Yoğun Nemlendirici Dudak Kremi",
-      "url": "https://www.amazon.com.tr/dp/B07Q88B9R5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 45,
-      "image_url": "https://cdn4.telesco.pe/file/aEOixwjNlI0OeFFBkb7r8KJRwdwjASHlcH1H-Id4H11zxV-jY6xn6wYiykIYPkrTJUaq5imqDESTvbMx_nL7B8hyYVblU08BbnhK2LRz7EIxDQv9d1t8UkzxbH0qagAaw0m2Lze3Z5j0IMimBghb6C9-Lt5bPWDmSmbcQ0em0GaS6mV25RPKQQwMmu5nG_MuaU8bE9C5op1xojq83uMm83fyU4VrfJnpoRWoHsTesIy7Trq4tDvHMiBkOfZOPmqC102BeJzoCgV99DITpT5Glu1T1cXcMfy9UkKDaiI-_FTSl5pUdZdm4qrPLgrKhdH3kxpKrbvcjcdnGtmhykTJog.jpg",
-      "posted_at": "2026-12-15T11:08:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 45
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T04:20:53.441Z"
+      "added_at": "2026-12-16T04:25:44.871Z"
     }
   ]
 }
