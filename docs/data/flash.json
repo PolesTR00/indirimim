@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T20:40:53.482Z",
+  "updated_at": "2026-12-16T20:42:49.470Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Raid Sinek Öldürücü Sprey 300 Ml",
+      "url": "https://onual.com/urun/raid-sinek-oldurucu-sprey-300-ml-sivrisinek-ve-karasineklere-karsi-p-57597",
+      "price": 54,
+      "image_url": "https://m.media-amazon.com/images/I/61zb9JEcRkL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T20:42:49.470Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T20:42:49.470Z",
+          "price": 54
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Raid Sinek Öldürücü Sprey 300 ml",
@@ -809,23 +826,6 @@
         {
           "at": "2026-12-16T15:31:29.377Z",
           "price": 36.63
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
-      "url": "https://onual.com/urun/my-story-lastikli-carsafli-cift-kisilik-nevresim-takimi-monblue-p-3757146",
-      "price": 397,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000975708930.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:27:49.557Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:27:49.557Z",
-          "price": 397
         }
       ]
     },
