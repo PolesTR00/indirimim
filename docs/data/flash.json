@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T16:12:49.605Z",
+  "updated_at": "2026-12-16T16:16:01.412Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Aquablock Yüzey Temizlik Havlusu 30 Yaprak",
+      "url": "https://app.hb.biz/f64ujZicesGN",
+      "price": 54,
+      "image_url": "https://cdn4.telesco.pe/file/Wwq2d_plzyCTWLqHh5Pk_kPDfm70R3aByGm0F62FEdOIoaMUKifL1yu8y0A7SdDVkCDXCG_Yc8ITVungPHQmnHIn5tdTjiMwitS3utSqrV_gsHixwyRff1W9M77IrncHhs-1dMl-F_MWyV3P2o4F5i4sh17KIw3uduaV8V12gcMMdchtTvaLx_LVH99dAek5RF8CAzQnxmTkAPBgkZOAWqnoGRexYq7ITXXD74H0hDKRB_PDpcS-kN3B-T6D7z-4M95VTV7RvF1yim4fEePEgUKnAsu2hVoDLeLecqZKj8sHOkMjyz2CurjoSj3aM0WRvnaVynVNlCCQIlATrIy7Jw.jpg",
+      "posted_at": "2026-12-16T16:11:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T16:15:58.396Z",
+      "coupon": {
+        "code": null,
+        "text": "2 ADET EKLE-SOLO50 KODUYLA"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T16:16:01.407Z",
+          "price": 54
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Solo Aquablock Yüzey Temizlik Havlusu 30 Yaprak",
@@ -3416,23 +3436,6 @@
         {
           "at": "2026-12-16T10:35:49.624Z",
           "price": 119
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tapo C410 2K 3MP",
-      "url": "https://www.amazon.com.tr/dp/B0D5BBZGFR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2345.6,
-      "image_url": "https://cdn4.telesco.pe/file/mCv6mv_o_prPSUZT5gu5MXG-DK-8dCSBtX6dywgbLKc3lrV0P3VjeRwT66VH14X7-Evirsdv--IQ8tw6P_I4ths2i4tbgMny7jYSul3tBjoR_pwLEkKZAcLKxkBEIvuFnONGoLmJjLX5H_2l18Tt_FM5yk9AT91fiv3gafUrsEizTfeAT5-27JxFkPBBcS1GVGmtU5p6_pH2b8W6ERecmYD2rR8OmiXT1Zs_fergnqCJaEQKb7ogsKgaEwG5jAAh_rs16wQvHg0jPIOlQpFLHh5V53WTqzADqXvbisnE3ugtQw8Wo9gQ59NgLFctq_f_gs_MpXhcWpFwdKcxjHw0RA.jpg",
-      "posted_at": "2026-12-16T10:25:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:31:04.090Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:31:07.099Z",
-          "price": 2345.6
         }
       ]
     }
