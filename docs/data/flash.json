@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T18:31:08.374Z",
+  "updated_at": "2026-12-16T18:32:49.013Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Braun Ipl Silk·expert Pro 5",
+      "url": "https://onual.com/urun/braun-ipl-silk-expert-pro-5-evde-lazerle-tuy-alma-canta-gillette-venus-3-baslik-pl5351-p-3085508",
+      "price": 18599,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001646396154.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T18:32:49.013Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T18:32:49.013Z",
+          "price": 18599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Peros 1440 ml Konsantre Yumuşatıcı Mavi Orkide",
@@ -965,23 +982,6 @@
         {
           "at": "2026-12-16T15:07:49.336Z",
           "price": 8999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Schafer Gurme 4 Litre Kuşkonmaz Ve Kızartma Tenceresi…",
-      "url": "https://onual.com/urun/schafer-gurme-4-litre-kuskonmaz-ve-kizartma-tenceresi-3-parca-inox-p-3544090",
-      "price": 1597,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001544458464.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:07:49.336Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:07:49.336Z",
-          "price": 1597
         }
       ]
     },
