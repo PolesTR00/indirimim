@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T10:32:49.441Z",
+  "updated_at": "2026-12-16T10:35:49.632Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek",
+      "url": "https://www.amazon.com.tr/dp/B07L7RCGJC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 119,
+      "image_url": "https://cdn4.telesco.pe/file/kazSeI5kcG_V4i2OYHBuseiYM4LYbGYWK4HURAyDWhznvos3_7zGyPO0eHCIoTJ28ngWeIHRlRbkpjY29MNqYb728eUhOQqTtE51RnPz2woU3vKPe6mMGa4fBf1mLb-SLirfRLJ0x0HyT7GCJJKPlEo0zQ0SLmwDeRScPcWz9BRSsOUNQZST93ZUwFO3Om5JaCUpxCA1wrbLDP60tbGHmS1mjY3W8-z1vD7W3y_9zsMWbSD0TxGSFSzcoJl56sVJyGPkhGTqwOeTySUXoWE14pQD0wpdSHMpoEiBN7nsuIXS5CRXreg0qMhYXI_BhBF7rY19sMFucRCfbhjpjwnoAg.jpg",
+      "posted_at": "2026-12-15T12:06:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T10:35:43.277Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T10:35:49.624Z",
+          "price": 119
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tapo C410 2K 3MP",
@@ -3430,23 +3447,6 @@
           "price": 105
         }
       ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Wiky Watch 4S Akıllı Çocuk Saati Pembe",
-      "url": "https://publicis.link/tek-4290-joe1had",
-      "price": 1897,
-      "image_url": "https://cdn4.telesco.pe/file/huVujttXVM21kvWZJZZwjvFFmur2N0b9vPahFHIvlnKGnIBDbpFq0nX0fCIIvBSTKECxH-PZ80e7pDcIx9BiWKtLM2gA4_FPOBpMxqrqtHBhj0jISUzutWii0wiqvteP2_k7UqDP4M-ipSvayTApOtJyhYo_dZ6g2GpksX1E4xA64CAoRKqCb-4LoKnCP3LbO_-WIoav-My5rl9ZvDJ1zZEaVq57abTtydFdw98fzC-QqJLMhrgAmP96DJ0eWKwgupZp9aHBxZSXBccLSeR4tSoh_5-edZHLob3aF0NZsf4r7UJ6fcEr-N9f7zI7KdWOzOK7l43qBAoq6FpmcBIXcw.jpg",
-      "posted_at": "2026-12-15T12:07:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:11:09.157Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:11:12.165Z",
-          "price": 1897
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3576,7 +3576,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:31:04.090Z"
+      "added_at": "2026-12-16T10:35:46.611Z"
     },
     {
       "store": "Hepsiburada",
@@ -3584,7 +3584,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:31:04.090Z"
+      "added_at": "2026-12-16T10:35:46.611Z"
     }
   ]
 }
