@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:12:49.291Z",
+  "updated_at": "2026-12-16T21:15:37.751Z",
   "deals": [
     {
       "store": "Amazon",
@@ -1128,9 +1128,9 @@
       "store": "Amazon",
       "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 ml",
       "url": "https://www.amazon.com.tr/dp/B0FZWGZPSW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 86,
-      "image_url": "https://cdn4.telesco.pe/file/TClys6sAPtNbrJla6UHoXbUbPu1UNf7-1IOJ1N2ZlgjhINVVawsv1lbvrlAgKQnZr342OO4oNykQJCa-2JL1MoBDqoPTFFPivx0Zp6w3IvIfjXOCj0KhBffy5txeFzCu-ea9X_ZI3OZ7lDUDuN63zKfI-I_epHS1qC_LwhSdvssoAo75MB0bsTPKVb1KACQ7tJIv6n4HV-eh6R1rbyZ2dsUdmyxqnbTUp1cAWasU30n_tH1AjJNwdcLkznvjlqEjlls2BxWrzKJItNuecDx9SA3qO94BsO8rKXMWzLTivc6vGX5tN1h3beBvNcmkJYGSl1thGGNY_-1Djc_AlDJM3w.jpg",
-      "posted_at": "2026-12-15T20:48:14+00:00",
+      "price": 77,
+      "image_url": "https://cdn4.telesco.pe/file/WST8Yo2YwBKF1wBYEx4I0McJXnBUhHSSkeKMZcGDdV3SIN25rNRVBVNnCivwNEVwO11f8ACatOAkmXiyKEqtI6X1kPFIJYk7I6MfegSigAjn8O6WiSJD41Ai4Nx381_x3miMCUQfasmFsXJrdgdIAKuwQRaPSTPKZ7jsZ34009BX_OpLuqaRAL_f-ZUf4kgOCRzgJxAK2K7IHAIEHUgBoKABUqpdRUzYkSFDBDNxLQZ9CAL0pQygOTznhj-boeB3jhPk5V76q9rK0KP_9Xcyg3_gYWqAaBOCC55Xz_rGm7NZxDsUE2TSPqbVfthYOGTFTcmoqzat4bN9jWSx4c6cbg.jpg",
+      "posted_at": "2026-12-16T21:14:32+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-16T15:05:45.896Z",
       "coupon": null,
@@ -1138,6 +1138,10 @@
         {
           "at": "2026-12-16T15:05:52.287Z",
           "price": 86
+        },
+        {
+          "at": "2026-12-16T21:15:37.746Z",
+          "price": 77
         }
       ]
     },
