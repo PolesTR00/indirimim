@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T20:35:51.762Z",
+  "updated_at": "2026-12-16T20:37:49.035Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Spigen 30W Usb-C Ultra Mini Hızlı Şarj Aleti Pps Super…",
+      "url": "https://onual.com/urun/spigen-30w-usb-c-ultra-mini-hizli-sarj-aleti-pps-super-hizli-sarj-gan-pro-isi-dusurucu-guc-adaptoru-p-2097442",
+      "price": 329,
+      "image_url": "https://m.media-amazon.com/images/I/41lOq3fDvaL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T20:37:49.035Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T20:37:49.035Z",
+          "price": 329
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sirma Doğal Maden Suyu 24X200 Ml",
@@ -775,23 +792,6 @@
         {
           "at": "2026-12-16T15:27:49.557Z",
           "price": 397
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Waldern Luxury 120 Cm Yeşil Yılbaşı Çam Ağacı",
-      "url": "https://onual.com/urun/waldern-luxury-120-cm-yesil-yilbasi-cam-agaci-dayanikli-plastik-ayakli-sik-ve-uzun-omurlu-dekoratif-p-3757145",
-      "price": 350,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003190714678.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:27:49.557Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:27:49.557Z",
-          "price": 350
         }
       ]
     },
