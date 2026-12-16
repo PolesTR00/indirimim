@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-16T13:17:49.357Z",
+  "updated_at": "2026-12-16T13:20:57.526Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Melwiss Chocolate Sütlü Tatlı Sosu 330 Gr",
+      "url": "https://app.hb.biz/UpDSqcuOMBvm",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/VopeErgRxIbLLAO9746U9d3IBFTLyzMbIHVe9A0XsZMCl0L6gRrRYE5FBof6_ScI0k9k7i0zw3bkPEyGrnb4ghjF8M84EMN1YIQH7uqfeu-5V3C1HF2suYB58l1UPJ8hTHHG7KxtgnwRKm9RG0ftGbhgH2ycP8xdbGp71BBAZkgdTjJMeUw87rEgMLdWQ0t6roaNFLYc4ivxAj9M7OzAcDXwzpuwqCFOZ1uuYvo2QHW4BuPNZtXUksXZ6Gxm-Rsk3fHlkYWj-qOwzOqu89DG0Hd1icwttAd-5sFdcjTLTkbnOfe7HTZ-FHob39BJl2pVLcMef-3hJDekR_Id_dS2ng.jpg",
+      "posted_at": "2026-12-16T13:17:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T13:20:54.504Z",
+      "coupon": {
+        "code": "YUMMY100",
+        "text": "kullanın 2 adet ekleyin Hepsiburada (Satıcı : Melwiss Chocol"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T13:20:57.518Z",
+          "price": 330
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "RBT Tecnum ID-500 Darbeli Matkap 500W 13mm Anahtarsız…",
+      "url": "https://www.amazon.com.tr/dp/B0FCNHKJCJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 532,
+      "image_url": "https://cdn4.telesco.pe/file/Slq5oPh9DpNGOfLHHIzfNQeNoJfFykhB6--HWh2W5qJiQkG_ocKGzz6J2bzgf-98v3XFPE5xWb7FiVqTq8W5mJeD-hOvP6foL4hR2NOZ0SUTmpSd6It0V1HRYNzr4FDKhqZfE2a8vea76Sdm8T4F5btAk32rRP0cB2VZpYb3gYw5jqCQqXUtQ5Ybgdfe_gV55QrZpiWfINrqH3IZYnsn87clYgblUMRlWZa93HXdYDc0453LXeyQLnJKvhHrqInPwJN7Ek09SdCplZBP2QzO6SImOuwA5tip7SsZWl2_Jq2rW7lg5MJvXoiqgjdMgQb38lkApFymkeVNg05kPRnlnA.jpg",
+      "posted_at": "2026-12-15T14:47:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T13:20:51.059Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:20:57.518Z",
+          "price": 532
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Polaroid Unisex güneş gözlüğü",
@@ -3403,46 +3440,6 @@
           "price": 1077.9
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kiwi KCC-4317 Kiwi Koltuk ve Halı Yıkama Makinesi 450…",
-      "url": "https://app.hb.biz/YhvGGI2rOCBY",
-      "price": 2449,
-      "image_url": "https://cdn4.telesco.pe/file/aUg1hj-z-YvbvWJso9WcW0Q_XaHKb4z6ZtH30SHUxD7mqSq60qIfeFZ_vry8z5ZPBl1mGjxqnlYt7nEOyYfX3SvN_TIQGFHkTf39z0n_ifACB8MLGd6O4kTJwM76tcu4uL88hhldGmCYY_vZYty7fZeH_6LEoX939NMaBvVaiTloPmWR0-loFfOw2Aygre3X-e-8wIlB2n4puFOysJGUbNq-4XrkW5dSv_wmbs9IhVSqOM3rzT2olio5JqB9DuC_89-YzzNL6Clph2Zo_XY-sC3iVKQQYnm9wQWD6hLOE9JMwplD8oLCropnq05QjoIphCLJO7eKxxrsDi8O9bVu-g.jpg",
-      "posted_at": "2026-12-15T15:05:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T15:06:04.678Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T15:06:07.691Z",
-          "price": 2449
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Preo PR-85 HV Şarjlı El Süpürgesi",
-      "url": "https://publicis.link/tek-38063-009gv2w",
-      "price": 377,
-      "image_url": "https://cdn4.telesco.pe/file/hXNvCuHB71q09GwyHK6ytXC6zZyKrINOmRJxaM6mgTgRfHQev9b0m5K64soMFdo52yAiYVQOi4ORZLnxJ5mXQn76uTygn3BFboL7UWT_W55Ew7wBNPRUjS33j094STE50lkLOzCQKO_23Lfm9VieG2YgoLVFUJKpBfzv0YcAkkkWuzICIf4I3EbGxZ_I5_wmqO14sRXk3sXw-IdteWDxUiW9dsQWiWBE0rEDuotyZt_w_ZwMweseizbbSa4QzV51MZUSHU0_dec-PQV6B1DkscqOzEwWF0GJ5w5xxiZwBJaIn62GfdwXDeeuTL-xMYvcNqGN8e25iE353Mf77ZwClw.jpg",
-      "posted_at": "2026-12-15T15:00:12+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T15:01:16.900Z",
-      "coupon": {
-        "code": null,
-        "text": "Sepette %5 kuponu kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-15T15:01:23.649Z",
-          "price": 377
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3596,7 +3593,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:15:50.034Z"
+      "added_at": "2026-12-16T13:20:54.504Z"
     }
   ]
 }
