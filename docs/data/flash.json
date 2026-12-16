@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-16T16:02:49.515Z",
+  "updated_at": "2026-12-16T16:05:48.738Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Duru Saf&Dogal Zeytinyağlı Sabun",
+      "url": "https://www.amazon.com.tr/dp/B0DN1TZ54M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.5,
+      "image_url": "https://cdn4.telesco.pe/file/o9ZInEOFLb2-_HR1Row7ug44HHoWKKMYVmP_MpsViq1EVSa7KOvdhstKm-4_1KLhmEo9qP0blrvgIQxqqHxRyQ1TngK9AzhOM6aMBC3grqhGoqcYqFQ5vbKJ1Rm2RcI5Bye8DW8Y5CzaREHaXwY8htxNzjuAv5IVPA5_TMxBJjT99wUTJapmuCL2bbyINVmcRQkWuIckcoZx27_k-eBaRWN2UJc5RmJrJWilZaplEnIGMc6a59NS_63CQ-ZpbFLtBW3yvks8WJnTN_IuMz0vBN1p_yjyhovw4bHpGQiitfDuiRaCDxtC9eTCAYa8hNBCZpbh6U2am7PwlBovUxLUtA.jpg",
+      "posted_at": "2026-12-16T16:02:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T16:05:45.720Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:05:48.731Z",
+          "price": 59.5
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nerf Loadout Shadowspeed Recon Tabanca ve 14 N1 Dart",
+      "url": "https://www.amazon.com.tr/dp/B0DPRYLXD1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 646.99,
+      "image_url": "https://cdn4.telesco.pe/file/K65jOpZwEy_IQkKlVsJc6HhiF29-ZrtRbJHL0XoCIr5y_OiRNfww4k8F1BGh5eslZnjESqT1IP8qYb_qJO00rfF2oSvZKIAii5B0gwkyDUVQbB52ayIBftcrH3x-_yc0Bqbzap6sHwLsugQ66QJYXTJog39wAPV_ReAaVQ2gc-haKL2BgBTOTPbgktfkrTk3a_FLdfmy1gWuqtOfAYkLYQrqGoBZ2G-ESa7MGEVZmQey0geXS_oO8VKUnyd1Ak0Nn2RrLI4JDCsSWRI0vm_55j9S0ASgMmNOMH1jrL-eeVXUkccGA5-vYe1jrgU9esbDNTmIYUQmyw6EUYs3pxQMqQ.jpg",
+      "posted_at": "2026-12-16T16:02:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T16:05:45.720Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:05:48.731Z",
+          "price": 646.99
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY The Aerolight Transit Mug 20oz Termos 0.60…",
+      "url": "https://www.amazon.com.tr/dp/B0F5WVJZ82?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1049,
+      "image_url": "https://cdn4.telesco.pe/file/oiazdJpbksMuh5L7LFgwZtGUYFdUK4Sf-_Krh88S31_6-2c8cMu2gUvdpiGISR1CY-Y1rbTiqyhec_gRJW50Ix0vLXGWMsqaJ4bXQDnS4lEWaoXlMJAx5UYXZ351ZboA89vQiv05tWkcciWMGAtyECUL2wJ83J6T4plKskGquQhEuloNw4iX6DDaa7Ts19sZh0-GDTkeucp5hrllos0SH6JoC9XC05bLiRXt-4nKLzDmNPo5ew09AMJsCgsoSgHrHs-Sw8aCdhH3oUN0n-6sXReejocQopxXdBjS_FsIkFPInNdITeEC9g3tPLgqbkmFt-ldu08DzkOwLSUDyhChjw.jpg",
+      "posted_at": "2026-12-16T16:04:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T16:05:39.113Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:05:48.731Z",
+          "price": 1049
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Adidas Adistar Control 3 Unisex Kahverengi Spor…",
@@ -3382,60 +3433,6 @@
         {
           "at": "2026-12-16T10:31:07.099Z",
           "price": 2345.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Herby Fıt Tea,20 Poşet",
-      "url": "https://www.amazon.com.tr/dp/B08XZPGPHS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 44,
-      "image_url": "https://cdn4.telesco.pe/file/oz6wAt-qwEgwfq2mVP7cP4Ru2tnMdYNV2oVTwllG1xfQYSnDHWFYyxOpGdJP7ul3V6UUgaB9ez8hJxP4FpCbX3c3QHnE1AzHCratcmCTrkgmtWSaXLn2rfiJtA3gTAhquMobdSS2stvFphMHWq8NBGaSs_khgJ8mILuwIEOjoOGnNGvSm2sSi6-ALZKIFMYA-CLXpHYMSPDoVpTAhFUBbO8GplN8SRI1rTSa4LUsgJb8TAqgn73gpRZiISdRV31ZWnskBdHfA87BhDVhAI721D3-CgvtEftfXijDFcXOwjwFz8ngv_7bn-kSevZ2jJ9Pv9RSYAX_bgHTGfypb3UnnA.jpg",
-      "posted_at": "2026-12-15T11:55:50+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T10:24:42.903Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:24:49.441Z",
-          "price": 44
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Sinek Öldürücü Sprey 300 ml",
-      "url": "https://www.amazon.com.tr/dp/B00KBPVTE0?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 61,
-      "image_url": "https://cdn4.telesco.pe/file/AU1acZaXaR9TNr1EVdsWJ08BZ9a6QVIyTBbuztEF7Yk4sRe7jh3QDkQ8PJZt3WJo6xRXzSU-xV0afzsAbAoelq7TIndflt0vuPVL_gdUrrLQVn49y1Cpn2iTMpSnogXU8W_ta6h0VNl4YHT3i1g-zyP7HjY0tMszJ6S7L-UKVJzAnhC6ya67Az7vamfctttXU_ZWu3fixIbFMUXHP_Mkbm8kzr0fJ7B8553guVDMqowoHZbGGlByLCspnTxAhNqY7B8KhgiSjr0m4ZapJrVBjugnTSWjIpO9s3jQz2dAu2tAuCfp7JZ2TgagAy6cvJi9E0hbGsMMx9jyOaOrX0yV8Q.jpg",
-      "posted_at": "2026-12-15T12:03:37+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T10:24:42.903Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:24:49.441Z",
-          "price": 61
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "D'S Damat Regular Fit Kiremit Düz V Yaka Triko Kazak…",
-      "url": "https://app.hb.biz/hHuDxZFIHRs7",
-      "price": 484,
-      "image_url": "https://cdn4.telesco.pe/file/mTmYi_CxAEXfHpZGpK41-gON4PH8bnvurhZJ973EcaX4UjIMoPMQmUh6D_h_8BgvSHjeGPQOPXU4dhIkRuF48LVtcabSvEWVRqbBQFVQ-3q5CIZc8simfL25dNrDA9Uyq_iQ2bUmzyGam4PgReqy8h0pBEeZmzW2oHMlg4v4dcZre2r47mZ509OiRKXIUTq3EhesmIDmkmb209oJJ-FlZFGE9wKN4I4l7-Qxfj6dxSpsuQfgmlikHmH_jjnmjfoPxz72PsDxNZBVLSCgnUARqX3e01U9Mie7T_0uLgUyzrhh98swlznkm_Tn-g5Deu2W43jwl-NrmtyTTxMd18LZKg.jpg",
-      "posted_at": "2026-12-16T10:19:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:21:04.492Z",
-      "coupon": {
-        "code": "OUTFİT",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T10:21:07.501Z",
-          "price": 484
         }
       ]
     }
