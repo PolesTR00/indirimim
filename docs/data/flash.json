@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T18:16:04.237Z",
+  "updated_at": "2026-12-16T18:17:49.569Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Peros 1440 Ml Konsantre Yumuşatıcı Mavi Orkide",
+      "url": "https://onual.com/urun/peros-1440-ml-konsantre-yumusatici-mavi-orkide-p-47455",
+      "price": 88,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001405676572.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T18:17:49.569Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T18:17:49.569Z",
+          "price": 88
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Eti Cicibebe Bebek Bisküvisi 1000 G",
@@ -1240,23 +1257,6 @@
         {
           "at": "2026-12-16T15:02:49.725Z",
           "price": 855
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Lumea 9900 Serisi Brı953/01 Ipl Tüy Alma",
-      "url": "https://onual.com/urun/philips-lumea-9900-serisi-bri953-01-ipl-tuy-alma-skinai-uygulama-vucut-yuz-ve-bikini-3-baslik-canta-p-3591773",
-      "price": 12320,
-      "image_url": "https://m.media-amazon.com/images/I/71+3j0Ia1dL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:02:49.725Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:02:49.725Z",
-          "price": 12320
         }
       ]
     },
