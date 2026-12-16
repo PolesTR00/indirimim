@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-16T14:42:49.305Z",
+  "updated_at": "2026-12-16T14:45:58.107Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "LEGO Botanicals Kozmos Çiçekleri 11514",
+      "url": "https://app.hb.biz/VjSACnBmP4T4",
+      "price": 403,
+      "image_url": "https://cdn4.telesco.pe/file/JlD-seNFSM_epYIqqNOe-y1WQlUZiZHEzecvPrCM3wdLedHGu-oRt1lIxViOQRpeKrvtoVxTkDoA-Tkw1P97q4D0Gr1tO7QTDALrJT9zXKL7XO0mNxxQkvcDtsrB_ezdzg9KJ2M4Mdf0jUnE7ixNmQ8tviyKPDC70JvSfjCN4eRpIq1CGPQZgjnozlJRdGI5Yg5FAJY3wOwFkpRb6DB_MFkBrj7JoJFBJwwg9OhnfHQ4i_a8UvUTd6__NXtY5wFWKSoPIuRr5scJ4Y9WzrhTr3P3EFRk79evSTk4c7DTLUYdw_a6JTTzrYm8kTbUQgdHSC6-kU-Dgh4m8Px16bMRXQ.jpg",
+      "posted_at": "2026-12-16T14:41:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T14:45:55.089Z",
+      "coupon": {
+        "code": "HAPPY150",
+        "text": "500 TL'ye 150 TL indirim"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T14:45:58.100Z",
+          "price": 403
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Palmolive Naturals Zeytin Özü Ve Nemlendirici Süt ile…",
+      "url": "https://www.amazon.com.tr/dp/B08QSWZDJ8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 89,
+      "image_url": "https://cdn4.telesco.pe/file/LWcxzrJPoy-Ve2O2saBjkyVPB2rQQxf3YIULVlrpTp4B8OpqnI_xudEIcFIVYa5HRslvvPBXdQIauzfi0fHJV8lxxGg-Z2usam5GSQ5hN03hkEZr5WU4kBIcX6--hLgQ3InL30AOv4zPZ3kqyWgwpTW-4GcWeC5hLVVBjOMkOOZj1hV73I1gVZGx2unEg-WDRKALxZTJYbiVncbdvopGXop0tV3JcYzpiXWBVu8CO57Jq3WIcJ5oPYirNGZ2jznM7bmiNTMOtKYD60fwtW-8gYkmpkfDylg7Duz-4z0rxrimbvgcp1BtIgKaxtJT7sWUk2M3LdBcVtNONilJF39BbA.jpg",
+      "posted_at": "2026-12-16T14:44:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T14:45:55.089Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T14:45:58.101Z",
+          "price": 89
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Hacı Şakir Leylak Kalıp Sabun",
+      "url": "https://www.amazon.com.tr/dp/B088ZTCZJN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 119,
+      "image_url": "https://cdn4.telesco.pe/file/LbjwotsxEkabz9XOjV15dwG1OQWfSe_GrvOJRHvkvTwGp0gFc0xlFUUwFAn2vTrWPpipgBB5sqEqbdFjFAho6s4mFUayIgzRwaIYYku4R8CyiQ6wjyfok4htE0gZmqMwiQrtSW1hOfMnfYGR6A1X5-uvsIman-pkqelzIxBmDqG7lM_x8UiWN5-wVvPdFUmK7IUDnQOR--eAwt02hBuVIgqExX_i4rZkvItJvPIDN9FmE0Up3FQz_0Vll6nHjqsIN5LGvgDnyJKWJ571APh8vWXlON9lrM5JTkEFWda45vl9GUmUeiJQE7jCIm_16AT3f6QLTm1il-ziW_JcSqpg_w.jpg",
+      "posted_at": "2026-12-16T14:44:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T14:45:55.089Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T14:45:58.101Z",
+          "price": 119
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "SteelSeries QcK Medium Gaming Oyun Mousepad",
+      "url": "https://www.amazon.com.tr/dp/B0FJSG5S8G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 539,
+      "image_url": "https://cdn4.telesco.pe/file/OvSt62X_teccWsqFz-QKtt_MfKcKLGaCMZmYtNx3i1sdJL0-zweDH_HW4QmCIKD6jIpw1-PA2fic2aXqEsz8BKFCLIFVqEZGka6VhUTv5dwrRn78uN7d7VW5pxQoVpM66_txssRuzLOjRlHiniV6PnfzbbeiNZSwxFrgG0wkBHpBvSnZokDr0mnJ00DI0Glf-7v1Ag5Au_fFQNrEQRuA_v6yA5clC6LYNq-oeUJ5y1YsTWCt24Roe-euyNdv1Va2TWzheBQnJH9H45A6Tg3QJ7J0p1rX8ELj5s2--As1o45zgl2fdaje3VlLolts3pw5IOgsVhoKG_400f5KzQ8puA.jpg",
+      "posted_at": "2026-12-16T14:44:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T14:45:55.089Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T14:45:58.101Z",
+          "price": 539
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lego Botanicals Kozmos Çiçekleri 11514",
@@ -358,7 +429,7 @@
       "title": "Preo PR-85 HV Şarjlı El Süpürgesi",
       "url": "https://publicis.link/tek-38063-009gv2w",
       "price": 377,
-      "image_url": "https://cdn4.telesco.pe/file/hXNvCuHB71q09GwyHK6ytXC6zZyKrINOmRJxaM6mgTgRfHQev9b0m5K64soMFdo52yAiYVQOi4ORZLnxJ5mXQn76uTygn3BFboL7UWT_W55Ew7wBNPRUjS33j094STE50lkLOzCQKO_23Lfm9VieG2YgoLVFUJKpBfzv0YcAkkkWuzICIf4I3EbGxZ_I5_wmqO14sRXk3sXw-IdteWDxUiW9dsQWiWBE0rEDuotyZt_w_ZwMweseizbbSa4QzV51MZUSHU0_dec-PQV6B1DkscqOzEwWF0GJ5w5xxiZwBJaIn62GfdwXDeeuTL-xMYvcNqGN8e25iE353Mf77ZwClw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/JPXCv6OViVL5pKaZUYGMK4me9VKK5L_XGPXPHE28EwpIZv-OuZxgobK9F1uL-i9duV1U8MpPVmX-eALVcAwTHbdXatFIzJ9ipxDcbnzpudvpTfscPfksrOWRKUA4KQWjmhQs3_IYECWkG5CIocYO4hfJTqZHUrbtSG1L5DEFORUCJY6PbZJJt03ZZjGJxit6VIoOqHvyWdLAV_-FhHsLZvDYpYqDTwSBMsrk_kzdzI3FTNp7UL01hBEVVmtAG12F4NeW2gOidjJIhSyYYQ-NzmGoOx3uYixGNt_zPoA1a6kw8_2pSrCEGxtLNYzJ9vV0gjWkXOQhAOBojfxl3-NdQA.jpg",
       "posted_at": "2026-12-15T15:00:12+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-16T13:25:37.565Z",
@@ -3375,83 +3446,6 @@
           "price": 359
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS TUF Gaming GeForce RTX 5070 12GB GDDR7 OC…",
-      "url": "https://www.amazon.com.tr/dp/B0DYPGW2KB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 64751.91,
-      "image_url": "https://cdn4.telesco.pe/file/u2KPPvA5Xad9f81PmhV-vQmDb7egOB9O9gsIifC2LQZHNkTB2mJXDPMPRb-VsY6Wq0CT2Mfuru1VgHrgvqUlcZQb5cH501wiKFeWesmgfRn7b7YITLUD0RfnUxOYbSNCJ9iWLPMWMlML1Gqq5_7kAvo2D_HnbJ4oCTqu_TfBuPnxQbcsxiam1t6vm_QbmnzmajhdaLjt-E9z0QD8mCeHKRSsd6ww0I7nA54ynxVH9OkPL8ubQwo8LEoH5sZm2TTy6l6yhYrXITW9zZc_hRpQR4RT4_hpPFBv5Zffy-Rs-gI2sbvJak_HcmoTo9UwidmVxXZIC4g26pzn4Gnaq--JjA.jpg",
-      "posted_at": "2026-12-15T17:51:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T17:55:42.676Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T17:55:45.689Z",
-          "price": 64751.91
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Clark Termos Inox 2 L",
-      "url": "https://app.hb.biz/F2VHue1JMjTv",
-      "price": 529,
-      "image_url": "https://cdn4.telesco.pe/file/sGPyFA_KW9NIoWjrn37wb6lBgVdlxkk9aWW-hpqEYoUjCTZjZFo4Iqav9NKDZz2XgMxDORIX6EXy4cboQ7OVENjyOZAvACqCL3NlgD-wH9xsijxybL8zU2JdC2HlnTudUYN_5GMq74q5UgTeZ2uOJTqt7qYmvIm3IyhDMQCum5sZUHPWHu4OwWN302YxnXj-SKal8SGhfyyr5rA4yr6WfO5lV43lIuVXpkdQ_C1uvtkhHg6PSBh2rFpyejSrY9pUdImCL1jWTWOKc5dCnqqC9fZMjSSAV0NFn9pmsXXIGopRHdVMtGpi18Igf2q6CHF-UtRRMnV0JYHhZWC0l-trGw.jpg",
-      "posted_at": "2026-12-15T17:03:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T17:05:50.864Z",
-      "coupon": {
-        "code": "SUNUM150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T17:05:53.874Z",
-          "price": 529
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher 9 Pcs Saklama ve Karıştırma Seti Rendeli",
-      "url": "https://app.hb.biz/fFjFFZwjYcf4",
-      "price": 572,
-      "image_url": "https://cdn4.telesco.pe/file/WQQy5KmRMmYYOYFGVXsoB__kcSNMODtI5OUDGbnJ7bD8Ifb61sLu7Kkkj1yCIzIEeUWoQ2bs_7NiKUxBaiqpS9AzN9L-v6qe6jzl-aIBKylxTD3Eaq_3fAC277FKs1iFDcxT5DAqxe1bey-RixZFIdT2lQ4HrDbvsYkT-3bDAbcgu9nt9311XcF3zi9hpjKhFEPpE30yZRCFs6G_qew7qjpTp28mXyWax5FNDL7ULZk8mAJqKXYuYtPRS7LU-HDR3-74qtJuOMng7PW78MxnAsw_FwxMEI6WDbMDqlKB1TO6bBEi2ZfRg6HAdw6QW1MeYZiPg66znt8X-4sANG7g2w.jpg",
-      "posted_at": "2026-12-15T16:35:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T16:36:01.195Z",
-      "coupon": {
-        "code": "SUNUM150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T16:36:04.204Z",
-          "price": 572
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Shinex Inox 5 Parça Baharatlık Gri",
-      "url": "https://app.hb.biz/y6AnDHjXZ87y",
-      "price": 579,
-      "image_url": "https://cdn4.telesco.pe/file/Yctz9gxmEFLXRVLwmFraVzIi56iljFHR4FETZNzWEvwhZ5e4Dep9BsY9FyBXHde0_hxu97Sk0gyBgMxcpntTIi8OyBNWKKxzKiMeKR0KN3RpsglYtq5pTuZUtN0yuxbLqGRrhuSzMfy_hkBHbDpQ4Y8rgkc6iPW5knTfF_zStoICCcDR19Jpe55VT-oomGd61Nr8o8x8OOdR6WykiYgaW3-2IwW_pU6R_GGWz6pxJo9A1a-N956wPird2xDcW683UjI3mCqOnnmy9v8NSX1DoL-JoAPjK_MxyNcchs1JnEbnQ5sH4NAQ-XLz36zJgCrnWPH81NP8RFsxfJR0-o2Brg.jpg",
-      "posted_at": "2026-12-15T16:19:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T16:21:05.252Z",
-      "coupon": {
-        "code": "PREMİUMZÜC100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T16:21:08.259Z",
-          "price": 579
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3605,7 +3599,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:40:48.888Z"
+      "added_at": "2026-12-16T14:45:55.089Z"
     },
     {
       "store": "Hepsiburada",
@@ -3613,7 +3607,7 @@
       "text": "Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/2InivqFnvafR",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:40:48.888Z"
+      "added_at": "2026-12-16T14:45:55.089Z"
     }
   ]
 }
