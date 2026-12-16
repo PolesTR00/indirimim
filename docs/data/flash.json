@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T13:55:43.740Z",
+  "updated_at": "2026-12-16T13:57:49.285Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Hp 680 Comfort Çift Modlu Siyah Klavye Ve Fare",
+      "url": "https://onual.com/urun/hp-680-comfort-cift-modlu-siyah-klavye-ve-fare-p-3046331",
+      "price": 2239,
+      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125349967/125349967_0_MC/110480552.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T13:57:49.285Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:57:49.285Z",
+          "price": 2239
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JBL BAR 1000M2",
@@ -3134,23 +3151,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 479
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Dyson Airwrap İ.d. Saç Şekillendirme Ve Kurutma Seti…",
-      "url": "https://onual.com/urun/dyson-airwrap-i-d-sac-sekillendirme-ve-kurutma-seti-ceramic-pink-p-2934393",
-      "price": 24999,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/08/14/39/54/IMG-8997831375497390574.png",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 24999
         }
       ]
     },
