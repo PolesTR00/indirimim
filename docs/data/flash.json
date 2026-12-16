@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T13:01:27.887Z",
+  "updated_at": "2026-12-16T13:02:49.080Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sırma Doğal Maden Suyu 6X1 L",
+      "url": "https://onual.com/urun/sirma-dogal-maden-suyu-6x1-l-p-2426384",
+      "price": 65,
+      "image_url": "https://m.media-amazon.com/images/I/614a-dWNnDL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T13:02:49.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:02:49.080Z",
+          "price": 65
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Aptamil 3 Prebiyotikli Devam Sütü 800 Gr",
+      "url": "https://onual.com/urun/aptamil-3-prebiyotikli-devam-sutu-800-gr-p-2292929",
+      "price": 699,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002524223185.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T13:02:49.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:02:49.080Z",
+          "price": 699
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Ice Tea Karışık Orman Meyveli Aromalı Soğuk Çay…",
@@ -2635,40 +2669,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 61
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr Muscle Okyanus Serinliği 1 Adet Klozet Bloğu",
-      "url": "https://onual.com/urun/mr-muscle-okyanus-serinligi-1-adet-klozet-blogu-p-3478003",
-      "price": 32,
-      "image_url": "https://m.media-amazon.com/images/I/81NMyYmpvyS._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 32
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr. Muscle Jel Lavabo Açıcı 1L",
-      "url": "https://onual.com/urun/mr-muscle-jel-lavabo-acici-1l-p-3478548",
-      "price": 89,
-      "image_url": "https://m.media-amazon.com/images/I/71H7T+fzPVL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 89
         }
       ]
     },
