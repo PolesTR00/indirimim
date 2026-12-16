@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T09:47:50.622Z",
+  "updated_at": "2026-12-16T09:50:58.735Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Preo PTM09 1,8 LT Çelik İnox Çay Makinesi",
+      "url": "https://publicis.link/tek-4290-smg3452",
+      "price": 997,
+      "image_url": "https://cdn4.telesco.pe/file/ev9yG2w6a2roUKKZVUxps6VNivMDzjL8qqTp3kSL972uwypiCOE7B_NZ2WD9uITS9EKJN7yok8emCbyz2ZeBIB9EMymzX3mv3qT_yPu_l9xs56h0VcDUhheCRbpAtvfsQYv5UGGZxj7DTcMvf15uDBQHXkIxT_n542pD_glMbfNafheDVKFtCpQgMioBHvwpLCE_BNiyIUh2xsP03AQWd2YlJ8ESOx0-NoZVjgVc4wtvk7d3Rl-yQkZL61bUtrb7hPxgRuDoUXXWWAJtgOZe93HD1Vo0CPaEhZ91OdPcZC-SJeBUN7x8CD6pDlqmsK3FlYEY_c8_Ot49VIBV4sUMWA.jpg",
+      "posted_at": "2026-12-16T09:49:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T09:50:55.716Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T09:50:58.728Z",
+          "price": 997
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC SIVI SABUN PEMBE BUKET 400 ml",
@@ -3424,23 +3441,6 @@
           "price": 1284
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Advantage Erkek Deodorant 150ml",
-      "url": "https://www.amazon.com.tr/dp/B0BSLRCVR9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 56.5,
-      "image_url": "https://cdn4.telesco.pe/file/QGPlw4-ydFaGZpJRtFZA3zm7WjQqbLL7p0ubnV2O9TkUtNq2BU7cSxLHqNcjEZIi1UrVLrGrY492gTHxXr5vPGUTaul1zoItMGZ4vdd_4a5InstfiWxZxkPGp2E4a-zDsIsTea4uE-tGRnjuIq64e0Cjli4RcMsIE_q1jVCK3iunYpTwunTy9IpoIFZWK1YxXD47fS5xacaclCvfdIg7hZsd4b74b7R31-8eAa8PYRNSRopTjmFgtq2hDe6FKSyFpLXAMTqbtQOoNrbgFOPC3fvDQbhncoz6wG7Vragkawh65k6xWrycBMlIeeQwef4Em3FYxRN7fmpNPsZE5iU4oA.jpg",
-      "posted_at": "2026-12-15T11:27:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:31:10.400Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:31:13.412Z",
-          "price": 56.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3554,7 +3554,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:45:48.230Z"
+      "added_at": "2026-12-16T09:50:55.716Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:45:48.230Z"
+      "added_at": "2026-12-16T09:50:55.716Z"
     },
     {
       "store": "Hepsiburada",
@@ -3570,7 +3570,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:45:48.230Z"
+      "added_at": "2026-12-16T09:50:55.716Z"
     },
     {
       "store": "Hepsiburada",
@@ -3578,7 +3578,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:45:48.230Z"
+      "added_at": "2026-12-16T09:50:55.716Z"
     }
   ]
 }
