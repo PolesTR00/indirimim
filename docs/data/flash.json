@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T08:47:50.093Z",
+  "updated_at": "2026-12-16T08:50:57.366Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
+      "url": "https://yakaladin.com/firsat.php?id=20261214094712-2d72a3b2",
+      "price": 3499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214094712-2d72a3b2.jpg",
+      "posted_at": "2026-12-14T09:47:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T08:50:46.597Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:50:57.360Z",
+          "price": 3499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
+      "price": 224,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
+      "posted_at": "2026-12-06T18:49:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T08:50:46.597Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:50:57.360Z",
+          "price": 224
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Faber-Castell Pastel Okul Sırt Çantası",
@@ -3407,40 +3441,6 @@
           "price": 78
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Bravo EDP Erkek Parfüm 120 ml",
-      "url": "https://www.amazon.com.tr/dp/B099JV4WGM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 78,
-      "image_url": "https://cdn4.telesco.pe/file/MHs96x-_apLzzHQ9sMiadKrWUdpBPZCHwexmLj9ilCEc_HvFeAokcAeZB__MS-EEC3HzWrm7Kt9FaekpcHbF8soGgS8AO_Ssw36cyejdDHRZycZoYEknm_QwQVdfIZXuh6DYUQ1A9UpNCm5jKV8nPFSjhL_rPkGFSDPRfaePXSuIyYJ6OiXygEgwVkbD0Ndgpv7nu5OfqFzGfA52NSW5rk580K_1Ugp-AoTby4203XQKOIupnZMax4VxuQdd47qMKwo2z0XgPBFVbgyPqd8JYLKPEmPbENkY8sjil-4OTSFNkoqY9TlhbLfAssFN723HT3Nq6sQ6y0H9UuMmGoExrQ.jpg",
-      "posted_at": "2026-12-15T11:22:27+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:25:42.441Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:25:48.751Z",
-          "price": 78
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "CLASYCARE Akne Karşıtı Yüz Temizleme Jeli",
-      "url": "https://www.amazon.com.tr/dp/B0FCY94Q6F?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 58,
-      "image_url": "https://cdn4.telesco.pe/file/GschCi_kheuANet_zDgDhKOaQSnzy3bsXeGLRhuhQM63ZyfFEyRHCvxhiGDOwPMRq17EewWUDA25qaNjXJ8DOfVB0c6mqcz0xjXRKvoXwGPzhFejJdhUit2AcD7am79dhTagexL45bY2iV8D26-UmhsUSo0BvvRtY3fkHLge0e-vWuPq1-x8DYEq4KZ0aW86yna4K5fxFEjHnS96PmtZc70UHlDgkLujPgMz64OlwrpdjJWsTXBwsvs1P4KczPGPfjo0O77FUDPgMU92lBLmgtUz9gC0B4aIrUoOvfrkgGoXuJbkwTlVULnCIstv07AAbszFZ__ny_54m6aTk4DuVg.jpg",
-      "posted_at": "2026-12-15T11:24:21+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:25:42.441Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:25:48.751Z",
-          "price": 58
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3554,7 +3554,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:45:48.792Z"
+      "added_at": "2026-12-16T08:50:54.350Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:45:48.792Z"
+      "added_at": "2026-12-16T08:50:54.350Z"
     },
     {
       "store": "Hepsiburada",
@@ -3570,7 +3570,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:45:48.792Z"
+      "added_at": "2026-12-16T08:50:54.350Z"
     }
   ]
 }
