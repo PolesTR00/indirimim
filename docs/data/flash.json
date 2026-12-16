@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-16T15:27:49.557Z",
+  "updated_at": "2026-12-16T15:31:29.382Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson R2 Nurovi Islak ve Kuru Temizleme Özellikli…",
+      "url": "https://app.hb.biz/9W5idCdEvRsu",
+      "price": 23499,
+      "image_url": "https://cdn4.telesco.pe/file/F8qNziTtlYvwjEpewYQL-ZHvdsRLafanK8gSo_AECkP_FyAZvKF9umDkP5XFbDwhW8NsQG7IoKWKz8EbuN1pjvAYxnx708aNKXgNxoQzepymPWsnnZUulSjJ2uovp1JlQJLJwM1_A_ivnVhMT71KXZwAau32dTyUXiLrwUw4lkqRUZ0ep8jH3Lg8JJ_ElpgrSOkzvmdY1Th4DH6xgMIRpqCCkW8S9ek42BWspVxRMvWgNZZtidvnusaycJo02673r03aNgMKHdXC0P7gpjYl1c0zkdgHa_-ugQIfuLZ3BSyBy6ByjIEejGp8r8nQZAeUnIAw1ZUhaYFbiWG69iXRPw.jpg",
+      "posted_at": "2026-12-16T15:28:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T15:31:26.367Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:31:29.377Z",
+          "price": 23499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame D30 Ultra Robot Süpürge Beyaz",
+      "url": "https://app.hb.biz/TtQ6c7me8p42",
+      "price": 25499,
+      "image_url": "https://cdn4.telesco.pe/file/bBdZGGSGmxElUHKfa7XYb7J4my6lkfpflSnnJ01R_lWxyaii0_uP5aUPAmocENFqkjI43feerfKxL1KMwdCcnVjAPXIYhyQ5L2H3Vy9erjLRUJKJZ6M2K0Jp3irMlkqiMOQz8AX-PBtS5ALUe_IxEYI81TTQ1-TMc8gOCds_pz_jaH8XZZ0xBjI6ayZRgqdyP43F7YKeam7OT5zjPCW8i1mVWKcU6zd1ETcb4f5cskLSKUwkLAcgXNaZjI_4d-b4Ga9_VRUjKgDbiuXmrL41IwnFXwHkuva44ciJpGPClA-OXpfpvq1Biyy-SqtGGyW92Y8Wkxz8RkeVd7tAFNyxqQ.jpg",
+      "posted_at": "2026-12-16T15:29:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T15:31:26.367Z",
+      "coupon": {
+        "code": "ROBOT1500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T15:31:29.377Z",
+          "price": 25499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Cook Kokulu Çöp Torbası",
+      "url": "https://www.amazon.com.tr/dp/B07P5Z95W7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 36.63,
+      "image_url": "https://cdn4.telesco.pe/file/ryAt9F_7UIPdcTTins-apOihqDT8gtGOeJbSoQ3FL8zbjIp7Acho7b1pRjB_THL3VTZNGX8uAF2CRXWCkFEGja-aj5XaaNQp2oScbZvAIsF9jo6SoZ_ZiYUE-tXz5Qw8ccDVv0INQNnBJvnRUuAr6WiuMDPRGfP9mB5l7CkOzJQDMGKGLVBuYMk01cJmMzqHPExSXZz4cD0ByXDrONKDf5Gi5i6npuD7Huh77sT50pKfO0Kd--ReM6Jp3LhuZmpF9cA5wNKlqAz-5ePXs7w3P96RlaK7_2bGL_eoA5v0NsR1lGF5DMC5QZd6Fh7_EpYDHVKvqgDU1XtwzknSD9jjFg.jpg",
+      "posted_at": "2026-12-16T15:29:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T15:31:26.367Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:31:29.377Z",
+          "price": 36.63
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
@@ -3382,57 +3436,6 @@
         {
           "at": "2026-12-16T08:50:57.360Z",
           "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Faber-Castell Pastel Okul Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
-      "price": 478,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
-      "posted_at": "2026-12-06T16:18:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T08:45:41.678Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:45:51.808Z",
-          "price": 478
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
-      "posted_at": "2026-12-06T12:30:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T08:45:41.678Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:45:51.808Z",
-          "price": 664
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Waldern Yılbaşı Dolgun Delux Sim 2 Metre",
-      "url": "https://onual.com/urun/waldern-yilbasi-dolgun-delux-sim-2-metre-p-3757147",
-      "price": 39,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003223257249.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 39
         }
       ]
     }
