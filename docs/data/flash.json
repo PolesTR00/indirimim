@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T08:55:48.195Z",
+  "updated_at": "2026-12-16T08:57:50.955Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lego City Go-Kartlar Ve Yarış Sürücüleri 60400",
+      "url": "https://onual.com/urun/lego-city-go-kartlar-ve-yaris-suruculeri-60400-5-yas-ve-uzeri-icin-minifigur-iceren-yaratici-p-2365159",
+      "price": 282,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001284763345.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T08:57:50.955Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:57:50.955Z",
+          "price": 282
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
@@ -2092,23 +2109,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 176
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Supreme Cat Tavuklu & Peynirli Sıvı Kedi Ödül Maması 4…",
-      "url": "https://onual.com/urun/supreme-cat-tavuklu-peynirli-sivi-kedi-odul-mamasi-4-x-14-gr-p-3475499",
-      "price": 30,
-      "image_url": "https://m.media-amazon.com/images/I/71DqruTtr0L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 30
         }
       ]
     },
