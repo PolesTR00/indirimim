@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T04:10:50.800Z",
+  "updated_at": "2026-12-16T04:15:56.100Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1523.2,
+      "image_url": "https://cdn4.telesco.pe/file/FqdPtOwSPUxhDXyiAxdP0muD628drvw8ma5DBZD5QMQkvQ31HKoyBkBG5hDoaOK1YClYcGNcXykgS7yfU1OGrBag_0vTbDcVEXap-qPmmiXxyP7Y7JiSeqrUajzv8PwqvrSkVXJv_7C4zSji9UlbJRCWr0wQ9g8JoL2x1zmlV3oBNAI4rKpzVGxXneqAkW3swF5-NSqioy1vppN0-7dZbOPcSfDwlKRhtLBWeY754yOr6Kz0Chf7GTw6tb_bmQPn_b7WcTx6rVtYGJX0YWDn4NvTh6WSH7NkEWczMJVxrWWqYaTS212I14HNWQNkz0pNPDhymTN-9p06mY9Lkbr4WA.jpg",
+      "posted_at": "2026-12-16T04:11:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T04:15:53.084Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T04:15:56.095Z",
+          "price": 1523.2
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA Soft Krem 75 ml",
@@ -3422,23 +3439,6 @@
           "price": 64
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Himalaya Since 1930 Detoks Etkili Arındırıcı Yüz…",
-      "url": "https://www.amazon.com.tr/dp/B08V6BFM2F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 37.5,
-      "image_url": "https://cdn4.telesco.pe/file/CkMbThoe92v3W8vJV3lstGaLA5AjZcWuh1BZR3sZ5HlZO8L0SXrPvyOnk3Q1Sj_q9iWtqxw2OHQ5YbBXfOVXei0MAW3DtKdP90UrpajZ9FJBxi8r9NbCCtRmn5lMbmpediIcPrLnOhwJRxAKLSFEzCVp6Xcry1GJK_kfTfEwQXCExlQ0qmQ5IkN8XMbr_Jc2kY-qSYwGxHCDEScs6tpHaXFUq51ZKWsVj7nju0xovBrk621IL-lvmZtRf5f-actCzZRbdKkIjK8sFS-4RvzwLcL3jQ6tBrTaaD9Pz6nnmG7M-wby5oxvZLhxjEWANRgcdrsTv5rM_TyW6ymvUA7_DQ.jpg",
-      "posted_at": "2026-12-15T11:09:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 37.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T04:10:47.780Z"
+      "added_at": "2026-12-16T04:15:53.084Z"
     }
   ]
 }
