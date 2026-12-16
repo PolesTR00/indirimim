@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T15:20:57.358Z",
+  "updated_at": "2026-12-16T15:22:49.673Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Evolis Kitchen 1 Adet Krem Lavabo Kötü Koku Giderici…",
+      "url": "https://onual.com/urun/evolis-kitchen-1-adet-krem-lavabo-kotu-koku-giderici-onleyici-silikon-mat-sizdirmaz-tikaci-lavabo-p-3721764",
+      "price": 27,
+      "image_url": "https://cdn.dsmcdn.com/ty2020/prod/QC_PREP/20261114/14/866abdde-3b8b-3ad8-8ee4-41eadaec3112/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:22:49.673Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:22:49.673Z",
+          "price": 27
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nıvea Men Erkek Pump Sprey Deodorant Fresh Active 75Ml",
+      "url": "https://onual.com/urun/nivea-men-erkek-pump-sprey-deodorant-fresh-active-75ml-ter-ve-ter-kokusuna-karsi-48-saat-koruma-p-2053211",
+      "price": 67,
+      "image_url": "https://m.media-amazon.com/images/I/616nhwT7hCL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:22:49.673Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:22:49.673Z",
+          "price": 67
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
@@ -3399,40 +3433,6 @@
         {
           "at": "2026-12-16T08:41:27.785Z",
           "price": 397
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Waldern Luxury 120 Cm Yeşil Yılbaşı Çam Ağacı",
-      "url": "https://onual.com/urun/waldern-luxury-120-cm-yesil-yilbasi-cam-agaci-dayanikli-plastik-ayakli-sik-ve-uzun-omurlu-dekoratif-p-3757145",
-      "price": 350,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003190714678.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 350
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Roza's Home 6 Adet Mutfak Banyo Dolap Askılığı…",
-      "url": "https://onual.com/urun/roza-s-home-6-adet-mutfak-banyo-dolap-askiligi-havlupan-askiligi-pratik-aski-p-3267807",
-      "price": 33,
-      "image_url": "https://cdn.dsmcdn.com/ty1789/prod/QC_PREP/20251114/18/c70b4fe5-09b7-35a6-8938-e256e5584c8b/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 33
         }
       ]
     }
