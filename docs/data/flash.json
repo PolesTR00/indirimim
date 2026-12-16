@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T21:31:09.838Z",
+  "updated_at": "2026-12-16T21:32:49.258Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Süvari Haki Regular Düz Bisiklet Yaka Sweatshirt…",
+      "url": "https://onual.com/urun/suvari-haki-regular-duz-bisiklet-yaka-sweatshirt-ssw2013700003-yh1-p-3307385",
+      "price": 354,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/03/20/04/23/IMG-3975829294796898450.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T21:32:49.258Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T21:32:49.258Z",
+          "price": 354
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
@@ -789,23 +806,6 @@
         {
           "at": "2026-12-16T15:35:49.593Z",
           "price": 664
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Waldern Yılbaşı Dolgun Delux Sim 2 Metre",
-      "url": "https://onual.com/urun/waldern-yilbasi-dolgun-delux-sim-2-metre-p-3757147",
-      "price": 39,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003223257249.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:32:49.777Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:32:49.777Z",
-          "price": 39
         }
       ]
     },
