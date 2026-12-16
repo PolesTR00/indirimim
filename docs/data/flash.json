@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T13:41:13.608Z",
+  "updated_at": "2026-12-16T13:42:49.235Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bernardo Grandio Çelik Termos Kırmızı 2 Litre",
+      "url": "https://onual.com/urun/bernardo-grandio-celik-termos-kirmizi-2-litre-p-3757149",
+      "price": 384,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001582016314.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T13:42:49.235Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:42:49.235Z",
+          "price": 384
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hascevher Gastro 16X10 cm Tencere",
@@ -3077,23 +3094,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 969
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips Kablosuz Epilatör 8000 Serisi Pembe…",
-      "url": "https://onual.com/urun/philips-kablosuz-epilator-8000-serisi-pembe-yikanabilir-baslik-ile-islak-ve-kuru-kullanim-bre708-05-p-3150130",
-      "price": 1599,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001727695752.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 1599
         }
       ]
     },
