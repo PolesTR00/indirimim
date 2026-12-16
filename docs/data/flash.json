@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T16:10:55.027Z",
+  "updated_at": "2026-12-16T16:12:49.605Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Aquablock Yüzey Temizlik Havlusu 30 Yaprak",
+      "url": "https://onual.com/urun/solo-aquablock-yuzey-temizlik-havlusu-30-yaprak-p-2810678",
+      "price": 54,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001961393502.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T16:12:49.605Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:12:49.605Z",
+          "price": 54
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley The Aerolight Transit Mug 20Oz Termos 0.60…",
@@ -1220,23 +1237,6 @@
         {
           "at": "2026-12-16T15:02:49.725Z",
           "price": 199
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "King Max Cam Suyu 5 Lt -20 Derece",
-      "url": "https://onual.com/urun/king-max-cam-suyu-5-lt-20-derece-p-3755268",
-      "price": 89,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001730770135.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:02:49.725Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:02:49.725Z",
-          "price": 89
         }
       ]
     },
