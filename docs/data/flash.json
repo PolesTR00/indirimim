@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T13:31:05.891Z",
+  "updated_at": "2026-12-16T13:32:49.354Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Ala Bitter Çikolata Kaplamalı Antep…",
+      "url": "https://onual.com/urun/nestl-damak-ala-bitter-cikolata-kaplamali-antep-fistikli-gofret-30-gram-p-3475168",
+      "price": 26,
+      "image_url": "https://m.media-amazon.com/images/I/51zrxviYvtL._AC_SL1280_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T13:32:49.354Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:32:49.354Z",
+          "price": 26
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Preo PR-85 HV Şarjlı El Süpürgesi",
@@ -3023,23 +3040,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Sinek Öldürücü Sprey 300 Ml",
-      "url": "https://onual.com/urun/raid-sinek-oldurucu-sprey-300-ml-sivrisinek-ve-karasineklere-karsi-p-57597",
-      "price": 61,
-      "image_url": "https://m.media-amazon.com/images/I/61zb9JEcRkL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 61
         }
       ]
     },
