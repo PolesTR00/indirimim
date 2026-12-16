@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T08:57:50.955Z",
+  "updated_at": "2026-12-16T09:01:34.274Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "WMF Non-Stick Fry Tava Seti",
+      "url": "https://www.amazon.com.tr/dp/B00ZVV1K9I?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6999,
+      "image_url": "https://cdn4.telesco.pe/file/K2Zut6zcpP2rBEs5gLgst7UK_40VU04n4aUH7aKslGAsSjhpLAp7B27A68Pr_bY-EG60ryq-IJ-9pzRPhHu7YA3JnHUiYqJkWR_8RETO5M1iYW2cYwVn4M5ukzoLyA1IXG91shL8jvDvTji0G9UihNEfmb6iBXEi2aeZoNVuGhGIWg8-hq1LYZ0M5hy1AKZUKQ4_HDUHELZUp6og8clDFNm--qUyhPkf0TrsWlq_zNj7bYcgee1vyCZp0FVD99nNhcs4TnF578CX5jW-Ypj-Xxv9lQ5OA8lEEnYXKzmYKiEQSVc5N9dRRudPwTlSALjj6RgnfTM8U0D_ZujeQ96QfA.jpg",
+      "posted_at": "2026-12-16T09:00:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T09:01:31.258Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T09:01:34.268Z",
+          "price": 6999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lego City Go-Kartlar Ve Yarış Sürücüleri 60400",
@@ -3424,23 +3441,6 @@
           "price": 71
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Bravo EDP Erkek Parfüm 120 ml",
-      "url": "https://www.amazon.com.tr/dp/B099JV4WGM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 78,
-      "image_url": "https://cdn4.telesco.pe/file/aGHlyHbGJjoBnLQZ83dbsEgERapNoL3tuIoBwM3HNwh2nsGkJWSnzP-jgwwoyb4nFoD4eScwGMzIDHiM3S1clLt3F4LbhcTbxsJYOAI3UW2s0Qd6PGZdWlXRomTWgGEUVKvfB4WJQ0DymyjfVq0R72YSiPWSW4vmPk95C2qXh94OFnclIAcA4vHEoykiycwVLVEoQ9WKmAM0NL0WUFS2Wkn5AZq7g0VmEqJeNESmTeGGeusDiOJXAFa9vq5FOjSsdVfg1iDjuad1n6trDSRdvl54C7qaLsBpIqsjV3UhNnZqytJG0OKTwxPWw-x9D2_vTWbHThYccmcCGDgcDGrknQ.jpg",
-      "posted_at": "2026-12-15T11:23:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:25:45.738Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:25:48.751Z",
-          "price": 78
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3554,7 +3554,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:55:45.176Z"
+      "added_at": "2026-12-16T09:01:31.258Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:55:45.176Z"
+      "added_at": "2026-12-16T09:01:31.258Z"
     },
     {
       "store": "Hepsiburada",
@@ -3570,7 +3570,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:55:45.176Z"
+      "added_at": "2026-12-16T09:01:31.258Z"
     }
   ]
 }
