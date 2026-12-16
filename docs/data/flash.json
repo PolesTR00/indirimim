@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T19:15:56.402Z",
+  "updated_at": "2026-12-16T19:17:49.069Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Redline Felt Erkek Oversize Kaşe Gömlek Bej",
+      "url": "https://onual.com/urun/redline-felt-erkek-oversize-kase-gomlek-bej-p-3757156",
+      "price": 279,
+      "image_url": "https://cdn.dsmcdn.com/ty1790/prod/QC_PREP/20251114/12/9f817df6-e228-35cf-bfea-c422518f11ce/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T19:17:49.069Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T19:17:49.069Z",
+          "price": 279
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Twn Acı Kahve Polar Eldiven Atki Bere Set",
@@ -775,23 +792,6 @@
         {
           "at": "2026-12-16T15:17:49.383Z",
           "price": 26999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nıvea Soft Krem 75 Ml",
-      "url": "https://onual.com/urun/nivea-soft-krem-75-ml-nemlendirici-bakim-kremi-yuz-vucut-el-jojoba-yagi-ve-e-vitamini-ile-cilt-p-3477294",
-      "price": 30,
-      "image_url": "https://m.media-amazon.com/images/I/51cNVZZ7uoL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:17:49.383Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:17:49.383Z",
-          "price": 30
         }
       ]
     },
