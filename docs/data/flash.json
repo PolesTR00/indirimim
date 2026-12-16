@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T09:12:49.548Z",
+  "updated_at": "2026-12-16T09:15:55.270Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Areon X Yaz Rüyası Araba Kokusu",
+      "url": "https://www.amazon.com.tr/dp/B0FCSNYWL2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 71,
+      "image_url": "https://cdn4.telesco.pe/file/eN8i2H1Fl40bKmcgmemQHbtcar3RNAroQfK_TIVuE1BPXA50JzV8QHxKElG3uuinCK8z18AzL7cI6z-j0MPWxJiVfbS5YYP0rpjQd0XfVvO2FpI71qWysZXOKOavw3ydwmnOQHdqFYoL-rA0JSv4YCAvdGRawjKJA_1Lwvxrn_EiHOc2ZFCLfRXSWZFHj6My-s0GXNCT514iP12tmf1pQcBLbQG3nOvni_Rj6Pm0g4tWJYKwk_3cNH7Kcc2fs2zeTW-m5jOD4xHuCCc7lOygou4MfPVam_7_Y_3_TFiWgKhRqt1-hCwlRDXhgaAlSb4KLGgiGNJISS8Pn-SmXCmtWg.jpg",
+      "posted_at": "2026-12-15T11:28:24+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T09:15:48.970Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T09:15:55.263Z",
+          "price": 71
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Hatır Su Hazneli Otomatik Türk Kahve Makinesi…",
@@ -3424,23 +3441,6 @@
           "price": 41
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Advantage Erkek Deodorant 150ml",
-      "url": "https://www.amazon.com.tr/dp/B0BSLRCVR9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 56,
-      "image_url": "https://cdn4.telesco.pe/file/thGVFkNqMbytM_482gwmWB32XEs39tZ7U4-uFDYv20ud0RqlRi7R_sezl8T6Z77lar-d6kFthZHnHpSsozJaB56jnpU9lvbq6IA5ZcpBO7M9SDMjQ1RbUm5Kb87SUvGSMqTiVZMnBXPIlpUq2hVi3ATVOZSeoO_gm3-bu0hmpSJVD0q7hb8nIyEPzil8Fb1HThCC6EwaVjewajaeDvjaPOXD6K8d8ufsFU4-SY57IldztAj-Uh3v3D3KDkULrwmp6ixXJt0OXBmEieIcKSztsh3ndKEpZM_Lc1FyA7uv7jlmPmRg39E5aTFT1EX1B_55Y_rHftI8hutXXZNinR58KQ.jpg",
-      "posted_at": "2026-12-15T11:26:15+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:31:07.009Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:31:13.412Z",
-          "price": 56
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3554,7 +3554,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:10:51.032Z"
+      "added_at": "2026-12-16T09:15:52.250Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:10:51.032Z"
+      "added_at": "2026-12-16T09:15:52.250Z"
     },
     {
       "store": "Hepsiburada",
@@ -3570,7 +3570,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:10:51.032Z"
+      "added_at": "2026-12-16T09:15:52.250Z"
     },
     {
       "store": "Hepsiburada",
@@ -3578,7 +3578,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T09:10:51.032Z"
+      "added_at": "2026-12-16T09:15:52.250Z"
     }
   ]
 }
