@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T18:50:51.015Z",
+  "updated_at": "2026-12-16T18:52:49.157Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Twn Acı Kahve Polar Eldiven Atki Bere Set",
+      "url": "https://onual.com/urun/twn-aci-kahve-polar-eldiven-atki-bere-set-p-3757155",
+      "price": 594,
+      "image_url": "https://cdn.dsmcdn.com/ty2020/prod/QC_PREP/20261116/15/fde2bbb1-3554-3287-905b-03274c72807f/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T18:52:49.157Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T18:52:49.157Z",
+          "price": 594
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Braun Ipl Silk·expert Pro 5",
@@ -775,23 +792,6 @@
         {
           "at": "2026-12-16T15:17:49.383Z",
           "price": 30
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Robo Şarjlı Yemek Termosu",
-      "url": "https://onual.com/urun/robo-sarjli-yemek-termosu-p-3438901",
-      "price": 1652,
-      "image_url": "https://cdn.dsmcdn.com/ty1955/prod/QC_PREP/20260909/11/cf19aeef-621f-336d-bd83-7392217b62fd/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:17:49.383Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:17:49.383Z",
-          "price": 1652
         }
       ]
     },
