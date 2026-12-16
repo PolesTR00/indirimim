@@ -1,6 +1,264 @@
 {
-  "updated_at": "2026-12-16T15:02:49.725Z",
+  "updated_at": "2026-12-16T15:05:52.293Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "U.s. Polo Assn. Kadın Lacivert Pijama Takım…",
+      "url": "https://sl.n11.com/n/vDYGSwB",
+      "price": 855,
+      "image_url": "https://cdn4.telesco.pe/file/IWng0XgBE8C2p6DInmXBP1sQV_OPEA02Sm2CBy6xZOjSGhip4r2I-sG-wrsa515E4GNjiWKftlcjV3nZMxqlqXsGIPezKQ6QRay2EwSqZp-J5ldTTGtakAbk8lRqXAyUYlXT9BjWgssH6BWGiQiNABLvAHFPkJbRXFJc-dpwX0DEN3inEyW8rk5wDWQvhXlFTHsqMx-3AO1TPM42t6AHHQJIbbdIQigBenSUewhiMuuTsz8ZXvezoY8ig-KF0jHCy0zsT5LDhN3Zb1Q89sf5p63ul9FqlWELDItc7YG_wmkEczn3R45kkouolz42CgOprJr_-2cF_F8AoaO25lfNHQ.jpg",
+      "posted_at": "2026-12-16T15:01:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T15:05:49.275Z",
+      "coupon": {
+        "code": null,
+        "text": "TL'ye 300 TL Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 855
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Dyson V8 Cyclone Kablosuz Dikey Şarjlı Süpürge",
+      "url": "https://sl.n11.com/n/vDYGYly",
+      "price": 13599,
+      "image_url": "https://cdn4.telesco.pe/file/XEX7MZf7qv_gyjuAhIANOvjkJ0eS46PMak5BDO9_9yGpanR63_2Yhw0BSJZ4X8btd9oToIb6IKW3kirGjN90Yp4sun2VJq9TEutS7_SHo9-5h7Gf8_SEGN8_094eHmZ8chcMxtVziJgj8upgehgOIcZYMas5KxEcoDUQvRGQcFpvzVekxHHWE8-VV0chjXsIbGCnTHEnlIVoPZpYTsUu6iYtdO33BzSHM_nZKRPAFNYQuMnWXNCS39KwXN3KLJD83k2y2tc3507px_YmfLr5AgAQu_jVwW87aWiicOg5Bu6w69qT9iSTLNMgim-NNzC322d8LX_ReDVSyWh47M33ag.jpg",
+      "posted_at": "2026-12-16T15:01:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T15:05:49.275Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 13599
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 ml",
+      "url": "https://www.amazon.com.tr/dp/B0FZWGZPSW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 86,
+      "image_url": "https://cdn4.telesco.pe/file/C7lWhpn99_a-y2NWPRsqGcVe_GeIM0CTd0ZWVvZpy7hsxi23MvLCkkAZaLQ44IMVWOZl7pbMRtq5yAUUP3m8LgSw_IRsj81ScarTnhCUugMwhU8jYRyIh4XSOIBDZMr1FzbScksFQryV4KnBcDM0EoKK0DAvJWuknn9hE0TiWsQrNIRqgLWJ__md66ufbSgIe0pNZc7WlkFW9TcUmKVykOF8TbXd5g1Hl553NvblKMURy2jhDHpf6a2VJB9M-nraSHQqLanU7Bh1fNOljmGIhK7IZ2Vlr_gbWdbNAfQyiYF0pSwlrYah7_vxl80VgumiEv_hN-E6LB9U3mGGse7B_A.jpg",
+      "posted_at": "2026-12-15T20:48:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T15:05:45.896Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 86
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Lumea 9900 Serisi BRI953/01 IPL Tüy Alma",
+      "url": "https://www.amazon.com.tr/dp/B0DZCPT6ZL?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12320,
+      "image_url": "https://cdn4.telesco.pe/file/Cn0qEOpoDmaFfeeBnoJKe5D-I3bdhTLpu5MRHLLV-cwjpwrvDk4p4zvZuAna53OiYvaM4Nkz7uvvI83_lxpBnTF7H0wzgy3xfhE0uEEtD5nsfnHMB497y2MYP3jeTHv4JTknp7CFjS1215wbcg6dtWhKpMwGWKFvUiwKoTjffRfX01KUh8bnllVhEbCjORnFo3hzcCkKC7zSwmns78g5xduqK-09ZegE96Lr7k-o353EtDAOPsBGjM3-Pb1eNk_Uzpmi3FpgH_K2NatcyluxUXiRMl9uPvLcwlCSi-tNNc9QTXCpvvi65oAVKYlGFfnsshsSp2ZGMy2twBk5P4x5cA.jpg",
+      "posted_at": "2026-12-15T20:58:38+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T15:05:45.896Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 12320
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
+      "url": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13,
+      "image_url": "https://cdn4.telesco.pe/file/WmIK51N18fi2yX-qxYh7nzrTqwOYb4EEHY_ocy5bfdIcbYtk59eo7fKzWdVselcdHRHEz7ZYPMYhDuvig_3klFaCOUYyBz45VYiLLsEG-pLsHRlHJSHhv2TQ4BMvm1SgPCefAc7CoEQzvmzvbrA6Vs1-w2QwS9E8dflAkPfU0IjrcNa8iFppvtAgUM9OYpl3IeCOP_rB9vv5fHTGE_vrFpO9JoI_vG_-2S14Eo64mUes5L71H7h8mEPXcQgHqtZSW4kEePNlQrdJwf9ghIWzMXlTYpm2t9Y8WHt-XzTDzYz6AhAYfbsTAyqZPo-d_LZwSDCQWhxciTRzhseH_uJcVw.jpg",
+      "posted_at": "2026-12-15T22:05:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T15:05:45.896Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 13
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA MEN Erkek Pump Sprey Deodorant Fresh Active 75ml",
+      "url": "https://www.amazon.com.tr/dp/B00BBCXWJC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 67,
+      "image_url": "https://cdn4.telesco.pe/file/XmUQYYvu0bxUV9N55E8MGpqTtXILSHUeFTnK9WXxeEpYfbQan1oPmmYPtVf37kB58G881kpxGdvWzCJbzVirzo8FFM9onNrUuulKU6IgJDyttlHiwxyr7MKsYKVtsQZmWLSoHi2ryBTdEMIhzTgWdB8x8pWka3JSu9VYLiVm-muq_K2LIuKJo_zJHXJHkAx6X13eMgwF1rbWa9Kf-RuOa7sbA9pc7cxbBzDNxlflWfZjfJRohHsdfQyztcVa7qn9rirW1kiAzasFrpswhAtpthMvv41ivJZsMLnsyegUEHvCbYECzsR0zKjRlWssVRXQUkAWCcwMOKU2SVsUvuiVwA.jpg",
+      "posted_at": "2026-12-15T23:30:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T15:05:45.896Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 67
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
+      "price": 949,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101.jpg",
+      "posted_at": "2026-12-05T14:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 949
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 3240
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
+      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
+      "price": 405,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4.jpg",
+      "posted_at": "2026-12-03T19:03:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 405
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Nily Erken Hasat Soğuk Sıkım Naturel Sızma Zeytinyağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203165034-7c1e5616",
+      "price": 1279,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203165034-7c1e5616.jpg",
+      "posted_at": "2026-12-03T16:50:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 1279
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "DJI Mini 5 Pro Fly More Combo RC 2 Kumandalı Drone",
+      "url": "https://yakaladin.com/firsat.php?id=20261201170125-f20a9a32",
+      "price": 54972,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201170125-f20a9a32.jpg",
+      "posted_at": "2026-12-01T17:01:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 54972
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Evvon Balkon Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261201113220-ebdcfc79",
+      "price": 6999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201113220-ebdcfc79.jpg",
+      "posted_at": "2026-12-01T11:32:20+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 6999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp Eco Pratik Portatif Katlanır Kamp Sandalyesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261201095150-97ce7554",
+      "price": 284,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201095150-97ce7554.jpg",
+      "posted_at": "2026-12-01T09:51:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 284
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Guess Guu1480l1m Kadın Kol Saati Metalik Gri",
+      "url": "https://yakaladin.com/firsat.php?id=20261130210448-74a2e032",
+      "price": 1281,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261130210448-74a2e032.jpg",
+      "posted_at": "2026-11-30T21:04:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 1281
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Harley Davidson Colmar 025G100328 Kadın Deri Bot",
+      "url": "https://yakaladin.com/firsat.php?id=20261129145057-ed1a6501",
+      "price": 2159,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129145057-ed1a6501.jpg",
+      "posted_at": "2026-11-29T14:50:57+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T15:05:41.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:05:52.287Z",
+          "price": 2159
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Dyson V8 Cyclone Kablosuz Dikey Şarjlı Süpürge",
@@ -3173,265 +3431,6 @@
         {
           "at": "2026-12-16T08:25:44.397Z",
           "price": 58452.15
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
-      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
-      "price": 1649,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
-      "posted_at": "2026-12-04T11:18:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T08:25:34.035Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:25:44.396Z",
-          "price": 1649
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DJI Osmo Mobile 8P Creator Combo",
-      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
-      "price": 11507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
-      "posted_at": "2026-12-02T13:30:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T08:20:54.634Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:21:05.305Z",
-          "price": 11507
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Glutensiz Müsli",
-      "url": "https://www.amazon.com.tr/dp/B0BBVWY5J2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 98,
-      "image_url": "https://cdn4.telesco.pe/file/dgs9MLn8cOZ7mAEdJ3XGFIM0TeH_ssqHjwqEbeCTqf1_fvqQwDmVOI5xQ47Z_4a4c4MfGsMjKvOEZGA_u6YI2jpZcj7s6koRQTx0px8JAANk8NRpmgbWoUjFQlUDTdAGVt-NrPsOj230wT9_3dYzJ49XyDHKzXh5N30IZoUVBcVll5vwPSOZ5jeqGD32a9AFgkCTpjXK4iBgZ8G7tgbYEsB53jNvm4LaUbEbg5cR0eDvrqkODQ1Mlly4fLWlZhV_aePSDfE7k92R8msQEtlSupSJ9OKx_L_i46OhrsHUsEo3M6Tc4TGxOSKPx3dlhuO3c2IU9lqu9RDVuacinYAdag.jpg",
-      "posted_at": "2026-12-16T08:10:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:16:01.653Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:16:04.664Z",
-          "price": 98
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Logitech Wave Keys Kablosuz Klavye",
-      "url": "https://www.amazon.com.tr/dp/B07W7K6GBD?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1871.03,
-      "image_url": "https://cdn4.telesco.pe/file/lZhUu_Eno5SCqLZaYm0hYjMv_rWVuCKkJf0tWHaSD2jDYPuM9vtuhCv8iqhk9M5UJHdRu7dP-PXTW1VGtNa4grvyTlZeJE8ATNrnfvzNWu8gwuWXRFr87I4k6qmP3oI6xjpWI3UPz2XsQHa2lwblZ7e9VGUKx4XJMxgt1AJSGL9XRVJVXzYvKfVNSXAUBsMni91RoF768__XMu1mlBTnZsnl5LA7TBj23rVKvGFtAQp_3bhwh0bYzaoE3kYWAZemZjsBpbzWbpT9abbT8uy1JE9jJBV1MZO6QF5H5Pv_DCE5PZq12BLUZFOYSzqiDYfzYBUVFgxuIeX6VZyJ1ab0Vw.jpg",
-      "posted_at": "2026-12-16T08:13:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:16:01.653Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:16:04.664Z",
-          "price": 1871.03
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Granola Fındık ve Kakao 200 gr",
-      "url": "https://www.amazon.com.tr/dp/B0DRW3K4N1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 78,
-      "image_url": "https://cdn4.telesco.pe/file/bTxhyHDbdfR9WKGjwOxOUr-7nj6hE_8d7sut4NfGBMzIG6_Yv0aYD3NElTbUE_NZClF5SD9wuT7NPddSM_3o7NvS18fRXHMX06hlgDvoR910Q7Qu37EUCoMzSQnapwqlv5l3BSfkJUMwGZTCNDtc0cWR-14joVZjV-S7iGWOUAXEmTVRL7MKs7WVs_a5sTKz9xRosHykAHujMjj2ziTX6N5EHFf7lRP0QDw2ME8tLm37sNIzFK6d2f5UQkEQnkE4xeOb5cI0S_tkXeP_OGr4vkeo6zTn7iSETJjoSbAnMxqI1g4CSfpDvRvaXf1P47UpL1sHApG_507Y12GZhn0bIw.jpg",
-      "posted_at": "2026-12-16T08:15:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:11:03.706Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:11:06.715Z",
-          "price": 100
-        },
-        {
-          "at": "2026-12-16T08:21:05.305Z",
-          "price": 78
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Granola Bar Karma Kutu",
-      "url": "https://www.amazon.com.tr/dp/B0FP5K3Q4K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 264,
-      "image_url": "https://cdn4.telesco.pe/file/BqOp1xmW4BYYB_hHTwsN70aCAxXyu7JWFEp3QTThxtRSGh_o77t78aG4yk9SjdYmUeAjGnZlztraFCjdWoav_WMWRTbc3bs4FMaDxxKEBBt-Cyd4ApLpuZ-u1yPIXuhcyz5gjjvGiNv1Lk9ELl2KTMenbRzFwhtByds9pDbZOJtqvcmYcMq1ImAu0UnHkHix1tuyJpT_o39JVWj9jbSrpHkGNt9aOOBv05BbbmBIf13QgBg82iArT4HyirYp6O6xMPGw8hI2pao-kjAipjcH7xTqzkmhVWBokjw3Rn8HjM4RQBETwjjnBSVTpc4AmpkiC8OyWODw893dWrDVqMz7SQ.jpg",
-      "posted_at": "2026-12-16T08:10:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:11:03.706Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:11:06.715Z",
-          "price": 264
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Preo PN06A Ayaklı Vantilatör 5 W Güçle Yüksek…",
-      "url": "https://app.hb.biz/DLbR2fI4kkym",
-      "price": 347,
-      "image_url": "https://cdn4.telesco.pe/file/T6_HhMvCiXfLHvlSnL0R6KxURs56K2ok_21kueYSBxEi-aTfEwXjx_n5ZmfxjHYzXcANUY1s1C40fcTquv9nzBDHp7UNeWKBeC0nngWaN4fNNXYOFz3TBWswhiorAEcwtv0u-0ziskQZDPzO62P56TaSSxM6Og7Fpqe_JaOCWYalfw7os37DVHi-Wuva_LP7d1ZESgIlz-rOqS3m4KFSrP1y_4jLWkXaFOI3K4tBdCN-AEnB1e9KIkeA0xTBnBe6_bBVnvpLH-vmH2MzS2cL7Ktpng9wY_m_zTGr2VDhWElHw2u_dbGBvwXrmRGCvP4mK87P6OrlWSR3wITeM9xXCg.jpg",
-      "posted_at": "2026-12-16T07:21:13+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T07:25:41.527Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T07:25:47.917Z",
-          "price": 347
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE GAMING A18 Slim Gaming Notebook",
-      "url": "https://www.amazon.com.tr/dp/B0HFKHSHNP?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 84003.75,
-      "image_url": "https://cdn4.telesco.pe/file/CGY4iHSDKdstVJacAVWeFHeeLbYs0NS6qehEr8NHJ1AcoNbgCgFRHQnpR0ZZkeOb_OGH_bKWy5UOhP9nUyP8EUyLUYx89PLQ4snTwk8dMnpG9iZ8405PN9b-AMWgwVP9WgejkG2w_WsOCqUTHJ-42_OiUviqILF_qV8OMVfz4PpmXh7zvEwnQJQfduTO8o425eVeKF8z5UkjjwlEoy5e2cyJqeBDorIotT9g_RJq0-bXAOAhmQHvERU3WP8yOs_OZ3oPguAikAxGQUpZfJviyd0jAIstLLLuueNxqdCwAaxsmg6G-NpgbywcuQiifEpolvA78yPJWDOPLCwPvq-mNQ.jpg",
-      "posted_at": "2026-12-16T07:16:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T07:20:47.132Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T07:20:50.142Z",
-          "price": 84003.75
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Preo Pn06a Ayaklı Vantilatör",
-      "url": "https://www.amazon.com.tr/dp/B0FWW1NMRC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 347,
-      "image_url": "https://cdn4.telesco.pe/file/LRCRQEAJesyBG4y0ZDhmkDYOf2iLIFgn0pjRNOpZdVJ3hbVt7r14-GBa2rOMN2deuNhJA2pHy79ZtxHR8XJ2KN0tf2r_cXMc_VJ_p0xw3ZLi-RoHgMRRNss6i8KZBER06KO5o97vcUNGITpC6OR1bVQvr4UbuIvVDiFsXH0ogIycxzOojgJUNGPuKrfZI1wRuiXZUeaORIePAsbtsMHOZzj2vqWD5wZ03DwEPxvL4WIvTNpDnb1oUGl31xgeXND-C7wLLnccKLWxsISgnjxiUioIB9Ov8W6Q_-1l04m8Tg1Ip30Nt_QzW_yGKY_szeLJoEVbkV_a3at4Y7gbfvtrZQ.jpg",
-      "posted_at": "2026-12-16T07:02:42+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T07:05:37.754Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T07:05:44.044Z",
-          "price": 347
-        }
-      ]
-    },
-    {
-      "store": "amazonozel",
-      "title": "Yudum Yudum Egemden Yumuşak Lezzet Sızma Zeytinyağı…",
-      "url": "https://www.yukarikaydir.com/migros/eifet0oiJ",
-      "price": 1099,
-      "image_url": "https://cdn4.telesco.pe/file/TZqEEVI_SLqE0Vt7dygBU4pmKE9nsLzNKEqxl0n2aJmYzq2JI-WM5NPmwlaFmfPQA16_BfzFcxPPHZqd5OG1BTBVgJ5ipisxdb5wPt4h2aPB5Yl2WOtKCAFdiXSJ-eVFZB8YQQ-N9ObvwEMstWE_0Lz6Bw9U9yW_11QaQ52d_7w290kXSQ7_-x4wkpHhdp8vRdnS6UvxC-fYPUvr6GavA_vWnf44QDXPjsFehQMN3IzaPm0OBEaXgl5hXrbahI9W3YjOurZ7O00a5EHiDtcAy4-ll2RVkUl2WJH7VkXYeF_xGvEbi2_eBSU2D3Y5WlNznh_j0KLLakv1WnqAqHPZfg.jpg",
-      "posted_at": "2026-12-16T06:53:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T06:55:43.108Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T06:55:49.431Z",
-          "price": 1099
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bose Smart Ultra Sinema Sistemi,Dolby Atmos,Black",
-      "url": "https://www.amazon.com.tr/dp/B0CD2RCML4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 54900,
-      "image_url": "https://cdn4.telesco.pe/file/SrjGed4bnAhjg0sZdNB43tqcPwdw_SQ9ppCVxrEcBBjYoLxeg2grfbw0LoCmiCQh5ual2Bvu1PbqWgP7GDDmX_6SgTWiCA00fPXL3DPYLS3oRB-TB7HZcaya_ezkOgzNCAF8hpYAuBSRF3xTrZxPES5grwEClCeIBIIOyYSj1U5e26GMQ-x4ktM6JsjfYYluppaDTatQES8sfPjjSIMB7wOAu1jXqMGB9SfpSebqZ3lSb69vLSeEgqKHzksCqeLwlSIdi3zs2c4QgTHs15Bbf8ujf3r2fw-dG3f5gfmC31ZBAgkK9xB-DadWYWfMzjn1gfna0-avTmix50OgcuabDg.jpg",
-      "posted_at": "2026-12-16T04:24:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T04:25:44.871Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T04:25:47.877Z",
-          "price": 54900
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0CNTW8B7M?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1097.66,
-      "image_url": "https://cdn4.telesco.pe/file/jCNIwVKXDx4uHrFaWF7VBxjYWxXdX11d4u2538CIBtRG703l7t7wSSlspy8ZK0d6AM-8kPvC46QHTvu8v-RuubXfFUTcWK1g7IqwYZg3zt3koCAT71TZqmfWWlsTaXonNANgLw9pcFxEUJho2whEdxz1CUmq3IoJ071GldsEgFro1uqGe_wNfnZYDO6vHhZZrqAPLcIOB4M3JZ-Wpp42BlqlV75zab2eiKkdG5TwfaHXgYeMPY8KpkshN_Q7h61pFd0sOQH92NJj4SiIhzPR1eLJCtvccsRPO4nlC8-QVqfq9IfhFkYXYqDfMS9oNY1ZIdGf3Usy2TyB8uUjnQVrzw.jpg",
-      "posted_at": "2026-12-16T04:16:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T04:20:53.441Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T04:20:56.454Z",
-          "price": 1097.66
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Şeftali Dudak Bakım Kremi 4,8 gr",
-      "url": "https://www.amazon.com.tr/dp/B07XJQ18RV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 75.57,
-      "image_url": "https://cdn4.telesco.pe/file/BSzrJUsj5BxPE75EuUkkRtGKrWf9ouBWjfWbmkn7ghEYLB0KkZoPHMJtXPxIjrcXA5vtp31NThmJj57aS3ooqdKjZyZJjDsfp0fd99ukOYyD26Rc9Qe3j_LIfdMZ3nqFsgSykptBigbGYJ0U5z7AOj31YjoYlKwDO6_CsBvUo4-Ub46dASpXZv4-scqLcmsWRLiNIJNKKMG-_v2-7UDwBaej3HSnSJlEecKEOdglA05MNGVVobCwlv1hPUWyCnKfhm0B47MQ4uLqCOF-AlTnYAOBKHFAFOA736C-8SoBvz8R8aZ5-7C_c93cH9vKcpRJd6G_3_zIwi4eRihXdjv8iQ.jpg",
-      "posted_at": "2026-12-16T04:17:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T04:20:53.441Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T04:20:56.454Z",
-          "price": 75.57
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1523.2,
-      "image_url": "https://cdn4.telesco.pe/file/FqdPtOwSPUxhDXyiAxdP0muD628drvw8ma5DBZD5QMQkvQ31HKoyBkBG5hDoaOK1YClYcGNcXykgS7yfU1OGrBag_0vTbDcVEXap-qPmmiXxyP7Y7JiSeqrUajzv8PwqvrSkVXJv_7C4zSji9UlbJRCWr0wQ9g8JoL2x1zmlV3oBNAI4rKpzVGxXneqAkW3swF5-NSqioy1vppN0-7dZbOPcSfDwlKRhtLBWeY754yOr6Kz0Chf7GTw6tb_bmQPn_b7WcTx6rVtYGJX0YWDn4NvTh6WSH7NkEWczMJVxrWWqYaTS212I14HNWQNkz0pNPDhymTN-9p06mY9Lkbr4WA.jpg",
-      "posted_at": "2026-12-16T04:11:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T04:15:53.084Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T04:15:56.095Z",
-          "price": 1523.2
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Soft Krem 75 ml",
-      "url": "https://www.amazon.com.tr/dp/B07L7PTFHK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 30,
-      "image_url": "https://cdn4.telesco.pe/file/a5YilNQG73IKWNkd4remKob14M8q5F5bHbZ8LPlD_wdxCS4ecZixh1iaS1Bqnx8LWFaFEibW8E2_6hkBVJhjg5gBV2DIbJZZ_rR4QNhgpozsvZbuJkpKK0w3hrLrP_kxzBOnBAWMyVOIV9iEKRm87JAqpY-jktY7LmfaL9i6F-inpt8i3IU5PDcwbe8cwFEkyt6xzA6V2Tpo1TUO-ExBBdV70k7QX_MS3wagAJUIG1llZyRzhqg0zf-NvMqK47AsRXVsWbyG6TFnE6Jh6XhbvpYSscfIScfN8ErNpCPI_dVnSxIDEgTRGzDBHKQdIlCjEzXiGw_gNoudAHsptyvMkw.jpg",
-      "posted_at": "2026-12-15T23:29:28+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T23:31:02.420Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T23:31:08.654Z",
-          "price": 30
         }
       ]
     }
