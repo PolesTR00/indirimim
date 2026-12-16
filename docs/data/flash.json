@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T08:16:04.670Z",
+  "updated_at": "2026-12-16T08:21:05.311Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DJI Osmo Mobile 8P Creator Combo",
+      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
+      "price": 11507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e.jpg",
+      "posted_at": "2026-12-02T13:30:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T08:20:54.634Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:21:05.305Z",
+          "price": 11507
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fellas Glutensiz Müsli",
@@ -39,9 +56,9 @@
       "store": "Amazon",
       "title": "Fellas Granola Fındık ve Kakao 200 gr",
       "url": "https://www.amazon.com.tr/dp/B0DRW3K4N1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 100,
-      "image_url": "https://cdn4.telesco.pe/file/tPwxn1x2KnRAOvhQe-4E4uJwmtAHdf640epslDJzfo3Ty--vLqi20ugcxZWrQIMTReKzvoeges9b48ERBPESd8zNKAIdSRYaPA1XEgix2VWdJQoUqkfSBhB_zKewUAO0S20H8WMVMzX21htdMwf4zkbyb2-3qQ4_38BK7gTc5tGx0T9NOxTAVNrEg8G9bgYl_sVX4sCLlWCj-YbItxLW4J_xUtgWTcuSg6FmGhY32U4Q1JD1hnZ3jtAL4o083C8Mobv7Tpd5Ry7YZRXbYIeDUVbPMpASXOTDJY6q6BUTHOs5qHgNMvOKPXS5iM2XNVrWRLUbzjSF6NwnQfTciHXAqA.jpg",
-      "posted_at": "2026-12-16T08:07:51+00:00",
+      "price": 78,
+      "image_url": "https://cdn4.telesco.pe/file/bTxhyHDbdfR9WKGjwOxOUr-7nj6hE_8d7sut4NfGBMzIG6_Yv0aYD3NElTbUE_NZClF5SD9wuT7NPddSM_3o7NvS18fRXHMX06hlgDvoR910Q7Qu37EUCoMzSQnapwqlv5l3BSfkJUMwGZTCNDtc0cWR-14joVZjV-S7iGWOUAXEmTVRL7MKs7WVs_a5sTKz9xRosHykAHujMjj2ziTX6N5EHFf7lRP0QDw2ME8tLm37sNIzFK6d2f5UQkEQnkE4xeOb5cI0S_tkXeP_OGr4vkeo6zTn7iSETJjoSbAnMxqI1g4CSfpDvRvaXf1P47UpL1sHApG_507Y12GZhn0bIw.jpg",
+      "posted_at": "2026-12-16T08:15:48+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-16T08:11:03.706Z",
       "coupon": null,
@@ -49,6 +66,10 @@
         {
           "at": "2026-12-16T08:11:06.715Z",
           "price": 100
+        },
+        {
+          "at": "2026-12-16T08:21:05.305Z",
+          "price": 78
         }
       ]
     },
@@ -3422,23 +3443,6 @@
           "price": 1723
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
-      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
-      "price": 1649,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6.jpg",
-      "posted_at": "2026-12-04T11:18:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T11:20:41.515Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:20:52.299Z",
-          "price": 1649
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3548,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:16:01.653Z"
+      "added_at": "2026-12-16T08:21:02.295Z"
     },
     {
       "store": "Hepsiburada",
@@ -3552,7 +3556,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:16:01.653Z"
+      "added_at": "2026-12-16T08:21:02.295Z"
     },
     {
       "store": "Hepsiburada",
@@ -3560,7 +3564,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:16:01.653Z"
+      "added_at": "2026-12-16T08:21:02.295Z"
     }
   ]
 }
