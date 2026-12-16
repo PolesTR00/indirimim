@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T11:47:52.241Z",
+  "updated_at": "2026-12-16T11:50:56.614Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Puma Lite Runner TDP Sneaker",
+      "url": "https://www.amazon.com.tr/dp/B0GMT5KDHV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1381.79,
+      "image_url": "https://cdn4.telesco.pe/file/sEAPpqS7SHJQKvO57UmqUnnmTQQMCTpIDFkn3_iD_3YxlRbTSJcSDbVA4Yw8151WB9mLh7YlPzjr5AuZ782RnBEntW0UsEm3LwYg23lzCghpPrcGCNE4Gi4ZpRVJP9OZLFt7Ph73DXHITFZtKHA0YzUjMNxV2HEIj_cmFgPla2TcVjKA6o2Cz313QFobV5i54iKF0UOZXk6N8zxo6KD5O2pNxoKffTE_0hHS0VGH8S-yv8YUEZiB99HWgAhLhDEQJWgepLKWPbXsKt1dINtUdiKZVbQN2e705xJ8ogSlS3q_mYtP88wb8Ic5fBxKFMaexW4LqCghEXh-CjUcF_hnJQ.jpg",
+      "posted_at": "2026-12-16T11:47:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T11:50:53.592Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T11:50:56.605Z",
+          "price": 1381.79
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
@@ -231,7 +248,7 @@
       "title": "Raid Sinek Öldürücü Sprey 300 ml",
       "url": "https://www.amazon.com.tr/dp/B00KBPVTE0?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 61,
-      "image_url": "https://cdn4.telesco.pe/file/jdtXJnJgrnbkAstW7joV_SVESTSXY3EOt7nMEl37ZQBqVpglw4-zuOfN4NfEjHGC-jz1ZNH9bGA9LogCmCu2gY9stxZeiZTYJRftfvGNHOBjzjJSb7WSEhJ4LbeaS9urxBRq_XRppAO0b2JAM8zjygSsRmdNpqUYo__aF3FjuSfDL6VmDImOrJC8IJ5q4ygTiZZ4yLTjqzc5RbUxZ2RuybPPSBNRe_THb8cwlPJWAv1t-zahVs3hVHfcJmSzyAbKdxEyQdjkx94SowxaLS6JsGk21H1BQk9ays7UfHv8Qpjq42-mwDN6T8YiuiZHmrEAIktUqpvSLNsjIBqw7h4iqg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/AU1acZaXaR9TNr1EVdsWJ08BZ9a6QVIyTBbuztEF7Yk4sRe7jh3QDkQ8PJZt3WJo6xRXzSU-xV0afzsAbAoelq7TIndflt0vuPVL_gdUrrLQVn49y1Cpn2iTMpSnogXU8W_ta6h0VNl4YHT3i1g-zyP7HjY0tMszJ6S7L-UKVJzAnhC6ya67Az7vamfctttXU_ZWu3fixIbFMUXHP_Mkbm8kzr0fJ7B8553guVDMqowoHZbGGlByLCspnTxAhNqY7B8KhgiSjr0m4ZapJrVBjugnTSWjIpO9s3jQz2dAu2tAuCfp7JZ2TgagAy6cvJi9E0hbGsMMx9jyOaOrX0yV8Q.jpg",
       "posted_at": "2026-12-15T12:03:37+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-16T10:24:42.903Z",
@@ -3431,26 +3448,6 @@
           "price": 115.6
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Karaca Home Striped %100 Pamuk Çift Kişilik Müslin…",
-      "url": "https://sl.n11.com/n/vDSvt2B",
-      "price": 479,
-      "image_url": "https://cdn4.telesco.pe/file/kxlymb8IGB6QjOilDcjANWKNTIylLL1ql2PEr52gF08CSuG-YK3aAh2nrB1E9Nlq8_NiA_IyodOJuwlGuBRiSxJSuCK2GTziYs0AHHFf3Cv_eGsJ_ZiQtDXPt4n7hmovxd5pUmJ8z0Xl1baEUw3PMA6DEksneeHZuFnWbLXWu-mk6FPA17_l86u29Mrvyx7v7npGYd_YMun9kQMDvjCu_13DHTQsdqhF32nXYlLlKS1FR3HZbnCxIK7oevi9ctFhhR4GeF5icgKSWCwNEmlUDX0uyOgmVar8qIa-30ZpCNYOB7cYBnDWmAbpySX-MYJ0TyucDhVpad4844bV-2yP_Q.jpg",
-      "posted_at": "2026-12-15T13:38:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T13:40:56.389Z",
-      "coupon": {
-        "code": null,
-        "text": "TL'ye 300 TL Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T13:40:59.397Z",
-          "price": 479
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3580,7 +3577,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:45:48.570Z"
+      "added_at": "2026-12-16T11:50:53.592Z"
     },
     {
       "store": "Hepsiburada",
@@ -3588,7 +3585,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:45:48.570Z"
+      "added_at": "2026-12-16T11:50:53.592Z"
     },
     {
       "store": "Hepsiburada",
@@ -3596,7 +3593,7 @@
       "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:45:48.570Z"
+      "added_at": "2026-12-16T11:50:53.592Z"
     }
   ]
 }
