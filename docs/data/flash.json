@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-16T11:37:49.884Z",
+  "updated_at": "2026-12-16T11:40:59.547Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Palamidas 5 lt Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://app.hb.biz/fYOgRqHCsI2d",
+      "price": 1369,
+      "image_url": "https://cdn4.telesco.pe/file/s7ySZ-BZ9FHqMSYBUbIADhPykCET7tOqUX6-0T3M8I8D-Qaopm-quhVwarEdAhwPnAht-LMSAxGRqgMFbJrSDHSwmY_B5BADsEsb0IBKNrLNjRueeW8xkvOGSZNwsWDralr4jKRj09TfcBZDZstwXMfYJ_bPISP-vy3Qj8txkHMivmfvOtERXpDpg1uP5JOYCSCiUdhsTBB5llSvdW_GowH5ZbJiZzKb9c5eTEyWKfmurzutmIgUsNEVmfXlsWEQA7pRKIWC-zjQnXqpA6MqyGTePyZ3-Z1YTHoMWIMJF1UMgwgjoATeM2oAYHFMv6JCvjQXuUa6IGW9wWC2yNz4NA.jpg",
+      "posted_at": "2026-12-16T11:35:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T11:40:56.526Z",
+      "coupon": {
+        "code": "PALAMIDAS400",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T11:40:59.540Z",
+          "price": 1369
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 5000 Serisi Tıraş Makinesi S5445/03",
+      "url": "https://www.amazon.com.tr/dp/B0BTD9DJKR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2099,
+      "image_url": "https://cdn4.telesco.pe/file/cuI__jankKRjoeZO7t50zIeGwj3FefPwIQTt19mwdCgyfa30UQQUGWCiZ-jazp4gCg9JrVIMvm6MJjNByFyn8aym9JwmlcPE2noSkkuz3MLeFMa5bbk80uoEDftHMjwy8iW1nNxl8jy_A7TJrB7zz_rkiWd2UCdSQ94k7yeHHegSug-YhoMU6WAO1qzrpIXbxkokYcVyuoGepae_ShONICfy3rFR739LND7xtgS69KvNhBZ2Qs5oWl7N-VKh4JBazSHdfziJGsjBNdn-bI0FjYrTbxTaLD6aF_10t9svlFmqmDnGPirOYzuZmaj0WXwkDgcx6wNCXUg1iBZ7MI_-sA.jpg",
+      "posted_at": "2026-12-16T11:39:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T11:40:56.526Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T11:40:59.540Z",
+          "price": 2099
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple MacBook Pro Laptop",
+      "url": "https://www.amazon.com.tr/dp/B0HPGY7R1T?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 114999,
+      "image_url": "https://cdn4.telesco.pe/file/gKSWVDlE1PBWYSohJm2fvUVXzjQQAgFUFkFmfqR2n__mnbgu4xzPegMUzWzdCc3Q5c7FlJ48XIh-uOJe_G8bywhaZ2MK6RqXEo7QsEvRKvdbqo6wVaSqM9Fw-KIeAO3yt2MGs1fBEjDb5SceEYUHe6ucArh0nVwb_EJUVIn7gO4iNGRmaPki-ha3w2Dcm0shZhVLzd0NKTVWZNGa2y7r9os77-8uKuq2ZyvHm2L3Y2ak1E59bPpi7y4PMkXv3avTWRheS-NMZD5ggj8UagsJLOZ8O6IyiFZfVjNdpSxNXcxmZ_wdpXxCeJs8_FMlGm8s-_gMDFR9Veyy8UAbWrCrgQ.jpg",
+      "posted_at": "2026-12-16T11:39:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T11:40:56.526Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T11:40:59.540Z",
+          "price": 114999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aydın Ticaret Ecotape Şeffaf Koli Bandı 45X100 6 Lı…",
@@ -160,7 +214,7 @@
       "title": "Herby Fıt Tea,20 Poşet",
       "url": "https://www.amazon.com.tr/dp/B08XZPGPHS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 44,
-      "image_url": "https://cdn4.telesco.pe/file/QqWd_CnzJv_yhF-fuHuV-2L2tn0jj8iyWosMeBrjVcd70N1BG7aOVls-xxGxSJU1ta3I3hJyyJNPX0nkH394cRBKidKUGQazTjmp0uBjNFuren9cTpUKqiMwAct2S3mYfHKKnisgrHH7wiFAnRo6FHuMCVD-Amt3lYiggosHKCWDgTo6tes9yQgXkeE4-Kc2fFuMO3BxAQW9I2-58QLHGzIfA4U--e6dP8jxBYpOb3Xay3Syrey3b1yOcNqPT2s176G_qmyuOPosXIng8YzOcnzOuGc7usEQ_qk3V0t9Wmn86D0WSVB5-V1yntc4zx7suuXvsnfWAMP7vJzZKiGgYg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/oz6wAt-qwEgwfq2mVP7cP4Ru2tnMdYNV2oVTwllG1xfQYSnDHWFYyxOpGdJP7ul3V6UUgaB9ez8hJxP4FpCbX3c3QHnE1AzHCratcmCTrkgmtWSaXLn2rfiJtA3gTAhquMobdSS2stvFphMHWq8NBGaSs_khgJ8mILuwIEOjoOGnNGvSm2sSi6-ALZKIFMYA-CLXpHYMSPDoVpTAhFUBbO8GplN8SRI1rTSa4LUsgJb8TAqgn73gpRZiISdRV31ZWnskBdHfA87BhDVhAI721D3-CgvtEftfXijDFcXOwjwFz8ngv_7bn-kSevZ2jJ9Pv9RSYAX_bgHTGfypb3UnnA.jpg",
       "posted_at": "2026-12-15T11:55:50+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-16T10:24:42.903Z",
@@ -3397,57 +3451,6 @@
           "price": 479
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC 12 GB",
-      "url": "https://www.amazon.com.tr/dp/B0DTGP2WMT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 54717.31,
-      "image_url": "https://cdn4.telesco.pe/file/NZIMnR1aNbPhT-IG5PsfD0UwaHwGxCIKndaTw-av5e_M5js3hpnPiTIiOZE-5Vcknc4IxxadBadCDtIaMy92fnQCaVmPJnKXoS9JehR4sNuAOfyGxuisx67RQeUb1LOw6qUNFY4HuCgXJbsEcLesWirVHYthQwjDLVTy0ozN85I4doCSlQNjcqFBpvECW4kL-X_LiUHLrAvKHesPcLm-Em7kZ4n8mU7WrMHssWN4ydLjlFa01ooq8Iqa-yNuSYvftd7bGO8YNzWg8dC2u7Puz1FrwfcA-0dpG1vbOUsgrfRdBEjnCDV7U4RruQteH7kFhJ0bL-tXYTXFeQonwJC5hQ.jpg",
-      "posted_at": "2026-12-15T12:52:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:55:40.266Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:55:43.276Z",
-          "price": 54717.31
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JBL BAR 1000M2",
-      "url": "https://www.amazon.com.tr/dp/B0FDM2LWTG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 38811.78,
-      "image_url": "https://cdn4.telesco.pe/file/A2aArL9RgPiX8TIQlzHfYwE9CRLt-eLj61t0RJCh2SXN8VQqt6OTbzJ5HjeNibhnh_fo8HHww39FyNlMsuMhts3knKyQ_CfK8tlxmMZMvT5R_6LolnwQO2pqBHmouonhu1q9veXjnGPXqRRc1c3Yp2BUmhvgIXyAvuBTCvs-k8jfDdZ4M8o38Wv-EkPTuWKRzq6IgAENpTX4eWmSgiDbKQ_Iy-fRrT0tj9jME-3AV2v_6ijbjRV5az8IhWSAKP4PHfBYoXPJWr6Yp6MWeQoZ9srW8gypbhK43e2pcG8yQE5vc7c41MJiy_iYq2KLVMS4ZVd4RXg9EKqmDdXwYNrl2w.jpg",
-      "posted_at": "2026-12-15T12:53:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:55:40.266Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:55:43.276Z",
-          "price": 38811.78
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Werthers Original Yumuşak Şekerleme 100 Gram",
-      "url": "https://www.amazon.com.tr/dp/B088F5Z6VV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 143.78,
-      "image_url": "https://cdn4.telesco.pe/file/tpIdvqHz45RfsDY9nmajRkubLUY5U9hZbr30B8yFeIVST9Nwch5pXRWdmEf6dJw0XLlkNiuRw7R6nLpd0xvB7XD146Wzp8keM46znvuy-hZJ5Cp23gf_UGQpPwHjbupN-dOehUyK2B0eCWlj1i-qLQsCPaAa0ndze2Stywj5IYecj2wXAg5apNuktv_-a90xmzV8u6kPUQwuXwbg4AwoFoYEbdd3x2RXiq_bJ8dE9LJrSaaewcB43-q1kHe_d0wVvpUqmO8lttnHwaR9k2jnBzbAiIFuIm4nI_OhV8HCD1y9p_luOJ-KGtbq-u5K70Sxo3SQ4G98Qob0fDOXvtf9qA.jpg",
-      "posted_at": "2026-12-15T12:36:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:40:52.064Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:40:55.072Z",
-          "price": 143.78
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3577,7 +3580,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:35:49.347Z"
+      "added_at": "2026-12-16T11:40:56.526Z"
     },
     {
       "store": "Hepsiburada",
@@ -3585,7 +3588,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:35:49.347Z"
+      "added_at": "2026-12-16T11:40:56.526Z"
     },
     {
       "store": "Hepsiburada",
@@ -3593,7 +3596,7 @@
       "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:35:49.347Z"
+      "added_at": "2026-12-16T11:40:56.526Z"
     }
   ]
 }
