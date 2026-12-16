@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T09:05:51.917Z",
+  "updated_at": "2026-12-16T09:07:49.351Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Hatır Su Hazneli Otomatik Türk Kahve Makinesi…",
+      "url": "https://onual.com/urun/karaca-hatir-su-hazneli-otomatik-turk-kahve-makinesi-cabbage-green-p-3113053",
+      "price": 1799,
+      "image_url": "https://m.media-amazon.com/images/I/61AmEYqUy8L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T09:07:49.351Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T09:07:49.351Z",
+          "price": 1799
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Thelifeco %100 Doğal Roll-On Deodorant White Flowers…",
@@ -2109,23 +2126,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex %30 Mf Temizlik Bezi 8Li",
-      "url": "https://onual.com/urun/parex-30-mf-temizlik-bezi-8li-p-1150088",
-      "price": 90,
-      "image_url": "https://m.media-amazon.com/images/I/71LuPAbVw6L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 90
         }
       ]
     },
