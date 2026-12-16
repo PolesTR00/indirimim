@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T13:52:49.224Z",
+  "updated_at": "2026-12-16T13:55:43.740Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JBL BAR 1000M2",
+      "url": "https://www.amazon.com.tr/dp/B0FDM2LWTG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 38811.78,
+      "image_url": "https://cdn4.telesco.pe/file/AktJVcsyS1SIewPSQBb97AG1TqRmdO89NiIh9UK4Pt_CxVQN8on6zV2XBSv13OmjzesxvoTM2uU9hS42grfhlCnv4wZoiqhbvzWcjcz3z9DjaTfX2bAhSc4DTY_oZl1kQUOCuPCI9J1Uh6ITlX0FhhCi0onc_Awn2uJD-MdvgSOb617adW3N5O86B702hhAUiMzUewrooMfa1_CyXZ6xpDciM7tcYE1_ZIaS5Yt6lD2_3HCR3onyM2yM5IiXq_iWjX13S-6WdrX8I7taqZhpjQ3LSHil-6Fq9uqZpOtvq0tZ0Ap9lZ1hhPdYpvAqvYZjedO7XXEmHIWRZBnrAB3ehQ.jpg",
+      "posted_at": "2026-12-16T13:53:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T13:55:40.725Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:55:43.735Z",
+          "price": 38811.78
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Jbl Jr320 Kablolu Mavi Çocuk Kulaklığı",
@@ -3432,26 +3449,6 @@
           "price": 168.9
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi 177 comfort Koyu Gri Comfort Smoke Jean Pantolon…",
-      "url": "https://app.hb.biz/OFGW9Mdy4lDk",
-      "price": 869,
-      "image_url": "https://cdn4.telesco.pe/file/CnOAvzmZFXKgovgE3ZwyUU1yx_SyhPAcLC87TAkG9VY6JR8kErWrnUWTZrvkut8pC2jUeqGXzwXN7NLv5hEzNs7wW5r8icG78dA0CjwUMPnnHh8j7IRmoViOSj2hkAAnVWFMwNpCzZtkyoRjfGaqx6RD9YyrCweHY5KA4bg3yaaz_oxkOot7Q9jezB_3XWCQxYdYunO5MBNpj3RgV03A3w0BvAv9eOPH9xVYx_4c2mAD3LORSp23Rx0QvYrzGOdexbdtydHnTs0VKKi6SSZtTcuKXSYK9AmuSMcUWNhsJdG2QY_vzhbCPg5lu94ef43m8fDnui7fGhQG_oIgNhWPuQ.jpg",
-      "posted_at": "2026-12-15T15:29:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T15:31:07.678Z",
-      "coupon": {
-        "code": "GİYÇIK150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-15T15:31:10.688Z",
-          "price": 869
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3605,7 +3602,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:50:59.230Z"
+      "added_at": "2026-12-16T13:55:40.725Z"
     }
   ]
 }
