@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-16T15:57:49.583Z",
+  "updated_at": "2026-12-16T16:01:27.342Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Razer Goliathus Mobile",
+      "url": "https://www.amazon.com.tr/dp/B01M8ITCNY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 339,
+      "image_url": "https://cdn4.telesco.pe/file/rekC7gCQ4pUVrkry_5A2MQ17pLMPEkAOVoLUmV8_5go2Wk864L5IU4uEX1j0UR1aAbEUDG3aMfEilF5J6RhibgrrrYjQbF-rCwOjEZSW94Sb9raYfILEy1s7GYM4Z0kcOI7touXFj0DYy4P102uWnI7WQoTzB4IFxMYpNR2ckJoJNH26iruGumjQOg_6p7DmcHyer4zougWVYqYXvTDkPEwvcqj-lHDEq7aMWgbZ-zXCLtmMhIdiLLS2Iy-rT2oeXZ38kT7IXTL0iWcv9ISH5k1E52bGB71kesTfeYJ0V5qbeu0UC_lOvyMYU51g2XCbW3PEjDNtc1IHsR27rmizFA.jpg",
+      "posted_at": "2026-12-16T15:57:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T16:01:24.322Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:01:27.335Z",
+          "price": 339
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Dyson Hushjet Kompakt Hava Temizleyici Siyah",
+      "url": "https://sl.n11.com/n/vDYV6ZP",
+      "price": 14499,
+      "image_url": "https://cdn4.telesco.pe/file/nHIJ96KFiWMfpTOggATCWP00P2ACgYC1Wz81TSPQ3kN60GUdSjAtD9186HA2yb_y3IKbWa712ahSmSA5ockPD-W68G9Mcm0nSGUCKUq-wLZewLe_B6khpTvpGNVQxQ4sJ_6W_H2pddIejfTSjzf7iC5PePwaeNy_0I08-1Gt2ot0q1qwKoWxRdXBew59GwUZ5F9XYoBjTkfnAP3Z59czlrwjks5X5mtK41JT3XWpVSXOY6keUpb9bnHBSmRlrjDJjfOLD7lj2r86uyRSOdxhj8bXr5LBs5oJ-LovvMu2lzJKhoMWMIQODGvZQ6u2Rk0xox7T2UDyCfUzKhGnJQRVnA.jpg",
+      "posted_at": "2026-12-16T15:57:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T16:01:24.322Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:01:27.335Z",
+          "price": 14499
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Shelly Wellsoft Tv Battaniyesi Kiremit 140x190 Cm",
+      "url": "https://sl.n11.com/n/vDYVnbL",
+      "price": 347,
+      "image_url": "https://cdn4.telesco.pe/file/SbNQ-PsO_s5a3uK1JCXCb-yOpIpX4EswULsDgpoVCR51M97JiTiiIvjVv-HVD16i-9U8m1fRCr2Sbh6fsrx64TG-aur5oTm_flmvV2DrSZUx4Ev9DT4-P9318nJv7GZpufMpkauJnLFIYu7LKAT9aSiN4kEr2V_n8_rY9v4e2_Xu7krSWcED6Gv-9gVYEP-OTOOedgiU7E48mRo23seqLHIsQCBHOZfdEvR8_pw3IjJUByUSCVLG1k14sbkiAs33toNFhaPXpez6ZNl7Rum26ybZoWoSc-5D18INZu-si8ehx2wiMmMGGnKwPN4q-KE2qurMGD4KJNrjZQtiZOKYpg.jpg",
+      "posted_at": "2026-12-16T15:59:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T16:01:24.322Z",
+      "coupon": {
+        "code": null,
+        "text": "TL'ye 500 TL Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T16:01:27.335Z",
+          "price": 347
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Adidas Adistar Control 3 Unisex Kahverengi Spor…",
+      "url": "https://sl.n11.com/n/vDYVwxf",
+      "price": 2500,
+      "image_url": "https://cdn4.telesco.pe/file/EtEY1GPfq5s5jRThtoN3_6jQ2QR2-bDA60o1XX47Oinv-NcD1tsEQWPGuoy5d4LwOOS-kJXnS0zWhew__5qiQG1-UazUhrQ0g7Dt7qy2lk0--bj9Yzmuwqy0biNsBQ_31ym5nePIUR2wdxbMXkIn6mZhfdYqG-7kCYKYzoSdAlJlMsMa7TxTll6UNy-TcEu124oyCnrjOa0ZEUdsJnvZyh1uS5afTXh4fzsxCgwqittIGeTrwfnKOgVBOyMq-QXEuKEPFj0M0Tnf-YWsATSRiRIM03U9WM0oKybwowMzkxPLH7FWpC3Fp15kiKVVMgHhQxa9CMTHdocc29J5y1N7_g.jpg",
+      "posted_at": "2026-12-16T15:59:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T16:01:24.322Z",
+      "coupon": {
+        "code": null,
+        "text": "TL'ye 500 TL Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T16:01:27.335Z",
+          "price": 2500
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Defacto Erkek Dikişsiz 3Lü Bambu Patik Çorap…",
@@ -3362,80 +3436,6 @@
         {
           "at": "2026-12-16T10:21:07.501Z",
           "price": 484
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "D'S Damat Slim Fit Bordo Kareli Ekoseli Gömlek…",
-      "url": "https://app.hb.biz/ZxvxtyciOAB7",
-      "price": 394,
-      "image_url": "https://cdn4.telesco.pe/file/iI2Z45t483uZRYIa3KrOhXFiS8f4wiFn0QI_-hpzWe72Hx2pfZiLllnEv8_gwictD_tE61_kJfi62ftWvsgLo7uU_xZ0LShF-cn6AqMYUdR2ZCoSXtGHaeNxjv8VRLAGP3onDfsH8hivCEJ6eKc0rBRJatzVmF009QdLqmWXpdm7eBcSVAPGcyc0xrml0kFNTh6U3hzU_T95vJXf_EqA3COJaYsRv8szISPHqTALo6AyiqzWJomHZVCYVAXWANsWfjh6g1IsCe_7w7cUjooKNy7GRbXFOENQLfSOddlN34_i8ZleD_k2bXvwbTnveG0n8Ekxgs6_AEXCueGDmXTo2g.jpg",
-      "posted_at": "2026-12-16T10:20:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:21:04.492Z",
-      "coupon": {
-        "code": "OUTFİT",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T10:21:07.501Z",
-          "price": 394
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Himalaya Since 1930 Deep Cleansing Derin Temizleme…",
-      "url": "https://www.amazon.com.tr/dp/B0CP55DZWH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 52,
-      "image_url": "https://cdn4.telesco.pe/file/D70GZdUsJCDkxUVqBwgH7uHV2kzjvmTwtaHfkbqoRGfE6wjUiMJRfbfR2kOWoMhSwnqqMkwRnek5c3kplTqQiQawTj-UKCWTmoeHvUMxC7UtapH9ES-xzH4ZqxqAgTxz5HVpqpeP0H_iGE0M9S7ONVXMSHBxqLl6Tz89f6nUogAyb1emyleYy9wOc-YmrgBMQCIOM6aAX-gxO-r0anVcWKZaVHAK2iGd-sX2keba7N51iTmS_v_V0wBiHv45D5BpYCwYO-pY8LIg5DBbEJlkaAEDKPD11G7WpRWucbw_iFKBWRny5DTGTe2qKIt_liEgvvRTiwZw874p6ES8zteakw.jpg",
-      "posted_at": "2026-12-15T11:41:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T10:21:00.862Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:21:07.501Z",
-          "price": 52
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dermokil Detoks Etkili Pembe Kil Maskesi 2x 7.5 ml",
-      "url": "https://www.amazon.com.tr/dp/B0F7S2FYK1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 19,
-      "image_url": "https://cdn4.telesco.pe/file/iKp1de_zpTqSFH1YH21LH7QJ6Mh3ODI0KTWjemHukIH49t8U3v_-rUpJQBId2yiJEJD8P6Igi65KEmHkZ9pRTXvpUp-wFc7g3oLRkRgLq9Fm1qwHChyK26hmCnJcSXRUNWw_exqzwZQu9lTI-562nrHv1GdQgwuDA3mObsRLzeggjutwzfikKtoNxRyWnSTwbyZcKpBGlrX2vJwlj5zQ0Dtba_CYbqBJ5W8aqYwRaIUpaOBHjtKqdR0BQWP_FZ3EUz3lJdhWl6SPFnGQleiAOc8gSi2rM8uL5QIrlLlmwPX1sgOM5_Cnzrk4xPz2B9rqGIOAG9Znhw51Px-_LUWshw.jpg",
-      "posted_at": "2026-12-15T11:43:02+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T10:16:20.432Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:16:26.924Z",
-          "price": 19
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Preo Ep-23 LCD Ekran Ayaklı Vantilatör",
-      "url": "https://app.hb.biz/Gw3KkXTyRlIz",
-      "price": 597,
-      "image_url": "https://cdn4.telesco.pe/file/C60sa4OtDCVuKQ1_J71cNqoFZd5pL4pjU_ptgrlFrUupbI6Io55VqfWfFZupZ0RzPw96R9JAi7stUbY_bfGUcHOKtew8M5E0MkLcR-CAI11q9vvqfpXtE1v-Ao3WkGvTe1maNzlJGT8n66whw-kZOL45k6hAIsztatluKUVVFEAHyZ8hYPW3JcbTycwtNXg3LEvv_1N91Fke8eXMfFAQcNibSQHB9e8Trezz1u3nbd2YhJ0NlKetDvioRIOuoDBSB4PdmxmFwq9Fp6dDKw54eZHNSs7icgSmKiBV7W4aimMFqWafyGYydCOVnlgC8zzYwdGPAja7jjOaTroqJ5tVmw.jpg",
-      "posted_at": "2026-12-15T11:31:15+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T10:10:47.683Z",
-      "coupon": {
-        "code": "KOŞBUNA100",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T10:10:54.107Z",
-          "price": 597
         }
       ]
     }
