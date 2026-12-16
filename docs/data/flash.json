@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T21:16:14.761Z",
+  "updated_at": "2026-12-16T21:17:49.369Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
+      "url": "https://onual.com/urun/glade-cubuklu-oda-kokusu-cherry-bloom-100-ml-40-gun-etkili-p-2845513",
+      "price": 77,
+      "image_url": "https://m.media-amazon.com/images/I/71sm+qwKv2L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T21:17:49.369Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T21:17:49.369Z",
+          "price": 77
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Schoner 7,5Kw Taşınabilir Elektrikli Araç Şarj…",
@@ -789,23 +806,6 @@
         {
           "at": "2026-12-16T15:32:49.777Z",
           "price": 39
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Defacto Unisex Okul Sırt Çantası F2060Axns",
-      "url": "https://onual.com/urun/defacto-unisex-okul-sirt-cantasi-f2060axns-p-3437521",
-      "price": 250,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001117956722.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:32:49.777Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:32:49.777Z",
-          "price": 250
         }
       ]
     },
