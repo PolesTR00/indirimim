@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-16T15:26:12.367Z",
+  "updated_at": "2026-12-16T15:27:49.557Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
+      "url": "https://onual.com/urun/my-story-lastikli-carsafli-cift-kisilik-nevresim-takimi-monblue-p-3757146",
+      "price": 397,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000975708930.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:27:49.557Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:27:49.557Z",
+          "price": 397
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Waldern Luxury 120 Cm Yeşil Yılbaşı Çam Ağacı",
+      "url": "https://onual.com/urun/waldern-luxury-120-cm-yesil-yilbasi-cam-agaci-dayanikli-plastik-ayakli-sik-ve-uzun-omurlu-dekoratif-p-3757145",
+      "price": 350,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003190714678.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:27:49.557Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:27:49.557Z",
+          "price": 350
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Roza's Home 6 Adet Mutfak Banyo Dolap Askılığı…",
+      "url": "https://onual.com/urun/roza-s-home-6-adet-mutfak-banyo-dolap-askiligi-havlupan-askiligi-pratik-aski-p-3267807",
+      "price": 33,
+      "image_url": "https://cdn.dsmcdn.com/ty1789/prod/QC_PREP/20251114/18/c70b4fe5-09b7-35a6-8938-e256e5584c8b/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:27:49.557Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:27:49.557Z",
+          "price": 33
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Pronto Uzman Bakım Ahşap ve Lamine Yüzey Temizleyici",
@@ -3382,57 +3433,6 @@
         {
           "at": "2026-12-16T08:41:27.785Z",
           "price": 39
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Defacto Unisex Okul Sırt Çantası F2060Axns",
-      "url": "https://onual.com/urun/defacto-unisex-okul-sirt-cantasi-f2060axns-p-3437521",
-      "price": 250,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001117956722.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 250
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Danone Disney Karakterli Yarım Yağlı Sade Süt 180 Ml…",
-      "url": "https://onual.com/urun/danone-disney-karakterli-yarim-yagli-sade-sut-180-ml-x6-x-2-adet-karakter-secimi-yapilamamaktadir-p-2977331",
-      "price": 130,
-      "image_url": "https://productimages.hepsiburada.net/s/447/424-600/110000481896710.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 130
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Granola Fındık Ve Kakao 200 Gr",
-      "url": "https://onual.com/urun/fellas-granola-findik-ve-kakao-200-gr-p-3477730",
-      "price": 78,
-      "image_url": "https://m.media-amazon.com/images/I/61Sh7wYPWUL._AC_SL1482_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 78
         }
       ]
     }
