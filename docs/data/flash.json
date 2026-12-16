@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T10:22:49.492Z",
+  "updated_at": "2026-12-16T10:24:49.448Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Herby Fıt Tea,20 Poşet",
+      "url": "https://www.amazon.com.tr/dp/B08XZPGPHS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 44,
+      "image_url": "https://cdn4.telesco.pe/file/QqWd_CnzJv_yhF-fuHuV-2L2tn0jj8iyWosMeBrjVcd70N1BG7aOVls-xxGxSJU1ta3I3hJyyJNPX0nkH394cRBKidKUGQazTjmp0uBjNFuren9cTpUKqiMwAct2S3mYfHKKnisgrHH7wiFAnRo6FHuMCVD-Amt3lYiggosHKCWDgTo6tes9yQgXkeE4-Kc2fFuMO3BxAQW9I2-58QLHGzIfA4U--e6dP8jxBYpOb3Xay3Syrey3b1yOcNqPT2s176G_qmyuOPosXIng8YzOcnzOuGc7usEQ_qk3V0t9Wmn86D0WSVB5-V1yntc4zx7suuXvsnfWAMP7vJzZKiGgYg.jpg",
+      "posted_at": "2026-12-15T11:55:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T10:24:42.903Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T10:24:49.441Z",
+          "price": 44
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Raid Sinek Öldürücü Sprey 300 ml",
+      "url": "https://www.amazon.com.tr/dp/B00KBPVTE0?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 61,
+      "image_url": "https://cdn4.telesco.pe/file/jdtXJnJgrnbkAstW7joV_SVESTSXY3EOt7nMEl37ZQBqVpglw4-zuOfN4NfEjHGC-jz1ZNH9bGA9LogCmCu2gY9stxZeiZTYJRftfvGNHOBjzjJSb7WSEhJ4LbeaS9urxBRq_XRppAO0b2JAM8zjygSsRmdNpqUYo__aF3FjuSfDL6VmDImOrJC8IJ5q4ygTiZZ4yLTjqzc5RbUxZ2RuybPPSBNRe_THb8cwlPJWAv1t-zahVs3hVHfcJmSzyAbKdxEyQdjkx94SowxaLS6JsGk21H1BQk9ays7UfHv8Qpjq42-mwDN6T8YiuiZHmrEAIktUqpvSLNsjIBqw7h4iqg.jpg",
+      "posted_at": "2026-12-15T12:03:37+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T10:24:42.903Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T10:24:49.441Z",
+          "price": 61
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "D'S Damat Regular Fit Kiremit Düz V Yaka Triko Kazak…",
@@ -3413,40 +3447,6 @@
           "price": 119
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr Muscle Okyanus Serinliği 1 Adet Klozet Bloğu",
-      "url": "https://www.amazon.com.tr/dp/B085LF32W6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 32.98,
-      "image_url": "https://cdn4.telesco.pe/file/RfUbujITTkYIpxzItl29F9kCffW9piA4Txo7Prl9S77QOSECypoEVGCTeJaChd4eLwLrXhtVy4QPKWPTb3d61kRhEf4DhUvO9lGqRrqvT8zLwNCegb6EFK6bTErDUe2q5uar-bvSq1KAJ27B96JZR30FmHSEhUxr8vVledUicQiwMXUwRgG3xxFOwSpUST2LIrRnc4ayk3_Us-Xs20zMpmrGfDnv3CuZaN6U6GO1G7kPElAMyzyCT60GIXLMoRMOYFPBCTH9VEHcyxvn-YJ3xv6xzsiN5FLD3UwKYUi3EDjLXvvme-uhbHtTslbyMn4o9YbFusMgQccfG3egLaR7Kg.jpg",
-      "posted_at": "2026-12-15T12:02:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:06:01.448Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:06:04.462Z",
-          "price": 32.98
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Sinek Öldürücü Sprey 300 ml",
-      "url": "https://www.amazon.com.tr/dp/B00KBPVTE0?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 61.85,
-      "image_url": "https://cdn4.telesco.pe/file/EewC_XCWRhxSSB9wFs6Wvh1svt1b1XAX0cA_Br0rxiQiR-dIg-do8b7Jl3oKKcDnEKLRtSkfAjNW_PkdZ6u9k8JgC6vIvLrj_ckzs5DPEKbBWvaI7gW1Gamu_RK969TRkOnLjKCtU9WtrII5ED0OGyl8VlVzRPs3D_e2cvirh9B-ZPnimcu0Zq63jm6wKnuFzMezkTBMtE0YW9KbVFAA04pIoquYmITbbTUQnRKxKsAtwrULoyvTdTPNnCiRQ4tA_pkT4Sj9d-JgRDklwZGecflabcueaBC0huv7G-GBcdRli-2VLN8hUa3QcS213MfH-21Ry-DtO_n28QZFPP-D6w.jpg",
-      "posted_at": "2026-12-15T12:03:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:06:01.448Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:06:04.462Z",
-          "price": 61.85
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3568,7 +3568,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:21:04.492Z"
+      "added_at": "2026-12-16T10:24:46.428Z"
     },
     {
       "store": "Hepsiburada",
@@ -3576,7 +3576,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:21:04.492Z"
+      "added_at": "2026-12-16T10:24:46.428Z"
     },
     {
       "store": "Hepsiburada",
@@ -3584,7 +3584,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:21:04.492Z"
+      "added_at": "2026-12-16T10:24:46.428Z"
     }
   ]
 }
