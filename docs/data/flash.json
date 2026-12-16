@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T12:51:00.186Z",
+  "updated_at": "2026-12-16T12:52:49.083Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pronto Uzman Bakım Ahşap Ve Lamine Yüzey Temizleyici",
+      "url": "https://onual.com/urun/pronto-uzman-bakim-ahsap-ve-lamine-yuzey-temizleyici-1-x-750-ml-p-295418",
+      "price": 96,
+      "image_url": "https://m.media-amazon.com/images/I/81D4tPpq8wS._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T12:52:49.083Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T12:52:49.083Z",
+          "price": 96
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
@@ -2635,23 +2652,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 89
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prova Advantage Erkek Deodorant 150Ml",
-      "url": "https://onual.com/urun/prova-advantage-erkek-deodorant-150ml-p-3494948",
-      "price": 56,
-      "image_url": "https://m.media-amazon.com/images/I/51T8U7OkjRL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 56
         }
       ]
     },
