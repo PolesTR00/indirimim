@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T19:17:49.069Z",
+  "updated_at": "2026-12-16T19:20:56.483Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Baseus GoTrp DP1 C+C 30W Arç Şrj Chz-Syh",
+      "url": "https://www.amazon.com.tr/dp/B0GNMWVV9Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 378.3,
+      "image_url": "https://cdn4.telesco.pe/file/hT-zNmykKCQwyw98pJjx3s_clESKLZhNGrT1NZwc-_ru7MEDUTx2EFXWHNdevpG_I7EkhTvcj7nHJhe7pFQTczgQgaai9Xz9zsvGLP-tB2vtlmaL4Jht3lQfs_WYc89Bukf8yesbFmmayMm2-SmqAbkcTAb6VZPLS4ECOdu7Lb_LLvPOkYPXIjuI2OQ2ERiIXadDNfuHbN0oXeZL9Ij4fieBRjbxs8W7NQRkearpwm7xnUnoESANdcbrO8kxtuxxm7fwuCjAlS-Tc8g-t9qaRcdSCWABeJ1EkQLUFsVBcNL8QkTZPrGy0XjWOknmKs1lGU97XiKLOEuMYCsvb0PGlw.jpg",
+      "posted_at": "2026-12-16T19:18:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T19:20:53.469Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T19:20:56.478Z",
+          "price": 378.3
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Redline Felt Erkek Oversize Kaşe Gömlek Bej",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-16T10:45:59.243Z",
           "price": 105
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "adidas Breaknet Sleek Kadın Günlük Spor Ayakkabı",
-      "url": "https://www.amazon.com.tr/dp/B0D5J2DBCM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1519.97,
-      "image_url": "https://cdn4.telesco.pe/file/d9Q2FXxyy1Nh5hC25dHv1qAiDbCenGYaq3HaTxjQnz2ZVbI1S3LjBCVuLpJMFFFOPeRAfYCHY7H9AYLzP10MwhgV5ZG3ukXboPCZSy_IXXnuS5o3Qrjr9q5Di6knd1w_82_CgDHivgeUeQ6CUSbZ3UuTvb_jd5KhkRLF1PLLGKrKP0De2JPwfTSfap4LUq-BLeL-veaG38eipJfT53Lz_vdWhA6c1iZ-3-Ah2DPfrFL5Qbbvwm_T7nBdw3q2W0xDzDR9Q4VhGoX-r2bzZc_CyggM4_U7T9vnajc-n3P8NIG1D7Lxu3gyFZmXWGeVloc6pWhAJ3APeiEK7fvJCE3xvA.jpg",
-      "posted_at": "2026-12-16T10:38:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:40:56.210Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T10:40:59.223Z",
-          "price": 1519.97
         }
       ]
     }
