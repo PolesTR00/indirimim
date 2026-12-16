@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-16T13:07:48.981Z",
+  "updated_at": "2026-12-16T13:08:27.595Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150112-726a3f62",
+      "price": 580,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150112-726a3f62.jpg",
+      "posted_at": "2026-12-10T15:01:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T13:08:17.351Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:08:27.588Z",
+          "price": 580
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150111-3137d3bd",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd.jpg",
+      "posted_at": "2026-12-10T15:01:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T13:08:17.351Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Kuvars 3 Parça Döküm Tencere Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150110-9a55a56a",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150110-9a55a56a.jpg",
+      "posted_at": "2026-12-10T15:01:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T13:08:17.351Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Sırma Doğal Maden Suyu 6x1 L",
@@ -3405,57 +3446,6 @@
           "price": 459
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LTB Hemosa Kumaş Pantolon Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CCYKLTYS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 844.69,
-      "image_url": "https://cdn4.telesco.pe/file/v36o_YqUT_5V2SM8qDu5pIAiSk6X-sHx0W_bU6AaB3sSojCzOh2HPlfgh9g3IZMDiTva_8xa0InN87em-pN_yd6mlo6KtcXlZ-9YU3Ozb-h_0xDq_EYIwJv_yhBkqWClHm3fyM2un3JmhcqES98hdx2BCtVYrtp2KaJjCU07wTiA7KpfPhLZZGvztNEnROKHE8v4TWRvvpaGANPwE7o6UBbEiFmJSANUF25aiNDeZKSXjM1bxyEnIMditKROGfiN8CKvs2M9GwrHi0OzcYU9uUWRS7eLVqT6QDbUj6-P6Z6wHmLcBkdvDgMtfbgUS0w49gmGdFxQ_kNyx5VHvYWH9w.jpg",
-      "posted_at": "2026-12-15T14:18:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T14:20:55.081Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T14:20:58.094Z",
-          "price": 844.69
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
-      "price": 379,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
-      "posted_at": "2026-12-10T15:01:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T14:20:47.357Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T14:20:58.094Z",
-          "price": 379
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
-      "price": 204,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95.jpg",
-      "posted_at": "2026-12-10T15:01:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T14:20:47.357Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T14:20:58.094Z",
-          "price": 204
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3601,7 +3591,7 @@
       "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:05:52.071Z"
+      "added_at": "2026-12-16T13:08:24.576Z"
     }
   ]
 }
