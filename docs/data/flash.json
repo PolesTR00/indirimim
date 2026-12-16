@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T13:37:49.517Z",
+  "updated_at": "2026-12-16T13:41:13.608Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Gastro 16X10 cm Tencere",
+      "url": "https://app.hb.biz/H1VTu7YDRtkV",
+      "price": 363,
+      "image_url": "https://cdn4.telesco.pe/file/jG5bBFT_FmBOOH4pyPA8xvCJT7P9awatLSiH2Lta-ee83Io9lsy6CIB2vBZ2itKQ93JB9mDeYEyvj3EgByNlIf9QKVZWGVKpOWUWVrB7rca2v5z0cl5q5GpAlcTb1s0gv_hWqamfUaAUMe91ay6B9171HxLpLzQntrjWYwTeVu9NvtJo3kKt_A81-fZ7yC7hC83YM72y-odoxoDM_O19sY997kp1ggwq-BtJZ2-OY6hWdps1aISmZFp5IJSvWCeVNtGi7Pr3aaYco_D_LmlcU88JdI_cXRduFC-kzGHveontIi27LNa6fCTgiyathYWw3L92sDzJ1E_ETAtPeM4lrA.jpg",
+      "posted_at": "2026-12-16T13:38:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T13:41:10.584Z",
+      "coupon": {
+        "code": "SOFRA150",
+        "text": "kullanın Hepsiburada (Satıcı : HASCEVHER)"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T13:41:13.600Z",
+          "price": 363
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fanta Portakal Aromalı Pet 4x1 L",
@@ -3426,23 +3446,6 @@
           "price": 622.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Molped S.Night Önü Uzun Gece Plus Ped 5'li",
-      "url": "https://www.amazon.com.tr/dp/B0GPQMBKYR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 263.6,
-      "image_url": "https://cdn4.telesco.pe/file/HxXoL7c1vcvx5a2FboQEAkQCSdr2_r3QhRzOePLZrCusLohx3ZSUj5Zw6POVyI9Meea_2LEZZOlm87mIDbfk3Jwd0rqJ2UIfDYk2Z2W6EvGY6nWO1Yq8d8o-GkMHRTMpT1QCzqMiGcvCD_MmVfD-bliF8qux1VOefgWoDPxXo7MXJO6M2I8y4u276KeTwVHetulD4QxurrH13KEguCCLmrLVwLxHSO7Ms1PakR0e67mZvKuJyhOeWuKxT42mkwo3ktqETNIUAQZDEkoEx9u6BZASXxVDQhf6XEdSeJHtU5TpMxg-r4fr9tsqLjIzgs3NTLnGP1-hjagNwXvZIoMhAw.jpg",
-      "posted_at": "2026-12-15T15:25:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T15:25:47.416Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T15:25:50.426Z",
-          "price": 263.6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3596,7 +3599,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/DJyWkNb1tzWi",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:35:42.524Z"
+      "added_at": "2026-12-16T13:41:10.584Z"
     }
   ]
 }
