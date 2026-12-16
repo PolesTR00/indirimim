@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T06:50:49.277Z",
+  "updated_at": "2026-12-16T06:55:49.438Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Yudum Yudum Egemden Yumuşak Lezzet Sızma Zeytinyağı…",
+      "url": "https://www.yukarikaydir.com/migros/eifet0oiJ",
+      "price": 1099,
+      "image_url": "https://cdn4.telesco.pe/file/TZqEEVI_SLqE0Vt7dygBU4pmKE9nsLzNKEqxl0n2aJmYzq2JI-WM5NPmwlaFmfPQA16_BfzFcxPPHZqd5OG1BTBVgJ5ipisxdb5wPt4h2aPB5Yl2WOtKCAFdiXSJ-eVFZB8YQQ-N9ObvwEMstWE_0Lz6Bw9U9yW_11QaQ52d_7w290kXSQ7_-x4wkpHhdp8vRdnS6UvxC-fYPUvr6GavA_vWnf44QDXPjsFehQMN3IzaPm0OBEaXgl5hXrbahI9W3YjOurZ7O00a5EHiDtcAy4-ll2RVkUl2WJH7VkXYeF_xGvEbi2_eBSU2D3Y5WlNznh_j0KLLakv1WnqAqHPZfg.jpg",
+      "posted_at": "2026-12-16T06:53:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T06:55:43.108Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T06:55:49.431Z",
+          "price": 1099
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bose Smart Ultra Sinema Sistemi,Dolby Atmos,Black",
@@ -3422,23 +3439,6 @@
           "price": 39.56
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Reis Osmancık Pirinç 1000 gr",
-      "url": "https://www.amazon.com.tr/dp/B00PWB0JPI?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 85.48,
-      "image_url": "https://cdn4.telesco.pe/file/UOiZTUS1CYu7BZFKqfQGMWumg00394G-nr6Lpc6jMCS_8ah0lyST9Citf0cz61n5IMdg8kle3tDGe0uUcGXfXpcwjdtrCRcukXMVtbhTeecsehwoc1eJ8fcmhRc47dIofMt6V9IA5gPf3qzqxXLrX6_W5AvZ8-Ahn6UrbUMtaQWJY9EgAnHdM4b_BRCADQo48Z2W7ge892ABGnSyiNCdvKn17I_9UnTXUArtI0SSDNvCNdI8a0OrELBYNMtCoeXK53svoSWRqybC194wHSgsMVLkfbdMWWEHD4ufagJvzHYrqz1Lmwax-Vuzf-7BrejYrgIOSFiAHOK5_X-JJmdnrg.jpg",
-      "posted_at": "2026-12-15T11:08:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 85.48
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T06:50:46.265Z"
+      "added_at": "2026-12-16T06:55:46.418Z"
     }
   ]
 }
