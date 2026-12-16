@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T20:45:50.146Z",
+  "updated_at": "2026-12-16T20:47:54.597Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Raid Likit Elektrik Makine Ve 45 Gece Yedek",
+      "url": "https://onual.com/urun/raid-likit-elektrik-makine-ve-45-gece-yedek-sivrisineklere-karsi-p-158508",
+      "price": 106,
+      "image_url": "https://m.media-amazon.com/images/I/81HJbFhtokS._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T20:47:54.597Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T20:47:54.597Z",
+          "price": 106
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Anisah Coffee Extra Aroma Espresso Çekirdek Kahve",
@@ -772,23 +789,6 @@
         {
           "at": "2026-12-16T15:32:49.777Z",
           "price": 130
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Granola Fındık Ve Kakao 200 Gr",
-      "url": "https://onual.com/urun/fellas-granola-findik-ve-kakao-200-gr-p-3477730",
-      "price": 78,
-      "image_url": "https://m.media-amazon.com/images/I/61Sh7wYPWUL._AC_SL1482_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:32:49.777Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:32:49.777Z",
-          "price": 78
         }
       ]
     },
