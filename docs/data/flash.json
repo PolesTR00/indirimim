@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T08:35:50.741Z",
+  "updated_at": "2026-12-16T08:41:06.732Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Waldern Yılbaşı Dolgun Delux Sim 2 Metre",
+      "url": "https://app.hb.biz/acJnMiAqAlXz",
+      "price": 39.9,
+      "image_url": "https://cdn4.telesco.pe/file/A8N2DJvalP929Lw8gjaW1JHKf3hXpc2RDK6cHSVzmjoFCAuv-sCg25q_2L4kv_JCx6C7zjxzeLskg85yvGZ7Lg_gCyNIPs-0-i87hJkI5fREuGM76Voqb-EY1lR8iKFg9GYaZIxXWxOkYNDYIQ0_JEcUWcEqiCzwQaEV5T9-WhoK9VhL5h1oXuYF3f52OiJwvtQfXEUG8BXCuBrfx-n93gXAbgYBjwBF4OCBIDclb1psPTUp_EX7d8nF1VVI5hi2djCNuRATDa9zA937VYlqhS2eOWd1VSxk464hAo2qjAzAtVXUwwxfyP-dJtSXmP6oZt1pTkQAv_acrtzJw_rRjg.jpg",
+      "posted_at": "2026-12-16T08:36:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T08:41:03.720Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:41:06.727Z",
+          "price": 39.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T08:40:56.053Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:41:06.727Z",
+          "price": 1290
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell Professional Akülü Darbeli Vidalama TP-CD 18…",
@@ -3407,40 +3441,6 @@
           "price": 224
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Faber-Castell Pastel Okul Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
-      "price": 478,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
-      "posted_at": "2026-12-06T16:18:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T11:21:20.505Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:21:30.708Z",
-          "price": 478
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
-      "posted_at": "2026-12-06T12:30:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T11:21:20.505Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:21:30.708Z",
-          "price": 664
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3554,7 +3554,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:35:47.731Z"
+      "added_at": "2026-12-16T08:41:03.720Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:35:47.731Z"
+      "added_at": "2026-12-16T08:41:03.720Z"
     },
     {
       "store": "Hepsiburada",
@@ -3570,7 +3570,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:35:47.731Z"
+      "added_at": "2026-12-16T08:41:03.720Z"
     }
   ]
 }
