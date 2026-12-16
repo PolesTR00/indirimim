@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T09:01:34.274Z",
+  "updated_at": "2026-12-16T09:02:49.767Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Thelifeco %100 Doğal Roll-On Deodorant White Flowers…",
+      "url": "https://onual.com/urun/thelifeco-100-dogal-roll-on-deodorant-white-flowers-60-ml-kadin-p-908317",
+      "price": 159,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003048756059.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T09:02:49.767Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T09:02:49.767Z",
+          "price": 159
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "WMF Non-Stick Fry Tava Seti",
@@ -2109,23 +2126,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 90
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mahmood Coffee 3Ü1 Arada Hazır Kahve 48 Adet X 18 Gram",
-      "url": "https://onual.com/urun/mahmood-coffee-3u1-arada-hazir-kahve-48-adet-x-18-gram-p-268759",
-      "price": 176,
-      "image_url": "https://m.media-amazon.com/images/I/5184TexH5KL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 176
         }
       ]
     },
