@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T15:22:49.673Z",
+  "updated_at": "2026-12-16T15:26:12.367Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pronto Uzman Bakım Ahşap ve Lamine Yüzey Temizleyici",
+      "url": "https://www.amazon.com.tr/dp/B07KCX1P27?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 85.79,
+      "image_url": "https://cdn4.telesco.pe/file/myFMJDYeh2T5l8Au9MP4jc5rOdH3cJnOMHTDkUkN2OUlY9aiV0sS6h0zxboqE0hslFVvyhuOsFXNZKLv5ruvGYuN8gGXJWDtjayMtCXBWkRRA5zAycJCYZw1KNH7aZelfkydvJl9CtgvifuAMggHgRTMLolv4yXW_XzqYeJazqMDSWAt0ei9d_Z6I33Nr-lDJEK3zbOJWPHNIybnBMTuxclrPPT3fYwWZt891y4TxWOcAp_MHBJLyE2G9IzoOj2FycqF44grglqvAPeNFwVyzpnv8DpqW8GhIKEM61JBKcTKdsDH9AWj_fzj3cBIiWFzlinZE7ks-KlZq_imhujAlA.jpg",
+      "posted_at": "2026-12-16T15:23:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T15:26:09.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:26:12.360Z",
+          "price": 85.79
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Evolis Kitchen 1 Adet Krem Lavabo Kötü Koku Giderici…",
@@ -3416,23 +3433,6 @@
         {
           "at": "2026-12-16T08:41:27.785Z",
           "price": 78
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
-      "url": "https://onual.com/urun/my-story-lastikli-carsafli-cift-kisilik-nevresim-takimi-monblue-p-3757146",
-      "price": 397,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000975708930.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 397
         }
       ]
     }
