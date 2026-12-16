@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-16T15:15:56.416Z",
+  "updated_at": "2026-12-16T15:17:49.383Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
+      "url": "https://onual.com/urun/dreame-x40-ultra-robot-supurge-beyaz-12-000pa-emis-gucu-p-2107896",
+      "price": 26999,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001790379051.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:17:49.383Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:17:49.383Z",
+          "price": 26999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nıvea Soft Krem 75 Ml",
+      "url": "https://onual.com/urun/nivea-soft-krem-75-ml-nemlendirici-bakim-kremi-yuz-vucut-el-jojoba-yagi-ve-e-vitamini-ile-cilt-p-3477294",
+      "price": 30,
+      "image_url": "https://m.media-amazon.com/images/I/51cNVZZ7uoL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:17:49.383Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:17:49.383Z",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Robo Şarjlı Yemek Termosu",
+      "url": "https://onual.com/urun/robo-sarjli-yemek-termosu-p-3438901",
+      "price": 1652,
+      "image_url": "https://cdn.dsmcdn.com/ty1955/prod/QC_PREP/20260909/11/cf19aeef-621f-336d-bd83-7392217b62fd/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T15:17:49.383Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T15:17:49.383Z",
+          "price": 1652
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
@@ -1348,23 +1399,6 @@
         {
           "at": "2026-12-16T14:52:49.250Z",
           "price": 151
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Clark Termos Inox 2 L",
-      "url": "https://onual.com/urun/emsan-clark-termos-inox-2-l-p-3755265",
-      "price": 529,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001358369980.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:52:49.250Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:52:49.250Z",
-          "price": 529
         }
       ]
     },
@@ -3399,40 +3433,6 @@
         {
           "at": "2026-12-16T08:41:27.785Z",
           "price": 33
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Evolis Kitchen 1 Adet Krem Lavabo Kötü Koku Giderici…",
-      "url": "https://onual.com/urun/evolis-kitchen-1-adet-krem-lavabo-kotu-koku-giderici-onleyici-silikon-mat-sizdirmaz-tikaci-lavabo-p-3721764",
-      "price": 27,
-      "image_url": "https://cdn.dsmcdn.com/ty2020/prod/QC_PREP/20261114/14/866abdde-3b8b-3ad8-8ee4-41eadaec3112/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nıvea Men Erkek Pump Sprey Deodorant Fresh Active 75Ml",
-      "url": "https://onual.com/urun/nivea-men-erkek-pump-sprey-deodorant-fresh-active-75ml-ter-ve-ter-kokusuna-karsi-48-saat-koruma-p-2053211",
-      "price": 67,
-      "image_url": "https://m.media-amazon.com/images/I/616nhwT7hCL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T08:41:27.785Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T08:41:27.785Z",
-          "price": 67
         }
       ]
     }
