@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T21:05:50.819Z",
+  "updated_at": "2026-12-16T21:07:49.065Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Schoner 7,5Kw Taşınabilir Elektrikli Araç Şarj…",
+      "url": "https://onual.com/urun/schoner-7-5kw-tasinabilir-elektrikli-arac-sarj-istasyonu-p-3421537",
+      "price": 9999,
+      "image_url": "https://m.media-amazon.com/images/I/6162qpyVe2L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T21:07:49.065Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T21:07:49.065Z",
+          "price": 9999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SCHONER 7.5kw Taşınabilir Elektrikli Araç Şarj…",
@@ -789,23 +806,6 @@
         {
           "at": "2026-12-16T15:32:49.777Z",
           "price": 250
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Danone Disney Karakterli Yarım Yağlı Sade Süt 180 Ml…",
-      "url": "https://onual.com/urun/danone-disney-karakterli-yarim-yagli-sade-sut-180-ml-x6-x-2-adet-karakter-secimi-yapilamamaktadir-p-2977331",
-      "price": 130,
-      "image_url": "https://productimages.hepsiburada.net/s/447/424-600/110000481896710.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:32:49.777Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:32:49.777Z",
-          "price": 130
         }
       ]
     },
