@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T17:06:52.924Z",
+  "updated_at": "2026-12-16T17:07:49.841Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Eti Cicibebe Bebek Bisküvisi 1000 G",
+      "url": "https://onual.com/urun/eti-cicibebe-bebek-biskuvisi-1000-g-p-1642091",
+      "price": 98,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001165754610.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T17:07:49.841Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T17:07:49.841Z",
+          "price": 98
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Altindals. Altındals Trio Soft 3'Lü Dekoratif Sunumluk…",
@@ -1240,23 +1257,6 @@
         {
           "at": "2026-12-16T15:02:49.725Z",
           "price": 12320
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
-      "url": "https://onual.com/urun/glade-cubuklu-oda-kokusu-cherry-bloom-100-ml-p-2845513",
-      "price": 86,
-      "image_url": "https://m.media-amazon.com/images/I/71sm+qwKv2L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:02:49.725Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:02:49.725Z",
-          "price": 86
         }
       ]
     },
