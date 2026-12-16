@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T10:37:49.781Z",
+  "updated_at": "2026-12-16T10:40:59.230Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "adidas Breaknet Sleek Kadın Günlük Spor Ayakkabı",
+      "url": "https://www.amazon.com.tr/dp/B0D5J2DBCM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1519.97,
+      "image_url": "https://cdn4.telesco.pe/file/d9Q2FXxyy1Nh5hC25dHv1qAiDbCenGYaq3HaTxjQnz2ZVbI1S3LjBCVuLpJMFFFOPeRAfYCHY7H9AYLzP10MwhgV5ZG3ukXboPCZSy_IXXnuS5o3Qrjr9q5Di6knd1w_82_CgDHivgeUeQ6CUSbZ3UuTvb_jd5KhkRLF1PLLGKrKP0De2JPwfTSfap4LUq-BLeL-veaG38eipJfT53Lz_vdWhA6c1iZ-3-Ah2DPfrFL5Qbbvwm_T7nBdw3q2W0xDzDR9Q4VhGoX-r2bzZc_CyggM4_U7T9vnajc-n3P8NIG1D7Lxu3gyFZmXWGeVloc6pWhAJ3APeiEK7fvJCE3xvA.jpg",
+      "posted_at": "2026-12-16T10:38:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T10:40:56.210Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T10:40:59.223Z",
+          "price": 1519.97
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek",
@@ -3430,23 +3447,6 @@
           "price": 2814.08
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Splat Extreme White Diş Macunu 75 Mililitre",
-      "url": "https://www.amazon.com.tr/dp/B00AC4HROG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 105,
-      "image_url": "https://cdn4.telesco.pe/file/oxqgwzGZxvHv9375N-z0HGZmyO9XbnRw3pCznvU5chUB8OFyIK47QI8rcLZhcC_LT_9cXYSY7xGybqY_bSsdXrm-1ha9aX8OWtAT96mJnkXb6GQfscjLI1jWBWSblQKTUOm3cJwnF2VgEreiAxEvASkdeWr40FVMXYaB66DiHHOLAm24Z1koBzdeMzah_03r0OIhbkW5PB-XkPaXc-4H5TLR6tsFYafUOeYtj72YrlWdJPdmMjuJN3XBS6PfJOqHYGSTjmbEVUcY6OiQskAh0gaKXEm2BVw34ptC47bpidTJFgaeuB5jBadmfccE4StMw_7kK8WWeQhoaLWbSFefEA.jpg",
-      "posted_at": "2026-12-15T12:11:47+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T12:15:45.819Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T12:15:52.192Z",
-          "price": 105
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3576,7 +3576,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:35:46.611Z"
+      "added_at": "2026-12-16T10:40:56.210Z"
     },
     {
       "store": "Hepsiburada",
@@ -3584,7 +3584,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:35:46.611Z"
+      "added_at": "2026-12-16T10:40:56.210Z"
     }
   ]
 }
