@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T12:08:26.755Z",
+  "updated_at": "2026-12-16T12:10:52.216Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koçtaş Katlanır Kamp Masası 71 cm Yeşil Suya Dayanıklı…",
+      "url": "https://app.hb.biz/u25o1AA27uNu",
+      "price": 449,
+      "image_url": "https://cdn4.telesco.pe/file/FEYXMPg5ITDiLVsyheaTWl6HEtkq9xg03RPFRE-gA3N4NHTWJROR0LulgigRxAdsdPBq25h0q2m_5lNdh5ZawzLfpGpjeXMzmvMrp3Pjz5tB_pG-w4AP31Tw1HvCZQRkR4_4R-0FfvPBaj0JPjpAqIXiElyLnqZufUGLJPFAbLYgfd2DrXFRTG34JQw-dbx6DKq0n7OUTPCq2OIYfpG8eUFzx3AfnuALfq7qlaIY9xuVTEACsuDK92GJdYXzxH_vJo8ngf_2fuj_1Emn1sZqgU95sSlhFsJO1fMEyHMEGtHtcFPu-FlbxT9dvchV9lmPl0TMlIwPXahB21yR1X1_vQ.jpg",
+      "posted_at": "2026-12-16T12:09:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T12:10:49.196Z",
+      "coupon": {
+        "code": "DIŞARDA150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-16T12:10:52.208Z",
+          "price": 449
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIGLENN JJCOLE AM 171 SN Kot Pantolon…",
@@ -3431,23 +3451,6 @@
           "price": 140.25
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA MEN Erkek Roll on Deodorant Deep Darkwood 50…",
-      "url": "https://www.amazon.com.tr/dp/B0859YG5S4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 119.85,
-      "image_url": "https://cdn4.telesco.pe/file/PYFgmvQdKnoH7aTmuIqCk80HdqZO29YfF4qluVDYL_xP3O1yIdsrZVlcNmuS-cpQEPZ4pCGcNe3Fm_5CCSzNXlFITaA4sXrBX3C1cXeKD2BpmLrsm_bDkStUBb1c70ZpXfuUjYgn61TkWFEHE8KfhMFhOdGJsxJtoOwGjzS_MbuWa2l9rNx9-5WQclKskN2_yaRkdr_vkMJNVMkN_MTieyyX_59pEzce-E3fZDpG6mKB50FoIdnqPu1YzUxV1LjfsbkjcQl_0J_xYN3brTqhKBytGLm-a04Nl3ODBe4HlpkcFq9KITlD1O5QTqxlgurMnUO6_zJgTd9U_nGctYVY1g.jpg",
-      "posted_at": "2026-12-15T13:36:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T13:40:56.389Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T13:40:59.397Z",
-          "price": 119.85
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3585,7 +3588,7 @@
       "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/pckuHS1pxg15",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T12:08:23.741Z"
+      "added_at": "2026-12-16T12:10:49.196Z"
     },
     {
       "store": "Hepsiburada",
@@ -3593,7 +3596,7 @@
       "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T12:08:23.741Z"
+      "added_at": "2026-12-16T12:10:49.196Z"
     }
   ]
 }
