@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T13:51:02.246Z",
+  "updated_at": "2026-12-16T13:52:49.224Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Jbl Jr320 Kablolu Mavi Çocuk Kulaklığı",
+      "url": "https://onual.com/urun/jbl-jr320-kablolu-mavi-cocuk-kulakligi-p-2365678",
+      "price": 699,
+      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/125049987/125049987_0_MC/96700018.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T13:52:49.224Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:52:49.224Z",
+          "price": 699
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kısmet Zagori 60 Parça Paslanmaz Çelik 12 Kişilik…",
@@ -3117,23 +3134,6 @@
         {
           "at": "2026-12-15T18:59:20.324Z",
           "price": 24999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mert Helva Bayram Mert Şeker İlavesiz Kakaolu Helva",
-      "url": "https://onual.com/urun/mert-helva-bayram-mert-seker-ilavesiz-kakaolu-helva-350-gr-p-2724250",
-      "price": 176,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001124294242.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-15T18:59:20.324Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T18:59:20.324Z",
-          "price": 176
         }
       ]
     },
