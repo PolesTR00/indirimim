@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T16:55:50.465Z",
+  "updated_at": "2026-12-16T16:57:49.988Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Altindals. Altındals Trio Soft 3'Lü Dekoratif Sunumluk…",
+      "url": "https://onual.com/urun/altindals-altindals-trio-soft-3-lu-dekoratif-sunumluk-tepsi-seti-p-3753751",
+      "price": 106,
+      "image_url": "https://cdn.dsmcdn.com/ty2034/prod/QC_PREP/20261126/16/1fa0d6b7-537f-3865-a1d0-f9623978771e/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-16T16:57:49.988Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T16:57:49.988Z",
+          "price": 106
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Solo Aquablock Yüzey Temizlik Havlusu 30 Yaprak",
@@ -1240,23 +1257,6 @@
         {
           "at": "2026-12-16T15:02:49.725Z",
           "price": 86
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Pella Premium 8’Li Temizlik Bezi 30X30 Cm",
-      "url": "https://onual.com/urun/pella-premium-8-li-temizlik-bezi-30x30-cm-mutfak-banyo-ve-toz-bezi-p-3719923",
-      "price": 199,
-      "image_url": "https://cdn.dsmcdn.com/ty2033/prod/QC_ENRICHMENT/20261126/11/8491a6e8-3e07-3146-a086-533fdb80ff05/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T15:02:49.725Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:02:49.725Z",
-          "price": 199
         }
       ]
     },
