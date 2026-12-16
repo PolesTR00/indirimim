@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T08:42:49.162Z",
+  "updated_at": "2026-12-16T08:45:51.815Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Faber-Castell Pastel Okul Sırt Çantası",
+      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
+      "price": 478,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
+      "posted_at": "2026-12-06T16:18:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T08:45:41.678Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:45:51.808Z",
+          "price": 478
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
+      "price": 664,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
+      "posted_at": "2026-12-06T12:30:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-16T08:45:41.678Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T08:45:51.808Z",
+          "price": 664
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Waldern Yılbaşı Dolgun Delux Sim 2 Metre",
@@ -3407,40 +3441,6 @@
           "price": 58
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
-      "url": "https://yakaladin.com/firsat.php?id=20261214094712-2d72a3b2",
-      "price": 3499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214094712-2d72a3b2.jpg",
-      "posted_at": "2026-12-14T09:47:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T11:21:20.505Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:21:30.708Z",
-          "price": 3499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
-      "price": 224,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
-      "posted_at": "2026-12-06T18:49:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-15T11:21:20.505Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:21:30.708Z",
-          "price": 224
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3554,7 +3554,7 @@
       "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/CV4ftQLte7Ui",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:41:03.720Z"
+      "added_at": "2026-12-16T08:45:48.792Z"
     },
     {
       "store": "Hepsiburada",
@@ -3562,7 +3562,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:41:03.720Z"
+      "added_at": "2026-12-16T08:45:48.792Z"
     },
     {
       "store": "Hepsiburada",
@@ -3570,7 +3570,7 @@
       "text": "Hepsiburada'da Züccaciye ürünleri için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JDdZUd7nMlKr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T08:41:03.720Z"
+      "added_at": "2026-12-16T08:45:48.792Z"
     }
   ]
 }
