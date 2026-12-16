@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T21:02:53.696Z",
+  "updated_at": "2026-12-16T21:05:50.819Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SCHONER 7.5kw Taşınabilir Elektrikli Araç Şarj…",
+      "url": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 9999,
+      "image_url": "https://cdn4.telesco.pe/file/rr6v50Zt_DgY5Yp5Cwz4f69R0ouQeZQDLiuAAMa2TGo7UqvzpGQnvOYUTrtfoi88czj4o50scZ_dHsqITQBfJ7TqU4QTmKZDPKSpspQGzRbcPGvE943hccj3vJ4UuoBErSYRt2WzIHHGsjwqXDX31JbC5q_Mq0t7YGD6sbPc0NB6ABZ1ce-x6Dyp7021FA51zDEKQhxd6f4CvJuuzkDcfsCNi1fyDLY0skfwknqPBQZP7-5aNoHSpMSmsN4HVDOg4bLSIb0FnraOoHViXWjt4lgUQhqnsEaGyptRRn53SZZWjDV4cxXCFw8sbtbO5VEPIz4Wg0wJxv0zHX3AtC5UoQ.jpg",
+      "posted_at": "2026-12-16T21:03:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T21:05:44.575Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T21:05:50.814Z",
+          "price": 9999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Raid Likit Elektrik Makine Ve 45 Gece Yedek",
@@ -3417,26 +3434,6 @@
       "history": [
         {
           "at": "2026-12-16T11:37:49.884Z",
-          "price": 262
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aydın Ticaret Ecotape Şeffaf Koli Bandı 45X100 6 Lı…",
-      "url": "https://app.hb.biz/GQ0p9PPvVO1N",
-      "price": 262,
-      "image_url": "https://cdn4.telesco.pe/file/MDlmMYw7ONw4yBSLiloCiiCRdETYGJicKc5EZt9p9bL8u6wdIQrWoWfAD2hRkahw0B24nc5BqLxATrvfS3kJOAzaciSrM3Hn2PSi7ilMRvGud9o_MfB84C00eg3g4EqyO8jtHQEPcSjYbNzir1KDLn-Pt3qwEfEOSMDTzKiQZ_9NIzPkX0GiwHej41mp4LASTvSr--Mss4q2zB0kTRVv9HiDM0qrtiC3djWD18_FVCgsIWkWMILMb3QrAoD3mKbxx3k7o6eo5jl0__DD13pTXXFPCWh1nFkPVIfi716CYZCkeI15zkRf_V0djgUncohj4GyzP2tPA7eA7GEDrmGYKg.jpg",
-      "posted_at": "2026-12-16T11:34:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T11:35:49.347Z",
-      "coupon": {
-        "code": "SAYFA75",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T11:35:52.356Z",
           "price": 262
         }
       ]
