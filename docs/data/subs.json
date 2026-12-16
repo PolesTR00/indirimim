@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T12:58:05.402Z",
- "mk_at": "2026-12-16T12:58:05.402Z",
+ "updated_at": "2026-12-16T13:25:58.191Z",
+ "mk_at": "2026-12-16T13:25:58.191Z",
  "official": {
   "netflix": {
    "url": "https://help.netflix.com/tr/node/24926",
@@ -48,7 +48,7 @@
      "price": 199
     }
    ],
-   "checked_at": "2026-12-16T01:19:53.281Z",
+   "checked_at": "2026-12-16T13:25:58.191Z",
    "how": "bot"
   },
   "youtube": {
@@ -94,7 +94,7 @@
      "price": 149.99
     }
    ],
-   "checked_at": "2026-12-16T01:19:53.281Z",
+   "checked_at": "2026-12-16T13:25:58.191Z",
    "how": "bot"
   },
   "prime": {
@@ -129,7 +129,7 @@
      "was": null
     }
    ],
-   "checked_at": "2026-12-16T01:19:53.281Z",
+   "checked_at": "2026-12-16T13:25:58.191Z",
    "how": "bot"
   },
   "ssport": {
@@ -146,7 +146,7 @@
      "note": "Aylık karşılığı; yıllık tek çekim 2.799 TL"
     }
    ],
-   "checked_at": "2026-12-16T01:19:53.281Z",
+   "checked_at": "2026-12-16T13:25:58.191Z",
    "how": "bot"
   },
   "disney": {
@@ -175,7 +175,7 @@
  },
  "offers": [
   {
-   "id": "gs-100",
+   "id": "gs-applemusic-myj1d7",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 100 TL Hediye Kartı",
@@ -189,10 +189,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-125",
+   "id": "gs-applemusic-1bacj3i",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 125 TL Hediye Kartı",
@@ -206,10 +206,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-150",
+   "id": "gs-applemusic-1yoywv2",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 150 TL Hediye Kartı",
@@ -223,10 +223,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-175",
+   "id": "gs-applemusic-1ibmlwf",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 175 TL Hediye Kartı",
@@ -240,10 +240,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-200",
+   "id": "gs-applemusic-fw0766",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 200 TL Hediye Kartı",
@@ -257,10 +257,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-225",
+   "id": "gs-applemusic-1197vf3",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 225 TL Hediye Kartı",
@@ -274,10 +274,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-250",
+   "id": "gs-applemusic-1q9qfff",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 250 TL Hediye Kartı",
@@ -291,10 +291,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-300",
+   "id": "gs-applemusic-t8d1lx",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 300 TL Hediye Kartı",
@@ -308,10 +308,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-400",
+   "id": "gs-applemusic-1r0dtnc",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 400 TL Hediye Kartı",
@@ -325,10 +325,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-500",
+   "id": "gs-applemusic-10ck267",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 500 TL Hediye Kartı",
@@ -342,10 +342,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-600",
+   "id": "gs-applemusic-1bz302",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 600 TL Hediye Kartı",
@@ -359,10 +359,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-700",
+   "id": "gs-applemusic-3qv1vt",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 700 TL Hediye Kartı",
@@ -376,10 +376,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-750",
+   "id": "gs-applemusic-6tkhg4",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 750 TL Hediye Kartı",
@@ -393,10 +393,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-800",
+   "id": "gs-applemusic-heifnw",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 800 TL Hediye Kartı",
@@ -410,10 +410,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-900",
+   "id": "gs-applemusic-s42637",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 900 TL Hediye Kartı",
@@ -427,10 +427,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-1000",
+   "id": "gs-applemusic-bb23jz",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 1000 TL Hediye Kartı",
@@ -444,10 +444,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-1250",
+   "id": "gs-applemusic-1gt6kt0",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 1250 TL Hediye Kartı",
@@ -461,10 +461,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-1500",
+   "id": "gs-applemusic-4899qc",
    "svc": "applemusic",
    "market": "GameSatış",
    "title": "Apple Store iTunes 1500 TL Hediye Kartı",
@@ -478,10 +478,10 @@
    "stock": null,
    "note": "Apple hesabına TL bakiye yükler; Apple Music ödemesi bu bakiyeden alınır",
    "src": "https://www.gamesatis.com/itunes-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg-ift-cards-disney-plus-gift-cards-karti-25-tl-android-turkiye",
+   "id": "kg-disney-32g8oi",
    "svc": "disney",
    "market": "Klasgame",
    "title": "Disney Plus Hediye Kartı - 25 TL (Android Türkiye)",
@@ -495,10 +495,10 @@
    "stock": null,
    "note": "Klasgame: Android uygulamasında kullanılan, yalnızca Türkiye hesabında geçerli bakiye kartı; teslimat onaydan sonra",
    "src": "https://www.klasgame.com/hediye-kartlari-gift-cards/disney-plus-gift-cards",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg-t-cards-disney-plus-gift-cards-karti-25-tl-android-turkiye-2",
+   "id": "kg-disney-o7rn71",
    "svc": "disney",
    "market": "Klasgame",
    "title": "Disney Plus Hediye Kartı - 50 TL (Android Türkiye)",
@@ -512,10 +512,10 @@
    "stock": null,
    "note": "Klasgame: Android uygulamasında kullanılan, yalnızca Türkiye hesabında geçerli bakiye kartı; teslimat onaydan sonra",
    "src": "https://www.klasgame.com/hediye-kartlari-gift-cards/disney-plus-gift-cards",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg--cards-disney-plus-gift-cards-karti-100-tl-android-turkiye-2",
+   "id": "kg-disney-nu1r0b",
    "svc": "disney",
    "market": "Klasgame",
    "title": "Disney Plus Hediye Kartı - 100 TL (Android Türkiye)",
@@ -529,10 +529,10 @@
    "stock": null,
    "note": "Klasgame: Android uygulamasında kullanılan, yalnızca Türkiye hesabında geçerli bakiye kartı; teslimat onaydan sonra",
    "src": "https://www.klasgame.com/hediye-kartlari-gift-cards/disney-plus-gift-cards",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg-250",
+   "id": "kg-disney-4c5rg4",
    "svc": "disney",
    "market": "Klasgame",
    "title": "Disney Plus Hediye Kartı - 250 TL (Android Türkiye)",
@@ -546,10 +546,10 @@
    "stock": null,
    "note": "Klasgame: Android uygulamasında kullanılan, yalnızca Türkiye hesabında geçerli bakiye kartı; teslimat onaydan sonra",
    "src": "https://www.klasgame.com/hediye-kartlari-gift-cards/disney-plus-gift-cards",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg--cards-disney-plus-gift-cards-karti-100-tl-android-turkiye-3",
+   "id": "kg-disney-nk25bc",
    "svc": "disney",
    "market": "Klasgame",
    "title": "Disney Plus Hediye Kartı - 500 TL (Android Türkiye)",
@@ -563,10 +563,10 @@
    "stock": null,
    "note": "Klasgame: Android uygulamasında kullanılan, yalnızca Türkiye hesabında geçerli bakiye kartı; teslimat onaydan sonra",
    "src": "https://www.klasgame.com/hediye-kartlari-gift-cards/disney-plus-gift-cards",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-628975",
+   "id": "gs-netflix-ww7cgf",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "30 GÜNLÜK | KAPANMAYAN NETFLİX 4K",
@@ -579,10 +579,10 @@
    "rating": "5,0 (920)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-667701",
+   "id": "gs-netflix-7ezmjp",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "30 Gün | Kapanmayan Netflix Premium 4K",
@@ -595,10 +595,10 @@
    "rating": "4,98 (187)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-919467",
+   "id": "gs-netflix-1bjngfc",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "3 AYLIK NETFLIX 4K UHD | GARANTİLİ",
@@ -611,10 +611,10 @@
    "rating": "4,82 (22)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-974850",
+   "id": "gs-netflix-1grusf2",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "1 AYLIK KAPANMAYAN NETFLİX HESABI 4K",
@@ -627,10 +627,10 @@
    "rating": "4,0 (4)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-683610",
+   "id": "gs-netflix-e3fs9o",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "OTO TESLİM NETFLİX PREMİUM 4K UHD 1 AY",
@@ -643,10 +643,10 @@
    "rating": "4,98 (187)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-976919",
+   "id": "gs-netflix-1sa3xkg",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "NETFLİX 4K ULTRA HD GLOBAL KAPANMAYAN",
@@ -659,10 +659,10 @@
    "rating": "4,0 (4)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-336661",
+   "id": "gs-netflix-ep17yx",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "Netflix 4K Kişiye Özel Profil",
@@ -673,14 +673,14 @@
    "months": 1,
    "mguess": true,
    "face": null,
-   "rating": "4,51 (9282)",
+   "rating": "4,51 (9283)",
    "stock": null,
    "note": "Süre ilanda yazmıyor (çoğu 1 aylık)",
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-950089",
+   "id": "gs-netflix-1j8hz7f",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "Netflix 4K ULTRA HD | Otomatik Teslimat",
@@ -693,10 +693,10 @@
    "rating": "3,15 (1125)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-229196",
+   "id": "gs-netflix-vjt4v4",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "4K KAPANMAYAN KİŞİYE ÖZEL NETFLİX",
@@ -709,10 +709,10 @@
    "rating": "4,7 (2126)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-682905",
+   "id": "gs-netflix-1z0243d",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "NETFLİX KİŞİYE ÖZEL 4K PREMİUM",
@@ -727,10 +727,10 @@
    "stock": null,
    "note": "Süre ilanda yazmıyor (çoğu 1 aylık)",
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-497499",
+   "id": "gs-netflix-lpprqd",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "4K KAPANMAYAN KİŞİYE ÖZEL NETFLİX 1",
@@ -745,10 +745,10 @@
    "stock": null,
    "note": "Süre ilanda yazmıyor (çoğu 1 aylık)",
    "src": "https://www.gamesatis.com/netflix-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-250",
+   "id": "gs-netflix-1a0qh9o",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "Netflix 250 TL Hediye Kart",
@@ -761,10 +761,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hediye-karti",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-300",
+   "id": "gs-netflix-1b2jgn2",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "Netflix 300 TL Hediye Kart",
@@ -777,10 +777,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hediye-karti",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-500",
+   "id": "gs-netflix-1kddjug",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "Netflix 500 TL Hediye Kart",
@@ -793,10 +793,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hediye-karti",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-750",
+   "id": "gs-netflix-1ib9hat",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "Netflix 750 TL Hediye Kart",
@@ -809,10 +809,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hediye-karti",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-1000",
+   "id": "gs-netflix-1mburjq",
    "svc": "netflix",
    "market": "GameSatış",
    "title": "Netflix 1000 TL Hediye Kart",
@@ -825,10 +825,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/netflix-hediye-karti",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-384292",
+   "id": "gs-spotify-1h5iora",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "SPOTİFY 3 AY PREMİUM | DİREK TESLİMAT!",
@@ -841,10 +841,10 @@
    "rating": "5,0 (920)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-67960",
+   "id": "gs-spotify-oc8a8y",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "Hesabınıza 3 Aylık Premium Oto Teslim",
@@ -857,10 +857,10 @@
    "rating": "4,07 (116)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-467835",
+   "id": "gs-spotify-ft9pyt",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "Spotify 4 Aylık Premium Kod",
@@ -873,10 +873,10 @@
    "rating": "5,0 (10)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-524323",
+   "id": "gs-spotify-1wx43km",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "Spotify Premium | Kendi Hesabına",
@@ -891,10 +891,10 @@
    "stock": null,
    "note": "Süre ilanda yazmıyor (çoğu 1 aylık)",
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-502549",
+   "id": "gs-spotify-wqcvt3",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "Spotify Premium 4 Aylık Kod",
@@ -904,13 +904,13 @@
    "kind": "own",
    "months": 4,
    "face": null,
-   "rating": "4,51 (9282)",
+   "rating": "4,51 (9283)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-129259",
+   "id": "gs-spotify-1842hft",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "3 AYLIK SPOTİFY PREMİUM KENDİ HESABINIZA",
@@ -923,10 +923,10 @@
    "rating": "4,71 (3528)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-520646",
+   "id": "gs-spotify-ya20l7",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "4 AY SPOTIFY PREMIUM OTO",
@@ -939,10 +939,10 @@
    "rating": "5,0 (4)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-967334",
+   "id": "gs-spotify-1gdhbdw",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "4 Aylık Spotify Premium Dijital Kod",
@@ -955,10 +955,10 @@
    "rating": "3,15 (1125)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-114735",
+   "id": "gs-spotify-sdi1eo",
    "svc": "spotify",
    "market": "GameSatış",
    "title": "OTO | Spotify | 4 Aylık + HESABINIZA",
@@ -971,10 +971,10 @@
    "rating": "4,89 (1005)",
    "stock": null,
    "src": "https://www.gamesatis.com/spotify-hesap-satisi",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-s-sport-plus-s-sport-plus-1-aylik-paket",
+   "id": "gs-ssport-6nrpyr",
    "svc": "ssport",
    "market": "GameSatış",
    "title": "S Sport Plus 1 Aylık Paket",
@@ -987,10 +987,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/s-sport-plus",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-s-sport-plus-s-sport-plus-3-aylik-paket",
+   "id": "gs-ssport-1rioc89",
    "svc": "ssport",
    "market": "GameSatış",
    "title": "S Sport Plus 3 Aylık Paket",
@@ -1003,10 +1003,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/s-sport-plus",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-s-sport-plus-s-sport-plus-6-aylik-paket",
+   "id": "gs-ssport-1trklmq",
    "svc": "ssport",
    "market": "GameSatış",
    "title": "S Sport Plus 6 Aylık Paket",
@@ -1019,10 +1019,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/s-sport-plus",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-s-sport-plus-s-sport-plus-1-yillik-paket",
+   "id": "gs-ssport-1tkiw6t",
    "svc": "ssport",
    "market": "GameSatış",
    "title": "S Sport Plus 1 Yıllık Paket",
@@ -1035,10 +1035,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/s-sport-plus",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-tod-tv-tod-tv-aylik-eglence-paketi-4-ekran",
+   "id": "gs-tod-1swgyv9",
    "svc": "tod",
    "market": "GameSatış",
    "title": "TOD TV Aylık Eğlence Paketi 4 Ekran",
@@ -1051,10 +1051,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/tod-tv",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-tod-tv-tod-tv-aylik-spor-extra-paketi-4-ekran",
+   "id": "gs-tod-r7r0dz",
    "svc": "tod",
    "market": "GameSatış",
    "title": "TOD TV Aylık Spor Extra+ Paketi 4 Ekran",
@@ -1067,10 +1067,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/tod-tv",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-439818",
+   "id": "gs-tod-tzhqyi",
    "svc": "tod",
    "market": "GameSatış",
    "title": "Tod super lig aylik paketi",
@@ -1083,10 +1083,10 @@
    "rating": null,
    "stock": null,
    "src": "https://www.gamesatis.com/diger-hesap-satislari",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-tod-tv-tod-tv-12-aylik-eglence-paketi-4-ekran",
+   "id": "gs-tod-6ejo2d",
    "svc": "tod",
    "market": "GameSatış",
    "title": "TOD TV 12 Aylık Eğlence Paketi 4 Ekran",
@@ -1099,10 +1099,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/tod-tv",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-tod-tv-tod-tv-aylik-super-lig-paketi-4-ekran",
+   "id": "gs-tod-uge7g6",
    "svc": "tod",
    "market": "GameSatış",
    "title": "TOD TV Aylık Süper Lig Paketi - 4 Ekran",
@@ -1115,10 +1115,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/tod-tv",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-tod-tv-tod-tv-12-aylik-spor-extra-paketi-4-ekran",
+   "id": "gs-tod-gvxi7b",
    "svc": "tod",
    "market": "GameSatış",
    "title": "TOD TV 12 Aylık Spor Extra+ Paketi 4 Ekran",
@@ -1131,10 +1131,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/tod-tv",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-tod-tv-tod-tv-12-aylik-super-lig-paketi-4-ekran",
+   "id": "gs-tod-qyfedi",
    "svc": "tod",
    "market": "GameSatış",
    "title": "TOD TV 12 Aylık Süper Lig Paketi 4 Ekran",
@@ -1147,10 +1147,10 @@
    "rating": "4,97 (47576)",
    "stock": null,
    "src": "https://www.gamesatis.com/tod-tv",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg-google-play-apple-store-oyun-bakiye-25-tl",
+   "id": "kg-youtube-lloau8",
    "svc": "youtube",
    "market": "Klasgame",
    "title": "Google Play 25 TL",
@@ -1164,10 +1164,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.klasgame.com/google-play-apple-store-oyun/bakiye",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "ep-277",
+   "id": "ep-youtube-1sjrzqg",
    "svc": "youtube",
    "market": "epinline",
    "title": "Google Play Kodu 25 TL",
@@ -1181,10 +1181,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.epinline.com/google-play-tl-c-53",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "tp-yun-dijital-urunler-oyun-pinleri-uyelikler-google-play-25-tl",
+   "id": "tp-youtube-1ocw9ji",
    "svc": "youtube",
    "market": "Turkcell Pasaj",
    "title": "Google Play hediye kodu 25 TL",
@@ -1198,10 +1198,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.turkcell.com.tr/pasaj/c/oyun-pinleri-uyelikler-823",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-e-play-hediye-karti-tl-google-play-25-tl-bakiye-hediye-karti",
+   "id": "gs-youtube-7lkggu",
    "svc": "youtube",
    "market": "GameSatış",
    "title": "25 TL Google Play Hediye Kartı",
@@ -1215,10 +1215,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.gamesatis.com/google-play-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "dn-tr-google-play-google-play-50-try",
+   "id": "dn-youtube-1fh5ttx",
    "svc": "youtube",
    "market": "dundle",
    "title": "Google Play Hediye Kodu 50 TL",
@@ -1232,10 +1232,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://dundle.com/tr/google-play/",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg-google-play-apple-store-oyun-bakiye-50-tl",
+   "id": "kg-youtube-1o8tumc",
    "svc": "youtube",
    "market": "Klasgame",
    "title": "Google Play 50 TL",
@@ -1249,10 +1249,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.klasgame.com/google-play-apple-store-oyun/bakiye",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "ep-279",
+   "id": "ep-youtube-116qcxq",
    "svc": "youtube",
    "market": "epinline",
    "title": "Google Play Kodu 50 TL",
@@ -1266,10 +1266,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.epinline.com/google-play-tl-c-53",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "tp-yun-dijital-urunler-oyun-pinleri-uyelikler-google-play-50-tl",
+   "id": "tp-youtube-fbtpvy",
    "svc": "youtube",
    "market": "Turkcell Pasaj",
    "title": "Google Play hediye kodu 50 TL",
@@ -1283,10 +1283,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.turkcell.com.tr/pasaj/c/oyun-pinleri-uyelikler-823",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-e-play-hediye-karti-tl-google-play-50-tl-bakiye-hediye-karti",
+   "id": "gs-youtube-1iqzre6",
    "svc": "youtube",
    "market": "GameSatış",
    "title": "50 TL Google Play Hediye Kartı",
@@ -1300,10 +1300,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.gamesatis.com/google-play-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "ep-26051",
+   "id": "ep-youtube-1txnk9t",
    "svc": "youtube",
    "market": "epinline",
    "title": "Google Play Kodu 75 TL",
@@ -1317,10 +1317,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.epinline.com/google-play-tl-c-53",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "dn-100",
+   "id": "dn-youtube-1mvithz",
    "svc": "youtube",
    "market": "dundle",
    "title": "Google Play Hediye Kodu 100 TL",
@@ -1334,10 +1334,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://dundle.com/tr/google-play/",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "ep-275",
+   "id": "ep-youtube-1dhe4k",
    "svc": "youtube",
    "market": "epinline",
    "title": "Google Play Kodu 100 TL",
@@ -1351,10 +1351,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.epinline.com/google-play-tl-c-53",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg-100",
+   "id": "kg-youtube-1cwf2e6",
    "svc": "youtube",
    "market": "Klasgame",
    "title": "Google Play 100 TL",
@@ -1368,10 +1368,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.klasgame.com/google-play-apple-store-oyun/bakiye",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "tp-100",
+   "id": "tp-youtube-1fxd450",
    "svc": "youtube",
    "market": "Turkcell Pasaj",
    "title": "Google Play hediye kodu 100 TL",
@@ -1385,10 +1385,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.turkcell.com.tr/pasaj/c/oyun-pinleri-uyelikler-823",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-100",
+   "id": "gs-youtube-1haikey",
    "svc": "youtube",
    "market": "GameSatış",
    "title": "100 TL Google Play Hediye Kartı",
@@ -1402,10 +1402,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.gamesatis.com/google-play-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "kg-250",
+   "id": "kg-youtube-12u6j3a",
    "svc": "youtube",
    "market": "Klasgame",
    "title": "Google Play 250 TL",
@@ -1419,10 +1419,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.klasgame.com/google-play-apple-store-oyun/bakiye",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "ep-278",
+   "id": "ep-youtube-jb485f",
    "svc": "youtube",
    "market": "epinline",
    "title": "Google Play Kodu 250 TL",
@@ -1436,10 +1436,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.epinline.com/google-play-tl-c-53",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "tp-250",
+   "id": "tp-youtube-qb89iv",
    "svc": "youtube",
    "market": "Turkcell Pasaj",
    "title": "Google Play hediye kodu 250 TL",
@@ -1453,10 +1453,10 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.turkcell.com.tr/pasaj/c/oyun-pinleri-uyelikler-823",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
-   "id": "gs-250",
+   "id": "gs-youtube-gn9cre",
    "svc": "youtube",
    "market": "GameSatış",
    "title": "250 TL Google Play Hediye Kartı",
@@ -1470,7 +1470,7 @@
    "stock": null,
    "note": "Google Play bakiyesi: Android'de YouTube uygulamasından Premium alırken bu bakiyeyle ödenebilir",
    "src": "https://www.gamesatis.com/google-play-hediye-karti-tl",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   }
  ],
  "bundles": [
@@ -1485,7 +1485,7 @@
     "netflix"
    ],
    "url": "https://www.turkcell.com.tr/turkcellone",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
    "name": "Turkcell One Ekstra",
@@ -1499,7 +1499,7 @@
     "netflix"
    ],
    "url": "https://www.turkcell.com.tr/turkcellone",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
    "name": "Turkcell One Süper",
@@ -1512,7 +1512,7 @@
     "netflix"
    ],
    "url": "https://www.turkcell.com.tr/turkcellone",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   },
   {
    "name": "Turkcell One Elite Plus",
@@ -1526,7 +1526,7 @@
     "netflix"
    ],
    "url": "https://www.turkcell.com.tr/turkcellone",
-   "seen": "2026-12-16T12:58:05.402Z"
+   "seen": "2026-12-16T13:25:58.191Z"
   }
  ],
  "markets": [
@@ -1534,6 +1534,7 @@
    "name": "Hesap.com.tr",
    "home": "https://hesap.com.tr/",
    "status": "blocked",
+   "read_at": "2026-12-15T06:36:50.180Z",
    "note": "Şu an okunamıyor (site bot isteğini reddetti ya da sayfa değişti)",
    "links": {
     "applemusic": "https://hesap.com.tr/urunler/apple-store-hediye-karti-satin-al",
@@ -1551,6 +1552,7 @@
    "name": "GameSatış",
    "home": "https://www.gamesatis.com/",
    "status": "ok",
+   "read_at": "2026-12-16T13:25:58.191Z",
    "note": "Satıcı ilanları ve e-pin ürünleri",
    "links": {
     "youtube": "https://www.gamesatis.com/google-play-hediye-karti-tl",
@@ -1565,6 +1567,7 @@
    "name": "Klasgame",
    "home": "https://www.klasgame.com/",
    "status": "ok",
+   "read_at": "2026-12-16T13:25:58.191Z",
    "note": "Disney+ ve Google Play TL kartları (mağazanın kendi satışı)",
    "links": {
     "youtube": "https://www.klasgame.com/google-play-apple-store-oyun/bakiye",
@@ -1575,6 +1578,7 @@
    "name": "Turkcell Pasaj",
    "home": "https://www.turkcell.com.tr/pasaj",
    "status": "ok",
+   "read_at": "2026-12-16T13:25:58.191Z",
    "note": "Google Play TL kodları (Turkcell satıyor)",
    "links": {
     "youtube": "https://www.turkcell.com.tr/pasaj/c/oyun-pinleri-uyelikler-823"
@@ -1584,6 +1588,7 @@
    "name": "epinline",
    "home": "https://www.epinline.com/",
    "status": "ok",
+   "read_at": "2026-12-16T13:25:58.191Z",
    "note": "Google Play TL kodları",
    "links": {
     "youtube": "https://www.epinline.com/google-play-tl-c-53"
@@ -1593,6 +1598,7 @@
    "name": "dundle",
    "home": "https://dundle.com/tr/",
    "status": "ok",
+   "read_at": "2026-12-16T13:25:58.191Z",
    "note": "Google Play TL kodları",
    "links": {
     "youtube": "https://dundle.com/tr/google-play/"
@@ -1670,25 +1676,24 @@
   "resmi fiyat netflix: sayfada fiyat bulunamadı, eski değer kaldı",
   "resmi fiyat youtube: sayfada fiyat bulunamadı, eski değer kaldı",
   "resmi fiyat prime: sayfada fiyat bulunamadı, eski değer kaldı",
-  "Hesap.com.tr /ilanlar/amazon-prime-hesap-satin-al: HTTP 403 — site isteği engelliyor",
-  "17 eski ilan kaldırıldı (30 saattir okunamadı)"
+  "Hesap.com.tr /ilanlar/amazon-prime-hesap-satin-al: HTTP 403 — site isteği engelliyor"
  ],
  "pages_at": {
   "https://hesap.com.tr/ilanlar/hbo-max-hesap-satin-al": "2026-12-15T06:35:31.361Z",
   "https://hesap.com.tr/ilanlar/disney-plus-hesap-satin-al": "2026-12-15T06:36:50.180Z",
   "https://hesap.com.tr/ilanlar/netflix-hesap-satin-al": "2026-12-14T23:41:55.101Z",
-  "https://www.gamesatis.com/netflix-hesap-satisi": "2026-12-16T12:58:05.402Z",
-  "https://www.gamesatis.com/netflix-hediye-karti": "2026-12-16T12:58:05.402Z",
-  "https://www.gamesatis.com/tod-tv": "2026-12-16T12:58:05.402Z",
-  "https://www.gamesatis.com/s-sport-plus": "2026-12-16T12:58:05.402Z",
-  "https://www.gamesatis.com/spotify-hesap-satisi": "2026-12-16T12:58:05.402Z",
-  "https://www.gamesatis.com/itunes-hediye-karti-tl": "2026-12-16T12:58:05.402Z",
-  "https://www.gamesatis.com/diger-hesap-satislari": "2026-12-16T12:58:05.402Z",
-  "https://www.gamesatis.com/google-play-hediye-karti-tl": "2026-12-16T12:58:05.402Z",
-  "https://www.klasgame.com/hediye-kartlari-gift-cards/disney-plus-gift-cards": "2026-12-16T12:58:05.402Z",
-  "https://www.klasgame.com/google-play-apple-store-oyun/bakiye": "2026-12-16T12:58:05.402Z",
-  "https://www.turkcell.com.tr/pasaj/c/oyun-pinleri-uyelikler-823": "2026-12-16T12:58:05.402Z",
-  "https://www.epinline.com/google-play-tl-c-53": "2026-12-16T12:58:05.402Z",
-  "https://dundle.com/tr/google-play/": "2026-12-16T12:58:05.402Z"
+  "https://www.gamesatis.com/netflix-hesap-satisi": "2026-12-16T13:25:58.191Z",
+  "https://www.gamesatis.com/netflix-hediye-karti": "2026-12-16T13:25:58.191Z",
+  "https://www.gamesatis.com/tod-tv": "2026-12-16T13:25:58.191Z",
+  "https://www.gamesatis.com/s-sport-plus": "2026-12-16T13:25:58.191Z",
+  "https://www.gamesatis.com/spotify-hesap-satisi": "2026-12-16T13:25:58.191Z",
+  "https://www.gamesatis.com/itunes-hediye-karti-tl": "2026-12-16T13:25:58.191Z",
+  "https://www.gamesatis.com/diger-hesap-satislari": "2026-12-16T13:25:58.191Z",
+  "https://www.gamesatis.com/google-play-hediye-karti-tl": "2026-12-16T13:25:58.191Z",
+  "https://www.klasgame.com/hediye-kartlari-gift-cards/disney-plus-gift-cards": "2026-12-16T13:25:58.191Z",
+  "https://www.klasgame.com/google-play-apple-store-oyun/bakiye": "2026-12-16T13:25:58.191Z",
+  "https://www.turkcell.com.tr/pasaj/c/oyun-pinleri-uyelikler-823": "2026-12-16T13:25:58.191Z",
+  "https://www.epinline.com/google-play-tl-c-53": "2026-12-16T13:25:58.191Z",
+  "https://dundle.com/tr/google-play/": "2026-12-16T13:25:58.191Z"
  }
 }
