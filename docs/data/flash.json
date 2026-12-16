@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T12:57:49.204Z",
+  "updated_at": "2026-12-16T13:01:27.887Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Ice Tea Karışık Orman Meyveli Aromalı Soğuk Çay…",
+      "url": "https://www.amazon.com.tr/dp/B0G2KJNWV5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 48.17,
+      "image_url": "https://cdn4.telesco.pe/file/IqIM56LAGXu6xVfHCSl5JnXUnCacjzjFwwv22be29EUtUvweMP--49NfhHukBdyhns65IfOD-53LB46uttb651fkgd0v6Vb2m1lVktIXrKDfPnAMhCfHoZKPLlkAFtoJ3veUSfnBrn8IhhtCdJRcjxPoo9VKt1ICIFvs8hee3LYdX4sRg4MNl8HwWdXwqwqgcBFbZjH-IN3LYVhimYOAQKYdHWlOONqSYixG7sVugSaw1UkUhMsRAdXk1dAY42FopSP0KVjZMI0djFGfeUTmYeV2ecjQEuD60d9OyJyEST3DFg0xsEcCETFmxTUam37nxxadUnsSQV87QnII7tiC9A.jpg",
+      "posted_at": "2026-12-16T13:00:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-16T13:01:24.867Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T13:01:27.880Z",
+          "price": 48.17
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Pronto Uzman Bakım Ahşap Ve Lamine Yüzey Temizleyici",
@@ -3434,23 +3451,6 @@
           "price": 76.69
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Uni Baby Şampuan Sensitive 200 ml",
-      "url": "https://www.amazon.com.tr/dp/B0HC3T5RYV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49.9,
-      "image_url": "https://cdn4.telesco.pe/file/KWMrsbBDHRHCUO0QvUuA3DnawZO58Qyt_Da43BKnrn7dZnKCBEModAhpzVFPz9ISOjFCKrgOBEDUF25qgo-WiZHTZ1aSh5YgQ4hQtJIbDw3hTKuidNr-uwbgxjyjkdcLdZPJxd052f-6PA1DxuuZjPxUWfO-z4LkHj8ZSaTNTTGF-U9z9M7oLBvW369MGB19qzfZpY8Ck1KfVTO9cjhTd9YH-FUDAiw8UB5WT8Els0H-SzU-Y23DKY0_7JJw0Khi_iErX9LYzwZLURG4m1mYj6_MN5XIgKXtkYJYP2OqdaEIr4Ed6I9k3mUjCdywk1LFpco8_yEWrhiiPPRf9yIuSw.jpg",
-      "posted_at": "2026-12-15T14:07:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T14:11:02.760Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T14:11:05.774Z",
-          "price": 49.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3596,7 +3596,7 @@
       "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T12:55:49.158Z"
+      "added_at": "2026-12-16T13:01:24.867Z"
     }
   ]
 }
