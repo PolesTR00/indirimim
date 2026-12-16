@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-16T07:20:50.147Z",
+  "updated_at": "2026-12-16T07:25:47.922Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Preo PN06A Ayaklı Vantilatör 5 W Güçle Yüksek…",
+      "url": "https://app.hb.biz/DLbR2fI4kkym",
+      "price": 347,
+      "image_url": "https://cdn4.telesco.pe/file/T6_HhMvCiXfLHvlSnL0R6KxURs56K2ok_21kueYSBxEi-aTfEwXjx_n5ZmfxjHYzXcANUY1s1C40fcTquv9nzBDHp7UNeWKBeC0nngWaN4fNNXYOFz3TBWswhiorAEcwtv0u-0ziskQZDPzO62P56TaSSxM6Og7Fpqe_JaOCWYalfw7os37DVHi-Wuva_LP7d1ZESgIlz-rOqS3m4KFSrP1y_4jLWkXaFOI3K4tBdCN-AEnB1e9KIkeA0xTBnBe6_bBVnvpLH-vmH2MzS2cL7Ktpng9wY_m_zTGr2VDhWElHw2u_dbGBvwXrmRGCvP4mK87P6OrlWSR3wITeM9xXCg.jpg",
+      "posted_at": "2026-12-16T07:21:13+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-16T07:25:41.527Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-16T07:25:47.917Z",
+          "price": 347
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GIGABYTE GAMING A18 Slim Gaming Notebook",
@@ -3422,23 +3439,6 @@
           "price": 28
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Difaş Ultra Clean 3'lü Diş Fırçası",
-      "url": "https://www.amazon.com.tr/dp/B097DMSRKS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 45.86,
-      "image_url": "https://cdn4.telesco.pe/file/G4T1BNaxyyuxyz2BRumTA6eiS_TSlNa_BbwO5YYtsdO79DmEags4556K10yYMnJsot7d6Rm0kSEDh1ThE_kfnjHSTaN9AxEICcxUC4x0-YCMn9LCBMZRFsUUH8bycgPxAfkytjwfjFjdERbILMTuNictNk8ckwGVh5PTj2y32nRxzP07_BV-QJarfh4AdpmDUMbvpdsmaOLIL_bVK8DlFp2lzQx4Qv9mHmwzOGkhx94B15apJFkwqDNO-3O1CTIViuKQ90zKsQVxqwD4kqTAhFCxvtvIY-xRAU7yq3RPwZFBLJf12HADOoaFgvQn2rRqIOWP0ZT3oztSZXP35904Aw.jpg",
-      "posted_at": "2026-12-15T11:05:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T11:11:27.909Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-15T11:11:30.917Z",
-          "price": 45.86
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3544,7 +3544,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/2hOZ0KW6sU3K",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-16T07:20:47.132Z"
+      "added_at": "2026-12-16T07:25:44.908Z"
     }
   ]
 }
