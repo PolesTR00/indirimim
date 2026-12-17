@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T11:50:50.923Z",
+  "updated_at": "2026-12-17T11:52:49.000Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
+      "price": 1399,
+      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T11:52:49.000Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:52:49.000Z",
+          "price": 1399
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Red Bull Enerji İçeceği 250 Ml Tekli",
+      "url": "https://onual.com/urun/red-bull-enerji-icecegi-250-ml-tekli-enerji-kutu-p-3759220",
+      "price": 38,
+      "image_url": "https://m.media-amazon.com/images/I/51YIDYmCS-L._AC_SL1080_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T11:52:49.000Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:52:49.000Z",
+          "price": 38
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
@@ -438,40 +472,6 @@
         {
           "at": "2026-12-17T09:51:02.783Z",
           "price": 59.95
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Schafer Ada 4 Parça Büyük Boy Çaydanlık Inox Malzeme…",
-      "url": "https://onual.com/urun/schafer-ada-4-parca-buyuk-boy-caydanlik-inox-malzeme-ile-kalabalik-aileler-icin-ideal-p-2768126",
-      "price": 1323,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001739082757.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T09:42:49.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:42:49.864Z",
-          "price": 1323
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Cam Inox Bitki Çayı Makinesi Ve Su Isıtıcı…",
-      "url": "https://onual.com/urun/karaca-cam-inox-bitki-cayi-makinesi-ve-su-isitici-kettle-2202-led-isikli-yuksek-borosilikat-govde-p-1483399",
-      "price": 1441,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001199149313.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T09:42:49.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:42:49.864Z",
-          "price": 1441
         }
       ]
     },
