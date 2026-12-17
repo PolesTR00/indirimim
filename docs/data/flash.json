@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-17T09:27:49.835Z",
+  "updated_at": "2026-12-17T09:31:10.922Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "U.S. Polo Assn. Erkek Sweatshirt 50315582-VR104",
+      "url": "https://www.amazon.com.tr/dp/B0GMYJBSTH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 612.48,
+      "image_url": "https://cdn4.telesco.pe/file/RGLh_UO0jPUFmmj-TLD_nuWjqiO0J8KNgG4Ed_2PaVxxzpEMyswIVCEMQGU2Psd_sQq7e4FsR7ysYcncIoco1Pb_DAmIsfcd6sPlacz8e2RhnG4SJ0Kbgk14QReuOLiyid-MmRgLVT3xgVsHyAdxe_B-GCyp_OrnBbrFcx0-xhGscCUsrLkoxqW1YL8dZuZ3CnWd7CTMoHHA39--X0KePqGkFfzd_i6P6qzzJRzw2bFTURPHBiTwS4p8PUnxJixxjvWFyjeyRdqS0VaEVtZewhLj0kXkmDPOC8jGpnj0jbCeHizjh3HcdlpsyokQjrXdSdVq4u5mn8kjambv2w8yyg.jpg",
+      "posted_at": "2026-12-17T09:29:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:31:07.907Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:31:10.917Z",
+          "price": 612.48
+        }
+      ]
+    },
+    {
+      "store": "Teknosa",
+      "title": "Dijitsu 58 DQ 33000 58\" 146 Ekran UHD Google Smart…",
+      "url": "https://publicis.link/tek-38063-t9uyo1t",
+      "price": 12157,
+      "image_url": "https://cdn4.telesco.pe/file/qP7tN7nM0CiOFXoSf45-3t5noMf8LVdZYmSecK79-Uaf_Shi8KVmWHJuCqfy6GaWP3xmokmVjh0rOsv6LUgEkCun98c_hNpHOUarZ13qdfng9nqUntRk8nCY7IxdZRwd50B_syjbskQxmylHZJnNUzilblqw_pI8cn4XyQyNP3zvEyal9zdoXoRArhzysX3H9E63D8rtDBQGcf6DpoLhiS1TCLVp0b3gUjP8git-bSY5klqcjC8AdDP6aqluItBPUMgGVNmdgdi_X1HFkGs1fPKMl_QwHnRPArCrqhbkWPPDjvcV2EknqtX3tcY7TxGM-YgM3z9NODciEwzmEgWpqg.jpg",
+      "posted_at": "2026-12-17T09:28:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T09:31:04.379Z",
+      "coupon": {
+        "code": null,
+        "text": "Sepette %5 Kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T09:31:10.917Z",
+          "price": 12157
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Florex Avantaj Seri Lavanta Kokulu Büzgülü Büyük Boy…",
@@ -3402,43 +3439,6 @@
         {
           "at": "2026-12-16T13:55:43.735Z",
           "price": 38811.78
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Jbl Jr320 Kablolu Mavi Çocuk Kulaklığı",
-      "url": "https://onual.com/urun/jbl-jr320-kablolu-mavi-cocuk-kulakligi-p-2365678",
-      "price": 699,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/125049987/125049987_0_MC/96700018.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T13:52:49.224Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:52:49.224Z",
-          "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bernardo Grandio Çelik Termos Kırmızı 2 Litre",
-      "url": "https://app.hb.biz/3MJC0Z3zaPLk",
-      "price": 384,
-      "image_url": "https://cdn4.telesco.pe/file/KqHmi5auYAjt3znqokeA0zthoNEokVoisWAk7qLyfX24_OrzKKrS03ziIIPXzVaPYs72R2Td9PJ1ipIMVC2-CiEnTTFPw11sWq3_3T6FHDXoygdMLwY5FoNa9Uo0t25omKPWAfzOoCExn1JVfGSb9Xamc4d1CPz-oZJnjjOsmg2faYuszkOjUCHOmCSgWWQi8mxYUK8dXmuzCG9oSZ_2XxZhr1jAhHKBoC3cE0Lgopryf7mJ3jCy9FlUXFRC-LB8SV7Q3rjKM_sjx-BWri9NwGBNnEdDdbsjWFU9aeEDeogKMka6enmHfI36EF7RTItkFYz_D0xKrxajPBPHdP_Ybg.jpg",
-      "posted_at": "2026-12-16T13:41:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:46:05.278Z",
-      "coupon": {
-        "code": "SOFRA150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T13:46:08.287Z",
-          "price": 384
         }
       ]
     }
