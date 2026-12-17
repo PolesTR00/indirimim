@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T16:55:53.324Z",
+  "updated_at": "2026-12-17T16:57:50.211Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Vienev 32'Li Peggy Saklama Kabı Seti 8X Serigrafi…",
+      "url": "https://onual.com/urun/vienev-32-li-peggy-saklama-kabi-seti-8x-1-75-1-2-0-55-0-8-lt-serigrafi-etiketli-p-3759229",
+      "price": 352,
+      "image_url": "https://productimages.hepsiburada.net/s/482/424-600/110000527508965.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T16:57:50.211Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T16:57:50.211Z",
+          "price": 352
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Toshiba Dw-14F7Me Tr 8 Programlı Bulaşık Makinesi",
@@ -1171,23 +1188,6 @@
         {
           "at": "2026-12-17T14:01:19.893Z",
           "price": 1698
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Braun Ipl Silk·expert Pro 5",
-      "url": "https://onual.com/urun/braun-ipl-silk-expert-pro-5-evde-lazerle-tuy-alma-canta-gillette-venus-3-baslik-pl5351-p-3085508",
-      "price": 18599,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001646396154.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T13:22:51.587Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:22:51.587Z",
-          "price": 18599
         }
       ]
     },
