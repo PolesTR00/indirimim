@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T18:12:49.918Z",
+  "updated_at": "2026-12-17T18:15:59.587Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SOLO Tuvalet Kağıdı Bambu Katkılı 12'li",
+      "url": "https://www.amazon.com.tr/dp/B0C4Z66HHK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 148.92,
+      "image_url": "https://cdn4.telesco.pe/file/dHNRg4-JKjr15rd8_lgA9GzC2qMzU4i3_7_rSiO3vo7mURCQJGHbgeOI843MZ6S2P3FPGH8-v-JxpTMAETAj7wuGt6b8wts1SjQxQA8SlhdGFweJt6Kx9miYjpA075XDR6tCl1aaPFvkM4nI_rn8k5M_fKZ1ppzJG5xSWp07PnM5e_gbZh1ba67nNjMs_HNYsLk9HnDJ9vVnLWjQg_bHqJE0i-y2KzsT6YkyOPw-SVVLHKO7vH2pt4HaBifh7j5bWNCofcoISDgdcSArgLsWUxHo5OuEsud4Mh3QoLiHY_cFzworigUiw0bWDJx-0_QkGfdkNFjJq6-P4peSyh4Pjg.jpg",
+      "posted_at": "2026-12-17T18:12:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T18:15:56.570Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T18:15:59.581Z",
+          "price": 148.92
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Koroplast Çok Amaçlı 100lü Islak Havlu",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-17T09:55:42.235Z",
           "price": 899
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
-      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1539.3,
-      "image_url": "https://cdn4.telesco.pe/file/IlMl99iukSJWrO6hwnLrMThduiFzD-6MzuKiAyp39LE1uGWNcdLztTOEA8Uo4SAR1ZQKrC9obM79LIiIghuVynydRFbf0Ycdsiadp64uIJDksk_TtVQaDXlffhMmW4FfivdquQYvqK5Tki_9651cuTIEth8l1Lz9MzNeVFXtLTviG4Yn8cy0KFeVLUc2sgVW_rt9AzABX-ay28uoGnSwQK8LQdJEPgML81XHdcRcDPWEpUOIajFp3fGQMPViIN4FUc14hsZ_zJPPkQPd-EkzGXgqxGoUOuim1pwDBTNyR3R1YiLr1_dHNoSfgF-9ljUX2q-lz9f9PN0RWEhBpCkokw.jpg",
-      "posted_at": "2026-12-17T09:47:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T09:50:59.774Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:51:02.783Z",
-          "price": 1539.3
         }
       ]
     }
