@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T04:02:48.735Z",
+  "updated_at": "2026-12-17T04:05:47.219Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sırma Doğal Maden Suyu 6x1 L",
+      "url": "https://www.amazon.com.tr/dp/B0DNNQBRJJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 65,
+      "image_url": "https://cdn4.telesco.pe/file/k6Ffyn6lnoYRHE6nTDFvTx8-jfUq21Osg5y2KrFtXqa6E1FBEWTjoGunyGxz_f5IRgRNVsR7OmtWHvPSYaEjQJ5YPtCRu0wWYsXlKALIKSuBBehrDqd0x4_NEcfGNao3ogDbzzpFNzSiSGk_r4jXSP5oAcowS6-Sk0ixvKHTRaabWbeqaBu_mSdC49r37VBoPjzWGbCVf_UvIJXp_4XQyjdQPZTsTCyH1sRkOiiGuG65loMHivdJTHXfu63jPPJkAoTo8ZLFcdZggJzr00vjrsQ71NMAuRU-7n9RdEN9CG9vhlZUDsHpKWeZL5xDzbiOPuTufIeKrgQUiamFNZoTLQ.jpg",
+      "posted_at": "2026-12-16T13:01:45+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T04:05:40.890Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T04:05:47.211Z",
+          "price": 65
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aptamil 3 Prebiyotikli Devam Sütü 800 Gr",
@@ -3426,18 +3443,6 @@
           "price": 33999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prime Üyelerine Özel: Seçili Pepsi & Fritolay 3 Al 2…",
-      "url": "https://www.amazon.com.tr/promotion/psp/AKQYW45PT1XWZ?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/j7ogwzuwK6BPo9oY0vNiNnz6A1atdh-Mphk2IhqC25pTd_zgmVW2JnYp4lSv7LnUM6ledvda2xvoW1ckNe64m_MbFZsuL2VYdnpLgu3BHceosGQsvXpOyKVK1IOtanLri8NjGtl5hqVJGB1C_y3D5zNUCyh-K2Iel3O4C8AtuM9QbyYDH25g9ih_kUIyrbGnhxw7SLsC7AQi769GtlUejxe8plh2m5BlgKhh0ECYuQZsnkaRY-0aNvI7IMuZxFYQ2Y1i_ZH_sn00O1e-1YMhjk5J3vK7cpN5T06TtsJ0RhzJONBDuWosupkBHjumPb76Pp97M7kJNy8MztH1nyAh3A.jpg",
-      "posted_at": "2026-12-16T13:01:15+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T13:05:48.292Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
