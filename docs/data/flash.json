@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T18:35:45.751Z",
+  "updated_at": "2026-12-17T18:37:49.072Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar…",
+      "url": "https://onual.com/urun/fissler-vitaquick-premium-duduklu-tencere-buhar-aparati-gumus-6-litre-p-2698047",
+      "price": 11499,
+      "image_url": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SL1200_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T18:37:49.072Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T18:37:49.072Z",
+          "price": 11499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar…",
@@ -1336,23 +1353,6 @@
         {
           "at": "2026-12-17T14:20:36.195Z",
           "price": 5699
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Go Toys Mini Magnetic Blok Seyahat Tipi Cep Boy…",
-      "url": "https://onual.com/urun/go-toys-mini-magnetic-blok-seyahat-tipi-cep-boy-manyetik-oyuncak-39-parca-p-3567233",
-      "price": 384,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002671669224.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:17:49.527Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:17:49.527Z",
-          "price": 384
         }
       ]
     },
