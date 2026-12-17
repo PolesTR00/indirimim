@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T07:31:19.112Z",
+  "updated_at": "2026-12-17T07:32:49.469Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics 2'Li Paket Pamuklu Standart Fit…",
+      "url": "https://onual.com/urun/altinyildiz-classics-2-li-paket-pamuklu-standart-fit-normal-kesim-bisiklet-yaka-sweatshirt-p-3759216",
+      "price": 597,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000807633634.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T07:32:49.469Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T07:32:49.469Z",
+          "price": 597
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics 2'li Paket Pamuklu Standart Fit…",
@@ -200,23 +217,6 @@
         {
           "at": "2026-12-17T04:02:48.735Z",
           "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pronto Uzman Bakım Ahşap Ve Lamine Yüzey Temizleyici",
-      "url": "https://onual.com/urun/pronto-uzman-bakim-ahsap-ve-lamine-yuzey-temizleyici-1-x-750-ml-p-295418",
-      "price": 96,
-      "image_url": "https://m.media-amazon.com/images/I/81D4tPpq8wS._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T04:02:48.735Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T04:02:48.735Z",
-          "price": 96
         }
       ]
     },
