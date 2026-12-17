@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T21:15:51.235Z",
+  "updated_at": "2026-12-17T21:17:49.380Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Fisher-Price Little People Collector The Boys",
+      "url": "https://onual.com/urun/fisher-price-little-people-collector-the-boys-yetiskinler-ve-hayranlar-icin-little-people-collector-p-3747734",
+      "price": 549,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001530606891.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T21:17:49.380Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T21:17:49.380Z",
+          "price": 549
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Tudors Erkek Relax Fit Rahat Kesim Çift Cep Denim…",
@@ -1336,23 +1353,6 @@
         {
           "at": "2026-12-17T14:27:49.483Z",
           "price": 77
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Schoner 7,5Kw Taşınabilir Elektrikli Araç Şarj…",
-      "url": "https://onual.com/urun/schoner-7-5kw-tasinabilir-elektrikli-arac-sarj-istasyonu-p-3421537",
-      "price": 9999,
-      "image_url": "https://m.media-amazon.com/images/I/6162qpyVe2L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:27:49.483Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:27:49.483Z",
-          "price": 9999
         }
       ]
     },
