@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T12:57:48.922Z",
+  "updated_at": "2026-12-17T13:01:24.535Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY The Aerolight Transit Mug 20oz Termos 0.60…",
+      "url": "https://www.amazon.com.tr/dp/B0F5WVJZ82?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1049,
+      "image_url": "https://cdn4.telesco.pe/file/oiazdJpbksMuh5L7LFgwZtGUYFdUK4Sf-_Krh88S31_6-2c8cMu2gUvdpiGISR1CY-Y1rbTiqyhec_gRJW50Ix0vLXGWMsqaJ4bXQDnS4lEWaoXlMJAx5UYXZ351ZboA89vQiv05tWkcciWMGAtyECUL2wJ83J6T4plKskGquQhEuloNw4iX6DDaa7Ts19sZh0-GDTkeucp5hrllos0SH6JoC9XC05bLiRXt-4nKLzDmNPo5ew09AMJsCgsoSgHrHs-Sw8aCdhH3oUN0n-6sXReejocQopxXdBjS_FsIkFPInNdITeEC9g3tPLgqbkmFt-ldu08DzkOwLSUDyhChjw.jpg",
+      "posted_at": "2026-12-16T16:04:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T13:01:17.978Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T13:01:24.529Z",
+          "price": 1049
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Adidas Adistar Control 3 Unisex Kahverengi Spor…",
@@ -3404,23 +3421,6 @@
         {
           "at": "2026-12-16T16:07:49.572Z",
           "price": 949
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Duru Saf&Dogal Zeytinyağlı Sabun",
-      "url": "https://www.amazon.com.tr/dp/B0DN1TZ54M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 59.5,
-      "image_url": "https://cdn4.telesco.pe/file/o9ZInEOFLb2-_HR1Row7ug44HHoWKKMYVmP_MpsViq1EVSa7KOvdhstKm-4_1KLhmEo9qP0blrvgIQxqqHxRyQ1TngK9AzhOM6aMBC3grqhGoqcYqFQ5vbKJ1Rm2RcI5Bye8DW8Y5CzaREHaXwY8htxNzjuAv5IVPA5_TMxBJjT99wUTJapmuCL2bbyINVmcRQkWuIckcoZx27_k-eBaRWN2UJc5RmJrJWilZaplEnIGMc6a59NS_63CQ-ZpbFLtBW3yvks8WJnTN_IuMz0vBN1p_yjyhovw4bHpGQiitfDuiRaCDxtC9eTCAYa8hNBCZpbh6U2am7PwlBovUxLUtA.jpg",
-      "posted_at": "2026-12-16T16:02:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T16:05:45.720Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:05:48.731Z",
-          "price": 59.5
         }
       ]
     }
