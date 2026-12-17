@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T12:05:49.092Z",
+  "updated_at": "2026-12-17T12:07:53.505Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nescafé Gold Filtre Kahve",
+      "url": "https://onual.com/urun/nescaf-gold-filtre-kahve-250-g-p-366173",
+      "price": 140,
+      "image_url": "https://m.media-amazon.com/images/I/71VLE7q5cbL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:07:53.505Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:07:53.505Z",
+          "price": 140
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Sıvı Çamaşır Deterjanı Renkliler 3 L",
@@ -236,23 +253,6 @@
         {
           "at": "2026-12-17T11:57:52.251Z",
           "price": 1469
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Steelseries Arctis Nova 3P Wireless Aqua Gaming…",
-      "url": "https://onual.com/urun/steelseries-arctis-nova-3p-wireless-aqua-gaming-kulaklik-mobil-uygulama-ile-kontrol-40-saat-pil-p-2503457",
-      "price": 3199,
-      "image_url": "https://m.media-amazon.com/images/I/711887qHwGL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T11:57:52.251Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T11:57:52.251Z",
-          "price": 3199
         }
       ]
     },
