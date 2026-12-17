@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-17T09:17:49.644Z",
+  "updated_at": "2026-12-17T09:19:54.260Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Monster Watermelon Enerji İçeceği Kutu 12x500 ml",
+      "url": "https://www.amazon.com.tr/dp/B0CHJDBJ7P?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 615.91,
+      "image_url": "https://cdn4.telesco.pe/file/WCrt-i0bODtSLZauqfnfoMsEeU2kJzqDMD56kDBVEZxGEexOTMLUPBD6r5i91aeeRKjKlkZi6SWcEH_z4Ay_OGxbiUy53-UJo3lnYb5wBC3iatn5Lmag57kYjDntCRi_QeGITTTNnwPRc-sgrkZ5Np4wYNn6IMU-jYYyq0MUqlBYiPPYNT34_sFyOPpJAP-on2D403UOuibHK16B115qhNNhZEN47u8vo2LUbAMB0fIuwPT9e2ZqxPr4X9xTAnAwBgDUM6jHIujHoWB-D2ObYIZiQSLExYYz2QXzjoXczQ2UTnNKTm_h5IxL-mzVT17DoCZbFq4g30sdT5uAfW1LUg.jpg",
+      "posted_at": "2026-12-17T09:16:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:19:51.244Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:19:54.255Z",
+          "price": 615.91
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Palamidas Soğuk Sıkım Natürel Sızma Zeytinyağı 5 lt",
+      "url": "https://www.amazon.com.tr/dp/B0926Z567N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1263,
+      "image_url": "https://cdn4.telesco.pe/file/tgrgI_EZ-sKyWddtyr6wcnaZd-gET8FcXLKm14J15z2CkyyhL55VdqDG_VQdsev2lQ4fIdGlaJds6Qlf7xnshdQieyPISREn_Mjrao5SxYlN2A3vm1f8DqiRuOt7YljCmU09cSI8GYavyMFNsj_FMYcMnQvlNVCAXQP7GtdFRlxu8f6gepyVWiHLg1Rvr2Y0wM7iP_C23oTy-MQ5cJJktw3YSXLQZz9rB2CR8X8ul0m0M33NMnqD0vkVdrj0FKOOywgV-DJK5_XeZhmdJFVZ62r4vUmPrfV8RjQ8ke95BdLdYhWBb7mzpsSVqSsvzUTuCzdEimTlPhsKMP_AacaqQw.jpg",
+      "posted_at": "2026-12-17T09:17:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:19:51.244Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT! KAMPANYA: Kupon ile 150"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T09:19:54.255Z",
+          "price": 1263
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcı Orkide 1008…",
+      "url": "https://app.hb.biz/viVP8MytWuEb",
+      "price": 83,
+      "image_url": "https://cdn4.telesco.pe/file/JuVeEcNdfyLfVkt0WQy7hVPwBcgcqBzuIAIvnGqAI4aVew2pyqpjR-P-msY-K-jpFeN5Vf3jgvveJW1NzXWC3hLZAHj0pOhY-gpYU5wyjB_ekoInRlC8krOor35VwqwfsJcsKs-jBgI5mXETbj_jKZsa5x8WeR_PpCFBYOKIVKhS9BSd7_OipUfGLJ9mdTXS92cVWPv9eHUGZOrc5AFzJaw_-2favOlaaMDDDu-6Kyy2IhaoYdAvxsvI3QovGrdcP7mi6Yx_mjGs1SVUWVjhTobWwoTMh2v-CZEv3fuEBmGdPbHkec6aGVohFh62nFgPsIpz7BTw6tzCnxKx-FI8Fg.jpg",
+      "posted_at": "2026-12-17T09:17:22+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T09:19:47.411Z",
+      "coupon": {
+        "code": "BOLBOL75",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T09:19:54.255Z",
+          "price": 83
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Palamidas 3 Lt Özel Harman Soğuk Sıkım Natürel Sızma…",
@@ -3382,60 +3439,6 @@
         {
           "at": "2026-12-16T13:46:08.287Z",
           "price": 372
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Gastro 16X10 cm Tencere",
-      "url": "https://app.hb.biz/H1VTu7YDRtkV",
-      "price": 363,
-      "image_url": "https://cdn4.telesco.pe/file/jG5bBFT_FmBOOH4pyPA8xvCJT7P9awatLSiH2Lta-ee83Io9lsy6CIB2vBZ2itKQ93JB9mDeYEyvj3EgByNlIf9QKVZWGVKpOWUWVrB7rca2v5z0cl5q5GpAlcTb1s0gv_hWqamfUaAUMe91ay6B9171HxLpLzQntrjWYwTeVu9NvtJo3kKt_A81-fZ7yC7hC83YM72y-odoxoDM_O19sY997kp1ggwq-BtJZ2-OY6hWdps1aISmZFp5IJSvWCeVNtGi7Pr3aaYco_D_LmlcU88JdI_cXRduFC-kzGHveontIi27LNa6fCTgiyathYWw3L92sDzJ1E_ETAtPeM4lrA.jpg",
-      "posted_at": "2026-12-16T13:38:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:41:10.584Z",
-      "coupon": {
-        "code": "SOFRA150",
-        "text": "kullanın Hepsiburada (Satıcı : HASCEVHER)"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T13:41:13.600Z",
-          "price": 363
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fanta Portakal Aromalı Pet 4x1 L",
-      "url": "https://www.amazon.com.tr/dp/B0767JCNY5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 178.5,
-      "image_url": "https://cdn4.telesco.pe/file/IwGSdbj1CVpP71T0v0U05Q9J_nN_UQckYy-3DyQtSXKyOakUCu5p7LFrKxOLpu4ItzKHkyOcbWeOvWgmoidgtvjePAOggAtpHLwWN5UnszmzHFEdk_Sj28Exz1ZZAwCluByDi1zIrPHAeiQsCfA2y5nzkMKlhFuHLgSSmqTaFIpGgP9STl9JywOgKrISZdq4R4R1qVSGywtJXKJqYkgJqnUQh73FlyMkOU0zhxGtrnEjM86MV12y-Llk0-9qX2pAI_aMXVBNNbR4aYfrhYiRZZW2uijl4dzxU7Gj90iCHtA3WMOZ5k2FdR8nxXJHifDdnFXwxE70trS839idYnjhfQ.jpg",
-      "posted_at": "2026-12-16T13:30:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:35:42.524Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:35:45.533Z",
-          "price": 178.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak Ala Bitter Çikolata Kaplamalı Antep…",
-      "url": "https://www.amazon.com.tr/dp/B0GCH8VLN3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 26.92,
-      "image_url": "https://cdn4.telesco.pe/file/mtoE3Xen2wd5MHG0WNnKFQk2IoS5uaXTMCUPCdnFwdt5FErbgVqMAYYIVKiakVr4LeyUK4EFEeGvb9okrcdzqK7iDOyBX4yg7_Lc7FJgUHVd_SgG4QNUeeH9qaalTISSrPtWoL-n1A5VnHAD11u_6gPD-ertLF8DKrYe1jzJgwhyF-Rv3nFCfw4TlTG2QIAZX9ZtiCN_eGVycxo2RiuB2xdZeBNUk567H-9CS_2MFiOaQ-D7gDV7iRRq4UL9pPjedV9MsNdao9vQb8IxlSMuYjdn6VBFBNC1HgRfnjE3EiRd_CYTu9m9cTAZGOuki0fSwBS0ojcQ-tlW9o_GwWxe1g.jpg",
-      "posted_at": "2026-12-16T13:32:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:35:42.524Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:35:45.533Z",
-          "price": 26.92
         }
       ]
     }
