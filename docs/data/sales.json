@@ -1,21 +1,36 @@
 {
- "updated_at": "2026-12-17T01:35:30.937Z",
+ "updated_at": "2026-12-17T02:20:25.169Z",
  "pp_at": null,
  "steam_at": "2026-12-16T16:42:36.754Z",
- "live_at": "2026-12-17T00:09:57.704Z",
+ "live_at": "2026-12-17T02:20:22.585Z",
  "events": [
   {
-   "id": "steam-spot-3808690",
+   "id": "steam-sale-choosewiselyfestival26",
    "store": "Steam",
-   "kind": "deal",
+   "kind": "sale",
    "live": true,
-   "game": "Pathogenic",
-   "title": "Midweek Deal: Pathogenic",
+   "title": "Studio Ephua: Choose Wisely Festival 2026",
    "start": null,
    "end": null,
-   "note": "Steam ana sayfasında öne çıkan indirim",
-   "url": "https://store.steampowered.com/app/3808690/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/24fc665194f3d6275bcfdfd0/bd3c4e8fe0303a67af6f89235995f5e5401d3b00/vertical_capsule_english.png?t=1796153982",
+   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/ChooseWiselyFestival26",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/ac051166ec79d15f48bfec38/7086a901b9dee00d91d5c1cbd0053841e1e7601e/vertical_capsule_english.jpg?t=1796259367",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "steam-sale-bandainamcopublishersale2026",
+   "store": "Steam",
+   "kind": "sale",
+   "live": true,
+   "title": "Bandai Namco Entertainment: BANDAI NAMCO Publisher Sale 2026",
+   "start": null,
+   "end": null,
+   "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
+   "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
    "src": "live",
    "regions": [
     "ALL"
@@ -39,22 +54,6 @@
    ]
   },
   {
-   "id": "steam-sale-choosewiselyfestival26",
-   "store": "Steam",
-   "kind": "sale",
-   "live": true,
-   "title": "Studio Ephua: Choose Wisely Festival 2026",
-   "start": null,
-   "end": null,
-   "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/ChooseWiselyFestival26",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/ac051166ec79d15f48bfec38/7086a901b9dee00d91d5c1cbd0053841e1e7601e/vertical_capsule_english.jpg?t=1796259367",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
    "id": "steam-sale-houseflipperfranchise2026",
    "store": "Steam",
    "kind": "sale",
@@ -71,6 +70,23 @@
    ]
   },
   {
+   "id": "steam-spot-3808690",
+   "store": "Steam",
+   "kind": "deal",
+   "live": true,
+   "game": "Pathogenic",
+   "title": "Midweek Deal: Pathogenic",
+   "start": null,
+   "end": null,
+   "note": "Steam ana sayfasında öne çıkan indirim",
+   "url": "https://store.steampowered.com/app/3808690/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/24fc665194f3d6275bcfdfd0/bd3c4e8fe0303a67af6f89235995f5e5401d3b00/vertical_capsule_english.png?t=1796153982",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
    "id": "steam-sale-nzgames2026",
    "store": "Steam",
    "kind": "sale",
@@ -81,22 +97,6 @@
    "note": "Midweek Deal · Steam ana sayfasında şu an öne çıkan indirim",
    "url": "https://store.steampowered.com/sale/NZGames2026",
    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/0047ad65436c24e64b8481a4/e60771b582e64ab70d2dff7178e4312a4950b4e2/vertical_capsule_english.jpg?t=1797030904",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "steam-sale-bandainamcopublishersale2026",
-   "store": "Steam",
-   "kind": "sale",
-   "live": true,
-   "title": "Bandai Namco Entertainment: BANDAI NAMCO Publisher Sale 2026",
-   "start": null,
-   "end": null,
-   "note": "Publisher Sale · Steam ana sayfasında şu an öne çıkan indirim",
-   "url": "https://store.steampowered.com/sale/BandaiNamcoPublisherSale2026",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/spotlights/a030aee99b00e87f87e2ee7a/884b14e397bfb03bbe7c795a6a0d146f1b61ac9f/vertical_capsule_english.jpg?t=1796749256",
    "src": "live",
    "regions": [
     "ALL"
