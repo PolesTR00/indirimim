@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-17T07:52:49.435Z",
+  "updated_at": "2026-12-17T07:55:54.647Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 16",
+      "url": "https://www.amazon.com.tr/dp/B0DGJJPYGP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 56256.14,
+      "image_url": "https://cdn4.telesco.pe/file/dGwNgLQXkg7whA5-1PtjCCrkq6EFc_aeGP3_4KFMxzgTuDGSH8tywAkoBk0fjTCXEIteKHtFlEn1WBjAon2ipMi6AsIiDBzyDR4IwryK9L62T27uRkA3AXs7Uw4X5F6aTB0GfnbjF7Sot9gOMUbhsSegKHhqDu1Ho1SehLd3MV5OQEUWJAuARJW6LmxQs_N7VcX-yYf1L-R1iGPJTtbYmh3vaaxFyOMMkYTvqII--GI0gviR62wVbPEmwZ9YoLscGThzIpmxMRycZmMduBjavwJJLztd8h0Fby9PbQoHptXTvXpJJWIB5F17ia9blTc5RGRj7xYfJPX5uxDpBUfWRw.jpg",
+      "posted_at": "2026-12-17T07:50:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T07:55:51.632Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T07:55:54.641Z",
+          "price": 56256.14
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Kuvars 3 Parça Döküm Tencere Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150110-9a55a56a",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150110-9a55a56a.jpg",
+      "posted_at": "2026-12-10T15:01:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T07:55:43.906Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 15",
@@ -3417,35 +3446,6 @@
           "price": 204
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150112-726a3f62",
-      "price": 580,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150112-726a3f62.jpg",
-      "posted_at": "2026-12-10T15:01:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T13:08:17.351Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:08:27.588Z",
-          "price": 580
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150111-3137d3bd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd.jpg",
-      "posted_at": "2026-12-10T15:01:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T13:08:17.351Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
