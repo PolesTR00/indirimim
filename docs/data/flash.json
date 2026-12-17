@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T14:22:49.584Z",
+  "updated_at": "2026-12-17T14:25:46.567Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SCHONER 7.5kw Taşınabilir Elektrikli Araç Şarj…",
+      "url": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 9999,
+      "image_url": "https://cdn4.telesco.pe/file/rr6v50Zt_DgY5Yp5Cwz4f69R0ouQeZQDLiuAAMa2TGo7UqvzpGQnvOYUTrtfoi88czj4o50scZ_dHsqITQBfJ7TqU4QTmKZDPKSpspQGzRbcPGvE943hccj3vJ4UuoBErSYRt2WzIHHGsjwqXDX31JbC5q_Mq0t7YGD6sbPc0NB6ABZ1ce-x6Dyp7021FA51zDEKQhxd6f4CvJuuzkDcfsCNi1fyDLY0skfwknqPBQZP7-5aNoHSpMSmsN4HVDOg4bLSIb0FnraOoHViXWjt4lgUQhqnsEaGyptRRn53SZZWjDV4cxXCFw8sbtbO5VEPIz4Wg0wJxv0zHX3AtC5UoQ.jpg",
+      "posted_at": "2026-12-16T21:03:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T14:25:39.731Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:25:46.559Z",
+          "price": 9999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Raid Sinek Öldürücü Sprey 300 Ml",
@@ -3410,23 +3427,6 @@
         {
           "at": "2026-12-16T21:32:49.258Z",
           "price": 354
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
-      "url": "https://onual.com/urun/glade-cubuklu-oda-kokusu-cherry-bloom-100-ml-40-gun-etkili-p-2845513",
-      "price": 77,
-      "image_url": "https://m.media-amazon.com/images/I/71sm+qwKv2L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T21:17:49.369Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T21:17:49.369Z",
-          "price": 77
         }
       ]
     }
