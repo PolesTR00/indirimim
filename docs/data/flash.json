@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T08:47:49.646Z",
+  "updated_at": "2026-12-17T08:51:06.114Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
+      "url": "https://app.hb.biz/NzrxiLic33ou",
+      "price": 550,
+      "image_url": "https://cdn4.telesco.pe/file/b09-xMVd6IWoJyX_8B6n9euMiuu9vATWYrg0qtsUMg_Yh0wUUBPKptNlWW4szomfWeFdkynjoXWfz66VKHS-aj2OyVvs7HKZtTnklZ5DIh3izBidTaha9f6682_0-OMAS_ma6j06E3wexY2YK_3q8-VniE50uGse2FOKepNYRfrv5tfP7ChrZgx16YCjRtXW_ZuF8yRPuiBfLSNCDSfNoB0jmYgTNrHH_yM-x_SlJ8r3ypshZ-Kw3pZfJoJwjC0B5LOn2UObJR-JLjglEnvG12-hjibr2W5zF37InveO7oVToSajIR-VNxhES9rf-9SBlzPx63PQzV82rnAObOVypg.jpg",
+      "posted_at": "2026-12-17T08:47:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T08:51:03.101Z",
+      "coupon": {
+        "code": "TUTKU300",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T08:51:06.108Z",
+          "price": 550
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Toshiba DW-14F7ME TR 8 Programlı Bulaşık Makinesi",
@@ -3416,23 +3436,6 @@
         {
           "at": "2026-12-16T13:20:57.518Z",
           "price": 532
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Polaroid Unisex güneş gözlüğü",
-      "url": "https://www.amazon.com.tr/dp/B083MNRGR6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1090,
-      "image_url": "https://cdn4.telesco.pe/file/q2nMOSIoAmOO95y46yQPyEmXOf_j51cCXq-Ec39YlqeSGfoXRdGljqSh7Le9DnttQ99AplzRvVQoYuq514iHdP_HfdjrY8NbrDlrNV7D9V208bYP7MsPyVMVCvvHNnX0mX964GdMgcYOQPw3zM_Eb75GZ2eIOfmfnRrmetLB4xyhvaBrG__HupA7bQ_2HGJU67qOnnu0rocXn0LRIN-YeHaCpGhaJEJ_gufzsf7K0nZLiJQLjdtHxOUNJdQwgzynDvioTkaOvpSzKxUdWxtFL7tT4Ldn_S-4dUquY-Mokad5MzK3F6pjDSukLE4CQK5WY88esXSwDO1MIFBFG5ozhg.jpg",
-      "posted_at": "2026-12-16T13:12:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:15:50.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:15:53.046Z",
-          "price": 1090
         }
       ]
     }
