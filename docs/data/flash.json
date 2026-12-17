@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T17:35:49.220Z",
+  "updated_at": "2026-12-17T17:37:49.835Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "K Kozz Style Kırçıllı Bej Selanik Triko Zr Model Bluz…",
+      "url": "https://onual.com/urun/k-kozz-style-kircilli-bej-selanik-triko-zr-model-bluz-pantolon-takim-p-3759230",
+      "price": 545,
+      "image_url": "https://cdn.dsmcdn.com/ty2060/prod/QC_ENRICHMENT/20261211/11/08316626-efc4-339f-8dc8-cc0ef9623126/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T17:37:49.835Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T17:37:49.835Z",
+          "price": 545
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Yellow Label Siyah Çay 2000gr Dökme",
@@ -1370,23 +1387,6 @@
         {
           "at": "2026-12-17T14:07:49.497Z",
           "price": 841
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Redline Felt Erkek Oversize Kaşe Gömlek Bej",
-      "url": "https://onual.com/urun/redline-felt-erkek-oversize-kase-gomlek-bej-p-3757156",
-      "price": 279,
-      "image_url": "https://cdn.dsmcdn.com/ty1790/prod/QC_PREP/20251114/12/9f817df6-e228-35cf-bfea-c422518f11ce/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:07:49.497Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:07:49.497Z",
-          "price": 279
         }
       ]
     },
