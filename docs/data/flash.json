@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:35:47.414Z",
+  "updated_at": "2026-12-17T09:37:49.765Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Hp 680 Comfort Çift Modlu Siyah Klavye Ve Fare",
+      "url": "https://onual.com/urun/hp-680-comfort-cift-modlu-siyah-klavye-ve-fare-p-3046331",
+      "price": 2239,
+      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125349967/125349967_0_MC/110480552.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T09:37:49.765Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:37:49.765Z",
+          "price": 2239
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Aptamil Prosyneo 3 Prebiyotikli Probiyotikli Devam…",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-16T14:17:49.576Z",
           "price": 1441
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Apple Mgn03Tu/A 12W Usb Güç Adaptörü",
-      "url": "https://onual.com/urun/apple-mgn03tu-a-12w-usb-guc-adaptoru-p-2105737",
-      "price": 129,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/125049066/125049066_0_MC/49832420.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:12:49.366Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:12:49.366Z",
-          "price": 129
         }
       ]
     }
