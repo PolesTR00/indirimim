@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T12:50:58.656Z",
+  "updated_at": "2026-12-17T12:52:49.405Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Dyson Hushjet Kompakt Hava Temizleyici Siyah",
+      "url": "https://onual.com/urun/dyson-hushjet-kompakt-hava-temizleyici-siyah-turkuaz-p-3530591",
+      "price": 14499,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/01/69/26/42/IMG-1531167171647225814.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:52:49.405Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:52:49.405Z",
+          "price": 14499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Arko Men Cool Tıraş Kremi",
@@ -3404,23 +3421,6 @@
         {
           "at": "2026-12-16T16:02:49.515Z",
           "price": 2500
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Shelly Wellsoft Tv Battaniyesi Kiremit 140X190 Cm",
-      "url": "https://onual.com/urun/shelly-wellsoft-tv-battaniyesi-kiremit-140x190-cm-p-3757153",
-      "price": 347,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/11/64/03/02/IMG-2975331889325558686.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T16:02:49.515Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:02:49.515Z",
-          "price": 347
         }
       ]
     }
