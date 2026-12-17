@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T10:01:17.782Z",
+  "updated_at": "2026-12-17T10:02:49.805Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Star Gold Shape Puslu Koyu Mavi Jean Pantolon…",
+      "url": "https://onual.com/urun/mavi-star-gold-shape-puslu-koyu-mavi-jean-pantolon-101077-90534-p-3759219",
+      "price": 599,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003501523941.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T10:02:49.805Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T10:02:49.805Z",
+          "price": 599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lego Botanicals Kozmos Çiçekleri 11514",
@@ -185,23 +202,6 @@
         {
           "at": "2026-12-17T09:35:47.410Z",
           "price": 1494.9
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Jbl Jr320 Kablolu Mavi Çocuk Kulaklığı",
-      "url": "https://onual.com/urun/jbl-jr320-kablolu-mavi-cocuk-kulakligi-p-2365678",
-      "price": 699,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/125049987/125049987_0_MC/96700018.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T09:32:49.658Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:32:49.658Z",
-          "price": 699
         }
       ]
     },
