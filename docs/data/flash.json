@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T03:55:50.356Z",
+  "updated_at": "2026-12-17T03:57:49.061Z",
   "deals": [
+    {
+      "store": "Pazarama",
+      "title": "5 Lt Avilo Soğuk Sıkım Natürel Sızma Zeytinyağı",
+      "url": "https://onual.com/urun/5-lt-avilo-soguk-sikim-naturel-sizma-zeytinyagi-p-2850590",
+      "price": 1070,
+      "image_url": "https://img.pzrmcdn.com/asset/8698819530102/images/5ltavlosouksikimnatrelsizmazeytnyai20222023yensezon-1.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T03:57:49.061Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T03:57:49.061Z",
+          "price": 1070
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Gillette Venus Simply Venus 2 Kullan At Kadın Tıraş…",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-16T12:52:49.083Z",
           "price": 96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
-      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
-      "price": 423,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
-      "posted_at": "2026-12-03T11:00:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T12:31:11.074Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T12:31:21.892Z",
-          "price": 423
         }
       ]
     }
