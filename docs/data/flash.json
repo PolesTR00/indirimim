@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-17T04:07:48.864Z",
+  "updated_at": "2026-12-17T04:11:01.827Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Prime Üyelerine Özel: Seçili Pepsi & Fritolay 3 Al 2…",
+      "url": "https://www.amazon.com.tr/promotion/psp/AKQYW45PT1XWZ?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/j7ogwzuwK6BPo9oY0vNiNnz6A1atdh-Mphk2IhqC25pTd_zgmVW2JnYp4lSv7LnUM6ledvda2xvoW1ckNe64m_MbFZsuL2VYdnpLgu3BHceosGQsvXpOyKVK1IOtanLri8NjGtl5hqVJGB1C_y3D5zNUCyh-K2Iel3O4C8AtuM9QbyYDH25g9ih_kUIyrbGnhxw7SLsC7AQi769GtlUejxe8plh2m5BlgKhh0ECYuQZsnkaRY-0aNvI7IMuZxFYQ2Y1i_ZH_sn00O1e-1YMhjk5J3vK7cpN5T06TtsJ0RhzJONBDuWosupkBHjumPb76Pp97M7kJNy8MztH1nyAh3A.jpg",
+      "posted_at": "2026-12-16T13:01:15+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T04:10:55.062Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Sırma Doğal Maden Suyu 6X1 L",
@@ -3424,23 +3436,6 @@
         {
           "at": "2026-12-16T13:05:55.078Z",
           "price": 44.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Yedigün Özel Lezzet Tatlı Portakal Aroması 1.5 Lt",
-      "url": "https://www.amazon.com.tr/dp/B00QVHN85U?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 51,
-      "image_url": "https://cdn4.telesco.pe/file/Q9uRI6np4S39WPm6JKbbYAMHMfss-nFhEsS351QRZQ4KxAu5Kp-9xS2-jM4wWStDUbZDTCQtxeuSCCZTJIrWkXCmhy371pgvg0aS1u4lehabL6oQttSmEK6sHpqkOXi1NMMmYYCXzaEmfRfbiaJxrnPWQpoADM0bjxcE6PNq0bgyJhuadUAkT3Q8Opso5NpRcovVlQeSrZyZl2DMrhzBOFFlhiM8RsqGs4Ob_NyzXcQannSCn6FAp93uMFt__GSCEnxTnSPCwCynStODyYOX-C88i1SJS4t9ZqKW7-NDtbZL1aHn9nON4cBTEVoGeqnpNn6y39WP69ZNIhbjx-05Ww.jpg",
-      "posted_at": "2026-12-16T13:02:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:05:52.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:05:55.078Z",
-          "price": 51
         }
       ]
     }
