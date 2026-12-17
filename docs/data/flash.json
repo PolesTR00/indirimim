@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T08:35:42.840Z",
+  "updated_at": "2026-12-17T08:37:49.546Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Toshiba Dw-14F7Me Tr 8 Programlı Bulaşık Makinesi",
+      "url": "https://onual.com/urun/toshiba-dw-14f7me-w-tr-8-programli-bulasik-makinesi-p-3692390",
+      "price": 19999,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003311604612.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T08:37:49.546Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T08:37:49.546Z",
+          "price": 19999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
@@ -311,23 +328,6 @@
       "added_at": "2026-12-17T04:10:55.062Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma Doğal Maden Suyu 6X1 L",
-      "url": "https://onual.com/urun/sirma-dogal-maden-suyu-6x1-l-p-2426384",
-      "price": 65,
-      "image_url": "https://m.media-amazon.com/images/I/614a-dWNnDL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T04:07:48.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T04:07:48.864Z",
-          "price": 65
-        }
-      ]
     },
     {
       "store": "Amazon",
