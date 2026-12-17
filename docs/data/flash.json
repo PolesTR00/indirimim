@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T09:37:49.765Z",
+  "updated_at": "2026-12-17T09:40:56.031Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Canon EOS R10 RF-S 18-45 mm IS STM Kit Fotoğraf…",
+      "url": "https://www.amazon.com.tr/dp/B0B88KB624?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 39927.56,
+      "image_url": "https://cdn4.telesco.pe/file/nVff2A_FipzQPt7_QPgEetNA0XkhfioIA_TSMcPVfFtwR5dqxuICPmZwuILKh3HGqltBP26_RFecX784PwiPUTfsMAzlg57s-kjtrtAG29JrDdExAppiCCs6o5UYumehT55NY_SOkSrnM78T1VTgn4X7vBxsOqH7kTFtOzjM1Hktsn48lm7P8fv6Xdzy5Vn6luKq2Nhk8EeTxH-OdPIZN8EYlYelWvcybLOZK3SZnwPV13H5bsHsryyTrSldSvNedjkBM-SGAq_LEK8otJbARLTuJrX-wMnARHsKT9t5qaY3Yl3F3hAHMtn1OT_-WPemecrBkr-2lbRBEK_qrYCAbA.jpg",
+      "posted_at": "2026-12-17T09:35:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:40:53.014Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:40:56.025Z",
+          "price": 39927.56
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Robustech CS-200 20V Kömürsüz Akülü Mini Zincirli…",
+      "url": "https://www.amazon.com.tr/dp/B0FCP3X1FY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1829.9,
+      "image_url": "https://cdn4.telesco.pe/file/nhHpZlEiR2QeHyINOv9uYL_q6tAo_bapNfRBiK035kqSYZoGH6-ToNz5WFxEmSN9ZUy3Ab6IqrCPyfRamaOHclFcbcTYpmPNjFZu8urQAMl3Vj_iB7OrDjBO1IXmtmP_2T3bxBUJdzUz5e2ntMPwcRP3ygzV4QFe4plUoIVmJBm69na4DJCa6QNhY8oPKrC05aZYjg063C2XCrVL2oig_Jx_5kWNGh1I7tDe80zKB7badcSRMfbWO0Vf3-nhJV8_jt8z12tQ1Ty3KBQbtqm8Udzcf8sezHPns9qqAtJxoBCp2jzGOFIotNAqCcqWORwudM2-YFjWGVi0icj3cceGFw.jpg",
+      "posted_at": "2026-12-17T09:36:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:40:53.014Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:40:56.025Z",
+          "price": 1829.9
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Hp 680 Comfort Çift Modlu Siyah Klavye Ve Fare",
@@ -3405,40 +3439,6 @@
         {
           "at": "2026-12-16T14:25:56.854Z",
           "price": 1323
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Schafer Ada 4 Parça Büyük Boy Çaydanlık Inox Malzeme…",
-      "url": "https://onual.com/urun/schafer-ada-4-parca-buyuk-boy-caydanlik-inox-malzeme-ile-kalabalik-aileler-icin-ideal-p-2768126",
-      "price": 1323,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001739082757.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:22:49.280Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:22:49.280Z",
-          "price": 1323
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Cam Inox Bitki Çayı Makinesi Ve Su Isıtıcı…",
-      "url": "https://onual.com/urun/karaca-cam-inox-bitki-cayi-makinesi-ve-su-isitici-kettle-2202-led-isikli-yuksek-borosilikat-govde-p-1483399",
-      "price": 1441,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001199149313.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:17:49.576Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:17:49.576Z",
-          "price": 1441
         }
       ]
     }
