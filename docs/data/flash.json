@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T16:31:10.881Z",
+  "updated_at": "2026-12-17T16:32:49.529Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Toshiba Dw-14F7Me Tr 8 Programlı Bulaşık Makinesi",
+      "url": "https://onual.com/urun/toshiba-dw-14f7me-w-tr-8-programli-bulasik-makinesi-p-3692390",
+      "price": 19999,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003311604612.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T16:32:49.529Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T16:32:49.529Z",
+          "price": 19999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
@@ -3424,26 +3441,6 @@
         {
           "at": "2026-12-17T08:55:49.714Z",
           "price": 93
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
-      "url": "https://app.hb.biz/NzrxiLic33ou",
-      "price": 550,
-      "image_url": "https://cdn4.telesco.pe/file/b09-xMVd6IWoJyX_8B6n9euMiuu9vATWYrg0qtsUMg_Yh0wUUBPKptNlWW4szomfWeFdkynjoXWfz66VKHS-aj2OyVvs7HKZtTnklZ5DIh3izBidTaha9f6682_0-OMAS_ma6j06E3wexY2YK_3q8-VniE50uGse2FOKepNYRfrv5tfP7ChrZgx16YCjRtXW_ZuF8yRPuiBfLSNCDSfNoB0jmYgTNrHH_yM-x_SlJ8r3ypshZ-Kw3pZfJoJwjC0B5LOn2UObJR-JLjglEnvG12-hjibr2W5zF37InveO7oVToSajIR-VNxhES9rf-9SBlzPx63PQzV82rnAObOVypg.jpg",
-      "posted_at": "2026-12-17T08:47:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T08:51:03.101Z",
-      "coupon": {
-        "code": "TUTKU300",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T08:51:06.108Z",
-          "price": 550
         }
       ]
     }
