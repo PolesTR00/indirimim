@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T12:55:43.899Z",
+  "updated_at": "2026-12-17T12:57:48.922Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Adidas Adistar Control 3 Unisex Kahverengi Spor…",
+      "url": "https://onual.com/urun/adidas-adistar-control-3-unisex-kahverengi-spor-ayakkabi-hq2723-kahverengi-p-3699383",
+      "price": 2500,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/01/54/14/89/IMG-1345126571589345994.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:57:48.922Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:57:48.922Z",
+          "price": 2500
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Shelly Wellsoft Tv Battaniyesi Kiremit 140X190 Cm",
+      "url": "https://onual.com/urun/shelly-wellsoft-tv-battaniyesi-kiremit-140x190-cm-p-3757153",
+      "price": 347,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/11/64/03/02/IMG-2975331889325558686.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:57:48.922Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:57:48.922Z",
+          "price": 347
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Arko Men Cool Tıraş Kremi",
@@ -3387,40 +3421,6 @@
         {
           "at": "2026-12-16T16:05:48.731Z",
           "price": 59.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf Loadout Shadowspeed Recon Tabanca ve 14 N1 Dart",
-      "url": "https://www.amazon.com.tr/dp/B0DPRYLXD1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 646.99,
-      "image_url": "https://cdn4.telesco.pe/file/K65jOpZwEy_IQkKlVsJc6HhiF29-ZrtRbJHL0XoCIr5y_OiRNfww4k8F1BGh5eslZnjESqT1IP8qYb_qJO00rfF2oSvZKIAii5B0gwkyDUVQbB52ayIBftcrH3x-_yc0Bqbzap6sHwLsugQ66QJYXTJog39wAPV_ReAaVQ2gc-haKL2BgBTOTPbgktfkrTk3a_FLdfmy1gWuqtOfAYkLYQrqGoBZ2G-ESa7MGEVZmQey0geXS_oO8VKUnyd1Ak0Nn2RrLI4JDCsSWRI0vm_55j9S0ASgMmNOMH1jrL-eeVXUkccGA5-vYe1jrgU9esbDNTmIYUQmyw6EUYs3pxQMqQ.jpg",
-      "posted_at": "2026-12-16T16:02:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T16:05:45.720Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:05:48.731Z",
-          "price": 646.99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY The Aerolight Transit Mug 20oz Termos 0.60…",
-      "url": "https://www.amazon.com.tr/dp/B0F5WVJZ82?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1049,
-      "image_url": "https://cdn4.telesco.pe/file/oiazdJpbksMuh5L7LFgwZtGUYFdUK4Sf-_Krh88S31_6-2c8cMu2gUvdpiGISR1CY-Y1rbTiqyhec_gRJW50Ix0vLXGWMsqaJ4bXQDnS4lEWaoXlMJAx5UYXZ351ZboA89vQiv05tWkcciWMGAtyECUL2wJ83J6T4plKskGquQhEuloNw4iX6DDaa7Ts19sZh0-GDTkeucp5hrllos0SH6JoC9XC05bLiRXt-4nKLzDmNPo5ew09AMJsCgsoSgHrHs-Sw8aCdhH3oUN0n-6sXReejocQopxXdBjS_FsIkFPInNdITeEC9g3tPLgqbkmFt-ldu08DzkOwLSUDyhChjw.jpg",
-      "posted_at": "2026-12-16T16:04:39+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T16:05:39.113Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:05:48.731Z",
-          "price": 1049
         }
       ]
     }
