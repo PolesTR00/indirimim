@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T12:47:49.325Z",
+  "updated_at": "2026-12-17T12:50:58.656Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Arko Men Cool Tıraş Kremi",
+      "url": "https://www.amazon.com.tr/dp/B0CHB2QXMY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 35,
+      "image_url": "https://cdn4.telesco.pe/file/S1wAE5vK714gfwVfXB1F_yfYuxf0qnemAW02XAKmkN2VxIbgDIk0Lf3qPcs8ZnO8OPjj4rOiCgz-kal8r-qyylQ_Uw5MrQtICLj3CsgRPALu6UhlLmcY0AyOy-xR5koP-gt8I16hO6B6ZvlxytDYre9wNUswpn-QLXkIs7r2X0yQEBEgQE-Iau3RTivi418CBdKxepMxTI-AuQqQ6hvL83223oMzt_vhvqmYApwkTo8fIK6ph3iDGUG4WZdKc0zzSuXXmSjTxn7mYVHiN_DDztavq9XjeUxiBtZqEBAZqX_oofIuL_YCJ6CWsf5maxvAVr6VGwF31QnJQHr7DnTyPA.jpg",
+      "posted_at": "2026-12-17T12:46:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T12:50:52.089Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:50:58.649Z",
+          "price": 35
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Defacto Erkek Dikişsiz 3Lü Bambu Patik Çorap…",
@@ -3404,23 +3421,6 @@
         {
           "at": "2026-12-16T16:02:49.515Z",
           "price": 347
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Dyson Hushjet Kompakt Hava Temizleyici Siyah",
-      "url": "https://onual.com/urun/dyson-hushjet-kompakt-hava-temizleyici-siyah-turkuaz-p-3530591",
-      "price": 14499,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/01/69/26/42/IMG-1531167171647225814.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T16:02:49.515Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:02:49.515Z",
-          "price": 14499
         }
       ]
     }
