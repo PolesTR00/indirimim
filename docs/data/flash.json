@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T03:51:16.918Z",
+  "updated_at": "2026-12-17T03:52:48.757Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koçtaş Katlanır Kamp Masası 71 Cm Yeşil Suya Dayanıklı…",
+      "url": "https://onual.com/urun/koctas-katlanir-kamp-masasi-71-cm-yesil-suya-dayanikli-kumas-malzeme-ile-kolay-tasinabilir-p-3684037",
+      "price": 449,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001806315950.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T03:52:48.757Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T03:52:48.757Z",
+          "price": 449
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bestway 52294-6 Dinozor Oyun Spreyleri Su 99x76x122",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-16T12:25:52.702Z",
           "price": 12249
-        }
-      ]
-    },
-    {
-      "store": "Pazarama",
-      "title": "5 Lt Avilo Soğuk Sıkım Natürel Sızma Zeytinyağı",
-      "url": "https://onual.com/urun/5-lt-avilo-soguk-sikim-naturel-sizma-zeytinyagi-p-2850590",
-      "price": 1070,
-      "image_url": "https://img.pzrmcdn.com/asset/8698819530102/images/5ltavlosouksikimnatrelsizmazeytnyai20222023yensezon-1.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T12:17:50.637Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T12:17:50.637Z",
-          "price": 1070
         }
       ]
     }
