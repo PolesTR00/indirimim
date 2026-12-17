@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:17:21.119Z",
+  "updated_at": "2026-12-17T12:25:51.951Z",
   "products": [
     {
       "store": "troy",
@@ -466,6 +466,17 @@
     {
       "store": "troy",
       "store_name": "Troy eStore",
+      "title": "Apple AirTag Leather Loop",
+      "url": "https://www.troyestore.com/apple-airtag-leather-loop-saddle-brown_209637",
+      "price": 1372,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mx4a2zma-apple-airtag-leather-loop-saddle-brown-637651673431494701.jpeg",
+      "availability": "IN_STOCK",
+      "cart_active": true,
+      "added_at": "2026-12-02T02:58:10.873Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
       "title": "Apple Watch 41 mm Mürekkep Deri Link",
       "url": "https://www.troyestore.com/apple-watch-41-mm-murekkep-deri-link-ml_211531",
       "price": 2897,
@@ -594,17 +605,6 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:14.072Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "Apple AirTag Leather Loop",
-      "url": "https://www.troyestore.com/apple-airtag-leather-loop-saddle-brown_209637",
-      "price": 1372,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mx4a2zma-apple-airtag-leather-loop-saddle-brown-637651673431494701.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
       "store": "evofone",
