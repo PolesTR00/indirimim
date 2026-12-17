@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T19:21:24.371Z",
+  "updated_at": "2026-12-17T19:22:49.113Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Og Natural Organik Kayısı Püresi 100 Gr",
+      "url": "https://onual.com/urun/og-natural-organik-kayisi-puresi-100-gr-p-3759231",
+      "price": 52,
+      "image_url": "https://cdn.dsmcdn.com/ty1720/prod/QC_PREP/20250805/10/1385522f-45bb-3294-b156-59c6fd32a7ef/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T19:22:49.113Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T19:22:49.113Z",
+          "price": 52
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Koroplast 5 Etkili WC Blok 2'li Set",
@@ -1336,23 +1353,6 @@
         {
           "at": "2026-12-17T14:25:46.559Z",
           "price": 9999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Sinek Öldürücü Sprey 300 Ml",
-      "url": "https://onual.com/urun/raid-sinek-oldurucu-sprey-300-ml-sivrisinek-ve-karasineklere-karsi-p-57597",
-      "price": 54,
-      "image_url": "https://m.media-amazon.com/images/I/61zb9JEcRkL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:22:49.584Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:22:49.584Z",
-          "price": 54
         }
       ]
     },
