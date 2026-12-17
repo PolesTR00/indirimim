@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-17T11:42:49.089Z",
+  "updated_at": "2026-12-17T11:45:52.118Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
+      "url": "https://www.amazon.com.tr/dp/B0F7RXG5LG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 961,
+      "image_url": "https://cdn4.telesco.pe/file/vN20sPjSl4nv3TiiucHsxe5My0n9l9R-OO7a1CVN--1BbOKNea64psQ8Jr9a7pdzbDB37nJPsAdKUovzmo0tSotCXx5uz8vNOWUQhzokic0X9oFzgZ-6Vz5DZHu8_Pc1XHUdAIZG2nde1PPUQOsUintoSbC_F07RInJ9XM886kVGQ2JuGvzT0IJF4vcs-J8HrFmtPAuKkjZN8gczGxCmW52YKTpf4otyZzxDKP696702czfennIaNdvh3uT9x1n3YMMzUeV8oBfJTUzAfNTWK1obucYLDJ3x88cFvu-xvjAeFYLZBUQ0ZkD45BctUBvYeYHNRKC8WLfLbHRacHBB5g.jpg",
+      "posted_at": "2026-12-17T11:41:51+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T11:45:45.796Z",
+      "coupon": {
+        "code": null,
+        "text": "Ürün sayfasındaki kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T11:45:52.111Z",
+          "price": 961
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0CNTT6QNP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1199,
+      "image_url": "https://cdn4.telesco.pe/file/VPwOI-RpjabMMKTnZ32j-WQmvIhGOsu5z7sO3ATYrcMV6tttG9B2xZxqG7SSu8Dt0frJniKcBZfAlun7i5iMaajzrQhuXNn9E0XVqy3PAdJS_WyUQ1qrwmkKNsZv3L4uFlKyO2_YtaN4v80haJ2uJlejfXun6G-nNLVOf8m0nCZwlE0C9AWg3Sgk37l5PulQkBELkASlyWVOYZB15lu-rvL8N8lk3rFoBtqspUEk4WI_IXAj3pTzbC16WqhgbyNbZKraBRxtIZ6GRoKH8htOTJEXgH-J3W9a_7IWORvwjaE05PFzlBkbPRueKYKY5tX5k1WtCgIBRIZtvOigaTOQ8g.jpg",
+      "posted_at": "2026-12-17T11:42:27+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T11:45:45.796Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:45:52.111Z",
+          "price": 1199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Puma Lite Runner TDP Sneaker",
@@ -3411,40 +3448,6 @@
         {
           "at": "2026-12-16T14:51:07.751Z",
           "price": 39.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Çamaşır Suyu Bembeyaz ve Parlak 4 kg",
-      "url": "https://www.amazon.com.tr/dp/B01LX9TSRK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 75.27,
-      "image_url": "https://cdn4.telesco.pe/file/q3P_ILUyqvXELI7eSB9hTLYBkAy3JpxyzgRc93f_AT5oDdbGqqFn5jSDxJM1xTjbP632fqxuF5JBouUWvyjjZysa-s6hUDSHxEo892-dzeCRO5kU7641s7fKH2UU1SAL6r7k9hATaVGXAZ5jXUZ9MS8BXCrhhwriRAshQo-E6Iz4QsVhqh9Qo7ALk28eQLK42WVxAorRShPAbSyehx1S8_F_4_1hqg3P_dXna-00B-vAEM9eaUPSewy5eziWFeZyszLag8NMhhgqALtifKHgegYfsqhMQ_dvms3WGjU4zNJNrOmI5vzUwol6_LjOrK7bFmtAE_4ozoQdwhedmniPMQ.jpg",
-      "posted_at": "2026-12-16T14:47:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:51:04.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 75.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Soft Frezya Yumuşatıcı 5 L",
-      "url": "https://www.amazon.com.tr/dp/B0FH6YPK4B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 138.6,
-      "image_url": "https://cdn4.telesco.pe/file/Y_k63uxu-XuRirseeT1Lkk26jazO6vZHyeJKaOrz6OBMGaSArVD0r0hF11hJJpi3LTPXswL5igKAaDyIDnOE8CH4mY2-qqiNk2KOstW8cjhRB5Z1d_a5q6WL_ktMSUNeahyN8koopQPf69bSIY9NkEWi3W0C0J-aq4VbAiJGmwc9Ja58ZJQZcCda861SxzLtC8lLU__7RRSFdpQkz7GTz4pYgH5aU5Q1auZc0jwmOf3kC14T_DTTPNa9EbZOFCwZ0FWJ7x1ZvkYp_meNxWKREsJi70LW3FeIEkZCKpucoexoX-T1TOAi7iHB1fsVz9J-tQbYAn0vPMCK-eK3aqITwQ.jpg",
-      "posted_at": "2026-12-16T14:48:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:51:04.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 138.6
         }
       ]
     }
