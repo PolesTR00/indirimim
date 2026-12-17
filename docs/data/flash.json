@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T10:07:49.179Z",
+  "updated_at": "2026-12-17T10:11:17.362Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Only & Sons ONSLEO CROP LINEN MIX 0048 PANT Pantolon…",
+      "url": "https://www.amazon.com.tr/dp/B0BSTMP31Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 349.43,
+      "image_url": "https://cdn4.telesco.pe/file/v-vCbX2OU3FriQaGVEOEQo62Tgg77V_ti_i3jzR7fnoIUdAbXe-bXbtS4wGRkHpK_NqMlN0oRa2B90WnlAIujAKvCXmOaOLWmK-c0Y83PWsfrUJhB0bYsNgHZ21H9b0yA8Ua0eAGtBn4m4oxmPWHm44sM9mVsKHKzCQt9MII43GKwSG0RGTfl2W44PGV2hEnZFUDLLX45gO_dzKB_hPmZMEclo-ziWJHD7ESjllFjrUMu501e4zanc3cbE6gX5DJIit7WQtRfx77AWLOVfqUBqFxvTAvEAvY77CFLnjX_hrHw2HB6zGf_gFTVaBKEZxpWyaURQufXwsdVrYZEsoAIA.jpg",
+      "posted_at": "2026-12-17T10:10:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T10:11:14.344Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T10:11:17.357Z",
+          "price": 349.43
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Star Gold Shape Puslu Koyu Mavi Jean Pantolon…",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-16T14:51:07.751Z",
           "price": 6399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Touch ID özellikli ve Sayısal Tuş Takımlı Magic…",
-      "url": "https://www.amazon.com.tr/dp/B0DL75JX5Y?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4759,
-      "image_url": "https://cdn4.telesco.pe/file/qWgIvwNai3izcIdCda-FRwhnw6xksmW7ayMHm0Z5dLtfe3TFxpUNNpoLvNRh0IAQcmdaqpXtTSJbZ8fJ3fNWgD_3e18ItlDfZN0P-ArW1rQ8UfmsMtzN09OlKY8ljZWoxb9HkXaKG1FbtD9deLntLTr3gxZfb5UKESEMqsxsuBeGa_7JFBktEqdPBvLsGFT5LVMr4J3U9F4JjPvtybPc4YO2ZuDb3tQpTEiYg-AJCdxuKOPm-hRaYKqDNwGQ0VWBUu76CxXaP4vR2Q1-2voyfivUAOFYCHJC70pNs9vhDoX14Pqfbs8R09EpQyEgajonebMYiWeex-e28Kmm0cT_rA.jpg",
-      "posted_at": "2026-12-16T14:48:21+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T14:51:00.717Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 4759
         }
       ]
     }
