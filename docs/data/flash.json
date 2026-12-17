@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-17T07:57:53.479Z",
+  "updated_at": "2026-12-17T08:01:18.936Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150112-726a3f62",
+      "price": 580,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150112-726a3f62.jpg",
+      "posted_at": "2026-12-10T15:01:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T08:01:08.492Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T08:01:18.929Z",
+          "price": 580
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150111-3137d3bd",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd.jpg",
+      "posted_at": "2026-12-10T15:01:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T08:01:08.492Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 16",
@@ -3410,40 +3439,6 @@
         {
           "at": "2026-12-16T13:15:53.046Z",
           "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
-      "price": 379,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
-      "posted_at": "2026-12-10T15:01:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T13:10:44.158Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:10:54.928Z",
-          "price": 379
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
-      "price": 204,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95.jpg",
-      "posted_at": "2026-12-10T15:01:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T13:10:44.158Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:10:54.928Z",
-          "price": 204
         }
       ]
     }
