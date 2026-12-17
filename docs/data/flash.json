@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T18:45:59.004Z",
+  "updated_at": "2026-12-17T18:47:48.782Z",
   "deals": [
+    {
+      "store": "Karaca",
+      "title": "Shark Powerdetect Speed Clean And Empty Auto Empty…",
+      "url": "https://onual.com/urun/shark-powerdetect-speed-clean-and-empty-auto-empty-sistemli-pet-baslikli-sarjli-dikey-supurge-p-3411146",
+      "price": 29999,
+      "image_url": "https://cdn.karaca.com/rcman/cw695h695q90gm/image/000001000265810001/shark-powerdetect-speed-clean-and-empty-auto-empty-sistemli-pet-baslikli-sarjli-dikey-supurge-ultramarine-000001000265810001.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T18:47:48.782Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T18:47:48.782Z",
+          "price": 29999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mom's Natural Foods 3'Lü Granola Kakao 280 G / Y.mer…",
+      "url": "https://onual.com/urun/mom-s-natural-foods-3-lu-granola-kakao-280-g-y-mer-280-g-cilek-280-p-3260939",
+      "price": 207,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001539455246.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T18:47:48.782Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T18:47:48.782Z",
+          "price": 207
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Robeve 3x3 Metre Peri LED Kumandalı Perde Asma Kancalı…",
@@ -1285,40 +1319,6 @@
         {
           "at": "2026-12-17T14:22:49.584Z",
           "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Spigen 30W Usb-C Ultra Mini Hızlı Şarj Aleti Pps Super…",
-      "url": "https://onual.com/urun/spigen-30w-usb-c-ultra-mini-hizli-sarj-aleti-pps-super-hizli-sarj-gan-pro-isi-dusurucu-guc-adaptoru-p-2097442",
-      "price": 329,
-      "image_url": "https://m.media-amazon.com/images/I/41lOq3fDvaL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:22:49.584Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:22:49.584Z",
-          "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sirma Doğal Maden Suyu 24X200 Ml",
-      "url": "https://onual.com/urun/sirma-dogal-maden-suyu-24x200-ml-p-2173",
-      "price": 159,
-      "image_url": "https://m.media-amazon.com/images/I/71cHxHuTjHL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:22:49.584Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:22:49.584Z",
-          "price": 159
         }
       ]
     },
