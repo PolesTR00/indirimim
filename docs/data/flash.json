@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-17T10:17:49.142Z",
+  "updated_at": "2026-12-17T10:21:16.897Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Under Armour UA W Flow Dynamic INT EGRIT Training…",
+      "url": "https://www.amazon.com.tr/dp/B0DFMYTGKJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1213.15,
+      "image_url": "https://cdn4.telesco.pe/file/Fq6x49MjQiqra5vtPouDw2oPldzY8v_TJV9BF1soUTTzM1fjotRL6gs2JYgnHJ85x-lF4C5dcQCb9sqH-vdD5QVOK5QXUGpYKE-uBk92SzhyO42ghoUKir-2_eW5MW22pDr5T-zWWq8Al62O2iDMlbnwixaXN58lgv4Q2jgLlUpyAqbYr_0Z4_ZXoymfe3E_Xji0PqI6ACHCwdkqvPxMxI-mhDRXXaKdNWMAPHJ_lNqzRAj58NiK5C4ARnEQQvDG0UkI4JhCs44A3fgIuH1FvRbROruq3r0aajLLlws_QXONzeUUh9AD71ZcKSf2_6qrBv37Z81PUk9IfZYgvLIsHw.jpg",
+      "posted_at": "2026-12-17T10:17:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T10:21:13.884Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T10:21:16.892Z",
+          "price": 1213.15
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Dyson V10 Cyclone Konical Kablosuz Süpürge",
+      "url": "https://sl.n11.com/n/vE3ofwt",
+      "price": 16999,
+      "image_url": "https://cdn4.telesco.pe/file/jN3IXbxfdZR8oU_I_XqBJUZ8lipgVrERQVElWxP-Gm5E5nXpDG_chvk53o34S4TYXBqfBP8a3DsCSGoV7Y7Pe8j_TD9ZZchEQvrScRirMkbFwJNsTfLosunNpFGnh2bHCMnSIednzVPYaHsiymKOC4l6wPTfr3J6PAkRcTcc8ptU6qLK5_hNMjL4Y4KFJ7XRZ3bdme9v51sbaQaJCsrLvcXkQOzeX0YHFD9nOuVOWdr1gFYvIVjzv7lR-8AE3QsVldtTxZN1cnKFb1i643WFB8hA02TWVZIROCNEG-xwoFlfpxeKnrD7MPHAMZTbZSG0k_noCglmyXUEvv2cwMSLow.jpg",
+      "posted_at": "2026-12-17T10:18:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T10:21:13.884Z",
+      "coupon": {
+        "code": "DYSON1000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T10:21:16.892Z",
+          "price": 16999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIGLENN JJICON JJ 919 50SPS NOOS Jean…",
@@ -3405,40 +3442,6 @@
         {
           "at": "2026-12-16T14:51:07.751Z",
           "price": 29.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Bulaşık Deterjanı Hijyen 685 Gr",
-      "url": "https://www.amazon.com.tr/dp/B0DK1VXSMB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 44.6,
-      "image_url": "https://cdn4.telesco.pe/file/VFzanetaOfYkTylB5bIG7JNRZbF6-aM_YSavJU8YTIB3HTPgYuN5_nYtDWrXSkg_6Uq-rCw9EdRY2ou0BfIBGQvt-tX8rk527RWsde_zEnja5YoFxy_4FBfarp-cx7ttcQmrZRq5puLjqzZZWktRkcou9tnfFdqqlQgLCGqOMuW12Wtm8rS5BquiqBZdDh674oAQ-Obs8YheplRd7ZMg_pPXKStHDSnGnMcBQksfIahYiNyq4czxIpnkwP7nxbnHSLDgJqXlWroCBHqVc-duB56T4FcyaXtX4hQbmfilE-F8MA12F7g7IUNBXEOtyJmF05nMzmN3cr_HcX_2Lc7kRw.jpg",
-      "posted_at": "2026-12-16T14:49:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:51:04.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 44.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Arap Sabunu 900 Ml",
-      "url": "https://www.amazon.com.tr/dp/B0DSHZ1ZRH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 48.6,
-      "image_url": "https://cdn4.telesco.pe/file/ijpOGTVgu1o4_ulS-5u3JLhrzlb2YcpQzLxlxs4j_LQFJG0f-_h-xilaqEr0xNtKnEY-MOGK-YIbiUHuh0qYL4errgUXCwg2D0G95CZRie_U5eZpYm0SUndAWhl6xADpV7ZIzZBJ4gJfu1sqrO12c_ZJOoQKmqoUYlObiPX_LL1ey5KcYFwQ6_1bcZPyWqxc4AYUztNcGDaZuBN5hqzWCKiyk4flk8AQkb9eXuG0Pry0eIqld3Fkmxw2wF5u6zaP9IDymBPTLKbXVGabeytzI0O7gqpurzRkQVb0rKyflXCidYBJbHkmPCiVt215fwm8nnyRlDt7RM5mYXydJWpRcQ.jpg",
-      "posted_at": "2026-12-16T14:49:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:51:04.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 48.6
         }
       ]
     }
