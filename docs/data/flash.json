@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T11:55:46.694Z",
+  "updated_at": "2026-12-17T11:57:52.251Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Jbl Quantum 360,Gaming Kulaklık,Yeşil",
+      "url": "https://onual.com/urun/jbl-quantum-360-gaming-kulaklik-yesil-p-2079233",
+      "price": 1469,
+      "image_url": "https://m.media-amazon.com/images/I/61+Hrm54h3L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T11:57:52.251Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:57:52.251Z",
+          "price": 1469
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Steelseries Arctis Nova 3P Wireless Aqua Gaming…",
+      "url": "https://onual.com/urun/steelseries-arctis-nova-3p-wireless-aqua-gaming-kulaklik-mobil-uygulama-ile-kontrol-40-saat-pil-p-2503457",
+      "price": 3199,
+      "image_url": "https://m.media-amazon.com/images/I/711887qHwGL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T11:57:52.251Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:57:52.251Z",
+          "price": 3199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
@@ -3414,40 +3448,6 @@
         {
           "at": "2026-12-16T14:56:02.503Z",
           "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
-      "price": 484,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T14:55:47.896Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:56:02.503Z",
-          "price": 484
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
-      "price": 275,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T14:55:47.896Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:56:02.503Z",
-          "price": 275
         }
       ]
     }
