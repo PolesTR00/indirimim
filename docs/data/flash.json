@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T10:57:48.937Z",
+  "updated_at": "2026-12-17T11:01:14.482Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Orkide 1008…",
+      "url": "https://www.amazon.com.tr/dp/B07N1B9DH4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 109,
+      "image_url": "https://cdn4.telesco.pe/file/iifKZBhpah3GVlpFo5FvHWkfWlYj2_aiwUkQ_rEk6XfgAkNe7cCc1XZG35wEVb7boUPLSqflXL-IZL0Ff-6CAu36tHjCKapvFiRWqfMuibh31g_KeH4ioBPvcpoEqEJavNblHflHQKnj7oabT7CZwylzEqtXhVgZQ9i_c1bVqsd7_luPcidg3wahh83-rtQkCYegOATd3hbEm3v7mnQIgYk6Sn2DlUklVZ_7wGdODoe0Fx-3Uec1-cM0BPTLVDc8qUIC8Xmf38sfPM9RNHQsEUXHE_S3u5xcUOaQLW9HRkIwpuzXS3OeUNipL4V-buZnjmhf8AyAqCWy51LNf_jtCA.jpg",
+      "posted_at": "2026-12-17T11:00:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T11:01:11.466Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:01:14.476Z",
+          "price": 109
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Peros Elde Yıkama Bulaşık Deterjanı Limon 675 ml",
@@ -3428,23 +3445,6 @@
         {
           "at": "2026-12-16T14:51:07.751Z",
           "price": 79.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr Muscle Rezervuar Blok 2'li Paket",
-      "url": "https://www.amazon.com.tr/dp/B00GVLAC3M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 62.31,
-      "image_url": "https://cdn4.telesco.pe/file/mt54y22IPwJoWtYZZB_IYvqVfMzz2sqRFJdxlwogmo25-C7ypTng4EvEZuUYcu2WBhS2QCmDzuNEQBC7EnS39jCkirPs1oVhoL24Vjtqe5woPQirBlSOJCki6uYlfoCt-EF37oP_-3hi6k43ucGe0u86fpP7ZOZAOVLnBKF1jhVeig9dJwhpbgjgAB0O45qmWz4cEJ2WNCjgX_LA-usw068vLPqXIqVLJ8bGpYus1ycATaJabl9XW9wFhZ4ZV2g6nuv7cWaxtRGJnp06ULOYfTijiBNjOe7KG_6n-FTnMU4OgXMZ44x7V0VF85atojFr1PZuKwnAeWXycXzPLhSDyQ.jpg",
-      "posted_at": "2026-12-16T14:48:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:51:04.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 62.31
         }
       ]
     }
