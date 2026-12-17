@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:37:49.767Z",
+  "updated_at": "2026-12-17T16:41:40.704Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3455,14 +3455,6 @@
       "added_at": "2026-12-15T11:01:31.636Z"
     },
     {
-      "store": "Hepsiburada",
-      "code": "KITAPTA100",
-      "text": "Hepsiburada'da Ofis & Kırtasiye & Kitap için 300 TL'ye 100 TL indirim kodu",
-      "url": "https://app.hb.biz/oEPYZxL11BRe",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-14T16:40:54.681Z"
-    },
-    {
       "store": "Amazon",
       "code": "GIYIM750",
       "text": "Amazon MODA Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
@@ -3604,7 +3596,7 @@
       "text": "Amazon'da Güzellik ve kişisel bakım kategorisinde 500 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-17T16:36:59.606Z"
+      "added_at": "2026-12-17T16:41:37.686Z"
     }
   ]
 }
