@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-17T14:05:46.729Z",
+  "updated_at": "2026-12-17T14:07:49.497Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma…",
+      "url": "https://onual.com/urun/philips-lumea-9900-serisi-bri951-03-ipl-tuy-alma-cihazi-pembe-skinai-ozellikli-kablosuz-kullanim-p-3034132",
+      "price": 15999,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001826543942.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:07:49.497Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:07:49.497Z",
+          "price": 15999
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Trendgar Kahve Ve Bej 2Li Dik Yakalı Yarım Fermuarlı…",
+      "url": "https://onual.com/urun/trendgar-kahve-ve-bej-2li-dik-yakali-yarim-fermuarli-oversize-unisex-sweatshirt-p-3340055",
+      "price": 541,
+      "image_url": "https://cdn.dsmcdn.com/ty1730/prod/QC_PREP/20250819/14/aacf1b93-daae-3dd5-840c-fa6c40de75ba/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:07:49.497Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:07:49.497Z",
+          "price": 541
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Xiaomi Robot Vacuum H50 Robot Süpürge",
+      "url": "https://onual.com/urun/xiaomi-robot-vacuum-h50-robot-supurge-p-3097061",
+      "price": 18499,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/02/93/50/15/IMG-8837523506903363674.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:07:49.497Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:07:49.497Z",
+          "price": 18499
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Emsan Cemre 6 Prç Midi Set",
+      "url": "https://onual.com/urun/emsan-cemre-6-prc-midi-set-p-3112497",
+      "price": 1698,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/11/55/32/28/IMG-566741699224263806.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:07:49.497Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:07:49.497Z",
+          "price": 1698
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Formeya Lüx Çift Taraflı Welsoft Tek Kişilik Yorgan Gri",
+      "url": "https://onual.com/urun/formeya-lux-cift-tarafli-welsoft-tek-kisilik-yorgan-gri-p-1788436",
+      "price": 841,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/12/95/84/13/IMG-913891755338637212.webp",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:07:49.497Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:07:49.497Z",
+          "price": 841
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Redline Felt Erkek Oversize Kaşe Gömlek Bej",
+      "url": "https://onual.com/urun/redline-felt-erkek-oversize-kase-gomlek-bej-p-3757156",
+      "price": 279,
+      "image_url": "https://cdn.dsmcdn.com/ty1790/prod/QC_PREP/20251114/12/9f817df6-e228-35cf-bfea-c422518f11ce/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:07:49.497Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:07:49.497Z",
+          "price": 279
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Twn Acı Kahve Polar Eldiven Atki Bere Set",
+      "url": "https://onual.com/urun/twn-aci-kahve-polar-eldiven-atki-bere-set-p-3757155",
+      "price": 594,
+      "image_url": "https://cdn.dsmcdn.com/ty2020/prod/QC_PREP/20261116/15/fde2bbb1-3554-3287-905b-03274c72807f/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:07:49.497Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:07:49.497Z",
+          "price": 594
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Formeya Lüx Çift Taraflı Welsoft Tek Kişilik Yorgan Gri",
@@ -331,57 +450,6 @@
       ]
     },
     {
-      "store": "n11",
-      "title": "Defacto Erkek Dikişsiz 3Lü Bambu Patik Çorap…",
-      "url": "https://onual.com/urun/defacto-erkek-dikissiz-3lu-bambu-patik-corap-c0109axnskr1-cok-renkli-kr1-p-3430408",
-      "price": 75,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/07/76/10/19/IMG-9137405596006892628.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:47:49.325Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:47:49.325Z",
-          "price": 75
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Trendgar Lacivert Ve Siyah 2Li Dik Yakalı Yarım…",
-      "url": "https://onual.com/urun/trendgar-lacivert-ve-siyah-2li-dik-yakali-yarim-fermuarli-oversize-unisex-sweatshirt-p-3340908",
-      "price": 459,
-      "image_url": "https://cdn.dsmcdn.com/ty1728/prod/QC_ENRICHMENT/20250819/12/3a0dbd57-173a-3aa0-b97a-2f0381fe3fc2/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:47:49.325Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:47:49.325Z",
-          "price": 459
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fressi Ysb-Gc02 Eiffel Beyaz 600Ml Elektrikli Cam Su…",
-      "url": "https://onual.com/urun/fressi-ysb-gc02-eiffel-beyaz-600ml-elektrikli-cam-su-isiticisi-kettle-retro-tasarim-cok-fonksiyonlu-p-3757152",
-      "price": 603,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001369051212.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:47:49.325Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:47:49.325Z",
-          "price": 603
-        }
-      ]
-    },
-    {
       "store": "Amazon",
       "title": "MSI GG MAESTRO 500 W NAVY GAMING HEADSET ANC KULAKÜSTÜ…",
       "url": "https://www.amazon.com.tr/dp/B0H12HTSFW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
@@ -531,40 +599,6 @@
         {
           "at": "2026-12-17T12:42:51.149Z",
           "price": 188
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
-      "url": "https://onual.com/urun/dreame-x40-ultra-robot-supurge-beyaz-12-000pa-emis-gucu-p-2107896",
-      "price": 26999,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001790379051.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:42:51.149Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:42:51.149Z",
-          "price": 26999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
-      "url": "https://onual.com/urun/roborock-qrevo-l-pro-akilli-robot-supurge-18-500-pa-beyaz-p-3180529",
-      "price": 32499,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001653076546.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:42:51.149Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:42:51.149Z",
-          "price": 32499
         }
       ]
     },
@@ -3390,40 +3424,6 @@
         {
           "at": "2026-12-16T19:47:49.372Z",
           "price": 384
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Doğal Mineralli Su 6x1,5 L",
-      "url": "https://www.amazon.com.tr/dp/B09RMSLVS8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 80.8,
-      "image_url": "https://cdn4.telesco.pe/file/i0rMcZ2--YBfdzsUNpjPfWUwRBLnVTu0GX_-ztqF2YBzgSTIV5TMPRw8quFKZzxi-FS8o-Gi7JDlUbu4soh2PV_5VgWkLLdmOI8eazPJ_7SA4iWSi3N9T78cZ8YO_daZuMx5vlEBzV-DrK6bj5qMhYqdpM7bI14sgbbTLUdt8E08Y3kNJ2wbLWpAtFUoGFFRL72i53Hq0Bg4rxF1SSe-BiF0WFa8q3KsJKgcQ0zs2dA4Yf3gilNU7pi-bmywUmQZEBvPYs7TgNssLAZrCKUwg0WLMKiRIIog41Ct437guCofYtfaJ_gZxMq9NTcFGERHP3cdKw_NeuJ2gBTdpCFMKQ.jpg",
-      "posted_at": "2026-12-16T19:35:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T19:41:37.182Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T19:41:40.194Z",
-          "price": 80.8
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Doğal Mineralli Su 6X1,5 L",
-      "url": "https://onual.com/urun/hayat-dogal-mineralli-su-6x1-5-l-p-3476264",
-      "price": 80,
-      "image_url": "https://m.media-amazon.com/images/I/61LH9TroacL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T19:37:48.983Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T19:37:48.983Z",
-          "price": 80
         }
       ]
     }
