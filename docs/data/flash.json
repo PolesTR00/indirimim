@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T14:15:53.245Z",
+  "updated_at": "2026-12-17T14:17:49.527Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Go Toys Mini Magnetic Blok Seyahat Tipi Cep Boy…",
+      "url": "https://onual.com/urun/go-toys-mini-magnetic-blok-seyahat-tipi-cep-boy-manyetik-oyuncak-39-parca-p-3567233",
+      "price": 384,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002671669224.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:17:49.527Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:17:49.527Z",
+          "price": 384
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hayat Doğal Mineralli Su 6X1,5 L",
@@ -3407,23 +3424,6 @@
         {
           "at": "2026-12-16T20:37:49.035Z",
           "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sirma Doğal Maden Suyu 24X200 Ml",
-      "url": "https://onual.com/urun/sirma-dogal-maden-suyu-24x200-ml-p-2173",
-      "price": 159,
-      "image_url": "https://m.media-amazon.com/images/I/71cHxHuTjHL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T20:32:49.166Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T20:32:49.166Z",
-          "price": 159
         }
       ]
     }
