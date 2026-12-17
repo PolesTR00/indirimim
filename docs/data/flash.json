@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:31:10.922Z",
+  "updated_at": "2026-12-17T09:32:49.658Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Jbl Jr320 Kablolu Mavi Çocuk Kulaklığı",
+      "url": "https://onual.com/urun/jbl-jr320-kablolu-mavi-cocuk-kulakligi-p-2365678",
+      "price": 699,
+      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/125049987/125049987_0_MC/96700018.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T09:32:49.658Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:32:49.658Z",
+          "price": 699
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "U.S. Polo Assn. Erkek Sweatshirt 50315582-VR104",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-16T13:57:49.285Z",
           "price": 2239
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JBL BAR 1000M2",
-      "url": "https://www.amazon.com.tr/dp/B0FDM2LWTG?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 38811.78,
-      "image_url": "https://cdn4.telesco.pe/file/AktJVcsyS1SIewPSQBb97AG1TqRmdO89NiIh9UK4Pt_CxVQN8on6zV2XBSv13OmjzesxvoTM2uU9hS42grfhlCnv4wZoiqhbvzWcjcz3z9DjaTfX2bAhSc4DTY_oZl1kQUOCuPCI9J1Uh6ITlX0FhhCi0onc_Awn2uJD-MdvgSOb617adW3N5O86B702hhAUiMzUewrooMfa1_CyXZ6xpDciM7tcYE1_ZIaS5Yt6lD2_3HCR3onyM2yM5IiXq_iWjX13S-6WdrX8I7taqZhpjQ3LSHil-6Fq9uqZpOtvq0tZ0Ap9lZ1hhPdYpvAqvYZjedO7XXEmHIWRZBnrAB3ehQ.jpg",
-      "posted_at": "2026-12-16T13:53:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:55:40.725Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:55:43.735Z",
-          "price": 38811.78
         }
       ]
     }
