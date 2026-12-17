@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T08:42:49.533Z",
+  "updated_at": "2026-12-17T08:45:53.479Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Toshiba DW-14F7ME TR 8 Programlı Bulaşık Makinesi",
+      "url": "https://app.hb.biz/fTO3wqletxP4",
+      "price": 19999,
+      "image_url": "https://cdn4.telesco.pe/file/ByV1yen1xefoToCjGva7VHCLSjMQCImu7zi055411IJIit9ufEeWVHJ3gwx1xZR-MjgoxrAdQRPQ1y42sE5uaPXlyfarJtF9lCqdoHAY2cXFMVc2dGy1fuzDiWulENsOiGaUQsGewWmCAvCBRxg784Ef01ZdcPGO99bMTTLYSedd5JLZdR963ruEqXcH7DZVy2BsVYtpDCN2pNr457BwBcmLz1GrWY3FPW1iUWVJN6B_hLPoJ2KoH9SqQv9JmCYzRWNqNajYixC6aV-mxfKFb7C-ZL_bRU40z4p9N4PAGByQ3LdbmZPoL8Lzqz2LZqAL7hSa9Fueo6wgYkvJpu7jGw.jpg",
+      "posted_at": "2026-12-17T08:44:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T08:45:50.464Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T08:45:53.474Z",
+          "price": 19999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Toshiba Dw-14F7Me Tr 8 Programlı Bulaşık Makinesi",
@@ -3416,23 +3433,6 @@
         {
           "at": "2026-12-16T13:15:53.046Z",
           "price": 1090
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABOUT ME Rice Makgeolli Cleansing Foam Pirinç Mayası…",
-      "url": "https://www.amazon.com.tr/dp/B0GYJXL11X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 364.31,
-      "image_url": "https://cdn4.telesco.pe/file/UmpR7-X_oo4DI9B5TEudSyjzqlNWA0__mlSOme6AhnUJvFOwXkePPGkZHQThKj8j7tsJXLMSP8E45I1yR4U7c6kwsc9iitjlAcJ1lzwucmZ4L9C8BOEkvF3k8xVzO-7n4Wjink1bY59ZIZRSJmKSbLMZfMuFZ5nszBRn2f892YgB9-H_9CJ8OfnjHAs0Ls0UmT7FB1yi4IOyG-ZPo2uWIiIceQWmM4lK_mSQMA8cjm_2-w1oEVDIG231LLwZwMaLaX82STBYzVXzCW1cK-sgQnL5hOjwYh9PdeOyYvGVZiZWWz7oJp0iVPbDQSJHDf4bcYEV5USX6cdDBDMRSY281w.jpg",
-      "posted_at": "2026-12-16T13:13:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:15:50.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:15:53.046Z",
-          "price": 364.31
         }
       ]
     }
