@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T18:42:49.349Z",
+  "updated_at": "2026-12-17T18:45:59.004Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Robeve 3x3 Metre Peri LED Kumandalı Perde Asma Kancalı…",
+      "url": "https://app.hb.biz/Kh8PsyaERCg7",
+      "price": 199,
+      "image_url": "https://cdn4.telesco.pe/file/L6zuOy9tPWj-_OoSSK9W8GQ4lrPnw9CZNFUOE5ka6F50-WVybs1BnOhjqGZYShib5OFOJ4bSqEy8rc7V2PTLuX39wk1Cc8cGnQvtasXKlbObOvNWWhpd1M6megb4OUmSYVB-M8FRy2GaoboLGBCTe8mCgp3PwsTLrSceCPv7FKfEgkcJtGwWvWd3LzGRLUXbAYFOVK03EomeFYBqiuHCw1a0WaZgDNdLAnGD_apA8MGzANohNIhpbXRTALBWiHkApZJJpuhwlp7gu_XSw1zdIrXjet21tSg9TSVw1jqIgOpyUeMI6_Sy90Yf7XrnbF9vPM3s5v53XLxSIu7f_3aLqA.jpg",
+      "posted_at": "2026-12-17T10:03:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T18:45:52.352Z",
+      "coupon": {
+        "code": "YENİYIL150",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T18:45:58.997Z",
+          "price": 199
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Star Gold Shape Puslu Koyu Mavi Jean Pantolon…",
@@ -3387,23 +3407,6 @@
         {
           "at": "2026-12-17T10:05:45.590Z",
           "price": 599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fakir Kaave Mono Türk Kahvesi Makinesi Kum Beji",
-      "url": "https://www.amazon.com.tr/dp/B0DLBBQHSC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1599,
-      "image_url": "https://cdn4.telesco.pe/file/CJWbBIo0M4jBaONbZgpQyuRp4eip440wSM9r3EjcECaVNf7dRoMA-xfNzVv1pAfyKEjvwejSImcL7HM80B8aLSh-YY4MeAEqs3uUn9NBX9XTiFdLf8JoNFXCJLmTE16N5p_CCgm1qkjPCeAHrr6rLz2fJR-Sjmjn5Occ7C9ZsgaFUyWlYGQQXba1bX2CDAtu6eNd-C0e5zfbE9UNNpp5e_laFQBOg4QAXieAlYrm0PK515J2zeisQyd_w9FDkPEf2_DfeD46OVM0sk7T55g_j8XCSFtO9ogyUHDSwnJv9hkThjtn2J_yRaod3ZzAoHNcDha2HkzDrcZSqplkAR86sQ.jpg",
-      "posted_at": "2026-12-17T10:03:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T10:05:42.577Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T10:05:45.590Z",
-          "price": 1599
         }
       ]
     }
