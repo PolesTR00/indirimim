@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-17T13:02:49.318Z",
+  "updated_at": "2026-12-17T13:05:43.733Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Ice Tea Şekersiz Şeftali Şekersiz İçecek 1000 ml",
+      "url": "https://www.amazon.com.tr/dp/B0DVZH8HPY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 44.67,
+      "image_url": "https://cdn4.telesco.pe/file/Az80Sfvr8rlSXLS7NjnOpU6RsOZNtEc-c3L4conr1hFELvSU3YRp6CgqWVS2m8H_m14ZLUciQmafW5EpI6KBE4JpNcQYNxTxwVm7rOXr6Ui8nAlLoIFlSiihIP6o5biQorDJI2vaDS1K7cCnc1EflZGa2SaGdajRQwXYbZxyIxYfPZn8PvOKIVyzXVPb-aYRji4NNloANQUnjOoOmQCJrGT51ZCLptTcPN3CqHNveyJbPmn9JqWYEVvVr232zxato5Trgl5aoxHPZ3dQrv0FBXgyUaHwZHrsafzDd6guV4ZHJMLv773wP-Df3bo-7IQ7nVgIOMt4Gt-oAvB-nOumVQ.jpg",
+      "posted_at": "2026-12-17T13:00:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T13:05:40.719Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T13:05:43.728Z",
+          "price": 44.67
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Pepsi Zero Sugar 1.5L",
+      "url": "https://www.amazon.com.tr/dp/B0DM5WWS34?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 43.97,
+      "image_url": "https://cdn4.telesco.pe/file/suwKI9K-ndrsWkmQOqkEBtyHQyWhj6LgjXARj3JJeTWcjP2LSAB7__vg77q-c93j3NWE5RBnO6IYUeX4wtp78xWLR77gR60nafWpgXVPpfkqlRsxCwkeZxPf5Z9JV3NQRZnWHigP9Xb-0I36jrtk0eoow5b666gnZZGF3JWskNFHTCCsgVmu5rbkCoxKQGKCADVpiz5A_RMK7rervLL-un7fTbjVs3M6ZhURLXpvDh804_H9nzR2Kt1lO0zTpbseZ9FnNfAvTH9uLZpb9FrB1FKuIavAmDGRxafv9KEC2SKUBsTAriywIJ4c4iN7Jo4t4pkovIxAXJcex-v01YZ2GQ.jpg",
+      "posted_at": "2026-12-17T13:00:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T13:05:40.719Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T13:05:43.728Z",
+          "price": 43.97
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Pepsi Zero Sugar 1.5L",
+      "url": "https://www.amazon.com.tr/dp/B0FDR6GYNV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 87.93,
+      "image_url": "https://cdn4.telesco.pe/file/j6u71qphf6axrVA4lhjk1zhiA3DpGu4_kdh1KrFA7Bt-VJ8n8UwIly4aNcYW7PvfzbF1AzCbtvvLn0BaqNfSR83Md31LVm_wuPSLK23JaVinMsyCK0vjZhDcQaFawmKXiIFocFNkzWEtYGytgsIHngY4GUp9FT2kFiiQEkSEPlXEyZx1tKQM2YXxkmV-FpWrwM6tMnRoOksj2FUq_rfXabkQAzaI4t92mRCSU_uYxUtzeW4oVoVZxTj9yv9mJCNlB5owvWwdpoZS6kG6w4AmzhIIAwYNsH8Ma7_MGOOt21dFanyv6GzNR1UEfqqhdeYQC6CcSgHzq7Uvnm3HnskS5Q.jpg",
+      "posted_at": "2026-12-17T13:01:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T13:05:40.719Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T13:05:43.728Z",
+          "price": 87.93
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Serays Moda Siyah Ve Beyaz Kız/Erkek Çocuk Sweatshirt",
@@ -3370,57 +3421,6 @@
         {
           "at": "2026-12-16T16:16:01.407Z",
           "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Aquablock Yüzey Temizlik Havlusu 30 Yaprak",
-      "url": "https://onual.com/urun/solo-aquablock-yuzey-temizlik-havlusu-30-yaprak-p-2810678",
-      "price": 54,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001961393502.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T16:12:49.605Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:12:49.605Z",
-          "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley The Aerolight Transit Mug 20Oz Termos 0.60…",
-      "url": "https://onual.com/urun/stanley-the-aerolight-transit-mug-20oz-termos-0-60-litre-pembe-kuvars-rose-quartz-paslanmaz-celik-p-2448411",
-      "price": 1049,
-      "image_url": "https://m.media-amazon.com/images/I/41qCr+JftbL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T16:07:49.572Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:07:49.572Z",
-          "price": 1049
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Mavi Hunter Mavi Premium Jean Pantolon 0020218775 Çok…",
-      "url": "https://onual.com/urun/mavi-hunter-mavi-premium-jean-pantolon-0020218775-cok-renkli-p-1398491",
-      "price": 949,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/05/29/40/85/IMG-7185579646565060694.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T16:07:49.572Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:07:49.572Z",
-          "price": 949
         }
       ]
     }
