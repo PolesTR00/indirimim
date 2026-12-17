@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:10:55.743Z",
+  "updated_at": "2026-12-17T09:12:49.610Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcı Orkide 1008…",
+      "url": "https://onual.com/urun/yumos-extra-konsantre-camasir-yumusatici-orkide-1008-ml-42-yikama-p-1708942",
+      "price": 83,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000809908642.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T09:12:49.610Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:12:49.610Z",
+          "price": 83
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Lilyum 1008…",
@@ -3345,23 +3362,6 @@
         {
           "at": "2026-12-16T13:46:08.287Z",
           "price": 372
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bernardo Grandio Çelik Termos Kırmızı 2 Litre",
-      "url": "https://onual.com/urun/bernardo-grandio-celik-termos-kirmizi-2-litre-p-3757149",
-      "price": 384,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001582016314.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T13:42:49.235Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:42:49.235Z",
-          "price": 384
         }
       ]
     },
