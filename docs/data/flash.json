@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T07:27:49.450Z",
+  "updated_at": "2026-12-17T07:31:19.112Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics 2'li Paket Pamuklu Standart Fit…",
+      "url": "https://app.hb.biz/Vfvvs650blnp",
+      "price": 597,
+      "image_url": "https://cdn4.telesco.pe/file/HiVM6ErCbE-tdBJvmViyn604TuBbc65a78SIArDIGLOC6lQzlYCQ0oD6OGsKaWyWOnnNfKWVUuojM1dNAx_yCIUYybe2q-MC4ePvWdjfG3CojQDc2JtiBOyshxnRxxZzuY--l8WlsxQ7tzGENcSy_HuIFYuyCDf_KbtotN7LE0-x-Y7_9YoPJJiysSDNB3u8HsVmzrm32eZgQsLLXfJOG6h1Mu-2Yw-LDJPukrC7L6b0xBqMRS82ptJprmrOSjS-u8VQMMZkozjwxeO1CdPiZKJ64Mpl-VSenZbh1VHgUNQ3D8qiAzqRF75qbnXEVplhtu1NUZcVRJy13qLZ23_Ncw.jpg",
+      "posted_at": "2026-12-17T07:30:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T07:31:16.099Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T07:31:19.106Z",
+          "price": 597
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone Air 1 TB",
@@ -3419,23 +3439,6 @@
         {
           "at": "2026-12-16T13:05:55.078Z",
           "price": 65
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Ahududu Aromalı Soğuk Çay Kutu 330…",
-      "url": "https://www.amazon.com.tr/dp/B0FNX55SCH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 231.5,
-      "image_url": "https://cdn4.telesco.pe/file/WJiNCs3ooyrjXRa2EBD8rleqwA7A5EOuiIAPcHN8_NjXPT2YSgdxe5W0VUU8qvEsVl2i88I-8WrT5LuHfGVbk9ndTZTXO5_7H3OFFlsGr5NLRZapvRHmgN53iR8KKVdv38F8QkL_0iPvELzsyNFtZRZdvewVxwkO3vZPwvVKiGcu1GWQ07WFrH7pvTU3-hzih86sVQ5LPCG1wo7ecqw9NlA6ajgvF6ia1XUxC-sG2oDBWIpejBvy_JXNqGfQ-NItbXwNyPufBGuCpBCWoh0mpYBg4qX6F6EmuYMmzDln8mpL1r0Bp6VbdL39qrdlPIp-TmFnj01M65smw-tdLSZx7g.jpg",
-      "posted_at": "2026-12-16T13:00:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:05:52.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:05:55.078Z",
-          "price": 231.5
         }
       ]
     }
