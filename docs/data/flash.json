@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T15:06:33.570Z",
+  "updated_at": "2026-12-17T15:07:49.687Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Marateks Granit Döküm Izgara Tavası Çift Taraflı Tava…",
+      "url": "https://onual.com/urun/marateks-granit-dokum-izgara-tavasi-cift-tarafli-tava-34-cm-bulasik-makinesinde-yikanabilir-gri-renk-p-3759227",
+      "price": 377,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002133845552.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T15:07:49.687Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:07:49.687Z",
+          "price": 377
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Samsung Vc07R302Mvp/Tr Toz Torbasız Elektrikli Süpürge",
@@ -670,23 +687,6 @@
         {
           "at": "2026-12-17T13:07:49.032Z",
           "price": 1049
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Mavi Hunter Mavi Premium Jean Pantolon 0020218775 Çok…",
-      "url": "https://onual.com/urun/mavi-hunter-mavi-premium-jean-pantolon-0020218775-cok-renkli-p-1398491",
-      "price": 949,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/05/29/40/85/IMG-7185579646565060694.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T13:07:49.032Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:07:49.032Z",
-          "price": 949
         }
       ]
     },
