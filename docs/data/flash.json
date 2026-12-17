@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T22:10:56.666Z",
+  "updated_at": "2026-12-17T22:12:49.103Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "U.s. Polo Assn. Kadın Lacivert Yılbaşı Temalı Pijama…",
+      "url": "https://onual.com/urun/u-s-polo-assn-kadin-lacivert-yilbasi-temali-pijama-takimi-50318894-vr033-p-3759752",
+      "price": 840,
+      "image_url": "https://cdn.dsmcdn.com/ty1740/prod/QC_PREP/20250901/11/78527f63-c09e-36dc-8118-bf8ef4e45c44/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T22:12:49.103Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T22:12:49.103Z",
+          "price": 840
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası 6’Lı Kaşık Çikolata Bitter Aroma İle…",
@@ -1319,23 +1336,6 @@
         {
           "at": "2026-12-17T14:32:49.671Z",
           "price": 14179
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Süvari Haki Regular Düz Bisiklet Yaka Sweatshirt…",
-      "url": "https://onual.com/urun/suvari-haki-regular-duz-bisiklet-yaka-sweatshirt-ssw2013700003-yh1-p-3307385",
-      "price": 354,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/03/20/04/23/IMG-3975829294796898450.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:32:49.671Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:32:49.671Z",
-          "price": 354
         }
       ]
     },
