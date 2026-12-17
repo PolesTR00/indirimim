@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-17T16:12:49.590Z",
+  "updated_at": "2026-12-17T16:15:59.827Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Kuvars 3 Parça Döküm Tencere Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150110-9a55a56a",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150110-9a55a56a.jpg",
+      "posted_at": "2026-12-10T15:01:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T16:15:49.593Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Aptamil 4 Prebiyotikli Çocuk Devam Sütü 800 Gr",
@@ -3439,18 +3451,6 @@
           "price": 580
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150111-3137d3bd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd.jpg",
-      "posted_at": "2026-12-10T15:01:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T08:01:08.492Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3612,7 +3612,7 @@
       "text": "Amazon'da Güzellik ve kişisel bakım kategorisinde 500 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-17T16:10:54.205Z"
+      "added_at": "2026-12-17T16:15:56.804Z"
     }
   ]
 }
