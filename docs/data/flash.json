@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T10:32:48.942Z",
+  "updated_at": "2026-12-17T10:35:51.951Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Peros Elde Yıkama Bulaşık Deterjanı Limon 675 ml",
+      "url": "https://www.amazon.com.tr/dp/B08MVRX2XF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.9,
+      "image_url": "https://cdn4.telesco.pe/file/Xw3rhZlkASHCX9EOoTAa6ziF0fQq8IdZ1WtIk_LilFtUXYVzTtMCxcszXy3w0KnNmYdDEInRENuAh0D_yEgNeG9EuatyEmW0wclIbsqz9UTn9k8OeSsSYfkHBNyYp1wxDRHVc8GEPdHI6yuzeIDth4FmS-2xrG23dN0DViUY_Wf0bcZtPNGRjNk9dATkBAT6Ei-1A0IixtUTWyUhW9LfByz6zE7vYFZhR_C5HjxHZojdHGb-bWlzI1pz_HtmkDJ3qffYeTIUH38_4cooOgpjdxK2Z615Z7Tv5-HlG30JRJ4CeCIgR5agwm4SOnpDnrPSy_JeW7RCl1HrHT8NTL2QSg.jpg",
+      "posted_at": "2026-12-17T10:34:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T10:35:48.930Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T10:35:51.943Z",
+          "price": 59.9
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Anthony Jackson Likralı 6'lı Kutu Erkek Boxer Eddy",
@@ -3428,23 +3445,6 @@
         {
           "at": "2026-12-16T14:51:07.751Z",
           "price": 62.31
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Ultra Çamaşır Suyu Karbonatlı 750 Ml",
-      "url": "https://www.amazon.com.tr/dp/B08WQTM88F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 34.6,
-      "image_url": "https://cdn4.telesco.pe/file/EXav-R6oiJI9KUeYPBH2kpCczXnHW9tzk9zyQhCS48cAVp2fl7BcklhX06XuMrnwXB-jUHYzmgdS_uoVUWSR7Kg-680Od73T2f3jNkQaKQIQMUp76ioVV2DpKCse7m7PECGJepLwejZRGhQRZkbKu-hgZMkK0M--Oaf_qPBgjEmH93a5N4ocoQru3Rjhgocf7HyQ8hs47yy-tyRx0YCraZK_skVuKvrdxNPkV7k8jIDokcWA0j9mBSpMVOTqF_1PaR2gQAUNMzGxASBkAX8V_Ns6qAzGEttXqqtl9fyC7TPsuIZ6f4fpSdVocd2Q2TliMtnZ3_YOa5bE-kmyDlemAQ.jpg",
-      "posted_at": "2026-12-16T14:48:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:51:04.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 34.6
         }
       ]
     }
