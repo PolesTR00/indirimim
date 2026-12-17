@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T07:47:49.550Z",
+  "updated_at": "2026-12-17T07:50:48.914Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 15",
+      "url": "https://www.amazon.com.tr/dp/B0CHXRNHC4?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 48360.53,
+      "image_url": "https://cdn4.telesco.pe/file/kDuztvts4jcE0A7GeYRAmDx-FHIjfjBx0DwG-QgeHqLfi9bM44GI90ah8FSqjUy1EsaCWRa5dy35OLOxCoj-LcohQRLxiGiLceiOzvV0XGNRNk7Rqh8JEoJz_u5YRM_nHL7OmXmzPBHNCQ4mfbui3fF1YSXCwe2MWXDdcxtdDQPBlkl7VAyzaSs6VYr100oKaFIn_Nbkbht1_Cy7P8jzK5sd9OmP557eV_y1DFwZgdfmt61V7BPdS5pIZmkKPluYfClEQSznrUGRl7txhfZxTq7n68JsfDV9FXqDUqPRg-tbox7Cc0JA52boIEQ3HqzlRtrRif18yqjlv6uXpl8oUQ.jpg",
+      "posted_at": "2026-12-17T07:50:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T07:50:45.898Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T07:50:48.909Z",
+          "price": 48360.53
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Duru Fresh Sensations Çiçek Tazeliği Kalıp Sabun 150 gr",
@@ -3425,18 +3442,6 @@
       "price": null,
       "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd.jpg",
       "posted_at": "2026-12-10T15:01:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T13:08:17.351Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Kuvars 3 Parça Döküm Tencere Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150110-9a55a56a",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150110-9a55a56a.jpg",
-      "posted_at": "2026-12-10T15:01:10+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-16T13:08:17.351Z",
       "coupon": null,
