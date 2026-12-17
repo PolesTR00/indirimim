@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:32:49.658Z",
+  "updated_at": "2026-12-17T09:35:47.414Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Aptamil Prosyneo 3 Prebiyotikli Probiyotikli Devam…",
+      "url": "https://www.amazon.com.tr/dp/B08CCK8BYY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1494.9,
+      "image_url": "https://cdn4.telesco.pe/file/IRNkQ1xdSLI6q_Qvo6Ca7gBmglt4jyVYfYr-jwPQVsMJC8aG8VeWaUmfXVVFcFhhWvUOvp-XZ_DJF4-GhlJ5287rUO1hlG2bJkoRF2o5Q8ygf9Vpfq-AcFSBH0ZG8uIg3fKL0i6SlgyKWWMSE8qHRTALlLjozxHS3BypEm63rO7G5yH_3bTdffb_lROan4cuDtqsjDb3PBS-E1xjWeTR1m4JuuAh7de6xGCUxE4uDGmNapVrMpB1MM93RhJTFmAF0S8ZwwTnc6-qe-oZ9NM0BNtcMKbJNpAJwTw7crZQeIZFPetO1VNraE_REH6Lm4Kity_Sy5mC3DPV0vUc1uJboQ.jpg",
+      "posted_at": "2026-12-17T09:34:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:35:44.401Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:35:47.410Z",
+          "price": 1494.9
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Jbl Jr320 Kablolu Mavi Çocuk Kulaklığı",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-16T14:12:49.366Z",
           "price": 129
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Hp 680 Comfort Çift Modlu Siyah Klavye Ve Fare",
-      "url": "https://onual.com/urun/hp-680-comfort-cift-modlu-siyah-klavye-ve-fare-p-3046331",
-      "price": 2239,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125349967/125349967_0_MC/110480552.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T13:57:49.285Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:57:49.285Z",
-          "price": 2239
         }
       ]
     }
