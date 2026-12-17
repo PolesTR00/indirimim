@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T17:40:53.409Z",
+  "updated_at": "2026-12-17T17:42:49.927Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Farmanow Omega 3 Balık Yağı",
+      "url": "https://onual.com/urun/farmanow-omega-3-balik-yagi-cinko-demir-c-vitamini-epa-dha-30-gummies-p-3536398",
+      "price": 121,
+      "image_url": "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261001/15/cace418d-e217-33fe-8d3a-a21de79512dc/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T17:42:49.927Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T17:42:49.927Z",
+          "price": 121
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "K Kozz Style Kırçıllı Bej Selanik Triko Zr Model Bluz…",
@@ -1285,23 +1302,6 @@
         {
           "at": "2026-12-17T14:17:49.527Z",
           "price": 384
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Doğal Mineralli Su 6X1,5 L",
-      "url": "https://onual.com/urun/hayat-dogal-mineralli-su-6x1-5-l-p-3476264",
-      "price": 80,
-      "image_url": "https://m.media-amazon.com/images/I/61LH9TroacL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:12:49.633Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:12:49.633Z",
-          "price": 80
         }
       ]
     },
