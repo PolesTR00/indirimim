@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T23:05:46.099Z",
+  "updated_at": "2026-12-17T23:07:49.272Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Biobellinda 3X Doğal Ultra Konsantre Çamaşır…",
+      "url": "https://onual.com/urun/biobellinda-3x-dogal-ultra-konsantre-camasir-beyazlatici-750-gr-p-3564436",
+      "price": 196,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001909072644.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T23:07:49.272Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T23:07:49.272Z",
+          "price": 196
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "U.s. Polo Assn. Kadın Lacivert Yılbaşı Temalı Pijama…",
@@ -1319,23 +1336,6 @@
         {
           "at": "2026-12-17T14:32:49.671Z",
           "price": 1070
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sennheiser Momentum 4 Wireless",
-      "url": "https://onual.com/urun/sennheiser-momentum-4-wireless-kablosuz-kulak-ustu-bluetooth-kulaklik-anc-60-saate-kadar-dinleme-p-1064665",
-      "price": 14179,
-      "image_url": "https://m.media-amazon.com/images/I/71zsm84mJsL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:32:49.671Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:32:49.671Z",
-          "price": 14179
         }
       ]
     },
