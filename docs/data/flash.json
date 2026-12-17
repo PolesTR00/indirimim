@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T09:02:50.777Z",
+  "updated_at": "2026-12-17T09:05:52.774Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Lilyum 1008…",
+      "url": "https://app.hb.biz/mDVdHTEyX4Sw",
+      "price": 83,
+      "image_url": "https://cdn4.telesco.pe/file/RjFCa1gQLlLeGWv5Yl-dQf4xQP-6elM7hQSkh71XgmL02f9-AJUPjcNAoDKMpRycRcFQik4ILXVJMMW2ifAL4E2Q_07CWN_RvJB3pDBXztDE3him9YVM40rTQX_VFm98KmG1eEnD_a0ZtokiFv1o4mWu88llQPFegbq21BO_8GhddX84h-U6gQmdZYWlu2U0Kcs0k_gG8g2OvAhkoC5tul0oaO6oBXpfBrRZwVHR92j9EXWDaQ8e2noAr3MWOlDT6WNWfFu1wIPLkX48v-yFAr0ydU7XV_SVTM_fw6o5bOqAQnL_--gScXbopbA8lBal52YVPE5omz2wA-Vz7UX6KQ.jpg",
+      "posted_at": "2026-12-17T09:04:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:05:49.755Z",
+      "coupon": {
+        "code": "BOLBOL75",
+        "text": "ile 3 adet alımda"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T09:05:52.768Z",
+          "price": 83
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Lilyum 1008…",
@@ -3416,26 +3436,6 @@
         {
           "at": "2026-12-16T13:25:43.983Z",
           "price": 377
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Melwiss Chocolate Sütlü Tatlı Sosu 330 Gr",
-      "url": "https://app.hb.biz/UpDSqcuOMBvm",
-      "price": 330,
-      "image_url": "https://cdn4.telesco.pe/file/VopeErgRxIbLLAO9746U9d3IBFTLyzMbIHVe9A0XsZMCl0L6gRrRYE5FBof6_ScI0k9k7i0zw3bkPEyGrnb4ghjF8M84EMN1YIQH7uqfeu-5V3C1HF2suYB58l1UPJ8hTHHG7KxtgnwRKm9RG0ftGbhgH2ycP8xdbGp71BBAZkgdTjJMeUw87rEgMLdWQ0t6roaNFLYc4ivxAj9M7OzAcDXwzpuwqCFOZ1uuYvo2QHW4BuPNZtXUksXZ6Gxm-Rsk3fHlkYWj-qOwzOqu89DG0Hd1icwttAd-5sFdcjTLTkbnOfe7HTZ-FHob39BJl2pVLcMef-3hJDekR_Id_dS2ng.jpg",
-      "posted_at": "2026-12-16T13:17:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:20:54.504Z",
-      "coupon": {
-        "code": "YUMMY100",
-        "text": "kullanın 2 adet ekleyin Hepsiburada (Satıcı : Melwiss Chocol"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T13:20:57.518Z",
-          "price": 330
         }
       ]
     }
