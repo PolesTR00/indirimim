@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T18:32:48.774Z",
+  "updated_at": "2026-12-17T18:35:45.751Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar…",
+      "url": "https://www.amazon.com.tr/dp/B0DXFDZ8QY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 11499,
+      "image_url": "https://cdn4.telesco.pe/file/mD0bny7ToFf1oWqngeOI9jy6DILCn8YhROsv71FvsNGcUNiTsQe-eqQzG6165ku2HF_0Nc7rDfGdAZ3Z8zXgRXMqEY2O-6SGyn1f-cDqkdT9r9TcEc6d1x_s_G5YwviUCDAfYH9YTgZr8KVwTyBrl7KudRvzijdutB0HOA2UErGuAT6lI24qKnIQRNvlZfyGtT0_6dZ56dLISL6LTx7fDmzku3HESfTKmkVwbErIplniU5zFjxEHR928l2lwkI8yQt9C6hcNVpUtINXSKfQIMfNYtswZaegNBeI2aC7pUCCGK-r0ZBF7aLZRHiK5ikbP63lsCyULjVEiSyri-iHkXQ.jpg",
+      "posted_at": "2026-12-17T18:34:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T18:35:42.737Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T18:35:45.746Z",
+          "price": 11499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SOLO Tuvalet Kağıdı Bambu Katkılı 12'li",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-17T10:02:49.805Z",
           "price": 599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
-      "url": "https://yakaladin.com/firsat.php?id=20261214221906-c35e447f",
-      "price": 899,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214221906-c35e447f.jpg",
-      "posted_at": "2026-12-14T22:19:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T09:55:31.698Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:55:42.235Z",
-          "price": 899
         }
       ]
     }
