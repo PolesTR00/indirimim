@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-17T14:25:46.567Z",
+  "updated_at": "2026-12-17T14:27:49.483Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
+      "url": "https://onual.com/urun/glade-cubuklu-oda-kokusu-cherry-bloom-100-ml-40-gun-etkili-p-2845513",
+      "price": 77,
+      "image_url": "https://m.media-amazon.com/images/I/71sm+qwKv2L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:27:49.483Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:27:49.483Z",
+          "price": 77
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Schoner 7,5Kw Taşınabilir Elektrikli Araç Şarj…",
+      "url": "https://onual.com/urun/schoner-7-5kw-tasinabilir-elektrikli-arac-sarj-istasyonu-p-3421537",
+      "price": 9999,
+      "image_url": "https://m.media-amazon.com/images/I/6162qpyVe2L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:27:49.483Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:27:49.483Z",
+          "price": 9999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Raid Likit Elektrik Makine Ve 45 Gece Yedek",
+      "url": "https://onual.com/urun/raid-likit-elektrik-makine-ve-45-gece-yedek-sivrisineklere-karsi-p-158508",
+      "price": 106,
+      "image_url": "https://m.media-amazon.com/images/I/81HJbFhtokS._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:27:49.483Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:27:49.483Z",
+          "price": 106
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SCHONER 7.5kw Taşınabilir Elektrikli Araç Şarj…",
@@ -3376,57 +3427,6 @@
         {
           "at": "2026-12-16T23:12:49.459Z",
           "price": 1070
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex Wondero Otomatik Temizlik Seti Yedek Mop Hediyeli",
-      "url": "https://www.amazon.com.tr/dp/B0GK9S41LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1070,
-      "image_url": "https://cdn4.telesco.pe/file/Rngg46EFEaQ-Py5Qa3ncsQdr3r1tpQ_3zM93PChuar2TWYqjdSmGxaVRxl4RDtVB04aeC3ExwdCgzeaYEGJMGFsqI2azbMtUtsxkdkkWqtEZkR8Bv9j_mCqn-WogUqry52YlCSrQpOTS6o7AVfkOrig4KnR0j_zDo8f9l24h18KD1Yh_Gb9AptzlD25ryzhXy-lfLqnO6-qQPJTSaX-t-xOLiAxITajP3RbTgeo_scSkA10RcISG91AyWzLV2bDtYdX7u7rg-z9WiFGr8-grw5k3EOdbCJzJiRJm4P8P6l_TxJT-xdBwvwizyeBPaQMcEFZh06DgqymSGfUAPpuhtw.jpg",
-      "posted_at": "2026-12-16T23:09:53+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T23:10:49.216Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T23:10:55.472Z",
-          "price": 1070
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sennheiser Momentum 4 Wireless",
-      "url": "https://onual.com/urun/sennheiser-momentum-4-wireless-kablosuz-kulak-ustu-bluetooth-kulaklik-anc-60-saate-kadar-dinleme-p-1064665",
-      "price": 14179,
-      "image_url": "https://m.media-amazon.com/images/I/71zsm84mJsL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T22:17:49.118Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T22:17:49.118Z",
-          "price": 14179
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Süvari Haki Regular Düz Bisiklet Yaka Sweatshirt…",
-      "url": "https://onual.com/urun/suvari-haki-regular-duz-bisiklet-yaka-sweatshirt-ssw2013700003-yh1-p-3307385",
-      "price": 354,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/03/20/04/23/IMG-3975829294796898450.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T21:32:49.258Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T21:32:49.258Z",
-          "price": 354
         }
       ]
     }
