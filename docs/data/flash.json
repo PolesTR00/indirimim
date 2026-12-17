@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:52:49.858Z",
+  "updated_at": "2026-12-17T09:55:42.242Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
+      "url": "https://yakaladin.com/firsat.php?id=20261214221906-c35e447f",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214221906-c35e447f.jpg",
+      "posted_at": "2026-12-14T22:19:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T09:55:31.698Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:55:42.235Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-16T14:45:58.101Z",
           "price": 539
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lego Botanicals Kozmos Çiçekleri 11514",
-      "url": "https://onual.com/urun/lego-botanicals-kozmos-cicekleri-11514-9-yas-ve-uzeri-cocuklar-icin-renkli-cicekler-iceren-oyuncak-p-3244917",
-      "price": 403,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001746543756.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T14:42:49.305Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:42:49.305Z",
-          "price": 403
         }
       ]
     }
