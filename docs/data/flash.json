@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T15:35:46.791Z",
+  "updated_at": "2026-12-17T15:37:49.842Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 500 Serisi Hava Temizleyici",
+      "url": "https://onual.com/urun/philips-500-serisi-hava-temizleyici-25-m-hepa-nanoprotect-filtre-aromaterapi-uyku-modu-ac0520-10-p-3563596",
+      "price": 3599,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002714202206.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T15:37:49.842Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:37:49.842Z",
+          "price": 3599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Solo Dekoratif Asılabilir Kağıt Havlu",
@@ -670,23 +687,6 @@
         {
           "at": "2026-12-17T13:12:49.053Z",
           "price": 106
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Aquablock Yüzey Temizlik Havlusu 30 Yaprak",
-      "url": "https://onual.com/urun/solo-aquablock-yuzey-temizlik-havlusu-30-yaprak-p-2810678",
-      "price": 54,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001961393502.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T13:07:49.032Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:07:49.032Z",
-          "price": 54
         }
       ]
     },
