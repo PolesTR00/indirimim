@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:55:42.242Z",
+  "updated_at": "2026-12-17T09:57:49.936Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lego Botanicals Kozmos Çiçekleri 11514",
+      "url": "https://onual.com/urun/lego-botanicals-kozmos-cicekleri-11514-9-yas-ve-uzeri-cocuklar-icin-renkli-cicekler-iceren-oyuncak-p-3244917",
+      "price": 403,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001746543756.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T09:57:49.936Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:57:49.936Z",
+          "price": 403
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-16T14:45:58.101Z",
           "price": 119
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SteelSeries QcK Medium Gaming Oyun Mousepad",
-      "url": "https://www.amazon.com.tr/dp/B0FJSG5S8G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 539,
-      "image_url": "https://cdn4.telesco.pe/file/OvSt62X_teccWsqFz-QKtt_MfKcKLGaCMZmYtNx3i1sdJL0-zweDH_HW4QmCIKD6jIpw1-PA2fic2aXqEsz8BKFCLIFVqEZGka6VhUTv5dwrRn78uN7d7VW5pxQoVpM66_txssRuzLOjRlHiniV6PnfzbbeiNZSwxFrgG0wkBHpBvSnZokDr0mnJ00DI0Glf-7v1Ag5Au_fFQNrEQRuA_v6yA5clC6LYNq-oeUJ5y1YsTWCt24Roe-euyNdv1Va2TWzheBQnJH9H45A6Tg3QJ7J0p1rX8ELj5s2--As1o45zgl2fdaje3VlLolts3pw5IOgsVhoKG_400f5KzQ8puA.jpg",
-      "posted_at": "2026-12-16T14:44:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:45:55.089Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:45:58.101Z",
-          "price": 539
         }
       ]
     }
