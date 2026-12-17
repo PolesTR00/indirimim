@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T17:05:49.984Z",
+  "updated_at": "2026-12-17T17:07:49.571Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Belfit Şardonlu Kalın Kışlık İçi Polarlı Yüksek Bel…",
+      "url": "https://onual.com/urun/belfit-sardonlu-kalin-kislik-ici-polarli-yuksek-bel-toparlayici-tayt-p-3757268",
+      "price": 84,
+      "image_url": "https://cdn.dsmcdn.com/ty2063/prod/QC_PREP/20261215/00/9655e6a8-dd44-3740-872d-a5457d6a1d3e/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T17:07:49.571Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T17:07:49.571Z",
+          "price": 84
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Lilyum 1008…",
+      "url": "https://onual.com/urun/yumos-extra-konsantre-camasir-yumusaticisi-lilyum-1008-ml-p-1708376",
+      "price": 83,
+      "image_url": "https://productimages.hepsiburada.net/s/484/424-600/110000529124103.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T17:07:49.571Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T17:07:49.571Z",
+          "price": 83
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Glade İpeksi Vanilya Yedek Otomatik Sprey 60 Gün Etkili",
@@ -1168,23 +1202,6 @@
         {
           "at": "2026-12-17T14:07:49.497Z",
           "price": 279
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Twn Acı Kahve Polar Eldiven Atki Bere Set",
-      "url": "https://onual.com/urun/twn-aci-kahve-polar-eldiven-atki-bere-set-p-3757155",
-      "price": 594,
-      "image_url": "https://cdn.dsmcdn.com/ty2020/prod/QC_PREP/20261116/15/fde2bbb1-3554-3287-905b-03274c72807f/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:07:49.497Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:07:49.497Z",
-          "price": 594
         }
       ]
     },
@@ -3423,26 +3440,6 @@
       "history": [
         {
           "at": "2026-12-17T09:12:49.610Z",
-          "price": 83
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcısı Lilyum 1008…",
-      "url": "https://app.hb.biz/mDVdHTEyX4Sw",
-      "price": 83,
-      "image_url": "https://cdn4.telesco.pe/file/RjFCa1gQLlLeGWv5Yl-dQf4xQP-6elM7hQSkh71XgmL02f9-AJUPjcNAoDKMpRycRcFQik4ILXVJMMW2ifAL4E2Q_07CWN_RvJB3pDBXztDE3him9YVM40rTQX_VFm98KmG1eEnD_a0ZtokiFv1o4mWu88llQPFegbq21BO_8GhddX84h-U6gQmdZYWlu2U0Kcs0k_gG8g2OvAhkoC5tul0oaO6oBXpfBrRZwVHR92j9EXWDaQ8e2noAr3MWOlDT6WNWfFu1wIPLkX48v-yFAr0ydU7XV_SVTM_fw6o5bOqAQnL_--gScXbopbA8lBal52YVPE5omz2wA-Vz7UX6KQ.jpg",
-      "posted_at": "2026-12-17T09:04:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T09:05:49.755Z",
-      "coupon": {
-        "code": "BOLBOL75",
-        "text": "ile 3 adet alımda"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T09:05:52.768Z",
           "price": 83
         }
       ]
