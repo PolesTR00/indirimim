@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T22:01:14.970Z",
+  "updated_at": "2026-12-17T22:02:49.263Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası 6’Lı Kaşık Çikolata Bitter Aroma İle…",
+      "url": "https://onual.com/urun/kahve-dunyasi-6-li-kasik-cikolata-bitter-aroma-ile-sicacik-kahve-keyfi-sunar-p-1743273",
+      "price": 51,
+      "image_url": "https://productimages.hepsiburada.net/s/18/424-600/9789864804402.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T22:02:49.263Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T22:02:49.263Z",
+          "price": 51
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Fisher-Price Little People Collector The Boys",
@@ -1336,23 +1353,6 @@
         {
           "at": "2026-12-17T14:31:09.207Z",
           "price": 1070
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
-      "url": "https://onual.com/urun/glade-cubuklu-oda-kokusu-cherry-bloom-100-ml-40-gun-etkili-p-2845513",
-      "price": 77,
-      "image_url": "https://m.media-amazon.com/images/I/71sm+qwKv2L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:27:49.483Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:27:49.483Z",
-          "price": 77
         }
       ]
     },
