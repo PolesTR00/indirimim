@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T09:22:49.933Z",
+  "updated_at": "2026-12-17T09:25:45.293Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Florex Avantaj Seri Lavanta Kokulu Büzgülü Büyük Boy…",
+      "url": "https://app.hb.biz/UXXxfD81D7jk",
+      "price": 128,
+      "image_url": "https://cdn4.telesco.pe/file/PBtkjzn0WOeGECC70ZEiVmh_YaxiFQYyAdbjgkVxFTV2Tndvx645xo986Ro8haufDgzaL9S4QGWHQujgO_oLKnb4S_XrE4sWI9fSC9ZSLPxXkye4AxHa6OCxaKkuRgL8mHsdRgKZiDBE4R2PxBZsTlhZGbP6_abL9dh6OAQuZUU1r1PxR5z5_XyEsynLo38WdniAJcvdUOmHjTmhKlV8nLG84sLnvlEt8hibV0sje3JzyznSyoOWNjLn7v7tZkdcTYKHfXQYGQn6SPMrH3vYlGSxjcG9sYPMp6WIrZQfbpBgsJdpSopxbPSXtjdMGK2XrOfD3b5Zd2sSDwF2HMhYJg.jpg",
+      "posted_at": "2026-12-17T09:21:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:25:42.275Z",
+      "coupon": {
+        "code": "BOLBOL75",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T09:25:45.287Z",
+          "price": 128
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Florex Avantaj Seri Lavanta Kokulu Büzgülü Büyük Boy…",
@@ -3419,26 +3439,6 @@
         {
           "at": "2026-12-16T13:46:08.287Z",
           "price": 384
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kısmet Zagori 60 Parça Paslanmaz Çelik 12 Kişilik…",
-      "url": "https://app.hb.biz/0PBVMDlVLQaO",
-      "price": 372,
-      "image_url": "https://cdn4.telesco.pe/file/MMHnSvoEuad6BOK9b2Bmv39QsS8zAZHL-NgJMohJATveXYU03yiz_Hc19zbhxFbB7-Bnyx99R6p8IGjXXtOoIAs5rWz3MPC5TDBf5yjn9W0MfzqnK5IE_h8W7P9-gUcCzKYnl32XJvFUraGsmErZVD5cVfaMDyfKy3FtzyrudM0M1hQgW7QoOvElIYRY698030UPWBax6tItqYNt1lBEcVZanVDBtB-N7aUTo-ToY1TgeMrEWZwoZt3Bd-3cLL3NY6IwKbjSAAbAHdWK-iht4EcUVmK2IZRlvRPZOoTkP4kAteWHDUl3m7wwix_lwdgNvWEnOruFS2wYHgHWTaP8xw.jpg",
-      "posted_at": "2026-12-16T13:43:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:46:05.278Z",
-      "coupon": {
-        "code": "SOFRA150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T13:46:08.287Z",
-          "price": 372
         }
       ]
     }
