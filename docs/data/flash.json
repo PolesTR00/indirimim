@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T16:27:49.726Z",
+  "updated_at": "2026-12-17T16:31:10.881Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
+      "price": 379,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
+      "posted_at": "2026-12-10T15:01:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T16:30:57.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T16:31:10.873Z",
+          "price": 379
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
+      "price": 204,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95.jpg",
+      "posted_at": "2026-12-10T15:01:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T16:30:57.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T16:31:10.873Z",
+          "price": 204
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Go Toys Mini Curling Aile Etkileşimi Kutu Oyunu…",
@@ -3412,40 +3446,6 @@
           "price": 550
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Toshiba DW-14F7ME TR 8 Programlı Bulaşık Makinesi",
-      "url": "https://app.hb.biz/fTO3wqletxP4",
-      "price": 19999,
-      "image_url": "https://cdn4.telesco.pe/file/ByV1yen1xefoToCjGva7VHCLSjMQCImu7zi055411IJIit9ufEeWVHJ3gwx1xZR-MjgoxrAdQRPQ1y42sE5uaPXlyfarJtF9lCqdoHAY2cXFMVc2dGy1fuzDiWulENsOiGaUQsGewWmCAvCBRxg784Ef01ZdcPGO99bMTTLYSedd5JLZdR963ruEqXcH7DZVy2BsVYtpDCN2pNr457BwBcmLz1GrWY3FPW1iUWVJN6B_hLPoJ2KoH9SqQv9JmCYzRWNqNajYixC6aV-mxfKFb7C-ZL_bRU40z4p9N4PAGByQ3LdbmZPoL8Lzqz2LZqAL7hSa9Fueo6wgYkvJpu7jGw.jpg",
-      "posted_at": "2026-12-17T08:44:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T08:45:50.464Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T08:45:53.474Z",
-          "price": 19999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Toshiba Dw-14F7Me Tr 8 Programlı Bulaşık Makinesi",
-      "url": "https://onual.com/urun/toshiba-dw-14f7me-w-tr-8-programli-bulasik-makinesi-p-3692390",
-      "price": 19999,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003311604612.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T08:37:49.546Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T08:37:49.546Z",
-          "price": 19999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3607,7 +3607,7 @@
       "text": "Amazon'da Güzellik ve kişisel bakım kategorisinde 500 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-17T16:25:45.997Z"
+      "added_at": "2026-12-17T16:31:07.857Z"
     }
   ]
 }
