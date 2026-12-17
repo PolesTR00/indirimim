@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:37:01.137Z",
+  "updated_at": "2026-12-17T11:46:01.564Z",
   "products": [
     {
       "store": "troy",
@@ -602,8 +602,8 @@
       "url": "https://www.troyestore.com/apple-airtag-leather-loop-saddle-brown_209637",
       "price": 1372,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mx4a2zma-apple-airtag-leather-loop-saddle-brown-637651673431494701.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
