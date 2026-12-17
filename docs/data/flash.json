@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T13:15:58.478Z",
+  "updated_at": "2026-12-17T13:17:49.099Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Peros 1440 Ml Konsantre Yumuşatıcı Mavi Orkide",
+      "url": "https://onual.com/urun/peros-1440-ml-konsantre-yumusatici-mavi-orkide-p-47455",
+      "price": 88,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001405676572.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T13:17:49.099Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T13:17:49.099Z",
+          "price": 88
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Eti Cicibebe Bebek Bisküvisi 1000 G",
@@ -3401,23 +3418,6 @@
         {
           "at": "2026-12-16T18:52:49.157Z",
           "price": 594
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Braun Ipl Silk·expert Pro 5",
-      "url": "https://onual.com/urun/braun-ipl-silk-expert-pro-5-evde-lazerle-tuy-alma-canta-gillette-venus-3-baslik-pl5351-p-3085508",
-      "price": 18599,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001646396154.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T18:32:49.013Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T18:32:49.013Z",
-          "price": 18599
         }
       ]
     }
