@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T16:10:57.220Z",
+  "updated_at": "2026-12-17T16:12:49.590Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aptamil 4 Prebiyotikli Çocuk Devam Sütü 800 Gr",
+      "url": "https://onual.com/urun/aptamil-4-prebiyotikli-cocuk-devam-sutu-800-gr-p-2356286",
+      "price": 574,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002524223203.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T16:12:49.590Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T16:12:49.590Z",
+          "price": 574
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Loobex Şarjlı Beyaz Gürültü Cihazı ve Uyku Arkadaşı",
@@ -1045,23 +1062,6 @@
         {
           "at": "2026-12-17T13:22:51.587Z",
           "price": 18599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Peros 1440 Ml Konsantre Yumuşatıcı Mavi Orkide",
-      "url": "https://onual.com/urun/peros-1440-ml-konsantre-yumusatici-mavi-orkide-p-47455",
-      "price": 88,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001405676572.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T13:17:49.099Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:17:49.099Z",
-          "price": 88
         }
       ]
     },
