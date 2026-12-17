@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T04:05:47.219Z",
+  "updated_at": "2026-12-17T04:07:48.864Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sırma Doğal Maden Suyu 6X1 L",
+      "url": "https://onual.com/urun/sirma-dogal-maden-suyu-6x1-l-p-2426384",
+      "price": 65,
+      "image_url": "https://m.media-amazon.com/images/I/614a-dWNnDL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T04:07:48.864Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T04:07:48.864Z",
+          "price": 65
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sırma Doğal Maden Suyu 6x1 L",
@@ -3424,23 +3441,6 @@
         {
           "at": "2026-12-16T13:05:55.078Z",
           "price": 51
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo IdeaPad Slim 3 i5-13420H 16GB 512GB SSD 15.3\"…",
-      "url": "https://www.amazon.com.tr/dp/B0HCYRY9RW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 33999,
-      "image_url": "https://cdn4.telesco.pe/file/if44U58j7bZkCZdC6nbXQg0KV-tv8778zk7StUBQjFhR1Wcf0PNocalH0YUtVYoH1eh_STkV94r1-jeJVt1BQqZ-UublPcC_w-le9FxF_57R67Zgia7yAYz49iS4cHO2rkJbwrFEGdxwDwx_lrnB8uGUXQBitvgEg0P1pEGTRJ5Xur4dKSoWdFaS5MN4eHpHrXo9AwqBrhZ9HmN4Iz3_UqIGebPrux0Kz5wjNQtucTCtFviQ3HS42WT4oiwk6rFkCqONPi8nYfqi4TnK2rUyxmBrdze0AxYjl6-M8FKGrv2sHSpeUUMPq8bp4ApeEyRk-igiQXDdCqW3cSy0vX_cMw.jpg",
-      "posted_at": "2026-12-16T13:02:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:05:52.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:05:55.078Z",
-          "price": 33999
         }
       ]
     }
