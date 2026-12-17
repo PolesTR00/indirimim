@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T14:37:49.552Z",
+  "updated_at": "2026-12-17T14:40:57.627Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "PUMA Lite Runner TDP Spor AyakkabıUnisex Yetişkin",
+      "url": "https://www.amazon.com.tr/dp/B0GMS7SJN3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1235.01,
+      "image_url": "https://cdn4.telesco.pe/file/QlZiokK-lrfBmepCeMI4lBFXAC-buGMEycG9jqMZP9dRC3Ja8IBIu1TZnPp5OBLuUXRHWAIYcDzDZxzdIzHT4wpLerh_cV1k8aiT3-sjQPi3K2ZTtdduJyY3b7GFlbHvocVeg2339ZwKP9UkRJHR5CxNkJCUT1U1gGsHQyD21hKno6_WvzttCZrrnnd_up_E33HiCd6UTPlussZytoeets0y4BEpFtA8AtplV_q4sPDLL16WOtgFI4ZUn1oign_GPoe-JtTBTdn_OWsQ_mSzGmSnBF-sozt8FBUmijOG8g7-S5Y7NSEvjc2QvdXsJa2cK5k4R0hPydcxAhIU3UFfww.jpg",
+      "posted_at": "2026-12-17T14:37:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T14:40:54.606Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:40:57.618Z",
+          "price": 1235.01
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Hatır Su Hazneli Otomatik Türk Kahve Makinesi…",
@@ -3409,23 +3426,6 @@
           "price": 190.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sirma Doğal Maden Suyu 24x200 ml",
-      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 159.9,
-      "image_url": "https://cdn4.telesco.pe/file/eQKGujJMHXsmrYB1oXZ75mN7CgcR7O-lweN2f5MPT9_EPBIuUfJ2ra91aUgoQpK4fGEYobGiBsMzG0PEh62K1gRj8BrtE2KB3UkWSQRV2u9YvhQFkIm548L40AljsXkS95y_bpKPfwLy3b75xOOrQ66Ib3lK_aB-E4gjQ18b6XVSK9PcIpKzk5RUgIrdVhh5L6T6P0eWsxMZO-vi49sR8gxADlFpF-W7kd8WRGL_q2dpDb6kmqlTc3h24Muj53hRdVXdcFO45dNn1Zs3c21xvV8sfbBkdiQpRWLMUftmAJmn-GOCBYu7oxhA5ISl7qfZ9KwLx5WZ_GE3tThnJxgqUQ.jpg",
-      "posted_at": "2026-12-17T03:47:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T03:51:13.901Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T03:51:16.912Z",
-          "price": 159.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3595,7 +3595,7 @@
       "text": "Amazon'da Güzellik ve kişisel bakım kategorisinde 500 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-17T14:35:44.165Z"
+      "added_at": "2026-12-17T14:40:54.606Z"
     }
   ]
 }
