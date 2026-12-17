@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T17:10:58.709Z",
+  "updated_at": "2026-12-17T17:12:49.680Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Florex Avantaj Seri Lavanta Kokulu Büzgülü Büyük Boy…",
+      "url": "https://onual.com/urun/florex-avantaj-seri-lavanta-kokulu-buzgulu-buyuk-boy-cop-poseti-x-5-rulo-p-3759218",
+      "price": 128,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003204428291.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T17:12:49.680Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T17:12:49.680Z",
+          "price": 128
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcı Orkide 1008…",
+      "url": "https://onual.com/urun/yumos-extra-konsantre-camasir-yumusatici-orkide-1008-ml-42-yikama-p-1708942",
+      "price": 83,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000809908642.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T17:12:49.680Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T17:12:49.680Z",
+          "price": 83
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA MEN Erkek Sprey Deodorant Fresh Active 150…",
@@ -3362,43 +3396,6 @@
         {
           "at": "2026-12-17T09:35:47.410Z",
           "price": 1494.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "U.S. Polo Assn. Erkek Sweatshirt 50315582-VR104",
-      "url": "https://www.amazon.com.tr/dp/B0GMYJBSTH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 612.48,
-      "image_url": "https://cdn4.telesco.pe/file/tsmoz7sMmxm3BaWZdUUx-o9MJ3_asnPPKRm86vKEyFNy8iasx9UzfmTcQ8THu_VRBGCFrPVeM2d9li2skhc3sO6imzUVJtcmk6WDOduTEf-fCLqoc2gmd9AN_wJ6OKEyT-zF2P_rS28DU4as_DmEIvSgfehIjNGAxLwKzu-t6lWlM1ZgKuC_ZIP3Hr9vfj01t24XPUDR24oDl2bOAdRhOlkuGRSvpbnueDRGPnLGZaICvDoj9RPI4VF3ROzE10T5cCle_NxEgJ4bQjscvAniyVUEeJ7nkVWQPEa4gpeUmAU0zXOQ61DTGv4bW5Ut2u5iR9DbkRhVyc07yrI62ylHgw.jpg",
-      "posted_at": "2026-12-17T09:29:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T09:31:07.907Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:31:10.917Z",
-          "price": 612.48
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Dijitsu 58 DQ 33000 58\" 146 Ekran UHD Google Smart…",
-      "url": "https://publicis.link/tek-38063-t9uyo1t",
-      "price": 12157,
-      "image_url": "https://cdn4.telesco.pe/file/qP7tN7nM0CiOFXoSf45-3t5noMf8LVdZYmSecK79-Uaf_Shi8KVmWHJuCqfy6GaWP3xmokmVjh0rOsv6LUgEkCun98c_hNpHOUarZ13qdfng9nqUntRk8nCY7IxdZRwd50B_syjbskQxmylHZJnNUzilblqw_pI8cn4XyQyNP3zvEyal9zdoXoRArhzysX3H9E63D8rtDBQGcf6DpoLhiS1TCLVp0b3gUjP8git-bSY5klqcjC8AdDP6aqluItBPUMgGVNmdgdi_X1HFkGs1fPKMl_QwHnRPArCrqhbkWPPDjvcV2EknqtX3tcY7TxGM-YgM3z9NODciEwzmEgWpqg.jpg",
-      "posted_at": "2026-12-17T09:28:39+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T09:31:04.379Z",
-      "coupon": {
-        "code": null,
-        "text": "Sepette %5 Kuponu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T09:31:10.917Z",
-          "price": 12157
         }
       ]
     }
