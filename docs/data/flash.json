@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T16:25:49.018Z",
+  "updated_at": "2026-12-17T16:27:49.726Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Go Toys Mini Curling Aile Etkileşimi Kutu Oyunu…",
+      "url": "https://onual.com/urun/go-toys-mini-curling-aile-etkilesimi-kutu-oyunu-eglenceli-tasarim-3-yas-icin-sinirsiz-oyuncu-p-3276724",
+      "price": 284,
+      "image_url": "https://productimages.hepsiburada.net/s/518/424-600/110000574197584.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T16:27:49.726Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T16:27:49.726Z",
+          "price": 284
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Rulokat Fındıklı 42G",
@@ -3427,23 +3444,6 @@
         {
           "at": "2026-12-17T08:37:49.546Z",
           "price": 19999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
-      "price": 379,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
-      "posted_at": "2026-12-10T15:01:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T08:05:33.482Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T08:05:43.729Z",
-          "price": 379
         }
       ]
     }
