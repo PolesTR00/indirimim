@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T18:41:21.838Z",
+  "updated_at": "2026-12-17T18:42:49.349Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Star Gold Shape Puslu Koyu Mavi Jean Pantolon…",
+      "url": "https://onual.com/urun/mavi-star-gold-shape-puslu-koyu-mavi-jean-pantolon-101077-90534-p-3759219",
+      "price": 599,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003501523941.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T18:42:49.349Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T18:42:49.349Z",
+          "price": 599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
@@ -3387,26 +3404,6 @@
         {
           "at": "2026-12-17T10:05:45.590Z",
           "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robeve 3x3 Metre Peri LED Kumandalı Perde Asma Kancalı…",
-      "url": "https://app.hb.biz/Kh8PsyaERCg7",
-      "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/L6zuOy9tPWj-_OoSSK9W8GQ4lrPnw9CZNFUOE5ka6F50-WVybs1BnOhjqGZYShib5OFOJ4bSqEy8rc7V2PTLuX39wk1Cc8cGnQvtasXKlbObOvNWWhpd1M6megb4OUmSYVB-M8FRy2GaoboLGBCTe8mCgp3PwsTLrSceCPv7FKfEgkcJtGwWvWd3LzGRLUXbAYFOVK03EomeFYBqiuHCw1a0WaZgDNdLAnGD_apA8MGzANohNIhpbXRTALBWiHkApZJJpuhwlp7gu_XSw1zdIrXjet21tSg9TSVw1jqIgOpyUeMI6_Sy90Yf7XrnbF9vPM3s5v53XLxSIu7f_3aLqA.jpg",
-      "posted_at": "2026-12-17T10:03:53+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T10:05:38.947Z",
-      "coupon": {
-        "code": "YENİYIL150",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T10:05:45.590Z",
-          "price": 199
         }
       ]
     }
