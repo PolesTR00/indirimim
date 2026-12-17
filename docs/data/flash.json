@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:20:59.810Z",
+  "updated_at": "2026-12-17T09:22:49.933Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Florex Avantaj Seri Lavanta Kokulu Büzgülü Büyük Boy…",
+      "url": "https://onual.com/urun/florex-avantaj-seri-lavanta-kokulu-buzgulu-buyuk-boy-cop-poseti-x-5-rulo-p-3759218",
+      "price": 128,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003204428291.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T09:22:49.933Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T09:22:49.933Z",
+          "price": 128
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Monster Watermelon Enerji İçeceği Kutu 12x500 ml",
@@ -3382,23 +3399,6 @@
         {
           "at": "2026-12-16T13:52:49.224Z",
           "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kısmet Zagori 60 Parça Paslanmaz Çelik 12 Kişilik…",
-      "url": "https://onual.com/urun/kismet-zagori-60-parca-paslanmaz-celik-12-kisilik-catal-kasik-takimi-sik-tasarim-p-381186",
-      "price": 372,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002367074299.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T13:47:49.912Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:47:49.912Z",
-          "price": 372
         }
       ]
     },
