@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T12:52:49.405Z",
+  "updated_at": "2026-12-17T12:55:43.899Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Arko Men Cool Tıraş Kremi",
+      "url": "https://www.amazon.com.tr/dp/B0CHB2QXMY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 35.18,
+      "image_url": "https://cdn4.telesco.pe/file/JOktB7FuFt99rWzBlP5nha1wg54WSuzxi1PwmXad3WAgNqI-u4qPfsoMFo8b6ViVXJF_yELP4Pcb5Noa4TiH5bIDCIEjWYpaAvxYC_EFaUjw9Xau6A3Gk0WJK0tbo_tilC9nH2a8CB5goVkPQpFb5Z414Zgkp-tuKlL8wf0_Az8WyiSUQivFWb9MXFRfvehqfUscJY1tZGFqvoJjXH3OrJHjxzrYMxpdWTAXJZq7-CHTIS6-QyohwjjMB0r5AQO4X0q29pGcFYtLRhD7faNmCHTmKawbdX-_2MVybmPQUUhn7ApFAU4FphTxlAndhVFdfQRxBngWB7DwdqRVM9eLuw.jpg",
+      "posted_at": "2026-12-17T12:52:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T12:55:40.880Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:55:43.892Z",
+          "price": 35.18
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Dyson Hushjet Kompakt Hava Temizleyici Siyah",
@@ -3404,23 +3421,6 @@
         {
           "at": "2026-12-16T16:05:48.731Z",
           "price": 1049
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Adidas Adistar Control 3 Unisex Kahverengi Spor…",
-      "url": "https://onual.com/urun/adidas-adistar-control-3-unisex-kahverengi-spor-ayakkabi-hq2723-kahverengi-p-3699383",
-      "price": 2500,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/01/54/14/89/IMG-1345126571589345994.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T16:02:49.515Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T16:02:49.515Z",
-          "price": 2500
         }
       ]
     }
