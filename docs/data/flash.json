@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T14:27:49.483Z",
+  "updated_at": "2026-12-17T14:31:09.213Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Parex Wondero Otomatik Temizlik Seti Yedek Mop Hediyeli",
+      "url": "https://www.amazon.com.tr/dp/B0GK9S41LV?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1070,
+      "image_url": "https://cdn4.telesco.pe/file/Rngg46EFEaQ-Py5Qa3ncsQdr3r1tpQ_3zM93PChuar2TWYqjdSmGxaVRxl4RDtVB04aeC3ExwdCgzeaYEGJMGFsqI2azbMtUtsxkdkkWqtEZkR8Bv9j_mCqn-WogUqry52YlCSrQpOTS6o7AVfkOrig4KnR0j_zDo8f9l24h18KD1Yh_Gb9AptzlD25ryzhXy-lfLqnO6-qQPJTSaX-t-xOLiAxITajP3RbTgeo_scSkA10RcISG91AyWzLV2bDtYdX7u7rg-z9WiFGr8-grw5k3EOdbCJzJiRJm4P8P6l_TxJT-xdBwvwizyeBPaQMcEFZh06DgqymSGfUAPpuhtw.jpg",
+      "posted_at": "2026-12-16T23:09:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T14:31:02.595Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:31:09.207Z",
+          "price": 1070
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 Ml",
@@ -3410,23 +3427,6 @@
         {
           "at": "2026-12-16T23:22:49.426Z",
           "price": 1799
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Parex Wondero Otomatik Temizlik Seti Yedek Mop Hediyeli",
-      "url": "https://onual.com/urun/parex-wondero-otomatik-temizlik-seti-yedek-mop-hediyeli-p-2995441",
-      "price": 1070,
-      "image_url": "https://m.media-amazon.com/images/I/612brFZ2L2L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T23:12:49.459Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T23:12:49.459Z",
-          "price": 1070
         }
       ]
     }
