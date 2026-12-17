@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T19:57:48.914Z",
+  "updated_at": "2026-12-17T20:01:38.176Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nutraxin Magnesium Complex Gıda Takviyesi",
+      "url": "https://www.amazon.com.tr/dp/B0BX424G1Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 239.2,
+      "image_url": "https://cdn4.telesco.pe/file/KVmSPaJj1agsbiWBktcUxitiHVH9LkF0IsoJXo1bEq2280__w9hw0YoRGdxFs34gKEqIVAwTVWAImE2CDAub1W2GHgaKEr3_Z1jMD8o9ryKrS1hlnBG7jORiVFwqL5ov_c02vysRNTd5zPJ7OjhHjO4kGsBgUdw4DtTvO6gqusUW98UBBNvZa_RUju45UnTe0Qf49JSmuALfdvEXqDwXwdxkqu4l823rSPUSFA9g2NvrWJEvl-aFMNa2Wld3mhCzPOjdrHddOqO3ZJ0sGFM-VLWnmR5oXG6k0VJSlGooyzfu16tfPNLuCKt3-x1co0XgwdNHG3RGYOHLsuiqpGGTaw.jpg",
+      "posted_at": "2026-12-17T20:00:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T20:01:35.161Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T20:01:38.171Z",
+          "price": 239.2
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Og Natural Organik Kayısı Püresi 100 Gr",
@@ -3387,23 +3404,6 @@
         {
           "at": "2026-12-17T10:12:09.145Z",
           "price": 1068.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Touch ID özellikli ve Sayısal Tuş Takımlı Magic…",
-      "url": "https://www.amazon.com.tr/dp/B0DL75JX5Y?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4759,
-      "image_url": "https://cdn4.telesco.pe/file/qWgIvwNai3izcIdCda-FRwhnw6xksmW7ayMHm0Z5dLtfe3TFxpUNNpoLvNRh0IAQcmdaqpXtTSJbZ8fJ3fNWgD_3e18ItlDfZN0P-ArW1rQ8UfmsMtzN09OlKY8ljZWoxb9HkXaKG1FbtD9deLntLTr3gxZfb5UKESEMqsxsuBeGa_7JFBktEqdPBvLsGFT5LVMr4J3U9F4JjPvtybPc4YO2ZuDb3tQpTEiYg-AJCdxuKOPm-hRaYKqDNwGQ0VWBUu76CxXaP4vR2Q1-2voyfivUAOFYCHJC70pNs9vhDoX14Pqfbs8R09EpQyEgajonebMYiWeex-e28Kmm0cT_rA.jpg",
-      "posted_at": "2026-12-16T14:48:21+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T10:12:02.848Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T10:12:09.145Z",
-          "price": 4759
         }
       ]
     }
