@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T14:32:49.671Z",
+  "updated_at": "2026-12-17T14:35:47.182Z",
   "deals": [
+    {
+      "store": "firsatz",
+      "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 24oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0FQK15X83?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1399,
+      "image_url": "https://cdn4.telesco.pe/file/YJbTtRaBPuJx3cZlX74VnQDodCqa5wcQLvu5icPSd4vJ09SE0gLmC7yhcnduhlJA79iCp3LDxeD3Tfj-FviTj7eALesADZaJgxgOcgxH29BrfENul2ZlSqd634iyHwdY0EB1uJltO_V282OQp0K86Rn1MoJHHhWJIk-2YG69LbpNExd8yoI1iNs1qj72Mw-Qn60zzToMmWuWMutKGZmRvYwhqbbMoy5pTageH02YCJ3wTiDfXN05MzAox0NxqebUMC5Qbatausce_QZ_UPLNkdqZBcbMd-aClpo5PwTcs2rGAt9ILYY2Gti0nWri5xh78kPiZfJwf-cFlmUvBnSIrg.jpg",
+      "posted_at": "2026-12-17T14:33:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T14:35:44.165Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:35:47.177Z",
+          "price": 1399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Iceflow Aerolight Flip Straw 2.0 24Oz Pipetli…",
@@ -3409,23 +3426,6 @@
           "price": 106.24
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SCHONER 7.5kw Taşınabilir Elektrikli Araç Şarj…",
-      "url": "https://www.amazon.com.tr/dp/B0H4NB753C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 9999,
-      "image_url": "https://cdn4.telesco.pe/file/cjcNKhTzWz-gSZ5I8ffXgEDoov8doheQVjSV6ClGWo_FEJSSJFEvKtZR2SKfsZ8J8Rr73e4d2z7EZbUbDgQFDuAfLgFXN-AN5gratEg_QqjQrrkjPgUiF1xeAPRrSux4zEd1TpNVmQ7LhyKJgXTMHiefbngPxbjPH_JQqFV_CIXUAwBGwT5b-_P9yMpGUMwQ6f859-wm7aNOgwnQh9cyOtWIJCSfKRaHcoqGEV5DFsiUZNOZClhhK7m9NaUyWiRJzQD6FjV5X-wf4vw8eLz9BkXyRDu5atn3kx_5nAetPxp7MbeqLfu4-VN9TACe9d4Mp42NWcxFA8sg2YiHlWJEBg.jpg",
-      "posted_at": "2026-12-17T03:48:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T03:51:13.901Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T03:51:16.912Z",
-          "price": 9999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3588,6 +3588,14 @@
       "url": "https://app.hb.biz/2InivqFnvafR",
       "source": "telegram:firsatz",
       "added_at": "2026-12-16T14:45:55.089Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "GUZELSIN100",
+      "text": "Amazon'da Güzellik ve kişisel bakım kategorisinde 500 TL'ye 100 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T14:35:44.165Z"
     }
   ]
 }
