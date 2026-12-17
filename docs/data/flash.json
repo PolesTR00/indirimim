@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T20:50:54.952Z",
+  "updated_at": "2026-12-17T20:52:48.984Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tudors Erkek Relax Fit Rahat Kesim Çift Cep Denim…",
+      "url": "https://onual.com/urun/tudors-erkek-relax-fit-rahat-kesim-cift-cep-denim-siyah-kot-mont-gomlek-p-3759233",
+      "price": 637,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002990272644.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T20:52:48.984Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T20:52:48.984Z",
+          "price": 637
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nutraxin Magnesium Complex Gıda Takviyesi",
@@ -1336,23 +1353,6 @@
         {
           "at": "2026-12-17T14:27:49.483Z",
           "price": 9999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Likit Elektrik Makine Ve 45 Gece Yedek",
-      "url": "https://onual.com/urun/raid-likit-elektrik-makine-ve-45-gece-yedek-sivrisineklere-karsi-p-158508",
-      "price": 106,
-      "image_url": "https://m.media-amazon.com/images/I/81HJbFhtokS._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T14:27:49.483Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:27:49.483Z",
-          "price": 106
         }
       ]
     },
