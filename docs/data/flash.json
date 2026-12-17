@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T08:01:18.936Z",
+  "updated_at": "2026-12-17T08:02:49.545Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Go Toys Mini Curling Aile Etkileşimi Kutu Oyunu…",
+      "url": "https://onual.com/urun/go-toys-mini-curling-aile-etkilesimi-kutu-oyunu-eglenceli-tasarim-3-yas-icin-sinirsiz-oyuncu-p-3276724",
+      "price": 284,
+      "image_url": "https://productimages.hepsiburada.net/s/518/424-600/110000574197584.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T08:02:49.545Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T08:02:49.545Z",
+          "price": 284
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
@@ -292,23 +309,6 @@
         {
           "at": "2026-12-17T04:05:47.211Z",
           "price": 65
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aptamil 3 Prebiyotikli Devam Sütü 800 Gr",
-      "url": "https://onual.com/urun/aptamil-3-prebiyotikli-devam-sutu-800-gr-p-2292929",
-      "price": 699,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002524223185.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T04:02:48.735Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T04:02:48.735Z",
-          "price": 699
         }
       ]
     },
