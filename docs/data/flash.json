@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T16:05:46.280Z",
+  "updated_at": "2026-12-17T16:07:50.005Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Loobex Şarjlı Beyaz Gürültü Cihazı Ve Uyku Arkadaşı",
+      "url": "https://onual.com/urun/loobex-sarjli-beyaz-gurultu-cihazi-ve-uyku-arkadasi-anne-kalp-atisi-kayitli-20-sesli-gece-lambali-p-2218145",
+      "price": 989,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000832844301.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T16:07:50.005Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T16:07:50.005Z",
+          "price": 989
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 G",
@@ -1005,23 +1022,6 @@
         {
           "at": "2026-12-17T13:17:49.099Z",
           "price": 88
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Eti Cicibebe Bebek Bisküvisi 1000 G",
-      "url": "https://onual.com/urun/eti-cicibebe-bebek-biskuvisi-1000-g-p-1642091",
-      "price": 98,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001165754610.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T13:12:49.053Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:12:49.053Z",
-          "price": 98
         }
       ]
     },
