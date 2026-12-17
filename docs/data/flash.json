@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T11:45:52.118Z",
+  "updated_at": "2026-12-17T11:47:49.058Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-yesil-shale-paslanmaz-p-2039426",
+      "price": 1199,
+      "image_url": "https://m.media-amazon.com/images/I/511zSliGinL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T11:47:49.058Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:47:49.058Z",
+          "price": 1199
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Stanley The Aerolight Transit Mug 16Oz Termos 0.47…",
+      "url": "https://onual.com/urun/stanley-the-aerolight-transit-mug-16oz-termos-0-47-litre-kiraz-cicegi-cherry-blossom-paslanmaz-celik-p-2448217",
+      "price": 961,
+      "image_url": "https://m.media-amazon.com/images/I/41E3G7XAEHL._AC_SL1200_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T11:47:49.058Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T11:47:49.058Z",
+          "price": 961
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
@@ -442,23 +476,6 @@
       ]
     },
     {
-      "store": "Teknosa",
-      "title": "Apple Mgn03Tu/A 12W Usb Güç Adaptörü",
-      "url": "https://onual.com/urun/apple-mgn03tu-a-12w-usb-guc-adaptoru-p-2105737",
-      "price": 129,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/300/300/productimage/125049066/125049066_0_MC/49832420.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T09:42:49.864Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:42:49.864Z",
-          "price": 129
-        }
-      ]
-    },
-    {
       "store": "Amazon",
       "title": "Canon EOS R10 RF-S 18-45 mm IS STM Kit Fotoğraf…",
       "url": "https://www.amazon.com.tr/dp/B0B88KB624?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
@@ -489,23 +506,6 @@
         {
           "at": "2026-12-17T09:40:56.025Z",
           "price": 1829.9
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Hp 680 Comfort Çift Modlu Siyah Klavye Ve Fare",
-      "url": "https://onual.com/urun/hp-680-comfort-cift-modlu-siyah-klavye-ve-fare-p-3046331",
-      "price": 2239,
-      "image_url": "https://reimg-teknosa-cloud-prod.mncdn.com/mnresize/600/600/productimage/125349967/125349967_0_MC/110480552.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T09:37:49.765Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:37:49.765Z",
-          "price": 2239
         }
       ]
     },
