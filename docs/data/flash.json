@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T17:52:49.825Z",
+  "updated_at": "2026-12-17T17:55:43.659Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Koroplast Çok Amaçlı 100lü Islak Havlu",
+      "url": "https://www.amazon.com.tr/dp/B0F6V8RR4Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 91.49,
+      "image_url": "https://cdn4.telesco.pe/file/Ek_dWZyBZqAzHWouAoo9rH3zw9-RVdRhJO5NGDYjmRApKrdz6rhkKjHI1fR3-adrPdrb3vTSzc_SMlxDt3CLH7SEinlv04tGDYE0L_Z8eBPwRP_pTqjfyt9NRUWizQ-QyXhaJFTNKgaEsWBB5SWdrcHHGtmVI6o9ED6cQqVC25QqL78qC0GTfU9lFXv1gpN1vGEdugjOGGgIxlhhQfATotnq4E9xxBvKNblZAgMJo3uU0j1Wexz6vLpZemSxDrgkevwD2wFq-DG_nJhhjwajAzGBJQy4HjDNNMjVWUFxS-DHfJq9_snKduAwhPwBu5_CBDCEDiJFFvVFV6AaQy5L5A.jpg",
+      "posted_at": "2026-12-17T17:53:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T17:55:40.645Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T17:55:43.653Z",
+          "price": 91.49
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Farmanow Omega 3 Balık Yağı",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-17T09:51:02.783Z",
           "price": 1539.3
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Solo Peçete 100'lü",
-      "url": "https://www.amazon.com.tr/dp/B00IENZVO0?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 59.95,
-      "image_url": "https://cdn4.telesco.pe/file/eyQEVTsvivEl-rfbRusq5flgPw41GAA-93PqUmg6JBWQPNufHxp3bbLzWW27shNp_kRk5o0ZDm9S11qjv62h3hGYvt16rWS1-5JxKf24RYF7ZGpdC5bSwqhy1HVIqvAEtLXPXXz_uMQwSq3q-PnBhpZQZg2quD09tQh56J3P1KA8R0QTDR4CFJ4wPlFXHm7THeZiNm2vINl8rQwZHQgMT2MtHhIY2oqDj7UBVWe4Hgq6c6vQ0Wk9bCJ1FYHh4djUiGA4PQvuuD__7rfSjtHtGCXuatz9qI4UXw98jo5zaCxkAK2p1G-VkyLQ7424VncrG68c58wIdm1rZcOH4cQw-A.jpg",
-      "posted_at": "2026-12-17T09:50:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T09:50:59.774Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T09:51:02.783Z",
-          "price": 59.95
         }
       ]
     }
