@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T13:21:02.866Z",
+  "updated_at": "2026-12-17T13:22:51.587Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Braun Ipl Silk·expert Pro 5",
+      "url": "https://onual.com/urun/braun-ipl-silk-expert-pro-5-evde-lazerle-tuy-alma-canta-gillette-venus-3-baslik-pl5351-p-3085508",
+      "price": 18599,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001646396154.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T13:22:51.587Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T13:22:51.587Z",
+          "price": 18599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Peros 1440 Ml Konsantre Yumuşatıcı Mavi Orkide",
@@ -3401,23 +3418,6 @@
         {
           "at": "2026-12-16T19:17:49.069Z",
           "price": 279
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Twn Acı Kahve Polar Eldiven Atki Bere Set",
-      "url": "https://onual.com/urun/twn-aci-kahve-polar-eldiven-atki-bere-set-p-3757155",
-      "price": 594,
-      "image_url": "https://cdn.dsmcdn.com/ty2020/prod/QC_PREP/20261116/15/fde2bbb1-3554-3287-905b-03274c72807f/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T18:52:49.157Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T18:52:49.157Z",
-          "price": 594
         }
       ]
     }
