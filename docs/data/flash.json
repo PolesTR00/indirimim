@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T09:12:49.610Z",
+  "updated_at": "2026-12-17T09:15:51.663Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Palamidas 3 Lt Özel Harman Soğuk Sıkım Natürel Sızma…",
+      "url": "https://www.amazon.com.tr/dp/B0C34L9DWR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 870,
+      "image_url": "https://cdn4.telesco.pe/file/Bdh2qh3CloaDABa6bfWIYAkwSbaC_89PVjk-TgNnMb133CRagdmCYVNGIM44Jvm20KRH3vFmVyC5tCeyzNcQguiXDUXxLFUM2ez1rOEvlwEcu_7K_APFaWynr60DQ_iyQzIzr7ijt0JBmTns1UPYdvqd7WDIOwrsi6_YQ3CcIrm3G2B5RYFXsG5zewEIoplzIyNn6rxSTS3cTocbFYhpcGhUgxDPd9Gt9XwPDiHdmZJax_Z8WJ2RO-Qxa3_Q9V7JjIU962lUk7FU5iq_xfmif8zATJAT3UuNcMmK1rMOU7WMtA45ypHuiJ-pXyr6usKNLuZjpF5jEh-5djUygPnr5g.jpg",
+      "posted_at": "2026-12-17T09:15:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T09:15:48.644Z",
+      "coupon": {
+        "code": null,
+        "text": "100 TL indirim kuponunu uygulayın"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T09:15:51.657Z",
+          "price": 870
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcı Orkide 1008…",
@@ -3416,26 +3436,6 @@
         {
           "at": "2026-12-16T13:35:45.533Z",
           "price": 26.92
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Preo PR-85 HV Şarjlı El Süpürgesi",
-      "url": "https://publicis.link/tek-38063-009gv2w",
-      "price": 377,
-      "image_url": "https://cdn4.telesco.pe/file/JPXCv6OViVL5pKaZUYGMK4me9VKK5L_XGPXPHE28EwpIZv-OuZxgobK9F1uL-i9duV1U8MpPVmX-eALVcAwTHbdXatFIzJ9ipxDcbnzpudvpTfscPfksrOWRKUA4KQWjmhQs3_IYECWkG5CIocYO4hfJTqZHUrbtSG1L5DEFORUCJY6PbZJJt03ZZjGJxit6VIoOqHvyWdLAV_-FhHsLZvDYpYqDTwSBMsrk_kzdzI3FTNp7UL01hBEVVmtAG12F4NeW2gOidjJIhSyYYQ-NzmGoOx3uYixGNt_zPoA1a6kw8_2pSrCEGxtLNYzJ9vV0gjWkXOQhAOBojfxl3-NdQA.jpg",
-      "posted_at": "2026-12-15T15:00:12+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T13:25:37.565Z",
-      "coupon": {
-        "code": null,
-        "text": "Sepette %5 kuponu kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-16T13:25:43.983Z",
-          "price": 377
         }
       ]
     }
