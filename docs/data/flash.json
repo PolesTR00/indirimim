@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-17T03:57:49.061Z",
+  "updated_at": "2026-12-17T04:01:20.953Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Pro 3D White Hafif Nane Diş Macunu 75 ml",
+      "url": "https://www.amazon.com.tr/dp/B0GV3N134H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 87.2,
+      "image_url": "https://cdn4.telesco.pe/file/cKmxnpIB6d7-Vapz5hiHZZtmLw3djAApd4JHakGBXzKy5SVCIJCPqZLZnK0DJ17yXl-pUGzjIkPiPHJvhDU7CQvh113SmIsFbOJumnSijMzrL5iReUawAGdDXpm711siIhl7GUgrm_LKerHvWcixjlA6z05gI99Q4xfGgewZ99tMakOs5pz2PI2ZKOiFO4skc1uTMkoQ_5X_MHLBzWitBHectsreqbHkxLLYMsxYbSTgJTdqlVTkB_Kx4mVeJ3q6nreCkchtXt6ztpdU_90yBuJkiXm4b-o5g6pfdwJowmEdyFhfFlgoQooDYKevLGZHOQNd6YAk45YGG2vJES91iw.jpg",
+      "posted_at": "2026-12-17T03:55:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T04:01:17.939Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T04:01:20.948Z",
+          "price": 87.2
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Orkid Maxi Hijyenik Ped Extra Gece 7 Adet",
+      "url": "https://www.amazon.com.tr/dp/B086DT1Q9S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 45.56,
+      "image_url": "https://cdn4.telesco.pe/file/ImQDraCtBrI9mtXo2bxdzkAXOAsKfMqtaWBq5uG-qo6eIyMfFReRIH2hlRXh8803FUFByBQlz_-218G6UTQPNGlH0CY7iDWeeJGRI2vVLkHepRSqa06wXdHU2WYsS6x30M9p9zeUqz3q7U71mJ7f6U2TCN4eFMZCe9PJ6D0pNiSIwDg28NHhLE860cNpEi2d53j_5olO47R444Ut8a6r59tFQdhQriGnLBF9W30PRZNYoEgIPuYP0mevgbcSP4hWhwjHnpZNWrgS_pvaDuUI2i78R0KyvrschuiJFPWKAzJ2tqgg_uEB-r6sTU7k37suB76C8CrgRQTOWh8dkhoxJQ.jpg",
+      "posted_at": "2026-12-17T03:56:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T04:01:17.939Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T04:01:20.948Z",
+          "price": 45.56
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T04:01:10.657Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T04:01:20.948Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Pazarama",
       "title": "5 Lt Avilo Soğuk Sıkım Natürel Sızma Zeytinyağı",
@@ -3385,57 +3436,6 @@
         {
           "at": "2026-12-16T13:02:49.080Z",
           "price": 65
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aptamil 3 Prebiyotikli Devam Sütü 800 Gr",
-      "url": "https://onual.com/urun/aptamil-3-prebiyotikli-devam-sutu-800-gr-p-2292929",
-      "price": 699,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002524223185.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T13:02:49.080Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:02:49.080Z",
-          "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Karışık Orman Meyveli Aromalı Soğuk Çay…",
-      "url": "https://www.amazon.com.tr/dp/B0G2KJNWV5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 48.17,
-      "image_url": "https://cdn4.telesco.pe/file/IqIM56LAGXu6xVfHCSl5JnXUnCacjzjFwwv22be29EUtUvweMP--49NfhHukBdyhns65IfOD-53LB46uttb651fkgd0v6Vb2m1lVktIXrKDfPnAMhCfHoZKPLlkAFtoJ3veUSfnBrn8IhhtCdJRcjxPoo9VKt1ICIFvs8hee3LYdX4sRg4MNl8HwWdXwqwqgcBFbZjH-IN3LYVhimYOAQKYdHWlOONqSYixG7sVugSaw1UkUhMsRAdXk1dAY42FopSP0KVjZMI0djFGfeUTmYeV2ecjQEuD60d9OyJyEST3DFg0xsEcCETFmxTUam37nxxadUnsSQV87QnII7tiC9A.jpg",
-      "posted_at": "2026-12-16T13:00:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:01:24.867Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:01:27.880Z",
-          "price": 48.17
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pronto Uzman Bakım Ahşap Ve Lamine Yüzey Temizleyici",
-      "url": "https://onual.com/urun/pronto-uzman-bakim-ahsap-ve-lamine-yuzey-temizleyici-1-x-750-ml-p-295418",
-      "price": 96,
-      "image_url": "https://m.media-amazon.com/images/I/81D4tPpq8wS._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T12:52:49.083Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T12:52:49.083Z",
-          "price": 96
         }
       ]
     }
