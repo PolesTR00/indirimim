@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T13:01:24.535Z",
+  "updated_at": "2026-12-17T13:02:49.318Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Serays Moda Siyah Ve Beyaz Kız/Erkek Çocuk Sweatshirt",
+      "url": "https://onual.com/urun/serays-moda-siyah-ve-beyaz-kiz-erkek-cocuk-sweatshirt-p-3536999",
+      "price": 399,
+      "image_url": "https://cdn.dsmcdn.com/ty1002/product/media/images/prod/SPM/PIM/20230923/23/da508e57-1ccc-3692-bb55-d80a2f9c91b5/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T13:02:49.318Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T13:02:49.318Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY The Aerolight Transit Mug 20oz Termos 0.60…",
@@ -338,23 +355,6 @@
         {
           "at": "2026-12-17T12:42:51.149Z",
           "price": 32499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Shark Stainstriker",
-      "url": "https://onual.com/urun/shark-stainstriker-pet-baslikli-koltuk-yikama-ve-leke-cikarma-makinesi-px200eut-boru-temizleme-p-2496460",
-      "price": 5424,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000941088519.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:42:51.149Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:42:51.149Z",
-          "price": 5424
         }
       ]
     },
