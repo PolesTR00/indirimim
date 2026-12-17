@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-17T12:40:56.614Z",
+  "updated_at": "2026-12-17T12:42:51.149Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin Magsafe Şarj Cihazı",
+      "url": "https://onual.com/urun/belkin-magsafe-sarj-cihazi-boostcharge-3u-1-arada-manyetik-katlanabilir-sarj-aleti-qi2-15w-kaymaz-p-2390135",
+      "price": 1919,
+      "image_url": "https://m.media-amazon.com/images/I/61NOKDqF7gL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:42:51.149Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:42:51.149Z",
+          "price": 1919
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "U.s. Polo Assn. Erkek Mor Sweatshirt 50313782-Vr038",
+      "url": "https://onual.com/urun/u-s-polo-assn-erkek-mor-sweatshirt-50313782-vr038-p-3759221",
+      "price": 460,
+      "image_url": "https://m.media-amazon.com/images/I/71NNKR0UlzL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:42:51.149Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:42:51.149Z",
+          "price": 460
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lipton Yellow Label Demlik Poşet Siyah Çayı",
+      "url": "https://onual.com/urun/lipton-yellow-label-demlik-poset-siyah-cayi-1x-76-8-gr-p-3475927",
+      "price": 67,
+      "image_url": "https://m.media-amazon.com/images/I/610qEis7HsL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:42:51.149Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:42:51.149Z",
+          "price": 67
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nesquik Nestlé Kitkat Duo Bar",
+      "url": "https://onual.com/urun/nesquik-nestl-kitkat-duo-bar-38-g-x-12-p-1659750",
+      "price": 188,
+      "image_url": "https://m.media-amazon.com/images/I/81e4XEZlNPL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:42:51.149Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:42:51.149Z",
+          "price": 188
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
+      "url": "https://onual.com/urun/dreame-x40-ultra-robot-supurge-beyaz-12-000pa-emis-gucu-p-2107896",
+      "price": 26999,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001790379051.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:42:51.149Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:42:51.149Z",
+          "price": 26999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
+      "url": "https://onual.com/urun/roborock-qrevo-l-pro-akilli-robot-supurge-18-500-pa-beyaz-p-3180529",
+      "price": 32499,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001653076546.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:42:51.149Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:42:51.149Z",
+          "price": 32499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Shark Stainstriker",
+      "url": "https://onual.com/urun/shark-stainstriker-pet-baslikli-koltuk-yikama-ve-leke-cikarma-makinesi-px200eut-boru-temizleme-p-2496460",
+      "price": 5424,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000941088519.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T12:42:51.149Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:42:51.149Z",
+          "price": 5424
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Doğu Karadeniz Dökme Çay",
@@ -1113,23 +1232,6 @@
         {
           "at": "2026-12-17T12:01:19.705Z",
           "price": 980
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jbl Quantum 360,Gaming Kulaklık,Yeşil",
-      "url": "https://onual.com/urun/jbl-quantum-360-gaming-kulaklik-yesil-p-2079233",
-      "price": 1469,
-      "image_url": "https://m.media-amazon.com/images/I/61+Hrm54h3L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T11:57:52.251Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T11:57:52.251Z",
-          "price": 1469
         }
       ]
     },
@@ -3325,111 +3427,6 @@
         {
           "at": "2026-12-16T15:40:49.486Z",
           "price": 399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
-      "url": "https://yakaladin.com/firsat.php?id=20261214094712-2d72a3b2",
-      "price": 3499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214094712-2d72a3b2.jpg",
-      "posted_at": "2026-12-14T09:47:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T15:35:36.848Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:35:49.593Z",
-          "price": 3499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261206184947-61000c7e",
-      "price": 224,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206184947-61000c7e.jpg",
-      "posted_at": "2026-12-06T18:49:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T15:35:36.848Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:35:49.593Z",
-          "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Faber-Castell Pastel Okul Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261206161806-b6acf982",
-      "price": 478,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206161806-b6acf982.jpg",
-      "posted_at": "2026-12-06T16:18:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T15:35:36.848Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:35:49.593Z",
-          "price": 478
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0.jpg",
-      "posted_at": "2026-12-06T12:30:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-16T15:35:36.848Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:35:49.593Z",
-          "price": 664
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson R2 Nurovi Islak ve Kuru Temizleme Özellikli…",
-      "url": "https://app.hb.biz/9W5idCdEvRsu",
-      "price": 23499,
-      "image_url": "https://cdn4.telesco.pe/file/F8qNziTtlYvwjEpewYQL-ZHvdsRLafanK8gSo_AECkP_FyAZvKF9umDkP5XFbDwhW8NsQG7IoKWKz8EbuN1pjvAYxnx708aNKXgNxoQzepymPWsnnZUulSjJ2uovp1JlQJLJwM1_A_ivnVhMT71KXZwAau32dTyUXiLrwUw4lkqRUZ0ep8jH3Lg8JJ_ElpgrSOkzvmdY1Th4DH6xgMIRpqCCkW8S9ek42BWspVxRMvWgNZZtidvnusaycJo02673r03aNgMKHdXC0P7gpjYl1c0zkdgHa_-ugQIfuLZ3BSyBy6ByjIEejGp8r8nQZAeUnIAw1ZUhaYFbiWG69iXRPw.jpg",
-      "posted_at": "2026-12-16T15:28:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T15:31:26.367Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:31:29.377Z",
-          "price": 23499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame D30 Ultra Robot Süpürge Beyaz",
-      "url": "https://app.hb.biz/TtQ6c7me8p42",
-      "price": 25499,
-      "image_url": "https://cdn4.telesco.pe/file/bBdZGGSGmxElUHKfa7XYb7J4my6lkfpflSnnJ01R_lWxyaii0_uP5aUPAmocENFqkjI43feerfKxL1KMwdCcnVjAPXIYhyQ5L2H3Vy9erjLRUJKJZ6M2K0Jp3irMlkqiMOQz8AX-PBtS5ALUe_IxEYI81TTQ1-TMc8gOCds_pz_jaH8XZZ0xBjI6ayZRgqdyP43F7YKeam7OT5zjPCW8i1mVWKcU6zd1ETcb4f5cskLSKUwkLAcgXNaZjI_4d-b4Ga9_VRUjKgDbiuXmrL41IwnFXwHkuva44ciJpGPClA-OXpfpvq1Biyy-SqtGGyW92Y8Wkxz8RkeVd7tAFNyxqQ.jpg",
-      "posted_at": "2026-12-16T15:29:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T15:31:26.367Z",
-      "coupon": {
-        "code": "ROBOT1500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-16T15:31:29.377Z",
-          "price": 25499
         }
       ]
     }
