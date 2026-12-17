@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T15:31:15.194Z",
+  "updated_at": "2026-12-17T15:32:49.540Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Dekoratif Asılabilir Kağıt Havlu",
+      "url": "https://onual.com/urun/solo-dekoratif-asilabilir-kagit-havlu-p-3516059",
+      "price": 84,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002005342877.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T15:32:49.540Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:32:49.540Z",
+          "price": 84
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Marateks Granit Döküm Izgara Tavası Çift Taraflı Tava…",
@@ -670,23 +687,6 @@
         {
           "at": "2026-12-17T13:07:49.032Z",
           "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley The Aerolight Transit Mug 20Oz Termos 0.60…",
-      "url": "https://onual.com/urun/stanley-the-aerolight-transit-mug-20oz-termos-0-60-litre-pembe-kuvars-rose-quartz-paslanmaz-celik-p-2448411",
-      "price": 1049,
-      "image_url": "https://m.media-amazon.com/images/I/41qCr+JftbL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T13:07:49.032Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:07:49.032Z",
-          "price": 1049
         }
       ]
     },
