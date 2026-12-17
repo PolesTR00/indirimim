@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T07:32:49.469Z",
+  "updated_at": "2026-12-17T07:35:45.737Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Duru Fresh Sensations Çiçek Tazeliği Kalıp Sabun 150 gr",
+      "url": "https://www.amazon.com.tr/dp/B081814PHY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 40,
+      "image_url": "https://cdn4.telesco.pe/file/mVpEacJG1lhzYPaOD5IRz2fNP7v_U47KrZTkN5MIFP7NCBTM3BhWVDab880KAUWr-wp0ZwG8enxZdcKgT0QKW2GfaH_IfHB_33nRn7G_LrTu-tmwFcgpztJa5eQQBPATJH4qbxqs791268C340ybbsv4lqtv8GByiSxVZ9nyMzcUl7PmyYZ3724JzPfGokj1A66KotQJQBloEJzN1AOM1CflTFa3xao41ZM0D3ooUiU8FWyQnXoYobrc-vNS7B4wy_h3DXlYQPKKCfL0XtAdXGKJ_5Z0ai-QbT4xpakJtfrwSWSolKuedOVGZWkueFzHb5wyarBuBWa5EkP8EjiaQg.jpg",
+      "posted_at": "2026-12-17T07:33:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T07:35:42.724Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T07:35:45.731Z",
+          "price": 40
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics 2'Li Paket Pamuklu Standart Fit…",
@@ -3424,23 +3441,6 @@
       "added_at": "2026-12-16T13:08:17.351Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma Doğal Maden Suyu 6x1 L",
-      "url": "https://www.amazon.com.tr/dp/B0DNNQBRJJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 65,
-      "image_url": "https://cdn4.telesco.pe/file/kXaAg-qK9LGa15d8S06RlmStKudAv8sThARdiadK4ja9um8HAh0QneKdpm6WzoIZ3zyoGwEgTsVtDha3xGiIR_JsLfV7Iz-JREPJ4pdn7tMWXaEznJPyEU2uXpj4wUjHfza-fNcH6McpVF312ceItuHvm_OuQtNFy9IXGdEK95HVeKdoLNI6u1e16uRi3V0CPrgklAXed_u4I77m9F20zKjT7yfPLMvfBnjQaP8gHxyJGGWDHnXRHc71kjCkbwacAzStwaOHHnrsMxZiS_scrtIEWBgP__ugm7VPAkY_pYHFUX06NkSES4ldpfv_hIiqSDwufKM7Jil0Ok_MlmS88g.jpg",
-      "posted_at": "2026-12-16T13:00:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T13:05:52.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:05:55.078Z",
-          "price": 65
-        }
-      ]
     }
   ],
   "coupons": [
