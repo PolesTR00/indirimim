@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:36:15.145Z",
+  "updated_at": "2026-12-17T10:45:58.378Z",
   "products": [
     {
       "store": "troy",
@@ -30,8 +30,8 @@
       "url": "https://www.troyestore.com/teshir-macbook-pro-14-inc-m5-cip-10-cekirdekli-cpu-10-cekirdekli-gpu-16gb-bellek-512gb-ssd-uzay-siyahi_219285",
       "price": 83999,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mde04tua-14-inch-macbook-pro-apple-m5-chip-with-10-core-cp-638962137824345951.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
+      "availability": "IN_STOCK",
+      "cart_active": true,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
