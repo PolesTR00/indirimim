@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T12:35:52.610Z",
+  "updated_at": "2026-12-17T12:40:56.614Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 297,
+      "image_url": "https://cdn4.telesco.pe/file/D_KnLFw1Bz9yzBWotSPKdP--IB5Frj-UpG6bQsNDBNJgKioOxptK5SJMzLoudwcwNO4ZlCjLzCdRttfSGTb6DEf_9FQsXnZLNz5JA64BbdxJtzjVa-jQEjgA4MXfPhRJ0KJO1KI4480ujD1t7nNrXU6635qB6O5eogpYo6o4RFvctx04unTO_Xr6kQ2hAxBZlC5Zg5FFdmzCGmGGjiKGbvld0cMIBBKV_TK4sb_q7TH_UvxqIk6u9rZlamyW9YIowTAP2rkWwOV3kKiqLssF6tNnmAZHHGoj9yfVw2zJjUoYeQx8X6Y3kpN6opwLV1Jc3pEBq70DvJYoKtMsY0ynEQ.jpg",
+      "posted_at": "2026-12-17T12:39:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T12:40:50.145Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T12:40:56.609Z",
+          "price": 297
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NESCAFÉ Milky Ice Original 24'lü Paket",
@@ -3413,23 +3430,6 @@
         {
           "at": "2026-12-16T15:31:29.377Z",
           "price": 25499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Cook Kokulu Çöp Torbası",
-      "url": "https://www.amazon.com.tr/dp/B07P5Z95W7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 36.63,
-      "image_url": "https://cdn4.telesco.pe/file/ryAt9F_7UIPdcTTins-apOihqDT8gtGOeJbSoQ3FL8zbjIp7Acho7b1pRjB_THL3VTZNGX8uAF2CRXWCkFEGja-aj5XaaNQp2oScbZvAIsF9jo6SoZ_ZiYUE-tXz5Qw8ccDVv0INQNnBJvnRUuAr6WiuMDPRGfP9mB5l7CkOzJQDMGKGLVBuYMk01cJmMzqHPExSXZz4cD0ByXDrONKDf5Gi5i6npuD7Huh77sT50pKfO0Kd--ReM6Jp3LhuZmpF9cA5wNKlqAz-5ePXs7w3P96RlaK7_2bGL_eoA5v0NsR1lGF5DMC5QZd6Fh7_EpYDHVKvqgDU1XtwzknSD9jjFg.jpg",
-      "posted_at": "2026-12-16T15:29:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T15:31:26.367Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T15:31:29.377Z",
-          "price": 36.63
         }
       ]
     }
