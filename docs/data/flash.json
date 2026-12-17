@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T14:35:47.182Z",
+  "updated_at": "2026-12-17T14:37:49.552Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Hatır Su Hazneli Otomatik Türk Kahve Makinesi…",
+      "url": "https://onual.com/urun/karaca-hatir-su-hazneli-otomatik-turk-kahve-makinesi-imperial-red-p-3757647",
+      "price": 1799,
+      "image_url": "https://m.media-amazon.com/images/I/71AyRJVBnvL._AC_SL1390_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:37:49.552Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:37:49.552Z",
+          "price": 1799
+        }
+      ]
+    },
     {
       "store": "firsatz",
       "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 24oz Pipetli…",
@@ -3407,23 +3424,6 @@
         {
           "at": "2026-12-17T03:51:16.912Z",
           "price": 159.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek",
-      "url": "https://www.amazon.com.tr/dp/B07L7RCGJC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 106.24,
-      "image_url": "https://cdn4.telesco.pe/file/TqGDmV7rTTLd4G5wP0XU5dhwAQacBbbqH3oi_g9ccBAJvHFUmQvlKh9dX67oKa2zNqCY7b4LK7T5-Liep_d0sPC8VHN0CFvpSxA_tTH04PEP8b0v2O8ufFzLGIok-dez7phiJgK-GUvMiXHhvEZL7ai0Ph4uUV4F27mBPTlmoYvr_GlUM83F-zlhhX9WCbpsechZV0MQx_vsaiDc4azA9Im-TOnjeRhCIwuDUq3Htr2CimiQ_D0yNiW94_BBoWD4BGSJ_xDe-6H_dOKx5SlyEwHkLI7HlG9ceyUArgOM-V2HUkRl1hQUDo0bmwPZ9E32rW9jbYUM301znLLRVq1i5Q.jpg",
-      "posted_at": "2026-12-17T03:48:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T03:51:13.901Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T03:51:16.912Z",
-          "price": 106.24
         }
       ]
     }
