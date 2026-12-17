@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T14:11:00.457Z",
+  "updated_at": "2026-12-17T14:12:49.633Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su 6X1,5 L",
+      "url": "https://onual.com/urun/hayat-dogal-mineralli-su-6x1-5-l-p-3476264",
+      "price": 80,
+      "image_url": "https://m.media-amazon.com/images/I/61LH9TroacL._AC_SL1000_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T14:12:49.633Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:12:49.633Z",
+          "price": 80
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma…",
@@ -3407,23 +3424,6 @@
         {
           "at": "2026-12-16T20:32:49.166Z",
           "price": 159
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Go Toys Mini Magnetic Blok Seyahat Tipi Cep Boy…",
-      "url": "https://onual.com/urun/go-toys-mini-magnetic-blok-seyahat-tipi-cep-boy-manyetik-oyuncak-39-parca-p-3567233",
-      "price": 384,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002671669224.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T19:47:49.372Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T19:47:49.372Z",
-          "price": 384
         }
       ]
     }
