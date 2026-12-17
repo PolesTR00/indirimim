@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-17T15:52:49.927Z",
+  "updated_at": "2026-12-17T15:55:08.567Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Cam Temizleyici 500 Ml",
+      "url": "https://www.amazon.com.tr/dp/B0FH6ZN696?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 37.27,
+      "image_url": "https://cdn4.telesco.pe/file/Ap9gplhyMeSMoRv2CEAfrbpEadjMt09ud_7XEDvM6XYNETAndQfA8tJDBLY4kAPfTtxPZWVEDAaX6-tjiGVc-0vC0RMMM1f3gV9RIs8xH6uJNIFYIpfgS3VD7-_gNXuLjjSHNJW5vHlQq2ZOO4x0Tyhh-iI_qI6_fxrpGvG0kAeDy1iTPjONF_-56pkwZOl323tFlPSTfo7ATBEcIX6LM-FCfuBoYhEDfjTynsclRAhajssVc-ilOA4QDRZEuQ5WDjRxq_sO2u2JokXma37za-CV3BAfpuUPGuePCB-0Qd0E8Suf0XTwYSRFUzXv8c8kzY2Fzt4_ihkhbEG_8S2PQw.jpg",
+      "posted_at": "2026-12-17T15:52:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T15:55:05.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T15:55:08.561Z",
+          "price": 37.27
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 g",
+      "url": "https://app.hb.biz/VCzRuddrWXpT",
+      "price": 151,
+      "image_url": "https://cdn4.telesco.pe/file/RKg0uX6mNj5X0lp27xFEi9qjrHxv5jYA_q2iU_zZcFH5UFA6ZyPyuBYAyZaDTMgwPQDmDaziqY2oG8ZfJO0nS_t-HFcFyZbZBzKWjdhwlxl24VXIoAnT0utRYHhzv9gnf24p_80kDmuTnexqFBvKiEor55WhvpOirUyXOKVNq8Ouks6V5x7pJRxrwhdhAfuS5fseTWJwYYvvmcLizAWcVtXb5H5FCDLTrBXHCPO0rOmodVvpwJRLMuqkd8Fo1j8XseYVJlGjGOo-9dJ2okUNtJ8F1G8TdiUmud94RnDn9GoOK62NWjFT9veHGChEctIIMTeSDCtecaMY8n34rWCOWg.jpg",
+      "posted_at": "2026-12-17T15:54:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T15:55:05.549Z",
+      "coupon": {
+        "code": "FOODIE100",
+        "text": "400 TL'ye 100 TL indirim"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T15:55:08.561Z",
+          "price": 151
+        }
+      ]
+    },
     {
       "store": "Boyner",
       "title": "Guess Jgujubb04663Jwygs Kalpli Kadın Bileklik",
@@ -3403,40 +3440,6 @@
           "price": 48360.53
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Duru Fresh Sensations Çiçek Tazeliği Kalıp Sabun 150 gr",
-      "url": "https://www.amazon.com.tr/dp/B081814PHY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 40,
-      "image_url": "https://cdn4.telesco.pe/file/RCA0VnUy9ebiKmjna0-8irtVTKzotymeruDyC988qs8S1IG750OgiDxu_3xTDRTeGTnDLk-s8tBsFfZJf637O4DV9O1vpMYOC6in9rQfCIEvip8nTVscFZ7CXTzzx8nR4cc4fPLP3DG3Ua7XZT9a_heZ0hbo7uE--hceU50i24faovvmn71fjIri0qF_n6fxbDKMFVjbvERTzBt6gSBtrfWeHrD-FnaPy7pcdeVyXLAifR7Sfvrs8-rzR27BmhB0ZILQdqafuE0jk8CxtX--I0_YPS4opagQBWMVolRQXZJKVkfmgwKrvfYVG_XGCx--Sl9TNMedz_1Qmgx9ZK7bIw.jpg",
-      "posted_at": "2026-12-17T07:33:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T07:35:42.724Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T07:35:45.731Z",
-          "price": 40
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics 2'Li Paket Pamuklu Standart Fit…",
-      "url": "https://onual.com/urun/altinyildiz-classics-2-li-paket-pamuklu-standart-fit-normal-kesim-bisiklet-yaka-sweatshirt-p-3759216",
-      "price": 597,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000807633634.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T07:32:49.469Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T07:32:49.469Z",
-          "price": 597
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3598,7 +3601,7 @@
       "text": "Amazon'da Güzellik ve kişisel bakım kategorisinde 500 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:50:51.447Z"
+      "added_at": "2026-12-17T15:55:05.549Z"
     }
   ]
 }
