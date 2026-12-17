@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T10:22:48.975Z",
+  "updated_at": "2026-12-17T10:25:42.927Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Anthony Jackson Likralı 6'lı Kutu Erkek Boxer Eddy",
+      "url": "https://app.hb.biz/PvOJkuGgR0Vg",
+      "price": 608,
+      "image_url": "https://cdn4.telesco.pe/file/R6bSXfRmvWo8hsHFM1FRSzeTgWCPYHE6pqtfEOK-8KsOSt61MnukDu7GpWIVmWOv1voLOdeAIYHID-lfCyrnBqdZgoqEUSMRk0vyoHYVeiBtN4_M2SnGDbG25NxA9sopy319Z7tda1Q3ZaBy1_kHo-Ze7anVLHrr14hDDI2cXP-OSdDtGeMQ9AX5DCMMRaAylsSoxvE4bVOSxtOYqj78xgr6LA1kgIbm14SgZ3YzlMsMYTAW9XI4sIqMBKwGZ4P-2FJbe1R_Gjsf04QfwRe2qEpfyZHttdUUTMtK5wElvHbKlHnJfynu8XSdWnTjzA82DZK5i05BjwD61yzr7DLtWQ.jpg",
+      "posted_at": "2026-12-17T10:22:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T10:25:39.909Z",
+      "coupon": {
+        "code": "HAVALI150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T10:25:42.921Z",
+          "price": 608
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour UA W Flow Dynamic INT EGRIT Training…",
@@ -3425,23 +3445,6 @@
         {
           "at": "2026-12-16T14:51:07.751Z",
           "price": 34.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Sabun Pembe 400 Ml",
-      "url": "https://www.amazon.com.tr/dp/B0BKL5WQB6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29.27,
-      "image_url": "https://cdn4.telesco.pe/file/tNNmKE3b4CA-y0LSf8N6bdSqy5QiuBlC94QRK_xX4VfRfdotq7zbpbVG0CMdV0X-A2ebuT6Qyrn9TU9G9NiwSJIWIdA7ZFOctUMJ52eRlCVsS9hGRdplxdyD7wJY1nSK1ziMm5lmMj6wg0redxSR6ZwCx5Y9j7kSWvaosaW3c6RaA-u7Mwj7Y738lX80LZzP2swm8PD7OqnX1se0IKKnmF9jceykEUUpQfyWRoT2pb1Tf6NVuTv4VFnf-rWFYVh35K6u3r7UMBonpSNJpPHKQCcNg1usRzfzKT16G2N0K92f7-S9eK-VhByQa3VzqD1Zw5JsRWszq56oP82TRXL2NA.jpg",
-      "posted_at": "2026-12-16T14:48:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T14:51:04.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T14:51:07.751Z",
-          "price": 29.27
         }
       ]
     }
