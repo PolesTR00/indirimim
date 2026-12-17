@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T08:52:49.666Z",
+  "updated_at": "2026-12-17T08:55:49.721Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Glade İpeksi Vanilya Yedek Otomatik Sprey 60 Gün Etkili",
+      "url": "https://www.amazon.com.tr/dp/B07L7QD9SZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 93,
+      "image_url": "https://cdn4.telesco.pe/file/Uqb6rKgcUNuFuHbb5yxRjR5ibeB8MQDW1OE3wSZOSUpJAw6KQ2YXCjXdxiLuhF6AD2favSKetDSiUbgeLSLw-phehEurfSWnOvoRpsH4HNAs4yXUNLNhL4mGW-JvTKnvE6w-whNPHrFWqcSBAPnap5G7HqNeOPG7fWcqbr-77UN7JBAqOaoEBHizUkuu81EmgaHnFY_1gqSymj_L3cDhcx_Y-X8BlxqhUiHcbOSX_CQEdzTdSspOck1Cpsvrk7O4Iuzs8k2Hq-ioskhLay_aQCoD5EnWso-aImqDGfPL1t2EMvtYDeYPtUNuCYAqlXpewWFujFvkb7pujgG7wSF_YA.jpg",
+      "posted_at": "2026-12-17T08:51:22+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T08:55:43.260Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T08:55:49.714Z",
+          "price": 93
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-16T13:20:57.518Z",
           "price": 330
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "RBT Tecnum ID-500 Darbeli Matkap 500W 13mm Anahtarsız…",
-      "url": "https://www.amazon.com.tr/dp/B0FCNHKJCJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 532,
-      "image_url": "https://cdn4.telesco.pe/file/gr9UWlMhnl6WrPo3dmXgr_TTFbF90eCr9Yw8Mmv1e0uFqS7vAELItuUhmKDAKVDa8ejtCqUU3GcqZmTCe1BQrW6nfjpWDsZfpv8ogl0FFy1jJJ9iwC_KxGd827gKaxmSHtHSKV098cOLqX9aG1Zi6AB23hzTG80Nxu7iKOV4NyxdH3sqsyF1Mf9LFxosO94xy2-UMe-_Zf0OT-Rmk0ImpKh_zXLeCwbFwjEagprADwNi8O1mRzhW7FzIHY4NUsk7xuPtz2DIQtY1pqroQ7P2dv6OI-mXulP7hMIKJUa7AJhru8y9nKWyxBFSmPCigfPvamnlkZYhJi7Q-1K5U7n8cw.jpg",
-      "posted_at": "2026-12-15T14:47:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T13:20:51.059Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:20:57.518Z",
-          "price": 532
         }
       ]
     }
