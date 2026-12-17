@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-17T18:37:49.072Z",
+  "updated_at": "2026-12-17T18:40:52.117Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
+      "url": "https://yakaladin.com/firsat.php?id=20261214221906-c35e447f",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214221906-c35e447f.jpg",
+      "posted_at": "2026-12-14T22:19:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-17T18:40:41.190Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T18:40:52.113Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar…",
@@ -3390,23 +3407,6 @@
         {
           "at": "2026-12-17T10:05:45.590Z",
           "price": 199
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Star Gold Shape Puslu Koyu Mavi Jean Pantolon…",
-      "url": "https://onual.com/urun/mavi-star-gold-shape-puslu-koyu-mavi-jean-pantolon-101077-90534-p-3759219",
-      "price": 599,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003501523941.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T10:02:49.805Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T10:02:49.805Z",
-          "price": 599
         }
       ]
     }
