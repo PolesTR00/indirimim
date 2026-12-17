@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T14:20:36.200Z",
+  "updated_at": "2026-12-17T14:21:18.794Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Raid Sinek Öldürücü Sprey 300 ml",
+      "url": "https://www.amazon.com.tr/dp/B00KBPVTE0?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 54,
+      "image_url": "https://cdn4.telesco.pe/file/F_AjGmGdUUZ55hjKCLFBw1sFpPRPK1tjEwWFSiWLV7ujP7yjwwpr3XgHsQypagrgMUpnZ10QbeUFsTudhrNzZJqbf1uxOtJeHNHOSkXupbJfJtk0tgYSxfB_fNJzij2Ja2Pp0G0ofrv1wtJAJ2nIEwuFfWrRPiy6fxX28W5H5sZgzZTd_CUvSCDM3I--OaFYIg5TaS9ODsTsGOCT5ilOPwQwjdYtIiQQPBw9VoEJERKCXrlmb6stESMpKPWiKdpgROTx28_lsXsIq6qSR1rydJZTTQ1QXHql8_SeJHpKv-yFsJ2qW_r2kWTFl9eAODIOv5_7UUfK9FtvuFXW5FpJKA.jpg",
+      "posted_at": "2026-12-16T20:39:04+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T14:21:12.260Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:21:18.786Z",
+          "price": 54
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek",
+      "url": "https://www.amazon.com.tr/dp/B07L7RCGJC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 106,
+      "image_url": "https://cdn4.telesco.pe/file/AttLWhXm0daeFha92LYtMEHHG80ALaXRUgPiDcWVlmQNG4YNeQHgFxzde4X5G1m9uVyQ24add88xPnafzhVTiLM0AUs1AF-oP1VtONoK84hNehlp1p2uGTXfWTYVo_iY64JKKaCADHs6EmzHbp3lBfbMady5WC9Bavzc-q5CaWm4h-bSIsu5_SUPYnKHUkByfcUE_UwuGMH18bCflzhwb3vpEzlI10eZL_hICdtHdMH9X7eLE_rcja73FQ_iUZ-NdRNslTpyzSB8XsyHkWv-PXid-aZBXBDWNASTI_KXhlzaqCcGVIhDVrF6X5tW8PEtjcNcxSdwWdViZUMIM9YZLA.jpg",
+      "posted_at": "2026-12-16T20:39:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-17T14:21:12.260Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T14:21:18.786Z",
+          "price": 106
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Head & Shoulders Arındırma ve Parlaklık Kepeğe Karşı…",
@@ -3393,40 +3427,6 @@
         {
           "at": "2026-12-16T20:47:54.597Z",
           "price": 106
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anisah Coffee Extra Aroma Espresso Çekirdek Kahve",
-      "url": "https://www.amazon.com.tr/dp/B0CQ3NXVS7?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 371,
-      "image_url": "https://cdn4.telesco.pe/file/FTcFPU9JzYT7e6tlJqJUmBzovZL7KTfE3mBGjAE2gT6hfJfvkWL0NZtimTx16O1syU8-2jSu_VEH2Heb8HpLFNCl6TiwOZQmt9YECf4O-PXbRwBl1r6FAKC3Wtz0AJluyJr3M1bi3QVPZrlBGOQ4UrwxP6wAOrj8AJP1n61ISOfHZF_hPn7XVLer6et2bJwJMpPf3BwZj8pATcy6SacYkv_ZALuAR-ilE3NV4u1Kd3E7ualtiEb2YSreMHYUKw6NyzDt2tbEVVbSqIM_gXGu2ei2RpV7sswmI00VgYRqJthejNOHyBBBJ3pkAKmtgx7jkEh7_r2U5EsliSVm4vKLvg.jpg",
-      "posted_at": "2026-12-16T11:05:39+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T20:45:43.913Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T20:45:50.140Z",
-          "price": 371
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Sinek Öldürücü Sprey 300 Ml",
-      "url": "https://onual.com/urun/raid-sinek-oldurucu-sprey-300-ml-sivrisinek-ve-karasineklere-karsi-p-57597",
-      "price": 54,
-      "image_url": "https://m.media-amazon.com/images/I/61zb9JEcRkL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T20:42:49.470Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T20:42:49.470Z",
-          "price": 54
         }
       ]
     }
