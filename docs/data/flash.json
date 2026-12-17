@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T16:57:50.211Z",
+  "updated_at": "2026-12-17T17:01:45.202Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Vienev 32'li Peggy Saklama Kabı Seti 8x Serigrafi…",
+      "url": "https://app.hb.biz/MkqnDgGOEA6l",
+      "price": 352,
+      "image_url": "https://cdn4.telesco.pe/file/R_7s--r9Ds6IiLQmSAaEcH0mvB11YhoZs5ugsqA6wS9F_yqrIfrvyEbUeM4NZNMcS2xFZke9_bspRerr9atOvnZhAirFJjoWlbjoYwZfuuLtCu-MH1HIlc4528XQ8ETJj-WAn1h41WuTwT4KbZJCxsfKcxyUOp4Cq9RaSLmWxErxdG2gQqvsgV_LDgmhMjmNF1ZhXIbwkvcg2h2zLtsgWdJMJmJwNaDC8FaA7VIbH4G_YHR5fdnkfk0o2EFT7y4mKkKzGaCwqATdhKPpwht6oFaXtJnulFy5rWV1E_3bkvxAHLEFuz7l0dRcvKmGUAjFHg4yuGqi72-ItckTB0Sraw.jpg",
+      "posted_at": "2026-12-17T16:57:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-17T17:01:42.185Z",
+      "coupon": {
+        "code": "ŞEF150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-17T17:01:45.197Z",
+          "price": 352
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Vienev 32'Li Peggy Saklama Kabı Seti 8X Serigrafi…",
@@ -3426,23 +3446,6 @@
           "price": 83
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Glade İpeksi Vanilya Yedek Otomatik Sprey 60 Gün Etkili",
-      "url": "https://www.amazon.com.tr/dp/B07L7QD9SZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 93,
-      "image_url": "https://cdn4.telesco.pe/file/Uqb6rKgcUNuFuHbb5yxRjR5ibeB8MQDW1OE3wSZOSUpJAw6KQ2YXCjXdxiLuhF6AD2favSKetDSiUbgeLSLw-phehEurfSWnOvoRpsH4HNAs4yXUNLNhL4mGW-JvTKnvE6w-whNPHrFWqcSBAPnap5G7HqNeOPG7fWcqbr-77UN7JBAqOaoEBHizUkuu81EmgaHnFY_1gqSymj_L3cDhcx_Y-X8BlxqhUiHcbOSX_CQEdzTdSspOck1Cpsvrk7O4Iuzs8k2Hq-ioskhLay_aQCoD5EnWso-aImqDGfPL1t2EMvtYDeYPtUNuCYAqlXpewWFujFvkb7pujgG7wSF_YA.jpg",
-      "posted_at": "2026-12-17T08:51:22+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T08:55:43.260Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T08:55:49.714Z",
-          "price": 93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3596,7 +3599,7 @@
       "text": "Amazon'da Güzellik ve kişisel bakım kategorisinde 500 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-17T16:55:50.310Z"
+      "added_at": "2026-12-17T17:01:42.185Z"
     }
   ]
 }
