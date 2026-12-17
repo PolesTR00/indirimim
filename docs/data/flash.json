@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-17T04:01:20.953Z",
+  "updated_at": "2026-12-17T04:02:48.735Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aptamil 3 Prebiyotikli Devam Sütü 800 Gr",
+      "url": "https://onual.com/urun/aptamil-3-prebiyotikli-devam-sutu-800-gr-p-2292929",
+      "price": 699,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002524223185.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T04:02:48.735Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T04:02:48.735Z",
+          "price": 699
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Pronto Uzman Bakım Ahşap Ve Lamine Yüzey Temizleyici",
+      "url": "https://onual.com/urun/pronto-uzman-bakim-ahsap-ve-lamine-yuzey-temizleyici-1-x-750-ml-p-295418",
+      "price": 96,
+      "image_url": "https://m.media-amazon.com/images/I/81D4tPpq8wS._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-17T04:02:48.735Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-17T04:02:48.735Z",
+          "price": 96
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Oral-B Pro 3D White Hafif Nane Diş Macunu 75 ml",
@@ -3404,40 +3438,6 @@
       "added_at": "2026-12-16T13:05:48.292Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma Doğal Maden Suyu 6x1 L",
-      "url": "https://www.amazon.com.tr/dp/B0DNNQBRJJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 65,
-      "image_url": "https://cdn4.telesco.pe/file/k6Ffyn6lnoYRHE6nTDFvTx8-jfUq21Osg5y2KrFtXqa6E1FBEWTjoGunyGxz_f5IRgRNVsR7OmtWHvPSYaEjQJ5YPtCRu0wWYsXlKALIKSuBBehrDqd0x4_NEcfGNao3ogDbzzpFNzSiSGk_r4jXSP5oAcowS6-Sk0ixvKHTRaabWbeqaBu_mSdC49r37VBoPjzWGbCVf_UvIJXp_4XQyjdQPZTsTCyH1sRkOiiGuG65loMHivdJTHXfu63jPPJkAoTo8ZLFcdZggJzr00vjrsQ71NMAuRU-7n9RdEN9CG9vhlZUDsHpKWeZL5xDzbiOPuTufIeKrgQUiamFNZoTLQ.jpg",
-      "posted_at": "2026-12-16T13:01:45+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-16T13:05:48.292Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:05:55.078Z",
-          "price": 65
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sırma Doğal Maden Suyu 6X1 L",
-      "url": "https://onual.com/urun/sirma-dogal-maden-suyu-6x1-l-p-2426384",
-      "price": 65,
-      "image_url": "https://m.media-amazon.com/images/I/614a-dWNnDL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-16T13:02:49.080Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-16T13:02:49.080Z",
-          "price": 65
-        }
-      ]
     }
   ],
   "coupons": [
