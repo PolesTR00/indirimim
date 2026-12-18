@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-18T10:16:07.242Z",
+  "updated_at": "2026-12-18T10:20:57.823Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPad Air 11 inç : Liquid Retina Ekran",
+      "url": "https://www.amazon.com.tr/dp/B0GQVMC5F2?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 33953.06,
+      "image_url": "https://cdn4.telesco.pe/file/f_Ys6wE_ewwWKa2DbuCy93iulauE01m0OVBgG_Nbiiqy8KlIIkzJMOfMwnZ81PgXe4KKwmgOZaagNQCtg1vqumKf1qj_KyLFNnuy6LY0JYKqRwYOKPCdup9ecFanzyvou_uLDL-4QDB8UJxxfqXwNpcJXL_iRP1t8FACfQ5U8h_dQmnUOF1rEEtl7Ka-FsZPkRcwZvDWMLhRzZmI_fcCXnehXqbYFW2M-BwfZU2tU4umb6uRcUYQSA8bOAkhwPlo8Llh-w7YUJI7-0jSTu6YtLCwqY_KzIEMYkF88_9aLMe-HAiRVrHEARmLlt_t0dOEhOsDlucR-fZXZMF78aZH-w.jpg",
+      "posted_at": "2026-12-18T10:15:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T10:20:54.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T10:20:57.814Z",
+          "price": 33953.06
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Mirella 24 Parça 6 Kişilik Çatal Kaşık Bıçak…",
+      "url": "https://app.hb.biz/WfCzvNVjtAYC",
+      "price": 649,
+      "image_url": "https://cdn4.telesco.pe/file/kZUCB1yTPitgRXevjuPqwzeIr6gox1-9YzAQCXnBE2tYYdf4ItMgpiGXXinKQ-mLV6K6MdwxjLSRMMD1w8GTaSBwyIDUUrsjzPZdWw5FeWlwOnUeqnrkzGcTAiBAigCSfv4oHKZmE78oiSoFKpigbhAIy9keJr9D7zJDScagVRA3M_3ri9-DfcJy4ratBczM-xmxAE2sTENrpkSrc17rEZfs1ADilAnysPVckB98IZ7WySY1s1AMxS6CcdpkdWDfP-02kjxPf5NVyQy39BzBw3x_nMcMmZ6S-x4To7ozTXoWXynPqpdg0lPJQsOGK6TxJwHnAFw8Xy7vYkPW6l_2HA.jpg",
+      "posted_at": "2026-12-18T10:19:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T10:20:54.800Z",
+      "coupon": {
+        "code": "VİTRİN150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T10:20:57.814Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Doğu Karadeniz Dökme Çay",
@@ -3379,40 +3416,6 @@
         {
           "at": "2026-12-17T12:42:51.149Z",
           "price": 1919
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "U.s. Polo Assn. Erkek Mor Sweatshirt 50313782-Vr038",
-      "url": "https://onual.com/urun/u-s-polo-assn-erkek-mor-sweatshirt-50313782-vr038-p-3759221",
-      "price": 460,
-      "image_url": "https://m.media-amazon.com/images/I/71NNKR0UlzL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:42:51.149Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:42:51.149Z",
-          "price": 460
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label Demlik Poşet Siyah Çayı",
-      "url": "https://onual.com/urun/lipton-yellow-label-demlik-poset-siyah-cayi-1x-76-8-gr-p-3475927",
-      "price": 67,
-      "image_url": "https://m.media-amazon.com/images/I/610qEis7HsL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:42:51.149Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:42:51.149Z",
-          "price": 67
         }
       ]
     }
