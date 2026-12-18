@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-18T08:25:46.582Z",
+  "updated_at": "2026-12-18T08:28:55.559Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Professional D-tect 120 Duvar Tarama Cihazı",
+      "url": "https://www.amazon.com.tr/dp/B0B46N2VQL?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 5149.39,
+      "image_url": "https://cdn4.telesco.pe/file/UFH-2XNr0SZrNqa43y_zwugwJiV2_4DeOlXuzDyyDa4z3VqhWcosTcqJqS2FEjDxc2LfQffNjrMywJ0i04HkvKhGXjwFp0io9qZKoG9XlsvGvRUO9mfnBc95nzBqiUaGp-zn5l0y6O0FEPl00utUD7Dw9d0-EETFSY_0KVGEVfeWipKn9R310GUAx26I-mwljAKomGfnPNe1hzl10xrAu7pgIME_xV7b-qwQZvREe7bmyu2-sL26SCRHMaaKIBpbb2R4KrxYlJm05fBGyInzyp_89J9bfKbpjR-C1Y-FT4rnkzkUNrF0ElPM-9eeAkcUAXyseanBOaDVmLCN-tOQBA.jpg",
+      "posted_at": "2026-12-18T08:28:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T08:28:52.537Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T08:28:55.551Z",
+          "price": 5149.39
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
+      "price": 484,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
+      "posted_at": "2026-11-26T19:48:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T08:28:45.319Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T08:28:55.551Z",
+          "price": 484
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Head & Shoulders Klasik Bakım 2'si 1 Arada Kepeğe…",
@@ -3373,40 +3407,6 @@
         {
           "at": "2026-12-17T12:05:49.085Z",
           "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194836-d537e52f",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194836-d537e52f.jpg",
-      "posted_at": "2026-11-26T19:48:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:05:37.628Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:05:49.085Z",
-          "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Züber Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194834-07c490b4",
-      "price": 500,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194834-07c490b4.jpg",
-      "posted_at": "2026-11-26T19:48:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:05:37.628Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:05:49.085Z",
-          "price": 500
         }
       ]
     }
