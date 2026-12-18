@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T17:05:53.408Z",
+  "updated_at": "2026-12-18T17:11:03.250Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sleepy Extra Günlük Aktivite Fırsat Paketi Bebek Bezi…",
+      "url": "https://www.amazon.com.tr/dp/B0CSZ1J3J9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1100.17,
+      "image_url": "https://cdn4.telesco.pe/file/FDFOfbPybLi6FOp2xWykWg2uHKPse-je5XVkypxU8RVX_AjcxzNlGOIibjgJ-Chn06OAgdk4zylGYnGJvf2T5EoLB-fQNOTtdAux25PejlDyQSIuUhk2rXj7TsWzxF_M9TQRVN0UXgO3UumVsJkQkZiQoKwah-BvbXQc1rw2RuNZXfp8lkdDbYnL9RUrqi0xEoXNsZavVB_QxxBF0-W4lZsDkgSVnSbrMn95Pu4onSyon4Y7kesA-auA-n_HgdhKA2waHBAm9lsHP1JGI4nchfdRBMxzmwxJEhwcwQqrdbTub5NOfKrqQhMwsYBHyJx1IKd7ywXq1RsrxMrwz4othQ.jpg",
+      "posted_at": "2026-12-18T17:09:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T17:11:00.230Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T17:11:03.243Z",
+          "price": 1100.17
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips Sonicare Kompakt Ağız Duşu",
@@ -3430,23 +3447,6 @@
           "price": 29999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mom's Natural Foods 3'Lü Granola Kakao 280 G / Y.mer…",
-      "url": "https://onual.com/urun/mom-s-natural-foods-3-lu-granola-kakao-280-g-y-mer-280-g-cilek-280-p-3260939",
-      "price": 207,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001539455246.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T18:47:48.782Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T18:47:48.782Z",
-          "price": 207
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3528,7 +3528,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T17:05:46.873Z"
+      "added_at": "2026-12-18T17:10:56.725Z"
     },
     {
       "store": "Amazon",
@@ -3536,7 +3536,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T17:05:50.386Z"
+      "added_at": "2026-12-18T17:11:00.230Z"
     }
   ]
 }
