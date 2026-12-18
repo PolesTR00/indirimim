@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T11:20:53.670Z",
+  "updated_at": "2026-12-18T11:25:50.220Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Selin Limon Kolonya 900 ml 80° Alkol İçeren…",
+      "url": "https://app.hb.biz/AekTh2gC5pH9",
+      "price": 110,
+      "image_url": "https://cdn4.telesco.pe/file/H9FaR9DRQhsdkD4O6ROjyOV7Afz9sOQzAa98YilxkQiQHz8Vla0QJAOkAdpHdBR83G8bgwiE3NxoTbppHxOJFOx60-P0W7dcTBzONt05BXd1m1zGqVNbmkhvlreaqw2Rr8BpxKwef02yDo-v_JM_LWH5O4bO6jjsbkoNGjpq8SOffP965ReZ1L84ZaNdynzIN9U0wesBH6LRK5jQnZP7uapeNGHSuSFjDstleLcqv-EQLzjMB8h2Cc7sL43IzHSU6Lt_Ui6DLrC_Mu-GB8rpcGU7zlwiDUQulwXZZIjQDy-zP2D8XwbQNOg7p2SV2Y8GsOsE9YM6p_ZLzW3zT-IAbg.jpg",
+      "posted_at": "2026-12-18T11:23:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T11:25:47.208Z",
+      "coupon": {
+        "code": "CANLI100",
+        "text": "kullanın 3 adet ekleyin Hepsiburada"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T11:25:50.216Z",
+          "price": 110
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Arko Men Cool Tıraş Kremi",
@@ -3404,34 +3424,9 @@
           "price": 44.67
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pepsi Zero Sugar 1.5L",
-      "url": "https://www.amazon.com.tr/dp/B0DM5WWS34?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43.97,
-      "image_url": "https://cdn4.telesco.pe/file/suwKI9K-ndrsWkmQOqkEBtyHQyWhj6LgjXARj3JJeTWcjP2LSAB7__vg77q-c93j3NWE5RBnO6IYUeX4wtp78xWLR77gR60nafWpgXVPpfkqlRsxCwkeZxPf5Z9JV3NQRZnWHigP9Xb-0I36jrtk0eoow5b666gnZZGF3JWskNFHTCCsgVmu5rbkCoxKQGKCADVpiz5A_RMK7rervLL-un7fTbjVs3M6ZhURLXpvDh804_H9nzR2Kt1lO0zTpbseZ9FnNfAvTH9uLZpb9FrB1FKuIavAmDGRxafv9KEC2SKUBsTAriywIJ4c4iN7Jo4t4pkovIxAXJcex-v01YZ2GQ.jpg",
-      "posted_at": "2026-12-17T13:00:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T13:05:40.719Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:05:43.728Z",
-          "price": 43.97
-        }
-      ]
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "LEZZET200",
-      "text": "Amazon Gıda & İçeçek Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:21:24.407Z"
-    },
     {
       "store": "Amazon",
       "code": "BAKIM200",
