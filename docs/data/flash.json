@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-18T19:16:09.774Z",
+  "updated_at": "2026-12-18T19:21:05.529Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Yellow Label Demlik Poşet Siyah Çayı",
+      "url": "https://www.amazon.com.tr/dp/B0H75P6MSF?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 67,
+      "image_url": "https://cdn4.telesco.pe/file/MfUFnMLaxYMVkFYP8n4rDIxSk8r2Mrw2oV6Levyj9ILYdOxB6I8mjmAIpdVy5Krkmdj3UkDeei1NGH-Ye5ylyKPAHjlffdccdl4bNpf-3VN2RXA227I3Tg1axqtO7yHtcH4LYgkJ4zN3i_Fk2KsWvuxtxDNJtPKJeNPZoLSbxs-FJyRE-sTQXU8N8C61ZDw_BJ2-lc28kvT-loi3rJXyG3VUyWFXAKHduwrOdi3ro3cYD8peRpyfMLRXPtx6ysT9b-lF7y2_7bJ2SJW5b52VxdGvpw_cqk82KEfACu7b2OgwMXFjfLanPYYt2tkREX3p8PVirNI6j9weWxhCfAWb7A.jpg",
+      "posted_at": "2026-12-17T12:13:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T19:20:58.867Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T19:21:05.522Z",
+          "price": 67
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Urban Midi Çaydanlık Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261127165728-1ccb4a3f",
+      "price": 689,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127165728-1ccb4a3f.jpg",
+      "posted_at": "2026-11-27T16:57:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T19:20:53.320Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T19:21:05.522Z",
+          "price": 689
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp 70x70 cm Alüminyum Katlanır Kamp Masası",
+      "url": "https://yakaladin.com/firsat.php?id=20261127141054-584f7d29",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127141054-584f7d29.jpg",
+      "posted_at": "2026-11-27T14:10:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T19:20:53.320Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Ninja Detect Blendsense Power Blender Mutfak Sistemi",
@@ -3391,52 +3437,6 @@
           "price": 121.27
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC Parfumia Tutkulu Dahlia 60 Yıkama Çamaşır…",
-      "url": "https://www.amazon.com.tr/dp/B07N18XX7W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 91.93,
-      "image_url": "https://cdn4.telesco.pe/file/iEdYV4MBr5MbCJsxACe4ijtRqv55xofF-LurNpgWrEzCVe4QkbBUulHttgtdiJQpwXEX2r917ymjKNmDCkheQCmGIGbp5oyTphsfytG62lvs71qIF3CxuxVVuhEzZ3BwJEVmEvouxJPpjSW86CbUx2NY7ez-9LkugpRJ-al-uGI4JGmb7c2qEhFoUBvN0-qB_b0Z1W7LkysVBXDFbnbvYWu5cLgMIj-r3OHdS80lDIhHQgx3VKDNO3VQSEDncXNpK3n-k-iuRxWW-Mjfxa9Sb9LkEIgm4GYtQdBcFf2HwWvX2t9iTlCSdpaK20GLlSeH0EKAwYgIlvauD4v7T2tGmg.jpg",
-      "posted_at": "2026-12-18T09:44:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T09:45:59.144Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T09:46:02.155Z",
-          "price": 91.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Çamaşır Deterjanı Renkliler 3 L",
-      "url": "https://www.amazon.com.tr/dp/B0DX4SWN6Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 137.93,
-      "image_url": "https://cdn4.telesco.pe/file/saGQOg5S23QhsFDA_yGyUL7Rqax-PkGXqVjViJBP3GjReJ1pB4HIlF5R8gHw5qaWKi3DRIxbrmndWGS2fm9EZPT7PIrQAweBqrJuafi6Z8O9pmfgBW788h09IIlu0MWgK-KMkxdul5TXW4Hv88CJ1gf6-fGKSjLYdo5fwgA3mrq8xcny3W4w0pwp5EId5x5pdluWyt7DJnJFBRWRoUVf7PkLiT2tWjZxzhU68DgnolGUg9NpFFknsrrTWwHNsaxrbGqpRiXjWb9vA5LtLEgv__9rnotaAz3ERxuzGsbbDKeePU8uwZGys0_QnCLTXvXr_ngCJZ8A28tstSmP0pZhdw.jpg",
-      "posted_at": "2026-12-18T09:44:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T09:45:59.144Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T09:46:02.155Z",
-          "price": 137.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 27” Odyssey G4 G40H FHD IPS 300 Hz 1ms Gaming…",
-      "url": "https://www.amazon.com.tr/dp/B0H94PJRRK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/XXjggfyUulPXlvk7cD0Aec8g3Ecy9SPZyO27skfHxLpwVFt4m1H2al4wgzNrCXIbmywEnAXmsqPxwoAytWIWVl2IqmHeUNGYMfJ5Sn4Rcl_pVlnkI65W2T8F9gA9sm3nLXeAf3gM1ZNrmPFRTA7vf_su_9OUFzHIeh1G15W-Us6IYUOl7zPeOeIBxfrHBuDufPgW4G8bOCz4zSHaTS_MPLiLLRL100tpVdABVbv0zJtWr_Ylceaj20w4RFk__TseFjyzchfqNsTJskFJGFSbR6eHfe7dn_4L3LwgiI46bXUOE_2XjAbplPd4Vwn3Xd5eENvUJKe1DqzBYKjqFvu7QA.jpg",
-      "posted_at": "2026-12-18T09:21:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T09:25:51.722Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3518,7 +3518,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T19:16:01.598Z"
+      "added_at": "2026-12-18T19:20:58.867Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3526,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T19:16:06.751Z"
+      "added_at": "2026-12-18T19:21:02.508Z"
     }
   ]
 }
