@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:15:53.560Z",
+  "updated_at": "2026-12-18T12:25:57.094Z",
   "products": [
     {
       "store": "troy",
@@ -10,17 +10,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mge44tua-639305162572493061jpg",
       "availability": "IN_STOCK",
       "cart_active": true,
-      "added_at": "2026-12-08T02:20:48.579Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "MacBook Pro 14 inç M5 Çip 10 çekirdekli CPU 10…",
-      "url": "https://www.troyestore.com/teshir-macbook-pro-14-inc-m5-cip-10-cekirdekli-cpu-10-cekirdekli-gpu-16gb-bellek-1tb-ssd-uzay-siyahi_219286",
-      "price": 89999,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mde14tua-14-inch-macbook-pro-apple-m5-chip-with-10-core-cp-638962137953565186.jpg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
       "added_at": "2026-12-08T02:20:48.579Z"
     },
     {
@@ -605,6 +594,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:14.072Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "MacBook Pro 14 inç M5 Çip 10 çekirdekli CPU 10…",
+      "url": "https://www.troyestore.com/teshir-macbook-pro-14-inc-m5-cip-10-cekirdekli-cpu-10-cekirdekli-gpu-16gb-bellek-1tb-ssd-uzay-siyahi_219286",
+      "price": 89999,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mde14tua-14-inch-macbook-pro-apple-m5-chip-with-10-core-cp-638962137953565186.jpg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-08T02:20:48.579Z"
     },
     {
       "store": "evofone",
