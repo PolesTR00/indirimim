@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-18T15:16:01.385Z",
+  "updated_at": "2026-12-18T15:20:59.759Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestle Çikolata Gevrek Sepette 4al3Öde",
+      "url": "https://www.amazon.com.tr/promotion/psp/A22EEFVJ1V5JHW?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/uhLXSJTiuTBMD5cI7JgG76UVtmNS5HycrFC3ZurAj8OxvaK3RI_0Ek2z294wmbntRMxy3I_LNhVr9HZaIhjb5mZTOlKHDXqKO6DE9L9H1a27D-OqpJEtv_BZgbg8O4l5Eg45CjWHwmfZhWikm2J6eaSklQdVXEVWiUISIzTdTevFtGJftbNjPF3AR2r6SNRKOBLIE22Sz0Kh2QVjhIfYLqlX_dViS5xMLCFmTfItNOPR5IAHKrnjDmg_Bus4pUal7yv4y5i_8yTXJfJjGZnpPstVCkhfuR33mSbclB8D8SDeVI_Oi8hWdcX9X9JJoerz3Y_ccsMONPxfdMsih_ooPg.jpg",
+      "posted_at": "2026-12-18T15:15:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T15:20:52.424Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Bitter Gofret",
+      "url": "https://www.amazon.com.tr/dp/B0BYDM76J2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 166,
+      "image_url": "https://cdn4.telesco.pe/file/GmwZ98x6VzxWYVQroBV_-H05Sx8Y-mMZxcudNf8Ov3H9vyDhWytHjiw2RD5ZejK8VT5X_Too0yHoeZIkqJA0OCP_wOQA0nlpeMWHBOQk_GZSumP4zq97YiUK9gr6JryTgIOOdGmlBLaYOrRIt4h1KP7IbGpHDn3Pq1dciQzUcuznNH8ufwQ-garEI1DOqYAMGXOt_ni45lJ8SXrO55FJcdWP_NK-JPA35HWEzYw2U6gDp1Dlhrz3Y89VYelb_39iuP-UqfekDmoSyFm2is3jHcllmvk0Jyg0dISUCdZ-Fq93JD9-n28h8IIj8_4zf4jAJslQNSMykkCynqIxWScCTQ.jpg",
+      "posted_at": "2026-12-18T15:18:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T15:20:52.424Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T15:20:59.754Z",
+          "price": 166
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé 1927 Fındıklı",
@@ -3385,35 +3414,6 @@
       "added_at": "2026-12-17T17:10:55.693Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Men Fresh Sensation Roll on Deodorant 50 ml,72…",
-      "url": "https://www.amazon.com.tr/dp/B0C5XX2NVJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/BNPXvr-mZcQwQXH5J0IUACEz-gclvUNvgnWXNmOJjioKHP9NpxPO9RYiRMQcSSgfrlxVwCGpvjNzrZNdl2HOEXOvCirV7f3ZxMlKQkv_MjK2q_RGO2JgRmoOIZzMrjIOeqORN0Rv9eqgmv0O4DAp1tqF_oJU0OjmrOkmi2ewf4QA1IRS4h3gLNfHUn_-gTy1cp1VdsrJJwjC278V0AuNR8uTs0NyAZmv8WLK9SkQ77ZfrvrnLCIuLuASwVAa9RJ3QaT9EqNc1k5Yu2ub32l6llxOInaLgDqgdsTDkLsm1VVpVVqIC5jP7hTNLru8Pd_41MXf4ZQ6_cv1FcSjRRB3Ew.jpg",
-      "posted_at": "2026-12-17T17:08:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T17:10:55.693Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisible…",
-      "url": "https://www.amazon.com.tr/dp/B08HX8M7RQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99,
-      "image_url": "https://cdn4.telesco.pe/file/mDlqjT2DRZvLCkj9WeVm8x3p3qKp-LbenbP3bImJ6F4UNv7knVLnO7T59XY48QCjfsGX-_a4A4re3-Owp1S_C3b1-kFOY-wu2ZTKd2Gu9WPsW9VLxIx8xV3GBIdzs4pej0M0nEjkQTwAo6jgoeRmZT8ncrnOb3bUBvLyyLHnTPZsq0DJiwkwnC-X7USdURTdBRMQ2uhwuhzTsvWltJlwu022h8AhZla5awClHFV42Ok0JqAAhCKDPCV1WjjtJoeorzLjQ7e4oMN7Vy2xnLOSjsD-fKFZqWFNy9LLVXL_ZFcg4mmH3OTqd5Gk4hTk7SlOqHO9QJB9vcPgBdQZGkL0Zg.jpg",
-      "posted_at": "2026-12-17T17:11:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T17:10:55.693Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T17:15:56.026Z",
-          "price": 99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3495,7 +3495,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:15:58.368Z"
+      "added_at": "2026-12-18T15:20:56.744Z"
     }
   ]
 }
