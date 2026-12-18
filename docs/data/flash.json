@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T08:55:50.615Z",
+  "updated_at": "2026-12-18T09:01:26.732Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo 2 Pro Akıllı Robot Süpürge Siyah",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194855-826725db",
+      "price": 38999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194855-826725db.jpg",
+      "posted_at": "2026-11-26T19:48:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T09:01:16.315Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T09:01:26.726Z",
+          "price": 38999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-17T12:16:02.005Z",
           "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194856-b127ce6a",
-      "price": 500,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194856-b127ce6a.jpg",
-      "posted_at": "2026-11-26T19:48:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:15:49.523Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:16:02.005Z",
-          "price": 500
         }
       ]
     }
