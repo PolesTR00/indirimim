@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-18T08:28:55.559Z",
+  "updated_at": "2026-12-18T08:31:14.853Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194836-d537e52f",
+      "price": 507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194836-d537e52f.jpg",
+      "posted_at": "2026-11-26T19:48:36+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T08:31:04.468Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T08:31:14.845Z",
+          "price": 507
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Züber Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194834-07c490b4",
+      "price": 500,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194834-07c490b4.jpg",
+      "posted_at": "2026-11-26T19:48:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T08:31:04.468Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T08:31:14.845Z",
+          "price": 500
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Professional D-tect 120 Duvar Tarama Cihazı",
@@ -3373,40 +3407,6 @@
         {
           "at": "2026-12-17T12:05:49.086Z",
           "price": 81
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nesquik Nestlé Kitkat Duo Bar",
-      "url": "https://www.amazon.com.tr/dp/B0BYK3FVLR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 188,
-      "image_url": "https://cdn4.telesco.pe/file/AKo0FaSQHEljOW_NP0tlvkWtgqmHiQ758fUvciJPJIE7f3kiSWbOcPYf4XlqLJwtrgg0TTDerUlC3XNxYCRRlXdQYEFf0gGrZ8ztdGqfm3Nkj9VFytNM4U0FAYIRnIJlVMxiWB5yWb_K07fiPK3r2_v8nU0TShiXq-GwCh94cNLw2B-UBy1VwLjL2kU9PWJljZBDbGMF1K8ZqXE1ixyG9_b-N7XSw3hfsAJqXn6TLcCwQFf6qesYj6Pfe6qMmO-NMWp354jgJDp-QLSUJFo9nFTotSxBW4cv-N3gqhIgBBDD_FwKYzRCa87lxw7FudYDOc8Arwk6jeUqoLSnFZ2Zqg.jpg",
-      "posted_at": "2026-12-17T12:05:25+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T12:05:41.686Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:05:49.086Z",
-          "price": 188
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194837-e8cee6b1",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
-      "posted_at": "2026-11-26T19:48:37+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:05:37.628Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:05:49.085Z",
-          "price": 507
         }
       ]
     }
