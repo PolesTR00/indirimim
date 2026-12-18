@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T06:50:52.283Z",
+  "updated_at": "2026-12-18T06:56:08.208Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0CNTT6QNP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1199,
+      "image_url": "https://cdn4.telesco.pe/file/VPwOI-RpjabMMKTnZ32j-WQmvIhGOsu5z7sO3ATYrcMV6tttG9B2xZxqG7SSu8Dt0frJniKcBZfAlun7i5iMaajzrQhuXNn9E0XVqy3PAdJS_WyUQ1qrwmkKNsZv3L4uFlKyO2_YtaN4v80haJ2uJlejfXun6G-nNLVOf8m0nCZwlE0C9AWg3Sgk37l5PulQkBELkASlyWVOYZB15lu-rvL8N8lk3rFoBtqspUEk4WI_IXAj3pTzbC16WqhgbyNbZKraBRxtIZ6GRoKH8htOTJEXgH-J3W9a_7IWORvwjaE05PFzlBkbPRueKYKY5tX5k1WtCgIBRIZtvOigaTOQ8g.jpg",
+      "posted_at": "2026-12-17T11:42:27+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T06:56:01.779Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T06:56:08.203Z",
+          "price": 1199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Head & Shoulders Klasik Bakım 2'si 1 Arada Kepeğe…",
@@ -3380,26 +3397,6 @@
           "price": 961
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
-      "url": "https://www.amazon.com.tr/dp/B0F7RXG5LG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 961,
-      "image_url": "https://cdn4.telesco.pe/file/vN20sPjSl4nv3TiiucHsxe5My0n9l9R-OO7a1CVN--1BbOKNea64psQ8Jr9a7pdzbDB37nJPsAdKUovzmo0tSotCXx5uz8vNOWUQhzokic0X9oFzgZ-6Vz5DZHu8_Pc1XHUdAIZG2nde1PPUQOsUintoSbC_F07RInJ9XM886kVGQ2JuGvzT0IJF4vcs-J8HrFmtPAuKkjZN8gczGxCmW52YKTpf4otyZzxDKP696702czfennIaNdvh3uT9x1n3YMMzUeV8oBfJTUzAfNTWK1obucYLDJ3x88cFvu-xvjAeFYLZBUQ0ZkD45BctUBvYeYHNRKC8WLfLbHRacHBB5g.jpg",
-      "posted_at": "2026-12-17T11:41:51+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T11:45:45.796Z",
-      "coupon": {
-        "code": null,
-        "text": "Ürün sayfasındaki kuponu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T11:45:52.111Z",
-          "price": 961
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3434,14 +3431,6 @@
       "url": null,
       "source": "telegram:amazonozel",
       "added_at": "2026-12-15T11:31:07.009Z"
-    },
-    {
-      "store": "Hepsiburada",
-      "code": "PREMIUMGECE75",
-      "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
-      "url": "https://app.hb.biz/eQjcNQ1cnBPA",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T06:50:55.281Z"
     },
     {
       "store": "Amazon",
