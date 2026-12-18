@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T18:17:41.994Z",
+  "updated_at": "2026-12-18T18:21:21.350Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 5000Serisi 11in1",
+      "url": "https://www.amazon.com.tr/dp/B0FX9R2MCB?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1387,
+      "image_url": "https://cdn4.telesco.pe/file/PZCaR9K9NxGxcYeNbvQ8BEm2XVg-Pbxmz8LNVv7z2HeTiO-IjHZqExdnzh48jpmum46Zc7g4dO7V0nRUIRqkyI-WwKntmQlvR5_g3jbOyGv6rbtyqRSf_bqLESzL9QBdRirLklcxZCnTZhc33-Lp-BR1icz1lBxxgW2WoWaRErk5Hu-zcyJKYAbh4w8alncwDRJNXAmIOwO30JmLBPwLQZUe-uS6z6NE9R8Pzm1lamHr3Y7o00Ba7SOWd_0gU3iQ7XFXcar8N0PVAiX6zl5NwwHWtnhO7bmR0YS36UxwB-s3THWN1KWrvdn_yu-V7PTWUVrU-CV8Wk0nk26ADV1zJg.jpg",
+      "posted_at": "2026-12-18T18:19:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T18:21:13.578Z",
+      "coupon": {
+        "code": "BAKIM250",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T18:21:21.345Z",
+          "price": 1387
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell 5 Parça İnce Metal Kesme Diski",
@@ -3430,23 +3450,6 @@
           "price": 52
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Koroplast 5 Etkili WC Blok 2'li Set",
-      "url": "https://www.amazon.com.tr/dp/B0D7NR7LJJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 72.05,
-      "image_url": "https://cdn4.telesco.pe/file/Qu9cHfm-fsxWJ9fi_zCEZmAF4BgyNnJq40KUSQbYTJOWxrhXD5dnJyU8QcmeDZjKDyZ-Omq5Dcc7tUEGlBvmqc-JbxH6WEul4TNSL4IkI9c2cZXeI-gSxQ_-isSLVO7G284h-YidlAnfVjrdan0XtzW39C2U5A5gzaR3Up7o3irRRyWWQqAMxHmtrw7x5f70pyRasQnsWotK2tz4UJxQX7dKJhYiX9QKD9JZa7fQMweXCPn_pyntDGOtS_Jjd71LSTS85PUHhGl8vr-53LBiKzQLk3p9fcT0WIopAXxIEWRg9QHGJMY992c47wn4hiXHdrzNtHnPvlyDRQjhFtVtCw.jpg",
-      "posted_at": "2026-12-17T19:14:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T19:15:51.406Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T19:15:54.422Z",
-          "price": 72.05
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3528,7 +3531,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:17:35.407Z"
+      "added_at": "2026-12-18T18:21:13.578Z"
     },
     {
       "store": "Amazon",
@@ -3536,7 +3539,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T18:17:38.977Z"
+      "added_at": "2026-12-18T18:21:18.335Z"
     }
   ]
 }
