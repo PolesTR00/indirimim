@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T14:41:06.312Z",
+  "updated_at": "2026-12-18T14:46:00.395Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé Bol Sütlü Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0BYDN9JWW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 290.17,
+      "image_url": "https://cdn4.telesco.pe/file/O-Hp_mxFIzJqevhbkS-Jfz6xpCUrijEnaQj9UMrpacPqaRLQ8o-GZwMP3uzWmfr4BSTnDRyVW3LPIE5FhPZSVWJjsiWQofSGffMup_jCRq5BRAfrVU9sEJ8bH6dScqjJgCqxs3qUIEPA5k0zBAibJgmE1k2atCefrIH9fXjWwzps_m8Mkdyfy1j9sWj6ne3rLLXwFF7mjn5B5_JAM1FqMcp4xUTM0ogMxAAjPEkSe4wYlJ9-V8HoiKKOdjgIYIHHlFK84m_AhTwvRcFYOi_DxewCcn_1YFjN0x35h0dIHRH7OsOSt0sFlznJkQW-rr82UpnSi4_F7tmj7pXmQ09yHg.jpg",
+      "posted_at": "2026-12-18T14:44:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:45:57.377Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:46:00.389Z",
+          "price": 290.17
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Sıvı Arap Sabunu 900 Ml",
@@ -3386,26 +3403,6 @@
         {
           "at": "2026-12-17T15:50:54.462Z",
           "price": 423
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Dekoratif Asılabilir Kağıt Havlu",
-      "url": "https://app.hb.biz/u9i51Byk1w2p",
-      "price": 84,
-      "image_url": "https://cdn4.telesco.pe/file/Q-7FwKwc3nx2IADQs_BjOTMfnelElerx7Kx7Qc9j1eyLmfcFcI8kqpHie4MP4_s3TsDQSU_2qnUQ10XuhTS9kFZ83b_lEFksY-3fhYZq6PkV5oQSIBFeGNw_Igc8Y7zL78idI99QToZJVNv5OH3KRg6G8p5ZjilQ9A_iAjUrUIAoAx_idN3iCOMfu--kGMI-CS0krC8uqm3amIkS7ZkxCRdWvDb3iK2hTBNnplcyYKlQftL6MIE6cSIJmF70oV6Wb0yuMZW2YX0riPqgAM0lnfKEaL37fiXDd9vBctWRuziqao51MFYBYgj8cMCrOmDRaocinqZAYOBmviVD06jpMg.jpg",
-      "posted_at": "2026-12-17T15:41:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:45:49.188Z",
-      "coupon": {
-        "code": "SUPER100",
-        "text": "400 TL'ye 100 TL indirim"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T15:45:52.204Z",
-          "price": 84
         }
       ]
     }
