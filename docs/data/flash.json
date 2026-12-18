@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T15:20:59.759Z",
+  "updated_at": "2026-12-18T15:25:49.712Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Elidor Superblend Saç Bakım Şampuanı Güçlü ve Parlak E…",
+      "url": "https://app.hb.biz/N25CxdCLbevv",
+      "price": 94,
+      "image_url": "https://cdn4.telesco.pe/file/JACcQfwTZd7BOt3L1kZL_Y7Fb0L4V60snEhcNBA-e2Ws42bQAX1m9A878wYbb5xMI1ZRuH-_KkeE1A8rVIUHatPDqAZe2Q9KcVsT6XF2-6MbmphaQCr7fHVsrYkVhVBMdp6E0aUbUXekLug785A75TRoOO8dijqIfRi7GGOFM0kdUAkWh61Tm_Aekd1eNoYR8LLnNlIHTjAADf_qezf0JF5qYyoDp_L9rDf7L9TBqmxIwK3SE5dM_-EBUIk9EPISup7EtknEWEuhhn9khVX9oy_2IIhkpgKnc8c39TRo4fJ--dLIXwrX6bcRWxgphRn8BbYEWeoDhS1IqZFIEhrd_A.jpg",
+      "posted_at": "2026-12-18T15:23:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T15:25:46.689Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T15:25:49.704Z",
+          "price": 94
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestle Çikolata Gevrek Sepette 4al3Öde",
@@ -3402,18 +3422,6 @@
       "added_at": "2026-12-17T17:10:55.693Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Kadın Sprey Deodorant Black&White Invisible Pure…",
-      "url": "https://www.amazon.com.tr/dp/B07MFQZK86?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/ECjBFZ0rTGH6AffYb6yhfA9zjsD4PziwxBTyY0XUJhB2Si1n45sati62LkhfvOmEPaxCMsm26_PZYxtuyO6VIc-bIg_YMf51VVXgRx3X9o1xz2qzDcqoqRKLYu5Gxkp9JOsaS8v6GpDrojoqEXL0F_wmk7aWbQO2uL_F8XpVoEema4Gj7P6yg8vADEh6eOklveNqVBbDzLVETb1MthxgT7iXrU8WRKZre075RJvbTfzeWN7qLeo8Eer2dC_XJ9iBJOeafFv_IER4R7zvqMj-cVAAlYJy65-O9pr2oeeSPIJmVdXnKA5hXMbJSrFn4BKx-GIknRWp28kvUrbhKM4_zg.jpg",
-      "posted_at": "2026-12-17T17:07:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T17:10:55.693Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3495,7 +3503,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:20:56.744Z"
+      "added_at": "2026-12-18T15:25:46.689Z"
     }
   ]
 }
