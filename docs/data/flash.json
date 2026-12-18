@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T08:45:52.011Z",
+  "updated_at": "2026-12-18T08:50:55.703Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-Link P300 30000MAH PD22.5W+QC3.0 18W Siyah LCD…",
+      "url": "https://app.hb.biz/ihonlYL1kkOd",
+      "price": 1019.92,
+      "image_url": "https://cdn4.telesco.pe/file/lvdMMvjb9Pc8ZQlNPnNYW2TJ_KHrYH48qCRYDd7KE58i4THwUENUUNPb5c2GqHr8q9pCXTh1vrELvYcGa1HZpObXuSzunK9QlonJ1K020NLXtAeiomBj24JoQTLYi3Aw6Th9O7YCI_VUyKgsxq0nzmxBFQ96NOur23nCt0nE1i4Dvid14IvRcNRRYDeFFD6yxr3QcOrTBz_SisRSSzvlLttic5xr3RfqhcLHDughhwI5ULa_dEPwrGeDKhLs7NWrV6P2H8-RYoYUkNRy_ec66VpmRzn1LjvNm5fTJQXE9cKJnNRyI8GUTmBp9pjAE3iJY23Ue3kJuVlrP-1JNnPxmg.jpg",
+      "posted_at": "2026-12-18T08:48:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T08:50:52.687Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T08:50:55.697Z",
+          "price": 1019.92
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Keramika Mat Siyah Gold File Hitit Yemek Tabağı 18 cm…",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-17T12:16:02.005Z",
           "price": 38999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194854-22863f0d",
-      "price": 32999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194854-22863f0d.jpg",
-      "posted_at": "2026-11-26T19:48:54+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:15:49.523Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:16:02.005Z",
-          "price": 32999
         }
       ]
     }
