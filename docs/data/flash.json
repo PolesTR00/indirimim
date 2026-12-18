@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T11:31:18.952Z",
+  "updated_at": "2026-12-18T11:35:58.105Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aydın Sport Dambıl 38 kg Z Barlı ve Düz Barlı Dambıl…",
+      "url": "https://app.hb.biz/y5ikG1hDb9kb",
+      "price": 1149,
+      "image_url": "https://cdn4.telesco.pe/file/MO33_BLJvUSE49kUI3d9dcjTZORZNvsw_UP5oiyfP76k7dnolf77U5rt5fCG9FdTWWQRVLPtDyR0ObJwmDhuETukrC95mtQ1VJhP67256yszByBTSN5nhG6Ejfdl5RXHG3ni7-THH9BhByvAlB2NsP3uZXzhl-01LmfRamOB3qfbAN4j7BnXEBYaYzLWQrAaYHykYo0hzN64qcm5aTZlnOzSyMgjaFYRbPJERkJkytT6LKex11b9KpYBHuXlfy1pg1g5fo6R2NrJwUCxzbWObwHUjhsIHYLu8qnGTR411JISpSjluftZtoPZjifH7LvwC-prOUFvCEPh-ilmG_cuig.jpg",
+      "posted_at": "2026-12-18T11:33:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T11:35:55.083Z",
+      "coupon": {
+        "code": "SPORTİFCUMA250",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T11:35:58.098Z",
+          "price": 1149
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "adidas Cloudfoam Comfy Kadın Günlük Spor Ayakkabı",
@@ -3404,37 +3424,9 @@
           "price": 841
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "EMSAN CEMRE 6 PRÇ MİDİ SET",
-      "url": "https://sl.n11.com/n/vE4hReV",
-      "price": 1698,
-      "image_url": "https://cdn4.telesco.pe/file/dAN4guxMbEHovD34p35-SK0EiOFOho60yTztNyV7_sTR7mj42hO8tDlFm_sXzCXvasxKCiNoy_yZiCdGaaxtdmg1jhMwR9N_Mje-0UIgQWqyAAWEmeU5U1mQGJS_sw0_dKjrtjWma4lHpApf7OlmPwM5LpGI2LsxeDlOaPhW-0h_FuVR2WmJTq-nfQR_cF38fPt30QHovaz0W_Q_bt_DnBy-V1yqtmAgpLa7MJibf3BK4H0vWcbXyFOOneq8RarWuGEwEibvfSLDkeZUxm8LbRKJTRMVEsLKVWY8cW03rexCWGjyNV3f9HRMF2N3BSPQk5f7VkgxFGooz3U-K2_S7g.jpg",
-      "posted_at": "2026-12-17T13:59:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T14:01:16.881Z",
-      "coupon": {
-        "code": "KARACA300",
-        "text": "1.500 TL'ye 300 TL Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T14:01:19.893Z",
-          "price": 1698
-        }
-      ]
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "MODA200",
-      "text": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-15T11:35:49.119Z"
-    },
     {
       "store": "Hepsiburada",
       "code": "STİLEKOŞ150",
