@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-18T12:01:21.095Z",
+  "updated_at": "2026-12-18T12:05:55.341Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KIOXIA TransMemory U301 128GB USB Bellek",
+      "url": "https://www.amazon.com.tr/dp/B0CDX82RZY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 529,
+      "image_url": "https://cdn4.telesco.pe/file/ejD3-9lEKKMenBuw4n5W5jZJVng74UhUzIH3CueKA8CoRduddb9JqjBn7bcMKPUE6qYbxkpmwuntGkjL0UHF8e6AnSkKTvKonnmcEo11RxRshcy2d0VvXQBOChHL-S_kfEO7lZp5npxtfy60zI0tWuuBBBlOJGmrs0w3K5btGW2aV7g5w2G-UztoCosU5hPpn-v-O7adGp0m8FsOpmZGYrqvyw_T0HZymv6p-staHmYDmS9TVA1ZX76UlrGDVhd57pW35KIWeDVPOIkO9IOdR57fm8zTz1J-cp6PaSUQw8MvK4bk3NiYO5wFuc9xF6q_P_FIfduRtz-JjwAgKxyZ0Q.jpg",
+      "posted_at": "2026-12-18T12:04:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T12:05:52.319Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T12:05:55.333Z",
+          "price": 529
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Papia Familia Plus 3 Katlı Love My Home 12'li Desenli…",
+      "url": "https://www.amazon.com.tr/dp/B09Y78DLGN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 299,
+      "image_url": "https://cdn4.telesco.pe/file/SBMobjeCtM_9vaqF3kaxGzKyq2CATC7-rg4DBWSKr84K0pSiZrV8OjxNczTEm2L-hhiMVaCa35gGIntlCC-u2QeVnUfT86_BGhZYCoGETT4PLOkVnmDPhx48nPyKhoFayRpqC2ePvLSm8syV8Vhhl5MDNlheul0_0xb9A-rXXesZxDkoPGuWMCQqGfW1NN3F-y9bhH67IOCQvC9z1SaHC4IlYyfqqEK7hUFVgi2KWcKs6-DHt3GtOjJBfoaEFAq1QU4KDvcu3VHmE40ZXnvMfwNEo-PiSYMNTs-UXyeRXT7a5vcAxJJGdneJj9J9gBneuKZckpOIlSkW2nFslBWw7A.jpg",
+      "posted_at": "2026-12-18T12:05:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T12:05:52.319Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T12:05:55.334Z",
+          "price": 299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Spigen 30W USB-C Ultra Mini Hızlı Şarj Aleti PPS Super…",
@@ -3377,51 +3411,9 @@
           "price": 9999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Sinek Öldürücü Sprey 300 ml",
-      "url": "https://www.amazon.com.tr/dp/B00KBPVTE0?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 54,
-      "image_url": "https://cdn4.telesco.pe/file/BWsVh5aOUyooP3cMii5YhLEe-C2txSnr69-ItCzD-Gt0GaTbqLRz_ww8zSkJi8mNbcowufblIcOVvAEnLjOgPZkbF4xyenUWmth_WoglogLmtXEHo_XHL5-56eQnNW7Y_XNdlU4LjCmyuM97D7XxlYAQ1V57ub00kGZBMu_VNfhDVxpRmuXi9oaLQZGbpA42hin8LoqpYhh6smZQGTz3QQTKIfLj-ziaxfIrQjUB0dkQr-mTdg11QpANwBT1CODEQ_j8xlf-y1qbaW_Zepsr1Z1gqazMnp5kS8SYV90mNfSSKfnsqXrTHDvaEMJLejLYlinTVYrfeIrsoQcay1wJCQ.jpg",
-      "posted_at": "2026-12-16T20:39:04+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T14:21:12.260Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:21:18.786Z",
-          "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek",
-      "url": "https://www.amazon.com.tr/dp/B07L7RCGJC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 106,
-      "image_url": "https://cdn4.telesco.pe/file/D5GCQ2w_lNQdlNMa4f45UKMLRFuOfe43-7ShOvONbV243UdnywrM9NiMKpBc1xY9k7FTLVurs4Q4i5fJxcD56jWjt_kbQ4RffKZeG3HiKmujA1r0ECuxBm_NFQaswbpZM4MgOt3-cEkH-eR9Gjd5GRDGQVzfbv8DfLTzQol1dXt_CKy7_5p1o74BTkhFqVErfKUjvkwVWqj8939NDVGdnmtJF2iCqigQth0COuGAi_vqCFm-GKAAtUKSKFOGunf6ckZYKPuYVFo-jGPARbm_rUrbqziYAoRx-h-zwgJBTDdZf95iKhoJ8ALPsQQ3itXkCfW6S--U8OAmiNS1RyAllg.jpg",
-      "posted_at": "2026-12-16T20:39:55+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T14:21:12.260Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T14:21:18.786Z",
-          "price": 106
-        }
-      ]
     }
   ],
   "coupons": [
-    {
-      "store": "Hepsiburada",
-      "code": "STİLEKOŞ150",
-      "text": "1.000 TL'ye 250 TL indirim kodu",
-      "url": "https://app.hb.biz/u0D62MicJVT2",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-15T12:01:22.695Z"
-    },
     {
       "store": "Hepsiburada",
       "code": "SÜRPRİZ75",
