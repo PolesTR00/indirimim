@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T07:21:00.997Z",
+  "updated_at": "2026-12-18T07:25:45.787Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bonelegant Hayalet Çoklu Kitaplık",
+      "url": "https://www.amazon.com.tr/dp/B0B2KNTDFQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 99,
+      "image_url": "https://cdn4.telesco.pe/file/eyXN83azHzITfaM5VkiqxMvT2M99mpezLxi6JDm0tSvDg_X3NdDps_yi0rAe7PGgo8HJomcNa4TrpWVbBChXvXpwQYPCxLYflXhEgk1E0fd_ldjJxCEEJccIRhZ41bkhxanS_VobqOioB_MDs_1vc6ZHm6zXyR4iTrbQrSunrUbouAPBXY_7g8BlMeu162OYvxYxErf4wONCvjzxZDLvVgC9PoU_6u744QNydl662BB4d0E_i-L5cmQlrm2BYIEpyT15H-kfIqp1n0QiiC3euZNCHkOOEiVRJCNM5t389qHzJiS9tquvzc8BL7SqRtcNCV2JDWVOy_0vm75cqjfywQ.jpg",
+      "posted_at": "2026-12-17T11:54:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T07:25:39.359Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T07:25:45.781Z",
+          "price": 99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası Draje Badem Sütlü 120 gr",
@@ -3381,23 +3398,6 @@
         {
           "at": "2026-12-17T11:55:46.686Z",
           "price": 1299
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bonelegant Ayaksız Konsol Gri BNL018",
-      "url": "https://www.amazon.com.tr/dp/B0B5N51GMY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99.9,
-      "image_url": "https://cdn4.telesco.pe/file/CdFMDclUIGUwNUwmB8TnyLGt85sdvAZJuOFP3X3UjbFQojHCWtHkAWo5pP2qOUX42_9dr-P8TEaY5Er_LaC9DFVKyuGReEmDnd5-AeFljuR5XklFrAvj7Voo8rtuFHUL4IkzkMUg6MRjIg6znlY2W1r73QgotNt3doqfmdRWZSkxm0QASgEaRvZZxdWMyNLU0qORjDEIjzaDbhH6LKlBmIyEBtmsvQXA5JDtJGsZub8AyIUAToeOxOheBIYI5pxkN0yGx9pFDTXqi0ViILuSC4ZH7GTraHZExtDhl8Uu3tTcIDMGVeHqFsS2mE6Ow9DMcrj761EOhbcSuTYhxrokuQ.jpg",
-      "posted_at": "2026-12-17T11:53:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T11:55:43.676Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T11:55:46.686Z",
-          "price": 99.9
         }
       ]
     }
