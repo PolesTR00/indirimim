@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-18T14:46:00.395Z",
+  "updated_at": "2026-12-18T14:50:59.571Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Mr. Muscle Klozet Blok Aqua Mavi 2li Koku Giderici",
+      "url": "https://www.amazon.com.tr/dp/B085LFRVRW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 62.31,
+      "image_url": "https://cdn4.telesco.pe/file/Qf6KUr3Jx7YqcAgWDgJrLaaMDFiua5djQd-thT-5cBbJqSV3PbFwxjhyDb8DtRjlV0DgYEVDIKs4awFqaT8FWE8vdmyRwot6sWCK6e0OVGUW3niG7Lw3m0ww7BvqNQha964SxwDIKcP5jChTjf6BrbdImLazWlHkt0YTuhAz7wnU1TCH3-zP1hcQXE3IHCf5Wde8eIZXXa1t5LDawTtJAZDFa1cMyzhcZu49oITIrUCJHzDHeJizo-6Zki_4ylXCYyc5JZF9Nrpjo1JsGlHw_bEGnBQPjzOaMa7HS1i0XDX4l7mskbqsKaxSuHLbNkFUgVAvoiOylvvGnLYBzr555Q.jpg",
+      "posted_at": "2026-12-18T14:47:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:50:56.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:50:59.564Z",
+          "price": 62.31
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Mr. Muscle Granül Lavabo Açıcı 2li Paket",
+      "url": "https://www.amazon.com.tr/dp/B07NY42HJB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 56.64,
+      "image_url": "https://cdn4.telesco.pe/file/KsLHLGa24p4wEFA8mGQi1JO_FXNgZI0YD42zqsEjlL4IqcTY01G_lHGtHIY9esLPbkzhRV-Btk4li4T_WrSmG-4uZCkudXOv_lmlADz0uhAUCFCVw5AZNZ_zr9xuJyCyp5TZfEQNmvUw8CN6TCEJhs8ZNlF7S7phz20b25_oLeIVOXmN0N1FeMyG8SYUHJHOTUOZpQoTbCWsYr9bUFC_8hixpuQXsdxEs0HTdmEokhGLsD3VI5gYQHpxW2ShWglYvxw5YyqDBCqtEH7yDeQeWwH3XmQiTP2XuR9vI_rmC7XmqSLJzHTpXCV-RYoP7UN08uRPdcqoBhzDT_SqPutSEA.jpg",
+      "posted_at": "2026-12-18T14:48:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:50:56.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:50:59.564Z",
+          "price": 56.64
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Mr Muscle Advanced Power Virüs Etkili Lavanta Kokulu…",
+      "url": "https://www.amazon.com.tr/dp/B085LGCL9X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 74.97,
+      "image_url": "https://cdn4.telesco.pe/file/Gkcxu8p_brmmCVdAugwknW-yg_ztEisMNstoYFberXsKzk5i1HdPiMZ20D6wSsdkMCCsYNCDPawA1Km7GRAdX5KljuKcGnuih93WeICPvr5PuXcUW5R8xYXkvUlQgWwCscM4mjZtoMw6cCRe3l-V6f68XIKkLIN2xo-ifLHmKHBcjxzHXjZ2tu4OrD8qLJcTADlYPdoA34VgQaOi4Sd69CKmL4KHHceR1jCjbgweqqa0G6wQtMd6FBgMe9HNIK0gvIVtAUCNEKmIY3xO1R_I-xti7X4H6U3mG3bmcvRm5o1jPn5CTrUSTa_PNiG0tGw19Rq5yF-3TEckJ7KHHb8p3g.jpg",
+      "posted_at": "2026-12-18T14:48:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:50:56.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:50:59.564Z",
+          "price": 74.97
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Yüzey Temizleyici Pembe Buket 900 Ml",
+      "url": "https://www.amazon.com.tr/dp/B09S3P4TT4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 49.93,
+      "image_url": "https://cdn4.telesco.pe/file/k-0V683mefW8Q7RyljER8LkFrmUQrEsGUuqS8Pl4ihzStoOj-aLKQS4NZaCzyBEdZzcWCUiI1EtsMjwx4Dse4dqIKvKq1zk2Ne2BRyONpW0SjJIjVL0CDqt3N1KLFB5Qr8YsqAOhQTiV9rjWddi0hjQmkXnmyZOi8yqnMQWliFVD9xdI4JG75x8jo5x0eKCbvVsJyGalUmA-BWRtyDpR06fksrwiFIngnkxUVlz4kkCRD75ZLuActr2oM2mXM5ZIJGjOGRWBnSOq2y14nQHcQ_VqZM2Li-2T7b5GjWW_Rc7r29W3K47-8cBBVNoEBJwTe1QN8EVIwIE3XSFG0gcbZA.jpg",
+      "posted_at": "2026-12-18T14:48:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:50:56.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:50:59.564Z",
+          "price": 49.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Kitkat Chunky Sütlü Çikolatalı Fındıklı Gofret…",
+      "url": "https://www.amazon.com.tr/dp/B0GCH9C6RK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 259.42,
+      "image_url": "https://cdn4.telesco.pe/file/L_qpy6_Kepd1kiLMMgnKYAo1BbHP6OkkoIDp81Seyi1nnxcCNJ_Al-G-auqCRIo29jiTqw9NIqTF_mqRHwgd2tfHxhsJ4xqUT88MhrNyIp4yup15cXsm0HLBd5rOJ83XYJl05GoyYkr_RxrdXpXEPdR12ltSv3MsRoccnv4NWO4KInUpxf47LmlL4VOAEPLTyKp8RQJv6fOPidzUamJlhOfA3MKwtDyfpUI3YNIeQxcS-WPWLuoKdKLF5EPrDfGjtSyKVa2nKtjAnW0Hv2PWr2MmgQV5qef4Dosh818xtS2uwzbv63U_tDxYwQSX3u02cfuYDHzjIis_PPihFKKdEg.jpg",
+      "posted_at": "2026-12-18T14:48:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:50:56.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:50:59.564Z",
+          "price": 259.42
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Antep Fıstıklı Sütlü Kare Çikolata 60 g",
+      "url": "https://www.amazon.com.tr/dp/B08C3Z2PGH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.18,
+      "image_url": "https://cdn4.telesco.pe/file/QW0QxkeXA8YagCyKL4Ko4C5De42Me-e6aauPe6tZxxg9w33_HI5RmbqGo6Sjtp9pajoTz-0TgFbNPLs7p26EbxwaUjD8oGoLSQrUFxSLtz5hefn89DkBTfpsZ8VHna0LZT26nK3Ar02itSJTtqWdxFjggkyYK5bUsJPAyweT14CzYpgsmggTYLLCTH0ZhDO0M3HAyAeZlBrUTVrrXhHmUk98rRG0x7rdC6yee4ZjnO0w7osvpLfONmU_k0SC7ou0wLzRN7_KvxDK10bDEKpJQSI3ujGJhOspX4d0ojr1QnBXrz9LlLIL4S8n6rCRA2sdumYMcn9BPX2IOBeyJrejNA.jpg",
+      "posted_at": "2026-12-18T14:48:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:50:56.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:50:59.564Z",
+          "price": 59.18
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS BE248CFN 24 İnç WUXGA 100Hz USB-C Docking Monitör",
+      "url": "https://www.amazon.com.tr/dp/B08H25546G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 15439,
+      "image_url": "https://cdn4.telesco.pe/file/YKSEUBoPfPMKc49gppqvOHetBuguhl-V5dZ88YTnvKIJ0Ob-2gnzWQpeoLVPg6QqFBkS0qJ16vDgO2rJ85XjEJd1umUiVWMZroMsFnWehfQofG-vzvQFUmFSOmpfN5KP__0LRGLY1hzoBaBYFlOeUq8OqFWGXzmtyPifgaOJlIXeBXnNkGw9ayZExWhUfA-AUr9yzCarCIWkcgLRh-dX4FydZhjcY-XjdKgSbmFRNIC5X29peZbis6MhKwF7Wurj_hyv5Iq7crbmoKaC6bvsS07ahGSpySURwXO0G88zTBEEBgoO0poqIa4xbPHxivBpbyeVYvxJEgg-nq-eYI-qKA.jpg",
+      "posted_at": "2026-12-18T14:49:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:50:56.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:50:59.564Z",
+          "price": 15439
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Bol Sütlü Çikolata",
@@ -3281,128 +3400,6 @@
         {
           "at": "2026-12-17T15:58:04.853Z",
           "price": 151
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Cam Temizleyici 500 Ml",
-      "url": "https://www.amazon.com.tr/dp/B0FH6ZN696?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 37.27,
-      "image_url": "https://cdn4.telesco.pe/file/Ap9gplhyMeSMoRv2CEAfrbpEadjMt09ud_7XEDvM6XYNETAndQfA8tJDBLY4kAPfTtxPZWVEDAaX6-tjiGVc-0vC0RMMM1f3gV9RIs8xH6uJNIFYIpfgS3VD7-_gNXuLjjSHNJW5vHlQq2ZOO4x0Tyhh-iI_qI6_fxrpGvG0kAeDy1iTPjONF_-56pkwZOl323tFlPSTfo7ATBEcIX6LM-FCfuBoYhEDfjTynsclRAhajssVc-ilOA4QDRZEuQ5WDjRxq_sO2u2JokXma37za-CV3BAfpuUPGuePCB-0Qd0E8Suf0XTwYSRFUzXv8c8kzY2Fzt4_ihkhbEG_8S2PQw.jpg",
-      "posted_at": "2026-12-17T15:52:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:55:05.549Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:55:08.561Z",
-          "price": 37.27
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 g",
-      "url": "https://app.hb.biz/VCzRuddrWXpT",
-      "price": 151,
-      "image_url": "https://cdn4.telesco.pe/file/RKg0uX6mNj5X0lp27xFEi9qjrHxv5jYA_q2iU_zZcFH5UFA6ZyPyuBYAyZaDTMgwPQDmDaziqY2oG8ZfJO0nS_t-HFcFyZbZBzKWjdhwlxl24VXIoAnT0utRYHhzv9gnf24p_80kDmuTnexqFBvKiEor55WhvpOirUyXOKVNq8Ouks6V5x7pJRxrwhdhAfuS5fseTWJwYYvvmcLizAWcVtXb5H5FCDLTrBXHCPO0rOmodVvpwJRLMuqkd8Fo1j8XseYVJlGjGOo-9dJ2okUNtJ8F1G8TdiUmud94RnDn9GoOK62NWjFT9veHGChEctIIMTeSDCtecaMY8n34rWCOWg.jpg",
-      "posted_at": "2026-12-17T15:54:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:55:05.549Z",
-      "coupon": {
-        "code": "FOODIE100",
-        "text": "400 TL'ye 100 TL indirim"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T15:55:08.561Z",
-          "price": 151
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Bulaşık Deterjanı Power 4 Kg",
-      "url": "https://www.amazon.com.tr/dp/B07MCJKTPG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 129.93,
-      "image_url": "https://cdn4.telesco.pe/file/OlG8pTMH6rvK4mR9YHqTt-eftaos8HGuHIQLkna-sLw76E1JE9cQAVsSMn7EPb3V5Mai9QgH_m701Cxxz4S9bINV_Yhx1J_Drc4HKP7lWuwSXNXlk07QNEBYQwvOw5Nbb6hpWB2DEYOoUqM_9TebRPWZsW04NSAoN1OTMu_wF-ToLlb64sph9Boe-kKxxpv_e511D6tp6XQCX1UWF7ZZdwNI6vr8Nby1uboRvAZLl_eyHpbkCYcvDcugEYfCsebSuwiIN6qeqYNTJYxt3a6VWR4Bud26OZG0OJ_J3otxNQWgDY0wg1uJb5_bAwYRqxdnh66jJQkvAxB-X4XfawHuPQ.jpg",
-      "posted_at": "2026-12-17T15:45:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:50:51.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:50:54.462Z",
-          "price": 129.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Parfumia Sensitive Bebeklere Özel 60…",
-      "url": "https://www.amazon.com.tr/dp/B07VQCLRV1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 97.27,
-      "image_url": "https://cdn4.telesco.pe/file/I47DREFRAKUH_u-GJLaaGStjm5m7cn_DM29FIijIUP9V5pxtCbVgJas9HHXWY2UNb6JMKlBCY_soTGwrOeGzs85SfRpQIb-JO9bUEDS4tKb8xIIhcsDWWxnT5-S8uuPBacNK4MmfZ9NrrI7TQVPm0nqhrpVMMzU2VIaLpnmyUXIoCy2o1LxfxqgLPGkkKUD8ChnM3aWLbpKyhJ-S-U3hDICoySj5Ghwcl1nAby7hcLwfRPrJMftoJ300j7gbxhQmwSeDObWTDQbs4AGk9v1oM7eA1J0vwUiJdBQ7yulqo6xL-M6qAMlrucE76WyLemuU6_ARR7Z8jjOAdaS0VE6QXw.jpg",
-      "posted_at": "2026-12-17T15:45:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:50:51.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:50:54.462Z",
-          "price": 97.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Performans Deterjanı Beyazlar &…",
-      "url": "https://www.amazon.com.tr/dp/B07N79TY2M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 115.93,
-      "image_url": "https://cdn4.telesco.pe/file/fHe8Yo_WYpcuueWQohpwM9pcT5Flpb3ser6L7SyVYsxlleTWjthaVQzSSi6iDyAMephhjS0VR7p1opblQK-_6bTntjOQGeMPLTGmAXeCRx4f1Y7Kjzuwx5fNBHoulfsz7fMHzCw4cyLTq3NVKqd8T2_iTNdf2PSPCxJaVY8cmeqRmkoM0-84U-tNQ5Z6uMsN67PKR-LvJ7I_Jycc_4fS0b35lF_XaMet7aOUmw7HG1RkRRLk-MMNH9E2eNiI3s47fX57lM5w2gPUEMt2XZJFlSiVtZ3AAo1IhJl_3F9zKeOG-eqkJfPMO5U3S2ZxVUyIhRqpwf1q73NZXLSSbIjQ0w.jpg",
-      "posted_at": "2026-12-17T15:48:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:50:51.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:50:54.462Z",
-          "price": 115.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Ultra Çamaşır Suyu Karbonatlı 3,25 L",
-      "url": "https://www.amazon.com.tr/dp/B09S6JG796?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 83.93,
-      "image_url": "https://cdn4.telesco.pe/file/XeQLTwGmHLdDy5rujvQf7QTF3LN7hdATICvmpZ3LFhCU8e_T3sbRvHbd5ynJgSSN8WZ4F0KsSjydNDhjD7Es0zQI-qVJKpGoO7UULb9lS6g9anf5BPcMOHnViqRrthPDhcdAJZ7ggU3sWj3MUu0kSXxUil59TFnE45V7jn1rtABTjGFDqickgtCN1JkFz1BGghcCp0MHuMUuTIeWYmWY6ix_4-ARZyDmyGjJLQ3IQWwVw9yVOnJBydD95vweenB_kOpZzi6JL9J3F8nf6wbsivHhDGIxQ2RVfo3AxOZISzsmLKZnRGkBgy4_ZTGEuLG-PJJzlJcAIsQdOTGRAQp7Ow.jpg",
-      "posted_at": "2026-12-17T15:49:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:50:51.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:50:54.462Z",
-          "price": 83.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
-      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
-      "price": 423,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535.jpg",
-      "posted_at": "2026-12-03T11:00:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T15:50:43.818Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:50:54.462Z",
-          "price": 423
         }
       ]
     }
