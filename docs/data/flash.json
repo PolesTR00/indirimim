@@ -1,6 +1,64 @@
 {
-  "updated_at": "2026-12-18T09:22:14.830Z",
+  "updated_at": "2026-12-18T09:25:54.739Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung 27” Odyssey G4 G40H FHD IPS 300 Hz 1ms Gaming…",
+      "url": "https://www.amazon.com.tr/dp/B0H94PJRRK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/XXjggfyUulPXlvk7cD0Aec8g3Ecy9SPZyO27skfHxLpwVFt4m1H2al4wgzNrCXIbmywEnAXmsqPxwoAytWIWVl2IqmHeUNGYMfJ5Sn4Rcl_pVlnkI65W2T8F9gA9sm3nLXeAf3gM1ZNrmPFRTA7vf_su_9OUFzHIeh1G15W-Us6IYUOl7zPeOeIBxfrHBuDufPgW4G8bOCz4zSHaTS_MPLiLLRL100tpVdABVbv0zJtWr_Ylceaj20w4RFk__TseFjyzchfqNsTJskFJGFSbR6eHfe7dn_4L3LwgiI46bXUOE_2XjAbplPd4Vwn3Xd5eENvUJKe1DqzBYKjqFvu7QA.jpg",
+      "posted_at": "2026-12-18T09:21:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T09:25:51.722Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Lipton Yellow Label Demlik Poşet Siyah Çayı",
+      "url": "https://www.amazon.com.tr/dp/B0H75P6MSF?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 67,
+      "image_url": "https://cdn4.telesco.pe/file/mlaLhbWwfwAqqAQqh08Ux_HgJotk99MlPq6t5gS3AyTA5xCzbw74IDFMujJgho_mXHn7E5PZJVWELJ9CjkyuUQIziKFJPai_eYHLZrVs6FEBbK0O9ZhDn24A6x86pnog2OhCLs56Db9WX2t9Y3BwRcL5CDzvYzDfKGYPyfjMqpGxO2Cy6f2ljHZ0xb7S2J-24r26CZ6M9_mEoPvt7ljcVnslJHsqJxUFp3AdTpTiugd4OGDAMNHXCGvYrL-mxJO9zVvrYUI17IMZQGdJgGXiLJ-FXvk9NRVSBL_fBv2vvsrUcDgBigop70C9FAJsFc4YlViHo3a0apXHt157-emokw.jpg",
+      "posted_at": "2026-12-17T12:13:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T09:25:47.132Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T09:25:54.734Z",
+          "price": 67
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Urban Midi Çaydanlık Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261127165728-1ccb4a3f",
+      "price": 689,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127165728-1ccb4a3f.jpg",
+      "posted_at": "2026-11-27T16:57:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T09:25:43.037Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T09:25:54.734Z",
+          "price": 689
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp 70x70 cm Alüminyum Katlanır Kamp Masası",
+      "url": "https://yakaladin.com/firsat.php?id=20261127141054-584f7d29",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127141054-584f7d29.jpg",
+      "posted_at": "2026-11-27T14:10:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T09:25:43.037Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Ninja Detect Blendsense Power Blender Mutfak Sistemi",
@@ -3347,77 +3405,6 @@
         {
           "at": "2026-12-17T12:18:01.394Z",
           "price": 91.9
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Philips TAH8506WT/00 Kulak Üstü Beyaz Bluetooth…",
-      "url": "https://publicis.link/tek-38063-ih8tzkz",
-      "price": 1599,
-      "image_url": "https://cdn4.telesco.pe/file/QMT53f1HTU1NEuCu3poh6FPCjiGbFiESvGZs5ykIp-raQM0she00REsvSUdDvNn4TR3RkTzkWGJvzj0hO9N-CfjJ1EV17rBFbMwPzEkK7GoZUNlYSZ-1lNCL8Y1bR9kMiep33ZI5zWt_QcLLLdOKa0iGmYb67eincojHtjss_UfMFEKorD0-byC6KrFYjA0RKAaSjWYiaudwBPuUmDy8qNHC4lYmgCOuBDR386cZuxQC6J66Z7l25fIbMqrNINmoyAQq3DB3mLR6cES4twrL3fDTDernINB-99p4pCZthxC5nuqjcLQHTX_gPt60XerwqJVRwnwrMjmbhvhQEDSKlQ.jpg",
-      "posted_at": "2026-12-16T14:57:38+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T12:17:54.592Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:18:01.393Z",
-          "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Ttec Smartcharger Trio Gan 65W PD Seyahat Hızlı Şarj…",
-      "url": "https://publicis.link/tek-38063-yanzy0u",
-      "price": 607,
-      "image_url": "https://cdn4.telesco.pe/file/mcgtfR3PlLRCkmCnyI2fdRyfD_a9Zw3_ui6wkokeWp5W6W1Dtwba5h5rEBNZ0HVye9FGV-tNbuX9vTv7wu_unaklfjI5YevqiBT5oi11opH9wHAAQgO65R_QVS-UmpXxRRZ0nAYGhyZWtRGWXtnz5poXh8aGFV3tlOWx1N5_7gxLgOlTkXZbSBEoCbtMoQ_3jEP9ulA3L2l0V49e51OybeTn26WGSlSVr3dZM8UNtv4VwsFQOz0HcEwblGSZInVUT6yGyfNoq42Gfq-sEAvsO45yJC3YzgY14vE27l4NsJQVRfkuapOrU9rE6brq-axxISQ4Cun5xvSPpz2Hlj1ytw.jpg",
-      "posted_at": "2026-12-16T14:59:36+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T12:17:54.592Z",
-      "coupon": {
-        "code": null,
-        "text": "Sepette %5 kuponu kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-17T12:18:01.393Z",
-          "price": 607
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA MEN Erkek Roll on Deodorant Deep Darkwood 50…",
-      "url": "https://www.amazon.com.tr/dp/B0859YG5S4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 119,
-      "image_url": "https://cdn4.telesco.pe/file/SFKlGInYzLZHgZs3A61GgUo9MaHwr5G1khLHuGnRolDC9BvboxLvW710zMOJrHwsppre6qnhSzWaNKWOillgjYnUrTyNcS0Thhct-bgC3Fp093ZQnoCz-_OogJWYPzEs9GheciRIlbskqJNXIsNobwNw59vW_2R8R0yMiNg3OJdPUttRK8R3RBtoUOXcSSam-ad6Khzb01n_1wPMwT2Bt3H3VZvwOCwVoLJvftoKgp0jui4e--lRL76RNOo18b_cJxkYxDPDEWMUH8fbOjCL0RVXXge3MVV-S9eBy_35TOF6GUlh_OnjJT-3TiJsjyijG_urVR3IW1di_X6aZOwmdA.jpg",
-      "posted_at": "2026-12-17T12:12:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T12:15:58.996Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:16:02.005Z",
-          "price": 119
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Poşet Çay Discovery Orman Meyveleri 8 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0H1299FZL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 113.29,
-      "image_url": "https://cdn4.telesco.pe/file/FznoYSNsyiVcq1yJSZzNUJgYX94mWrMGR_V5a83EDMbrwwnSqYCptVJuBfUWFT25CI1QGR9TSkDTYNMOESIxezdz_edI2Kuy8wAHM2WlVY1LzCBsDC__4TDvaTHkWRGtC9TfvqtdUOAlNGPAXh9A4VUaBc3bUnmtzY43rbFGFVQas33qNBCOPCwJBPTLuFTnHZDqd1hSitaO8sIzyL6IzIcZdqfm-krt-Uip89ptXO1yZPdWH86c93vgV2JLi9t6QNWR1ekNNeSn-LNchHPnuXA1U611x6WD-ACsHEAb0Xd-4oU8rVK6QmyiZJoWJnqdecnT-PvGVkqC5DDY8j8k7A.jpg",
-      "posted_at": "2026-12-17T12:13:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T12:15:58.996Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:16:02.005Z",
-          "price": 113.29
         }
       ]
     }
