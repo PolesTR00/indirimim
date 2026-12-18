@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T14:01:41.586Z",
+  "updated_at": "2026-12-18T14:05:57.673Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sofia Kağıt Havlu 12'li",
+      "url": "https://www.amazon.com.tr/dp/B0HD3C3HVP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 205,
+      "image_url": "https://cdn4.telesco.pe/file/PZ7NARNLpGPBwSOAhNfAy65G2rnp9Whr3zsG6xSg-UkZnvNzG-FreLEF1M0OQzGU9tlFuTOlHAN1AxbJGDdksTL56HxRJE35ndWxOHtb7aFDNXVnBHZEmr54ZEWgJc1k8ss4RosKeis_kWjCWc8MHpfXdTlIYaEwQZFv6Tp4Zd5GCkEl8iCIZtm2A95kDe2q1pPOUpO39vUxlhjOb_k0fJ3qI5XwQvgu0oluER6IoIH2jHTEix0F0NQD3dOTAcrRbw1j8mSj9q-dbLya0Ow-Le7TVcLJ_crOObKUEwyfsyaEFvHdNUIB4HpVoMpwxy1Nt3cSR8tI9gexRevsR-KBmg.jpg",
+      "posted_at": "2026-12-18T14:04:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:05:54.649Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:05:57.665Z",
+          "price": 205
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sırma Churchill Koruk Aromalı Doğal Maden Suyu",
@@ -3395,23 +3412,6 @@
         {
           "at": "2026-12-17T15:45:52.204Z",
           "price": 46.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Parfumia Konsantre Yumuşatıcı Gizemli…",
-      "url": "https://www.amazon.com.tr/dp/B07N19G8HD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 97.27,
-      "image_url": "https://cdn4.telesco.pe/file/G8tpqMge5og-SUHjngikC2RmGPJIG2ahFFPyGa2fr5cI9-SzPxK6xpqJw20evMF7Z6ksodkAvHXYBXz9gK3lCUQQ0Q8YeZQKdquvWcjKVF-fI_agsiF6-nQWJ2vP5_EgDzBlyDk--zqky2zZXJkuFy1mVyXQmVdTZvlrVzvlGfi2DC6melsaGyukuOYrpmgnFlxYxrv3KHAgjwh_9QMVfA0XtBgFlmnOnRt99TzE4YG19t8Y97FlVepmwaDuyTtOVC0aI4OLGXoOTLZESlHP1fyL5TapWwrwH5gVLaJ0S8wzf4xliNaaH0U4nMTy230g8XxAMr5Mgs6u0IrPAygiNQ.jpg",
-      "posted_at": "2026-12-17T15:44:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:45:49.188Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:45:52.204Z",
-          "price": 97.27
         }
       ]
     }
