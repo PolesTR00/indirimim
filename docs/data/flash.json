@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T06:10:53.837Z",
+  "updated_at": "2026-12-18T06:15:51.608Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Adventure All-in-one Fry Pan Set Pişirme ve…",
+      "url": "https://www.amazon.com.tr/dp/B07PZSBJPN?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1011.74,
+      "image_url": "https://cdn4.telesco.pe/file/bkCBXdOVlhqITEWrpkU3p0z_IKKw-1z7OMQfCIYmz3nmz-dKEDkBXPucOSiqV7DkwmbO8uGezI6DzzpO2tqgmwRJYDBcOodO-FF2Ig3f8qyiuQSY1dMbllETeuEuLuPoFn6BWumMM1tfmQGDYwy22HTEwGjMSpbO9T_DAEYSvli7YvHxOitnAxhDP5SXaeiyAEOgnhqTQt-7pbSEEpeCB3qanVaZ4-qfGfWCcUh8iQ82y9vauHYAY440P-6czu0wnmroXAbCdhjNGLHp8yN3o0Pq4hBKcaRlzyBTGVWy7vGfqAryjLKyouWMdTwLIXYdV26vBAG6OBiyr1aWuPfSwg.jpg",
+      "posted_at": "2026-12-18T06:13:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T06:15:48.595Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T06:15:51.603Z",
+          "price": 1011.74
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Adventure To-Go Termos 0.75 Litre",
@@ -3381,23 +3398,6 @@
         {
           "at": "2026-12-17T11:01:14.476Z",
           "price": 109
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Peros Elde Yıkama Bulaşık Deterjanı Limon 675 ml",
-      "url": "https://www.amazon.com.tr/dp/B08MVRX2XF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 59.9,
-      "image_url": "https://cdn4.telesco.pe/file/Xw3rhZlkASHCX9EOoTAa6ziF0fQq8IdZ1WtIk_LilFtUXYVzTtMCxcszXy3w0KnNmYdDEInRENuAh0D_yEgNeG9EuatyEmW0wclIbsqz9UTn9k8OeSsSYfkHBNyYp1wxDRHVc8GEPdHI6yuzeIDth4FmS-2xrG23dN0DViUY_Wf0bcZtPNGRjNk9dATkBAT6Ei-1A0IixtUTWyUhW9LfByz6zE7vYFZhR_C5HjxHZojdHGb-bWlzI1pz_HtmkDJ3qffYeTIUH38_4cooOgpjdxK2Z615Z7Tv5-HlG30JRJ4CeCIgR5agwm4SOnpDnrPSy_JeW7RCl1HrHT8NTL2QSg.jpg",
-      "posted_at": "2026-12-17T10:34:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T10:35:48.930Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T10:35:51.943Z",
-          "price": 59.9
         }
       ]
     }
