@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-18T15:55:52.839Z",
+  "updated_at": "2026-12-18T16:01:25.151Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Disney Lucky ve Penny 101 Dalmaçyalı Köpek…",
+      "url": "https://www.amazon.com.tr/dp/B0DRCXX59J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 737,
+      "image_url": "https://cdn4.telesco.pe/file/bIN1552t4LL59I9zDAGdWF9Jbi4hJTk-ugHky0c-FIjfDa6mO7aE5Rg5a2Jdb0gsFLtPK8_QI_iFZwAdG2dFgO0iw3A5kEYsNBC0hXy8RKDez3l6ly8Fv7DukPb3f4bFTxw_mmAD0fRMXGIZGtNakkNlDC25N5pdzq4cPPvNgbT3FPaAqijyi16q2EFZLxgAcvYd2SuuYHR-NGLtqYJC7MijldeWgHxrCCmXbCBobOnKdO-0VRSn1IlvAXIlbrtXPf2Kdl1p2aGQc0kehXc3f_k1diuZwc9Ssd6gmAybkqpKNmO-aAjKJkHxogfr3sngB9rKE5i0LTX8i3_mlmMaEQ.jpg",
+      "posted_at": "2026-12-18T15:55:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T16:01:22.137Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T16:01:25.146Z",
+          "price": 737
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "LEGO Classical Sihirli Saydam Kutu 11040",
+      "url": "https://www.amazon.com.tr/dp/B0DHSCJPZD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 608,
+      "image_url": "https://cdn4.telesco.pe/file/WJjaAdSpqP3cBzS5Khdh3hJRUJxqxc3gGVulFACqstZ0cFo3DKyhyqDd4JaWGGw6_7Nj259GXwZk-u2RIS1yXcTOgH2HkZET69zwNHDIq5LacKObrRFcl__RHC7daPy_0zWKNU3VIkHH_kH7V_VBPhc8LBdQf6Qahim6Q7nA1y87FIOMWsqJiDSWDRDt-nZ5E8TGhcn_myqDBiz-6oSSEg5vd8l-ZvSTWp71YPLnouX0AI270IaCD5NcSm8-dQ8eHhZ5bt7-yt4zWA4_gRJLARnaHpC7YTFolhk6kgNbHQOxmNKnGtz_559j1S82hhfZ3lTUHrSHiwpBbNooUdTdKQ.jpg",
+      "posted_at": "2026-12-18T15:55:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T16:01:22.137Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T16:01:25.146Z",
+          "price": 608
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Dankek Mini Çilekli Tart",
+      "url": "https://www.amazon.com.tr/dp/B0827D3XN2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 48.6,
+      "image_url": "https://cdn4.telesco.pe/file/trf95DRXjKTT4N59Z8maPkoPeGk4Q0Mk5LzpRvAwQmjlKvak07nin13I9-GhH45wVSOjQQBUuOGPUy_uvEnwZ-MUa-_7diN_8W--A7g7CgCXZT3sD-cGOSC01B1F2gzYmsR8eMEL6d_RlLiRNCVH_6t963kQSHBCLC3UGlUExwsz8zlrMQtx3Q2nnlj06NLxoTAUtYVLsR71Zi5qGdQtw1FaQ50Vsz20H3Ms1ERGWArscVhH0fIVPMikj7EnEpY8hvYEX--MQTkcqkBmk-7qE-2HhCUC_lE0sjkTw8qy392eDQusspWJHb2wlF0yEHSvf13vf7XDsBzwJrYr1Vl_gw.jpg",
+      "posted_at": "2026-12-18T15:55:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T16:01:22.137Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T16:01:25.146Z",
+          "price": 48.6
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Speed Champions Visa Cash App RB VCARB 01 F1…",
@@ -3390,57 +3447,6 @@
           "price": 91.49
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Farmanow Omega 3 Balık Yağı",
-      "url": "https://onual.com/urun/farmanow-omega-3-balik-yagi-cinko-demir-c-vitamini-epa-dha-30-gummies-p-3536398",
-      "price": 121,
-      "image_url": "https://cdn.dsmcdn.com/ty1968/prod/QC_ENRICHMENT/20261001/15/cace418d-e217-33fe-8d3a-a21de79512dc/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T17:42:49.927Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T17:42:49.927Z",
-          "price": 121
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "K Kozz Style Kırçıllı Bej Selanik Triko Zr Model Bluz…",
-      "url": "https://onual.com/urun/k-kozz-style-kircilli-bej-selanik-triko-zr-model-bluz-pantolon-takim-p-3759230",
-      "price": 545,
-      "image_url": "https://cdn.dsmcdn.com/ty2060/prod/QC_ENRICHMENT/20261211/11/08316626-efc4-339f-8dc8-cc0ef9623126/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T17:37:49.835Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T17:37:49.835Z",
-          "price": 545
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label Siyah Çay 2000gr Dökme",
-      "url": "https://www.amazon.com.tr/dp/B0G533Y6XF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 586.01,
-      "image_url": "https://cdn4.telesco.pe/file/dZdY4S23s6mUJUv64xlAbx-DLwIg6A0MJrG5Uzy6ayCvqyPZ8lnQO0G0XIRByPZPvrdBz3xjV3NAlxPA8q2OKGnA22DYd28et50nhbGUZkEyFg--mefKaBhH-dFBo8tzzY1mPNhQx-VRmfdMmlkTv0WKikFOjGx23YCQC6_gaAt69L1qs_pb58g6UlOa5px7xhtPc1_B9EC9-Ld-Y707_qOmj9w1DroHMCxkKJD2949XrArLSubUHjcKSb6rJfR0qazXpLvDyKnZVoc5WZiNdlTkeNzVtatA-nZEVeIX8A4f7bJibOmlMuzQ-iULB0oACwM_tu9KLGw14VnyYZBH_g.jpg",
-      "posted_at": "2026-12-17T17:13:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T17:15:53.016Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T17:15:56.026Z",
-          "price": 586.01
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3519,10 +3525,10 @@
     {
       "store": "Amazon",
       "code": "HERSEY1000",
-      "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:55:49.818Z"
+      "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T16:01:18.455Z"
     },
     {
       "store": "Amazon",
@@ -3530,7 +3536,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:55:49.818Z"
+      "added_at": "2026-12-18T16:01:22.137Z"
     }
   ]
 }
