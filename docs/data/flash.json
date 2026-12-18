@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T08:01:37.555Z",
+  "updated_at": "2026-12-18T08:05:52.117Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Armağan Çaycı & Elektrikli Çay Semaveri",
+      "url": "https://app.hb.biz/GsT1Huw2ZucF",
+      "price": 1083,
+      "image_url": "https://cdn4.telesco.pe/file/GLQ7w203cZQ0CKgJDV9_ldeQmUO1V_r1bGuKOlWZikfkY4007BReuawn49joamZ3YdrZpAoSLsDcHyORFPdqu-SxvZc8KBH4MUMtbdBuFGJnKBN9SkCWiwSzRDZSRaDaJQ7eAIjsJEywvSDipskeSKcc9q9OTtlZn44q7_hg3zso_ds5tZIz_JfQX0qNrTFpNjrP1AebLh6WpqoO69Z14IVae9xRB9aZ1TvUOiO0uXY35LZfhQhAfcZJ5Kp80AJlorihIgEs610DNo5TybrANiWzqRzBK5TP9bdTw15P8W1yR3KQdhN0Srt17SoVljmEIqJm4xp_JauTin8r369Y9Q.jpg",
+      "posted_at": "2026-12-18T08:04:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T08:05:49.095Z",
+      "coupon": {
+        "code": "KAÇMAZ250",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T08:05:52.109Z",
+          "price": 1083
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "iFFALCON 65U65 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
@@ -3381,23 +3401,6 @@
         {
           "at": "2026-12-17T11:55:46.686Z",
           "price": 961
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Red Bull Enerji İçeceği 250 ML Tekli",
-      "url": "https://www.amazon.com.tr/dp/B01GD0OCMW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 38.95,
-      "image_url": "https://cdn4.telesco.pe/file/oYbEvbbW21J7HDB8MQcV7Vqm5dQtqJU5TbvMHz2VF_iAoXVnP4TIHDQYRsMih3GwUL9h9AzMjEv_b0LlWNxx_Rb5HgutSf_19mPBmNLXUbs1YRHuZHzWM8Ltv9bAKxlae6rGEnb2TCEAcgBuLR1TSQK2nnwUMDm0q_2YOqkhulkwoabnM1rN8MEzsNGqdj-DGMxEMpIN944-36uFr7qUmYzJbeARvkCuqYHhBW1BESbgdVj1Oh9eFUDvg9yAq5Vx821mkpIR2Ve6Wb_oVmlejbONbJIyP3qVxEMMWZOJqPBOG9WjDpmlj6r9gcAH18q1IuOs9iNbcanLR7V--PGF7w.jpg",
-      "posted_at": "2026-12-17T11:51:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T11:55:43.676Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T11:55:46.686Z",
-          "price": 38.95
         }
       ]
     }
