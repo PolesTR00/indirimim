@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-18T18:27:49.310Z",
+  "updated_at": "2026-12-18T18:31:18.522Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 5000Serisi 11in1",
+      "url": "https://www.amazon.com.tr/dp/B0FX9R2MCB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1387,
+      "image_url": "https://cdn4.telesco.pe/file/BE6hd3PHI_Es1iXnTExIxuCd41XyTRi0vpXCNO-3tr7y1y6udEDgqbKd8ttYGW-W-RqBd8A81lmWVE4Hq50oZBn9hSyz1AfbbMak7oxY2wXrR6YY1iCd8WGHT2ic2j-O2l2u_IO1j-xZOrXQxTXxA87SR7OPvvir_cPu43T8WuqWevnC9j51kYCfGWtBbYcNgfIFirtolqXawOiWISGC7HhMU20NxWj1ZTTGiNli1Dp8wVEcUeF6hXlBb1iiWJtphmCJBU7TROhl6z5lRODaC80cCFCqiSRzf0C-TkK1_zzB4kD6YxSW0TSsN2pvMcLDsczRex7gNl5rPqrJfM5CUA.jpg",
+      "posted_at": "2026-12-18T18:26:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T18:31:15.494Z",
+      "coupon": {
+        "code": "BAKIM250",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T18:31:18.513Z",
+          "price": 1387
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bonelegant Hayalet Çoklu Kitaplık",
+      "url": "https://www.amazon.com.tr/dp/B0B2KNTDFQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 99,
+      "image_url": "https://cdn4.telesco.pe/file/quVN5GFsB5nbx-XPPf9IVCbvOG0CuJqTftymQSYso_A6xTZlKpWPY1efybNhyJ5LvCmQ7kuaCO4PDJHAmmoEYBqioiKlIaHaKy_Zr-WA0aiAqysdlnbuU3RGtdfcTF1cTzqWLPdoTygVQ2krUG4N1ksP_TMi1VX3wDEPLnEvbl28WMcC3MVb1faxm-j9VgueNIngmNzV6EznD-ktPFDz3Q6pfCnufcsSWf3bMKIkG9qgT3Y5ZcVCSWs6cxCWOgcZi0jKkBjKR6stX1g1bQCgRHVpw6EMaqkXmmTToHBXucPSD6886tk8qrNT7S4bFRJHQjLM5kFYm3ybSyvgLS1ftQ.jpg",
+      "posted_at": "2026-12-17T11:54:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T18:31:11.945Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:31:18.513Z",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0CNTT6QNP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1199,
+      "image_url": "https://cdn4.telesco.pe/file/XHvHxghnQyMs3iyzroRCmuZ3ivqWYPVy6ufZEnPfy_Zj4dEeoYJx9I3n1Ocu2tpbefSaVK0biz4OhlvTx7s4I7ybc5IJlh62W4jv80WMW-qATF6TFDLme7hDcFNYV9hSRGeeV8Zq87ZoxFhbFHOiADH8Uu2eO0KXq1vnaqhYbzC5-tlLrWYA1ot142IC1qdBdQwOrSUcoHZ6xk7iD3p_EEX6uaLUge7kBdmJX0uaakrKx5qslgZL4qW08CBDDvRdgFOOmfWnwlCEKbBeZ3x0yUftWh24bpuvinKBWR6GTH7dJH5vi1-x09XMT5AsLQLiOYkFxzfVP5UkqBONKS8KkQ.jpg",
+      "posted_at": "2026-12-18T12:17:32+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T18:31:11.945Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:31:18.513Z",
+          "price": 1199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 5000Serisi 11İn1",
@@ -3383,66 +3437,6 @@
           "price": 980
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig Wk 4430 Kettle & Su Isıtıcı",
-      "url": "https://app.hb.biz/xVaRUKm3SPTO",
-      "price": 949,
-      "image_url": "https://cdn4.telesco.pe/file/MjPd8pq9Vs34dFrXIEyvk-kADW7xXyUAGkO3B7-_L9e6IjWhBP1WVMtlyNBaVhJ2k2kQoKJzq3up_tp1yd-TH3m7AAjLimtNUD2v_4av3S6urNIf_AP3CVJCI2qvnC1LM01-1yIMVwRlH2RXrIHaDIhFNO5i-4Ges4y_BGyguFuFNVKFsTZ1uUvah_a7Z7cERE7yQlpVxyNjwAPSF3JTvAoixohx03WcGjJp8N3CAiuKc1gCA1FMeDTEnl5X_kz4B_K5Fk_QsKoa6UAZO_7CkF5HBPNe3zDHVK48EjoS6ItkybqNS6ujpz8CJ9hSiXeG4wgX-uyLqIh6nJCNikyRhA.jpg",
-      "posted_at": "2026-12-18T08:12:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T08:16:14.656Z",
-      "coupon": {
-        "code": "KAÇMAZ250",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T08:16:17.666Z",
-          "price": 949
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Orta Kavrulmuş Türk Kahvesi 300 gr",
-      "url": "https://app.hb.biz/8XSBbfwtr9Eb",
-      "price": 174,
-      "image_url": "https://cdn4.telesco.pe/file/BOrlYsSOeaR_HwhbG5ng0DNIJ00moX5Gj39CarRZfK7L1j6uQQN6qR13_BS5NdA_PGelTErjQVOrm7B2FAdCXCrCm-6IQ-OYyDO7B_QnL2z9dS43fpdkekawwyihq3RqOwsUYRcDzhcOVvrB6kR2S9ZLD4eIRamyjFuINZYiRzhia19d3Qjw387-oUQCp0nPVzIxpGSqtehB4Nx6KcAe23I9jmq4P_L57z1QkkHYMg01UG9G3-EWaS9QAXxqDeYpU2KvAdsjFJuR_DOsHiiBEddW6mp5ppIzQfGS_cb2HQv1UjQDQyc-O7QG5ZHO9a2ZKxmvfNnCYbTcFP1mkOjpjw.jpg",
-      "posted_at": "2026-12-18T08:14:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T08:16:14.656Z",
-      "coupon": {
-        "code": "GIDAM100",
-        "text": "uygula - 2 adet ekle"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T08:16:17.666Z",
-          "price": 174
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Armağan Çaycı & Elektrikli Çay Semaveri",
-      "url": "https://app.hb.biz/GsT1Huw2ZucF",
-      "price": 1083,
-      "image_url": "https://cdn4.telesco.pe/file/GLQ7w203cZQ0CKgJDV9_ldeQmUO1V_r1bGuKOlWZikfkY4007BReuawn49joamZ3YdrZpAoSLsDcHyORFPdqu-SxvZc8KBH4MUMtbdBuFGJnKBN9SkCWiwSzRDZSRaDaJQ7eAIjsJEywvSDipskeSKcc9q9OTtlZn44q7_hg3zso_ds5tZIz_JfQX0qNrTFpNjrP1AebLh6WpqoO69Z14IVae9xRB9aZ1TvUOiO0uXY35LZfhQhAfcZJ5Kp80AJlorihIgEs610DNo5TybrANiWzqRzBK5TP9bdTw15P8W1yR3KQdhN0Srt17SoVljmEIqJm4xp_JauTin8r369Y9Q.jpg",
-      "posted_at": "2026-12-18T08:04:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T08:05:49.095Z",
-      "coupon": {
-        "code": "KAÇMAZ250",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T08:05:52.109Z",
-          "price": 1083
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3524,7 +3518,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:25:46.842Z"
+      "added_at": "2026-12-18T18:31:11.945Z"
     },
     {
       "store": "Amazon",
@@ -3532,7 +3526,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T18:25:50.524Z"
+      "added_at": "2026-12-18T18:31:15.494Z"
     }
   ]
 }
