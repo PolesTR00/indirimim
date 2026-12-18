@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T15:03:13.977Z",
+  "updated_at": "2026-12-18T15:05:52.630Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé Cheerios Ballı Tahıl Gevreği",
+      "url": "https://www.amazon.com.tr/dp/B08G1STC9B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 87.68,
+      "image_url": "https://cdn4.telesco.pe/file/fghgXC3l6iyTLT84aEhdqTOWEhbPSFC6BqoDKwMOvTOyuzG8cX-uEgGIqawyaWtaVvD3mIe6prSJp4rtG_23yBmM9fL9UhnsI1sHJmu3B9njNXQ5yEqO5xcjsSSfTCEUbbhhWIovomNtNZzHjgvVDXnUbOFdR46j9LLNMdbneD73alVOSptGsfVXjb7u29Gl2shwWM-w9AYsWmKFKiejuQWDWXoW1OkfvB1ItZPNWWfKuTehYixT9RVKYVsFagt9i4LxdbDp8gTKHSMvUCzB2IGDkC0USVv8Dq2TS-3kN29iuvXogdx18wBrsAjcV_FPqi7j-jTexHc0QOqem3_WaA.jpg",
+      "posted_at": "2026-12-18T15:03:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T15:05:49.611Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T15:05:52.623Z",
+          "price": 87.68
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé KitKat Chunky Bol Sütlü Çikolatalı Gofret 12 x…",
@@ -3391,18 +3408,6 @@
       "added_at": "2026-12-17T16:20:47.831Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Kuvars 3 Parça Döküm Tencere Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150110-9a55a56a",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150110-9a55a56a.jpg",
-      "posted_at": "2026-12-10T15:01:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T16:15:49.593Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3484,7 +3489,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:03:10.960Z"
+      "added_at": "2026-12-18T15:05:49.611Z"
     }
   ]
 }
