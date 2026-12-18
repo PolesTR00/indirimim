@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-18T13:01:24.245Z",
+  "updated_at": "2026-12-18T13:06:33.527Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Ice Tea Karışık Orman Meyveli Aromalı Soğuk Çay…",
+      "url": "https://www.amazon.com.tr/dp/B0G2KJNWV5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 43.35,
+      "image_url": "https://cdn4.telesco.pe/file/AWyZEJA9F6o--wDOp4GGY1Vvu6I7iShCIUOEc4Ywp2gqlh0vdFcf4XrNcIRMRFpmM7mwMtCRmy7_4OuCyzjrFIeCIe_PvYu73A3sqM42QWeZi9_ivMWFXrdU_iaegQsWqmK5HNn6UiCurvyEdUgS8_NLNvSQm9KCLdWkPt-Tu314P8ocIcRYSY2VKyUfVXTbYm9KChtbQDqLp_X6kFhFB8e_Daw5U7hTN2JsvHBwxJQjJYw4bhf3_Gdj9uZe1eUhJjxM0FTePEoGrlo5jE8axVvVwkernSFeA5T3PYu76TXgf41Xp8r7IZiUc318eGeAG7A11GBeAejP7Ulvnsg0vA.jpg",
+      "posted_at": "2026-12-18T13:00:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T13:06:30.510Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T13:06:33.521Z",
+          "price": 43.35
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lenovo LOQ Ryzen 7 250 16GB 512GB SSD 15.3\" WUXGA…",
+      "url": "https://www.amazon.com.tr/dp/B0HCZ4NQ68?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 72419,
+      "image_url": "https://cdn4.telesco.pe/file/FdxlMC1Q8LFMTNVyj1RsuAxVit-igwt1SeNot2o5__aPOVKbIc3S2aVsCA9cA2sJ4C6UnZT_XiPZDbMigE8g_L6K0-fmYu6fbZmBF6tXDcrm9tDgGxjXxjuYPE8PUwnBDyj0pO4bnaxeyZBmAZi8kK7s9M3KlYt2UPBPIcKY5oMILANhj_PcAALgIj6QSazmEDm_zjPJPfFO26vGqBiY5OGoRd-A_IrdZMyz2Y2GS_oQaXVLAxbS44_oOlIo1exos4ih1uDkLwWUOUdkHrjrPAMjPphNa9NXxwc1abPXYRD1ycE4IiJddxg5mVUGXPncfQdoy9UVXXv4R_hhGwibmA.jpg",
+      "posted_at": "2026-12-18T13:01:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T13:06:30.510Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T13:06:33.521Z",
+          "price": 72419
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tubia Jogger Eşofman Altı",
+      "url": "https://app.hb.biz/IXM6yuc2UIcu",
+      "price": 189,
+      "image_url": "https://cdn4.telesco.pe/file/hms3WmSn_oEOvxB48-aYoxCZ6DR8TJsVjZFqfjd2YygYeuJAYaNtVbm1Ouc2xmN82NRH2LzG3dOtBASm30CvFQqYfRt9Bq4bToEMjbj2chqux00-QwZ7rhorI8j3MulWKYrWlNwlXAb21TSZlOFNeUoOj-nPnsF4lxOuThKne5bf237-LXRTG_RlPEcH8tctFhTyrmhceL77h83SM_lyeSZtEX5LzVYO1EzJrZTzjgJfT5KqqjHb8Rf3g6q-Y5KxNEImRrXtplYK6ZeTOSW-mTqXV0MQqPXCGMUbV6Q0uFU5ZBXzMdHtWLGcbKzcM8VY11Fhjwqq3-xPb-G71g-gew.jpg",
+      "posted_at": "2026-12-18T13:04:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T13:06:30.510Z",
+      "coupon": {
+        "code": "TUBIA300",
+        "text": "uygula"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T13:06:33.521Z",
+          "price": 189
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
@@ -3358,57 +3412,6 @@
         {
           "at": "2026-12-17T15:45:52.204Z",
           "price": 41.93
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 500 Serisi Hava Temizleyici",
-      "url": "https://onual.com/urun/philips-500-serisi-hava-temizleyici-25-m-hepa-nanoprotect-filtre-aromaterapi-uyku-modu-ac0520-10-p-3563596",
-      "price": 3599,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002714202206.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T15:37:49.842Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:37:49.842Z",
-          "price": 3599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Dekoratif Asılabilir Kağıt Havlu",
-      "url": "https://onual.com/urun/solo-dekoratif-asilabilir-kagit-havlu-p-3516059",
-      "price": 84,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002005342877.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T15:32:49.540Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:32:49.540Z",
-          "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Marateks Granit Döküm Izgara Tavası Çift Taraflı Tava…",
-      "url": "https://onual.com/urun/marateks-granit-dokum-izgara-tavasi-cift-tarafli-tava-34-cm-bulasik-makinesinde-yikanabilir-gri-renk-p-3759227",
-      "price": 377,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002133845552.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T15:07:49.687Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:07:49.687Z",
-          "price": 377
         }
       ]
     }
