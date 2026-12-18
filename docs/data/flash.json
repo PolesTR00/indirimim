@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-18T18:58:27.182Z",
+  "updated_at": "2026-12-18T19:01:56.118Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "POWERTEC TR-601 Profesyonel Fön Makinesi & Saç Kurutma…",
+      "url": "https://www.amazon.com.tr/dp/B0C868L6DY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/OOxSViAaLyvN4ACB5vERfuC3xD8_Uyzrjt5ntKFe82onr-lCOPGNHhJ8jCj0eeNBFiQ-X7xWHBbQ3z_59JC3sERn-ssxWtKSbRl5Ib7eUMn07NcEA87SvF3lBEdVGXiyXUBNXPauFQ835IDV1faKZu4G6gYpauqNC5yAN7s6FFSpU6tJA7aPGbbWUFGPV2n-u2r9J81HPT9i31lunnhZUPNYOD_d1rIBp6nDPMLs6w8clFQRit6P4NsT9RNhBWvYsmB8u9KlgvFZgyjo7IhIG7O5tRLTs8_1adbgta2pophIh-l44w39T6pfKyv37R2E54wg19oA1A6Aev1OvFTzrg.jpg",
+      "posted_at": "2026-12-18T18:58:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T19:01:53.101Z",
+      "coupon": {
+        "code": "BAKIM250",
+        "text": "Kupon"
+      },
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "POWERTEC TR-601 Profesyonel Fön Makinesi & Saç Kurutma…",
+      "url": "https://www.amazon.com.tr/dp/B0C868L6DY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 778,
+      "image_url": "https://cdn4.telesco.pe/file/cjjulwyO4VL_RM_KzwDFz0cgSd8W7VW-0dJsPilXjUwyS5YkFBQWq0rVn1lKhw2w9r1QZEzGbXmfWi0bBiraWTuyQblXYn21q7Wee6jID2Iedr-T9cADEsDO7y3aqqtpsl7rSkgT8UyMRDS5oOARGfg0vNOAX0GYFnj2sHnf0soqC1xmgKGNyPy_noD50ZKNdkuYMJUeMEHsWQF1lCQsH8y95XcAcPU2pWHuHdpNfV6AmBxhbSyRP4TCijNnvyFTpmtl_t_vHtIGJBe56uA194sneld55bvHlQAVNDavwOCivK9X6VWUpnEMVg5IwW2H7wDjJWUW16BxmjA2J1D04g.jpg",
+      "posted_at": "2026-12-18T18:58:24+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T19:01:49.648Z",
+      "coupon": {
+        "code": "BAKIM250",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T19:01:56.112Z",
+          "price": 778
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI 27 PRO MAX 271QPHW E14",
@@ -3400,40 +3435,6 @@
           "price": 229.89
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Prime Granit 3 Parça Tava Seti Kapaksız…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115808-efa10b97",
-      "price": 668,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115808-efa10b97.jpg",
-      "posted_at": "2026-11-27T11:58:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T09:20:48.414Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T09:20:58.636Z",
-          "price": 668
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lydsto Kitchen Helper PV-4700 1500W 5.2 Litre Krem…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115752-1c403de8",
-      "price": 2799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115752-1c403de8.jpg",
-      "posted_at": "2026-11-27T11:57:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T09:15:53.264Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T09:16:06.732Z",
-          "price": 2799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3515,7 +3516,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:55:45.981Z"
+      "added_at": "2026-12-18T19:01:49.648Z"
     },
     {
       "store": "Amazon",
@@ -3523,7 +3524,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T18:55:49.596Z"
+      "added_at": "2026-12-18T19:01:53.101Z"
     }
   ]
 }
