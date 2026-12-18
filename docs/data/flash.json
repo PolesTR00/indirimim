@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T19:40:55.418Z",
+  "updated_at": "2026-12-18T19:46:01.083Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 15",
+      "url": "https://www.amazon.com.tr/dp/B0CHXRNHC4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 62898,
+      "image_url": "https://cdn4.telesco.pe/file/bz2s09iFgXrdn0dxYeJfYiO2BJxrfL__56ZHt2pTgutJtd27IPX5oGJ85f4vIROMO1juBqFJ1SAeT9DDYlQloA1JNaf4GHLmO4o9YWQC3S_6_6a5IXpYavnD7U1mRY3FdRDDEVLy_fYSeDypQiyyUsLFb5sXN_B0nLA6lMD3PVCRUE9wjCIQ3iLYZ3f2fAT0qPMe2iedz21tMksNjKdUwFb_CRSH7gVBPt9jsEGisf9Wn7OxFnj1fUqdz1rsUT_TNZ1av9tflN8bSr2DFNI7B3ZWX9jtUpsSchOmWBS_HJ2lGqyaj2pCGWbn-WJh0XgDlblIOWTrg6yCsVWdV8NdEw.jpg",
+      "posted_at": "2026-12-18T19:42:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T19:45:58.064Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T19:46:01.078Z",
+          "price": 62898
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung Odyssey G7",
@@ -3417,26 +3434,6 @@
           "price": 1285
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ser Spor Siyah Portmanto Askılık Modern Tasarım…",
-      "url": "https://app.hb.biz/FgqYM9I0iNNO",
-      "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/SfMmhE7laxcPYMpiGs02-wBYet8OUatrgWhDYLuVfhzZ0kAXnBf8q6h1rlUiJecOVKT8jpYZtEw13IOaTzRr3D81iEvWTQGEMSM6RX8gum_wI1h2ho6fukBbVxS3sZ72KBWALIkP6TIgskdiudjZP8lZkt7AvmdL2E_Uo9dkhkZ2W0zsYkpnmGCNz0e98YLZTj5dsMfdpBku2MzjgClFSg12LUJqkw5dAOAkn_hIS0IMkrk0tUfj-DpC8a-7xNCcj1KBddyfEdrgJBQPMIDfqp9jP8d-s04ZkpeKgA_6ohtWCuXC5Omuw8ejsFWsKo1HJvLSOzggxb9xY-_dbCQ87g.jpg",
-      "posted_at": "2026-12-18T09:43:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T09:45:59.144Z",
-      "coupon": {
-        "code": "EVİM150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T09:46:02.154Z",
-          "price": 499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3518,7 +3515,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T19:40:48.963Z"
+      "added_at": "2026-12-18T19:45:53.318Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3523,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T19:40:52.395Z"
+      "added_at": "2026-12-18T19:45:58.064Z"
     }
   ]
 }
