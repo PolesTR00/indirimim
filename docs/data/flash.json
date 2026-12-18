@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T16:41:00.111Z",
+  "updated_at": "2026-12-18T16:46:00.102Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips Sonicare Kompakt Ağız Duşu",
+      "url": "https://app.hb.biz/lsWazbCH3iGG",
+      "price": 2654,
+      "image_url": "https://cdn4.telesco.pe/file/DOyvAAE0hvTCRMd4DezF_8Hnk2jHOuy66c1DAnLIrQ-r0UDKw4l_a8urpIx43O1M2Xur6u3kYFAL3jxJ3a5YP0PC3SEDgTzkWarCeAbAx8FDh8KWPLhb-Dp7ZtP7-QZjXjZq4W-PEYb4sRu4h381tHPpilrkGtWOcZXeSCbgFAPypHBxH2SWQNfwaqiKcnxhVQ4Jw_ancslBYmkmUyr1o4gbPDsV_Nmmh4qIu56oyTgFZrO2uYbSnkGH36Ui1iwTXs1P0Jw7zJ0CrNRn950SyJyxQiukHriHtUF0cK9LdCJ5fdrf71fKE5cAEe6qfvej-dXurI2jsWL8q8_oPr9AZg.jpg",
+      "posted_at": "2026-12-18T16:40:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T16:45:57.085Z",
+      "coupon": {
+        "code": "SONIC10",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T16:46:00.095Z",
+          "price": 2654
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
@@ -3427,26 +3447,6 @@
           "price": 207
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robeve 3x3 Metre Peri LED Kumandalı Perde Asma Kancalı…",
-      "url": "https://app.hb.biz/Kh8PsyaERCg7",
-      "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/JM-lh4dOh8MGGgYx4yCIvNJe6gmECfzgk10cdfg6XrueSuXCYmEsLQCav9SQUpjvIxYf2m1FNxxEuxU0gqj3DyO9RUe2Cdix1aJc_QU4QJtzfUwZeVEwxPUh32Me1PF2lSvqFqS1mgkXRz7XU2ruqxB3bAoDydX1d7PPNSunT3ZPRG4x6APTIjA-kUust0nKRHWYXbigPIvB5TSSKfnlkSm63Z_chl6ra7FxeaPh63JTRZWKcdP7ox0KtIOyCKZnS2JESRBpXuQePiqteq8OVKUyU3lwgRSlkfFUvWIU2LaMbeCL2W7Qg29HLbbRHC9axyYmZRqmuPzIn-VTLEXEcw.jpg",
-      "posted_at": "2026-12-17T10:03:53+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T18:45:52.352Z",
-      "coupon": {
-        "code": "YENİYIL150",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T18:45:58.997Z",
-          "price": 199
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3528,7 +3528,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T16:40:53.552Z"
+      "added_at": "2026-12-18T16:45:51.630Z"
     },
     {
       "store": "Amazon",
@@ -3536,7 +3536,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T16:40:57.097Z"
+      "added_at": "2026-12-18T16:45:57.085Z"
     }
   ]
 }
