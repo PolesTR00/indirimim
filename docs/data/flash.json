@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T17:11:03.250Z",
+  "updated_at": "2026-12-18T17:16:03.085Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Baby Toys Amore Akülü Araba",
+      "url": "https://app.hb.biz/WSJUR2piH0Nj",
+      "price": 5999.4,
+      "image_url": "https://cdn4.telesco.pe/file/riEmPL2mDqV0O6v_DyuUkGFMaSP2JMzYy9PyCVAlpjViGHHrH9rqifgf1UVxyS1cTmdf2AGeIZcCIqCGqut_-YgD8WmoAPwlYSbqwzSjQE3B37D6u4sYvjJN-bILGzcfWJR9oBT71BCVi7t_eDpn9X2nAirZYSkgMdoNtK93cJrfV7mkOc8Qobh0llXCjpOoytzFgLdtvCyEyQQ-XYXRxFLfS2u4YmLSbi77TyTp8kberS9CILCIZyz0RNQgX_KVgpyKKJe1qTpgSi4yMJ_uuJtqlwwYBvfR6pDdJFGr6oLny1LDXe_cbaiXkr9oIobp7vbuy3vaA0lP4Qcae1k4Zw.jpg",
+      "posted_at": "2026-12-18T17:12:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T17:16:00.063Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T17:16:03.077Z",
+          "price": 5999.4
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sleepy Extra Günlük Aktivite Fırsat Paketi Bebek Bezi…",
@@ -3430,23 +3447,6 @@
           "price": 5900
         }
       ]
-    },
-    {
-      "store": "Karaca",
-      "title": "Shark Powerdetect Speed Clean And Empty Auto Empty…",
-      "url": "https://onual.com/urun/shark-powerdetect-speed-clean-and-empty-auto-empty-sistemli-pet-baslikli-sarjli-dikey-supurge-p-3411146",
-      "price": 29999,
-      "image_url": "https://cdn.karaca.com/rcman/cw695h695q90gm/image/000001000265810001/shark-powerdetect-speed-clean-and-empty-auto-empty-sistemli-pet-baslikli-sarjli-dikey-supurge-ultramarine-000001000265810001.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T18:47:48.782Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T18:47:48.782Z",
-          "price": 29999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3528,7 +3528,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T17:10:56.725Z"
+      "added_at": "2026-12-18T17:15:56.214Z"
     },
     {
       "store": "Amazon",
@@ -3536,7 +3536,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T17:11:00.230Z"
+      "added_at": "2026-12-18T17:16:00.063Z"
     }
   ]
 }
