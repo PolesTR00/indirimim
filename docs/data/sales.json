@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T20:38:35.446Z",
+ "updated_at": "2026-12-18T21:38:30.307Z",
  "pp_at": null,
  "steam_at": "2026-12-18T18:49:04.754Z",
- "live_at": "2026-12-18T18:49:05.266Z",
+ "live_at": "2026-12-18T21:38:26.815Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -29,6 +29,21 @@
    "end": null,
    "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
    "url": "https://www.nintendo.com/us/store/sales-and-deals/capcom/",
+   "src": "live",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "nintendo-us-mega-man",
+   "store": "Nintendo",
+   "kind": "sale",
+   "live": true,
+   "title": "Nintendo eShop: Mega Man indirimi",
+   "start": null,
+   "end": null,
+   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/mega-man/",
    "src": "live",
    "regions": [
     "US"
