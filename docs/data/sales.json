@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T14:48:18.837Z",
+ "updated_at": "2026-12-18T15:40:23.344Z",
  "pp_at": null,
  "steam_at": "2026-12-18T05:43:59.014Z",
- "live_at": "2026-12-18T12:53:11.626Z",
+ "live_at": "2026-12-18T15:40:20.162Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -105,12 +105,27 @@
    ]
   },
   {
-   "id": "epic-free-7b086ec5e2da42aa95a0197c4bea79e2",
+   "id": "epic-free-plateup-a99631",
+   "store": "Epic Games",
+   "kind": "free",
+   "title": "Ücretsiz: PlateUp!",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
+   "url": "https://store.epicgames.com/tr/p/plateup-a99631",
+   "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "epic-free-72467132b3e742c79481a79eaf6c9acc",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -124,7 +139,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-18",
+   "start": "2026-12-19",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
