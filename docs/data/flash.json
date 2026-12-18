@@ -1,6 +1,103 @@
 {
-  "updated_at": "2026-12-18T15:11:02.614Z",
+  "updated_at": "2026-12-18T15:16:01.385Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Fındıklı",
+      "url": "https://www.amazon.com.tr/dp/B0BYDM6RFW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 180.68,
+      "image_url": "https://cdn4.telesco.pe/file/QaUnQ2RGLDhHk0nPdbqef-CF1hT1TL9pRgT0jIxFYtf8e7Mr4n3RBzki2FED-VO81LulfHb0j2kvcgw74RS2ITEZZX3YEELb-0Qugo_ezLb5sv7OZRuFTFoR9Bd0zZX55bvdC2rS_vf_T__aItpOxtaGg5EbxPgWVQraSwd0cVRpeckOk-BrH1o0bVDBs59ipOmgRgF9DGYp0QVlMjaob52FMcEaBDO6zVvj7P4WrYZa7Wj3me9UlfkpWS4GYHKjpEQMA39p5012sBGpzQLQsetarMDn6w75RWcmCtEP_Edzn5Rg5a6ionPQAGehrped2CV5AUSib9yihcgzE22h4Q.jpg",
+      "posted_at": "2026-12-18T15:14:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T15:15:58.368Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T15:16:01.379Z",
+          "price": 180.68
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Sütlü Çikolata Kaplı Antep Fıstıklı Draje",
+      "url": "https://www.amazon.com.tr/dp/B09TFQCKXQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 47.18,
+      "image_url": "https://cdn4.telesco.pe/file/LGjvd-NeIvXAhp0aNy29nkb5-dnms9jNDyJt9Lf0cfkSpBA-P5D9huyV9LeBSYoSPPrEw3XTsaj3XjSiPoJ_nQaSjRLTH2tEHfthvicKTQEh2EhZn-ApGmz9cXDoyCcrr_-l56YxyQLXpmrUZRnMSkSHrJstCu7zmNx4dyqC97t8sTA-pV1To6KTgOosIqodSCr0tt5UOSinqbXnC-vXKKiyWP8eYbbYSPBUctDQtg0y-2b-s6EgnyynTbz5mmRaKmsKOKaQDHpNA_xNN8J17ki0CL8kROh6LxLJoBhqH_suSDdvWBE7h5Mg3f0jjUYrUxyQ4zaQF9FCIffZeBxy0g.jpg",
+      "posted_at": "2026-12-18T15:15:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T15:15:58.368Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T15:16:01.379Z",
+          "price": 47.18
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
+      "price": 379,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc.jpg",
+      "posted_at": "2026-12-10T15:01:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T15:15:49.718Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T15:16:01.379Z",
+          "price": 379
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
+      "price": 204,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95.jpg",
+      "posted_at": "2026-12-10T15:01:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T15:15:49.718Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T15:16:01.379Z",
+          "price": 204
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150112-726a3f62",
+      "price": 580,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150112-726a3f62.jpg",
+      "posted_at": "2026-12-10T15:01:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T15:15:49.718Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T15:16:01.379Z",
+          "price": 580
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210150111-3137d3bd",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd.jpg",
+      "posted_at": "2026-12-10T15:01:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T15:15:49.718Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
@@ -3317,106 +3414,6 @@
           "price": 99
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Kadın Sprey Deodorant Black&White Invisible…",
-      "url": "https://www.amazon.com.tr/dp/B07JL4TRRN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/YzGLoXOyuEkKheooZx5qkA7eg9dryOZzXC2pfdHhf9EF0328dPL0gRQiT6BvyuLYqOKczxjq1FobKIoHRx-TP-2w21qowEbs5HtJ9tLiICZxHyYIiQVluEOOk_OoV6kGvOH7l0Z97gXrHFV95qYzCP5_ric4XBrG4uy47fWlLf4XohF2dhG9EsC8lPujWtq0J3wHc2wpmWK1CCCI1ZELYimEqawMH4lh54eNzWVnbWRSU-6J9doMAK3pxOEp-Htk0VmpQ2udKpNSNdL2ReMCyPyD3rm6VeNan3_3MN1J8RnUGTxwKivGHPb2_0LCNk48t8b0C0Dev8RLWgzYQIWdIg.jpg",
-      "posted_at": "2026-12-17T17:09:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T17:10:55.693Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Nivea Fresh Power Sprey Deodorant Erkek",
-      "url": "https://www.amazon.com.tr/dp/B07JLNR47V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 98,
-      "image_url": "https://cdn4.telesco.pe/file/gtkUSmf3SNEyLVeuQiNaHDCQL3AqL_9FrhVFNEqDz4LTwwTMafoWwE4VEsgZ-_HInvuoi7PXFWi7GsBxS_O-bwSZMg_ewrlI-SH1zaDEgcwt-C44ExYgxNO786tZ5WLoSIZzQnM5-35jMH1Fg0yvPVSM4dd3IXctDJ14l263WwHxZWVyjQUMT_X-qBS2H1yAGTmpRdszqgGnJb6RR7OTJ4Zm3EUlYdCBdw548WBI8WVuRj3lAWVlyhOYe_BEE2R2hlmEGS757yJFqfqgv1ZvLZRVmqE7rSWBsH0lYqPMjCU_oymN1XMx4c3NM4EzBxa9luDzTpdyaoT3S7wxQ7nU9g.jpg",
-      "posted_at": "2026-12-17T17:10:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T17:10:55.693Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T17:10:58.703Z",
-          "price": 98
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Belfit Şardonlu Kalın Kışlık İçi Polarlı Yüksek Bel…",
-      "url": "https://onual.com/urun/belfit-sardonlu-kalin-kislik-ici-polarli-yuksek-bel-toparlayici-tayt-p-3757268",
-      "price": 84,
-      "image_url": "https://cdn.dsmcdn.com/ty2063/prod/QC_PREP/20261215/00/9655e6a8-dd44-3740-872d-a5457d6a1d3e/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T17:07:49.571Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T17:07:49.571Z",
-          "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Glade İpeksi Vanilya Yedek Otomatik Sprey 60 Gün Etkili",
-      "url": "https://www.amazon.com.tr/dp/B07L7QD9SZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 93,
-      "image_url": "https://cdn4.telesco.pe/file/WHrtPfHXAIVSuhDc9ff_ZcgJTCpAc7PVz8XUfm1NfXsXWdOx00qPhS2GTJgV0NffD0q1wOWcf0Dd_MGef4cjlvtGyRSgkE8t1yico0Z37hD7Un2Rs5wTa2LNhghbo5CJhxaRBlRukXcGrKCRY6Bdk92BCKIgs9W8vMLuhdkVul6clNHrxv1rOJS6546-fgMGEWxG9QbyQD6QazE8pDPT0y28f4mVTLSTW1w3_56Vu-P6YT1FBOHRZoZh8oOA7KHjR7wh19_-RarGC6tpH1sMZDO26dEHCDFeBXl2zbLqyzn1HVySJAdfLZzpJ4iasP4GZ5BiFwGOh1Sll3go9UunGg.jpg",
-      "posted_at": "2026-12-17T08:51:22+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T17:05:42.440Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T17:05:49.979Z",
-          "price": 93
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Vienev 32'li Peggy Saklama Kabı Seti 8x Serigrafi…",
-      "url": "https://app.hb.biz/MkqnDgGOEA6l",
-      "price": 352,
-      "image_url": "https://cdn4.telesco.pe/file/R_7s--r9Ds6IiLQmSAaEcH0mvB11YhoZs5ugsqA6wS9F_yqrIfrvyEbUeM4NZNMcS2xFZke9_bspRerr9atOvnZhAirFJjoWlbjoYwZfuuLtCu-MH1HIlc4528XQ8ETJj-WAn1h41WuTwT4KbZJCxsfKcxyUOp4Cq9RaSLmWxErxdG2gQqvsgV_LDgmhMjmNF1ZhXIbwkvcg2h2zLtsgWdJMJmJwNaDC8FaA7VIbH4G_YHR5fdnkfk0o2EFT7y4mKkKzGaCwqATdhKPpwht6oFaXtJnulFy5rWV1E_3bkvxAHLEFuz7l0dRcvKmGUAjFHg4yuGqi72-ItckTB0Sraw.jpg",
-      "posted_at": "2026-12-17T16:57:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T17:01:42.185Z",
-      "coupon": {
-        "code": "ŞEF150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T17:01:45.197Z",
-          "price": 352
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Vienev 32'Li Peggy Saklama Kabı Seti 8X Serigrafi…",
-      "url": "https://onual.com/urun/vienev-32-li-peggy-saklama-kabi-seti-8x-1-75-1-2-0-55-0-8-lt-serigrafi-etiketli-p-3759229",
-      "price": 352,
-      "image_url": "https://productimages.hepsiburada.net/s/482/424-600/110000527508965.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T16:57:50.211Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T16:57:50.211Z",
-          "price": 352
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3498,7 +3495,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:10:59.596Z"
+      "added_at": "2026-12-18T15:15:58.368Z"
     }
   ]
 }
