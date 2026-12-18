@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-18T18:52:49.254Z",
+  "updated_at": "2026-12-18T18:55:52.618Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI 27 PRO MAX 271QPHW E14",
+      "url": "https://www.amazon.com.tr/dp/B0GMYDZLM3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 9001.3,
+      "image_url": "https://cdn4.telesco.pe/file/qGM3pPjTmpqkga8SC6IAU-e4mn0Gk890wcTMaHBoKxVRFLW7y-jBi66ZdUBwAWGJWJySvivJ2QWVMWSdvvFoiB3ikcdGXglXMKTmOrSrrUYb08oTl6Pcqcnnoecn7uq0-41nKh0aaSGFy5WgsZ6wW26Hcmms7IuDqloOeh5SenrBkksKDknxXxJxgjaSUPsyZSde0nSwoogkLBuG2v3yZZHb4FfEh2NKVWPmSmHCQi-HzyJF_IlLfuGL2qaDERXQg0uITOSMGpHsWhmJUmPX_ZnD3Ca_4V6nfcgjRYye9uQpWs5oFAa8Pe4-_h3VFHo-xvylaMHjv1ROm9sm60CPjw.jpg",
+      "posted_at": "2026-12-18T18:51:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T18:55:49.596Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:55:52.611Z",
+          "price": 9001.3
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nescafé Gold Filtre Kahve",
+      "url": "https://www.amazon.com.tr/dp/B09Y41MBSD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 140,
+      "image_url": "https://cdn4.telesco.pe/file/J2qDK-pBI3kHLLeXTPKJ1WxSASwnbfYS394c9m2hJjQW1TQUi-LoWLs5PbV5iZSs-Dw_VZ2cORQNlkHeLTCOxOSknlASqLFcmwr6lKYDTSvnCvKsG4lQi7ZkVD_GOOfTrypYvMMkxynPKD5wT4maxY0WNmo9lhep4QDPc4UzdcMZoEAHIYezGgzf5uwKHDBVrVMeFDSVwAeVOpO8tK5nRHaAXeLeY1381u-bxpwYgnUVr5TqTrjYRjGjGqeQfqe34MzijQukDo07TAGd8kNdmKD78Pi6wcdpD3TRxLK1MWbpMdkBGSMuQP_cAsIiT_G9vem04nhxtcNiWGWedYgPIg.jpg",
+      "posted_at": "2026-12-17T12:06:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T18:55:45.981Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:55:52.611Z",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194854-22863f0d",
+      "price": 32999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194854-22863f0d.jpg",
+      "posted_at": "2026-11-26T19:48:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T18:55:39.467Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:55:52.611Z",
+          "price": 32999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Yellow Label Demlik Poşet Çay 48'li Paket",
@@ -3383,57 +3434,6 @@
           "price": 2799
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig Sı 6050 Buharlı Ütü",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115750-81073c6e",
-      "price": 1599,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115750-81073c6e.jpg",
-      "posted_at": "2026-11-27T11:57:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T09:10:45.724Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T09:10:56.188Z",
-          "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194856-b127ce6a",
-      "price": 500,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194856-b127ce6a.jpg",
-      "posted_at": "2026-11-26T19:48:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T09:05:36.068Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T09:05:46.192Z",
-          "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo 2 Pro Akıllı Robot Süpürge Siyah",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194855-826725db",
-      "price": 38999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194855-826725db.jpg",
-      "posted_at": "2026-11-26T19:48:55+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T09:01:16.315Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T09:01:26.726Z",
-          "price": 38999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3515,7 +3515,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:50:55.461Z"
+      "added_at": "2026-12-18T18:55:45.981Z"
     },
     {
       "store": "Amazon",
@@ -3523,7 +3523,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T18:50:59.289Z"
+      "added_at": "2026-12-18T18:55:49.596Z"
     }
   ]
 }
