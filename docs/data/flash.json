@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T15:50:58.768Z",
+  "updated_at": "2026-12-18T15:55:52.839Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Speed Champions Visa Cash App RB VCARB 01 F1…",
+      "url": "https://www.amazon.com.tr/dp/B0DHS9JVGJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 789,
+      "image_url": "https://cdn4.telesco.pe/file/aiNv-G2PnaeiMIJOfLLY83UuComcTHpbfNCsLGK8xa92ZqvFr2wyqdwbIQmd0qXDRQ35TuN5lo2Trre7Gz5ren5UZrJsk90dmEsDsJtQnDXKe9IRa1ghoU4Y0-Xq5OMswQNlYCZ2oY0KCplDQD2YxuJegxRxQavfT9oDu5yPjNK-B6kqRNSN-jN3vbGGxeKyb5LStt0zKjV5razJ8rUKLme7LSoRChYVS0HcpjH_S_6uXITpp075ZKBcp10edn6NFJ14ueWPZHmElk__P_6hMHoOITZM6t9pQqcO9sQhXAWHBLNzOqno-KdFgPwTatL5y2oGKC_qdTSSydP1hqP9NA.jpg",
+      "posted_at": "2026-12-18T15:54:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T15:55:49.818Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T15:55:52.833Z",
+          "price": 789
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Florex Standart Orta Boy Mavi Çöp Poşeti x 10 Rulo",
@@ -3421,26 +3441,6 @@
           "price": 586.01
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcı Orkide 1008…",
-      "url": "https://app.hb.biz/viVP8MytWuEb",
-      "price": 83,
-      "image_url": "https://cdn4.telesco.pe/file/sq3tQVAKpWX7Xcw_c0asRnZbVesLPkJjQkHVbClGgsfgEAeCdfHPpMwsjzEVsnhduKZIVOnfnTY2BrlU0bVhjUjAc1gDiQk5nR16xqyeg3VfdtpsBsIV_Z1MRVXpyJlnBcBss5j4OjdwpVcUWRI4ZQ8pO3w5nkyskiRvK0WpcywA94VyBh5v3qrznRHMLP6L1hOmfz-1CqhImjbLLCqKxYTzVW0Idd0QtViyD66mQwsJDl0ef_Iyx90-9zmjAbw-VnrkQhya-IySYBJAh8tSguDdyhqYMoRp6m4VE2mHjTRComE_K3SYwc2vDJc6SywWOmKyqDWiumOMXvaP3fb4wA.jpg",
-      "posted_at": "2026-12-17T09:17:22+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-17T17:15:47.159Z",
-      "coupon": {
-        "code": "BOLBOL75",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T17:15:56.026Z",
-          "price": 83
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3522,7 +3522,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:50:55.744Z"
+      "added_at": "2026-12-18T15:55:49.818Z"
     },
     {
       "store": "Amazon",
@@ -3530,7 +3530,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:50:55.744Z"
+      "added_at": "2026-12-18T15:55:49.818Z"
     }
   ]
 }
