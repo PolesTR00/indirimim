@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-18T18:42:49.329Z",
+  "updated_at": "2026-12-18T18:45:58.580Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisible…",
+      "url": "https://www.amazon.com.tr/dp/B07MFQZXQQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 84.96,
+      "image_url": "https://cdn4.telesco.pe/file/hrIRuMpLkHhAUsB4yOqdtl7XbSIDB8E-Piu-Too4bjfYT5alx2Bmo8VkVYBw1zSpRPkKpZ5lKxtzYvxdr1TjmXUlY8a6PsH6367doS9d3XYSKeFNFaNVEBtspP2F9-2wZ6qNWa2YLgu12t38zr76zbtaFU6WYQ-PCP194i8Mz3yoiRYxBHbEzDghcGJCCl9J7uPREJ_s_aDP14Flv1C_QcB4PRmQhdPQHlS9ggTY_mCUsZEpq7gsyzH5rTNSjArVncOMq41WM8Bt7h8YO4BDKI8IGAYq5jcVZUCZRyhe-UmF9y0I9CeCbeKeniNLEREdL0D_VyxhahsCaxZBDpBpzw.jpg",
+      "posted_at": "2026-12-18T18:41:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T18:45:55.563Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:45:58.575Z",
+          "price": 84.96
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nesquik Nestlé Kitkat Duo Bar",
+      "url": "https://www.amazon.com.tr/dp/B0BYK3FVLR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 188,
+      "image_url": "https://cdn4.telesco.pe/file/R9gj8Cz5ZAhSKvmqzRpHgnsR2to_VIcFB-gs1rmMxxdqL_RK0YvhzoTGLJQVJenjLk4JFeCAOLPeNpxfX2PApSOuFF_vmdKIStn5FyXvJbxBEnsaX00MSZexa0BR5lSA_Adj5OCof12eODc9_5a5fHjSdOZUpItR-F51AtxFUm7_Ug7or1Ubr37y5IEABBMULuhiTVYp3lR00St-qdjX8CZJpcPezOeHy-11Db3StqOzZzBgUldTvEbGVV_PY1VCqRw0cRFvbQr5tSpKAtMMZ_LrPkku8So0p53Imv_1opc8oEwrI-8tr8NTVzRpQZYIDObBdvnYgjLHBWmkU_-SoQ.jpg",
+      "posted_at": "2026-12-17T12:05:25+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T18:45:52.167Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:45:58.575Z",
+          "price": 188
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194837-e8cee6b1",
+      "price": 507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
+      "posted_at": "2026-11-26T19:48:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T18:45:48.027Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:45:58.575Z",
+          "price": 507
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
@@ -3386,57 +3437,6 @@
           "price": 650
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dynamıc Walk Mini Koşu Bandı 34X79 Cm Minimal Yürüyüş…",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194838-124fc9c7",
-      "price": 2990,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194838-124fc9c7.jpg",
-      "posted_at": "2026-11-26T19:48:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T08:40:48.869Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:40:59.515Z",
-          "price": 2990
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çankırı Kaya Tuzu Öğütülmüş 1000 gr",
-      "url": "https://www.amazon.com.tr/dp/B0FQPCJ3HG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 60,
-      "image_url": "https://cdn4.telesco.pe/file/hhd3CjfQFXi3fvm47iWV8lzPgTeWkzwqp3TelD_rNg3WpUg1VJvGj85p7LWcI7WJl0MU-FZOgcamKs66apwwm8drxngt530-rWRCh6oyCig_jiziLGm9sELo_ag1P3CxL8xOQ8Rnwv7gNSIrX9NivqM0bvyNd8WizpDEj4_p4tZuAGdsHJtvS9kmHFz-uWxO-RFBpATwVMLe0ibVPRUVdAFRG7JvaZyuC1nsCzOXcvXfixGnkQXtebiHyOrh49lsPUiFgKubbhFi_myu9mWuR-ORZh10tup9rNr7PwphJBS6RkWSWWNnGwUamsAjzkgFxY5lIrm_ozEN1ZJXgQKZww.jpg",
-      "posted_at": "2026-12-18T08:32:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T08:36:06.388Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:36:09.399Z",
-          "price": 60
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label Demlik Poşet Çay 48'li Paket",
-      "url": "https://www.amazon.com.tr/dp/B07K27H8X3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 81,
-      "image_url": "https://cdn4.telesco.pe/file/GizmxfsUIsb47rn152Lm7cBFsIieI83y4SGXhkY4emffZerMdcAiVrcZhlxFTQr9cz1sFgcQLmIxdr1yIbT_dd4ek2bQZ6adwjlxXhuSFOUSjeUP03fpRjzI-c9nrP-46s-1V3yPGoQoQMH_LgfvDPrYYKhkEgpPoIM9QXTIWDlp7zWAp30FKA7aYWnWWQ9lTQQLuncB7Q0YDGX_fDzIQItL7no86Xb4AXo_xuoJPZoAkYwdjmeh9bZRIzCFf7B39RYipCQtWeFt9B6A0DKQMX9Q6NdAkPqLoeVMn15lWYXpKZaisojCQjRZLoEm5Dp5aWdsy1UgmKQsCCSgMsE3Pg.jpg",
-      "posted_at": "2026-12-17T12:01:24+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T08:36:02.968Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:36:09.399Z",
-          "price": 81
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3518,7 +3518,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:40:48.294Z"
+      "added_at": "2026-12-18T18:45:52.167Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3526,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T18:40:52.215Z"
+      "added_at": "2026-12-18T18:45:55.563Z"
     }
   ]
 }
