@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T09:05:46.197Z",
+  "updated_at": "2026-12-18T09:10:56.194Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Grundig Sı 6050 Buharlı Ütü",
+      "url": "https://yakaladin.com/firsat.php?id=20261127115750-81073c6e",
+      "price": 1599,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115750-81073c6e.jpg",
+      "posted_at": "2026-11-27T11:57:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T09:10:45.724Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T09:10:56.188Z",
+          "price": 1599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Tüm İndirimlere Ek",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-17T12:16:02.005Z",
           "price": 668
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lydsto Kitchen Helper PV-4700 1500W 5.2 Litre Krem…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115752-1c403de8",
-      "price": 2799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115752-1c403de8.jpg",
-      "posted_at": "2026-11-27T11:57:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:15:49.523Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:16:02.005Z",
-          "price": 2799
         }
       ]
     }
