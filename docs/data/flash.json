@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-18T08:20:54.929Z",
+  "updated_at": "2026-12-18T08:25:46.582Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Klasik Bakım 2'si 1 Arada Kepeğe…",
+      "url": "https://www.amazon.com.tr/dp/B0DT9VH1SW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 127,
+      "image_url": "https://cdn4.telesco.pe/file/dhyIhugzKman1jMYNvDUhUWhawmkBYz0h9byPQn8jwMtAcQMifCzZbzY5deS5Lqu2TfAtVkBTTKehPg5UQkUT-u6iUBA9DHBx4HSdVC31MIBTqwOVEiPh243yhpSgCUdvZb5oIEKA3ejfQCUASR51VvAEfTNzWAPreU8FGs1acMgOfVI3uB6JzK_JkKwqEzczncKX0bSlCq0ZipbXXJxPP5v9w_7LG3QP_XjuI2ioC0xhyXC2CIUIYL9ljqjD4gsOl6cn2s53CIN5DVB15yFCWgs4ZOw7GArgYB1nOzATt3J-am_E7T-LcP85HF-VkYU7FZS-0cSqNKHk8D_UMlNTQ.jpg",
+      "posted_at": "2026-12-18T08:20:46+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T08:25:40.106Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T08:25:46.578Z",
+          "price": 127
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Polar Çeşitleri",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194833-5cf59f4a",
+      "price": 275,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-5cf59f4a.jpg",
+      "posted_at": "2026-11-26T19:48:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T08:25:35.840Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T08:25:46.578Z",
+          "price": 275
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Özdilek Ditsy Havlu 10 Adet",
@@ -3373,40 +3407,6 @@
         {
           "at": "2026-12-17T12:05:49.085Z",
           "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label Demlik Poşet Çay 48Li Paket",
-      "url": "https://onual.com/urun/lipton-yellow-label-demlik-poset-cay-48li-paket-p-3479037",
-      "price": 81,
-      "image_url": "https://m.media-amazon.com/images/I/61aJmz2nR5L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:02:53.569Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:02:53.569Z",
-          "price": 81
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1:64 Ölçekli Metal Oyuncak Arabalar",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194833-ca2e8230",
-      "price": 484,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194833-ca2e8230.jpg",
-      "posted_at": "2026-11-26T19:48:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:01:09.036Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:01:19.705Z",
-          "price": 484
         }
       ]
     }
