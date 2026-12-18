@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T11:15:52.793Z",
+  "updated_at": "2026-12-18T11:20:53.670Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Arko Men Cool Tıraş Kremi",
+      "url": "https://www.amazon.com.tr/dp/B0CHB2QXMY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 35,
+      "image_url": "https://cdn4.telesco.pe/file/S1wAE5vK714gfwVfXB1F_yfYuxf0qnemAW02XAKmkN2VxIbgDIk0Lf3qPcs8ZnO8OPjj4rOiCgz-kal8r-qyylQ_Uw5MrQtICLj3CsgRPALu6UhlLmcY0AyOy-xR5koP-gt8I16hO6B6ZvlxytDYre9wNUswpn-QLXkIs7r2X0yQEBEgQE-Iau3RTivi418CBdKxepMxTI-AuQqQ6hvL83223oMzt_vhvqmYApwkTo8fIK6ph3iDGUG4WZdKc0zzSuXXmSjTxn7mYVHiN_DDztavq9XjeUxiBtZqEBAZqX_oofIuL_YCJ6CWsf5maxvAVr6VGwF31QnJQHr7DnTyPA.jpg",
+      "posted_at": "2026-12-17T12:46:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T11:20:47.241Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T11:20:53.664Z",
+          "price": 35
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
@@ -3402,23 +3419,6 @@
         {
           "at": "2026-12-17T13:05:43.728Z",
           "price": 43.97
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pepsi Zero Sugar 1.5L",
-      "url": "https://www.amazon.com.tr/dp/B0FDR6GYNV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 87.93,
-      "image_url": "https://cdn4.telesco.pe/file/j6u71qphf6axrVA4lhjk1zhiA3DpGu4_kdh1KrFA7Bt-VJ8n8UwIly4aNcYW7PvfzbF1AzCbtvvLn0BaqNfSR83Md31LVm_wuPSLK23JaVinMsyCK0vjZhDcQaFawmKXiIFocFNkzWEtYGytgsIHngY4GUp9FT2kFiiQEkSEPlXEyZx1tKQM2YXxkmV-FpWrwM6tMnRoOksj2FUq_rfXabkQAzaI4t92mRCSU_uYxUtzeW4oVoVZxTj9yv9mJCNlB5owvWwdpoZS6kG6w4AmzhIIAwYNsH8Ma7_MGOOt21dFanyv6GzNR1UEfqqhdeYQC6CcSgHzq7Uvnm3HnskS5Q.jpg",
-      "posted_at": "2026-12-17T13:01:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T13:05:40.719Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T13:05:43.728Z",
-          "price": 87.93
         }
       ]
     }
