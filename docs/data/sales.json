@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-18T17:38:16.043Z",
+ "updated_at": "2026-12-18T18:49:07.473Z",
  "pp_at": null,
- "steam_at": "2026-12-18T05:43:59.014Z",
- "live_at": "2026-12-18T15:40:20.162Z",
+ "steam_at": "2026-12-18T18:49:04.754Z",
+ "live_at": "2026-12-18T18:49:05.266Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -73,21 +73,6 @@
    "note": "Steam genelinde mevsimlik büyük indirim (resmî takvim)",
    "url": "https://store.steampowered.com/",
    "src": "steam"
-  },
-  {
-   "id": "epic-free-my-time-at-sandrock",
-   "store": "Epic Games",
-   "kind": "free",
-   "title": "Ücretsiz: My Time at Sandrock",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/my-time-at-sandrock",
-   "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
   },
   {
    "id": "blog-en-us-2026-12-17-free-play-days-12-16-2026",
