@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:46:00.818Z",
+  "updated_at": "2026-12-18T15:50:58.768Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3522,7 +3522,15 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:45:57.805Z"
+      "added_at": "2026-12-18T15:50:55.744Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "OYUNCAK200",
+      "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T15:50:55.744Z"
     }
   ]
 }
