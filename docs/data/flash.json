@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T18:32:50.146Z",
+  "updated_at": "2026-12-18T18:36:25.216Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Klasik Bakım 2'si 1 Arada Kepeğe…",
+      "url": "https://www.amazon.com.tr/dp/B0DT9VH1SW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 127,
+      "image_url": "https://cdn4.telesco.pe/file/dhyIhugzKman1jMYNvDUhUWhawmkBYz0h9byPQn8jwMtAcQMifCzZbzY5deS5Lqu2TfAtVkBTTKehPg5UQkUT-u6iUBA9DHBx4HSdVC31MIBTqwOVEiPh243yhpSgCUdvZb5oIEKA3ejfQCUASR51VvAEfTNzWAPreU8FGs1acMgOfVI3uB6JzK_JkKwqEzczncKX0bSlCq0ZipbXXJxPP5v9w_7LG3QP_XjuI2ioC0xhyXC2CIUIYL9ljqjD4gsOl6cn2s53CIN5DVB15yFCWgs4ZOw7GArgYB1nOzATt3J-am_E7T-LcP85HF-VkYU7FZS-0cSqNKHk8D_UMlNTQ.jpg",
+      "posted_at": "2026-12-18T08:20:46+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T18:36:18.402Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:36:25.211Z",
+          "price": 127
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Biobellinda 3X Doğal Ultra Konsantre Çamaşır…",
@@ -3420,23 +3437,6 @@
           "price": 3331
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Lacivert Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194836-d537e52f",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194836-d537e52f.jpg",
-      "posted_at": "2026-11-26T19:48:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T08:31:04.468Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:31:14.845Z",
-          "price": 507
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3518,7 +3518,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:31:11.945Z"
+      "added_at": "2026-12-18T18:36:18.402Z"
     },
     {
       "store": "Amazon",
@@ -3526,7 +3526,7 @@
       "text": "Amazon'da Oyuncak kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-18T18:31:15.494Z"
+      "added_at": "2026-12-18T18:36:22.199Z"
     }
   ]
 }
