@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-18T06:56:08.208Z",
+  "updated_at": "2026-12-18T07:01:17.492Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
+      "url": "https://www.amazon.com.tr/dp/B0F7RXG5LG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 961,
+      "image_url": "https://cdn4.telesco.pe/file/vN20sPjSl4nv3TiiucHsxe5My0n9l9R-OO7a1CVN--1BbOKNea64psQ8Jr9a7pdzbDB37nJPsAdKUovzmo0tSotCXx5uz8vNOWUQhzokic0X9oFzgZ-6Vz5DZHu8_Pc1XHUdAIZG2nde1PPUQOsUintoSbC_F07RInJ9XM886kVGQ2JuGvzT0IJF4vcs-J8HrFmtPAuKkjZN8gczGxCmW52YKTpf4otyZzxDKP696702czfennIaNdvh3uT9x1n3YMMzUeV8oBfJTUzAfNTWK1obucYLDJ3x88cFvu-xvjAeFYLZBUQ0ZkD45BctUBvYeYHNRKC8WLfLbHRacHBB5g.jpg",
+      "posted_at": "2026-12-17T11:41:51+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T07:01:11.103Z",
+      "coupon": {
+        "code": null,
+        "text": "Ürün sayfasındaki kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-18T07:01:17.484Z",
+          "price": 961
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -3378,23 +3398,6 @@
         {
           "at": "2026-12-17T11:47:49.058Z",
           "price": 1199
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley The Aerolight Transit Mug 16Oz Termos 0.47…",
-      "url": "https://onual.com/urun/stanley-the-aerolight-transit-mug-16oz-termos-0-47-litre-kiraz-cicegi-cherry-blossom-paslanmaz-celik-p-2448217",
-      "price": 961,
-      "image_url": "https://m.media-amazon.com/images/I/41E3G7XAEHL._AC_SL1200_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T11:47:49.058Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T11:47:49.058Z",
-          "price": 961
         }
       ]
     }
