@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-18T14:26:34.696Z",
+  "updated_at": "2026-12-18T14:31:08.937Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Sıvı Arap Sabunu 900 Ml",
+      "url": "https://www.amazon.com.tr/dp/B0DSHZ1ZRH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 47.93,
+      "image_url": "https://cdn4.telesco.pe/file/lX3ydUhb0s-lUOmltpJoJaGFoQK7bc76hS7PbYSa-wed3RVLh-jPhBBpLModJgjzTftyn_PzfXkWFdxQpahB-Ytar11IoYi3wXn7Reu8QrdGfcBO24M9sYYpfZAvGZ3-TDgX5Ew0TmCwshEX_Gj2mH0gT-pVNimsEL9aMqjVRs33DsW2QcKRbTjqfRTIHmFO6cFJ5cRFujGYANfwhRwT2JMDzCfcDuc3EILB4eeEMReVS_Q7RCCxYREyOTAg8HzrXTgluYSnKEM1KOmsMgdyaDS2Zg0ro_pwQ4wEQo8x9p9bCkP9LLwDvh58NoVz0Uf1u5cG_T0Ss1x85s5mHN2LUA.jpg",
+      "posted_at": "2026-12-18T14:28:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:31:05.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:31:08.932Z",
+          "price": 47.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Matik Sık Yıkayanlar 10 Kg",
+      "url": "https://www.amazon.com.tr/dp/B0D4YRYJ58?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 315.93,
+      "image_url": "https://cdn4.telesco.pe/file/dnLVGOQr4IQaKhcHeQKyYjHErMWiu6FT5aUrrp1w_4sJXGbhc0i66FXDj45Wrc5GyEAb9_p7D8P93y6xXJlQCZ3XJO5TGkFh8Hee3xkvaMHxzutaxQ4O1oeS_eLqCtjNk0jo8cLJdrGwR2Jy1K3OgyFJV_etUgKJ8TRM_oc9dHxlVnzKeibsMDipmYqK4U7fFAwv0K9vzU1bTPY6AeloX5bhOYIgV0jg7iNqHOpkmDt7JF69AXRDNWfZ7Pl9KiIrf6f8pMqxr8Jn6UUDliQ7i-XgODkAv8LCDs8_ZdK8ELCxyXXVzTrqjM5BKbNCZdwd7gyp5u33ijJuuCLCi8G7AQ.jpg",
+      "posted_at": "2026-12-18T14:29:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:31:05.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:31:08.932Z",
+          "price": 315.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Yüzey Temizleyici Mor Çiçekler 900 Ml",
+      "url": "https://www.amazon.com.tr/dp/B09S3NH7VH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 43.93,
+      "image_url": "https://cdn4.telesco.pe/file/tSb4yCgcCTPRMAfL6yOEz8PmnsRGS_SLtyC3Kii9iT5wGeBXLATYHPJb2d9Uy4QNA6uTF0ltEEDMSaKe6j5I2-vS045GG8N55K_yZ8PStM0XGDZDWeCXR-AWeKkPXmwozKS1L1Ygh9DtEANeXiu_p70rcvPTyOpPFLSDb8o_UL4XUgJKkUEMZajztPkDOKH3s-HBHO5WkysS2SuEmcdnCdbgwSC0U2OX7hSg1IxCnnpqCgM1Mwi3VSnl1LpelWMikymkNAY6h8Knf2pBifd4FTMtf8-4mpD90xvxz5WE8uriLJElupS9TWFXX68_JQiqEeTKxmCjvlMnZzCMzIwvgA.jpg",
+      "posted_at": "2026-12-18T14:29:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:31:05.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:31:08.932Z",
+          "price": 43.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Bulaşık Deterjanı Hijyen 685 Gr",
+      "url": "https://www.amazon.com.tr/dp/B0DK1VXSMB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 39.27,
+      "image_url": "https://cdn4.telesco.pe/file/i1-2Z0idbKGkrxLrverzh-hIWuQT5WuPm0fqbA8Dii9oXGyYZxlN5P9sjGQYqE7jFR-goaPg8pM67UWZ905n9Yl3OKzDyDtblJPvUHLhSMy6CCjd0X128Uoyud6nsoiGVadbAPNzp1AEWMMSucYa0SJ5vT5tfuhcO6aRrvulazh1DYQ9G7kOsYGJrueMs5E3O8iZYXykeuKTwqYjUMWc1sqlhvWkHN7EeR2AqrdS-6PHv1HhW98H6gp6POOXNpuGTuBvftqRqE3Vz7G5D70-ajDVGr0om-irYY1fAQkFNOviC1QPEjpUarpXrxasyHD7KUKn7KmHfnSoaFb-QDpSyA.jpg",
+      "posted_at": "2026-12-18T14:30:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T14:31:05.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T14:31:08.932Z",
+          "price": 39.27
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Süper Maylo Bambu Katkılı Kağıt Havlu 16'lı",
@@ -3338,80 +3406,6 @@
         {
           "at": "2026-12-17T15:45:52.204Z",
           "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 500 Serisi Hava Temizleyici",
-      "url": "https://app.hb.biz/0uK5TWb1I1KC",
-      "price": 3599,
-      "image_url": "https://cdn4.telesco.pe/file/Us0GLA_Ol1QFfB5WbxglsQIIOQt3mlPDgYgT7y0v8aP_Hb0pQwLe9s07IqVIuyFt1fa8bMFYMOE-ah61fDLJkbyto1zn1bloLdPsLzW6okee0V-APpv248P0Ov5u41hdHO8HFVpH5vIZ17gWK3uMlkCjH5b3T5jp6lyF0QuEpaXz5gedo_8Mgk0kb-2Pa5Q1mk1E2zYjNQ7mvtTWw3iGx4UOxvs1ztcjRgDvVGkrBExJiAQjnr3-J8eNk8iLxRkeu79fqaEp-FBYy35b59ZszIfZNLDZGAPBmCv3hDVZk97GdOyFuuA8556xzow42qGf1sIDe_boysr9EiOrLE1Yqg.jpg",
-      "posted_at": "2026-12-17T15:41:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:45:49.188Z",
-      "coupon": {
-        "code": "ELEKTRO500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T15:45:52.204Z",
-          "price": 3599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Marateks Granit Döküm Izgara Tavası Çift Taraflı Tava…",
-      "url": "https://app.hb.biz/5kYw0Eurc3kj",
-      "price": 377,
-      "image_url": "https://cdn4.telesco.pe/file/JoW1YYWO1j_ckiiHfqAwAzZlgbElTkSR3PWmb4NwR6ivdVqHFeUCl9yo_XPSxXG9W5N_JC_MoR1li17oH1vpOEtLy_xO6nN2UhKUoj7yBIVanqfCqYOcbSnojj3dSqAjZQBBqWXddU85_VgOdEk1E5_0SGjG_9cLGVlIooigH8kRHzv5SuHvhOKc473ZCB8FfwCh1F7U7M310Yf6X4MZFBpasxGn57rsUQcRaFAKDaCdW1yaPmjMt6U2ZriEX3yWz9MoTjk8si5D_QHr4abxPdmUHB2fKCBdYdMWNYGJ9sc_2NA9Mn3Jgl9UdKzqLEwFCu_Je3TnP7uZ-PHkp6srow.jpg",
-      "posted_at": "2026-12-17T15:41:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:45:49.188Z",
-      "coupon": {
-        "code": "ŞEF150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-17T15:45:52.204Z",
-          "price": 377
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Soft Sensitive 5 L",
-      "url": "https://www.amazon.com.tr/dp/B08WJFL6HM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 128.6,
-      "image_url": "https://cdn4.telesco.pe/file/E2MvY_oLwVcxAHIGiGEDn3PgTBg5rlLrjGWpKC_qIQ1fQhKjtMqjl9XAkkKE0eCpu6LRn7MuxHghqGdK3C61kIWXZM0Oq9Wz918RbSmJaVou4GJlfCsES2mHP_DTyRF5qfmx5ySFTWvlR3C4iPek3etVRS8gwK3uLx2qBo_SVcOfe-CKSgCZf99wuBv2jK2Flr-c7QnjDrYdlJ9xBU0gS05m4XpRRx-KK87cVFwyoKr6TKylObAbdKk1AOaGdQlOpHBlbgkEJ2lHCi2zUNxKVPwjC9wor9-jaYlM-25IbuOStOrNBGf40uvwnWf3zNEhtsUKzLl1ywo2D-eO8hiD9Q.jpg",
-      "posted_at": "2026-12-17T15:44:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:45:49.188Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:45:52.204Z",
-          "price": 128.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Sabun Mor 400 Ml",
-      "url": "https://www.amazon.com.tr/dp/B0BKL2RKMM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 27.93,
-      "image_url": "https://cdn4.telesco.pe/file/JyQwN5JWTwI-0N8esM1VG926Tp5lnJxvfDXMSDHjBixiZ6So7wMjAjTr2ctOwjy6gvWpONSoyXwf4yzRDsQViY-mgywvzdWqVaqbQKnpmDaIIa_Zo4LIfJqNO8Dxd91P8jiESZI1lJnhp5oL3kOtvIWYH4EfhiuSpIRblKXygSkIs3uOiRgZCn22w0fI161zbLxzB5opQW0VAP0gyPdPjroKwsqScFiLzvO5BoDPG00P7-98fusKmWr84sI_XjThQli3WF-ZbaE5Fa9McWHBIxWj_YkJqFzLWH-Gfpk1AlxqL1D0rLyswkCXAeJ9NWiIYDehh16Z4_UfAbyGUZwg4Q.jpg",
-      "posted_at": "2026-12-17T15:44:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:45:49.188Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:45:52.204Z",
-          "price": 27.93
         }
       ]
     }
