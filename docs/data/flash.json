@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T10:25:50.408Z",
+  "updated_at": "2026-12-18T10:31:09.943Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SONGMICS 2Li Set Kadife Bar Tabureleri",
+      "url": "https://www.amazon.com.tr/dp/B08D95S5D4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4959,
+      "image_url": "https://cdn4.telesco.pe/file/iYkjQVFTZPbrC4Nd4UPbNAJ5gzgKEHBucC3jHe87A5gBJNjL8-_ghtE4-p69fVVCX-3856GJDKKdaapkWuTpEYSxhI7Kg8gGphrkx9lk0h24EjuZ3GU0217vW_Oya97dn6zVGC66RASYB7tOwwDUNlOIuHeu-oESOljYxEKfkmaBntWYW2Q9ZlRd2GA3-0_r3XnzrK4n0dPyr85Z8JeBN3edW0MpIp2l2Fkb9YkQgZF_9dT_n6wsuoCjOhq3VOqQQuRG4TxEpAFMSsK6hbvlnylEURlFo1tynKgMOyTHp5KCvBo9B5wXFlTYLtrusy-pq-PHgP8VxYZYIw4AV8wejg.jpg",
+      "posted_at": "2026-12-18T10:25:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T10:31:06.919Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T10:31:09.935Z",
+          "price": 4959
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPad Air 11 inç : Liquid Retina Ekran",
@@ -3399,23 +3416,6 @@
         {
           "at": "2026-12-17T12:46:19.404Z",
           "price": 664
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin Magsafe Şarj Cihazı",
-      "url": "https://onual.com/urun/belkin-magsafe-sarj-cihazi-boostcharge-3u-1-arada-manyetik-katlanabilir-sarj-aleti-qi2-15w-kaymaz-p-2390135",
-      "price": 1919,
-      "image_url": "https://m.media-amazon.com/images/I/61NOKDqF7gL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:42:51.149Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:42:51.149Z",
-          "price": 1919
         }
       ]
     }
