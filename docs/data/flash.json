@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T13:06:33.527Z",
+  "updated_at": "2026-12-18T13:10:55.673Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sırma Churchill Koruk Aromalı Doğal Maden Suyu",
+      "url": "https://www.amazon.com.tr/dp/B0HJ5YN366?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 323.9,
+      "image_url": "https://cdn4.telesco.pe/file/XmXDb7YgkB_xpG6wNOTxHNtDvyQl5LIaLCDMfDXD93x8o0CaIDfDoydFs_e3WKPXbI1Xhc_INVFY7i5YsScaePu2PTvoKMsHRa3AT6R68PztTnipg0YhMaoDJ0xojMpwP8bmRPincIyJ83KeR6UqK4s0kuUpIUoNhwde-7pITWNleOgpxaC9RQBHEx0tHHt1Q3oYf7aZ3KGu-Jw5Z-1v6GNlDovEZJT1rJeCVkynwCqKFZooXHCJj6lCDK6lP3ViKEiy0bKXPFebPBRbmGlUDQuHErgQ12_ayoM1sFaCP7IC1sXNtUMCLYzJHwLWVJ7NbMmbkd6bZpi5HdwSPL0cwg.jpg",
+      "posted_at": "2026-12-18T13:06:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T13:10:52.654Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T13:10:55.666Z",
+          "price": 323.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Ice Tea Karışık Orman Meyveli Aromalı Soğuk Çay…",
@@ -3395,23 +3412,6 @@
         {
           "at": "2026-12-17T15:45:52.204Z",
           "price": 97.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Bulaşık Deterjanı Misket Limonu 685 Gr",
-      "url": "https://www.amazon.com.tr/dp/B0DJTDGZQ3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 41.93,
-      "image_url": "https://cdn4.telesco.pe/file/dlodbblqhyWB5v0ZGpkIqBx9oh5GKch8RuQFgCWM4gsEaYeyGqCzBR1knWbZC_FQuFbkxx3sSsGT_MZ8gmzz-AIYxR9yfJ9uEPDAvNNeGV-kShuw5vXQYgLS9Wvmd_ju7ZjSWB-M-twKGUSRsnIr7WlWvHv8J_bUhQy6l1SRx4R-MnoY7mxIcJUNuhtogyUIKPc-EYZBJaTktb-_abXxVZeZgnyUEtKMsg-izl2bvzw-lOCGK4b2O-imwyKDAQhSK9pwnw8CHg0WZ0R4DxFjGfkVTfHXkZO3P-ycNXuCsvZtXxhn57IdrTGd2eF0IVEp03ophWF3jeXrZ4t6DrADug.jpg",
-      "posted_at": "2026-12-17T15:45:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T15:45:49.188Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T15:45:52.204Z",
-          "price": 41.93
         }
       ]
     }
