@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T07:01:17.492Z",
+  "updated_at": "2026-12-18T07:05:46.925Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "OGX Brazilian Keratin Smooth Düzleştirici Bakım Kremi…",
+      "url": "https://www.amazon.com.tr/dp/B0DKZ8R6C2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 299,
+      "image_url": "https://cdn4.telesco.pe/file/tO_M7OiSNt47cnoIMkABUGvUGvtaXKQhYE5rm3xp7IGcm7OfvzR_UCILDBRUxosav3Pr3zEvBRdYf9AZsKE5ib1iYQ1zmV8bDTA9jOAwn5PTfFKlO3I0it3q1a0O52X3s56GNAOs_qQ6ubiOXGrhCmxbcuhuao_fUkOM8EpZEtmFNHDp-BMon4A49sn4QJDdNSV8mwjhxnuCD926-BwLUfNXVGdT7teyJHK6jad7C6_QMNoaBLQTfbDCJf67PGo_dIFmfeZV25xW1UnsYQ0SzUBU2S9Y5_1gxwuoO31kw8H-b5x6wVk_VIeZAXQQVem03WYj9mmWJaQyxFs6nhZ6sw.jpg",
+      "posted_at": "2026-12-18T07:01:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T07:05:43.913Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T07:05:46.920Z",
+          "price": 299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
@@ -3381,23 +3398,6 @@
         {
           "at": "2026-12-17T11:52:49.000Z",
           "price": 38
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
-      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-yesil-shale-paslanmaz-p-2039426",
-      "price": 1199,
-      "image_url": "https://m.media-amazon.com/images/I/511zSliGinL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T11:47:49.058Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T11:47:49.058Z",
-          "price": 1199
         }
       ]
     }
