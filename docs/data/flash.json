@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T10:12:15.877Z",
+  "updated_at": "2026-12-18T10:16:07.242Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 297,
+      "image_url": "https://cdn4.telesco.pe/file/D_KnLFw1Bz9yzBWotSPKdP--IB5Frj-UpG6bQsNDBNJgKioOxptK5SJMzLoudwcwNO4ZlCjLzCdRttfSGTb6DEf_9FQsXnZLNz5JA64BbdxJtzjVa-jQEjgA4MXfPhRJ0KJO1KI4480ujD1t7nNrXU6635qB6O5eogpYo6o4RFvctx04unTO_Xr6kQ2hAxBZlC5Zg5FFdmzCGmGGjiKGbvld0cMIBBKV_TK4sb_q7TH_UvxqIk6u9rZlamyW9YIowTAP2rkWwOV3kKiqLssF6tNnmAZHHGoj9yfVw2zJjUoYeQx8X6Y3kpN6opwLV1Jc3pEBq70DvJYoKtMsY0ynEQ.jpg",
+      "posted_at": "2026-12-17T12:39:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-18T10:15:59.514Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T10:16:07.235Z",
+          "price": 297
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
@@ -3396,23 +3413,6 @@
         {
           "at": "2026-12-17T12:42:51.149Z",
           "price": 67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nesquik Nestlé Kitkat Duo Bar",
-      "url": "https://onual.com/urun/nesquik-nestl-kitkat-duo-bar-38-g-x-12-p-1659750",
-      "price": 188,
-      "image_url": "https://m.media-amazon.com/images/I/81e4XEZlNPL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-17T12:42:51.149Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:42:51.149Z",
-          "price": 188
         }
       ]
     }
