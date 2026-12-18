@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T09:01:26.732Z",
+  "updated_at": "2026-12-18T09:05:46.197Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261126194856-b127ce6a",
+      "price": 500,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194856-b127ce6a.jpg",
+      "posted_at": "2026-11-26T19:48:56+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-18T09:05:36.068Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T09:05:46.192Z",
+          "price": 500
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Roborock Qrevo 2 Pro Akıllı Robot Süpürge Siyah",
@@ -1452,7 +1469,7 @@
       "title": "Yumoş Extra Konsantre Çamaşır Yumuşatıcı Orkide 1008…",
       "url": "https://app.hb.biz/viVP8MytWuEb",
       "price": 83,
-      "image_url": "https://cdn4.telesco.pe/file/JuVeEcNdfyLfVkt0WQy7hVPwBcgcqBzuIAIvnGqAI4aVew2pyqpjR-P-msY-K-jpFeN5Vf3jgvveJW1NzXWC3hLZAHj0pOhY-gpYU5wyjB_ekoInRlC8krOor35VwqwfsJcsKs-jBgI5mXETbj_jKZsa5x8WeR_PpCFBYOKIVKhS9BSd7_OipUfGLJ9mdTXS92cVWPv9eHUGZOrc5AFzJaw_-2favOlaaMDDDu-6Kyy2IhaoYdAvxsvI3QovGrdcP7mi6Yx_mjGs1SVUWVjhTobWwoTMh2v-CZEv3fuEBmGdPbHkec6aGVohFh62nFgPsIpz7BTw6tzCnxKx-FI8Fg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/sq3tQVAKpWX7Xcw_c0asRnZbVesLPkJjQkHVbClGgsfgEAeCdfHPpMwsjzEVsnhduKZIVOnfnTY2BrlU0bVhjUjAc1gDiQk5nR16xqyeg3VfdtpsBsIV_Z1MRVXpyJlnBcBss5j4OjdwpVcUWRI4ZQ8pO3w5nkyskiRvK0WpcywA94VyBh5v3qrznRHMLP6L1hOmfz-1CqhImjbLLCqKxYTzVW0Idd0QtViyD66mQwsJDl0ef_Iyx90-9zmjAbw-VnrkQhya-IySYBJAh8tSguDdyhqYMoRp6m4VE2mHjTRComE_K3SYwc2vDJc6SywWOmKyqDWiumOMXvaP3fb4wA.jpg",
       "posted_at": "2026-12-17T09:17:22+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-17T17:15:47.159Z",
@@ -3393,23 +3410,6 @@
         {
           "at": "2026-12-17T12:16:02.005Z",
           "price": 2799
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig Sı 6050 Buharlı Ütü",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115750-81073c6e",
-      "price": 1599,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115750-81073c6e.jpg",
-      "posted_at": "2026-11-27T11:57:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-17T12:15:49.523Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T12:16:02.005Z",
-          "price": 1599
         }
       ]
     }
