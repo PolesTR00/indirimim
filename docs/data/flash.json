@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-18T18:40:55.233Z",
+  "updated_at": "2026-12-18T18:42:49.329Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
+      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-lila-koruma-ve-temizlik-p-1039102",
+      "price": 1011,
+      "image_url": "https://m.media-amazon.com/images/I/61ktQDwSkLL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-18T18:42:49.329Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:42:49.329Z",
+          "price": 1011
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Cellularline Achıph2Usbpd20Smlw Micro Pack 20W Dual…",
+      "url": "https://onual.com/urun/cellularline-achiph2usbpd20smlw-micro-pack-20w-dual-port-apple-beyaz-sarj-adaptoru-p-3761642",
+      "price": 139,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002725196704.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-18T18:42:49.329Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:42:49.329Z",
+          "price": 139
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Metaquartz Aksesuar Metal Duvar Saati 50 X 75 Cm Gold…",
+      "url": "https://onual.com/urun/metaquartz-aksesuar-metal-duvar-saati-50-x-75-cm-gold-modern-kadran-kirilmaz-gobek-p-3761638",
+      "price": 637,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001118538568.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-18T18:42:49.329Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:42:49.329Z",
+          "price": 637
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Klasik Bakım 2Si 1 Arada Kepeğe Karşı…",
+      "url": "https://onual.com/urun/head-shoulders-klasik-bakim-2si-1-arada-kepege-karsi-etkili-sampuan-625ml-p-2433870",
+      "price": 127,
+      "image_url": "https://m.media-amazon.com/images/I/61bB-LBzKhL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-18T18:42:49.329Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:42:49.329Z",
+          "price": 127
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Biosept Yüzey Temizlik Havlusu",
+      "url": "https://onual.com/urun/biosept-yuzey-temizlik-havlusu-kullanima-hazir-yuzey-temizlik-mendili-350-adet-ofis-restoran-otel-p-3318353",
+      "price": 248,
+      "image_url": "https://cdn.dsmcdn.com/ty1945/prod/QC_ENRICHMENT/20260818/02/e2de3b5d-156a-3a2b-a599-bed6d9843fac/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-18T18:42:49.329Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:42:49.329Z",
+          "price": 248
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Pro 3D White Advanced Luxe Glamorous White Diş…",
+      "url": "https://onual.com/urun/oral-b-pro-3d-white-advanced-luxe-glamorous-white-dis-macunu-75-ml-p-3477792",
+      "price": 53,
+      "image_url": "https://m.media-amazon.com/images/I/61X7+38YEOL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-18T18:42:49.329Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:42:49.329Z",
+          "price": 53
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 7500 Serisi Buharlı Ütü",
+      "url": "https://onual.com/urun/philips-7500-serisi-buharli-utu-3200w-55g-dk-surekli-buhar-steamglide-elite-taban-260g-sok-buhar-p-1245487",
+      "price": 3331,
+      "image_url": "https://m.media-amazon.com/images/I/61k9DqatAuL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-18T18:42:49.329Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T18:42:49.329Z",
+          "price": 3331
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Xiaomi TV A Pro 65 2026 65 İnç 164 cm 4K UHD QLED…",
@@ -834,23 +953,6 @@
         {
           "at": "2026-12-18T18:27:49.310Z",
           "price": 207
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar…",
-      "url": "https://onual.com/urun/fissler-vitaquick-premium-duduklu-tencere-buhar-aparati-gumus-6-litre-p-2698047",
-      "price": 11499,
-      "image_url": "https://m.media-amazon.com/images/I/51bnGTqlVEL._AC_SL1200_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-18T18:27:49.310Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:27:49.310Z",
-          "price": 11499
         }
       ]
     },
@@ -3333,108 +3435,6 @@
         {
           "at": "2026-12-18T08:36:09.399Z",
           "price": 81
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nesquik Nestlé Kitkat Duo Bar",
-      "url": "https://www.amazon.com.tr/dp/B0BYK3FVLR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 188,
-      "image_url": "https://cdn4.telesco.pe/file/R9gj8Cz5ZAhSKvmqzRpHgnsR2to_VIcFB-gs1rmMxxdqL_RK0YvhzoTGLJQVJenjLk4JFeCAOLPeNpxfX2PApSOuFF_vmdKIStn5FyXvJbxBEnsaX00MSZexa0BR5lSA_Adj5OCof12eODc9_5a5fHjSdOZUpItR-F51AtxFUm7_Ug7or1Ubr37y5IEABBMULuhiTVYp3lR00St-qdjX8CZJpcPezOeHy-11Db3StqOzZzBgUldTvEbGVV_PY1VCqRw0cRFvbQr5tSpKAtMMZ_LrPkku8So0p53Imv_1opc8oEwrI-8tr8NTVzRpQZYIDObBdvnYgjLHBWmkU_-SoQ.jpg",
-      "posted_at": "2026-12-17T12:05:25+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T08:36:02.968Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:36:09.399Z",
-          "price": 188
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Assn. Erkek Slim Fit Kanvas Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261126194837-e8cee6b1",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261126194837-e8cee6b1.jpg",
-      "posted_at": "2026-11-26T19:48:37+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T08:35:58.723Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:36:09.399Z",
-          "price": 507
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
-      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
-      "price": 1399,
-      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-18T08:35:26.939Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:35:26.939Z",
-          "price": 1399
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig Wk 4430 Kettle & Su Isıtıcı",
-      "url": "https://onual.com/urun/grundig-wk-4430-kettle-su-isitici-p-3229137",
-      "price": 949,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001878253999.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-18T08:35:26.939Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:35:26.939Z",
-          "price": 949
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mioji Ep35 600W 1.8L Çok Fonksiyonlu Buharlı…",
-      "url": "https://onual.com/urun/mioji-ep35-600w-1-8l-cok-fonksiyonlu-buharli-elektrikli-pisirici-beyaz-plastik-malzeme-p-3261005",
-      "price": 752,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001945396759.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-18T08:35:26.939Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:35:26.939Z",
-          "price": 752
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Armağan Çaycı & Elektrikli Çay Semaveri",
-      "url": "https://onual.com/urun/armagan-cayci-elektrikli-cay-semaveri-4-5-litre-gizli-rezistans-430-kalite-paslanmaz-celik-p-3761644",
-      "price": 1083,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001367488749.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-18T08:35:26.939Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T08:35:26.939Z",
-          "price": 1083
         }
       ]
     }
