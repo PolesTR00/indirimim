@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:46:43.367Z",
+ "updated_at": "2026-12-18T13:00:35.609Z",
  "mk_at": "2026-12-18T12:46:43.367Z",
  "official": {
   "netflix": {
@@ -1711,11 +1711,7 @@
  "log": [
   "resmi fiyat netflix: sayfada fiyat bulunamadı, eski değer kaldı",
   "resmi fiyat youtube: sayfada fiyat bulunamadı, eski değer kaldı",
-  "resmi fiyat prime: sayfada fiyat bulunamadı, eski değer kaldı",
-  "Hesap.com.tr /ilanlar/amazon-prime-hesap-satin-al: HTTP 403 — site isteği engelliyor",
-  "GameSatış /netflix-hesap-satisi: HTTP 403 — site isteği engelliyor",
-  "dundle /tr/google-play/: HTTP 429 — site isteği engelliyor",
-  "epinline /google-play-tl-c-53: HTTP 403 — site isteği engelliyor"
+  "resmi fiyat prime: sayfada fiyat bulunamadı, eski değer kaldı"
  ],
  "pages_at": {
   "https://hesap.com.tr/ilanlar/hbo-max-hesap-satin-al": "2026-12-15T06:35:31.361Z",
