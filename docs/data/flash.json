@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-18T07:31:10.240Z",
+  "updated_at": "2026-12-18T07:35:52.640Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "iFFALCON 65U65 65'' 165 Ekran Uydu Alıcılı 4K Ultra HD…",
+      "url": "https://app.hb.biz/lkvfTZVAphdR",
+      "price": 24999,
+      "image_url": "https://cdn4.telesco.pe/file/s8Fo9P-09JH_1KWdBBRP6V6VboSSzT9bPMflB-o6I-3FJtWd53_JID17LDQwOg64adWIFMf4gngHARMnXj9OVVZhLutAHwcckfe7X9UUxkET3AzV-pXk95zxzDmFxagk_zh907CPB-MpuKBO2YXSv2TsklT9Fc1tfz_il53g68cZKeIndLM-U0qlMM07O8cBy1AJWi-CXYFdZSDzF9IhzAn-UG5psjs4vzquqM6plnVGB2IdICrKNBrPAhrtrDEdrph6UGi3TBrk5wKUvm6qoHJVYMZOX_ft3NT_79qAXsBiu1lG2_DPqbS34AJmygw3BIZzuvvXGFEX0AdcyB0-gg.jpg",
+      "posted_at": "2026-12-18T07:32:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-18T07:35:49.615Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-18T07:35:52.631Z",
+          "price": 24999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bonelegant Hayalet Çoklu Kitaplık",
@@ -3381,23 +3398,6 @@
         {
           "at": "2026-12-17T11:55:46.686Z",
           "price": 38.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 16oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0FQK4FF3M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1299,
-      "image_url": "https://cdn4.telesco.pe/file/JPJoC9jTHiyFf8cnbWW6Yup7UrxGcOfuMPF3TfrvIKsuEAI0yx979XD87MXOFCMDK7Z1-WODuHV59WucgWl7aMBZtDk7-Zu2jCjq3Z4mlQh6JQh9X4tt_xROKCDZsYnR-CEsFjIjat1fgLrVfWLhKqB_iP7xR_ui2EwmXZl6p71aJQ1TZQvS3cszFQpl5fQ-QoTzZrrzXcKKLO5yU9tO5T_Ic0ae3CUicN3Xs5K7wIw4-a34NG-aIh6OeQkpqU4YmL-wAPh05-93GnkTQOHLVj43Z6emP827gbd1NBe6dDAtOzRZMfDSyDPpmDf0V3rfNdBFHMSvqVyuqb2VGZRDDQ.jpg",
-      "posted_at": "2026-12-17T11:51:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-17T11:55:43.676Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-17T11:55:46.686Z",
-          "price": 1299
         }
       ]
     }
