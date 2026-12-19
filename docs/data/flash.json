@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T08:45:53.117Z",
+  "updated_at": "2026-12-19T08:50:59.469Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Durex Maraton 30’lı Prezervatif",
+      "url": "https://yakaladin.com/firsat.php?id=20261219114642-3be9a3f6",
+      "price": 256,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219114642-3be9a3f6-k.jpg",
+      "posted_at": "2026-12-19T11:46:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T08:50:49.144Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:50:59.462Z",
+          "price": 256
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Esmila Home 10 Adet Kadın Ayakkabı Kutusu Şeffaf…",
@@ -3410,23 +3427,6 @@
           "price": 89.99
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KIOXIA TransMemory U301 128GB USB Bellek",
-      "url": "https://www.amazon.com.tr/dp/B0CDX82RZY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 529,
-      "image_url": "https://cdn4.telesco.pe/file/ejD3-9lEKKMenBuw4n5W5jZJVng74UhUzIH3CueKA8CoRduddb9JqjBn7bcMKPUE6qYbxkpmwuntGkjL0UHF8e6AnSkKTvKonnmcEo11RxRshcy2d0VvXQBOChHL-S_kfEO7lZp5npxtfy60zI0tWuuBBBlOJGmrs0w3K5btGW2aV7g5w2G-UztoCosU5hPpn-v-O7adGp0m8FsOpmZGYrqvyw_T0HZymv6p-staHmYDmS9TVA1ZX76UlrGDVhd57pW35KIWeDVPOIkO9IOdR57fm8zTz1J-cp6PaSUQw8MvK4bk3NiYO5wFuc9xF6q_P_FIfduRtz-JjwAgKxyZ0Q.jpg",
-      "posted_at": "2026-12-18T12:04:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T12:05:52.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T12:05:55.333Z",
-          "price": 529
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3500,7 +3500,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T08:45:46.691Z"
+      "added_at": "2026-12-19T08:50:53.186Z"
     },
     {
       "store": "Amazon",
