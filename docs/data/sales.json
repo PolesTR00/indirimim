@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-19T14:36:16.410Z",
+ "updated_at": "2026-12-19T15:08:21.785Z",
  "pp_at": null,
  "steam_at": "2026-12-19T06:50:50.650Z",
- "live_at": "2026-12-19T12:46:47.004Z",
+ "live_at": "2026-12-19T15:08:19.602Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -120,29 +120,15 @@
    ]
   },
   {
-   "id": "epic-free-72467132b3e742c79481a79eaf6c9acc",
+   "id": "epic-free-1000xresist-fd0537",
    "store": "Epic Games",
    "kind": "free",
-   "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
+   "title": "Ücretsiz: 1000xRESIST",
    "start": "2026-12-19",
    "end": "2026-12-20",
-   "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/free-games",
-   "image": null,
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "epic-holiday-sale-2026",
-   "store": "Epic Games",
-   "kind": "sale",
-   "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-19",
-   "end": null,
-   "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
-   "url": "https://store.epicgames.com/tr/",
+   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
+   "url": "https://store.epicgames.com/tr/p/1000xresist-fd0537",
+   "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
    "src": "live",
    "regions": [
     "ALL"
