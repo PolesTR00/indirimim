@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:16:00.742Z",
+  "updated_at": "2026-12-19T10:16:43.951Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3427,14 +3427,6 @@
   "coupons": [
     {
       "store": "Hepsiburada",
-      "code": "AFİYET50",
-      "text": "Gıda & İçecek için 250 TL'ye 50 TL indirim kodu",
-      "url": "https://app.hb.biz/CV4ftQLte7Ui",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T10:16:23.916Z"
-    },
-    {
-      "store": "Hepsiburada",
       "code": "STOKLA50",
       "text": "Hepsiburada'da Temel Tüketim için 250 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/kybqAUv1SbyH",
@@ -3495,7 +3487,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T10:15:53.241Z"
+      "added_at": "2026-12-19T10:16:37.508Z"
     },
     {
       "store": "Amazon",
