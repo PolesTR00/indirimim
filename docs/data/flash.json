@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-19T16:15:58.706Z",
+  "updated_at": "2026-12-19T16:20:57.898Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "YUI M-108 Easy Chef 1300 W Stand Mikser Kırmızı",
+      "url": "https://www.amazon.com.tr/dp/B0C3HWF39L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2599,
+      "image_url": "https://cdn4.telesco.pe/file/ImBnwCmNa7QY23u_fbtfirbUTfPDZxfynA6etABlYfCn5G-8E6GmBKyywB6yyDoiyfGtxmmETzDlpPcP6QrVeIM-m47YaWYnT9ex1EiqMoWih88Ilw9orQb3YEydpjnZCbbhMYEVDBY6z0AQt3aKmeg8Xc5KHDfDQrrEs0Y3UQPsahhC1Uw7-xO1y7TVlEIyCVtIHF7TJ_vCErQGWsQueQ8Q7ZrePwUWzfd8Mv7QZpFBNB2HM-LoYJ3JSFPJH36iiXBNEC8Y-v1nuvFfq3kwp1qlUdXw4xLwuEHouitAzCkrJO6ZU14qEnwckRz_eGOYEf5dn9KPJjpSV0Yic8fjwQ.jpg",
+      "posted_at": "2026-12-19T16:18:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T16:20:51.345Z",
+      "coupon": {
+        "code": "MUTFAK400",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-19T16:20:57.890Z",
+          "price": 2599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Züber Üçlü Yer Fıstığı Ezmesi Paketi",
@@ -516,6 +536,14 @@
         },
         {
           "at": "2026-12-19T16:15:58.701Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T16:20:57.890Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T16:20:57.890Z",
           "price": 10335
         }
       ]
@@ -3613,26 +3641,6 @@
           "price": 3999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LEGO Disney Lucky ve Penny 101 Dalmaçyalı Köpek…",
-      "url": "https://www.amazon.com.tr/dp/B0DRCXX59J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 737,
-      "image_url": "https://cdn4.telesco.pe/file/bIN1552t4LL59I9zDAGdWF9Jbi4hJTk-ugHky0c-FIjfDa6mO7aE5Rg5a2Jdb0gsFLtPK8_QI_iFZwAdG2dFgO0iw3A5kEYsNBC0hXy8RKDez3l6ly8Fv7DukPb3f4bFTxw_mmAD0fRMXGIZGtNakkNlDC25N5pdzq4cPPvNgbT3FPaAqijyi16q2EFZLxgAcvYd2SuuYHR-NGLtqYJC7MijldeWgHxrCCmXbCBobOnKdO-0VRSn1IlvAXIlbrtXPf2Kdl1p2aGQc0kehXc3f_k1diuZwc9Ssd6gmAybkqpKNmO-aAjKJkHxogfr3sngB9rKE5i0LTX8i3_mlmMaEQ.jpg",
-      "posted_at": "2026-12-18T15:55:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T16:01:22.137Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T16:01:25.146Z",
-          "price": 737
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3650,7 +3658,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T16:15:50.388Z"
+      "added_at": "2026-12-19T16:20:51.345Z"
     },
     {
       "store": "Amazon",
@@ -3666,7 +3674,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T16:15:55.694Z"
+      "added_at": "2026-12-19T16:20:54.878Z"
     },
     {
       "store": "Amazon",
@@ -3682,7 +3690,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T16:15:50.388Z"
+      "added_at": "2026-12-19T16:20:51.345Z"
     }
   ]
 }
