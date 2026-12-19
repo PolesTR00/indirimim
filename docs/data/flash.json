@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T10:55:44.114Z",
+  "updated_at": "2026-12-19T11:01:21.811Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Palamidas Izgara Yeşil Zeytin 995 gr Cam Kavanoz",
+      "url": "https://yakaladin.com/firsat.php?id=20261219135606-d70da012",
+      "price": 246,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219135606-d70da012-k.jpg",
+      "posted_at": "2026-12-19T13:56:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T11:01:10.808Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T11:01:21.805Z",
+          "price": 246
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Addis Ababa Coffee Sıcak Çikolata 1000 Gr.",
@@ -3411,23 +3428,6 @@
           "price": 423
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr. Muscle Klozet Blok Aqua Mavi 2li Koku Giderici",
-      "url": "https://www.amazon.com.tr/dp/B085LFRVRW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 62.31,
-      "image_url": "https://cdn4.telesco.pe/file/Qf6KUr3Jx7YqcAgWDgJrLaaMDFiua5djQd-thT-5cBbJqSV3PbFwxjhyDb8DtRjlV0DgYEVDIKs4awFqaT8FWE8vdmyRwot6sWCK6e0OVGUW3niG7Lw3m0ww7BvqNQha964SxwDIKcP5jChTjf6BrbdImLazWlHkt0YTuhAz7wnU1TCH3-zP1hcQXE3IHCf5Wde8eIZXXa1t5LDawTtJAZDFa1cMyzhcZu49oITIrUCJHzDHeJizo-6Zki_4ylXCYyc5JZF9Nrpjo1JsGlHw_bEGnBQPjzOaMa7HS1i0XDX4l7mskbqsKaxSuHLbNkFUgVAvoiOylvvGnLYBzr555Q.jpg",
-      "posted_at": "2026-12-18T14:47:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T14:50:56.549Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T14:50:59.564Z",
-          "price": 62.31
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3485,7 +3485,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T10:55:37.520Z"
+      "added_at": "2026-12-19T11:01:15.151Z"
     },
     {
       "store": "Amazon",
