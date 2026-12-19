@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T10:31:26.663Z",
+  "updated_at": "2026-12-19T10:35:51.188Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Servet Şeker İlavesiz Parçacıklı Yer Fıstığı Ezmesi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261219133228-5f0e05d9",
+      "price": 158,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219133228-5f0e05d9-k.jpg",
+      "posted_at": "2026-12-19T13:32:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T10:35:40.144Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T10:35:51.182Z",
+          "price": 158
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Uni Baby Şampuan Sensitive 200 ml",
@@ -3408,23 +3425,6 @@
           "price": 56.64
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr Muscle Advanced Power Virüs Etkili Lavanta Kokulu…",
-      "url": "https://www.amazon.com.tr/dp/B085LGCL9X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 74.97,
-      "image_url": "https://cdn4.telesco.pe/file/Gkcxu8p_brmmCVdAugwknW-yg_ztEisMNstoYFberXsKzk5i1HdPiMZ20D6wSsdkMCCsYNCDPawA1Km7GRAdX5KljuKcGnuih93WeICPvr5PuXcUW5R8xYXkvUlQgWwCscM4mjZtoMw6cCRe3l-V6f68XIKkLIN2xo-ifLHmKHBcjxzHXjZ2tu4OrD8qLJcTADlYPdoA34VgQaOi4Sd69CKmL4KHHceR1jCjbgweqqa0G6wQtMd6FBgMe9HNIK0gvIVtAUCNEKmIY3xO1R_I-xti7X4H6U3mG3bmcvRm5o1jPn5CTrUSTa_PNiG0tGw19Rq5yF-3TEckJ7KHHb8p3g.jpg",
-      "posted_at": "2026-12-18T14:48:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T14:50:56.549Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T14:50:59.564Z",
-          "price": 74.97
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3482,7 +3482,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T10:31:20.180Z"
+      "added_at": "2026-12-19T10:35:44.533Z"
     },
     {
       "store": "Amazon",
