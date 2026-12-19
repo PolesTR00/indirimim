@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-19T08:16:10.391Z",
+  "updated_at": "2026-12-19T08:20:57.443Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KIOXIA TransMemory U301 32GB USB Bellek",
+      "url": "https://www.amazon.com.tr/dp/B088PCYBBJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 199,
+      "image_url": "https://cdn4.telesco.pe/file/kpaFtHlGGlkS778_hiXJKesQi4Tqrm6gRyXLELnvrrUSmPG9hZPpf6ZXTaps9F-ubTz6hyUgKu8JJjyKimC36R3lvEN6PeEBFht7JFa7R4GCFlRzDppqsOWJesSPU7frZ33PWXAcTZjE_zHBf5SNZumD_msKLpefB0NzsXuDo4iRDxvIjsfi0eYnyahL0a4DTf9hAM6XEzkSrhI-8dwabJQ94mUzF_b-B7-WUTikKMRl4xJ6y48BiAOnRE8q5y7WVNMyaEbCJfnh0yul9057Qm-WGCuekjsCbcYxFHCsdJM5N0ug_upkCfkxBErRbhRhwX-4a5DXIwmsN_bLAeBSyw.jpg",
+      "posted_at": "2026-12-18T11:48:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T08:20:50.891Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:20:57.435Z",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "KIOXIA TransMemory U301 128GB USB Bellek",
+      "url": "https://www.amazon.com.tr/dp/B0CDX82RZY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 529,
+      "image_url": "https://cdn4.telesco.pe/file/MadypqNUUN3PxUMC1x_MD507_gf7EetDo_1yLiDLIm_o6MOOo4dPtfkY3UbxOXJr3hPOLvSAKRuyr4x26hNvh2J2YEIqGsEXxioRsc9yA0P90DR0X-SgfSYmVgZQz5kQHRDvPopbdmEpnmj7XCSqObcEOMx_qNcyQpTL8SfMbBA2ggoj7apC2pv_vFWqzurb1rC-xctndeoYKIjFGS4wvn7Otlw5l-6ZKl3Hfg93ug8xX8W2sCQLu1Nys4UIPU1FwUMs62rSP8K0RMnmOy_lamyYLCHkK9usi98X0MxQ37so5ZtIHx1iwY7js4hQ2uYV9ZFDf9ZsH-2cNDEvKkL9Yw.jpg",
+      "posted_at": "2026-12-18T11:48:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T08:20:50.891Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:20:57.435Z",
+          "price": 529
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "BelFit Deve Tüyü Yün Korse Korsesi Kuşağı",
+      "url": "https://yakaladin.com/firsat.php?id=20261219111930-26f397fb",
+      "price": 222,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219111930-26f397fb-k.jpg",
+      "posted_at": "2026-12-19T11:19:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T08:20:46.701Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:20:57.435Z",
+          "price": 222
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Özvivalife Büyük 24 LED Sarjlı İşıldak 80 Saat…",
+      "url": "https://yakaladin.com/firsat.php?id=20261219111705-4aa98f84",
+      "price": 446,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219111705-4aa98f84-k.jpg",
+      "posted_at": "2026-12-19T11:17:05+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T08:20:46.701Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:20:57.435Z",
+          "price": 446
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KARACA NAKKAŞ 24 PARÇA 6 KİŞİLİK YEMEK TAKIMI",
@@ -3356,67 +3424,6 @@
           "price": 190.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KIOXIA TransMemory U301 32GB USB Bellek",
-      "url": "https://www.amazon.com.tr/dp/B088PCYBBJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/YYwrUTxpEIp1fMchy_0A4e3RhbQXt9LdoMaIQZXCpsNtqeDLF88ujHH5G6G-LFgY6HhtOs4hyzoovT6LKOCpyrqhSnRgP2hNB8l5FTT2W144KwaAVOUyUlC0joT1-pByA11i2fgU0OZfjUN_FmuU_KYWCMvzJ-ipxW6gbi_jy3bQZmTIetcrwh7EYl8BqUBl1BmHVNsx5JkewHzr9j1KYZ1PtOAaQ2bGL7Le7HxUtwQf60TOrp2ITpKycidlILVlRTU8-26pJzFIaWq1GJjEo5u-V2Ke-gSSPSnGB1H7ej1vl_IWyRmcttkzbUXuHeuDkm7Gd4ODAloIbt0DSJsC1w.jpg",
-      "posted_at": "2026-12-18T11:46:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:51:01.486Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Teknosa",
-      "title": "Sennheiser Senheiser HD 400S Siyah Kulak Üstü Kulaklık",
-      "url": "https://publicis.link/tek-4290-9dy76hx",
-      "price": 2549,
-      "image_url": "https://cdn4.telesco.pe/file/mK_4PAr7xCs3UP1JzDXTfcIPA2Km3bJEx35Yu7kc3ZTc-X1eOd2MxjllhA4iaTW0wIggkdXx07QZwSP34SkObqrzDQOO1NOUGQZCSIuH7shEhQebU1F5wGiyXS3SfoAQa3AI3yhLVsdOekjnGnkx5NNwer6c3MqoWrEn2mlVCjYcouxhQzpPb5i43rLAWf1hvsEbDHTCpJa2v7lbY9fAbbPN9Lb2Qnm0x40IPGJq6dmTmj9w_3NEucsM5osS3rLrbGffv7MrmGSUqPfDAEC2GmdDHhv4N1Xsxlt6hPkPmORnhCGKENTVNGLLIpC87tgIM1sD_SaL7U-LUA0UeT4fgQ.jpg",
-      "posted_at": "2026-12-18T11:48:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:51:01.486Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T11:51:04.503Z",
-          "price": 2549
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/TCOd32ZMSqT9CPW2XP396Cx3RS_a5DZpWE5iHWYO4sApHvTEJJG4s4m4at8PlzE_00fEdcBmVu5H3cqENQkDcd1Ihxyc4HXFiRuqn3B6N6-vW0QjLIvWXeKIgTcbnl7a7lv_VKblUSHNJX9ksNayjWZRzZ7oifFRsoOUo-EUkjx5y8OjG1z7Nx931gUluPZxQTPdYTIpnSa23q3ZvWyJWkLVb7sCxi-h_GK7ha0sNqZmizCOg20P7YoF8OhTlvcTMVSGArp8ZTNOipQ0u0tKBhsM82wXNlvlUtv3R6dEBt8VWPbgHPAUq6v3jtApusBjf7x8Xx3YNFFunVHyGFfjWA.jpg",
-      "posted_at": "2026-12-18T11:48:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:51:01.486Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1934,
-      "image_url": "https://cdn4.telesco.pe/file/s2I5m5WtxYOAcbOoOilcZ3Z9qXVv9zuJaWNgBXsfo8XGwC-_cJqsXYVk5-9A-9AbS5_jhtfJsIEoVVNzRSpJGTPXfsvoG_r20KZp9sz7CFwqZSB6-sfeoae1daqL8tV3XUwl7xAdwSIHFwvS8LH1Op-oeuJYZxMfoPAposCdKF71y9wVzHfma5p_i4Gl1-nQoXTg5sRIO_tC073YQPHRkHAlDBT7uB3nC91f8XXfI0EIKIRkAmztA9phyP6GsejPah3WpdATzSa5TUqddKUDUBUsrEqJ1l6erRU3OvXy_dLSzePcU79274pEUfFsvvsSY5uL5lBqxeI5hgcivhN3BA.jpg",
-      "posted_at": "2026-12-18T11:46:48+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T11:50:57.784Z",
-      "coupon": {
-        "code": null,
-        "text": "Ürün sayfasındaki kuponu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T11:51:04.503Z",
-          "price": 1934
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3498,7 +3505,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T08:16:04.057Z"
+      "added_at": "2026-12-19T08:20:50.891Z"
     },
     {
       "store": "Amazon",
