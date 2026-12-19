@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:45:56.707Z",
+  "updated_at": "2026-12-19T19:47:49.663Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -39,7 +39,7 @@
       "store": "Amazon",
       "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
       "url": "https://onual.com/urun/philips-8000-serisi-aqua-plus-kablosuz-dik-supurge-p-3187789",
-      "price": 13419,
+      "price": 12919,
       "image_url": "https://m.media-amazon.com/images/I/51T9kjVKzgL._AC_SL1000_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -53,6 +53,52 @@
         {
           "at": "2026-12-19T19:45:56.700Z",
           "price": 13419
+        },
+        {
+          "at": "2026-12-19T19:47:49.663Z",
+          "price": 12919
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge",
+      "url": "https://onual.com/urun/philips-6000-serisi-kablosuz-dikey-supurge-powercyclone-11-p-2335627",
+      "price": 8659,
+      "image_url": "https://m.media-amazon.com/images/I/515zgtRUikL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-19T19:42:50.552Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T19:42:50.552Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T19:45:56.700Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T19:47:49.663Z",
+          "price": 8659
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
+      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-lila-koruma-ve-temizlik-p-1039102",
+      "price": 1011,
+      "image_url": "https://m.media-amazon.com/images/I/61ktQDwSkLL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-19T19:42:50.552Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T19:42:50.552Z",
+          "price": 1011
         }
       ]
     },
@@ -79,10 +125,10 @@
     },
     {
       "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
-      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-lila-koruma-ve-temizlik-p-1039102",
-      "price": 1011,
-      "image_url": "https://m.media-amazon.com/images/I/61ktQDwSkLL._AC_SL1500_.jpg",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://onual.com/urun/philips-8000-serisi-aqua-plus-kablosuz-dik-supurge-p-3187789",
+      "price": 13419,
+      "image_url": "https://m.media-amazon.com/images/I/51T9kjVKzgL._AC_SL1000_.jpg",
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-19T19:42:50.552Z",
@@ -90,7 +136,11 @@
       "history": [
         {
           "at": "2026-12-19T19:42:50.552Z",
-          "price": 1011
+          "price": 12919
+        },
+        {
+          "at": "2026-12-19T19:45:56.700Z",
+          "price": 13419
         }
       ]
     },
@@ -115,7 +165,7 @@
       "store": "Amazon",
       "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
       "url": "https://onual.com/urun/fissler-vitaquick-elemental-duduklu-tencere-6-litre-p-3418393",
-      "price": 10419,
+      "price": 10335,
       "image_url": "https://m.media-amazon.com/images/I/51HCZ1LxxGL._AC_SL1200_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -137,6 +187,10 @@
         {
           "at": "2026-12-19T19:45:56.700Z",
           "price": 10419
+        },
+        {
+          "at": "2026-12-19T19:47:49.663Z",
+          "price": 10335
         }
       ]
     },
@@ -341,6 +395,35 @@
         {
           "at": "2026-12-19T19:39:47.554Z",
           "price": 166
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
+      "url": "https://onual.com/urun/fissler-vitaquick-elemental-duduklu-tencere-6-litre-p-3418393",
+      "price": 10419,
+      "image_url": "https://m.media-amazon.com/images/I/51HCZ1LxxGL._AC_SL1200_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-19T19:39:47.554Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T19:39:47.554Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T19:40:53.974Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T19:42:50.552Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T19:45:56.700Z",
+          "price": 10419
         }
       ]
     },
@@ -3592,40 +3675,6 @@
         {
           "at": "2026-12-18T18:55:52.611Z",
           "price": 32999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label Demlik Poşet Çay 48'li Paket",
-      "url": "https://www.amazon.com.tr/dp/B07K27H8X3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 81,
-      "image_url": "https://cdn4.telesco.pe/file/GizmxfsUIsb47rn152Lm7cBFsIieI83y4SGXhkY4emffZerMdcAiVrcZhlxFTQr9cz1sFgcQLmIxdr1yIbT_dd4ek2bQZ6adwjlxXhuSFOUSjeUP03fpRjzI-c9nrP-46s-1V3yPGoQoQMH_LgfvDPrYYKhkEgpPoIM9QXTIWDlp7zWAp30FKA7aYWnWWQ9lTQQLuncB7Q0YDGX_fDzIQItL7no86Xb4AXo_xuoJPZoAkYwdjmeh9bZRIzCFf7B39RYipCQtWeFt9B6A0DKQMX9Q6NdAkPqLoeVMn15lWYXpKZaisojCQjRZLoEm5Dp5aWdsy1UgmKQsCCSgMsE3Pg.jpg",
-      "posted_at": "2026-12-17T12:01:24+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:50:55.461Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:51:02.306Z",
-          "price": 81
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Music Sound",
-      "url": "https://www.amazon.com.tr/dp/B0C24LNCHW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 439,
-      "image_url": "https://cdn4.telesco.pe/file/PFI2c9llbt_XgYoQ9SYfS7FKl1F4wsa6niGE_6GzuQBntbMX0R4xD7Q6daFVgpQkt1ZwR9y6Lgu4Rt6LLrJTZZKCTciWvJNPT0jUwVoMOleJGVk1lO-zkzlnfb8x0wFf-dkDVyMaAnjH8sViqcVI8eg8q3YcrB3ZtIMab1PGhTl-zJmt_CKVI31MMxirOGX3s8daMZjHyQ7WZoFVoO1cqCQLMehzb3gW0dCGuI3I--Auq4UP4xsfy76qTZAPmj450TmBN0SQ9HOTqhncG_NRlEU8RGcUX1NAoGbKb7bZOOjbCNHmJr6zDMAQhtiV3KMISVMwgQXRt6_nl3V7_LZH9g.jpg",
-      "posted_at": "2026-12-18T08:44:25+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T18:50:55.461Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:51:02.306Z",
-          "price": 439
         }
       ]
     }
