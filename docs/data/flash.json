@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:51:13.720Z",
+  "updated_at": "2026-12-19T14:55:45.185Z",
   "deals": [
     {
       "store": "Amazon",
@@ -220,7 +220,7 @@
       "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
       "url": "https://www.amazon.com.tr/dp/B0CN733719?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 581,
-      "image_url": "https://cdn4.telesco.pe/file/ol4KOtTBbMCEH5TuXSaIXkvnM_mX6SBQYxiI494B9T4pBIV3bBGyS5ET4EMWBBJ6JMWu53zJ8jqIK52859mkwO4RNUPjKZ-nXVD14JxpFZsluhOBjxH38u_Xqvq_Fi-g2ha8WnWGV_Fy0QT43p3GTmALGaNr-SkwZ4KUzNWhuEGNx2Z7xJTKdIhVy3evhiG8xqqqcKVKLaXEU5WB5oujqFRBpoXUCkVY4FJmTTEdK_xg8KZl7Y8RFYV5CoYOxySWd9Cq03rY38w9R6enuuDHS4BLvnP3yV60W95-V-VQz3LaSu-shfBG-plnR74n5xWd6SVPWchsEbhR6pERe1_c2w.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/hnMWAvIvEXe22SMJG_f1kjYn2K9Gvfbx___fTifpgOeuK6HJzXxXd9umZ3lQOBt_hKQ1fmuC-RBl3ms8Mq5bmLSYGOI8mwrz7gjAhCly-dlYyaVNUUjIzN4Lhec2SKMbd5xFMwcDV6jV2jLQh_yXbgGe_1rCK0dSfa54Q3xP4s2wSXCfB8zdIZW_OxrMgW0BNC2R-Gb3s_eOKT9-sWKKjI9TeEPiucFkvkadvXf0hvWh3aMyPP6sXLfWXAqqVswmN2HeySUvlfMBij_eNm7AV9lvz29NGywg8HqenuPnRsOtoBcuqD4rf9bUGwGKGK30CEpbvgYza0NWarT1ht1lGQ.jpg",
       "posted_at": "2026-12-18T15:07:29+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T11:35:40.298Z",
@@ -327,6 +327,14 @@
         },
         {
           "at": "2026-12-19T14:51:13.715Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T14:55:45.180Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T14:55:45.180Z",
           "price": 10335
         }
       ]
@@ -3498,7 +3506,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:51:06.991Z"
+      "added_at": "2026-12-19T14:55:38.701Z"
     },
     {
       "store": "Amazon",
@@ -3514,7 +3522,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T14:51:10.703Z"
+      "added_at": "2026-12-19T14:55:42.171Z"
     },
     {
       "store": "Amazon",
@@ -3530,7 +3538,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:51:06.991Z"
+      "added_at": "2026-12-19T14:55:38.701Z"
     }
   ]
 }
