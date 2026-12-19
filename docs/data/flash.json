@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T08:01:24.539Z",
+  "updated_at": "2026-12-19T08:05:52.900Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Arko Men Cool Tıraş Kremi",
+      "url": "https://www.amazon.com.tr/dp/B0CHB2QXMY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 35,
+      "image_url": "https://cdn4.telesco.pe/file/IR-WvI-R8LxMO_CsveT83y3-xe8btatbtbEytDBpnfYwQqSePpV6mV0wH-8dco_FCQnqGw3Vk0YVQB9Ul9K8qXrsUPlJ8L2qmbLmdID_s2wM2oqtrw-OlKCg8RRX9ajJT1p3H3vlp94E9A5u7mhIJVR5ORaPyaUC3Fc17nSJ509WpZjOu0DdcPTD2UpCSaPLSkba9u4inxhNBx5QE7xL8NRvr1EXnSrcmnk1K-lbDb1aGDJ1cE2hSGfxBE8GA2WaQjsQcyza5bVUvd1iQcUCs6M_f5M-A5ishDLOS7vDgiIHZyZfLEtkHoBeNbVis2temQPllTHM7dxW3aj_RwIa5A.jpg",
+      "posted_at": "2026-12-17T12:46:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T08:05:45.722Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:05:52.895Z",
+          "price": 35
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
@@ -3408,26 +3425,6 @@
           "price": 1190.54
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Selin Limon Kolonya 900 ml 80° Alkol İçeren…",
-      "url": "https://app.hb.biz/AekTh2gC5pH9",
-      "price": 110,
-      "image_url": "https://cdn4.telesco.pe/file/H9FaR9DRQhsdkD4O6ROjyOV7Afz9sOQzAa98YilxkQiQHz8Vla0QJAOkAdpHdBR83G8bgwiE3NxoTbppHxOJFOx60-P0W7dcTBzONt05BXd1m1zGqVNbmkhvlreaqw2Rr8BpxKwef02yDo-v_JM_LWH5O4bO6jjsbkoNGjpq8SOffP965ReZ1L84ZaNdynzIN9U0wesBH6LRK5jQnZP7uapeNGHSuSFjDstleLcqv-EQLzjMB8h2Cc7sL43IzHSU6Lt_Ui6DLrC_Mu-GB8rpcGU7zlwiDUQulwXZZIjQDy-zP2D8XwbQNOg7p2SV2Y8GsOsE9YM6p_ZLzW3zT-IAbg.jpg",
-      "posted_at": "2026-12-18T11:23:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:25:47.208Z",
-      "coupon": {
-        "code": "CANLI100",
-        "text": "kullanın 3 adet ekleyin Hepsiburada"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T11:25:50.216Z",
-          "price": 110
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3509,7 +3506,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T08:01:17.434Z"
+      "added_at": "2026-12-19T08:05:45.722Z"
     },
     {
       "store": "Amazon",
