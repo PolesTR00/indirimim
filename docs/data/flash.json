@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-19T15:01:23.692Z",
+  "updated_at": "2026-12-19T15:05:49.242Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12919,
+      "image_url": "https://cdn4.telesco.pe/file/fgT2TmIm-OSuDZ2qspek0Gr1Q2AOmyju8o9MPfEgm_9ZOPtU-5Fm0SkWlXmn2pqRjyVZ99RfX-X97sRKyWzDT3e3D7mTg1VsnwaBiccuBNB9l8MuFMJakg_yV_WcoPmECyKRrPj6egJ5NLxrgDd_Gn6aV5wRCDY-dPBLW_sfXwqXa7jpJr0TM3SrAah4hw_nWccuwJeZ08zOIVgGwrey0LTt71pZc-GtBJ4VH8STUvY8S3reuzrieH-7Tk0RxRtVWa8lf4emQVAiGFs8hi-YzvNkoLEvp8mk50wHcbAtmV27JxXtlYFWYDSkWtVKsLBiaA3QjBk-ApyeRy1fIRrXYg.jpg",
+      "posted_at": "2026-12-19T15:04:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T15:05:42.685Z",
+      "coupon": {
+        "code": "SPR1500",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-19T15:05:49.236Z",
+          "price": 12919
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
@@ -123,7 +143,7 @@
       "title": "Nestlé 1927 Bitter Gofret",
       "url": "https://www.amazon.com.tr/dp/B0BYDM76J2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 166,
-      "image_url": "https://cdn4.telesco.pe/file/GmwZ98x6VzxWYVQroBV_-H05Sx8Y-mMZxcudNf8Ov3H9vyDhWytHjiw2RD5ZejK8VT5X_Too0yHoeZIkqJA0OCP_wOQA0nlpeMWHBOQk_GZSumP4zq97YiUK9gr6JryTgIOOdGmlBLaYOrRIt4h1KP7IbGpHDn3Pq1dciQzUcuznNH8ufwQ-garEI1DOqYAMGXOt_ni45lJ8SXrO55FJcdWP_NK-JPA35HWEzYw2U6gDp1Dlhrz3Y89VYelb_39iuP-UqfekDmoSyFm2is3jHcllmvk0Jyg0dISUCdZ-Fq93JD9-n28h8IIj8_4zf4jAJslQNSMykkCynqIxWScCTQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/G7atmodbusk_pciV3uesqHt8pOc0wc0krugg1VCANy2h9y0WxuY14eQpPnojkMz-sPKn0D0J1Yq3VZntf9M9Bh6Z0vnE7iPFx84vvSQ3OTzphhu9Or6lZaMhgqy76tlwC0luIjLtocgsWHR8LnNIAc58cz4fKAhxOy5LmvDyOZeDht4JbF8J_UI-bCKP-EOeYMVWYrKJXR6HblL_ftMTxGG0U-PZI2ub-3Q2I8Cd9buJdbA7O7vrz-pM7L77h8V7U2mWqt0ZjylUF-a9YtcQ-BO2BFuUKGrWygGuxYgVwZjj9xQwpziM7zfV6dsKo3Z80tFAxg1xIwAsBM0WPsAgYA.jpg",
       "posted_at": "2026-12-18T15:18:19+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T11:51:18.525Z",
@@ -343,6 +363,14 @@
         },
         {
           "at": "2026-12-19T15:01:23.683Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T15:05:49.236Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T15:05:49.236Z",
           "price": 10335
         }
       ]
@@ -3480,23 +3508,6 @@
           "price": 608
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Dankek Mini Çilekli Tart",
-      "url": "https://www.amazon.com.tr/dp/B0827D3XN2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 48.6,
-      "image_url": "https://cdn4.telesco.pe/file/trf95DRXjKTT4N59Z8maPkoPeGk4Q0Mk5LzpRvAwQmjlKvak07nin13I9-GhH45wVSOjQQBUuOGPUy_uvEnwZ-MUa-_7diN_8W--A7g7CgCXZT3sD-cGOSC01B1F2gzYmsR8eMEL6d_RlLiRNCVH_6t963kQSHBCLC3UGlUExwsz8zlrMQtx3Q2nnlj06NLxoTAUtYVLsR71Zi5qGdQtw1FaQ50Vsz20H3Ms1ERGWArscVhH0fIVPMikj7EnEpY8hvYEX--MQTkcqkBmk-7qE-2HhCUC_lE0sjkTw8qy392eDQusspWJHb2wlF0yEHSvf13vf7XDsBzwJrYr1Vl_gw.jpg",
-      "posted_at": "2026-12-18T15:55:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T16:01:22.137Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T16:01:25.146Z",
-          "price": 48.6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3514,7 +3525,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T15:01:16.973Z"
+      "added_at": "2026-12-19T15:05:42.685Z"
     },
     {
       "store": "Amazon",
@@ -3530,7 +3541,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T15:01:20.669Z"
+      "added_at": "2026-12-19T15:05:46.226Z"
     },
     {
       "store": "Amazon",
@@ -3546,7 +3557,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T15:01:16.973Z"
+      "added_at": "2026-12-19T15:05:42.685Z"
     }
   ]
 }
