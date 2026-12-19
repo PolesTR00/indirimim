@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-19T11:51:24.948Z",
+  "updated_at": "2026-12-19T11:55:44.791Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestle Çikolata Gevrek Sepette 4al3Öde",
+      "url": "https://www.amazon.com.tr/promotion/psp/A22EEFVJ1V5JHW?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/uhLXSJTiuTBMD5cI7JgG76UVtmNS5HycrFC3ZurAj8OxvaK3RI_0Ek2z294wmbntRMxy3I_LNhVr9HZaIhjb5mZTOlKHDXqKO6DE9L9H1a27D-OqpJEtv_BZgbg8O4l5Eg45CjWHwmfZhWikm2J6eaSklQdVXEVWiUISIzTdTevFtGJftbNjPF3AR2r6SNRKOBLIE22Sz0Kh2QVjhIfYLqlX_dViS5xMLCFmTfItNOPR5IAHKrnjDmg_Bus4pUal7yv4y5i_8yTXJfJjGZnpPstVCkhfuR33mSbclB8D8SDeVI_Oi8hWdcX9X9JJoerz3Y_ccsMONPxfdMsih_ooPg.jpg",
+      "posted_at": "2026-12-18T15:15:26+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T11:55:38.385Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Nestlé 1927 Bitter Gofret",
@@ -3405,26 +3417,6 @@
           "price": 299
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Elidor Superblend Saç Bakım Şampuanı Güçlü ve Parlak E…",
-      "url": "https://app.hb.biz/N25CxdCLbevv",
-      "price": 94,
-      "image_url": "https://cdn4.telesco.pe/file/JACcQfwTZd7BOt3L1kZL_Y7Fb0L4V60snEhcNBA-e2Ws42bQAX1m9A878wYbb5xMI1ZRuH-_KkeE1A8rVIUHatPDqAZe2Q9KcVsT6XF2-6MbmphaQCr7fHVsrYkVhVBMdp6E0aUbUXekLug785A75TRoOO8dijqIfRi7GGOFM0kdUAkWh61Tm_Aekd1eNoYR8LLnNlIHTjAADf_qezf0JF5qYyoDp_L9rDf7L9TBqmxIwK3SE5dM_-EBUIk9EPISup7EtknEWEuhhn9khVX9oy_2IIhkpgKnc8c39TRo4fJ--dLIXwrX6bcRWxgphRn8BbYEWeoDhS1IqZFIEhrd_A.jpg",
-      "posted_at": "2026-12-18T15:23:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:25:46.689Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T15:25:49.704Z",
-          "price": 94
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3482,7 +3474,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T11:51:18.525Z"
+      "added_at": "2026-12-19T11:55:38.385Z"
     },
     {
       "store": "Amazon",
@@ -3498,7 +3490,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T11:51:21.931Z"
+      "added_at": "2026-12-19T11:55:41.774Z"
     },
     {
       "store": "Amazon",
