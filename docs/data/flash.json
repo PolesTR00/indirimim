@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-19T19:20:59.163Z",
+  "updated_at": "2026-12-19T19:24:49.416Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Koroplast Büyük Boy Çöp Poşeti 10'lu 65x77 cm",
+      "url": "https://www.amazon.com.tr/dp/B082VMNKLL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 42.43,
+      "image_url": "https://cdn4.telesco.pe/file/CT8lcMYz80AnSVJGLhJzHV6a81x8LxU5ofqMhA7V7Vq8jreYi_YO4U4_JyivbHurBHOIgGtS43Ctm10AYquIaOGUAcxZJQqzCn4lFPDNgx6hkiGdzqCVOLVLDOry5m0pni8v-3g_WnOgpOti_uXNFFtLLlOzpvHTVdycgq3fQl9PWNMnIeS-0A10_yNszJ9arjNhqaKvjM5ucOP2DHfsh0w0PsFcoT8kYLHmvnoK4_iht2aaFi6lrhzBbYlSXI5DGIoIMAOj9jDPdhGVqscOcIdEQu5zHjoUdmY1bL_tuqPtHMzKEawm7WPSac7I0TRuJ_kTbjOkgrzNCTPmSWDQ5g.jpg",
+      "posted_at": "2026-12-19T19:21:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T19:24:46.400Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T19:24:49.410Z",
+          "price": 42.43
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "CEM CAR CARE Cam Suyu 5 LT Antifriz İçerikli",
+      "url": "https://yakaladin.com/firsat.php?id=20261219222054-785f1982",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219222054-785f1982-k.jpg",
+      "posted_at": "2026-12-19T22:20:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T19:24:36.310Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisible…",
@@ -747,14 +776,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T17:10:58.583Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T17:10:58.583Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T17:16:13.647Z",
           "price": 10419
         },
@@ -984,6 +1005,14 @@
         },
         {
           "at": "2026-12-19T19:20:59.154Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T19:24:49.410Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T19:24:49.410Z",
           "price": 10335
         }
       ]
@@ -3599,40 +3628,6 @@
           "price": 139
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lego Duplo My First Sayı Treni",
-      "url": "https://onual.com/urun/lego-duplo-my-first-sayi-treni-saymayi-ogren-10954-1-yas-uzeri-cocuklar-icin-egitici-oyuncak-yapim-p-56799",
-      "price": 588,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001718241470.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-18T18:27:49.310Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:27:49.310Z",
-          "price": 588
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Bino 2Li Set Banyo Düzenleyici Şampuanlık Mat Siyah…",
-      "url": "https://onual.com/urun/bino-2li-set-banyo-duzenleyici-sampuanlik-mat-siyah-yapiskanli-4-askili-dus-rafi-paslanmaz-organizer-p-1540885",
-      "price": 179,
-      "image_url": "https://cdn.dsmcdn.com/ty988/product/media/images/jpim-outputs/assets/product/media/images/20230824/18/407082113/993396773/2/2_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-18T18:27:49.310Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T18:27:49.310Z",
-          "price": 179
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3650,7 +3645,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T19:20:48.917Z"
+      "added_at": "2026-12-19T19:24:40.621Z"
     },
     {
       "store": "Amazon",
@@ -3666,7 +3661,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:20:56.142Z"
+      "added_at": "2026-12-19T19:24:46.400Z"
     },
     {
       "store": "Amazon",
@@ -3682,7 +3677,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T19:20:48.917Z"
+      "added_at": "2026-12-19T19:24:40.621Z"
     }
   ]
 }
