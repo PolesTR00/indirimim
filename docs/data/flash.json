@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T18:25:48.363Z",
+  "updated_at": "2026-12-19T18:31:12.312Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Familia Jumbo Kağıt Havlu 1xxl = 6 Rulo X",
+      "url": "https://yakaladin.com/firsat.php?id=20261219212852-0c733c82",
+      "price": 160,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219212852-0c733c82-k.jpg",
+      "posted_at": "2026-12-19T21:28:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T18:30:58.193Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T18:31:12.306Z",
+          "price": 160
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "COMBİNE MİCHAİL Erkek Uzun Kol Bisiklet Yaka 3 Lü…",
@@ -438,14 +455,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T16:20:57.890Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T16:20:57.890Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T16:25:52.384Z",
           "price": 10419
         },
@@ -675,6 +684,14 @@
         },
         {
           "at": "2026-12-19T18:25:48.358Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T18:31:12.306Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T18:31:12.306Z",
           "price": 10335
         }
       ]
@@ -3616,23 +3633,6 @@
           "price": 115
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baby Toys Amore Akülü Araba",
-      "url": "https://app.hb.biz/WSJUR2piH0Nj",
-      "price": 5999.4,
-      "image_url": "https://cdn4.telesco.pe/file/riEmPL2mDqV0O6v_DyuUkGFMaSP2JMzYy9PyCVAlpjViGHHrH9rqifgf1UVxyS1cTmdf2AGeIZcCIqCGqut_-YgD8WmoAPwlYSbqwzSjQE3B37D6u4sYvjJN-bILGzcfWJR9oBT71BCVi7t_eDpn9X2nAirZYSkgMdoNtK93cJrfV7mkOc8Qobh0llXCjpOoytzFgLdtvCyEyQQ-XYXRxFLfS2u4YmLSbi77TyTp8kberS9CILCIZyz0RNQgX_KVgpyKKJe1qTpgSi4yMJ_uuJtqlwwYBvfR6pDdJFGr6oLny1LDXe_cbaiXkr9oIobp7vbuy3vaA0lP4Qcae1k4Zw.jpg",
-      "posted_at": "2026-12-18T17:12:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T17:16:00.063Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T17:16:03.077Z",
-          "price": 5999.4
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3650,7 +3650,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T18:25:41.723Z"
+      "added_at": "2026-12-19T18:31:04.356Z"
     },
     {
       "store": "Amazon",
@@ -3666,7 +3666,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T18:25:45.349Z"
+      "added_at": "2026-12-19T18:31:09.293Z"
     },
     {
       "store": "Amazon",
@@ -3682,7 +3682,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T18:25:41.723Z"
+      "added_at": "2026-12-19T18:31:04.356Z"
     }
   ]
 }
