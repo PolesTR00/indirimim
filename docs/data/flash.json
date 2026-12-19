@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:55:45.185Z",
+  "updated_at": "2026-12-19T15:01:23.692Z",
   "deals": [
     {
       "store": "Amazon",
@@ -111,7 +111,7 @@
       "title": "Nestle Çikolata Gevrek Sepette 4al3Öde",
       "url": "https://www.amazon.com.tr/promotion/psp/A22EEFVJ1V5JHW?tag=ozelfirsat-38063-21",
       "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/uhLXSJTiuTBMD5cI7JgG76UVtmNS5HycrFC3ZurAj8OxvaK3RI_0Ek2z294wmbntRMxy3I_LNhVr9HZaIhjb5mZTOlKHDXqKO6DE9L9H1a27D-OqpJEtv_BZgbg8O4l5Eg45CjWHwmfZhWikm2J6eaSklQdVXEVWiUISIzTdTevFtGJftbNjPF3AR2r6SNRKOBLIE22Sz0Kh2QVjhIfYLqlX_dViS5xMLCFmTfItNOPR5IAHKrnjDmg_Bus4pUal7yv4y5i_8yTXJfJjGZnpPstVCkhfuR33mSbclB8D8SDeVI_Oi8hWdcX9X9JJoerz3Y_ccsMONPxfdMsih_ooPg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/doFzyf9MVCaLG1KzBvZbWm_xlerQ1Me5t0-VI1PHLzJMxXw55HLKxFR5W0JvxPCbREVcFj8n3NLbSizhr8u6y_fcpCzXUSjpX3sB9euQsLsay8xQhbupKMMdmrYBigIzl3dtWYLWwrQpIiQPZu_uaP9NfAhB1bLr7KXI5nQP4E3zYOCa3fx8Ttd3WBznsP7ALOf9ktdck8Q13YSzqGpY58yI_jtfhKUUmw7KrMz6ad0fDGGf8Brl9TtvZ4DwhHq979DuoHSE0IeNDfY9YV_bErNXq5bSX4g6V7yhwDjEey7i0uEyhaIXnO7I5lrjqDRGdccAPDpkmUpPqtF7upbrTQ.jpg",
       "posted_at": "2026-12-18T15:15:26+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T11:55:38.385Z",
@@ -335,6 +335,14 @@
         },
         {
           "at": "2026-12-19T14:55:45.180Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T15:01:23.683Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T15:01:23.683Z",
           "price": 10335
         }
       ]
@@ -3506,7 +3514,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:55:38.701Z"
+      "added_at": "2026-12-19T15:01:16.973Z"
     },
     {
       "store": "Amazon",
@@ -3522,7 +3530,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T14:55:42.171Z"
+      "added_at": "2026-12-19T15:01:20.669Z"
     },
     {
       "store": "Amazon",
@@ -3538,7 +3546,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:55:38.701Z"
+      "added_at": "2026-12-19T15:01:16.973Z"
     }
   ]
 }
