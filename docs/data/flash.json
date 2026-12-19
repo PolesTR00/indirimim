@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-19T20:57:51.252Z",
+  "updated_at": "2026-12-19T21:01:13.255Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Baristina Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 7919,
+      "image_url": "https://cdn4.telesco.pe/file/eIQ37kQeKM-MnTFIfvx1Ys4BmMcJAlNZs36JI1UiyciGGq3ERP-CE-s6k-s7bCkjrSr0Tkj5IAVhTjthyXJ-lInhEyICxuXiR9H2FE1V6efXh9SNWWkxsmlGVhExwi-uFGUWRC1UUpenAicOq0zGfMAhMuOpAZfnqMANh26Xx_3fhhKcrMpLGe6ZkwjtjMIVsDXVEqFuYwlwACD6RvvSeZ76lv7TuGcUEyKrNbtQU4NEn4nYCLlCdUrUX2kk45XNLTboZaz7S_vPLqB2ntqtfsd7UPuIPiG6LlnO1xv6Vzj2IFBRBzo0FCuhjxclc97P8qZ-ZLSjWPuasjwTvfXy2g.jpg",
+      "posted_at": "2026-12-19T20:55:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T21:01:10.236Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T21:01:13.250Z",
+          "price": 7919
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "POWERTEC TR-601 Profesyonel Fön Makinesi & Saç Kurutma…",
+      "url": "https://www.amazon.com.tr/dp/B0C868L6DY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 778,
+      "image_url": "https://cdn4.telesco.pe/file/U7tJdAUNGbDqmWNFwQYIRAfP2xoQOq1tPcvxLWzfLLCMkqPo3Sln9IGwFuOd-JTmOG9o_Ib-XP9qUIRfAmxtdVzT0sSvOp2Z2bY_bASKs7yKZ46jon_CWDSgaJiFyAESaMH0Um2WZHU-Bo0wdSxQD2NHjhEoc_4lucn87_fbgVy36AOXlxAxLn8sZUvETUET0KIscWowcMrtRxkJvfr6pxAsUbzzdI3JgxlvJqSbqgbpbBTYoxvZeBJWd70WnOjBhzQpGtfFk7IQjNprCzIwgT6kNCZWrkmDLP1WSFILEuo1nA6TBQX-SlKc9vpOD06EW8qOF0DMjmT7o1d4eRhDkw.jpg",
+      "posted_at": "2026-12-18T18:58:24+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T21:01:06.871Z",
+      "coupon": {
+        "code": "BAKIM250",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-19T21:01:13.250Z",
+          "price": 778
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
@@ -103,430 +140,6 @@
         {
           "at": "2026-12-19T19:45:56.700Z",
           "price": 232
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
-      "url": "https://onual.com/urun/philips-8000-serisi-aqua-plus-kablosuz-dik-supurge-p-3187789",
-      "price": 12919,
-      "image_url": "https://m.media-amazon.com/images/I/51T9kjVKzgL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:42:50.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T19:45:56.700Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T19:47:49.663Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T19:50:53.618Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T19:52:49.173Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T19:55:51.264Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T19:57:49.426Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T19:58:22.341Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:02:50.074Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:05:49.355Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:07:49.735Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:11:28.955Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:12:49.538Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:16:23.138Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:17:52.363Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:20:56.739Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:22:49.757Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:25:44.214Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:27:49.501Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:31:08.243Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:32:49.876Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:34:21.194Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:37:49.679Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:40:51.384Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:42:49.276Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:45:56.501Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:47:51.042Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:51:30.303Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:52:51.797Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T20:55:46.585Z",
-          "price": 13419
-        },
-        {
-          "at": "2026-12-19T20:57:51.252Z",
-          "price": 12919
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge",
-      "url": "https://onual.com/urun/philips-6000-serisi-kablosuz-dikey-supurge-powercyclone-11-p-2335627",
-      "price": 8659,
-      "image_url": "https://m.media-amazon.com/images/I/515zgtRUikL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:42:50.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:45:56.700Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T19:47:49.663Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:50:53.618Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T19:52:49.173Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:55:51.264Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T19:57:49.426Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:58:22.341Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:02:50.074Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:05:49.355Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:07:49.735Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:11:28.955Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:12:49.538Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:16:23.138Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:17:52.363Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:20:56.739Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:22:49.757Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:25:44.214Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:27:49.501Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:31:08.243Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:32:49.876Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:34:21.194Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:37:49.679Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:40:51.384Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:42:49.276Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:45:56.501Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:47:51.042Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:51:30.303Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:52:51.797Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:55:46.585Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:57:51.252Z",
-          "price": 8659
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
-      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-lila-koruma-ve-temizlik-p-1039102",
-      "price": 1011,
-      "image_url": "https://m.media-amazon.com/images/I/61ktQDwSkLL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:42:50.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 1011
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge",
-      "url": "https://onual.com/urun/philips-6000-serisi-kablosuz-dikey-supurge-powercyclone-11-p-2335627",
-      "price": 9159,
-      "image_url": "https://m.media-amazon.com/images/I/515zgtRUikL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:42:50.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:45:56.700Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T19:47:49.663Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:50:53.618Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T19:52:49.173Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:55:51.264Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T19:57:49.426Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T19:58:22.341Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:02:50.074Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:05:49.355Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:07:49.735Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:11:28.955Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:12:49.538Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:16:23.138Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:17:52.363Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:20:56.739Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:22:49.757Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:25:44.214Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:27:49.501Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:31:08.243Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:32:49.876Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:34:21.194Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:37:49.679Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:40:51.384Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:42:49.276Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:45:56.501Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:47:51.042Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:51:30.303Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T20:52:51.797Z",
-          "price": 8659
-        },
-        {
-          "at": "2026-12-19T20:55:46.585Z",
-          "price": 9159
         }
       ]
     },
@@ -660,6 +273,172 @@
         {
           "at": "2026-12-19T20:55:46.585Z",
           "price": 13419
+        },
+        {
+          "at": "2026-12-19T20:57:51.252Z",
+          "price": 12919
+        },
+        {
+          "at": "2026-12-19T21:01:13.249Z",
+          "price": 13419
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge",
+      "url": "https://onual.com/urun/philips-6000-serisi-kablosuz-dikey-supurge-powercyclone-11-p-2335627",
+      "price": 9159,
+      "image_url": "https://m.media-amazon.com/images/I/515zgtRUikL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-19T19:42:50.552Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T19:42:50.552Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T19:45:56.700Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T19:47:49.663Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T19:50:53.618Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T19:52:49.173Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T19:55:51.264Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T19:57:49.426Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T19:58:22.341Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:02:50.074Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:05:49.355Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:07:49.735Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:11:28.955Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:12:49.538Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:16:23.138Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:17:52.363Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:20:56.739Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:22:49.757Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:25:44.214Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:27:49.501Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:31:08.243Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:32:49.876Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:34:21.194Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:37:49.679Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:40:51.384Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:42:49.276Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:45:56.501Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:47:51.042Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:51:30.303Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:52:51.797Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T20:55:46.585Z",
+          "price": 9159
+        },
+        {
+          "at": "2026-12-19T20:57:51.252Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T21:01:13.249Z",
+          "price": 9159
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
+      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-lila-koruma-ve-temizlik-p-1039102",
+      "price": 1011,
+      "image_url": "https://m.media-amazon.com/images/I/61ktQDwSkLL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-19T19:42:50.552Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T19:42:50.552Z",
+          "price": 1011
         }
       ]
     },
@@ -684,7 +463,7 @@
       "store": "Amazon",
       "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
       "url": "https://onual.com/urun/fissler-vitaquick-elemental-duduklu-tencere-6-litre-p-3418393",
-      "price": 10335,
+      "price": 10419,
       "image_url": "https://m.media-amazon.com/images/I/51HCZ1LxxGL._AC_SL1200_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -822,6 +601,10 @@
         {
           "at": "2026-12-19T20:57:51.252Z",
           "price": 10335
+        },
+        {
+          "at": "2026-12-19T21:01:13.249Z",
+          "price": 10419
         }
       ]
     },
@@ -1026,147 +809,6 @@
         {
           "at": "2026-12-19T19:39:47.554Z",
           "price": 166
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
-      "url": "https://onual.com/urun/fissler-vitaquick-elemental-duduklu-tencere-6-litre-p-3418393",
-      "price": 10419,
-      "image_url": "https://m.media-amazon.com/images/I/51HCZ1LxxGL._AC_SL1200_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:39:47.554Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:39:47.554Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T19:40:53.974Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T19:45:56.700Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T19:47:49.663Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T19:50:53.618Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T19:52:49.173Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T19:55:51.264Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T19:57:49.426Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T19:58:22.341Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:02:50.074Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:05:49.355Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:07:49.735Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:11:28.955Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:12:49.538Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:16:23.138Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:17:52.363Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:20:56.739Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:22:49.757Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:25:44.214Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:27:49.501Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:31:08.243Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:32:49.876Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:34:21.194Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:37:49.679Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:40:51.384Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:42:49.276Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:45:56.501Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:47:51.042Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:51:30.303Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T20:52:51.797Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T20:55:46.585Z",
-          "price": 10419
         }
       ]
     },
@@ -2455,14 +2097,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T18:46:48.910Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T18:46:48.910Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T18:50:55.027Z",
           "price": 10419
         },
@@ -2692,6 +2326,14 @@
         },
         {
           "at": "2026-12-19T20:55:46.586Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T21:01:13.250Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T21:01:13.250Z",
           "price": 10335
         }
       ]
@@ -4366,7 +4008,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T20:55:40.285Z"
+      "added_at": "2026-12-19T21:01:06.871Z"
     },
     {
       "store": "Amazon",
@@ -4379,10 +4021,10 @@
     {
       "store": "Amazon",
       "code": "GIYIM750",
-      "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T20:55:43.573Z"
+      "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T21:01:06.871Z"
     },
     {
       "store": "Amazon",
@@ -4398,7 +4040,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T20:55:40.285Z"
+      "added_at": "2026-12-19T21:01:06.871Z"
     }
   ]
 }
