@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:41:35.938Z",
+  "updated_at": "2026-12-19T18:46:01.688Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -455,14 +455,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T16:31:13.379Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T16:31:13.379Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T16:35:46.911Z",
           "price": 10419
         },
@@ -692,6 +684,14 @@
         },
         {
           "at": "2026-12-19T18:41:35.933Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T18:46:01.682Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T18:46:01.682Z",
           "price": 10335
         }
       ]
@@ -2107,7 +2107,7 @@
       "title": "North Bayou NB F80 17-32\" LCD/LED Monitor Mount…",
       "url": "https://www.amazon.com.tr/dp/B01AI2YGK4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 899,
-      "image_url": "https://cdn4.telesco.pe/file/QmKCforV11O4Fr9yljAe2k0-DLJaP4f-Kw1CjtQ7X0l4Rwm9h2a4wBKlddv1oMgLOcmQyQh8xFV5Gn4Bo5hbmX7U3i4MRN9hKnEfWHcX4aKG2EdrE7WFXD57VHQUaWefpGqDBrIEatjB4Uk-K068Clu60eBrFDp4ets1Q1fqeYJkiZRLDnkcogiCyGqpe_vnvICA4CMk3X4xkpOjQE1xWiGPtJayKYTh2xT_p-vZ2xXETq2XH1wAl3Xp7IZB40-gyOgHjz2F9WLFDuKfbgTQ_CF3QtAAwwGBwrQq_SgmZq9iYa1wHF8LEYz4UGGPfiw1993YyFORckfMpJiJn0Xqtg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/dhabkM-5ekHMfBoftXg7rAXXNnK3Dbq5KreC94GN3yDXO6d3MTLBYYVNif5Gi5oqLVP15koiWhwLO-bR6CfMzaa_i9eYCFMVVy83UaSf6NQAtvtsDxKsXoEp3ka_VSieIlBGa0iEQTXliX2uvTG6WJrsjHheYexQX6dIOa6wxCqz9YgcDTDIydLxBxe4KJzRtu9mZ7MldQp9Hheo0et4Oywi9DDyUXa47J-7wkkbqgFIpsSM4r9XU_Qs8xZuwvCQWlam_cupCFli7loTv4QdrpoqOpbvWKEHzJwD4A86erJI5SAk5StPklZ3yLF9X5EHOiSVQrt1XZqX7o013bLvtQ.jpg",
       "posted_at": "2026-12-18T21:24:09+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-18T21:25:45.424Z",
@@ -2355,7 +2355,7 @@
       "title": "POWERTEC TR-601 Profesyonel Fön Makinesi & Saç Kurutma…",
       "url": "https://www.amazon.com.tr/dp/B0C868L6DY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 778,
-      "image_url": "https://cdn4.telesco.pe/file/cjjulwyO4VL_RM_KzwDFz0cgSd8W7VW-0dJsPilXjUwyS5YkFBQWq0rVn1lKhw2w9r1QZEzGbXmfWi0bBiraWTuyQblXYn21q7Wee6jID2Iedr-T9cADEsDO7y3aqqtpsl7rSkgT8UyMRDS5oOARGfg0vNOAX0GYFnj2sHnf0soqC1xmgKGNyPy_noD50ZKNdkuYMJUeMEHsWQF1lCQsH8y95XcAcPU2pWHuHdpNfV6AmBxhbSyRP4TCijNnvyFTpmtl_t_vHtIGJBe56uA194sneld55bvHlQAVNDavwOCivK9X6VWUpnEMVg5IwW2H7wDjJWUW16BxmjA2J1D04g.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/U7tJdAUNGbDqmWNFwQYIRAfP2xoQOq1tPcvxLWzfLLCMkqPo3Sln9IGwFuOd-JTmOG9o_Ib-XP9qUIRfAmxtdVzT0sSvOp2Z2bY_bASKs7yKZ46jon_CWDSgaJiFyAESaMH0Um2WZHU-Bo0wdSxQD2NHjhEoc_4lucn87_fbgVy36AOXlxAxLn8sZUvETUET0KIscWowcMrtRxkJvfr6pxAsUbzzdI3JgxlvJqSbqgbpbBTYoxvZeBJWd70WnOjBhzQpGtfFk7IQjNprCzIwgT6kNCZWrkmDLP1WSFILEuo1nA6TBQX-SlKc9vpOD06EW8qOF0DMjmT7o1d4eRhDkw.jpg",
       "posted_at": "2026-12-18T18:58:24+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-18T19:01:49.648Z",
@@ -3650,7 +3650,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T18:41:29.307Z"
+      "added_at": "2026-12-19T18:45:55.005Z"
     },
     {
       "store": "Amazon",
@@ -3666,7 +3666,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T18:41:32.920Z"
+      "added_at": "2026-12-19T18:45:58.672Z"
     },
     {
       "store": "Amazon",
@@ -3682,7 +3682,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T18:41:29.307Z"
+      "added_at": "2026-12-19T18:45:55.005Z"
     }
   ]
 }
