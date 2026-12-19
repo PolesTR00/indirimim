@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-19T14:01:18.483Z",
+  "updated_at": "2026-12-19T14:05:41.121Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Preo PR-09 MC Mobil Klima 9.000 BTU",
+      "url": "https://publicis.link/tek-38063-xk8zpql",
+      "price": 6647,
+      "image_url": "https://cdn4.telesco.pe/file/MbiRivemZKErn_MxuPvaEKsNgn9MlAGx6djqMtCuNJyxN4KxNBpXi9eshnbD2j9bIHGzYSFQtCd78vCV3wir5fCLw1_VsuAveu4XE7qasuO83hjnuwCNrnrP6P0mCX9ortjnZ0WbNkRrhhKvJl4-CVJq0FKgu1dwiVzqybdMPkaLlScHunUlA3h2PkEo2PA0Lxpx9Af7Y6-OCzph764eRwfINn9G9P0gs_Fqypv2Au1kpUftFY-s6TAfvNeyJADsTNqvku0vpxW0H8QW9YT40SP5znwNYTlWrr3rbrcVfDvhpiu4o--zhEl8tzgEhB_1llWHuh5eCSTwkZPdiqWu7A.jpg",
+      "posted_at": "2026-12-19T14:04:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T14:05:34.202Z",
+      "coupon": {
+        "code": null,
+        "text": "Sepette %5 indirim kuponunu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-19T14:05:41.115Z",
+          "price": 6647
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Kahverengi Sweatshirt 0S20172-70239",
@@ -3388,26 +3408,6 @@
           "price": 789
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Florex Standart Orta Boy Mavi Çöp Poşeti x 10 Rulo",
-      "url": "https://app.hb.biz/6tOKXSkRDZOL",
-      "price": 148,
-      "image_url": "https://cdn4.telesco.pe/file/t_NG_hRH0wJTZxhXKiipyX5vOg-a9x29nwhPSLNMTfXbGEsbhQjXKeS-nC7RK_cyzNIrK5WQn30iHF_halY1nCIZq7Rwh0v2ePWiZV8nTkIG4RgvMBG0IgWKOn6Rq_aSzqy9BVp-nNzlOgxLPvPtjZi4-p3BwZI9OUu_vCEIB0ZpwtJAcQNhyO83ftENuhE1_MEBNE9AIVoRtT9w7VKKBn-P0pPJfwMPhzHCHDkJvC7Dt0uez1VlgaUgVxrfb7Zo1MRvPKbMKuRSQOjjO-WjMJKKTnr5RGDLGj5UvQYkSOWe_FlZ2VqnVoIM3jZ2qYu_6fbsFwm65Z4PO3oiTzi9vQ.jpg",
-      "posted_at": "2026-12-18T15:44:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:45:57.805Z",
-      "coupon": {
-        "code": "CUMAMARKETİ75",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T15:46:00.813Z",
-          "price": 148
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:01:12.001Z"
+      "added_at": "2026-12-19T14:05:34.202Z"
     },
     {
       "store": "Amazon",
@@ -3457,7 +3457,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T14:01:15.464Z"
+      "added_at": "2026-12-19T14:05:38.103Z"
     },
     {
       "store": "Amazon",
