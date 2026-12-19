@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:47:49.663Z",
+  "updated_at": "2026-12-19T19:50:53.624Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -39,7 +39,7 @@
       "store": "Amazon",
       "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
       "url": "https://onual.com/urun/philips-8000-serisi-aqua-plus-kablosuz-dik-supurge-p-3187789",
-      "price": 12919,
+      "price": 13419,
       "image_url": "https://m.media-amazon.com/images/I/51T9kjVKzgL._AC_SL1000_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -57,48 +57,10 @@
         {
           "at": "2026-12-19T19:47:49.663Z",
           "price": 12919
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge",
-      "url": "https://onual.com/urun/philips-6000-serisi-kablosuz-dikey-supurge-powercyclone-11-p-2335627",
-      "price": 8659,
-      "image_url": "https://m.media-amazon.com/images/I/515zgtRUikL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:42:50.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 8659
         },
         {
-          "at": "2026-12-19T19:45:56.700Z",
-          "price": 9159
-        },
-        {
-          "at": "2026-12-19T19:47:49.663Z",
-          "price": 8659
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
-      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-lila-koruma-ve-temizlik-p-1039102",
-      "price": 1011,
-      "image_url": "https://m.media-amazon.com/images/I/61ktQDwSkLL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:42:50.552Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 1011
+          "at": "2026-12-19T19:50:53.618Z",
+          "price": 13419
         }
       ]
     },
@@ -120,15 +82,23 @@
         {
           "at": "2026-12-19T19:45:56.700Z",
           "price": 9159
+        },
+        {
+          "at": "2026-12-19T19:47:49.663Z",
+          "price": 8659
+        },
+        {
+          "at": "2026-12-19T19:50:53.618Z",
+          "price": 9159
         }
       ]
     },
     {
       "store": "Amazon",
-      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
-      "url": "https://onual.com/urun/philips-8000-serisi-aqua-plus-kablosuz-dik-supurge-p-3187789",
-      "price": 13419,
-      "image_url": "https://m.media-amazon.com/images/I/51T9kjVKzgL._AC_SL1000_.jpg",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Lila…",
+      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-lila-koruma-ve-temizlik-p-1039102",
+      "price": 1011,
+      "image_url": "https://m.media-amazon.com/images/I/61ktQDwSkLL._AC_SL1500_.jpg",
       "posted_at": null,
       "source": "onual",
       "added_at": "2026-12-19T19:42:50.552Z",
@@ -136,11 +106,7 @@
       "history": [
         {
           "at": "2026-12-19T19:42:50.552Z",
-          "price": 12919
-        },
-        {
-          "at": "2026-12-19T19:45:56.700Z",
-          "price": 13419
+          "price": 1011
         }
       ]
     },
@@ -165,7 +131,7 @@
       "store": "Amazon",
       "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
       "url": "https://onual.com/urun/fissler-vitaquick-elemental-duduklu-tencere-6-litre-p-3418393",
-      "price": 10335,
+      "price": 10419,
       "image_url": "https://m.media-amazon.com/images/I/51HCZ1LxxGL._AC_SL1200_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -191,6 +157,10 @@
         {
           "at": "2026-12-19T19:47:49.663Z",
           "price": 10335
+        },
+        {
+          "at": "2026-12-19T19:50:53.618Z",
+          "price": 10419
         }
       ]
     },
@@ -395,35 +365,6 @@
         {
           "at": "2026-12-19T19:39:47.554Z",
           "price": 166
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
-      "url": "https://onual.com/urun/fissler-vitaquick-elemental-duduklu-tencere-6-litre-p-3418393",
-      "price": 10419,
-      "image_url": "https://m.media-amazon.com/images/I/51HCZ1LxxGL._AC_SL1200_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-19T19:39:47.554Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:39:47.554Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T19:40:53.974Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T19:42:50.552Z",
-          "price": 10335
-        },
-        {
-          "at": "2026-12-19T19:45:56.700Z",
-          "price": 10419
         }
       ]
     },
@@ -1712,14 +1653,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T17:37:12.281Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T17:37:12.281Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T17:40:59.714Z",
           "price": 10419
         },
@@ -1949,6 +1882,14 @@
         },
         {
           "at": "2026-12-19T19:45:56.700Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T19:50:53.618Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T19:50:53.618Z",
           "price": 10335
         }
       ]
@@ -3694,7 +3635,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T19:45:50.379Z"
+      "added_at": "2026-12-19T19:50:47.219Z"
     },
     {
       "store": "Amazon",
@@ -3710,7 +3651,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:45:53.687Z"
+      "added_at": "2026-12-19T19:50:50.607Z"
     },
     {
       "store": "Amazon",
@@ -3726,7 +3667,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T19:45:50.379Z"
+      "added_at": "2026-12-19T19:50:47.219Z"
     }
   ]
 }
