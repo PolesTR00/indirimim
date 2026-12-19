@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:25:51.914Z",
+  "updated_at": "2026-12-19T14:31:17.922Z",
   "deals": [
     {
       "store": "Amazon",
@@ -279,6 +279,14 @@
         },
         {
           "at": "2026-12-19T14:25:51.908Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T14:31:17.915Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T14:31:17.915Z",
           "price": 10335
         }
       ]
@@ -3466,7 +3474,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:25:45.154Z"
+      "added_at": "2026-12-19T14:31:11.546Z"
     },
     {
       "store": "Amazon",
@@ -3482,7 +3490,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T14:25:48.895Z"
+      "added_at": "2026-12-19T14:31:14.900Z"
     },
     {
       "store": "Amazon",
@@ -3498,7 +3506,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:25:45.154Z"
+      "added_at": "2026-12-19T14:31:11.546Z"
     }
   ]
 }
