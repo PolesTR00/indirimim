@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T08:55:45.242Z",
+  "updated_at": "2026-12-19T09:01:19.332Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Colgate Optic White Beyazlatıcı Diş Macunu 4 X 50 Ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261219115556-e6b4bb14",
+      "price": 251,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219115556-e6b4bb14-k.jpg",
+      "posted_at": "2026-12-19T11:55:56+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T09:01:09.085Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T09:01:19.324Z",
+          "price": 251
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Durex Maraton 30’lı Prezervatif",
@@ -3410,23 +3427,6 @@
           "price": 108
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MAPED OFİS VE KIRTASİYE 845045 Maped M845045",
-      "url": "https://www.amazon.com.tr/dp/B01N0I1EJ6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 89.99,
-      "image_url": "https://cdn4.telesco.pe/file/AH_PtefrymhEzhgzPs6Ax2nWcgrDWqmPWzMfPfJsNMZLwyMUd1gaqq19pwNj6IKoKcJgFutBgV8A4qAniFmmZTjm765gOUuKj1mzSFxViUnV_R4IU3ptqi07CGQwVHfBP0kRyLXuttJ6zOPJD91fsu_-HOFcyjjuLqD0qAQqeebSabyAsA0qhsA-1shy_sDCv5FKcWZ_JqsN-52OaSSml2vwJbtMfs2Ja1uMOOegbEGQJHJrBwIgdCqnP_1wzKEeXOt8Wq1Wb9nL1zLiMIzBaFfBKib_UpfxKWk3lIMRk6WJvsjzGHaCppX3IlGC1XqwcfSa2Rkq7PO2xtIhQCrRdQ.jpg",
-      "posted_at": "2026-12-18T12:17:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T12:19:55.849Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T12:19:58.859Z",
-          "price": 89.99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3500,7 +3500,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T08:55:38.976Z"
+      "added_at": "2026-12-19T09:01:12.891Z"
     },
     {
       "store": "Amazon",
