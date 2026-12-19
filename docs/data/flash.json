@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T19:05:53.682Z",
+  "updated_at": "2026-12-19T19:10:54.560Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 17 Pro Max 2 TB:ProMotion teknolojisine…",
+      "url": "https://www.amazon.com.tr/dp/B0FQFP4XDG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 139122.4,
+      "image_url": "https://cdn4.telesco.pe/file/ELNe04WONB-7Ogew4o6JrpBNLQTo0QmHVq5iVeSdL4eX6R1kTbX86B9cJjzecgmZM-Mchfy1V563aZ7j30asD36kFPiwlVdIP_JM8iC6W5wTslhOGcHFGYRjyxxG7NV_b1p_qOg78C-cx09Ry--3kYSep3hVNWkG90GTrQsxe4m4e2rcM-Z-mrhOO5omNok0MRiFBMRulK8aDbH0VpXrWoF2ofttALP6RzZLs8L-MxlCV_UhlVBmvCPfbvf_JYVHMQjy_eglwrsJXLECU9BS0azeJGGqvsyuSAQgwl6zu6o8uchSOlP6v_zD9SPSrx5jAl5rHy3lbhwIo3BQDuWRSg.jpg",
+      "posted_at": "2026-12-19T19:09:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T19:10:51.546Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T19:10:54.556Z",
+          "price": 139122.4
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Familia Jumbo Kağıt Havlu 1xxl = 6 Rulo X",
@@ -455,14 +472,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T17:01:14.549Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T17:01:14.549Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T17:05:08.239Z",
           "price": 10419
         },
@@ -692,6 +701,14 @@
         },
         {
           "at": "2026-12-19T19:05:53.674Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T19:10:54.555Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T19:10:54.556Z",
           "price": 10335
         }
       ]
@@ -3616,23 +3633,6 @@
           "price": 1387
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Einhell 5 Parça İnce Metal Kesme Diski",
-      "url": "https://www.amazon.com.tr/dp/B0DK1GCKWS?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 115,
-      "image_url": "https://cdn4.telesco.pe/file/QvUk29GcRT8uoYu3tMARxLx4mIzxSLte65sjCZPD32Mb2iBSAZZOdNhAu9VmkD36mUO_6TdkXG-gJ0QKRSXKZmCc9ufKKrJKJBCt0mFtOkGmkbdbZfR3w94XIsI4Pj-Hr13Ip3itHqzK90g-X_0UtyrGQf3u5ri-PTFW0fIzqUkbbW07gbZMsaIQNLSusdMZBiY_ufLCjp-EtY4TCuxVvZlNlH_i0p971IYdPA3j3Xajjzi4X43Dx3jYfNop9Ek2EqCNQXWa2mI-8KiM8yk11GLrFTdSG2-xzZlEikj0VkNxbgY3x2qyXaXn0C-6tDmd6QZqxniaQgB9u59rV7L4Cg.jpg",
-      "posted_at": "2026-12-18T17:46:12+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T17:46:35.415Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T17:46:43.531Z",
-          "price": 115
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3650,7 +3650,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T19:05:46.022Z"
+      "added_at": "2026-12-19T19:10:48.175Z"
     },
     {
       "store": "Amazon",
@@ -3666,7 +3666,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:05:50.660Z"
+      "added_at": "2026-12-19T19:10:51.546Z"
     },
     {
       "store": "Amazon",
@@ -3682,7 +3682,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T19:05:46.022Z"
+      "added_at": "2026-12-19T19:10:48.175Z"
     }
   ]
 }
