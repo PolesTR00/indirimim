@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T09:55:48.370Z",
+  "updated_at": "2026-12-19T10:01:13.905Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Süpürgelerde Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261219125944-2dd2b1dd",
+      "price": 750,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219125944-2dd2b1dd-k.jpg",
+      "posted_at": "2026-12-19T12:59:44+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T10:01:03.594Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T10:01:13.899Z",
+          "price": 750
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Selpak El & Yüz Havlusu Kutulu Kaşmir Özlü 150 Yaprak…",
@@ -3402,26 +3419,6 @@
           "price": 72419
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tubia Jogger Eşofman Altı",
-      "url": "https://app.hb.biz/IXM6yuc2UIcu",
-      "price": 189,
-      "image_url": "https://cdn4.telesco.pe/file/hms3WmSn_oEOvxB48-aYoxCZ6DR8TJsVjZFqfjd2YygYeuJAYaNtVbm1Ouc2xmN82NRH2LzG3dOtBASm30CvFQqYfRt9Bq4bToEMjbj2chqux00-QwZ7rhorI8j3MulWKYrWlNwlXAb21TSZlOFNeUoOj-nPnsF4lxOuThKne5bf237-LXRTG_RlPEcH8tctFhTyrmhceL77h83SM_lyeSZtEX5LzVYO1EzJrZTzjgJfT5KqqjHb8Rf3g6q-Y5KxNEImRrXtplYK6ZeTOSW-mTqXV0MQqPXCGMUbV6Q0uFU5ZBXzMdHtWLGcbKzcM8VY11Fhjwqq3-xPb-G71g-gew.jpg",
-      "posted_at": "2026-12-18T13:04:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T13:06:30.510Z",
-      "coupon": {
-        "code": "TUBIA300",
-        "text": "uygula"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T13:06:33.521Z",
-          "price": 189
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3495,7 +3492,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T09:55:42.008Z"
+      "added_at": "2026-12-19T10:01:07.566Z"
     },
     {
       "store": "Amazon",
