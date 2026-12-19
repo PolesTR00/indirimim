@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T15:41:01.253Z",
+  "updated_at": "2026-12-19T15:45:59.047Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Züber Üçlü Yer Fıstığı Ezmesi Paketi",
+      "url": "https://yakaladin.com/firsat.php?id=20261219184420-3189d058",
+      "price": 413,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219184420-3189d058-k.jpg",
+      "posted_at": "2026-12-19T18:44:20+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T15:45:47.417Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T15:45:59.042Z",
+          "price": 413
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
@@ -435,6 +452,14 @@
         },
         {
           "at": "2026-12-19T15:41:01.249Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T15:45:59.042Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T15:45:59.042Z",
           "price": 10335
         }
       ]
@@ -3552,26 +3577,6 @@
           "price": 737
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LEGO Classical Sihirli Saydam Kutu 11040",
-      "url": "https://www.amazon.com.tr/dp/B0DHSCJPZD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 608,
-      "image_url": "https://cdn4.telesco.pe/file/WJjaAdSpqP3cBzS5Khdh3hJRUJxqxc3gGVulFACqstZ0cFo3DKyhyqDd4JaWGGw6_7Nj259GXwZk-u2RIS1yXcTOgH2HkZET69zwNHDIq5LacKObrRFcl__RHC7daPy_0zWKNU3VIkHH_kH7V_VBPhc8LBdQf6Qahim6Q7nA1y87FIOMWsqJiDSWDRDt-nZ5E8TGhcn_myqDBiz-6oSSEg5vd8l-ZvSTWp71YPLnouX0AI270IaCD5NcSm8-dQ8eHhZ5bt7-yt4zWA4_gRJLARnaHpC7YTFolhk6kgNbHQOxmNKnGtz_559j1S82hhfZ3lTUHrSHiwpBbNooUdTdKQ.jpg",
-      "posted_at": "2026-12-18T15:55:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T16:01:22.137Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T16:01:25.146Z",
-          "price": 608
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3589,7 +3594,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T15:40:54.725Z"
+      "added_at": "2026-12-19T15:45:51.561Z"
     },
     {
       "store": "Amazon",
@@ -3605,7 +3610,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T15:40:58.240Z"
+      "added_at": "2026-12-19T15:45:56.033Z"
     },
     {
       "store": "Amazon",
@@ -3621,7 +3626,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T15:40:54.725Z"
+      "added_at": "2026-12-19T15:45:51.561Z"
     }
   ]
 }
