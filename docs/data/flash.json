@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-19T10:35:51.188Z",
+  "updated_at": "2026-12-19T10:40:57.223Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Addis Ababa Coffee Sıcak Çikolata 1000 Gr.",
+      "url": "https://app.hb.biz/g5b3qnQ5nb7G",
+      "price": 337,
+      "image_url": "https://cdn4.telesco.pe/file/c8KwAvKYTi3276Xgs8HQEvHuue0rA73wXtgMjXmmkCK2VUulPJeUH3GFACke1xYno5hs3VBMh6kdGvMsMwXba-31-cEXJ_YDGpj7VaGPf6zWxOa-z2YdAl_ee2ZPZT3oeGcJn3aUhIUyLeV_CFlLxSOQd6BNZRaBMrYJZVQgG9bgaK9HYVvRnFPbeJAkY-SXXT1tczcP-f1om51kA4mUSSw_ifQC7c8Yg3-e0H3UNrSEELfVzwmYuoUqV2t-krXHzuo-YhsF83Pdqig5dSSqwoR1P5lerFVYMv-zFpY5bao_svmBNGuKmVf_5r8-ThNEntR5_p2q9ZB1DVpBd6mYjw.jpg",
+      "posted_at": "2026-12-19T10:37:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T10:40:54.208Z",
+      "coupon": {
+        "code": "ACIKTIK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-19T10:40:57.218Z",
+          "price": 337
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Servet Şeker İlavesiz Parçacıklı Yer Fıstığı Ezmesi…",
@@ -3408,23 +3428,6 @@
           "price": 62.31
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr. Muscle Granül Lavabo Açıcı 2li Paket",
-      "url": "https://www.amazon.com.tr/dp/B07NY42HJB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 56.64,
-      "image_url": "https://cdn4.telesco.pe/file/KsLHLGa24p4wEFA8mGQi1JO_FXNgZI0YD42zqsEjlL4IqcTY01G_lHGtHIY9esLPbkzhRV-Btk4li4T_WrSmG-4uZCkudXOv_lmlADz0uhAUCFCVw5AZNZ_zr9xuJyCyp5TZfEQNmvUw8CN6TCEJhs8ZNlF7S7phz20b25_oLeIVOXmN0N1FeMyG8SYUHJHOTUOZpQoTbCWsYr9bUFC_8hixpuQXsdxEs0HTdmEokhGLsD3VI5gYQHpxW2ShWglYvxw5YyqDBCqtEH7yDeQeWwH3XmQiTP2XuR9vI_rmC7XmqSLJzHTpXCV-RYoP7UN08uRPdcqoBhzDT_SqPutSEA.jpg",
-      "posted_at": "2026-12-18T14:48:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T14:50:56.549Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T14:50:59.564Z",
-          "price": 56.64
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3482,7 +3485,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T10:35:44.533Z"
+      "added_at": "2026-12-19T10:40:50.576Z"
     },
     {
       "store": "Amazon",
