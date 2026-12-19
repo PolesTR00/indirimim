@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T07:55:47.734Z",
+  "updated_at": "2026-12-19T08:01:24.539Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bissell Little Green 4098N Koltuk ve Halı Yıkama…",
+      "url": "https://yakaladin.com/firsat.php?id=20261214094712-2d72a3b2",
+      "price": 3499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214094712-2d72a3b2-k.jpg",
+      "posted_at": "2026-12-14T09:47:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T08:01:13.237Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:01:24.531Z",
+          "price": 3499
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Şekeroğlu 1000 gr Menengiç Kahvesi",
@@ -3411,23 +3428,6 @@
           "price": 110
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Arko Men Cool Tıraş Kremi",
-      "url": "https://www.amazon.com.tr/dp/B0CHB2QXMY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 35,
-      "image_url": "https://cdn4.telesco.pe/file/IR-WvI-R8LxMO_CsveT83y3-xe8btatbtbEytDBpnfYwQqSePpV6mV0wH-8dco_FCQnqGw3Vk0YVQB9Ul9K8qXrsUPlJ8L2qmbLmdID_s2wM2oqtrw-OlKCg8RRX9ajJT1p3H3vlp94E9A5u7mhIJVR5ORaPyaUC3Fc17nSJ509WpZjOu0DdcPTD2UpCSaPLSkba9u4inxhNBx5QE7xL8NRvr1EXnSrcmnk1K-lbDb1aGDJ1cE2hSGfxBE8GA2WaQjsQcyza5bVUvd1iQcUCs6M_f5M-A5ishDLOS7vDgiIHZyZfLEtkHoBeNbVis2temQPllTHM7dxW3aj_RwIa5A.jpg",
-      "posted_at": "2026-12-17T12:46:58+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T11:20:47.241Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T11:20:53.664Z",
-          "price": 35
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3509,7 +3509,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T07:55:41.347Z"
+      "added_at": "2026-12-19T08:01:17.434Z"
     },
     {
       "store": "Amazon",
