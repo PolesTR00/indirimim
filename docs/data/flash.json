@@ -1,6 +1,108 @@
 {
-  "updated_at": "2026-12-19T05:50:54.965Z",
+  "updated_at": "2026-12-19T05:55:49.428Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 297,
+      "image_url": "https://cdn4.telesco.pe/file/T8femMVyRy6bbd5Uph3ivenOjf1XW6Ts2WeKGabND4qJeWJiFPdbJ51nN98-XPu6gEWwZKKlJex-7DO1-s-sq8gfsGnkkdEW3lmMjOm_nA5bUMedl-gUs6zMEXPMR8l3xnc7LjQAkUdzPEG-Ovr_MUB2Hlsg1a-5OAeKuqoglqHUZ99wk3uOAvOm0XUcfUu4y9BJiaKfUeOq8Gz_e1p38xkrId9CJyVc4zX_avkCMkW_mvsT3zUcKDOqS6EDDpD8Hi3SXJ3DnCZNS-HL1r9SPgxD4uFhAVh2NUy1z2DLEuYDmPKLpPy7ET3R6V4e6bAjUpnKBUm9h7Oy1yzdGZWX3w.jpg",
+      "posted_at": "2026-12-17T12:39:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T05:55:43.101Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T05:55:49.420Z",
+          "price": 297
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Acefast Kablosuz Masaüstü Hızlı Şarj Standı 22.5W…",
+      "url": "https://yakaladin.com/firsat.php?id=20261210220001-faf41398",
+      "price": 699,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210220001-faf41398-k.jpg",
+      "posted_at": "2026-12-10T22:00:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T05:55:39.175Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T05:55:49.420Z",
+          "price": 699
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
+      "price": 1290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01-k.jpg",
+      "posted_at": "2026-12-06T12:22:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T05:55:39.175Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T05:55:49.420Z",
+          "price": 1290
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin Surge Plus 4'lü Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
+      "price": 949,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101-k.jpg",
+      "posted_at": "2026-12-05T14:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T05:55:39.175Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T05:55:49.420Z",
+          "price": 949
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Yeşil Ceket 0110468-85485",
+      "url": "https://yakaladin.com/firsat.php?id=20261204111827-9cb744b6",
+      "price": 1649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261204111827-9cb744b6-k.jpg",
+      "posted_at": "2026-12-04T11:18:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T05:55:39.175Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T05:55:49.420Z",
+          "price": 1649
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss 5 Parça İdeal Yanmaz Yapışmaz Seramik Tencere…",
+      "url": "https://yakaladin.com/firsat.php?id=20261203213802-c8f8207b",
+      "price": 3240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203213802-c8f8207b-k.jpg",
+      "posted_at": "2026-12-03T21:38:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T05:55:39.175Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T05:55:49.420Z",
+          "price": 3240
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
@@ -3326,111 +3428,6 @@
           "price": 68.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0CNTWY3VM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1399,
-      "image_url": "https://cdn4.telesco.pe/file/c1-7g-dEsSTUfcVmpPgMpMrF8E7vWHatvmNOEq63bPjOHxakQnLH6OgnYj5FKFDrtfZSmREWHNBkOqesxYPYkRpdwAACROs5AMMe8mZLKa7LkDnPDjbdu_piYoITk9ABvvadFNHcih0AbCnFMPVU3vjQqs3c84f_NSAXRmRXrX24vdKEmQTF8-JpLtNpYCHsejG7YymoFiCk3PFXe2M8TYel8rAoKni54Vy-7D3uUYDpkcUMqOHA7qplMqW8DKl474d49f9Ntlo4cT8tsKGUiZPxVJXXrHu0ppKAW1WVapav9kOXZpEXlrZTIrJzLVdO2iDCOMBBAdZlWdTu5w8adg.jpg",
-      "posted_at": "2026-12-18T11:06:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:10:54.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T11:10:57.954Z",
-          "price": 1399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0CNTT6QNP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1079,
-      "image_url": "https://cdn4.telesco.pe/file/TsO_0tR31YmXji_CQhQANDu4H-Lxnv_OFF3i6H-Px8k0XXgqgLxQWVK4sTj27QQIOLwUprXU_c94SOjK5V0AtGt-CtaXvjPFkXse9BP6slKHdDCyV94Ctzp10QtceWSAU0keQxjYiUv7wppvsoCYt5pICcuwc2t5RYemdGLhH7-lXDPPLY41YHbUSk-bUArhdcLCEOVhdR-Zd8Ih6T7NuAtFDLglZoBiXOztBGyHi7pJJpU6WSMMlcIPTyt7ElEiuxNAr6rJ7g-_gqI4oGW9FFAit2y8oKHh5cEnOCHDnByanJfJmYSZKK4sKdH275b_dZgIXOdH7oWvf7dZq6rJyA.jpg",
-      "posted_at": "2026-12-18T11:07:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:10:54.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T11:10:57.954Z",
-          "price": 1079
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mayi Tuz Ekonomik Paket",
-      "url": "https://app.hb.biz/T6715ChJhStL",
-      "price": 359,
-      "image_url": "https://cdn4.telesco.pe/file/LZ6bn9A8fvhmMJUceSfkMtuIWq-xs65ctMDijnoPer1iY-hfiuIdTUyMzMptVootHi9h_NzB_xvzRTZAkhHxA13kSlArAgtPuxEcgSDhVoahOnfuzTlAdkDDq8-vRgMk9ZB2h-ix8ZsGNxbPE7ESZXdRXh87aXqV71f7e90ZmoC2XLYZD2ROri8CdVE68_FPJr3mD_2zl4xWOlQZpxZi0trRJSTtlM6ktDLtckVpruHRQtqYKLXi4TxZoDqaaAkDTG4APIibrgIpLL2dd7pZGrglcPPXgeCSqUhYzqn3FeJZ7cB169qeuzSu3m2HK2A2wwrqaVj3bBENU6S0LcofgQ.jpg",
-      "posted_at": "2026-12-18T11:08:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:10:54.945Z",
-      "coupon": {
-        "code": "MAYI200",
-        "text": "kullanın 2 adet ekle Hepsiburada Satıcı : Mayi Tuz"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T11:10:57.954Z",
-          "price": 359
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Galatasaray Puma 2025/2026 Parçalı İç Saha Taraftar…",
-      "url": "https://sl.n11.com/n/vE9rpbd",
-      "price": 1074.99,
-      "image_url": "https://cdn4.telesco.pe/file/fZNLA591VERlZgYA4KY8hVn0ykvfAeVXDQkbFAM2TbwITzfdvXlAvJ7hPa6UEBYRJ80BHMpvgp3IaVUacc4nq9CJssk8MtqmmcIIa7NrVfpNyzXrSY2EEM6LTN8cfPwgoRjCXmOYHh_0OFxIH-hDE24pfWmcx6_s8LLDyAEcggW4q5yfvDq-hj1JiA87GQiQbylZjVVt3ACikKEV5uvTXdAIX6J2dqvSTNAvY8sLrsK5M6a-8Zsf9r9oMbm8mnpiaH8HeTH8tvRCu4mGHKsdPYBDqekhEyjCq7uo6r1W0FG7TFstMq_M9XYLu9OrFpWdWsntBXNrbT-Y33n2JqvWNw.jpg",
-      "posted_at": "2026-12-18T11:08:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:10:54.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T11:10:57.954Z",
-          "price": 1074.99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SONGMICS 2Li Set Kadife Bar Tabureleri",
-      "url": "https://www.amazon.com.tr/dp/B08D95S5D4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4959,
-      "image_url": "https://cdn4.telesco.pe/file/iYkjQVFTZPbrC4Nd4UPbNAJ5gzgKEHBucC3jHe87A5gBJNjL8-_ghtE4-p69fVVCX-3856GJDKKdaapkWuTpEYSxhI7Kg8gGphrkx9lk0h24EjuZ3GU0217vW_Oya97dn6zVGC66RASYB7tOwwDUNlOIuHeu-oESOljYxEKfkmaBntWYW2Q9ZlRd2GA3-0_r3XnzrK4n0dPyr85Z8JeBN3edW0MpIp2l2Fkb9YkQgZF_9dT_n6wsuoCjOhq3VOqQQuRG4TxEpAFMSsK6hbvlnylEURlFo1tynKgMOyTHp5KCvBo9B5wXFlTYLtrusy-pq-PHgP8VxYZYIw4AV8wejg.jpg",
-      "posted_at": "2026-12-18T10:25:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T10:31:06.919Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T10:31:09.935Z",
-          "price": 4959
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPad Air 11 inç : Liquid Retina Ekran",
-      "url": "https://www.amazon.com.tr/dp/B0GQVMC5F2?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 33953.06,
-      "image_url": "https://cdn4.telesco.pe/file/f_Ys6wE_ewwWKa2DbuCy93iulauE01m0OVBgG_Nbiiqy8KlIIkzJMOfMwnZ81PgXe4KKwmgOZaagNQCtg1vqumKf1qj_KyLFNnuy6LY0JYKqRwYOKPCdup9ecFanzyvou_uLDL-4QDB8UJxxfqXwNpcJXL_iRP1t8FACfQ5U8h_dQmnUOF1rEEtl7Ka-FsZPkRcwZvDWMLhRzZmI_fcCXnehXqbYFW2M-BwfZU2tU4umb6uRcUYQSA8bOAkhwPlo8Llh-w7YUJI7-0jSTu6YtLCwqY_KzIEMYkF88_9aLMe-HAiRVrHEARmLlt_t0dOEhOsDlucR-fZXZMF78aZH-w.jpg",
-      "posted_at": "2026-12-18T10:15:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T10:20:54.800Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T10:20:57.814Z",
-          "price": 33953.06
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3512,7 +3509,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T05:50:48.633Z"
+      "added_at": "2026-12-19T05:55:43.101Z"
     },
     {
       "store": "Amazon",
