@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-19T18:40:22.576Z",
+ "updated_at": "2026-12-19T19:37:02.738Z",
  "pp_at": null,
- "steam_at": "2026-12-19T06:50:50.650Z",
- "live_at": "2026-12-19T17:31:42.121Z",
+ "steam_at": "2026-12-19T19:36:58.826Z",
+ "live_at": "2026-12-19T19:36:59.456Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -17,6 +17,21 @@
    "src": "live",
    "regions": [
     "ALL"
+   ]
+  },
+  {
+   "id": "nintendo-us-annapurna",
+   "store": "Nintendo",
+   "kind": "sale",
+   "live": true,
+   "title": "Nintendo eShop: Annapurna indirimi",
+   "start": null,
+   "end": null,
+   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/annapurna/",
+   "src": "live",
+   "regions": [
+    "US"
    ]
   },
   {
