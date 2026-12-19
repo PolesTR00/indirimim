@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T08:40:53.535Z",
+  "updated_at": "2026-12-19T08:45:53.117Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Esmila Home 10 Adet Kadın Ayakkabı Kutusu Şeffaf…",
+      "url": "https://yakaladin.com/firsat.php?id=20261219114143-e2a12679",
+      "price": 299,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219114143-e2a12679-k.jpg",
+      "posted_at": "2026-12-19T11:41:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T08:45:42.922Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T08:45:53.110Z",
+          "price": 299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
@@ -3410,23 +3427,6 @@
           "price": 529
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Papia Familia Plus 3 Katlı Love My Home 12'li Desenli…",
-      "url": "https://www.amazon.com.tr/dp/B09Y78DLGN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 299,
-      "image_url": "https://cdn4.telesco.pe/file/SBMobjeCtM_9vaqF3kaxGzKyq2CATC7-rg4DBWSKr84K0pSiZrV8OjxNczTEm2L-hhiMVaCa35gGIntlCC-u2QeVnUfT86_BGhZYCoGETT4PLOkVnmDPhx48nPyKhoFayRpqC2ePvLSm8syV8Vhhl5MDNlheul0_0xb9A-rXXesZxDkoPGuWMCQqGfW1NN3F-y9bhH67IOCQvC9z1SaHC4IlYyfqqEK7hUFVgi2KWcKs6-DHt3GtOjJBfoaEFAq1QU4KDvcu3VHmE40ZXnvMfwNEo-PiSYMNTs-UXyeRXT7a5vcAxJJGdneJj9J9gBneuKZckpOIlSkW2nFslBWw7A.jpg",
-      "posted_at": "2026-12-18T12:05:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T12:05:52.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T12:05:55.334Z",
-          "price": 299
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3500,7 +3500,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T08:40:47.246Z"
+      "added_at": "2026-12-19T08:45:46.691Z"
     },
     {
       "store": "Amazon",
