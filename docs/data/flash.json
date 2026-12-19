@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T17:25:50.927Z",
+  "updated_at": "2026-12-19T17:31:08.663Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "S-link P300 30000 mAh Hızlı Şarj Powerbank",
+      "url": "https://yakaladin.com/firsat.php?id=20261214221906-c35e447f",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261214221906-c35e447f-k.jpg",
+      "posted_at": "2026-12-14T22:19:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T17:30:58.401Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T17:31:08.657Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Vienev 6'lı Isıya Dayanıklı Kulplu Borosilikat Cam…",
@@ -404,14 +421,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T15:16:01.382Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T15:16:01.382Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T15:20:56.388Z",
           "price": 10419
         },
@@ -641,6 +650,14 @@
         },
         {
           "at": "2026-12-19T17:25:50.920Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T17:31:08.657Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T17:31:08.657Z",
           "price": 10335
         }
       ]
@@ -3616,26 +3633,6 @@
           "price": 1100.17
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips Sonicare Kompakt Ağız Duşu",
-      "url": "https://app.hb.biz/lsWazbCH3iGG",
-      "price": 2654,
-      "image_url": "https://cdn4.telesco.pe/file/DOyvAAE0hvTCRMd4DezF_8Hnk2jHOuy66c1DAnLIrQ-r0UDKw4l_a8urpIx43O1M2Xur6u3kYFAL3jxJ3a5YP0PC3SEDgTzkWarCeAbAx8FDh8KWPLhb-Dp7ZtP7-QZjXjZq4W-PEYb4sRu4h381tHPpilrkGtWOcZXeSCbgFAPypHBxH2SWQNfwaqiKcnxhVQ4Jw_ancslBYmkmUyr1o4gbPDsV_Nmmh4qIu56oyTgFZrO2uYbSnkGH36Ui1iwTXs1P0Jw7zJ0CrNRn950SyJyxQiukHriHtUF0cK9LdCJ5fdrf71fKE5cAEe6qfvej-dXurI2jsWL8q8_oPr9AZg.jpg",
-      "posted_at": "2026-12-18T16:40:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T16:45:57.085Z",
-      "coupon": {
-        "code": "SONIC10",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T16:46:00.095Z",
-          "price": 2654
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3653,7 +3650,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T17:25:43.492Z"
+      "added_at": "2026-12-19T17:31:02.250Z"
     },
     {
       "store": "Amazon",
@@ -3669,7 +3666,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T17:25:47.906Z"
+      "added_at": "2026-12-19T17:31:05.648Z"
     },
     {
       "store": "Amazon",
@@ -3685,7 +3682,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T17:25:43.492Z"
+      "added_at": "2026-12-19T17:31:02.250Z"
     }
   ]
 }
