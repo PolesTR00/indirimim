@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T09:31:06.406Z",
+  "updated_at": "2026-12-19T09:35:47.011Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bella Maison Winter Kar Küresi",
+      "url": "https://yakaladin.com/firsat.php?id=20261219123334-32a05a30",
+      "price": 259,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219123334-32a05a30-k.jpg",
+      "posted_at": "2026-12-19T12:33:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T09:35:36.385Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T09:35:47.003Z",
+          "price": 259
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kiperin D3K2",
@@ -3405,23 +3422,6 @@
           "price": 89.99
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Galatasaray Puma 2024/2025 Deplasman Forma 77965202",
-      "url": "https://sl.n11.com/n/vE9RLkS",
-      "price": 999.99,
-      "image_url": "https://cdn4.telesco.pe/file/k4uJmOG1tk21PsnBphp3WlnFyIKC_WP9opmj3cgQVesWf4oPcldgbEMD0O5Y9K1AjBzRRrN-MRDtwyAgTIAYK5dESyWv34k4e48-S5WyjHezqgAknQ7Gyy7fmMuorDFhSdx-6w6sq3TyRUZsajHzudoNkzQSKx3K1T4ConywZK6UdwJpkkDLPZqmF0bB0JXxPFN-5amSSGDmKAKgHQNcLo-vftLnNgR_6WgsOCG8aOKCUZlf8x2aGfTrs7KMvwKgq1dLgyT5F6AB1zG_yoOcsLjKZHkmkbgIEyLZeSSKtG_9AboPvgAln5P8IAsJODMPUHsEtw9BKuhGhEqhbaMYTA.jpg",
-      "posted_at": "2026-12-18T12:53:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T12:55:48.377Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T12:55:51.385Z",
-          "price": 999.99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3495,7 +3495,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T09:30:59.751Z"
+      "added_at": "2026-12-19T09:35:40.713Z"
     },
     {
       "store": "Amazon",
