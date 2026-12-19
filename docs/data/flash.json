@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-19T11:31:17.054Z",
+  "updated_at": "2026-12-19T11:35:46.687Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal Ingenio Ceramic Renew İndüksiyon Tabanlı 3 Parça…",
+      "url": "https://www.amazon.com.tr/dp/B0DTV1SYGN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2319,
+      "image_url": "https://cdn4.telesco.pe/file/ZuFFl9QOUHAeW5fCQQ5aE4t8IQDYvUeyg1-6ANQvKSTcdTdYaRVGAwvLYtuCh5l1W0jVpN9ayXsURljLZNQdMoEWULHS5jm0rujkg6NLcezNqShdVpGCan9ohuh0CbvzUUl009HFksp7RFm0QVkRFt1O2YoOGRwAqQHbENDqOr4HxmACHwyeq9MzN0nsG9wq442A2PsZOpRQ5_HLgUCyS71854D2jyW1zy3QU4-nOKG6TZOjLXNiRCtAb3yIQO7xpjwLYC1jMJNrkcDTV_HDGN5e2YusSfnyQL_Cgtlji5XmQYiyF43fjhsYPs2CbPY1mtpuZfV6OMiZkH2WHDNOZQ.jpg",
+      "posted_at": "2026-12-19T11:32:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T11:35:43.675Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T11:35:46.683Z",
+          "price": 2319
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0CN733719?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 581,
+      "image_url": "https://cdn4.telesco.pe/file/ol4KOtTBbMCEH5TuXSaIXkvnM_mX6SBQYxiI494B9T4pBIV3bBGyS5ET4EMWBBJ6JMWu53zJ8jqIK52859mkwO4RNUPjKZ-nXVD14JxpFZsluhOBjxH38u_Xqvq_Fi-g2ha8WnWGV_Fy0QT43p3GTmALGaNr-SkwZ4KUzNWhuEGNx2Z7xJTKdIhVy3evhiG8xqqqcKVKLaXEU5WB5oujqFRBpoXUCkVY4FJmTTEdK_xg8KZl7Y8RFYV5CoYOxySWd9Cq03rY38w9R6enuuDHS4BLvnP3yV60W95-V-VQz3LaSu-shfBG-plnR74n5xWd6SVPWchsEbhR6pERe1_c2w.jpg",
+      "posted_at": "2026-12-18T15:07:29+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T11:35:40.298Z",
+      "coupon": {
+        "code": null,
+        "text": "Ürün sayfasındaki kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-19T11:35:46.682Z",
+          "price": 581
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0FRNC6BL4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 10419,
+      "image_url": "https://cdn4.telesco.pe/file/QdE1JK-Al17gzxfuqt66pMaQNeWxKLl9izX9v7Lt7jdfiQm9yWKDCGNcE_5sfCT2RAWp4A5tjJxM3cihrEy5gS025QkKtywcs7Xw9BncNehyrwfXLMwMufHLEzJwVAVjmZzCSbTokT7yOEvsui5gRvZ60XhYgLSiZvGHd298CalH6R5qvjNqPQV5y4iIx9ZtbBUq4KPep-T6Do0-3Qeq_u-eP_7fRHGF1L0LErQtds1XZKcPwezDCOE4GyKLVHPJyIPTwKafSN-4ILmMiSPJbC4hT5xfepEMQTr3IubiqAIjaLSJiKbtZ1XBBAKud7jCaEhoIEYXnzQdeoPSWkQmUg.jpg",
+      "posted_at": "2026-12-18T15:09:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T11:35:40.298Z",
+      "coupon": {
+        "code": "HERSEY1000",
+        "text": "ve Ürün sayfasındaki kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-19T11:35:46.682Z",
+          "price": 10419
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung 65 inç OLED S90F 4K Vision AI Smart TV",
@@ -646,7 +703,7 @@
       "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
       "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 1934,
-      "image_url": "https://cdn4.telesco.pe/file/s2I5m5WtxYOAcbOoOilcZ3Z9qXVv9zuJaWNgBXsfo8XGwC-_cJqsXYVk5-9A-9AbS5_jhtfJsIEoVVNzRSpJGTPXfsvoG_r20KZp9sz7CFwqZSB6-sfeoae1daqL8tV3XUwl7xAdwSIHFwvS8LH1Op-oeuJYZxMfoPAposCdKF71y9wVzHfma5p_i4Gl1-nQoXTg5sRIO_tC073YQPHRkHAlDBT7uB3nC91f8XXfI0EIKIRkAmztA9phyP6GsejPah3WpdATzSa5TUqddKUDUBUsrEqJ1l6erRU3OvXy_dLSzePcU79274pEUfFsvvsSY5uL5lBqxeI5hgcivhN3BA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/mD2ZcSdk15CGaIc5MQ7lr3Sj9K22z3OZdlGuM4tv5OsiUtMcy0pzGmdAZO2lC2ZYYfs6-4uEU4oNIjQ8pqG9AVyhznjnF0GWlzLq2mAECx67AdwRFjInG3XsLpxk0DDPa-iXdwgSuvExrBwPV0QwgUMKh-QVgFRlYs6zdsqWoLbdzH_8AT_J9Kaa6cxIbmh82k8dEQYm1ZYRZcPJF-tbBXeW8_zAUJqWALZoTcFVJsD1VSemHXslxKdfmTM5rPcM9n1qbUc3FuETGP6PNOG355bxx0DDVM4ZUvX1_z3qrJB5lrf3-y3h9PT6VmKhYnAUsfD2yHUcOJoiB0y4ayD41Q.jpg",
       "posted_at": "2026-12-18T11:46:48+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T08:24:01.674Z",
@@ -683,7 +740,7 @@
       "title": "KIOXIA TransMemory U301 32GB USB Bellek",
       "url": "https://www.amazon.com.tr/dp/B088PCYBBJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/kpaFtHlGGlkS778_hiXJKesQi4Tqrm6gRyXLELnvrrUSmPG9hZPpf6ZXTaps9F-ubTz6hyUgKu8JJjyKimC36R3lvEN6PeEBFht7JFa7R4GCFlRzDppqsOWJesSPU7frZ33PWXAcTZjE_zHBf5SNZumD_msKLpefB0NzsXuDo4iRDxvIjsfi0eYnyahL0a4DTf9hAM6XEzkSrhI-8dwabJQ94mUzF_b-B7-WUTikKMRl4xJ6y48BiAOnRE8q5y7WVNMyaEbCJfnh0yul9057Qm-WGCuekjsCbcYxFHCsdJM5N0ug_upkCfkxBErRbhRhwX-4a5DXIwmsN_bLAeBSyw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/QV6BzwpoboXzUl1rQKOFA6edXYE57wLbRxPWSb9zmhxeDb9MAeTmhBPzpmrKrFDbdf-wGX85Y9R4CuajpDRqENfBrZ8FXrAjp3G0BicaVwN_VdVRyaCUJXc7vJlNcsKRZDpyg8UIqiaxmirz8WA-HXmNLW1nK5o7fl-QbgT022Y9MIgZpovc-iJ4pAW9tsNYeTBTeG6TPnalCQ11w5cRa9fE7L4Fn7JCDjzaaY3XwX8tLElVIJ6Bf5MoNBa8W0Lf3ko2mCySZqI0-drdIhI032v4Z2Ftl0DpvgRpPdApXtEScBfVayiQfcFcxe_cbi70tpvlxNGKd1BN8uik-wdLEQ.jpg",
       "posted_at": "2026-12-18T11:48:08+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T08:20:50.891Z",
@@ -700,7 +757,7 @@
       "title": "KIOXIA TransMemory U301 128GB USB Bellek",
       "url": "https://www.amazon.com.tr/dp/B0CDX82RZY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 529,
-      "image_url": "https://cdn4.telesco.pe/file/MadypqNUUN3PxUMC1x_MD507_gf7EetDo_1yLiDLIm_o6MOOo4dPtfkY3UbxOXJr3hPOLvSAKRuyr4x26hNvh2J2YEIqGsEXxioRsc9yA0P90DR0X-SgfSYmVgZQz5kQHRDvPopbdmEpnmj7XCSqObcEOMx_qNcyQpTL8SfMbBA2ggoj7apC2pv_vFWqzurb1rC-xctndeoYKIjFGS4wvn7Otlw5l-6ZKl3Hfg93ug8xX8W2sCQLu1Nys4UIPU1FwUMs62rSP8K0RMnmOy_lamyYLCHkK9usi98X0MxQ37so5ZtIHx1iwY7js4hQ2uYV9ZFDf9ZsH-2cNDEvKkL9Yw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Oa8go49rOa5PwoFeE3HAAf_xxVn3Qtznx8ofOg-7-WEtxgujpGY_S_YFchw7rRNwDYEjN_2W2Z2JnI0fNQFvqDBXKIwURffAy25vAEQ04uiZXc4qRfmVMiwV26e31zuWYqwA2rYD7be-3cglJXFCVuJXqKWET5AFBQ59fm2OoHsXsfa9kT24AQ24bda-KG_3Jbr7Y9PbOQxN64HtC1TapIS3HQdHZ7tsxk2FIWKFFwTW6F-9epzrkwsa9IFqcwGU6sW07bM70hhEA3d1DtgchtTGnTlvGqme2EsGxPY9XEd2fUN-9WYR7bytwBnZX-m9Joml7S7iZRyPuxvkNDz_Gg.jpg",
       "posted_at": "2026-12-18T11:48:19+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T08:20:50.891Z",
@@ -3365,52 +3422,6 @@
           "price": 379
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
-      "price": 204,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95-k.jpg",
-      "posted_at": "2026-12-10T15:01:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T15:15:49.718Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T15:16:01.379Z",
-          "price": 204
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150112-726a3f62",
-      "price": 580,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150112-726a3f62-k.jpg",
-      "posted_at": "2026-12-10T15:01:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T15:15:49.718Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T15:16:01.379Z",
-          "price": 580
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150111-3137d3bd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd-k.jpg",
-      "posted_at": "2026-12-10T15:01:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T15:15:49.718Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3468,7 +3479,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T11:31:10.758Z"
+      "added_at": "2026-12-19T11:35:40.298Z"
     },
     {
       "store": "Amazon",
@@ -3477,6 +3488,14 @@
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
       "added_at": "2026-12-19T05:36:03.783Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "GIYIM750",
+      "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T11:35:43.675Z"
     }
   ]
 }
