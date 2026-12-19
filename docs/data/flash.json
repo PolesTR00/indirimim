@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T05:40:57.597Z",
+  "updated_at": "2026-12-19T05:46:13.366Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare Fındıklı Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827CZG3F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 48.33,
+      "image_url": "https://cdn4.telesco.pe/file/qr-14bjiKTKGNVR8gpdS9Gm63nUsqeoder3LIWsZ4l0EbmdndJch8ye4OCWtY_DqI4advmKeAI0rYy0vv9dK30iElz1sXz6jX9aa5f2d5_cISUXWZsDmOgRBqK850H5ULaNbnOjm1Eqv5idWCsZg7m4vVmGirHJU3qJ55C4DlgT1iv_iXfy88pdRBjxauHkIVEGvjTvRbA59eRtXOchiTmULFzoi_6badku0nU6VNXFgeIEP51cDT4yQlxtna9pw7l3doQHeHJ4e85pHlVYbTf5ltenaF6oeDyQRGqEYEO_W4ABAUhDGpC3h3g9AwAHW5OXEmr9o6em3B_X2kGi1lA.jpg",
+      "posted_at": "2026-12-19T05:42:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T05:46:10.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T05:46:13.359Z",
+          "price": 48.33
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Sıvı Performans Deterjanı Beyazlar 2145 ml",
@@ -3417,23 +3434,6 @@
           "price": 699
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Gastro 24 cm Kapaksız Tava",
-      "url": "https://yakaladin.com/firsat.php?id=20261203190329-9fdcbcf4",
-      "price": 405,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203190329-9fdcbcf4-k.jpg",
-      "posted_at": "2026-12-03T19:03:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T10:06:06.433Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T10:06:18.178Z",
-          "price": 405
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3515,7 +3515,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T05:40:51.012Z"
+      "added_at": "2026-12-19T05:46:07.049Z"
     },
     {
       "store": "Amazon",
