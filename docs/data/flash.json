@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T14:16:03.300Z",
+  "updated_at": "2026-12-19T14:21:02.938Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
+      "url": "https://yakaladin.com/firsat.php?id=20261219171615-fd4d7967",
+      "price": 10335,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219171615-fd4d7967-k.jpg",
+      "posted_at": "2026-12-19T17:16:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T14:20:52.431Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T14:21:02.930Z",
+          "price": 10335
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Preo PR-09 MC Mobil Klima 9.000 BTU",
@@ -246,6 +263,14 @@
         },
         {
           "at": "2026-12-19T14:16:03.292Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T14:21:02.930Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T14:21:02.930Z",
           "price": 10335
         }
       ]
@@ -3400,26 +3425,6 @@
           "price": 48.6
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LEGO Speed Champions Visa Cash App RB VCARB 01 F1…",
-      "url": "https://www.amazon.com.tr/dp/B0DHS9JVGJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 789,
-      "image_url": "https://cdn4.telesco.pe/file/aiNv-G2PnaeiMIJOfLLY83UuComcTHpbfNCsLGK8xa92ZqvFr2wyqdwbIQmd0qXDRQ35TuN5lo2Trre7Gz5ren5UZrJsk90dmEsDsJtQnDXKe9IRa1ghoU4Y0-Xq5OMswQNlYCZ2oY0KCplDQD2YxuJegxRxQavfT9oDu5yPjNK-B6kqRNSN-jN3vbGGxeKyb5LStt0zKjV5razJ8rUKLme7LSoRChYVS0HcpjH_S_6uXITpp075ZKBcp10edn6NFJ14ueWPZHmElk__P_6hMHoOITZM6t9pQqcO9sQhXAWHBLNzOqno-KdFgPwTatL5y2oGKC_qdTSSydP1hqP9NA.jpg",
-      "posted_at": "2026-12-18T15:54:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:55:49.818Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T15:55:52.833Z",
-          "price": 789
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3458,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:15:56.741Z"
+      "added_at": "2026-12-19T14:20:56.515Z"
     },
     {
       "store": "Amazon",
@@ -3469,7 +3474,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T14:16:00.279Z"
+      "added_at": "2026-12-19T14:20:59.916Z"
     },
     {
       "store": "Amazon",
@@ -3485,7 +3490,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:15:56.741Z"
+      "added_at": "2026-12-19T14:20:56.515Z"
     }
   ]
 }
