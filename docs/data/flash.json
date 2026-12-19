@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T07:41:16.691Z",
+  "updated_at": "2026-12-19T07:43:37.539Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kahve Dünyası Bonte Sütlü Çikolatalı Portakal…",
+      "url": "https://www.amazon.com.tr/dp/B0CN742PV8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 277.9,
+      "image_url": "https://cdn4.telesco.pe/file/aX8qojwF7xk_N6HNPeGpwMmHZW9zzqcoOSRfhDPGvafhemymo1m-MnAfbuKrNc32Hq1NSEDmIgT98FP4Z21VH9awTrYPn8n2Z_7JgYuX7YIT9CyA2t5A86LdqM2zycbnoDBMpCkZKtKEJZgC0p4EEZCq7tGI3Vkr0YxjWgOhYLoJnHUcg-rMdvMyRpbvazIXcfUA0dL3N8V5JWIX13QQ901q-id73grARXPMrfCjB2M2ylAQLK-jEBP9ttYMXxFN0g14xJl7THToelYjIg6ZSfACwLMqEwaMQfYG3miZZq-TLpDPDiJu3d8hBXvIn0u0YHB5AUyUwl9-ETsq108Jtw.jpg",
+      "posted_at": "2026-12-19T07:40:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T07:43:34.523Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T07:43:37.534Z",
+          "price": 277.9
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS Zenbook Duo UX8406CA-QL491W Dizüstü Bilgisayar",
@@ -3411,23 +3428,6 @@
           "price": 478
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Eduscho Espresso Classic Çekirdek Kahve 1 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261206123028-335195d0",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206123028-335195d0-k.jpg",
-      "posted_at": "2026-12-06T12:30:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T11:15:42.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T11:15:52.788Z",
-          "price": 664
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3509,7 +3509,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T07:41:10.118Z"
+      "added_at": "2026-12-19T07:43:31.242Z"
     },
     {
       "store": "Amazon",
