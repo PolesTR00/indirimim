@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T06:20:57.892Z",
+  "updated_at": "2026-12-19T06:25:47.922Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS Zenbook Duo UX8406CA-QL491W Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0HBCN4ZJL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 114999,
+      "image_url": "https://cdn4.telesco.pe/file/uuT_cxjDdgDKN3u2L1rqbXAlrFmb7_zhIpoVkwOO36_ZQ-ttr_z90sFEkzeqk2X-szJi8vMoPTEaVjYTxWplim7H-7zARJhOI1ngc1PT3VikbCw9OrOfTR4sQsHizm5eLr4dA0-zAKMElYDyzuiuyGWv3HVQOZOA_PnRP37vXmGS1JOt7cjiAKjFCkW22ZpLqNsyp7ruxS_ht_EqSp_luFMzb1YtlWxV5wNzoFPIBFaaL3BEZEYGwFDEw_HnO79hKO0JiPv-r2ua2gcDcjemART2Z1_A_hsRpA3DEPQNeFwOlJfNswY00PHSTn1lggGWo4ebQJBRm0TKdhV6ynNfkQ.jpg",
+      "posted_at": "2026-12-19T06:23:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-19T06:25:44.902Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T06:25:47.916Z",
+          "price": 114999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Doğu Karadeniz Dökme Çay",
@@ -3411,23 +3428,6 @@
           "price": 664
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Çok Kavrulmuş Türk Kahvesi 100 Gr",
-      "url": "https://www.amazon.com.tr/dp/B08Y9LMZR1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 68.9,
-      "image_url": "https://cdn4.telesco.pe/file/KWzsMdmQ4_gbfuW_dXtnB53dMgWnmql038VF1pUIvd7jvfGFRoVdtqeL8nTGuq2BhKFV_WbMkOnrdc55Ar0_WLQC8AWjGq50gt2J2zu1R0bYoBXqNJq1AcTz01Ffe1Z6ZE6icLrUh-GmVCR3DCXQnVCnitQl9RFsgX6kTNvBkzVMKaVeOrgl6R95LrPC0bc-8baGOxgv3NKbzFoaYZpEp36qs-ywRADm_HsrhtvSXCyrM5BVIC2fLEehtSDG-lZTepTWRs8xF4fqRLKIsripzQNwb324BvlzKNRSpB6gebZWe2nrOrYQa8WxbusSZsqtZjn7qwP2R9QkhkEeq3x1sQ.jpg",
-      "posted_at": "2026-12-18T11:06:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T11:10:54.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T11:10:57.954Z",
-          "price": 68.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3509,7 +3509,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T06:20:51.504Z"
+      "added_at": "2026-12-19T06:25:41.379Z"
     },
     {
       "store": "Amazon",
