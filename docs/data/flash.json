@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:06:27.211Z",
+  "updated_at": "2026-12-19T14:10:54.548Z",
   "deals": [
     {
       "store": "Teknosa",
@@ -222,19 +222,23 @@
       "store": "Amazon",
       "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
       "url": "https://www.amazon.com.tr/dp/B0FRNC6BL4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 10419,
-      "image_url": "https://cdn4.telesco.pe/file/QdE1JK-Al17gzxfuqt66pMaQNeWxKLl9izX9v7Lt7jdfiQm9yWKDCGNcE_5sfCT2RAWp4A5tjJxM3cihrEy5gS025QkKtywcs7Xw9BncNehyrwfXLMwMufHLEzJwVAVjmZzCSbTokT7yOEvsui5gRvZ60XhYgLSiZvGHd298CalH6R5qvjNqPQV5y4iIx9ZtbBUq4KPep-T6Do0-3Qeq_u-eP_7fRHGF1L0LErQtds1XZKcPwezDCOE4GyKLVHPJyIPTwKafSN-4ILmMiSPJbC4hT5xfepEMQTr3IubiqAIjaLSJiKbtZ1XBBAKud7jCaEhoIEYXnzQdeoPSWkQmUg.jpg",
-      "posted_at": "2026-12-18T15:09:09+00:00",
+      "price": 10335,
+      "image_url": "https://cdn4.telesco.pe/file/UwZdf-qK39GD65wtpZS_r-O53pC5ZD_6Z9t8jkyGF1PtLLCv0O1fj47Igfju6XwB0imk0dE72xruuq4UMF4G_Egq4EiqRzQ9C_FQBFQEH3koE-QiFsEZN6JlI-6uypYZ2pFlEo3XGXL21zPkonutxPZP-rc81PwnpTBBucmE7HZ7PJjX8uz8XVkmcDJGT8bL-XBTGs1bgy0RO-xJa8xytl8Y3Iky1-vjR1XyZETZD-f9rBT1V8ei-basmBPpzmVjW40mM82FxvWCQnCCF2UFDmcbvdQhSs6M0044ISXUnUpHlDXZ_PGUjy0OGHg9P5mI2dY9ggY4pjU8nYGpO2lgcQ.jpg",
+      "posted_at": "2026-12-19T14:09:32+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T11:35:40.298Z",
       "coupon": {
-        "code": "HERSEY1000",
+        "code": "KOS1000",
         "text": "ve Ürün sayfasındaki kuponu kullanın."
       },
       "history": [
         {
           "at": "2026-12-19T11:35:46.682Z",
           "price": 10419
+        },
+        {
+          "at": "2026-12-19T14:10:54.542Z",
+          "price": 10335
         }
       ]
     },
@@ -3441,7 +3445,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T14:06:20.837Z"
+      "added_at": "2026-12-19T14:10:47.929Z"
     },
     {
       "store": "Amazon",
@@ -3457,7 +3461,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T14:06:24.197Z"
+      "added_at": "2026-12-19T14:10:51.530Z"
     },
     {
       "store": "Amazon",
@@ -3466,6 +3470,14 @@
       "url": null,
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T11:40:51.783Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "KOS1000",
+      "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-19T14:10:47.929Z"
     }
   ]
 }
