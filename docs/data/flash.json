@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-19T11:05:54.169Z",
+  "updated_at": "2026-12-19T11:11:20.480Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nerf N-Serisi Agility Dart Tabancası F8629",
+      "url": "https://yakaladin.com/firsat.php?id=20261203110012-17b4f535",
+      "price": 423,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261203110012-17b4f535-k.jpg",
+      "posted_at": "2026-12-03T11:00:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T11:11:08.924Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-19T11:11:20.475Z",
+          "price": 423
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Anthony Jackson Ultra Hafif ABS Valiz",
@@ -3408,26 +3425,6 @@
           "price": 249.67
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
-      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 13419,
-      "image_url": "https://cdn4.telesco.pe/file/pP12nME3v4_HgViWcVERPN2uD7unWxypv99DCaU7rrGfxr6yc2ltgklLGiBRcspq_vmn5mV7W8jAfY0HtbbPW9_Icq0e6ZP7s7uDiy4sbsLlFIQXDcE1mVkXUPlKGwh1PNGVFF4s9hHL6aZ1M_SDCdTXhm3G-OV1D6xk4xokc0O5WMAbEsS02N6Yl11f6-BNI7Vcf6zbQG3Nq9PctZqFU62xGAf2Zqke3hZEL7y9I7NcIDCAIKVduTcTCXuzfcDU7G5Cf_i_ufplVCLmqLtaJyqUzyOggKf8rrIggHQM01YBA9VCHjUeUdAEIxA2gPrFJm0sFnB4zLps4fyTeciI4Q.jpg",
-      "posted_at": "2026-12-18T14:58:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T15:01:48.074Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-18T15:01:51.084Z",
-          "price": 13419
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3485,7 +3482,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T11:05:47.607Z"
+      "added_at": "2026-12-19T11:11:13.511Z"
     },
     {
       "store": "Amazon",
