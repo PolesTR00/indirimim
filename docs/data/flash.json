@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:51:02.958Z",
+  "updated_at": "2026-12-19T12:55:50.544Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3422,14 +3422,6 @@
   "coupons": [
     {
       "store": "Hepsiburada",
-      "code": "EĞLEN100",
-      "text": "Hepsiburada'da Oyuncaklar için 400 TL'ye 100 TL indirim kodu",
-      "url": "https://app.hb.biz/pckuHS1pxg15",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-16T12:55:49.158Z"
-    },
-    {
-      "store": "Hepsiburada",
       "code": "GLAM150",
       "text": "Kozmetik için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/QdBd0mkWuqg2",
@@ -3466,7 +3458,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T12:50:56.204Z"
+      "added_at": "2026-12-19T12:55:44.103Z"
     },
     {
       "store": "Amazon",
@@ -3482,7 +3474,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T12:50:59.934Z"
+      "added_at": "2026-12-19T12:55:47.523Z"
     },
     {
       "store": "Amazon",
