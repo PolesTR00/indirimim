@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-19T16:31:13.387Z",
+  "updated_at": "2026-12-19T16:35:46.919Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Eti Cicibebe Bebek Bisküvisi 212 Gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261219193139-34a02785",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219193139-34a02785-k.jpg",
+      "posted_at": "2026-12-19T19:31:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-19T16:35:36.698Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Bosch İngiliz Anahtarı Seti 3 Parça",
@@ -341,14 +353,6 @@
       },
       "history": [
         {
-          "at": "2026-12-19T14:25:51.908Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-19T14:25:51.908Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-19T14:31:17.915Z",
           "price": 10419
         },
@@ -578,6 +582,14 @@
         },
         {
           "at": "2026-12-19T16:31:13.379Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-19T16:35:46.911Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-19T16:35:46.911Z",
           "price": 10335
         }
       ]
@@ -3624,23 +3636,6 @@
           "price": 1185.39
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Red Bull Enerji İçeceği",
-      "url": "https://www.amazon.com.tr/dp/B0BX6CGR4S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1185.39,
-      "image_url": "https://cdn4.telesco.pe/file/XXK-lDZiYvDvfCXPhjVnJ-N40f48tmg-vvm2-7UaHq1ovUC5kfzFg0MPrI780TBMLS2FquCwyqv66g-OVC0a3s5BuyweDFKfYyt7WJ07blpFi397CCXX7KfAdTtK6PnMvjARvifseJdAPBBLgcbEvxvnSYwxLVmheF-7XNJ7YNQ_LRUpck0JLbnTbStXWNPJoof1ZFVB-3uV3p8YsvkagvvxrpvdbNlfcTWQHOAlPnfxMH76hCXIZ76_SxNnAbQgExTK5PX55dVE1WYHfcf_dI5uHeijz0qkm3hha4Usnd8UHRozYVAU8d8PTZ49BddaciE_TovEqhpcJXzAXivXJA.jpg",
-      "posted_at": "2026-12-18T16:17:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T16:20:56.595Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T16:20:59.605Z",
-          "price": 1185.39
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3658,7 +3653,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T16:31:06.913Z"
+      "added_at": "2026-12-19T16:35:40.541Z"
     },
     {
       "store": "Amazon",
@@ -3674,7 +3669,7 @@
       "text": "Amazon'da 3.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-19T16:31:10.366Z"
+      "added_at": "2026-12-19T16:35:43.897Z"
     },
     {
       "store": "Amazon",
@@ -3690,7 +3685,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T16:31:06.913Z"
+      "added_at": "2026-12-19T16:35:40.541Z"
     }
   ]
 }
