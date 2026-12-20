@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-20T18:06:25.948Z",
+  "updated_at": "2026-12-20T18:10:53.679Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Mutfaksever Meyve Ve Sebze Kurutucu",
+      "url": "https://www.amazon.com.tr/dp/B093LM2GM5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2611.55,
+      "image_url": "https://cdn4.telesco.pe/file/dOMIJbOtQsQIIOj96NeXXMb0jxFLO5j1BMuiLu4JccO19PN_qBCLBw5wVlQzMj24GCkgLk_6Nf3ojNKk0K3H3ZpazqTmEeVNyAzX97_suLziExZHeVukuFs-CW_ziSjVW1C6UM8vorhtQRgoKOszIHOza2GVQoVY2i_adHc8RQ5YuVf4nE0xh0AEYfrOEWwov-Hvt42wxcrs0fsvMEONmr8HqUM5kYCh52S2io8GuIltTlxEfIC-KDNA0FoVZB8KArzW2nZisb3woAMTPEVUBe08wQd_9mic8Nw4srHeqjiv5abFl2wZGDea5Rhg5mPF5ovyK5IobCNiv20uAGk-zg.jpg",
+      "posted_at": "2026-12-20T18:08:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T18:10:50.660Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T18:10:53.672Z",
+          "price": 2611.55
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson Big Ball Turbine Kablolu Süpürge Turbo Başlık…",
+      "url": "https://yakaladin.com/firsat.php?id=20261220210957-d5db0a67",
+      "price": 12849,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220210957-d5db0a67-k.jpg",
+      "posted_at": "2026-12-20T21:09:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T18:10:42.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T18:10:53.672Z",
+          "price": 12849
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Sleepy Sensitive Islak Bebek Havlusu 12X70",
+      "url": "https://yakaladin.com/firsat.php?id=20261220210514-10f79dac",
+      "price": 327,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220210514-10f79dac-k.jpg",
+      "posted_at": "2026-12-20T21:05:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T18:10:42.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T18:10:53.672Z",
+          "price": 327
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PANTENE Onarıcı & Koruyucu Şampuan 800 ml",
@@ -4071,57 +4122,6 @@
           "price": 95.2
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PANTENE Güç ve Parlaklık 3'ü 1 Arada Şampuan 400 ml",
-      "url": "https://www.amazon.com.tr/dp/B08F7RT8SZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 89.6,
-      "image_url": "https://cdn4.telesco.pe/file/pukTCIM_L3xrr6fYwhSgA2N_PdI49uPrQkKAdUyGxVsTjC4ZRbCz1yo7ma5Z5NEPNe9EE_HkzhYxo6Lm4LDTgBNVmUvJjsIwrpO-F7_XuK_e7-y7M0vYc1_8YHZG4dN9OBLyxQdBIIT-v942EwHjGGZOlzeBsL45Yn9iAzNN69hO-_t5H6zl1uEPuwuhrFbosLU3T2Qnq8bIJeZMhgO07xb_hUjobYSXcUIh5u5N2Cr21dRXTLIC5_QVLgCeGIJhu55HgeuZuaGU94heVE0qn8-Y8UqnB0hpry1NfUmh3hhO2fqvC3kXeYPwbra1Yu_ZK3NBTypDuunJhAtx-kIR5w.jpg",
-      "posted_at": "2026-12-19T19:10:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:15:59.647Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:16:02.660Z",
-          "price": 89.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PANTENE Dökülme Karşıtı Şampuan 400 ml",
-      "url": "https://www.amazon.com.tr/dp/B08F7SGLQ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 89.6,
-      "image_url": "https://cdn4.telesco.pe/file/tBo8gv179krAiT7QuVKE9eB8z8Sa4_aImdjgc5QQ4NejtXPUKt18HfOCzhUwii_6Q78_yAlu6yniTAkhLF59_ZcE45VVmI3nei0yAdl_5qgDXNSca6weSIw8cAsv68Nf4DuQz4g_0t9N4LX40jY-7QdvTv5WhsV0lccY6RkfPcmYr_fh3nK9kei4_TWInExnwr2A3X6k2neyTm2Rvs5KAhTRgkAhrXGYtVBZiLk0FG5uGFhgoxmO_wnrm1wtdKdQPRRZtbjhPPO5euwWHEFmWu1j9XFOWj7efqkpZ9z-gUzUEJYiKno8koK4DbDOkatHigFayksEfOVLFvFiLuA0Cg.jpg",
-      "posted_at": "2026-12-19T19:10:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:15:59.647Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:16:02.660Z",
-          "price": 89.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD…",
-      "url": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 35999,
-      "image_url": "https://cdn4.telesco.pe/file/C4NDSSezwE1K1DPcWO0RjtV_dxl40bXEXyDTQ96nDCJBu0DJgVjIy0zbWwinOF729s5ctranaZRrF7k6IxJr-5Rl46isAjNNVyKPKGtObfLxAGtNu3keApr1YVNbnmIzTna1w2UxG75-xgu53_iLoBQ_JZUIivfXnNw1oDLeSYodwXFpI7UEnKP63mjEsrP4BlhSz_RrpJhthj1mLU_9RBhPJexKmk4-RclzgFX9ids-FDiRi5EAeRN1xozz__g4xzKl8etmIF4HzEKZbGC0HLMGbIf-YpyxpBZAfrhOboqANJBA3vkJ_Lf80RntlzUHyLXtEB3vPS7UDFBL1_-40Q.jpg",
-      "posted_at": "2026-12-19T19:13:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:15:59.647Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:16:02.660Z",
-          "price": 35999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4147,7 +4147,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T18:06:19.035Z"
+      "added_at": "2026-12-20T18:10:46.986Z"
     },
     {
       "store": "Amazon",
@@ -4163,7 +4163,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T18:06:19.035Z"
+      "added_at": "2026-12-20T18:10:46.986Z"
     },
     {
       "store": "Amazon",
@@ -4171,7 +4171,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T18:06:19.035Z"
+      "added_at": "2026-12-20T18:10:46.986Z"
     },
     {
       "store": "Amazon",
@@ -4187,7 +4187,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/zWwzYjGz8JKf",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T18:06:22.932Z"
+      "added_at": "2026-12-20T18:10:50.660Z"
     }
   ]
 }
