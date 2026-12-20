@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-20T11:41:23.335Z",
+  "updated_at": "2026-12-20T11:45:55.746Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Fressi FR-HM1413 Panetta Hız Ayarlı Yeşil El Mikseri",
+      "url": "https://app.hb.biz/AwdmFfEVrIfc",
+      "price": 775,
+      "image_url": "https://cdn4.telesco.pe/file/GQspR7DNlK870BlV5ENA10hbNmmtxJevCQXXFcNzSI2SP2j5kx3c3saiWIDFBYtcxsOiaUT-fTfRAgmNNBbfFtS84LDpAtrxQoQ9GuDBFY0G1YrcfDWdclM1ZMCBLC3VGvPPuHyecuXQcN-3SFYXzFD6E9y6IAD6U5lf2vHh8nNtLBlCVEaO3U-t22Z-v8WObQfzsO9DlCZcA35oSEwNcZ-paELjoSefzKtvwAVItE9aziY5D8T-SMcx59AXRwrCnc1Vbmo0It4f3fiPuM_29FeWUyIOAG07FiTtr0vF6sY8SLXtqUnTMYk8EX7vmDilfrsaoqR2rA6_1UEzaHCM9g.jpg",
+      "posted_at": "2026-12-20T11:43:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T11:45:52.729Z",
+      "coupon": {
+        "code": "YAKALA250",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T11:45:55.740Z",
+          "price": 775
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "En Uzun Geceye Özel Fırsatlar ve Kuponlar İçin Takipte…",
+      "url": "https://publicis.link/amzn-38063-w04bnhu",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/R5WshfkUFB2aPkQWvBseUa0HYZI_y3TRfQe6XQv-VaoasS7Cnq0AOmiMzg_1bpaick4c3zQ-JI_f-t5flTncnLQn-VLRiEjqbZE637rGy4_apQG4SoYnxUzHhXMOtPMJ7j2GAK4D58ACSMtqpPUW_iaQUOR-8VykiWdDTkQfy93la7XUoLIWms64fdCK2dKZA0KobBXjKLdNYGN6bg-s0IvIW0TFShYtVXh0cVDDZeq5yHyB22maB4z70eTRB5azENMavfM84lR3P8fC2JrF1GfnC6UxdBIAJ6Q2kd-C_CywaInbCSO0lp_eLI-MaLU3WXmPMoxvcAK71fkFSiL9Yw.jpg",
+      "posted_at": "2026-12-20T11:43:46+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-20T11:45:49.460Z",
+      "coupon": {
+        "code": null,
+        "text": "Özel Fırsatlar ve Kuponlar İçin Takipte"
+      },
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Parfumia Zarif Orkide 60 Yıkama Çamaşır…",
@@ -4286,40 +4321,6 @@
           "price": 699
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
-      "url": "https://yakaladin.com/firsat.php?id=20261206122242-7c12db01",
-      "price": 1290,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261206122242-7c12db01-k.jpg",
-      "posted_at": "2026-12-06T12:22:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T05:55:39.175Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:55:49.420Z",
-          "price": 1290
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin Surge Plus 4'lü Priz",
-      "url": "https://yakaladin.com/firsat.php?id=20261205144614-c1a70101",
-      "price": 949,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261205144614-c1a70101-k.jpg",
-      "posted_at": "2026-12-05T14:46:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T05:55:39.175Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:55:49.420Z",
-          "price": 949
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4353,7 +4354,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T11:41:16.601Z"
+      "added_at": "2026-12-20T11:45:49.460Z"
     },
     {
       "store": "Amazon",
@@ -4369,7 +4370,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T11:41:16.601Z"
+      "added_at": "2026-12-20T11:45:49.460Z"
     },
     {
       "store": "Amazon",
@@ -4377,7 +4378,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T11:41:20.320Z"
+      "added_at": "2026-12-20T11:45:52.729Z"
     },
     {
       "store": "Amazon",
