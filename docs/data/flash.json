@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-20T22:15:57.984Z",
+  "updated_at": "2026-12-20T22:17:48.681Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Keramika Lemon Bliss Ege Pasta Tabağı 20 Cm 4 Parça…",
+      "url": "https://onual.com/urun/keramika-lemon-bliss-ege-pasta-tabagi-20-cm-4-parca-22089-92-p-3316676",
+      "price": 264,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000958878161.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-20T22:17:48.681Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T22:17:48.681Z",
+          "price": 264
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Avva Erkek Siyah Dik Yaka İçi Kareli Şardonlu Teknik…",
+      "url": "https://onual.com/urun/avva-erkek-siyah-dik-yaka-ici-kareli-sardonlu-teknik-kumas-regular-fit-sweatshirt-a52y1219-p-3764038",
+      "price": 658,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/04/65/65/52/IMG-5310538753365048781.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-20T22:17:48.681Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T22:17:48.681Z",
+          "price": 658
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://onual.com/urun/philips-8000-serisi-aqua-plus-kablosuz-dik-supurge-p-3187789",
+      "price": 12919,
+      "image_url": "https://m.media-amazon.com/images/I/51T9kjVKzgL._AC_SL1000_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-20T22:17:48.681Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T22:17:48.681Z",
+          "price": 12919
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge",
+      "url": "https://onual.com/urun/philips-6000-serisi-kablosuz-dikey-supurge-powercyclone-11-p-2335627",
+      "price": 8659,
+      "image_url": "https://m.media-amazon.com/images/I/515zgtRUikL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-20T22:17:48.681Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T22:17:48.681Z",
+          "price": 8659
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "King Max Cam Suyu 5 Lt -20 Derece",
@@ -236,23 +304,6 @@
         {
           "at": "2026-12-20T22:02:50.134Z",
           "price": 473
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Salomon Examotıon Gtx Erkek Outdoor Ayakkabısı…",
-      "url": "https://onual.com/urun/salomon-examotion-gtx-erkek-outdoor-ayakkabisi-l47943300-siyah-p-3764030",
-      "price": 5983,
-      "image_url": "https://m.media-amazon.com/images/I/417w3FTT-LL._AC_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:02:50.134Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:02:50.134Z",
-          "price": 5983
         }
       ]
     },
@@ -3367,57 +3418,6 @@
         {
           "at": "2026-12-19T20:55:46.586Z",
           "price": 575
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Boxerlarda İndirimlere Ek Sepette 400STAR…",
-      "url": "https://yakaladin.com/firsat.php?id=20261219233924-74879f4c",
-      "price": 84,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219233924-74879f4c-k.jpg",
-      "posted_at": "2026-12-19T23:39:24+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T20:40:41.379Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T20:40:51.384Z",
-          "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak Gece Antep Fıstıklı Bitter Çikolata 60 G",
-      "url": "https://www.amazon.com.tr/dp/B08QXFS7MM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 59.18,
-      "image_url": "https://cdn4.telesco.pe/file/Nx_9J9sRybxq_t4SUUThhDtscJ_9MrkvGK4G8DU0ZC5CzwVxuTQqRsLsK-OK_6Lip7fw2pu3xXklSBPwYN-RTr5cgEofg0KwKM4ZuX5N5pkblsKO6U6BfNVg28M1ag_NhMzYtJw-yZbHrn_3XDgnbB7S92RAxx2YI6t-j_71574__fODPwTwQDgAOvlPI5Rt8BZfwdRqSarVz_ULSfSuzHBu57fxHI9CNQ5tkK2PaKBpangwccRJuRMsojUGYttUVAC_pAm4P_GIuUfriGaBNGJVuav-_O47TkBsXeNbplfTGkfs3vkOlBmflO-qz4EzjUD4xYj5FHAC0tx5l7Tf3Q.jpg",
-      "posted_at": "2026-12-19T20:30:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T20:31:05.233Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T20:31:08.244Z",
-          "price": 59.18
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Okey Klasik 40’lı",
-      "url": "https://yakaladin.com/firsat.php?id=20261219230917-b0dfa408",
-      "price": 329,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219230917-b0dfa408-k.jpg",
-      "posted_at": "2026-12-19T23:09:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T20:20:46.359Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T20:20:56.739Z",
-          "price": 329
         }
       ]
     }
