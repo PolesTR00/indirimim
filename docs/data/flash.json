@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T17:53:15.857Z",
+  "updated_at": "2026-12-20T17:56:12.032Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY The IceFlow Twist & Flip16oz Termos Su Şişesi…",
+      "url": "https://www.amazon.com.tr/dp/B0FZVMZMB9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1299,
+      "image_url": "https://cdn4.telesco.pe/file/l5lNsFe_v9oABK0_0VNPwCnkYEfrxzHmcBPjWu9MCAdnLct3i7kuGh0qN0HjM9GFqQO_TTsfVaFsQrWFMT263KlJy1HkaE6w7fw0HQhvBF0vdJpVOwKSXklUt4Ne0lzyST06R3BMvyRshD-OSJiiv0jOZ_weWtGosQ1APowK2CbsMgFTeY7-szn-TxtwXPiEpMfzMfDVGYn2h-orQlGrmUlWhKD-XKSsZHWWdEw6UG38gM3J2XSHAp1XP8VcePVsvKyOm81xXsH6P68KL8qIUQvpyirkQ4eWutDu92YODyOlFhboOZbeT6Ps36kcXZBfqXB-DUSobLsVfbBkM1GzTQ.jpg",
+      "posted_at": "2026-12-20T17:54:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T17:56:09.014Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T17:56:12.026Z",
+          "price": 1299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Einhell 5 Parça İnce Metal Kesme Diski",
@@ -4105,23 +4122,6 @@
           "price": 96.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nivea Fresh Cherry Kadın Sprey Deodorant",
-      "url": "https://www.amazon.com.tr/dp/B08JDL95DJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 95.2,
-      "image_url": "https://cdn4.telesco.pe/file/XjRvaQYHVWq1JdJkHGu51Kz_9eKcKN5UC8TiMPqB4b_C19yYSHYP-5Zry1MHqKtr4TYL04HZ4cBgpHfeeAc9MQRi8rHNOSflX6seT_r7rk_WGj4BWZ_jGWg-03h9nJysIybA0BASLfJwkY_zaqVI4xj_CSX9qKyICS7b0pH4mPumVvRaFqWbuaPVlQXaDnecTQC-wMsm91wjT_VrXbHWqk0m9WBkT-crDUXId_Rm8nzo5ykvnUr59lmg66DFIlrwN-2z5bleDoo8HCtrF8Hb9A8BfvHm8qTPcwUiu5716Y7M7NX8PNllhwNvYNMkFctviiGLIaNSs3mDg3ZveUqGzQ.jpg",
-      "posted_at": "2026-12-19T19:14:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:15:59.647Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:16:02.660Z",
-          "price": 95.2
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4147,7 +4147,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:53:09.218Z"
+      "added_at": "2026-12-20T17:56:05.473Z"
     },
     {
       "store": "Amazon",
@@ -4163,7 +4163,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:53:09.218Z"
+      "added_at": "2026-12-20T17:56:05.473Z"
     },
     {
       "store": "Amazon",
@@ -4171,7 +4171,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:53:09.218Z"
+      "added_at": "2026-12-20T17:56:05.473Z"
     },
     {
       "store": "Amazon",
@@ -4187,7 +4187,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/zWwzYjGz8JKf",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T17:53:12.833Z"
+      "added_at": "2026-12-20T17:56:09.014Z"
     }
   ]
 }
