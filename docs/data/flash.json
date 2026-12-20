@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T06:40:56.897Z",
+  "updated_at": "2026-12-20T06:45:53.971Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Pro 3D White Advanced Luxe Glamorous White Diş…",
+      "url": "https://www.amazon.com.tr/dp/B0D4F6523X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 53.18,
+      "image_url": "https://cdn4.telesco.pe/file/s9zmNjBRf8mJbR21WWcSRiQ39WOwQWJhqp0F_cDEMYU2bgxdZiJEddPKnZ86Cn46eUvshkWunnO--OWrl_e7G92Wdii_fcSCnVuQFnJG7nM6do_vgapKEfhitc1kJAbqXxMGkKfxsnaAZE-3u73uuGMD3OgqlmE-aBO-0PAO0fxiR4MCAUId0Q7KSdyp2up7Orawolsaf8By1cLLsooWpFYfKCx_lYnDPRyU18DAvAudivKQe_eSXPevQdQSV_1fTtVpDTrP_PxuZP_XnJP_cLT3x7GE_pL_KYZdTVOx-ZFPnhZunL8jLecjFyoJ6zdfymOujK2tQBh8XZXywnu09Q.jpg",
+      "posted_at": "2026-12-20T06:43:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T06:45:50.953Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T06:45:53.965Z",
+          "price": 53.18
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası 6'lı Bitter Kaşık Çikolata",
@@ -2443,14 +2460,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T04:31:11.016Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T04:31:11.016Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T04:35:46.219Z",
           "price": 10419
         },
@@ -2680,6 +2689,14 @@
         },
         {
           "at": "2026-12-20T06:40:56.888Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T06:45:53.964Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T06:45:53.964Z",
           "price": 10335
         }
       ]
@@ -4305,7 +4322,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T06:40:50.418Z"
+      "added_at": "2026-12-20T06:45:47.527Z"
     },
     {
       "store": "Amazon",
@@ -4321,7 +4338,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T06:40:50.418Z"
+      "added_at": "2026-12-20T06:45:47.527Z"
     },
     {
       "store": "Amazon",
@@ -4337,7 +4354,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T06:40:50.418Z"
+      "added_at": "2026-12-20T06:45:47.527Z"
     }
   ]
 }
