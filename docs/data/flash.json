@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:15:55.476Z",
+  "updated_at": "2026-12-20T10:21:11.165Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -2827,14 +2827,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T08:05:59.252Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T08:05:59.252Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T08:10:51.973Z",
           "price": 10419
         },
@@ -3065,6 +3057,14 @@
         {
           "at": "2026-12-20T10:15:55.470Z",
           "price": 10335
+        },
+        {
+          "at": "2026-12-20T10:21:11.159Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T10:21:11.160Z",
+          "price": 10335
         }
       ]
     },
@@ -3233,7 +3233,7 @@
       "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION 2.809 TL /…",
       "url": "https://www.amazon.com.tr/dp/B0FKH96YTH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 2809,
-      "image_url": "https://cdn4.telesco.pe/file/DJkDeQct761NWgyODW1OOewa6qye7ITbpa8LGH2_k2VbhDntJgHJTspnAB6NVTO8MpFWU1ICSK14L8amwdJDjCTKLm4tiZOjE_iYTJ1M0y2IZMo80M5n_kvqN9F4YHrEJQwfitvBqKe0PMFlW7z2iibfyLiF0XT85xJ3CKYhN5qBpPxV-ctx6Kqm0cx2ZKu1VjnV7oQHfSX5ea4iyHA8aL-dp3LjYnE94-ySGENnO7sx0i1-pkdwWwyKh4bHj2x7P_6zm5gqW4820a5UpK01_1srLGML0i-Bp_wOkD4eepg94wx1vbHOzNEEFdP-v1GLvdZ7z4LBjKwopyCiJCWabA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/eGnO8o3GXkYMhSETvPYITObGBb01dBttzsIfnY0RR6zHdRWEvqSf71dxiiuRb2rRxeQQZ018v0KQRAkNu0CxredTCVc8soRv0iAovEPp8s2Yh_6B_zDuqhDn5ezEHHeE4Z-abCTnt4PdUOzl9ZL_Y8MLA1gLV0oI3sCn29QCUQJ-E-Qj0F0dRus1Dq2Hs4Qcps30k9X5VlxB8JFXR8WmnZEAhh8ZFj5xy2f3HjG409b-g-7oMfU2OooU9D2FZByOmmmrhTSEfzVWxLi29DibAGcLnq1Ul7rQxoW31Wdzpp-YWbRCXOvsPr8muNgH64ZSroyKM6rsR4fGOgyZu4PM8A.jpg",
       "posted_at": "2026-12-19T11:36:27+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-19T11:05:47.607Z",
@@ -4353,7 +4353,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T10:15:47.681Z"
+      "added_at": "2026-12-20T10:21:04.322Z"
     },
     {
       "store": "Amazon",
@@ -4369,7 +4369,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T10:15:47.681Z"
+      "added_at": "2026-12-20T10:21:04.322Z"
     },
     {
       "store": "Amazon",
@@ -4377,7 +4377,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T10:15:52.459Z"
+      "added_at": "2026-12-20T10:21:08.149Z"
     },
     {
       "store": "Amazon",
