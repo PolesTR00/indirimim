@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T14:36:16.994Z",
+  "updated_at": "2026-12-20T14:40:53.853Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JACK & JONES JJIGLENN JJCOLE AM 271 NOOS Kot Pantolon…",
+      "url": "https://www.amazon.com.tr/dp/B0CBVWBJCJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 958.02,
+      "image_url": "https://cdn4.telesco.pe/file/ORZa_-yu52IRzx5NdcqDvgXO_gkdFv-ruc25qZWihcrxDh3KkJLOBF_CIi5qAeCWGj0WObY9GOvkQxVtLqVZcqKR8MuYrBVi1TmRbBMJrb4ZtsdIXgMMr3xwIeChg5UtAH5qt4kx6xS3tKTCnmdTcG8YvDrKJ-90LIrsNDIrVgZ9G8Egf5yPJz_cSuy6yi1kYfFpMnsnawmCclwPS43FSC2B7CAdpaHx5L6SjMaBnfESxVv8hHh4i4eeY8OKCdmkNdXWOEVm9WLvIsOQCEfiFVsW1U_l5ZWzOjnGl_U0ZkG2ienE2Q3fty2d3yyif8qm18P9fXBRX1YMLKOXTbp0Jg.jpg",
+      "posted_at": "2026-12-20T14:38:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T14:40:50.830Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T14:40:53.845Z",
+          "price": 958.02
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJITIM JJDAVIS JJ 674 NOOS Kot Pantolon…",
@@ -4312,23 +4329,6 @@
           "price": 222
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Özvivalife Büyük 24 LED Sarjlı İşıldak 80 Saat…",
-      "url": "https://yakaladin.com/firsat.php?id=20261219111705-4aa98f84",
-      "price": 446,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219111705-4aa98f84-k.jpg",
-      "posted_at": "2026-12-19T11:17:05+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T08:20:46.701Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T08:20:57.435Z",
-          "price": 446
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4362,7 +4362,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T14:36:10.509Z"
+      "added_at": "2026-12-20T14:40:46.743Z"
     },
     {
       "store": "Amazon",
@@ -4378,7 +4378,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T14:36:10.509Z"
+      "added_at": "2026-12-20T14:40:46.743Z"
     },
     {
       "store": "Amazon",
@@ -4386,7 +4386,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T14:36:10.509Z"
+      "added_at": "2026-12-20T14:40:46.743Z"
     },
     {
       "store": "Amazon",
