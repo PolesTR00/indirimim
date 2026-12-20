@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T10:31:22.415Z",
+  "updated_at": "2026-12-20T10:35:50.734Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Çankırı Kaya Tuzu Öğütülmüş 1000 gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261220133459-bcf9c3e3",
+      "price": 60,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220133459-bcf9c3e3-k.jpg",
+      "posted_at": "2026-12-20T13:34:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T10:35:40.069Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T10:35:50.728Z",
+          "price": 60
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sirma Doğal Maden Suyu 24x200 ml",
@@ -2844,14 +2861,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T08:25:45.402Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T08:25:45.402Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T08:27:03.676Z",
           "price": 10419
         },
@@ -3081,6 +3090,14 @@
         },
         {
           "at": "2026-12-20T10:31:22.410Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T10:35:50.728Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T10:35:50.728Z",
           "price": 10335
         }
       ]
@@ -4303,23 +4320,6 @@
           "price": 118.6
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Orkid Ultra Hijyenik Ped Normal 8 Adet Ped",
-      "url": "https://www.amazon.com.tr/dp/B086DTJ69Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 41.56,
-      "image_url": "https://cdn4.telesco.pe/file/I_JLsQ2vgWFAc3m--8o3qbsP-tsRgJW1Ld8T--iCeM07FiazfX5JSG0c_b4dZwh8M4c6iR4Zw4qXd7XRWucMxPLuoQGS8fz4cMC0qgWZPa_aE3K6Ceo-RHrlxiScu5waahyyyDfGbW5xJrmxv-5Qc6kcSKC9BufY9hPECOOuLOo2N502pSSsL99QDA0yVPKKQFZP_bUHhf6eEZJ5tiTeeNyTAWl3VbrnEYz7XquYAqdJWiAE9yyogwmzjjhsxvUuU36G04pNDefE6erCuGSKynMYZqeB7JVIJtLEX0bE12fn-oBiSocTNd3X265sgwGB0eypxzQTpByI01skAZs7IQ.jpg",
-      "posted_at": "2026-12-19T05:38:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T05:40:54.576Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:40:57.590Z",
-          "price": 41.56
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4353,7 +4353,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T10:31:15.951Z"
+      "added_at": "2026-12-20T10:35:44.007Z"
     },
     {
       "store": "Amazon",
@@ -4369,7 +4369,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T10:31:15.951Z"
+      "added_at": "2026-12-20T10:35:44.007Z"
     },
     {
       "store": "Amazon",
@@ -4377,7 +4377,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T10:31:19.397Z"
+      "added_at": "2026-12-20T10:35:47.716Z"
     },
     {
       "store": "Amazon",
