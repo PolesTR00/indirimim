@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-20T14:20:54.177Z",
+  "updated_at": "2026-12-20T14:25:46.315Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tudors Erkek Relax Fit Pamuklu 2 İplik Yumuşak Dokulu…",
+      "url": "https://app.hb.biz/Xi7fTnVFfl8K",
+      "price": 510,
+      "image_url": "https://cdn4.telesco.pe/file/Ysiy-LuKhzi3ESyee07jH1wMPBdj3UKQW2d5RrAT6Ph2AGTZ_GnKBk6n4bLR1e09BBqItBjKPTWZpZus-VjSJ8mW_TWOHEAX4egnq9F8xFJIcx3mzLD5dfJU5TIJQQTU-gGot_B6wLlYhcjOv6ccb6vpTAqMw0FYTNr_61OMGTqTN2hu7moIHGq023cWLf17Sycdj9cHV4t5qXtNQQrKwsyfFH2J-Vl8g38Cbk0TgbTgRRvoNUQ-dx4IWma77w8tKWu-bcxxacTCK6ulRWuc-mVgsbedXdDMmae4gK_T58eTAfiAtTHfFGKEuWw8lN352dzPONkeR8cYeZduPXlfqQ.jpg",
+      "posted_at": "2026-12-20T14:22:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T14:25:43.293Z",
+      "coupon": {
+        "code": "SÜPER250",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T14:25:46.307Z",
+          "price": 510
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Dijital Baskül Bluetooth Vücut Analizi",
+      "url": "https://yakaladin.com/firsat.php?id=20261220172534-65f08ddd",
+      "price": 284,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220172534-65f08ddd-k.jpg",
+      "posted_at": "2026-12-20T17:25:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T14:25:36.101Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T14:25:46.307Z",
+          "price": 284
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Fressi FR-HM1413 Panetta Hız Ayarlı Yeşil El Mikseri",
@@ -4287,40 +4324,6 @@
           "price": 114999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Doğu Karadeniz Dökme Çay",
-      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 297,
-      "image_url": "https://cdn4.telesco.pe/file/T8femMVyRy6bbd5Uph3ivenOjf1XW6Ts2WeKGabND4qJeWJiFPdbJ51nN98-XPu6gEWwZKKlJex-7DO1-s-sq8gfsGnkkdEW3lmMjOm_nA5bUMedl-gUs6zMEXPMR8l3xnc7LjQAkUdzPEG-Ovr_MUB2Hlsg1a-5OAeKuqoglqHUZ99wk3uOAvOm0XUcfUu4y9BJiaKfUeOq8Gz_e1p38xkrId9CJyVc4zX_avkCMkW_mvsT3zUcKDOqS6EDDpD8Hi3SXJ3DnCZNS-HL1r9SPgxD4uFhAVh2NUy1z2DLEuYDmPKLpPy7ET3R6V4e6bAjUpnKBUm9h7Oy1yzdGZWX3w.jpg",
-      "posted_at": "2026-12-17T12:39:31+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T05:55:43.101Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:55:49.420Z",
-          "price": 297
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Acefast Kablosuz Masaüstü Hızlı Şarj Standı 22.5W…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210220001-faf41398",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210220001-faf41398-k.jpg",
-      "posted_at": "2026-12-10T22:00:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T05:55:39.175Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:55:49.420Z",
-          "price": 699
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4354,7 +4357,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T14:20:47.514Z"
+      "added_at": "2026-12-20T14:25:39.931Z"
     },
     {
       "store": "Amazon",
@@ -4370,7 +4373,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T14:20:47.514Z"
+      "added_at": "2026-12-20T14:25:39.931Z"
     },
     {
       "store": "Amazon",
@@ -4378,7 +4381,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T14:20:51.160Z"
+      "added_at": "2026-12-20T14:25:43.293Z"
     },
     {
       "store": "Amazon",
