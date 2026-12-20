@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T17:25:50.623Z",
+  "updated_at": "2026-12-20T17:35:44.842Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bissell Proheat 2X Revolution",
+      "url": "https://www.amazon.com.tr/dp/B073WY1XVL?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 10849.3,
+      "image_url": "https://cdn4.telesco.pe/file/PTtSm2pnWCs75N9-POqfBumNWfTXZc7ACWoKhH31RaGh-__s42AsdatUgYSwA6XS8Ev91dDG1lOfBwt6Rb5NS2bNaX68FKdmAB6GPSFUuO3spwzE_l7KbIdpSxlqGdTlAy0JWz3k1yF1i0rb1fCdFWR8Ds2vPmJQIF5gTGHhywOlBsPDNFjJESxJlGaikWrGbeb4UNCpdSVpk6l0pCs4sm7uRvJed5BWG3K5auqTpdbYPntb6c3YwcOAkkfMTqiwxOGr-kJW2rjuXeu7bvymqRHQKX9TMGMLCSbV1wC-HhQ7cw50e8CaObo9MIiyqXAnfTT-CZkUJg6iJtwaYS3NGQ.jpg",
+      "posted_at": "2026-12-20T17:35:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T17:35:41.822Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T17:35:44.836Z",
+          "price": 10849.3
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Preo PR-09 MC Mobil Klima 9.000 BTU",
@@ -4102,26 +4119,6 @@
           "price": 413
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
-      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 12919,
-      "image_url": "https://cdn4.telesco.pe/file/pxBWObWh64o5-ToS32GvOZtY7lD6pQk9Ks_fUv4BQSxwSfmMNfdREeTT_YblAyPDQHJpFvvwvPqh0LnnpZHg1NQ9Egd5nsieXwL813MC8b7KylFapilFbelv9nbin0OOkbsvVu68twL6wHzcdr8EzIfta9j3fvEBA9yzvW-rT6hWzoN-nr5UT8aqm1RK1Iqsigqk_9kmnS6nN80gfdRMAnHKrKPSCe_7zjAnXeFVYFVXpdczRGbrxoH-tpfaoCpBrvzJtsOz6kfLs3eSLffIMURhEqa45ZH0m236ktQi-zW0D9eAz7CwX7Y94vTs2JPrbtvsRK1kpSsuG6fzceHtwQ.jpg",
-      "posted_at": "2026-12-19T15:04:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T15:05:42.685Z",
-      "coupon": {
-        "code": "SPR1500",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-19T15:05:49.236Z",
-          "price": 12919
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4147,7 +4144,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:25:43.562Z"
+      "added_at": "2026-12-20T17:35:38.343Z"
     },
     {
       "store": "Amazon",
@@ -4163,7 +4160,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:25:43.562Z"
+      "added_at": "2026-12-20T17:35:38.343Z"
     },
     {
       "store": "Amazon",
@@ -4171,7 +4168,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:25:43.562Z"
+      "added_at": "2026-12-20T17:35:38.343Z"
     },
     {
       "store": "Amazon",
@@ -4187,7 +4184,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/zWwzYjGz8JKf",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T17:25:47.598Z"
+      "added_at": "2026-12-20T17:35:41.822Z"
     }
   ]
 }
