@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-20T15:25:45.403Z",
+  "updated_at": "2026-12-20T15:31:12.471Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dasher Akrobat Uzaktan Kumandalı Araba 6",
+      "url": "https://app.hb.biz/hcj9UKaKhUA2",
+      "price": 359,
+      "image_url": "https://cdn4.telesco.pe/file/DraZ-6yTQjQshH_N0M2Ev5o42NsqCWyqLGkC7MaaSkU2sFO5BMuxyEm22PlD-ZAMbDlVcjxvgyCTW2MUE_jvuoN3bMiIuDIEZM6M3fa6sGm7m-jB9w_ka5AnhVn4XE7UuAol5oTb64ESM4EZ801e6AFSt27A22LNMxOUSZVdr4641DvhTIuQPQrPkJp3FR1_OtCaev0VxIsJNXfEQ1MgpyaT8bM9To0z8mTScdXFJ-NznkiW16abeoSE7o3nCUp6Bko1cBDFjSdPGv364j9MBsSFBtEdUtAdISn7-SJGVEoFqEQ5GnujFzj37JjU0e_CNo5KM6QZM6dKgnU_YD3rOQ.jpg",
+      "posted_at": "2026-12-20T15:25:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:31:09.456Z",
+      "coupon": {
+        "code": "PLAY150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T15:31:12.465Z",
+          "price": 359
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Addis Ababa Coffee Sıcak Çikolata 1000 Gr.",
+      "url": "https://app.hb.biz/zVll32eSEQ5g",
+      "price": 356,
+      "image_url": "https://cdn4.telesco.pe/file/mVBTHp2Xrvg7llF3bvvRn8EpmB1js6syZ5ZlLNFY0Dac5eeMabByXIAuC4ZbKM9TfD61vw-i3_FHh6cybKJJ3exFLFaKFFDtOyTcHdXRnQ-GHlV9eYOdgBMhYAiGpJR21fp55kRF9-fgyWpKyHQbGUxK_kmti9I5GxZ-tJfBt7XAIlyRgxd7jumN9HqFMppKYMoCr6xJ_Hu7Co4fPOxkmwtbuwT_GIfUmeSgAOjUpJ505fTzxNdfaMKqpY-qC8yru8AImDpL9_IvzvdovrfbQ_YkEiIldYFOVlEGbQh-pcl1rtbIKaDLZvY2A689_5MAs-p8yEkrECrU3OANaOt_Aw.jpg",
+      "posted_at": "2026-12-20T15:26:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:31:09.456Z",
+      "coupon": {
+        "code": "NETGIDA100",
+        "text": "kullanın Hepsiburada (Satıcı : Addis Ababa Coffee"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T15:31:12.465Z",
+          "price": 356
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Wrangler Kazak Kazak Erkek",
@@ -4297,40 +4337,6 @@
           "price": 151
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Arnica GH21481 Diamond Blender Rendeli Set",
-      "url": "https://yakaladin.com/firsat.php?id=20261219130458-788dd39e",
-      "price": 2019,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219130458-788dd39e-k.jpg",
-      "posted_at": "2026-12-19T13:04:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T10:05:51.464Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:06:04.812Z",
-          "price": 2019
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig RHB 1410 B 1500 Watt 1,5 L Blender Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261219130432-da1af9de",
-      "price": 1699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219130432-da1af9de-k.jpg",
-      "posted_at": "2026-12-19T13:04:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T10:05:51.464Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:06:04.813Z",
-          "price": 1699
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4364,7 +4370,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:25:38.857Z"
+      "added_at": "2026-12-20T15:31:02.967Z"
     },
     {
       "store": "Amazon",
@@ -4380,7 +4386,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:25:38.857Z"
+      "added_at": "2026-12-20T15:31:02.967Z"
     },
     {
       "store": "Amazon",
@@ -4388,7 +4394,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:25:38.857Z"
+      "added_at": "2026-12-20T15:31:02.967Z"
     },
     {
       "store": "Amazon",
