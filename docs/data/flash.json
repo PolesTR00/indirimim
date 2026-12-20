@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-20T17:35:44.842Z",
+  "updated_at": "2026-12-20T17:40:50.638Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Süper Maylo Bambu Katkılı Kağıt Havlu 16'lı",
+      "url": "https://www.amazon.com.tr/dp/B0HD36GG68?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 199,
+      "image_url": "https://cdn4.telesco.pe/file/D_g50U1eh1jwB1LaTirydCBCccUQfP1YoscuNz_vmy9Wcmu1v757018iXIFJmmJQobF7JjlV49nygZjfQEjDyyPkwy54h15uBmNvk_b5IZUtQmlUH7i6TihkhLYqGNzLUlJrfftrAY_jomFckXFSuwCA_d01JWNIWuJgTMiKt8PD2LwKa8GCkH6MdOxYN3qtTZI5hhqFKLAfUzPSQv-aZpUCMmztFLVcnaeyUObEmKou8Ul3pSk37yiC6DhUa0Qe0-EYFiIkNHEuZ5sQ5hUzFH2xP4JGEAoNyZQkQWO_17TZoFAhmUPcsQiniq3WIsbi-X7yPBbTOJBRWrx6IVyZow.jpg",
+      "posted_at": "2026-12-20T17:36:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T17:40:47.625Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T17:40:50.633Z",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Papia BioCare Kağıt Havlu 8'lı",
+      "url": "https://www.amazon.com.tr/dp/B0F7J697GZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 139.9,
+      "image_url": "https://cdn4.telesco.pe/file/ms1eD9B7kXoBfrFCfMgYFUw_c8Qy4qx0o6KB6z7NFZrSfYg13r2HnpRDaQHI0ieUUtlUugwyNXefX_W4LlqLZFSaRz6B27lm2f80qzrEuS8x4yGVuvdbjwYiX4sC23kjJqIQt4neLo-x61ZHphiaqXLuJGchTG4xiZU6eKDshP_e31WeOtKt9XG-liWJ0UCmpzG2Sp5gMq4WcIlb7-cXLvWt8ORoitkowDckVo_CTCuTwUeTag5ACf5uzavARZmTQv2v_e7wDXWofGXwxXQlLcRfWpsPPTEzAkZ3rNgUa-ArubQBG2VDqMdbKSHs3tKbYt1NV0hP3q8Ra6-UVHHGrA.jpg",
+      "posted_at": "2026-12-20T17:36:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T17:40:47.625Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T17:40:50.633Z",
+          "price": 139.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12919,
+      "image_url": "https://cdn4.telesco.pe/file/pxBWObWh64o5-ToS32GvOZtY7lD6pQk9Ks_fUv4BQSxwSfmMNfdREeTT_YblAyPDQHJpFvvwvPqh0LnnpZHg1NQ9Egd5nsieXwL813MC8b7KylFapilFbelv9nbin0OOkbsvVu68twL6wHzcdr8EzIfta9j3fvEBA9yzvW-rT6hWzoN-nr5UT8aqm1RK1Iqsigqk_9kmnS6nN80gfdRMAnHKrKPSCe_7zjAnXeFVYFVXpdczRGbrxoH-tpfaoCpBrvzJtsOz6kfLs3eSLffIMURhEqa45ZH0m236ktQi-zW0D9eAz7CwX7Y94vTs2JPrbtvsRK1kpSsuG6fzceHtwQ.jpg",
+      "posted_at": "2026-12-19T15:04:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-20T17:40:44.201Z",
+      "coupon": {
+        "code": "SPR1500",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-20T17:40:50.633Z",
+          "price": 12919
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bissell Proheat 2X Revolution",
@@ -4065,60 +4119,6 @@
           "price": 1326
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jouis Solar Güneş Enerjili Bahçe Lambası 7 LED’li",
-      "url": "https://yakaladin.com/firsat.php?id=20261219192745-fad6d768",
-      "price": 584,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219192745-fad6d768-k.jpg",
-      "posted_at": "2026-12-19T19:27:46+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T16:31:02.714Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T16:31:13.379Z",
-          "price": 584
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "YUI M-108 Easy Chef 1300 W Stand Mikser Kırmızı",
-      "url": "https://www.amazon.com.tr/dp/B0C3HWF39L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2599,
-      "image_url": "https://cdn4.telesco.pe/file/GINZLeq4vgQaTyNWOfJsyFG-At0hBTjjFDW5Js3hJw7FL5rTnU77uRugQVAaXnRvEk8BIy89KGCwI0Qyw-m1SXNamZwwh_3KZfl-8KLDkONn0_bSByMNdzPapJXEYuJSmB3kQEDYQdTDfbHDuTwFwXhIZ2G4JvQGaWBaHZJLIFRKxPFd7DKCJOpiUYInxTlHXtHOcZUy1IvroCczXhui10a88rRmhU_yD2EGCR7M31KChRmTmI_adDsLSz3TwH8AFiPLac_un7CazF6uOXGHVJ85MYanwNObDgB4hL-dPUQFm38vvMb6uY6tl5cnIHUlJo8SNVMrpYYmUYXsV7cb0w.jpg",
-      "posted_at": "2026-12-19T16:18:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T16:20:51.345Z",
-      "coupon": {
-        "code": "MUTFAK400",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-19T16:20:57.890Z",
-          "price": 2599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Züber Üçlü Yer Fıstığı Ezmesi Paketi",
-      "url": "https://yakaladin.com/firsat.php?id=20261219184420-3189d058",
-      "price": 413,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219184420-3189d058-k.jpg",
-      "posted_at": "2026-12-19T18:44:20+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T15:45:47.417Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T15:45:59.042Z",
-          "price": 413
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4144,7 +4144,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:35:38.343Z"
+      "added_at": "2026-12-20T17:40:44.201Z"
     },
     {
       "store": "Amazon",
@@ -4160,7 +4160,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:35:38.343Z"
+      "added_at": "2026-12-20T17:40:44.201Z"
     },
     {
       "store": "Amazon",
@@ -4168,7 +4168,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:35:38.343Z"
+      "added_at": "2026-12-20T17:40:44.201Z"
     },
     {
       "store": "Amazon",
@@ -4184,7 +4184,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/zWwzYjGz8JKf",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T17:35:41.822Z"
+      "added_at": "2026-12-20T17:40:47.625Z"
     }
   ]
 }
