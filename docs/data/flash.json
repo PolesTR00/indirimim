@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T19:40:51.510Z",
+  "updated_at": "2026-12-20T19:45:56.870Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Slazenger Haunted 2 Li Set Erkek Beyaz",
+      "url": "https://yakaladin.com/firsat.php?id=20261220224503-2cea7a94",
+      "price": 580,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220224503-2cea7a94-k.jpg",
+      "posted_at": "2026-12-20T22:45:03+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T19:45:46.399Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T19:45:56.863Z",
+          "price": 580
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Maylo Puf Mendil 150'li 12 Paket",
@@ -4100,23 +4117,6 @@
           "price": 99.45
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Kadın Sprey Deodorant Black&White Invisible…",
-      "url": "https://www.amazon.com.tr/dp/B07JL4TRRN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 92.65,
-      "image_url": "https://cdn4.telesco.pe/file/BW77a5wlNvQuBMLzdw1mDQvrmhH-QOn2S7fWK4zs49QiOEhjJwl7p88elbJrd0njSdiPUYvsZAVZZejwH1gIbZ4u_eaNer7Vv85ABA9yZescpfOXJlGVOzjxRIr9tcRk6cmfU5CNjPSsLvtl5HGjmgd7vW6SG8u5SSwVASQHG7Z40KkR_YvQe6GgaXX1FLyR6yYDf-RSLQalFLxQaAwIssXsrFxNNSOMR2qDnic-8JWBFYARtJpq4DuHwmIv7-lg-WC_NS0LjKgVxgm6g75K_5KnGAQcAFEe_fNA2VSLwpYOBnjsomjCk6kxmRqu_EfZiO1yEa72p2XfwlJbNYbPLQ.jpg",
-      "posted_at": "2026-12-19T19:15:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T19:20:56.142Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T19:20:59.154Z",
-          "price": 92.65
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4142,7 +4142,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T19:40:45.130Z"
+      "added_at": "2026-12-20T19:45:50.392Z"
     },
     {
       "store": "Amazon",
@@ -4158,7 +4158,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T19:40:45.130Z"
+      "added_at": "2026-12-20T19:45:50.392Z"
     },
     {
       "store": "Amazon",
@@ -4166,7 +4166,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T19:40:45.130Z"
+      "added_at": "2026-12-20T19:45:50.392Z"
     },
     {
       "store": "Amazon",
@@ -4182,7 +4182,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/zWwzYjGz8JKf",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T19:40:48.493Z"
+      "added_at": "2026-12-20T19:45:53.851Z"
     }
   ]
 }
