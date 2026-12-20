@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T07:41:43.870Z",
+  "updated_at": "2026-12-20T07:45:54.733Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ThermoPro TP53 Dijital Termometre Higrometre İç Mekan…",
+      "url": "https://www.amazon.com.tr/dp/B079JXY1RC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 559.22,
+      "image_url": "https://cdn4.telesco.pe/file/cPs60HYRRBrj2o7eroRELkwu7SBHdeYNBQCO8KSin5VAWG3G0RH4DLVtymE03GehUvL7ocWCOv7qaGTDkm7tBIQMOR9i1koUGno3PBRoGSw51bIya-hY0e8yZol0eqtA7GOw5uF3UdP3pWDVvVfIVPPpnk7vnmPnlRVmBEoz2eFGj_B236E7GbYRuC95OKDQVHrqI1fJQXvPuexk87YNSDjmKdcIiP1Tn4wSYsoFFRFf-4ekmGg0u3wIb1o9yAB7R0t7stvQOhUbW9RprYpPekFnhh1NBkQFChTOmT-DJqAxPvpMNF6Uvbc1RWi5_QvwLXn9jlTH1oFuX8DowfgDGQ.jpg",
+      "posted_at": "2026-12-20T07:41:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T07:45:51.709Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T07:45:54.725Z",
+          "price": 559.22
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO DUPLO Peppa Pig Kamp Gezisi 10452",
@@ -2548,14 +2565,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T05:31:03.472Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T05:31:03.472Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T05:35:50.012Z",
           "price": 10419
         },
@@ -2785,6 +2794,14 @@
         },
         {
           "at": "2026-12-20T07:41:43.862Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T07:45:54.725Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T07:45:54.725Z",
           "price": 10335
         }
       ]
@@ -4308,23 +4325,6 @@
           "price": 11999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre…",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115811-a53c45e4",
-      "price": 11499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115811-a53c45e4-k.jpg",
-      "posted_at": "2026-11-27T11:58:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T19:15:56.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T19:16:09.766Z",
-          "price": 11499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4358,7 +4358,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T07:41:37.263Z"
+      "added_at": "2026-12-20T07:45:48.295Z"
     },
     {
       "store": "Amazon",
@@ -4374,7 +4374,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T07:41:37.263Z"
+      "added_at": "2026-12-20T07:45:48.295Z"
     },
     {
       "store": "Amazon",
@@ -4382,7 +4382,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T07:41:40.848Z"
+      "added_at": "2026-12-20T07:45:51.709Z"
     }
   ]
 }
