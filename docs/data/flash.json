@@ -1,6 +1,148 @@
 {
-  "updated_at": "2026-12-20T16:31:10.411Z",
+  "updated_at": "2026-12-20T16:35:52.012Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aga Konsept Ledli Gold Orjin 24",
+      "url": "https://app.hb.biz/IkcMnizN8Bg8",
+      "price": 576,
+      "image_url": "https://cdn4.telesco.pe/file/P-n70vPvI_AKt3bW7su4RGfgWNRjXiFqw3XG19x0Z8GD5lYShzqw-zxKzt0m3bWBOZHz08aBVD8DIczAP-kCP294ayrHNc1w6mKytzxWUno-VpLZBwJqX27uQB9x9z1EChfbWHV6kH3bMD7s1nq44MDK1IirzVuLaDFqHyuHE9v6QdOuIlxaUF9Uvqoe0Ky6-8R2ndDsZNfwqSCCK7ycjPgwxNP6UgVgFKNtDHOOoID8tow2DC5tWC773HgPHapPfv-Woq5oC0W49o3TnAMgmyr3ZZjbgqtRylitxmmL7Or3reE5jLLHzY7novYuFj8awjw8jLCOtxcVXmK2jDUaiQ.jpg",
+      "posted_at": "2026-12-20T16:31:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T16:35:48.994Z",
+      "coupon": {
+        "code": "DÜZEN150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 576
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA Kadın Sprey Deodorant Pearl&Beauty Fine…",
+      "url": "https://www.amazon.com.tr/dp/B0B5TNFF61?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 102,
+      "image_url": "https://cdn4.telesco.pe/file/pzwaF2W2t887A77DDFZrg68OJlknoWu97OwTOibMGzut5-nqLVibJbSQqT82gtgQmtjx08q4D7fFuUboTX3KUatnvNGbcQoR8ldIe2rmu6wLELtBLoeOHhbrYPKqZS6bPUtU4z6HA7MCyGaz0SRIdaNnOclVF9Rb194AZJxjyxslq-RBlfSXpODSGjeT_VsGyFCNQXExKkebQ0DK4hZVUiQAXRvpJ_HRZi0yvaHao7FONMiqR7RYkec7JPsy3VHXdplq7eqcR7Sbh26rKEmjvatzriuHZVSz9XgXbLdz4xveQJa0aWH4yJtxDh1KJH9Lf6n6Oi7ckhAR3cJomRnYjw.jpg",
+      "posted_at": "2026-12-20T16:32:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T16:35:48.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 102
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA Kadın Roll on Deodorant Pearl&Beauty 50 ml,72…",
+      "url": "https://www.amazon.com.tr/dp/B00C9WHINE?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 102,
+      "image_url": "https://cdn4.telesco.pe/file/nhVO8VYzWKQRLP4kxAQqKpsreUDnYYFPdWPhJBnRdOVik4N2d2VE2cx8VcJungZJfdGz5AXotjvijjEcAbphsQWtqBHOf8IhLT1xTKzOUA5dEbmC0AA52Huja3VEa_jCPqIOZ3ChHTnFjMyvkAA5jpDi5lICb8XsYp6_CqlZ6uQGJftg_MzDPhSG4kggUELh2hOhRSfKGVS-Eh_Ikia8HGiggXEb9cLyPQcuTHT3PAHS3KJAS6PCY5LX8CBdHx6H8zpQ8U1RKrK6jd3zR8r3ReZfeclgOqV_jQPJshHToIlZtb_iDjrd4cYC-cw8cMq3HMyuAnfJFcj_urVjR3N7Jw.jpg",
+      "posted_at": "2026-12-20T16:32:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T16:35:48.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 102
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nivea Men Cool Kick Fresh Sprey Deodorant 150 ml 1…",
+      "url": "https://www.amazon.com.tr/dp/B095XNHGN4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 93.5,
+      "image_url": "https://cdn4.telesco.pe/file/hPMl-XmvI2oDbiu6mtD2fM2itScaoP7rklURaMYOorHkZ0SgUBuzyuHUekPKV9Ol7JXCpFjfcZorQAdcTHCwmVbkIaFve00wBT2WN_Ur7wfCPZIXmZk5DeP9VRlNpsy7OvI4kBIIQNq8nWouTFnjH4CYAU62ZsEGfjsgFctH0FwJjB0cOUVtJ_AI88EA_VmfeY_jcDFmbDodOQJk9zQeWuB9ygxdfYWL5KGHoMmgDZgryLO9sXTu-tJQfYoGQdFGWsbdW91iu8qtQfqQnFPBjDnOuI6HtP8aAe2qjbYzu_cXh8AGIipmPYF89YepiP8I271vajPv_UGJ5VQ7WUFgOw.jpg",
+      "posted_at": "2026-12-20T16:33:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T16:35:48.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 93.5
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA MEN Erkek Roll on Deodorant Deep Darkwood 50…",
+      "url": "https://www.amazon.com.tr/dp/B0859YG5S4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 102,
+      "image_url": "https://cdn4.telesco.pe/file/hnIvRUUqqvM_sd3F4QZs48XlBYyqIESzrwNBLQCEfEb6OL73ZOa4p-PeyoC5hslE2ozHhbqlJFHJ_YPcY0UetfTwKvyZyw7sTharCr9qaMe1cpfMGR9YXf7qrlA-bVvMXR30rgJoz6GItQSwxXUbR_o4mTPirjbge4VAGebYPP3Ruxr1tD78QFl7soVAY2UCxHDqzZXOPg9UzDoRiUTEgs2j4Dh0edXe4XQKLONtQRWfFHBuprJkya1lNDAn1UG5hMLUl-KkAIMVy7mxXEPxJU00Rp83Jxe-4lJV5_-MfFES6sLRSt5OWT9SUiDqFMSeC-OV60fn64zM0hmv3hOKhA.jpg",
+      "posted_at": "2026-12-20T16:33:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T16:35:48.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 102
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA Men Erkek Roll On Deodorant Black&White…",
+      "url": "https://www.amazon.com.tr/dp/B0B21WYLJW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 102,
+      "image_url": "https://cdn4.telesco.pe/file/OVuACQh-7tCy228jk27WscYGrsfbjhexvFu9SNXnChGoaOc0cE3HQ_jYmexfI7SQ1LgCoheikJPz338ZlqmvI8xxY7pTomTGIURj9oP_fa0UBcKc08vuYOMORmjmA82p_ebNgHOZvZ74DKJwpLeoHk54R-jL4udolTHPfBZVLEiXsygd6Xmb6fkq_zLa0YyWe-iOU95qcA1rtwD8HEMiGP46B8OZ-CGaMJWf3oRM8eZ70zdyWAIOa-yNVeWKrlAQQWyLe7wTmjl5ei5A_UtzuNwOOHOvq9GT97IuEJqT_-z6ybMIlAtO0a3gYZJzFuABujEpUZYeostaX8Qogok3dQ.jpg",
+      "posted_at": "2026-12-20T16:34:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T16:35:48.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 102
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA Men Erkek Sprey Deodorant Deep Beat 150ml",
+      "url": "https://www.amazon.com.tr/dp/B0CNTJTTW9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 102,
+      "image_url": "https://cdn4.telesco.pe/file/AmzyK45kSfZDIY9s6oWrxVU_dVR71lli8UFM9JIGKWaufYw9tr6V-KAqgwfWb39ZzfCrqmCDolOlWpIJTORU8qpi8CI172lbKD2C-XrRMvpFbgMQa-3M0ev-zYmN6FpTEXNiHopYowAA39eCmWIFiE6T579WnoEY9j6z_AbMyNwCfaXw955xyMhmtI5LYPrCmdKIOU4_fsDcoPniPRcgge8HAa6uBQCOoNJamew4SY4-Pg6FF-dNvf283JFgDtev1536M-_v1IAf5-LpaYr455h-9MX50ar0xr_TpSpRHbC55mbFZAO3g64oAC7xGNZzrCKhQQYv52eCC71_7HGBGQ.jpg",
+      "posted_at": "2026-12-20T16:35:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T16:35:48.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 102
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0FRNC6BL4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 10335,
+      "image_url": "https://cdn4.telesco.pe/file/IF8Y4-g60MNX3UKQgBxdGq1W6oCUDXObN-bEp4jPav8aC6Kf6V4B4AWXpOvS_eTr3uPSJO4NAGIGYQUeyeYNAOhXUKxIXRvs_sQwC1oRHj8uCn3WP5eTA5-usEvXOUzH3npkfOK_6FbTJbXw6GcprbF2RSoNMzCbr47cRf2AHVW5Upc-xmQ56a19_z07T9ky_mtKc3i4rAnJc1dNzg0KY9tMqUxSRF266LdI3az2QkcRVgk14LFqEAVG0nviQrE7LotqTP6UG4apX-XJgf2fWOFUe5Nldkin28uIJXgwWmEbWt3VeYsXTj4lPMF51MQOw-jQfpywvLK4ivmaNozyAg.jpg",
+      "posted_at": "2026-12-19T14:09:32+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-20T16:35:45.272Z",
+      "coupon": {
+        "code": "KOS1000",
+        "text": "ve Ürün sayfasındaki kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-20T16:35:52.006Z",
+          "price": 10335
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Çaykur Rize Turist Çay 1000 gr",
@@ -3985,135 +4127,6 @@
           "price": 403
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestle Çikolata Gevrek Sepette 4al3Öde",
-      "url": "https://www.amazon.com.tr/promotion/psp/A22EEFVJ1V5JHW?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/Diz6zLzJI4ubysJZoVjsZmKAZR8C1AS6supmmGAuC7wt2SdRp4cXdhJBac0GqtA4w9H-1464lkqoGdpfWqrJdo_B7sEXlF8X4cx4drtwmzstavqxvQXYPQB-rnwfruJPqYLlot4XUMSgFZdOr6scfA2e-pXbvHIedCObqMo5gpouWBFxccDP4NE5obtQbk23HFNsyXZMrL5xs-bq8tFVjJVsjg3lS28yEarqTKDF8Oh2n-cu0q-AUt5eBPu94ou5MK7DMes83Fdaxy4aqqvf1SVD_dMrGhzSyf0BAfZKX8R53S9FeyD9m621zUDUr9N4thbyY3zMDt1Fd1CAlDyBuw.jpg",
-      "posted_at": "2026-12-18T15:15:26+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T11:55:38.385Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé 1927 Bitter Gofret",
-      "url": "https://www.amazon.com.tr/dp/B0BYDM76J2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 166,
-      "image_url": "https://cdn4.telesco.pe/file/vx4lqs3kUyIhjf1a61sAn609sd-v0IbYE8M7ayA8YVkWIfe45TdyllBJbc3GQc1DFkcbGo652EY2AjgxOkBo8OUSMlVdli3qPi2oBbAficEyeE0t-wWSigL1hySgXXiSuKXLQXfdvwVoAiol10NwKbp2Z6GGqDPbIjheIyZMpqNZOQO51-XrlZSw-IqbDuwWSxeFsEA-wiLOVn7_FMDs3WEXiNefPe9WhB3PDQ_d5t3TCuYAxODzD_hmyXsn0S7C2HrW5bKtDI8Hojwqe3vcDjbbljpXU7oOIgbiuX7G3_dHb_N_fFySR86svqetyZ7mTjSLHFY802RFBm_YqYNwDg.jpg",
-      "posted_at": "2026-12-18T15:18:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T11:51:18.525Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T11:51:24.942Z",
-          "price": 166
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Siveno Doğal Bebek Çamaşır Sabunu 1000 ml X2 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150130-a0cc7dcc",
-      "price": 379,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150130-a0cc7dcc-k.jpg",
-      "posted_at": "2026-12-10T15:01:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T11:45:45.044Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T11:45:56.908Z",
-          "price": 379
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150114-76779f95",
-      "price": 204,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150114-76779f95-k.jpg",
-      "posted_at": "2026-12-10T15:01:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T11:40:47.721Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T11:40:58.148Z",
-          "price": 204
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gillette Mach3 Charcoal Tıraş Makinesi ve Yedek Bıçağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150112-726a3f62",
-      "price": 580,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150112-726a3f62-k.jpg",
-      "posted_at": "2026-12-10T15:01:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T11:40:47.721Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T11:40:58.148Z",
-          "price": 580
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Rüzgar Geçirmez Hafif Standart…",
-      "url": "https://yakaladin.com/firsat.php?id=20261210150111-3137d3bd",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261210150111-3137d3bd-k.jpg",
-      "posted_at": "2026-12-10T15:01:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T11:40:47.721Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal Ingenio Ceramic Renew İndüksiyon Tabanlı 3 Parça…",
-      "url": "https://www.amazon.com.tr/dp/B0DTV1SYGN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2319,
-      "image_url": "https://cdn4.telesco.pe/file/ZuFFl9QOUHAeW5fCQQ5aE4t8IQDYvUeyg1-6ANQvKSTcdTdYaRVGAwvLYtuCh5l1W0jVpN9ayXsURljLZNQdMoEWULHS5jm0rujkg6NLcezNqShdVpGCan9ohuh0CbvzUUl009HFksp7RFm0QVkRFt1O2YoOGRwAqQHbENDqOr4HxmACHwyeq9MzN0nsG9wq442A2PsZOpRQ5_HLgUCyS71854D2jyW1zy3QU4-nOKG6TZOjLXNiRCtAb3yIQO7xpjwLYC1jMJNrkcDTV_HDGN5e2YusSfnyQL_Cgtlji5XmQYiyF43fjhsYPs2CbPY1mtpuZfV6OMiZkH2WHDNOZQ.jpg",
-      "posted_at": "2026-12-19T11:32:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T11:35:43.675Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T11:35:46.683Z",
-          "price": 2319
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0CN733719?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 581,
-      "image_url": "https://cdn4.telesco.pe/file/hnMWAvIvEXe22SMJG_f1kjYn2K9Gvfbx___fTifpgOeuK6HJzXxXd9umZ3lQOBt_hKQ1fmuC-RBl3ms8Mq5bmLSYGOI8mwrz7gjAhCly-dlYyaVNUUjIzN4Lhec2SKMbd5xFMwcDV6jV2jLQh_yXbgGe_1rCK0dSfa54Q3xP4s2wSXCfB8zdIZW_OxrMgW0BNC2R-Gb3s_eOKT9-sWKKjI9TeEPiucFkvkadvXf0hvWh3aMyPP6sXLfWXAqqVswmN2HeySUvlfMBij_eNm7AV9lvz29NGywg8HqenuPnRsOtoBcuqD4rf9bUGwGKGK30CEpbvgYza0NWarT1ht1lGQ.jpg",
-      "posted_at": "2026-12-18T15:07:29+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T11:35:40.298Z",
-      "coupon": {
-        "code": null,
-        "text": "Ürün sayfasındaki kuponu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-19T11:35:46.682Z",
-          "price": 581
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4147,7 +4160,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T16:31:03.540Z"
+      "added_at": "2026-12-20T16:35:45.272Z"
     },
     {
       "store": "Amazon",
@@ -4163,7 +4176,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T16:31:03.540Z"
+      "added_at": "2026-12-20T16:35:45.272Z"
     },
     {
       "store": "Amazon",
@@ -4171,7 +4184,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T16:31:03.540Z"
+      "added_at": "2026-12-20T16:35:45.272Z"
     },
     {
       "store": "Amazon",
