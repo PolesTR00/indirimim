@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-20T15:51:21.652Z",
+  "updated_at": "2026-12-20T15:55:54.070Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "LEGO City İtfaiye Kurtarma Teknesi 60373",
+      "url": "https://app.hb.biz/aqKSvQCMbdG7",
+      "price": 588,
+      "image_url": "https://cdn4.telesco.pe/file/oZAIx7YMh9NaNnPnl1wRpqZ0z-wfExi1BV8htBFEBOVK9NkhM50MjPlVP8sb3j5pWEZS5ejhqKT664xxMkV46bCOS20YMydtujZ_ZQf_oeZgPYbXBvSwtQ3yearIUyh4KEURCA9X1_d6RzkXemzE-1aYUNE_ui3MaIA2bSYNRXf5s0it4dvp78GAe66d3sE_8eMtxdnO_fyJT7DLhlI1b9S6o_AqZArqascQ_SsAhJ6wNPOUUIbzVMNZ8j8fYavikQ8thJSoOY7RYBu8y8Vk4-tv-cp_Kw94KqQP930xfF29FA3m0lQ53_5Ovm4H0yda7aedldUxMQ3F7M1Cu4iIsg.jpg",
+      "posted_at": "2026-12-20T15:52:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:55:51.044Z",
+      "coupon": {
+        "code": "PLAY150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T15:55:54.062Z",
+          "price": 588
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 g",
+      "url": "https://yakaladin.com/firsat.php?id=20261219132435-57fce7bd",
+      "price": 151,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219132435-57fce7bd-k.jpg",
+      "posted_at": "2026-12-19T13:24:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T15:55:41.165Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T15:55:54.062Z",
+          "price": 151
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Ces Kuruyemiş Siirt Fıstığı 1 kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261219132231-12192647",
+      "price": 614,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219132231-12192647-k.jpg",
+      "posted_at": "2026-12-19T13:22:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T15:55:41.165Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T15:55:54.062Z",
+          "price": 614
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "BEE'O 500 Gr Çam Balı Ham Bal Türkiye Menşeli Doğal ve…",
@@ -4292,57 +4346,6 @@
           "price": 329
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ibanez GSR206B-WNF GSR Serisi 6 Telli Bas Gitar",
-      "url": "https://www.amazon.com.tr/dp/B00KRI399E?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 26143.2,
-      "image_url": "https://cdn4.telesco.pe/file/mwLGVDJui1GeXuHQ2iW4I2dFf_KvIwlot_C3Ox8YYp26uxvT2-TBy-N7EZ0uAq953Y8L1B8F3P4Yf0mh6O9TXxUbX9VdCD68UICOUb0DtUfQt2Pe69h89WghQGqwaW1rYhDntX6B8WRBAQBeA0BRfPHj_x83IrkXk8Z7ENcCLU1rBQCUFWicGcMWBgmdDy_n8R9Sk1bRXcocq5J0qSgP-dA3riAqKFOJnZo3EtKAKgXGZty2hNve293MD5WzgxBVB0GzoNzAG-P97OT3Hg_TQiki2XAunfOIT-9bVHWNevJBt2LoPHwrtZXMrPuPylYa5qtild6JMcUe3Oxba8p6UA.jpg",
-      "posted_at": "2026-12-19T10:29:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T10:31:23.647Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:31:26.658Z",
-          "price": 26143.2
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Addis Ababa Coffee Sıcak Çikolata 1000 Gr.",
-      "url": "https://yakaladin.com/firsat.php?id=20261219132847-4fc47bb0",
-      "price": 356,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219132847-4fc47bb0-k.jpg",
-      "posted_at": "2026-12-19T13:28:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T10:31:15.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:31:26.658Z",
-          "price": 356
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mayi Tuz Ekonomik Paket",
-      "url": "https://yakaladin.com/firsat.php?id=20261219132736-ba280371",
-      "price": 440,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219132736-ba280371-k.jpg",
-      "posted_at": "2026-12-19T13:27:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T10:31:15.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:31:26.658Z",
-          "price": 440
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4376,7 +4379,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:51:15.116Z"
+      "added_at": "2026-12-20T15:55:45.454Z"
     },
     {
       "store": "Amazon",
@@ -4392,7 +4395,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:51:15.116Z"
+      "added_at": "2026-12-20T15:55:45.454Z"
     },
     {
       "store": "Amazon",
@@ -4400,7 +4403,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:51:15.116Z"
+      "added_at": "2026-12-20T15:55:45.454Z"
     },
     {
       "store": "Amazon",
