@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-20T10:25:44.518Z",
+  "updated_at": "2026-12-20T10:31:22.415Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sirma Doğal Maden Suyu 24x200 ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261220133011-35ed1fa4",
+      "price": 6,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220133011-35ed1fa4-k.jpg",
+      "posted_at": "2026-12-20T13:30:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T10:31:11.774Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T10:31:22.410Z",
+          "price": 6
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Koza İç Giyim Erkek Pamuklu Uzun Kollu Ekose Desenli…",
@@ -2827,14 +2844,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T08:20:59.429Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T08:20:59.429Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T08:25:45.402Z",
           "price": 10419
         },
@@ -3064,6 +3073,14 @@
         },
         {
           "at": "2026-12-20T10:25:44.512Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T10:31:22.410Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T10:31:22.410Z",
           "price": 10335
         }
       ]
@@ -4303,23 +4320,6 @@
           "price": 41.56
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gillette Venus Simply Venus 2 Kullan At Kadın Tıraş…",
-      "url": "https://www.amazon.com.tr/dp/B07L7S47XH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 55.6,
-      "image_url": "https://cdn4.telesco.pe/file/nkPsm0-q_QBlLoInVeAtYpRYisPPXvBlceaklVEhuN1pR_B29ASvF8xTgn9tGMPvZUA9c8mu5RH3PW32Wxxbfxa7bltmnnbkRpEYI5QVzx-pg47-TzbEO3DNN9nsefAILxsBfIUrSHQlcosww-3kHJu-yqNLkJlMWeVyBKbXJh_E_KPP3PL2otTiaLRQvnPuAzjBlsBZjBfM9X861G_sKWY-RnFasMRszQh96K6NE7e1A-bePkUm3c_DSLLeP4s0kP97O4DKi9r9zyy6RxZWpsUypCtfHiyUt1mqThNN824-uQ1QtReHfdlJkG9WGyK_QdIvg-9HLWnF45cJsmf-Wg.jpg",
-      "posted_at": "2026-12-19T05:39:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T05:40:54.576Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:40:57.590Z",
-          "price": 55.6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4353,7 +4353,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T10:25:38.148Z"
+      "added_at": "2026-12-20T10:31:15.951Z"
     },
     {
       "store": "Amazon",
@@ -4369,7 +4369,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T10:25:38.148Z"
+      "added_at": "2026-12-20T10:31:15.951Z"
     },
     {
       "store": "Amazon",
@@ -4377,7 +4377,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T10:25:41.498Z"
+      "added_at": "2026-12-20T10:31:19.397Z"
     },
     {
       "store": "Amazon",
