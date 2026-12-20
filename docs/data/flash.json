@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-20T08:40:53.303Z",
+  "updated_at": "2026-12-20T08:45:53.083Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Grundig RHB 1410 B 1500 Watt 1,5 L Blender Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261220114446-961043cc",
+      "price": 1599,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220114446-961043cc-k.jpg",
+      "posted_at": "2026-12-20T11:44:46+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T08:45:42.689Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T08:45:53.077Z",
+          "price": 1599
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Orta Kavrulmuş Türk Kahvesi 300 gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261220114235-b9a0f58e",
+      "price": 186,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220114235-b9a0f58e-k.jpg",
+      "posted_at": "2026-12-20T11:42:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T08:45:42.689Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T08:45:53.077Z",
+          "price": 186
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ThermoPro TP53 Dijital Termometre Higrometre İç Mekan…",
@@ -2565,14 +2599,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T06:31:05.984Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T06:31:05.984Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T06:35:49.652Z",
           "price": 10419
         },
@@ -2802,6 +2828,14 @@
         },
         {
           "at": "2026-12-20T08:40:53.296Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T08:45:53.077Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T08:45:53.077Z",
           "price": 10335
         }
       ]
@@ -4296,35 +4330,6 @@
           "price": 689
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp 70x70 cm Alüminyum Katlanır Kamp Masası",
-      "url": "https://yakaladin.com/firsat.php?id=20261127141054-584f7d29",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127141054-584f7d29-k.jpg",
-      "posted_at": "2026-11-27T14:10:54+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T19:20:53.320Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ninja Detect Blendsense Power Blender Mutfak Sistemi",
-      "url": "https://yakaladin.com/firsat.php?id=20261127115812-a0d3e8d5",
-      "price": 11999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127115812-a0d3e8d5-k.jpg",
-      "posted_at": "2026-11-27T11:58:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T19:15:56.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T19:16:09.766Z",
-          "price": 11999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4358,7 +4363,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T08:40:47.038Z"
+      "added_at": "2026-12-20T08:45:46.724Z"
     },
     {
       "store": "Amazon",
@@ -4374,7 +4379,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T08:40:47.038Z"
+      "added_at": "2026-12-20T08:45:46.724Z"
     },
     {
       "store": "Amazon",
@@ -4382,7 +4387,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T08:40:50.283Z"
+      "added_at": "2026-12-20T08:45:50.066Z"
     },
     {
       "store": "Amazon",
