@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-20T15:55:54.070Z",
+  "updated_at": "2026-12-20T16:00:01.329Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Dankek Mini Çilekli Tart",
+      "url": "https://www.amazon.com.tr/dp/B0827D3XN2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 48.6,
+      "image_url": "https://cdn4.telesco.pe/file/Z5iCk3ai73sKbwuJeCwxMFq63GgOXkgxFWgEK8eAIGQevieMAMzhILIjzmCzzSD0kDi3sRJB8UUgFtqOV9wv-U2mhzkUiXic2e1VRUjtjNpfd1ep01xciQZQQ-mmotghNK9phcfUKXtQdojTZAzsY6kch5tJJDM0ZWfDtG9nRW4xOos_uix221ZJkvPXByhH8GIdhpvZcs4XFQ9MSwugZAmBEqiG41WxZS0CqkvjzHHYQwkMW8XXQtOlojnqAzcFL6_fIFJpjUX-BYbQS4xpd1lkdNQDaitVVaMjWIMAfyOisHut5RrwcXxoPddCXYIPE8a-RGBQS74mpI_7iHs_jg.jpg",
+      "posted_at": "2026-12-20T15:56:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:59:58.312Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T16:00:01.323Z",
+          "price": 48.6
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
+      "url": "https://app.hb.biz/WSnUIUUGciZ6",
+      "price": 397,
+      "image_url": "https://cdn4.telesco.pe/file/glKTxBcD0p15oJ79fVDV8LLwwf7xHq8vy30Ir73zdk37uX62eFP1lq4h-gTCPQkrPAgFiMD-_JCDlExu2xYj_v0uzR0eQw-NI42veSXEGpI6q-wCGOWt7iwYiae7Ry-AEF_6SCmEyTyJYeTgVmo51kelzZsKG-WemUKY84uD_B8Xilv3MTCzaDcWCCBbTe9IfsqKl8FyA4rbXbcZR2eCIgASbtOgVJnH24qM3Xl_STaYMKvyd3lig9x5x-Xol7us2xuybj-rnVJPrZiLJW_eM-h8hdL-2Jwud_J9LxnZmEVodf-L-wEIruH_fwy94HzeAIM7LwdR2HhFOkEq0NBgJg.jpg",
+      "posted_at": "2026-12-20T15:58:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:59:58.312Z",
+      "coupon": {
+        "code": "DUZEN150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-20T16:00:01.323Z",
+          "price": 397
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "LEGO City İtfaiye Kurtarma Teknesi 60373",
@@ -4309,43 +4346,6 @@
           "price": 158
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Uni Baby Şampuan Sensitive 200 ml",
-      "url": "https://www.amazon.com.tr/dp/B0HC3T5RYV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49.9,
-      "image_url": "https://cdn4.telesco.pe/file/p_FUfhuXspSucteNi4nkjiCvtHWU8HlTlBniYH0602XVPhWTyurRzj4K7WOmIM_EtECN_0-Vqo09-Bfovd46PPKU0aR6J_o0ZktyJJj_2riMpdl4C52Z01TIBf0cN9CrCyqfWaY7sAy5VNWgRJPOLs1svR472YBA8-Nbt0A4Eh-WZR5cnuwQwJ44Be9bNLTN5se3-yls-oXw9hR8PD5tZmx4xz0V6voEqffUonJDlwxuQSMibxgontHu9lQVLwlmjg4DECtOj-Hv_Tl8LsUs24cHLS93JN8vSHbCGondPDXn-hmqFJUX_T8L7U9LuZI605loXU_9kVKTcO2zBrGbfw.jpg",
-      "posted_at": "2026-12-19T10:25:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T10:31:23.647Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:31:26.658Z",
-          "price": 49.9
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
-      "url": "https://app.hb.biz/ZlZ1IY0eoPFq",
-      "price": 329,
-      "image_url": "https://cdn4.telesco.pe/file/szFtKDVLacbckcpOYkuFMRlEacFxKmEfe6aeriN6B764I_wvmG_HnPmdiqSxtXtS0ZKqHvJNbPt2Evx3NgHSk1HHoxI3ZQo1owOGIdvDzS3fbzzD29Dib3iG4_wO4RvtUDFS9wsVoNSJhlE2i9t9fHARa2MV9lEAlbMHjP91wLWSGj9q4mN-HbwhU8mO5a05GUAxv4AvEiec96wR9QLF7zpuZd3QACExv0r16gLxIAPG7UNOOpOTaW6_OHEkM4N-erp-bPG3dkS5GIV0J8vJUlrQeAY3pihwXA7r3NG6aZZ58vWRXjBx239dnT2fWHaP8uARJDjjD6JdPzIayu8YzQ.jpg",
-      "posted_at": "2026-12-19T10:27:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-19T10:31:23.647Z",
-      "coupon": {
-        "code": "ACIKTIK100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-19T10:31:26.658Z",
-          "price": 329
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4379,7 +4379,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:55:45.454Z"
+      "added_at": "2026-12-20T15:59:54.836Z"
     },
     {
       "store": "Amazon",
@@ -4395,7 +4395,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:55:45.454Z"
+      "added_at": "2026-12-20T15:59:54.836Z"
     },
     {
       "store": "Amazon",
@@ -4403,7 +4403,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:55:45.454Z"
+      "added_at": "2026-12-20T15:59:54.836Z"
     },
     {
       "store": "Amazon",
