@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-20T08:45:53.083Z",
+  "updated_at": "2026-12-20T08:50:59.711Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Pro 3D White Advanced Luxe Glamorous White Diş…",
+      "url": "https://www.amazon.com.tr/dp/B0D4F6523X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 53,
+      "image_url": "https://cdn4.telesco.pe/file/NrHv8sp9ZzjeGhRpNM31DHOTn4B5PsO6EmOQ3N1I_rYtE4y0wpBGlm-P5B6YmKVpiBlF3vguQQL4pMXf_dUC_Fh8p16G-xX8zpYtC8SskdynpsSzy1RVpCdwGhOU5_ayY7ROtxzigr6L9S56ecd7eP24b_azbb7ivQSZqnpfLCyFe1Fkm-HjtaPa8Rssjg9Ot9fkkIShkMSoVqos2n0kUPQFfTU01MoFOP40CIWeHOOv3qbTTloRXj6OyZyqqZeXQO8CWLxzmww8_XjCJEiGg3wUGFi_RcORxMIctU7iV6hcYVPOrtLj4U5gZD1itxqvEVczL1tFjMfCQ3hppkbvKQ.jpg",
+      "posted_at": "2026-12-20T08:46:13+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-20T08:50:53.271Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T08:50:59.705Z",
+          "price": 53
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Go Toys Go Track Esnek Yarış-Aksiyon Pisti 4.5 mt",
+      "url": "https://yakaladin.com/firsat.php?id=20261220115023-73229f50",
+      "price": 196,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220115023-73229f50-k.jpg",
+      "posted_at": "2026-12-20T11:50:24+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T08:50:48.942Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T08:50:59.705Z",
+          "price": 196
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Pro 3D White Advanced Luxe Glamorous White Diş…",
+      "url": "https://yakaladin.com/firsat.php?id=20261220114813-c2fd0734",
+      "price": 53,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220114813-c2fd0734-k.jpg",
+      "posted_at": "2026-12-20T11:48:13+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T08:50:48.942Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T08:50:59.705Z",
+          "price": 53
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mert Helva Bayram Mert Şeker İlavesiz Helva",
+      "url": "https://yakaladin.com/firsat.php?id=20261220114718-8b4d3898",
+      "price": 176,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220114718-8b4d3898-k.jpg",
+      "posted_at": "2026-12-20T11:47:18+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T08:50:48.942Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T08:50:59.705Z",
+          "price": 176
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Grundig RHB 1410 B 1500 Watt 1,5 L Blender Seti",
@@ -2599,14 +2667,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T06:35:49.652Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T06:35:49.652Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T06:40:56.888Z",
           "price": 10419
         },
@@ -2836,6 +2896,14 @@
         },
         {
           "at": "2026-12-20T08:45:53.077Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T08:50:59.705Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T08:50:59.705Z",
           "price": 10335
         }
       ]
@@ -4262,74 +4330,6 @@
           "price": 899
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone 15",
-      "url": "https://www.amazon.com.tr/dp/B0CHXRNHC4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 62898,
-      "image_url": "https://cdn4.telesco.pe/file/bz2s09iFgXrdn0dxYeJfYiO2BJxrfL__56ZHt2pTgutJtd27IPX5oGJ85f4vIROMO1juBqFJ1SAeT9DDYlQloA1JNaf4GHLmO4o9YWQC3S_6_6a5IXpYavnD7U1mRY3FdRDDEVLy_fYSeDypQiyyUsLFb5sXN_B0nLA6lMD3PVCRUE9wjCIQ3iLYZ3f2fAT0qPMe2iedz21tMksNjKdUwFb_CRSH7gVBPt9jsEGisf9Wn7OxFnj1fUqdz1rsUT_TNZ1av9tflN8bSr2DFNI7B3ZWX9jtUpsSchOmWBS_HJ2lGqyaj2pCGWbn-WJh0XgDlblIOWTrg6yCsVWdV8NdEw.jpg",
-      "posted_at": "2026-12-18T19:42:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T19:45:58.064Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T19:46:01.078Z",
-          "price": 62898
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung Odyssey G7",
-      "url": "https://www.amazon.com.tr/dp/B0G1T74D3B?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
-      "price": 18927.86,
-      "image_url": "https://cdn4.telesco.pe/file/vEEP6Px5mzF7xYnfPoEK6uYrjv95xUg1B9aFj1nxs9p5o-71ipEX7EYPh6RttdYslYoCRhSvmlhdyipvDuqzan4vB_IG7u3f8oXLaIesxOPaUvoh-z4UguE-a2RYa5kovfAHlkuSxPFjEvwkoJndVG7ejiOKIpcKqVnEZFv_IFsJMTvm3cQOlb6E1mezyz5T4RvHIqZiPpfGtIe_x-Ggt99EcYZUcJCd4kBj0ynAj-NnzkHsTfmHVnRA_b7JtbbCv3trN9dX6xFqYyuR5DfSQk1Ju0WV9h3_KkwZRiyEZcwoEsPZ5IWgiyNVOp4T5Xiaao9KwVzGEbi5PrsqAhzR7g.jpg",
-      "posted_at": "2026-12-18T19:24:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-18T19:26:23.296Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T19:26:26.308Z",
-          "price": 18927.86
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label Demlik Poşet Siyah Çayı",
-      "url": "https://www.amazon.com.tr/dp/B0H75P6MSF?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 67,
-      "image_url": "https://cdn4.telesco.pe/file/MfUFnMLaxYMVkFYP8n4rDIxSk8r2Mrw2oV6Levyj9ILYdOxB6I8mjmAIpdVy5Krkmdj3UkDeei1NGH-Ye5ylyKPAHjlffdccdl4bNpf-3VN2RXA227I3Tg1axqtO7yHtcH4LYgkJ4zN3i_Fk2KsWvuxtxDNJtPKJeNPZoLSbxs-FJyRE-sTQXU8N8C61ZDw_BJ2-lc28kvT-loi3rJXyG3VUyWFXAKHduwrOdi3ro3cYD8peRpyfMLRXPtx6ysT9b-lF7y2_7bJ2SJW5b52VxdGvpw_cqk82KEfACu7b2OgwMXFjfLanPYYt2tkREX3p8PVirNI6j9weWxhCfAWb7A.jpg",
-      "posted_at": "2026-12-17T12:13:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-18T19:20:58.867Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T19:21:05.522Z",
-          "price": 67
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Urban Midi Çaydanlık Takımı",
-      "url": "https://yakaladin.com/firsat.php?id=20261127165728-1ccb4a3f",
-      "price": 689,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261127165728-1ccb4a3f-k.jpg",
-      "posted_at": "2026-11-27T16:57:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T19:20:53.320Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T19:21:05.522Z",
-          "price": 689
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4363,7 +4363,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T08:45:46.724Z"
+      "added_at": "2026-12-20T08:50:53.271Z"
     },
     {
       "store": "Amazon",
@@ -4379,7 +4379,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T08:45:46.724Z"
+      "added_at": "2026-12-20T08:50:53.271Z"
     },
     {
       "store": "Amazon",
@@ -4387,7 +4387,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T08:45:50.066Z"
+      "added_at": "2026-12-20T08:50:56.694Z"
     },
     {
       "store": "Amazon",
