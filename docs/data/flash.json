@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-20T09:20:50.641Z",
+  "updated_at": "2026-12-20T09:25:45.193Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Casio Erkek Kol Saati Oval Kasa Çelik",
+      "url": "https://yakaladin.com/firsat.php?id=20261220122217-9d336cc6",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220122217-9d336cc6-k.jpg",
+      "posted_at": "2026-12-20T12:22:17+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-20T09:25:34.773Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Pirge Ecco Şef Baba Bıçak Seti 35175 Paslanmaz Çelik 3…",
@@ -2764,14 +2776,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T07:10:51.296Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T07:10:51.296Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T07:15:54.788Z",
           "price": 10419
         },
@@ -3001,6 +3005,14 @@
         },
         {
           "at": "2026-12-20T09:20:50.636Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T09:25:45.185Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T09:25:45.185Z",
           "price": 10335
         }
       ]
@@ -4308,23 +4320,6 @@
           "price": 55.2
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Harley Davidson Colmar 025G100328 Kadın Deri Bot",
-      "url": "https://yakaladin.com/firsat.php?id=20261129145057-ed1a6501",
-      "price": 2159,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261129145057-ed1a6501-k.jpg",
-      "posted_at": "2026-11-29T14:50:57+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-18T21:53:34.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-18T21:53:44.226Z",
-          "price": 2159
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4358,7 +4353,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T09:20:44.300Z"
+      "added_at": "2026-12-20T09:25:38.702Z"
     },
     {
       "store": "Amazon",
@@ -4374,7 +4369,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T09:20:44.300Z"
+      "added_at": "2026-12-20T09:25:38.702Z"
     },
     {
       "store": "Amazon",
@@ -4382,7 +4377,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T09:20:47.627Z"
+      "added_at": "2026-12-20T09:25:42.171Z"
     },
     {
       "store": "Amazon",
