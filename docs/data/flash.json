@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-20T15:21:21.760Z",
+  "updated_at": "2026-12-20T15:25:45.403Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Wrangler Kazak Kazak Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0CQ3NKSYF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 849,
+      "image_url": "https://cdn4.telesco.pe/file/kf80IOeab2-RKT60l5xisq1n1DzFilgf5HiLOZB9My5PZsNyvH2QuYWzQXokoQKEwxmCSV2qeDkFBvqc_12E6HhqGFO9fJe_yB3iUGZQ0XyF5qDBxYKzVGbo2yBGtTts_grXsazB_cVece-aMeyyKWNb2k_N2DJn7YBnhSHonfETMIHKwgXpLl4WO198fcZ1hhaWiuR5NU6Ry5eT4Kyw3MBRETyu1qJ-TXjGRPWLmCzGbNKi6Q2OCQVl162ykwoq6LRwxNkDWTiJzsXxFOURPowZSi-ABIu1R3Gshrt0A5qXotDEcDokvlzTi3WmvmAl9H5phdB77AVNoJe8zZeXAQ.jpg",
+      "posted_at": "2026-12-20T15:21:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:25:42.381Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T15:25:45.395Z",
+          "price": 849
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Antep Fıstıklı Sütlü Çikolata Stick",
+      "url": "https://www.amazon.com.tr/dp/B0BYDKSCF3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 269.92,
+      "image_url": "https://cdn4.telesco.pe/file/q4nwFFn0swCFjxbEeMuC0HXX-8sH32tPr78T7woCtYh8S1N9T6o88QFWZMM_oGxkepcmTpSZ2bk9pZ_Lg2iv4J6EdDJ81TncpRTa_djnKWy5Mldk_E18DjzYGpmPeO9dXDjAeKhaMm9qvvfxpyTIuuTE9aIuwTix5hnuXHQATAEZ2nWXnvvbfTmSX1O_wvbBiUMJSqpWgswfcPH7NDWHU3ypmPPHJz1Fx4HkDd1zU7x2khTdX6dnh-17-Ewnz_Gl2onSAKFO8hxi0j5Hz4Gkcf2ZbUx4TTwuAf0CHkjOcV9UHHt24ubZJo4W2VwVvYjdiQjXK3xt_3WSMRFtghVyBA.jpg",
+      "posted_at": "2026-12-20T15:21:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:25:42.381Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T15:25:45.395Z",
+          "price": 269.92
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple Watch Series 11 GPS + Cellular 42 mm Arduvaz…",
+      "url": "https://www.amazon.com.tr/dp/B0FQG1M2WW?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 37282.15,
+      "image_url": "https://cdn4.telesco.pe/file/iZ8JxQj35SJQFNuZEzMSKM_6NTvW3O9a7BnE9qNQE4pVDEeEs9AvEu6_wvOw73eIYCd8DjZ80FVldPs-xTc31NtH8XC2epLgJOIVXeHSBSJ88fWT2ZwxU92-Ry_mUh4K6o6Dsc9gjSo0v9xB_MRkUKXfaefmDQIgqHPAJjszQqZ3Jk5EtzakFdODout3mhAHxGBxiZh144g8NdSjZ7Nc6TbGjpElsSMR4r5N0jt9ozqlKN1elXlEvmqIX2WLNzFS78yHop1dYgjjflYkhvnkt2O78tJ8h_UcUxofkG-j8QHBrm35j7Dhd09USN86DAXUdOhuLWFbvrzYulQnYDpujQ.jpg",
+      "posted_at": "2026-12-20T15:23:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T15:25:42.381Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T15:25:45.395Z",
+          "price": 37282.15
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Nesquik Duo Sütlü Kakaolu Tahıl Gevreği 310g",
@@ -4280,57 +4331,6 @@
           "price": 1699
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Arnica GH21481 Diamond Blender Rendeli Set",
-      "url": "https://yakaladin.com/firsat.php?id=20261219130319-3ca4d5c3",
-      "price": 2019,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219130319-3ca4d5c3-k.jpg",
-      "posted_at": "2026-12-19T13:03:19+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T10:05:51.464Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:06:04.813Z",
-          "price": 2019
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig RHB 1410 B 1500 Watt 1,5 L Blender Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261219130129-88d14a76",
-      "price": 1699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219130129-88d14a76-k.jpg",
-      "posted_at": "2026-12-19T13:01:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T10:05:51.464Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:06:04.813Z",
-          "price": 1699
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Süpürgelerde Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261219125944-2dd2b1dd",
-      "price": 750,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219125944-2dd2b1dd-k.jpg",
-      "posted_at": "2026-12-19T12:59:44+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T10:01:03.594Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T10:01:13.899Z",
-          "price": 750
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4364,7 +4364,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:21:15.030Z"
+      "added_at": "2026-12-20T15:25:38.857Z"
     },
     {
       "store": "Amazon",
@@ -4380,7 +4380,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:21:15.030Z"
+      "added_at": "2026-12-20T15:25:38.857Z"
     },
     {
       "store": "Amazon",
@@ -4388,7 +4388,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T15:21:15.030Z"
+      "added_at": "2026-12-20T15:25:38.857Z"
     },
     {
       "store": "Amazon",
