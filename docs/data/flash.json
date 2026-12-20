@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-20T11:25:46.564Z",
+  "updated_at": "2026-12-20T11:30:12.970Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sirma Doğal Maden Suyu 24x200 ml",
+      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 159.9,
+      "image_url": "https://cdn4.telesco.pe/file/tmsuE5owykuhHwXw7Ik8ZKjh4i6D9EzhSa0CFWhjQe5QocVQQQaxw77pi5sL1Xfa4BBdlKT2tdGRrbSbdGfScquSPtk9iHJpUCmKS2aR7ooSPW7wUZbrKWcf3SNxjf6BJ08rHDfgARwpY6oQz4a4F9JHY5EjxdTTFJMPmLkLOJ-pOAJSUFtLQin5DE0nrS1BAvJjMRIa9ybGBv0ODPDHZ5SRn_eOjobXEmNuHfT5ftTbu4XvyC7KVv7iieH_pnaPOMUu-hTLIyTSM7H5IDDY5f6s8Sov17agRSqNxP8QNGc6hRg9LRvZULQI6fhrjcCWnGuZgekk1H6dyS6FYHWvAA.jpg",
+      "posted_at": "2026-12-20T11:27:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T11:30:09.950Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T11:30:12.964Z",
+          "price": 159.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Mr. Muscle Klozet Blok Aqua Mavi 2li Koku Giderici",
+      "url": "https://www.amazon.com.tr/dp/B085LFRVRW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 62.31,
+      "image_url": "https://cdn4.telesco.pe/file/LCsLnyVI2xvKKcXKCsXLq4pnjJrjpx8bWeXTCMVHdGVdxoSQH5-XWzM3LwWwBqJvDfrhPLNq6w2PBE2wKZudJRbFdrtf87tU3ckKTC38iZ_U05jsPrPgQyuuFppFW4IV0LHJlsURjvk-dVrxPT1ymjf7PPEQeqQ4kFxp2VxgoqbD8Efz0lxj6q0fS_70GCRQj5BFFbJdAG5wpF2eHoeXT9WMW75irR4QKQZffqBDKD5ak84L1BIx-aW7Yn7ZORiQZ-xQFzotQ1f5SofjU_iiOg7hhncoccPJA_JSoESgdIDPfbd5c2LHX0FMJ5XJUcgu1ctJ_NpHikcQ5lHGpfDXIQ.jpg",
+      "posted_at": "2026-12-20T11:27:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T11:30:09.950Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T11:30:12.964Z",
+          "price": 62.31
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Old Spice Captain Tıraş Sonrası Losyon 100 ml",
+      "url": "https://www.amazon.com.tr/dp/B08F7V44PL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 207.14,
+      "image_url": "https://cdn4.telesco.pe/file/mMC2t8gc_1SnLEKlszcuq-k4iB4_CJPfb2cEIZdi_U3hUHqhCiCtRE8teX7hmUlQQgxhHtEswt-DUF3eaQMv_cxv4w1OYEB2IrjH4iu2aOqOJ2t25wX-gr2rnlKynSwC0y8ICqR4etCttoEFcTQo8Nu8GBh5S-4kSEFlz_MuV0mZNMRjoLg3JdE4v97tiFyj-et7Gh3cQfupjSLjYUvm9Qt-uwpK8Hm-HkL1mF_PTQ4ZZ_fa26oqEV9924PvIaGezbkSIBZ5Kql3Rjl4wc4N-2edBfgIr2NFmJQ7bcOcAoId6D7GdKgaA-y9E3NHy1F_EiWAGSuIBiXCyIUb_f-3Zg.jpg",
+      "posted_at": "2026-12-20T11:29:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-20T11:30:09.950Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-20T11:30:12.964Z",
+          "price": 207.14
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Powertec TR-901 Turbo Profesyonel 2500 W Saç Kurutma…",
@@ -2929,14 +2980,6 @@
       },
       "history": [
         {
-          "at": "2026-12-20T09:15:57.210Z",
-          "price": 10419
-        },
-        {
-          "at": "2026-12-20T09:15:57.210Z",
-          "price": 10335
-        },
-        {
           "at": "2026-12-20T09:20:50.636Z",
           "price": 10419
         },
@@ -3166,6 +3209,14 @@
         },
         {
           "at": "2026-12-20T11:25:46.557Z",
+          "price": 10335
+        },
+        {
+          "at": "2026-12-20T11:30:12.964Z",
+          "price": 10419
+        },
+        {
+          "at": "2026-12-20T11:30:12.964Z",
           "price": 10335
         }
       ]
@@ -4269,57 +4320,6 @@
           "price": 1279
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DJI Osmo Mobile 8P Creator Combo",
-      "url": "https://yakaladin.com/firsat.php?id=20261202133010-bd53e25e",
-      "price": 11507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261202133010-bd53e25e-k.jpg",
-      "posted_at": "2026-12-02T13:30:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T05:50:44.741Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:50:54.957Z",
-          "price": 11507
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DJI Mini 5 Pro Fly More Combo RC 2 Kumandalı Drone",
-      "url": "https://yakaladin.com/firsat.php?id=20261201170125-f20a9a32",
-      "price": 54972,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201170125-f20a9a32-k.jpg",
-      "posted_at": "2026-12-01T17:01:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T05:50:44.741Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:50:54.957Z",
-          "price": 54972
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Evvon Balkon Takımı",
-      "url": "https://yakaladin.com/firsat.php?id=20261201113220-ebdcfc79",
-      "price": 6999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261201113220-ebdcfc79-k.jpg",
-      "posted_at": "2026-12-01T11:32:20+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-19T05:50:44.741Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-19T05:50:54.957Z",
-          "price": 6999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4353,7 +4353,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T11:25:39.323Z"
+      "added_at": "2026-12-20T11:30:06.452Z"
     },
     {
       "store": "Amazon",
@@ -4369,7 +4369,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T11:25:39.323Z"
+      "added_at": "2026-12-20T11:30:06.452Z"
     },
     {
       "store": "Amazon",
@@ -4377,7 +4377,7 @@
       "text": "Amazon'da 10.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-20T11:25:43.543Z"
+      "added_at": "2026-12-20T11:30:09.950Z"
     },
     {
       "store": "Amazon",
