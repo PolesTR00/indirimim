@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T11:41:19.973Z",
+  "updated_at": "2026-12-21T11:46:00.162Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare Sütlü Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827D7XHZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29.93,
+      "image_url": "https://cdn4.telesco.pe/file/I1me-QTd8ImGIiP5DL48iTL-sdKI4_xkqFlcCUIAwZjd4KJfYzH6815zeKxwwr5XBthcDzUvfI9T4rmJtAL3pEVSRiGIBQ8PAvieJUsThDWuUqIgZjx2ePfLA9uo8L6x8NbRhjGk21zNciyTX0iNLf0qw5Clrz7CBnO-Y4uwP7bMdkMPbGkDXL4GcdqN2dVMhLUo_0Uyqt7yN9Iu_GMMPkAo2AwjDo1dllf6bBjaUvJWeFh7IcTkjPZRO8PETaWhOfg_O6MxJzMdel0OYUd-ymZ43oiJMA9qjoOCmAx_44xSEVIvnss5UnXD3PlHtoOCxuShDzI8Z9jankyK--ibvQ.jpg",
+      "posted_at": "2026-12-21T11:44:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T11:45:57.148Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T11:46:00.158Z",
+          "price": 29.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare Sütlü Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827D7XHZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29,
+      "image_url": "https://cdn4.telesco.pe/file/KnVHplvV98i3iu6ljm_HXVstXBy0NqRuvgpNNNHlOS88YV4-qjZyZ-zr3UJtRSpzqq7oOvrZcyT7W0gmmZfRCAYCYElPeP0_4nF5eh3gV8J0Jc19GxfQ7h2efNxnmJfmviA1wVO37sDyuIbv_1xy12_OfDEP23Ryd8Mvz5jFCYSEq7IiOsbBDZyzxRAZ1jqg82ufYtawwGCchvtk5YS9zzMmhDQPM5zo7Y86EDKNMlCqBTKle3gJaf8FeXxp202zFtA4GUUVLNJOCQwmdlEoDXwOiHlBE_DJn2rxZ7Of5ubJSkxd0fj28iB6XtOX57uw18-nUiutnOu_fcaTBWJU7A.jpg",
+      "posted_at": "2026-12-21T11:44:44+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T11:45:53.545Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T11:46:00.158Z",
+          "price": 29
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çokomel Çilekli Marshmallowlu Bisküvi",
@@ -3353,40 +3387,6 @@
           "price": 160
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "COMBİNE MİCHAİL Erkek Uzun Kol Bisiklet Yaka 3 Lü…",
-      "url": "https://yakaladin.com/firsat.php?id=20261219203223-587b7a01",
-      "price": 697,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219203223-587b7a01-k.jpg",
-      "posted_at": "2026-12-19T20:32:23+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T17:51:07.228Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T17:51:20.518Z",
-          "price": 697
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Vienev 6'lı Isıya Dayanıklı Kulplu Borosilikat Cam…",
-      "url": "https://yakaladin.com/firsat.php?id=20261219202210-99f9b830",
-      "price": 169,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219202210-99f9b830-k.jpg",
-      "posted_at": "2026-12-19T20:22:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T17:51:07.228Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T17:51:20.518Z",
-          "price": 169
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3460,7 +3460,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:41:13.607Z"
+      "added_at": "2026-12-21T11:45:53.545Z"
     },
     {
       "store": "AMAZON",
@@ -3468,7 +3468,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:41:16.957Z"
+      "added_at": "2026-12-21T11:45:57.148Z"
     },
     {
       "store": "Amazon",
@@ -3476,7 +3476,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:41:13.607Z"
+      "added_at": "2026-12-21T11:45:53.545Z"
     },
     {
       "store": "AMAZON",
@@ -3484,7 +3484,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:41:16.957Z"
+      "added_at": "2026-12-21T11:45:57.148Z"
     },
     {
       "store": "Amazon",
@@ -3492,7 +3492,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:41:16.957Z"
+      "added_at": "2026-12-21T11:45:57.148Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3500,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:41:16.957Z"
+      "added_at": "2026-12-21T11:45:57.148Z"
     }
   ]
 }
