@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:35:44.632Z",
+  "updated_at": "2026-12-21T22:37:49.032Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -699,7 +699,7 @@
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
       "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13861,
+      "price": 13111,
       "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -753,6 +753,10 @@
         {
           "at": "2026-12-21T22:35:44.624Z",
           "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:37:49.032Z",
+          "price": 13111
         }
       ]
     },
@@ -1042,6 +1046,67 @@
         {
           "at": "2026-12-21T22:07:52.535Z",
           "price": 43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
+      "price": 13861,
+      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:10:58.112Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:12:48.820Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:15:53.501Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:17:55.864Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:20:49.920Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:22:48.545Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:26:20.151Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:27:48.871Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:31:11.280Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:32:49.423Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:35:44.624Z",
+          "price": 13861
         }
       ]
     },
