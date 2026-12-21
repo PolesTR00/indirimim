@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T10:05:50.202Z",
+  "updated_at": "2026-12-21T10:11:05.904Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home and Garden Yüksek Basınçlı Yıkama…",
+      "url": "https://www.amazon.com.tr/dp/B077ZKKBFM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2800,
+      "image_url": "https://cdn4.telesco.pe/file/C1-a2y1o2PkVuxiHL8LzKmqt1DxrBTJcnAf4HN5McTnfWuhIuWS1XpWv0EzSyoqbOQOiaJq0jKidnHa8Ewiu-Lluc8oQ6UCqw_awdieWt_iD81ULQ1JlpsiEMbH-iG5Q7obFQLeIXd3eNfQPCeJm8lceu7Rw-TiEU1TOdtuwc-i8teRDYb5Mg6tp6pLF5s7JTnsi2SScLDZyLIG9LkXuysKXc6QROnRewDnnfxwrqaubjZZ28IVIb8r38UmX7T4ZAbV6_-UWKE-yl0O5IF43jN84IAfjGMSXVw7G3Tm5Gv-UPn9JyzY0YWGMvUg5LdL-qkWB1vA5CUtFa3HQvCJdJQ.jpg",
+      "posted_at": "2026-12-21T10:09:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T10:10:59.366Z",
+      "coupon": {
+        "code": "ARALIK500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T10:11:05.899Z",
+          "price": 2800
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kütahya Porselen Ekose 12 Parça 6 Kişilik Kahve Takımı",
@@ -3375,23 +3395,6 @@
           "price": 401
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Servet Şeker İlavesiz Parçacıklı Yer Fıstığı Ezmesi…",
-      "url": "https://yakaladin.com/firsat.php?id=20261219133228-5f0e05d9",
-      "price": 158,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219133228-5f0e05d9-k.jpg",
-      "posted_at": "2026-12-19T13:32:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:05:35.756Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:05:46.276Z",
-          "price": 158
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3433,7 +3436,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:05:43.740Z"
+      "added_at": "2026-12-21T10:10:59.366Z"
     },
     {
       "store": "Amazon",
@@ -3441,7 +3444,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:05:43.740Z"
+      "added_at": "2026-12-21T10:10:59.366Z"
     },
     {
       "store": "Amazon",
@@ -3465,7 +3468,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:05:43.740Z"
+      "added_at": "2026-12-21T10:10:59.366Z"
     },
     {
       "store": "AMAZON",
@@ -3473,7 +3476,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T10:05:47.186Z"
+      "added_at": "2026-12-21T10:11:02.888Z"
     },
     {
       "store": "Amazon",
@@ -3481,7 +3484,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:05:43.740Z"
+      "added_at": "2026-12-21T10:10:59.366Z"
     },
     {
       "store": "AMAZON",
@@ -3489,7 +3492,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T10:05:47.186Z"
+      "added_at": "2026-12-21T10:11:02.888Z"
     }
   ]
 }
