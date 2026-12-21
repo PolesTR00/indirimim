@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-21T14:55:50.178Z",
+  "updated_at": "2026-12-21T15:02:01.539Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V8 Origin Kablosuz Süpürge",
+      "url": "https://app.hb.biz/kCiJVPx0lAxb",
+      "price": 12300,
+      "image_url": "https://cdn4.telesco.pe/file/L6rKE4mp-U-Jy8NDnQpuNQBKjtsinvTSn7LOHlhInGy0uqlqOzhbENVBxjoyaT-oDlyDAqSI55tDnMUzroqpp4Af9NH4UPi2Ru-EYYsT_3RQbGfussGVfObSb9atnfiOMwQpPSWS5ZsuqicGrdCxSUAj-NB4G7kWxzE2VljAygjG7qihxWuvwe3Pqgd6Jq3caqVBo-3sbjBeejmIm9DWUrECCF8tt01KNongarU8P5psKgHHdxoqzanrokCiM9HsRNUeD1FywSysf6I3CDoDbTtgzdpONu_du4orfVPqTQWsIcJrlmi4JogYJbe4HNHbGvi_WnILeVZpH8UcSTuFxg.jpg",
+      "posted_at": "2026-12-21T14:57:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:01:58.522Z",
+      "coupon": {
+        "code": "SÜPÜRGE750",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:02:01.533Z",
+          "price": 12300
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Powertec TR-701 Profesyonel Saç Kurutma & Fön Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B07K9985B9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 737,
+      "image_url": "https://cdn4.telesco.pe/file/avOwDWF9oX2OX22jTgCevEZtMJGZubLo_MnV0Z8q3i-AUTrF1728u9Q-1f2jjlXFf6dkUDeggUit2Sm_Gs3vW75rVwaTnfMfj9dsks7SxLn4O_4zx2tsN0H2g39osJIG11r_-RQ54JVszkYWGn4FirO42fPOMBJHfpxK2VtVq5WlEOJZNzDccI1XZZ7xb0PEPc5DhAyP9qs41QgM0_rfOy0yrPrqgmhKq2reKwgZpLUNQfZrMzL4vCW6Aqpu1folK1j7GiuboHARGOnDNTX5YmoAseDTbvaauW7CkI7CNkxLUtPRTrtcGKejEqghQIvCGjnFTdw8TwxX_HosZBA1Kg.jpg",
+      "posted_at": "2026-12-21T15:00:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:01:58.522Z",
+      "coupon": {
+        "code": "GUZL300",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:02:01.533Z",
+          "price": 737
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Powertec TR-701 Profesyonel Saç Kurutma & Fön Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B07K9985B9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 737,
+      "image_url": "https://cdn4.telesco.pe/file/hH0alGYgVy3KIClbEg3wLE0XnCAFs7UVpGpd99e89ZubWB4MXwMoWB6ip2J7tgLuHI06yey1Oxd5DTrea568OBOfBVrwITh_W1-m_a43qrRsZt3ADzuGYCixtwfFNVttTUhQ64X1HXqsgziLH_KiQm63mFJxjuJUdkCs66BjicM6jKQ0OITBYZPpjbwFuy3AOhTrSug4N4L7FhFZFzWrQZyZSdRLYhNAkJwufRDP4Go097dBqbdmXPQmlUtEbwK3zviizI8gHR2S3C52TxYeljmHHDRZ9Ihy3logNYR0aJYw2DTlpQCHXVQwG4jTh9dfeKCfILKuhAAtw51AnJ4cSA.jpg",
+      "posted_at": "2026-12-21T15:00:48+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T15:01:55.078Z",
+      "coupon": {
+        "code": "GUZEL300",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:02:01.533Z",
+          "price": 737
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "L'Oreal Paris Elseve Dream Long Onarıcı Bakım Kremi…",
@@ -3346,57 +3406,6 @@
           "price": 176
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig RHB 1410 B 1500 Watt 1,5 L Blender Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261220114446-961043cc",
-      "price": 1599,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220114446-961043cc-k.jpg",
-      "posted_at": "2026-12-20T11:44:46+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:25:38.847Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:25:48.996Z",
-          "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Kadın Roll-on Deodorant Double Effect 50ml",
-      "url": "https://www.amazon.com.tr/dp/B00BOKWIZ0?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 86.67,
-      "image_url": "https://cdn4.telesco.pe/file/oI002uawmsKgo6d0ubuzOwmyniO1E5txnfNY3zP3-x82tiAwdzmAI7L-OC-bnYguVMBurEjW_KFaNfnwD-4EhWqsYZftyeWF3ENTkoBBu-Ie9HLKgWHLsEEfUH9NjqD7t_CPD3rFVYy6mnSP-4K7QbuQWKbnTve1HabxwPTia97vneTOu7ZutaFKkoDrcVsAgBUiMCSy7uU8BJn6kGFbkJV_0Nu94uoWcUyj2Kxp-LQPi3tcXEz44r6czI_RTmy5dF0aB9Lg9avT7Y2C3Xqg2RuyHWtMwz9ecplrYzP7sIcYEOg-ihIwSDuwA05I0IHVhDWJRZObADAX87Yrng57Ng.jpg",
-      "posted_at": "2026-12-21T04:19:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T04:23:14.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:23:17.335Z",
-          "price": 86.67
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Orta Kavrulmuş Türk Kahvesi 300 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261220114235-b9a0f58e",
-      "price": 186,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220114235-b9a0f58e-k.jpg",
-      "posted_at": "2026-12-20T11:42:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:23:06.893Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:23:17.335Z",
-          "price": 186
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3534,7 +3543,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:55:43.657Z"
+      "added_at": "2026-12-21T15:01:55.078Z"
     },
     {
       "store": "amazonozel",
@@ -3542,7 +3551,15 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:55:43.657Z"
+      "added_at": "2026-12-21T15:01:55.078Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "GUZEL300",
+      "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:01:58.522Z"
     }
   ]
 }
