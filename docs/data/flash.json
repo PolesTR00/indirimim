@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T17:41:00.230Z",
+  "updated_at": "2026-12-21T17:46:02.194Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Çokoprens Kakaolu Kremalı Bisküvi",
+      "url": "https://www.amazon.com.tr/dp/B08279NJ14?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7,
+      "image_url": "https://cdn4.telesco.pe/file/mnA5NdYgZDyBMaCSYsunsQLahVgavsyFCNUqjwiCveBl_ACCVvrAObubgvKWQKicpOiKxRYvmpE8aC3d3IJ4SyGms1RcbNiLc-o5iN9Jj5ti6OTQ7Cd5WJ_9kw5UpIjuUwrs6edD10z1LgfWMav7r4CbEZM6sOAaBwuUoJov37eX3lR2E8PJ-BcGERmWuRr6zbldYeZ-57uIvDCpXgfOfZBm8mCw3e6jVStJ2zBjseCD_iflXQ7lC2tjj8nBQrhXVwIi_fzWT9D70GmYifsJaablEfLO3muS0OU_TfEn_CyOUobu1z06Rs0y0b0mix7-QZKbwpAkztQRr0Kpsiluwg.jpg",
+      "posted_at": "2026-12-21T17:44:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:45:59.171Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:46:02.187Z",
+          "price": 7
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Fast Flow Su Termos",
@@ -1278,14 +1295,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T15:25:47.698Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:25:47.698Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:31:41.159Z",
           "price": 249
         },
@@ -1515,6 +1524,14 @@
         },
         {
           "at": "2026-12-21T17:41:00.220Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:46:02.187Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:46:02.187Z",
           "price": 230
         }
       ]
@@ -3735,23 +3752,6 @@
           "price": 59
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Dubai Kadayıflı Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827D3DWR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66,
-      "image_url": "https://cdn4.telesco.pe/file/NJbjE3SWmQ8h3Msh_0TsjoDMMRm0ViEevX-i57ADMPs-La6aD4cTIyzti22FkSwMp-k0JPZ4Duq4Q95CtNp23sG_uNtufS3FBEq3tASnjompHHcQOV_AFehXaFivb9Hp_lI0VJ1iq-3hCUFTl17cZ9DN0_DtsAsCUjyRv0RfPEV92FYhDKbKQ2BMBubqldgauh9Sn-9ZeMaFw9GnXAiZ0KBlEUGpj56-0_mbyTQ88N-C7G3bVj48RXbZSBkStTHwtNzo-dhElX-fWC6g3xjzz0mIZOUl4YHtHsM7h9giMgZ-1BpdXlhfX0R6c5pBDXNi7DGeLrTEbJdDTlE_sMpL1w.jpg",
-      "posted_at": "2026-12-21T08:53:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:55:44.459Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:55:50.736Z",
-          "price": 66
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3889,7 +3889,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:40:52.200Z"
+      "added_at": "2026-12-21T17:45:55.685Z"
     },
     {
       "store": "amazonozel",
@@ -3897,7 +3897,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:40:52.200Z"
+      "added_at": "2026-12-21T17:45:55.685Z"
     },
     {
       "store": "Amazon",
@@ -3913,7 +3913,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:40:57.201Z"
+      "added_at": "2026-12-21T17:45:59.171Z"
     }
   ]
 }
