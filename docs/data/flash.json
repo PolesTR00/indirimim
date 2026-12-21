@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T20:41:33.038Z",
+  "updated_at": "2026-12-21T20:46:35.129Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
+      "url": "https://www.amazon.com.tr/dp/B0827CNRH5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 89.3,
+      "image_url": "https://cdn4.telesco.pe/file/OrgVgfEOyBfmGH8rPVq-H657effd07ezGfC6sWIk--UN7WsScOSoI4H7T4-jkxa_bwxKqt6eBgyi1VPVSVW9qY0xnv-cCNQWC7RRkAguxqoe2qOLpOvoqZzupMIVfaKzUHwLOm0aG6hVOxoIToe3VF4GhOQCoB82e_3rdGABR2_xLfs1LOhX7UcY3YDIkzEXrM_KcwbpkHdtbO6i8wUoHGGPpwJUYmzJDxwWVXZ-AR05dl5kEtx_vzW-6tyd09jyno-WsbQfYwhxoChufSxooGmYjYdLhP_IlJRcZzfLM6_0E87caxuvjHO3QYjVsltLJQGGGeoTgLPS91yQh8UcNw.jpg",
+      "posted_at": "2026-12-21T20:44:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T20:46:32.112Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T20:46:35.124Z",
+          "price": 89.3
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg…",
@@ -3738,26 +3755,6 @@
           "price": 7783.12
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
-      "url": "https://www.amazon.com.tr/dp/B09M7PQ82X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4309,
-      "image_url": "https://cdn4.telesco.pe/file/YoDS3vZT3yvN4MdwJgzvPT2h0n1mzzpit6y_rhw8-h5AIZ3i09bKk8EPf-npKLgy0pCIZhVfhJkgl59uO5sydbFIjbbp2XnFcxD5dDjeKIIORSu2rp8Qk2DcuRDLzPhO8Sp-TYM_mfK4SAK9E_eFYy6-ePhPbgnueB4Qj_3_QqSKAIVfTd3JdpEF7rDB9tTHD4uvT4YnpNhutzX4IU5rpP9WOj_PMuNf7qSZX8gVH_w-uDNrab7sKBWKr1ILBSVSGN6RU3cfVivU0qZmBucz3OGyItd-rqhHYgxYPqpzX2FOTE-CyOEcjvUVCuHPmt9onm1jeLb9u-bVuXYCHcadkg.jpg",
-      "posted_at": "2026-12-21T18:05:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:10:55.011Z",
-      "coupon": {
-        "code": "GECE1000",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T11:11:01.442Z",
-          "price": 4309
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3919,15 +3916,15 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T20:41:26.676Z"
+      "added_at": "2026-12-21T20:46:28.770Z"
     },
     {
       "store": "Amazon",
       "code": "GECE1000",
-      "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:41:30.020Z"
+      "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T20:46:28.770Z"
     },
     {
       "store": "AMAZON",
@@ -3935,7 +3932,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:41:30.020Z"
+      "added_at": "2026-12-21T20:46:32.112Z"
     },
     {
       "store": "N11",
@@ -3943,7 +3940,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:41:30.020Z"
+      "added_at": "2026-12-21T20:46:32.112Z"
     },
     {
       "store": "N11",
@@ -3951,7 +3948,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:41:30.020Z"
+      "added_at": "2026-12-21T20:46:32.112Z"
     },
     {
       "store": "Amazon",
@@ -3959,7 +3956,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:41:30.020Z"
+      "added_at": "2026-12-21T20:46:32.112Z"
     }
   ]
 }
