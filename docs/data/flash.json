@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-21T09:45:53.516Z",
+  "updated_at": "2026-12-21T09:50:54.509Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kütahya Porselen Ekose 12 Parça 6 Kişilik Kahve Takımı",
+      "url": "https://app.hb.biz/Y1zhk761rPW4",
+      "price": 549,
+      "image_url": "https://cdn4.telesco.pe/file/h-TrC4LPXi9h68jzULfppOvntZ1j7hxr0BY6ukmQyHcVqM_UzELAWrx1UHEBDhQmHBPBbLhVSr7-r6jvQh0ZhSrs3xq8IA-Tuki8DKGHN2sm1UL_4ahWl8TO2bX7QdPk30pZFD6tFN6gIgayvqG-ySFjpP5sT942d8Ay4MwgQ9yLYcLq3G8qVE5jTxikiCR8l0jPSkTMhLZw58ezv1zMAp47Xk20X16Q3Y9rgZFydzeclYd0q46STOoHF64MsCKfMAS_ZL8ljPMVIw8SdPLGA468ZizuncdhTqeDn6osEZMcgfJoeR-hYecbUWUzg64Dd9j5xqi63lY6XWa2QAKMSg.jpg",
+      "posted_at": "2026-12-21T09:47:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T09:50:51.492Z",
+      "coupon": {
+        "code": "ŞEF100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T09:50:54.503Z",
+          "price": 549
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "BISSELL Little Green Mini",
+      "url": "https://www.amazon.com.tr/dp/B0GK9FV3ZM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3099,
+      "image_url": "https://cdn4.telesco.pe/file/UlQMxyvHULXQklwY6cFt12dBWgWgLio9sKcNWUyQQphlaIfOOWqAGvDd4UJj0yNT9GTdc0Jx7BReSVWmzhrd2kyl6oMQoWTOeBfyomS_JcllHuED_B9LhGJMF8AXxAYjbO9lhNbgiOpdn5WrBZ1QUvX8FLwwjZvfTECF4Xdyvlqe3h_7pPjvBMyM0anE8STjUff2rWO3BgogYCNbLr7oc_y6nQ_3NtQRsBfRuCUCuHJ_iNDWRaCEndXFvd0gB4vc4BfXpdqLbZR6j_k1SqEK_r-AU_qBT2JFpoOY2PrqAKgXyCRm-q_qgiUOUfbt78_eNo_QJDx2_YsNmr8iZASlrA.jpg",
+      "posted_at": "2026-12-21T09:49:54+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T09:50:48.129Z",
+      "coupon": {
+        "code": "MUTFAK400",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T09:50:54.503Z",
+          "price": 3099
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Steelseries QcK Performans XL Gaming Mousepad- Balance",
@@ -3352,40 +3392,6 @@
           "price": 158
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Addis Ababa Coffee Sıcak Çikolata 1000 Gr.",
-      "url": "https://yakaladin.com/firsat.php?id=20261219132847-4fc47bb0",
-      "price": 356,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219132847-4fc47bb0-k.jpg",
-      "posted_at": "2026-12-19T13:28:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:01:05.228Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:01:15.796Z",
-          "price": 356
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mayi Tuz Ekonomik Paket",
-      "url": "https://yakaladin.com/firsat.php?id=20261219132736-ba280371",
-      "price": 440,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219132736-ba280371-k.jpg",
-      "posted_at": "2026-12-19T13:27:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:01:05.228Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:01:15.796Z",
-          "price": 440
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3427,7 +3433,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:45:47.137Z"
+      "added_at": "2026-12-21T09:50:48.129Z"
     },
     {
       "store": "Amazon",
@@ -3435,7 +3441,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:45:47.137Z"
+      "added_at": "2026-12-21T09:50:48.129Z"
     },
     {
       "store": "Amazon",
@@ -3459,7 +3465,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:45:47.137Z"
+      "added_at": "2026-12-21T09:50:48.129Z"
     },
     {
       "store": "AMAZON",
@@ -3467,7 +3473,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T09:45:50.499Z"
+      "added_at": "2026-12-21T09:50:51.492Z"
     }
   ]
 }
