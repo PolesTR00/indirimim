@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:16:01.560Z",
+  "updated_at": "2026-12-21T15:21:02.296Z",
   "deals": [
     {
       "store": "Amazon",
@@ -539,19 +539,23 @@
       "store": "Amazon",
       "title": "Lipton Doğu Karadeniz Dökme Çay",
       "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 249,
-      "image_url": "https://cdn4.telesco.pe/file/UJpkzCo_BpTxWJnLi7J0M0DjO3lnfboQeX9-onLRQJCdZGGfTdFeZeXgqrltGUsPMz6afHyt9G_V38yAKO0cWynQscZ6TGK6lOw03fooAdc__6YmJwrcmK5eBe28t-6pQqdT-B9uWa4SutP8_xt5-XT1VLUjN5fL5_4UVBeApAucUf_1_anJWnQRakeErS1xwwsAHCIGpVbpRbGwZWeE5mBViZXY3OzNI3Mh6k8n1jrt8HFxinKGJzWdXXnyMZyc6hdPbmp_h7kwDP9AlmnWjlLGr2lfY2agW8ctTqy86jD24A25up8WCKoGskV0ephtbwLa0sU56wqzbzzRQwca5w.jpg",
-      "posted_at": "2026-12-21T14:54:50+00:00",
+      "price": 230,
+      "image_url": "https://cdn4.telesco.pe/file/BKwzY2uc5bhHJ7u-x48vNKLYlLgqTyIsIXK30_uKyyKL9YPUkaJT6zAviFDtlZCTxlkRkcfd0xs95S1lpwU2wwPygTLnzd93sbJq0Bdsm-nUrh-YqfVfL6UE5Dw31oGjdUrYlYxHWB5JL7oC2-BjNB85Fqu4Bnd1HUarGb4OZeHzNdxqnoTafpI931Jky76f9QZpUOyPg4OxXzlAblFtC1bRHlUSNroE_Oh5uYm7NQuyl3x6uQ2rSnfmQhP4lEos15iZJJtkPvAvB1hHvb1kMZm0qVztEUkEf1LVwc8iysceqS1zueov-uwoHIi_DY_hTFFgKcGhZ_-cxB_5Q4DaGg.jpg",
+      "posted_at": "2026-12-21T15:19:54+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-21T14:55:43.657Z",
       "coupon": {
-        "code": "FRSTD8JS",
+        "code": "ZELQBRL",
         "text": "ile"
       },
       "history": [
         {
           "at": "2026-12-21T14:55:50.173Z",
           "price": 249
+        },
+        {
+          "at": "2026-12-21T15:21:02.290Z",
+          "price": 230
         }
       ]
     },
@@ -3568,7 +3572,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:15:55.088Z"
+      "added_at": "2026-12-21T15:20:55.851Z"
     },
     {
       "store": "amazonozel",
@@ -3576,7 +3580,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:15:55.088Z"
+      "added_at": "2026-12-21T15:20:55.851Z"
     },
     {
       "store": "Amazon",
@@ -3584,7 +3588,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:15:58.538Z"
+      "added_at": "2026-12-21T15:20:59.279Z"
     }
   ]
 }
