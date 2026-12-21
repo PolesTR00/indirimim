@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:10:58.999Z",
+  "updated_at": "2026-12-21T04:15:51.743Z",
   "deals": [
     {
       "store": "Amazon",
@@ -1135,9 +1135,9 @@
       "store": "Amazon",
       "title": "Oral-B Diş Macunu Diş Eti Bakımı Derinlemesine…",
       "url": "https://www.amazon.com.tr/dp/B097JV4G2S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 63.2,
-      "image_url": "https://cdn4.telesco.pe/file/t4UR9RP26dV2iWk3At6E15JUA39MnaQqhg14GY2xD7N3f9R0ZYc9JC90ThHC-sR9nIS5OjT_f533AeCwv1Nhsm2ulkAOYVMZYQSYLWc2Ur3Z4YSMUj1V62g0XpyWIxSCHKiCQKxjk-ZWQooBNKXI9VD-V7QNra5Je4EskU4nN9jPoQdCY8NlIKjhbO0KlDQ_wfGU0FAAfsZYET7BFld9ysRK8zafNx4Nq_dYV41nWlwUiaamFvuDK1ua-smV_WslytmtSogm9JRv5VRb9hSz2MGe-QmyzBd_eYXU8VeiwiIq6JJANWItcCbJ9iu1mUfd-OQY7mNBmAvsYkz3JhcYLA.jpg",
-      "posted_at": "2026-12-20T18:31:52+00:00",
+      "price": 52.67,
+      "image_url": "https://cdn4.telesco.pe/file/mSxw0jHyJnuQ53iqGTE_ImN4Nc7bKtVym5YaIZ591GCp6SG179W0Mre5QHyb318F7rSZoH97UCm6WfXdVQiPpR242N8IOPxbFbFYP-eInxGzWMQtmaGc82qTvT_ZXi7txKzViEM-_OzNxPwUfwkwiVIOVlCEMqVGUB8ExWWKW6zry9MhdyOL7EUi8XFIwvj7AphXAxjtGxEe2SBxkq-XtoD3nqjDhQdppKG5jSugNb6iJ3bISGyO5HpRp-AlYmyRhxnt6NMplPeFUpNpPDky1-HFt7QuH8Ccxv6VXROpE-9edxPLsj4SwfBgmGTq8ELgn2jPwcRW2dv95trbs2E8rw.jpg",
+      "posted_at": "2026-12-21T04:15:27+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-20T18:35:41.421Z",
       "coupon": null,
@@ -1145,6 +1145,10 @@
         {
           "at": "2026-12-20T18:35:44.432Z",
           "price": 63.2
+        },
+        {
+          "at": "2026-12-21T04:15:51.739Z",
+          "price": 52.67
         }
       ]
     },
@@ -3442,7 +3446,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T04:10:52.717Z"
+      "added_at": "2026-12-21T04:15:45.482Z"
     },
     {
       "store": "Amazon",
@@ -3458,7 +3462,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T04:10:52.717Z"
+      "added_at": "2026-12-21T04:15:45.482Z"
     },
     {
       "store": "Amazon",
@@ -3466,7 +3470,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T04:10:52.717Z"
+      "added_at": "2026-12-21T04:15:45.482Z"
     },
     {
       "store": "Amazon",
@@ -3482,7 +3486,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/zWwzYjGz8JKf",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T04:10:55.979Z"
+      "added_at": "2026-12-21T04:15:48.733Z"
     }
   ]
 }
