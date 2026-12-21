@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T12:28:46.954Z",
+  "updated_at": "2026-12-21T12:31:14.790Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mabbels L.O.L Abaküslü Yazı Tahtası",
+      "url": "https://app.hb.biz/ztYUvPhqCe5J",
+      "price": 125,
+      "image_url": "https://cdn4.telesco.pe/file/k5SBUYMBh-nbK_B9HKfWDN1gFY0VkpiBjNt1zmH4TJJ6CAqNWgDJ053zzRudvFucQnd0Kh8w-p7vGDa-KsPv3kPojfiG3S6kz6Rw2bUsKZCdsIBd1sf1fHKqG_39_cRJlHiFYedsZe-jPy8MPwxnTaRDiYAp6IbrZW0mI6FhQAQvZUaeamPfBbWxeLLIML4Rj_5s1tBAkc0IXwrNQtKNuD0VhdSCaeEWuVdheX_8a4wje4XaBQ3EEzYv3dUl4ogJF4M8wuDN2WHoZbya2ByTbtS4x4bM4QCMG4eBF9F5u0HAzb692h2oo68WfphBoOiziX3OD7VSCx-3flp1q7JAlQ.jpg",
+      "posted_at": "2026-12-21T12:29:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:31:11.764Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T12:31:14.781Z",
+          "price": 125
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Peros 3 L Sıvı Çam Det. Bakım Siyahlar",
@@ -3373,23 +3390,6 @@
           "price": 949
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çankırı Kaya Tuzu Öğütülmüş 1000 Gr",
-      "url": "https://onual.com/urun/cankiri-kaya-tuzu-ogutulmus-1000-gr-p-3478118",
-      "price": 60,
-      "image_url": "https://m.media-amazon.com/images/I/61Pj3XH94wL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 60
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3463,7 +3463,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:28:40.580Z"
+      "added_at": "2026-12-21T12:31:08.340Z"
     },
     {
       "store": "AMAZON",
@@ -3479,7 +3479,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:28:40.580Z"
+      "added_at": "2026-12-21T12:31:08.340Z"
     },
     {
       "store": "AMAZON",
@@ -3495,7 +3495,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:28:40.580Z"
+      "added_at": "2026-12-21T12:31:08.340Z"
     },
     {
       "store": "Hepsiburada",
@@ -3503,7 +3503,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:28:43.938Z"
+      "added_at": "2026-12-21T12:31:11.764Z"
     },
     {
       "store": "Amazon",
@@ -3511,7 +3511,7 @@
       "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:28:43.938Z"
+      "added_at": "2026-12-21T12:31:11.764Z"
     }
   ]
 }
