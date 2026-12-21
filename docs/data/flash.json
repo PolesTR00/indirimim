@@ -1,6 +1,91 @@
 {
-  "updated_at": "2026-12-21T16:45:55.841Z",
+  "updated_at": "2026-12-21T16:50:55.665Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hot Wheels Tır",
+      "url": "https://www.amazon.com.tr/dp/B0D7PVSRXN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 599.99,
+      "image_url": "https://cdn4.telesco.pe/file/UoGUx7HyemPvsJzCFcuG6hVCQU42NEGxdY-A-9TTqZl60cw8xuYBt7eRK_SHwD2E5iSDsQ93jaLBjrxBYWoKO9yWUaWf9uKiePqiT8om6WrF6fspG7UAn-tfENHp0-iCQEXjDDqVqcmmry9zcKmvQgdjEgWx4VcJABRhLxqGK3p-KmTK-1p0WgFzFypgpUY-JayRD95EAmCNaJ0uNEBSF-tt1_IgO0DDpDQtDhgTKYm1jLj0ndsBsczNFjFHwDfEZk-iZVq9DuXWOZg6mAd4sBia0PYMQh3y7QLEkGdLpoRG7gjuGGrhCMZh-G34FEPpq0Mfaj9tHhExcWWMxGORRw.jpg",
+      "posted_at": "2026-12-21T16:46:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T16:50:52.651Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:50:55.660Z",
+          "price": 599.99
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA Fresh Sensation Kadın Roll On Deodorant 50 ml,72…",
+      "url": "https://www.amazon.com.tr/dp/B0C5XXXY4J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 93.3,
+      "image_url": "https://cdn4.telesco.pe/file/snNsRQC1uAOoW3jO_EOhjhyWgMw5Cq_Qw7b3h32TnV_xeKtGZC2mhLPO0XwER90IB2L0eFEXuN8jBBUPMa0resuoMjPDNCBnsI71nte0oxMe1P5_mEId5XKx2oQ5KtVVBpVkZCLO61rUFW1wZhJBPrnUzfNjlRlf7mcJtzRXqAwnP-EjhA0-BsjQU3A_C-27XcuBMccw0AgxOBk7b3PFZ6dkurJFs71k_gxQDAkjVUFM-e_eycEnT1airx6B9gJJIdKFElQg8WPTYDh4emjjCiDLLYXRT3vd_rM-KigD5kSajFgyDyFLpnWXaXu4fEsPjcATuSE4Aa0z0inEHZDseA.jpg",
+      "posted_at": "2026-12-21T16:48:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T16:50:52.651Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:50:55.660Z",
+          "price": 93.3
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Karcher VC 3 Beyaz Toz Torbasız Elektrikli Süpürge",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194905-ce0c2590",
+      "price": 7170,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194905-ce0c2590-k.jpg",
+      "posted_at": "2026-12-21T19:49:05+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T16:50:43.133Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:50:55.660Z",
+          "price": 7170
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Baştan Yöresel Bozdağ Karakovan Balı ve Yayla Çiçek…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194819-68c4d65c",
+      "price": 200,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194819-68c4d65c-k.jpg",
+      "posted_at": "2026-12-21T19:48:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T16:50:43.133Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:50:55.660Z",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Molfix Ürünlerinde %25 İndirime Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194614-08fd46ff",
+      "price": 150,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194614-08fd46ff-k.jpg",
+      "posted_at": "2026-12-21T19:46:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T16:50:43.133Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:50:55.660Z",
+          "price": 150
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Magly Manyetik Yapı Blokları",
@@ -909,6 +994,14 @@
         },
         {
           "at": "2026-12-21T16:45:55.836Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T16:50:55.660Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T16:50:55.660Z",
           "price": 230
         }
       ]
@@ -3534,76 +3627,6 @@
       "added_at": "2026-12-21T06:20:52.740Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Red Bull Enerji İçeceği",
-      "url": "https://www.amazon.com.tr/dp/B01LF1HRI0?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/PD-Eh1itnfQpDoTZtxxJAGJF8SalyN6HvS6hI-vlZnkId0MTD0pjwo-58Kk4VhMh1x164gDKpDv44eDYdtcIA4U5AnlYyVHApzZ5nVnC4GhJzhRqBERyYJdQRNadx3rKlGGyEneNeZvjaJj7Gpt__gUk9fCqKWP69VuqA1pQJvBWZaDLds_J2D0QjYYraEcGKps2mdk4U5Tzq_aTbtoYLjvWYuBLxtnr9IQhn9KxQJs1uaC8PBlOH3KB8CRpihvbPl-FEyzgEeilVnx2pO_QakhM2ZTOXsZ29z7y5XzXS3b0TO77a6j5G59RgohWh59YPE0zl4X4_hdxsRe20llpbg.jpg",
-      "posted_at": "2026-12-21T06:16:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "yayla Koçbaşı Nohut",
-      "url": "https://www.amazon.com.tr/dp/B07SRM4FMX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/i2Kkr2pSOmaEJs0DZiVm8PHGmrFVSgV1iqwM2MoT_NndHn4uzHOQm2LBguYHuU-FIxXNZIqLyxJsZqmVH3x9eNhc76ZUoo9kiDhzMo3Um36gKbws9NcLVHenJi9zs5G6DLMYL7MkA7_SqYm0ZMF2Qz47_Eq5UKKWhVhMlKafWtNVPeVi0ZvtxcKtcX1lLvLCjh3q8qn_RZYF4KpLKlm8XyRvv2M5LIlKrtl6F83wrhiysIzHfTClaVj_E2-zn87dO8kbtwH1B1a0HNZS-58JO7Ezf0xxBiZ1GkKVk_8nAnvEuJeM3XuwIx9OZJBvPoAEcKbowi_92zeZupQFDd9fYA.jpg",
-      "posted_at": "2026-12-21T06:16:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Duru Osmancık Pirinç 2kg",
-      "url": "https://www.amazon.com.tr/dp/B0C5B99MPK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/MkJePYNywA-ElyLBpSidprNP6sE1U71TMsh-8xgTJJJznqvSHZXy1I56VNoTy7IdyCKU4hUGH_TdbIP2SXXQyp9ku5WmgoHT-bBfz0gwki586joiSTeeiCP2aZA0-zhKn7YVnHiZdnEGdEiaOcX2lvGLn45KzK8vB9Nbg06F5a2UcOz2WcCE9DsU-f0WabA_tjWzl2K7SkZx_z7JAelns0FgUZMgItdVx_3Nkk5hUg6gfipWpLRHy6MP0LBfVrUdJXLK8lO74zGZfDIVYvfM8PnLIvUYPBvGomijUZoruhRbhy1tVLQ5Ksg78EyO7yox5S4Tzaj4Lq4l2rDMua_qQQ.jpg",
-      "posted_at": "2026-12-21T06:16:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Filtre Kahve Çekirdek 1 kg",
-      "url": "https://www.amazon.com.tr/dp/B0B724Q6Y8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 699,
-      "image_url": "https://cdn4.telesco.pe/file/C2qXcCC_jCFiR9ryEY7x77TUWhyhPlhy9dM0JzcXfx8UbUy2xSppZXoYx_KKzN3nSynv4V38dO-E_E1GXSYnNXA3zJ19GBnOAnU9SEde_sER2n6HbMDGVgEZaNpc-0y0FXYhYKMA2dJgsNksSlnzSajUCGatanvtJMQ0ekm2MVxhboQSBUq6zrQY94m04LTHVOT0849UK9PcoXYHi2KOdC9x34lmBrkAFV8thlbrCXs08dJavLfDyK9_Ijnst518cecLt-G3mIFiEHYBVnR-6uItdJALPNqyVQ-G77zegH3eA2vMQN7A0fQc4HX5ZrTCwdOj2z68BuxzxARc7Ulgzw.jpg",
-      "posted_at": "2026-12-21T06:17:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T06:20:55.753Z",
-          "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Orta Kavrulmuş Türk Kahvesi Çekirdek",
-      "url": "https://www.amazon.com.tr/dp/B0B74TKZLD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 580.9,
-      "image_url": "https://cdn4.telesco.pe/file/un8B_KIf3ZTNGOU4jXrRJmn5E3IkVgo2jfUZ2pEi6tV6dM3AG_mYZhF-8KEAHrJstiJbxfWr_3Ilc-u-9pq-Ty70OUb8xFf9_8afCzKkURJ1HzR1nJyXe7ZXnUS5fnuKJgJwn0mopoyulHTP7_dO6KszJQ_xxA7vQ6IveGQkz5SbOBqPlg65uLfoQZPpgKvSKrlE7ncPZ_jNiQXBvP8C0H2kfZi56ztRCDjnJh7ssRmML9TIGGIqAcOnIJc7VC2JpiP3JpDPJHK1WU3TqtRlxnAClsdrlEUyDl28tjef0DwpvLkqwUfaNVq0tGHwgh4HN49H6Hnp-W0ctbrTffEU8w.jpg",
-      "posted_at": "2026-12-21T06:18:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T06:20:55.753Z",
-          "price": 580.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3741,7 +3764,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T16:45:49.228Z"
+      "added_at": "2026-12-21T16:50:48.223Z"
     },
     {
       "store": "amazonozel",
@@ -3749,7 +3772,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T16:45:49.228Z"
+      "added_at": "2026-12-21T16:50:48.223Z"
     },
     {
       "store": "Amazon",
@@ -3757,7 +3780,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T16:45:52.828Z"
+      "added_at": "2026-12-21T16:50:52.651Z"
     }
   ]
 }
