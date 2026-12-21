@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:51:00.427Z",
+  "updated_at": "2026-12-21T17:51:52.503Z",
   "deals": [
     {
       "store": "Amazon",
@@ -1346,14 +1346,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T15:35:51.520Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:35:51.520Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:41:00.833Z",
           "price": 249
         },
@@ -1583,6 +1575,14 @@
         },
         {
           "at": "2026-12-21T17:51:00.419Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:51:52.498Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:51:52.498Z",
           "price": 230
         }
       ]
@@ -3886,7 +3886,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:50:52.069Z"
+      "added_at": "2026-12-21T17:51:45.685Z"
     },
     {
       "store": "amazonozel",
@@ -3894,7 +3894,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:50:52.069Z"
+      "added_at": "2026-12-21T17:51:45.685Z"
     },
     {
       "store": "Amazon",
@@ -3910,7 +3910,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:50:57.406Z"
+      "added_at": "2026-12-21T17:51:49.488Z"
     }
   ]
 }
