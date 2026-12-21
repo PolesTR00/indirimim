@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:22:30.417Z",
+  "updated_at": "2026-12-21T22:22:48.545Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -699,7 +699,7 @@
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
       "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13861,
+      "price": 13111,
       "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -729,6 +729,10 @@
         {
           "at": "2026-12-21T22:20:49.920Z",
           "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:22:48.545Z",
+          "price": 13111
         }
       ]
     },
@@ -1018,6 +1022,43 @@
         {
           "at": "2026-12-21T22:07:52.535Z",
           "price": 43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
+      "price": 13861,
+      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:10:58.112Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:12:48.820Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:15:53.501Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:17:55.864Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:20:49.920Z",
+          "price": 13861
         }
       ]
     },
@@ -3749,26 +3790,6 @@
         {
           "at": "2026-12-21T13:50:57.071Z",
           "price": 1448
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kodak KAAHZ-4 30951044-Blisterli Çinko Karbon Kalem Pil",
-      "url": "https://www.amazon.com.tr/dp/B00HUQYJJU?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 64,
-      "image_url": "https://cdn4.telesco.pe/file/ebiZkU4HQWn6lDTHFgBxFd_m_-r4RinWI5UipV5X-1F7aXy9pJd9tMSCg3sXfcW4P3-L45hsAr4zAB6JFfZvJgQ6zkDnLsr57jZ0Sn1vScfjzGUhrhTCRC6wrGwF6wXt1xs3l1wmyBALomdv2D8YZOmWWDKDHNGGm4OafIExGRB0_7AcxyZWMCPsmYvkfr2IclFe9RHJZZ9fVyzozgx7r-wX_2wvwQNtEFKQN3g1xWo5JkVK5k7dbB1O2xEglpoAWdN_cUX6GQEt4jUpI_Wk7ZEqtPtUFgQpSidXSkXYk9LB5MSnvTEsZxmEfMWP_Y6-jcklNAIu95LkAP1D16QHKQ.jpg",
-      "posted_at": "2026-12-21T13:40:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:45:56.320Z",
-      "coupon": {
-        "code": null,
-        "text": "Kodak KAAHZ-4 30951044-Blisterli"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T13:45:59.335Z",
-          "price": 64
         }
       ]
     }
