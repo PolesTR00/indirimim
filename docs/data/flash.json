@@ -1,6 +1,91 @@
 {
-  "updated_at": "2026-12-21T13:01:21.756Z",
+  "updated_at": "2026-12-21T13:05:52.616Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak İnci Antep Fıstıklı Beyaz Kare Çikolata…",
+      "url": "https://www.amazon.com.tr/dp/B0B4BKRVDL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 299.27,
+      "image_url": "https://cdn4.telesco.pe/file/NRQJVhF7mr6ZZUp0XZyejt7d4V0cT5RG1RTRxsEHv9yE_9BUm1OAqWImAtzLsZKp_wEYNlt_lYJbw8rmeKYW2mZY_QUVuCDQ9L42SDfVS34sBaZBl4xlk1iN3P7VayyDnC8QyFty_ltzvUTWrpbM00LhcJy4HL-0yzcan9mGIS6AjFFt5aoHGpt_kC3B8XhO_s1TqNMf8i6Ufctmt2p-oxPIRkDR5nIAkYBdAjfrM2tYuFCklngHFNIa7Hz1g3BsuL1Yqt0jrO4bDrUoj-kU7eYrAeWDc7glAURnLTSVahwyYJ0esTaCZ-UgO4pWFg_zCqxXCbz7SBLTfW_Pvi9Ffg.jpg",
+      "posted_at": "2026-12-21T13:01:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T13:05:49.592Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:05:52.608Z",
+          "price": 299.27
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Gold Honey Flakes Ballı Mısır Gevreği",
+      "url": "https://www.amazon.com.tr/dp/B09Z379RW7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 77.98,
+      "image_url": "https://cdn4.telesco.pe/file/NCcuWs1juTH9ymX08-HbczsOmWGOTmKwDGIqzN0F7dZ5kF2iF-PUN0NEKN5IVWlsIVNLTkMXCi_s2TA8xU8ov9Hy7UJYUWWMfn3u3edE1p6INKAFvhB8Z0Qup7QeBWxAag5I8mFhEvEIsaOlpdad7R_eWmDFDHHYmSNIp2hojV37Tb3QxzQkvfDFWui4Y6O8969IFMTHiSCHVT6KisxxZHernOGBTv0rb5K1IT8x2AhrA6wFqmQAjYkci6vle77MlFVkVpaxkLwGe1OEZwlDVnnrRPm_fv2X_4HOlBca5uJYnAdXMisgGnzZ-8bbKNzrpWnzcH5P-AHxnux2KVuV_A.jpg",
+      "posted_at": "2026-12-21T13:02:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T13:05:49.592Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:05:52.608Z",
+          "price": 77.98
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Crunch Tam Tahıl Ve Pirinç Gevreği",
+      "url": "https://www.amazon.com.tr/dp/B0CNQ114PK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 77.93,
+      "image_url": "https://cdn4.telesco.pe/file/WQhujrevGv1bxLMuzczn-QD14aLIzyQfiaJUhQLOFDUqS0UddqlIoRO6sBiBJu5bMTV1Wh6J3amvGyyNPPZ4hMFbiHn3kgZOE-If5TBwP_4fBENW-sVnlQoYU33mGwfsIFLJsvBuI37mkH1EHe3dzJue4Z6DJHsufrlw8b205SJzxeqdIp-nBIRNRnXzZzVfIc4HtZXiGG6ezr4Mn76C5DfzsuH8Ou5Ke81R95ZB0KB0ryOHE9rdPD1Eki2Puv-QSWBKVId9Ahqgok-xbidAeGB-MKGPuVOoPgn_PunMTmEL4W4dd4-Kj4C-5_BNaeeIa1oOUOggl-lz3gpfmq6hwQ.jpg",
+      "posted_at": "2026-12-21T13:04:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T13:05:49.592Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:05:52.608Z",
+          "price": 77.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 14611.01,
+      "image_url": "https://cdn4.telesco.pe/file/Uxqn7Wl4mJhxCRxnyUcT6sczr1MMbcGHhTRAI-Tzp1oGDsQK7pmaAz7e4aynopbxPYbbV_hDAP4HUp6QEl8f2jxjThCrBkXm6SBwUAJaL84ujrilPnbFsAHkAhB9BAPhB_Kw5tGKMBY1r1XG45gEu5KBJ-4G1KZFUCt2mCGW9H3gczjm59MYo0zl84D25vShfmsSFj81vfiJMiLaioba8_UtU83gj8yDektGnTKX0kf9CihquVbmQF4MgUfDwkoBEYG5bC8rzmqWZdTVCjMBwpxf5Q9NRwZR64yRMc4IIIfnV4YRS-8CGKEqc9N-cv-Llz-DLIYVAtCnkuk5zG_-lQ.jpg",
+      "posted_at": "2026-12-21T13:04:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T13:05:49.592Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:05:52.608Z",
+          "price": 14611.01
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13861,
+      "image_url": "https://cdn4.telesco.pe/file/jHx-filOo9YPUJ4kkyaTkCr09550j-V6-NMejXJU_1qibQFlX-9q0uAFCjD_mmnwyQSPtL8JchAfg_viBxND1Nhsat0CbNoej-oq8LpkMncjqxQaFdQzJnfAN93z449LzsGK1N1gP5lQJ-wdSub8mtbXsbrud5NHBcLGBZD-r3NyXujpM8itpXgf5IImrp-y4F1Q8ti88JkBm_M_enWtINStaN1fUAaj07s01ldA-667UWPRuP0DZGuhhc00BRc4j7jn6wZswWIUThbZps2YwTlXXgDXW2c0mFgKKsYQuC0ZAtwuyO_hPtT6B-4eZyTzIurUe1Hojo5uB-05HsRoYQ.jpg",
+      "posted_at": "2026-12-21T13:05:04+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:05:45.492Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:05:52.608Z",
+          "price": 13861
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Amboss Daisy 6 Parça Döküm Yanmaz Yapışmaz Omlet Seti",
@@ -3308,91 +3393,6 @@
           "price": 59
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Everest Kb-98 Sessiz Membran Rainbow Q Türkçe Klavye…",
-      "url": "https://onual.com/urun/everest-kb-98-sessiz-membran-rainbow-q-turkce-klavye-kablolu-standart-oyun-klavyesi-p-3739491",
-      "price": 509,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002723979050.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 509
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tudors Erkek Relax Fit Pamuklu 2 İplik Yumuşak Dokulu…",
-      "url": "https://onual.com/urun/tudors-erkek-relax-fit-pamuklu-2-iplik-yumusak-dokulu-bisiklet-yaka-lacivert-esofman-takimi-p-3765029",
-      "price": 510,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002990273122.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 510
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips Chp7022B/62 İkili Akım Korumalı Priz 1140J…",
-      "url": "https://onual.com/urun/philips-chp7022b-62-ikili-akim-korumali-priz-1140j-asiri-gerilim-koruma-p-3568285",
-      "price": 899,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002277925738.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 899
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Sinbo Shb-3062 Turbo Smoothie Blender 600 W 1,5 Lt…",
-      "url": "https://onual.com/urun/sinbo-shb-3062-turbo-smoothie-blender-600-w-1-5-lt-beyaz-celik-bicakli-p-1387344",
-      "price": 911,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001818328165.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 911
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fressi Fr-Hm1413 Panetta Hız Ayarlı Yeşil El Mikseri",
-      "url": "https://onual.com/urun/fressi-fr-hm1413-panetta-hiz-ayarli-yesil-el-mikseri-p-3765026",
-      "price": 775,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001595597867.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 775
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3466,7 +3466,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:01:15.393Z"
+      "added_at": "2026-12-21T13:05:45.492Z"
     },
     {
       "store": "AMAZON",
@@ -3482,7 +3482,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:01:15.393Z"
+      "added_at": "2026-12-21T13:05:45.492Z"
     },
     {
       "store": "AMAZON",
@@ -3498,7 +3498,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:01:15.393Z"
+      "added_at": "2026-12-21T13:05:45.492Z"
     },
     {
       "store": "Hepsiburada",
@@ -3514,15 +3514,15 @@
       "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:01:18.733Z"
+      "added_at": "2026-12-21T13:05:49.592Z"
     },
     {
       "store": "Amazon",
       "code": "SEPET500",
-      "text": "Amazon Süpermarket Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:01:15.393Z"
+      "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T13:05:49.592Z"
     }
   ]
 }
