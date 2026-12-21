@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-21T14:40:54.023Z",
+  "updated_at": "2026-12-21T14:46:28.009Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Çaykur Tiryaki 1000 Gr Çay 3 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0CSWB7P41?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 822,
+      "image_url": "https://cdn4.telesco.pe/file/Io7vmJXiXhfYWf-qvsKgFrBAU8bWumGBBxFPS-btiM45qDPm7ohPlp7RJhA6-tgCa1hqL1W2jiJQ0CqTbz1gZjA1L-g3IWy03xGCr-CXeUn6ZivqE412vDdR4xiHmISNvJmrpeU5Z_52ro002DzhaBvnoXnGyw2PaoklkgDQWM34FZEmA1uwDmsJtpeu-ZZ92bRdAJOCKBtt3ny8Zgitx74UsHQp67Ngt_FCe-ZltZ4CqiSv1XyRj0O3OTIF3IiEQKhoZkPP_vV3-fZRLsbsR5lrSVxclBrE36IdAeKTj6GGOHLhUCGyZC6pE8A3vbcBD3yjPPd5xuAd7oExKUJ-Wg.jpg",
+      "posted_at": "2026-12-21T14:41:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:46:24.991Z",
+      "coupon": {
+        "code": "ALV6UT",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T14:46:28.003Z",
+          "price": 822
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Karaca Bade 2'li Kesme Tahtası 28/33 Cm",
+      "url": "https://ty.gl/w50djhdu7jx32",
+      "price": 189.99,
+      "image_url": "https://cdn4.telesco.pe/file/PonxNbGHaZ9_9fTirnPo5V1pV2iiIT2Geg1AH6s4QXF2_Ab3lWnCzjmb7iV7V6uJJPCx7FVh05orgO3MaqHIwQ2B0hleLmvbX1mRY3NTqDmQbf4VKPWszmqwrheutYGU7B4jpkdgP-svK2yo-9T1aTrm0NxrKeCT5ZG81dmxqkPU7Q3VNBHEsBBmh2VsfjpeCd_kd9578YaceWQNQxGDOAm1Z9lvuQObmLtue9fh13rSQsGuxi_Yn46ULaTfonm__NV5RYRXzI2fstmJLhVmKTGYLupeSCblpJH6qUxxnsRWGv7A3P9CP40NJDEUFVZUoopeWFrg6SNI6Yo6-s0nOQ.jpg",
+      "posted_at": "2026-12-21T14:43:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:46:24.991Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:46:28.003Z",
+          "price": 189.99
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lipton Ice Tea Şekersiz Şeftali Şekersiz İçecek 1000…",
+      "url": "https://www.amazon.com.tr/dp/B0FNDWNXMF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 89.33,
+      "image_url": "https://cdn4.telesco.pe/file/Yvmq38RfBqD1qa3oYXk2VZYHVczRziTK5mONX-bNZVZahiS1eE6OOarHMnQlWRPZXccDyVVnA4Hp26Ik_kNenEApAGAlbcWuXm_7QEJGt9rXM_IDi4BGvSzw03FgEwdymvPQZJqBOuQKia3UuavDTJW-Ri_2vcROFVRSMs1MxkakHl-aYQ-DRA_KUH98kc48rwciJqajKiHfjemlAcz7DH-X2uV-6qCAhv9F2-GLOyDuoRITigzyIEPE2GoKeCB25-DAlz2Rhy6jO0mPwaUt1zTlunSdmI1jtEUcLMbkIAMfQ3Xw2lvr-KUb0lQRsuZjyPfFOQc7x_zgt2XPlmSKFA.jpg",
+      "posted_at": "2026-12-21T14:43:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:46:24.991Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:46:28.003Z",
+          "price": 89.33
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
+      "url": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 719,
+      "image_url": "https://cdn4.telesco.pe/file/mKYk-prUBhgUqdSbrpTdRIh9u3o-v93symyOeJVD_2_iBSHnZrs8inFweHuL6qwhNEHCCl-o_j3FlRqMr0qG-tfztGTfHC3JWYEF8wuVVGWSBFQS7PqYfQLtO1YWh_A4q3y00i4svtFXsKSaSmlJlc6xCwPirP5EgqKhn-a4O6oqLPcgYd27kOqaCHnmJsM0oLtA7tzmcKFmGhlRKF1XtPpy5DfuahxmpD11KBCmmRGbI-rvF29i8h7fwTFykc0vpe94xDWR9dqZmeSb0D9CVZWrOvWryftggnxyoBKcvnVDdXI5xkda32VlVFRtva5WUEkM3KltqaxATAiG95lg7Q.jpg",
+      "posted_at": "2026-12-21T14:40:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T14:46:21.267Z",
+      "coupon": {
+        "code": "ALV6UT",
+        "text": "kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T14:46:28.003Z",
+          "price": 719
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS TUF Gaming A16 FA608UHI-TU277",
@@ -3320,77 +3394,6 @@
           "price": 133.27
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "URBAN Care Coconut Coffee Yenileyici ve…",
-      "url": "https://www.amazon.com.tr/dp/B0BXLJ6MSW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 60,
-      "image_url": "https://cdn4.telesco.pe/file/OKPHJRmD7yY1TdlCHm96KTuXdWV4tSV61A79MbikyLqMICn8Sfx-ZvxQOTIn1DCCtT1HcRoIfXQjFplukmqQc6tPKdVcumf5zCTuGzMKmr5w7CQ70DzqeRRzodhOaFGVKGKt2bYFKPH7yQFcDLQu0d7FDlVZyHVjQzgvagpS-iLJWmpN4wtVKEMhvFAxr6Tlkg1PI0F-iRUYtr99gLZ5L9LZ2DJ9d27XhNvmc1kWBqG6zy8GWVPCyI6stf6dnXJ4yGOF6r79_0796lNGet8VSGZGUVzv7BHJGl0iJ4IGed3mqswcguirghkuin8eio_OnM0drTxWRiiPn0--RSCu-A.jpg",
-      "posted_at": "2026-12-21T02:59:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T03:01:50.511Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T03:01:53.524Z",
-          "price": 60
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Urban Care It's So High Kuru Şampuan 200ml-Vegan-Uv…",
-      "url": "https://www.amazon.com.tr/dp/B07L7RCLCK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 110,
-      "image_url": "https://cdn4.telesco.pe/file/khRsmHCxlqkzu7tvjiAAk8NmPk2Y0Z82GWRv7FqCtH3o2If3VW0PNobJAJimOBNv_I2W-1_I3kZjaFYqfcvbbx9bpU6MoJvxe6BzCWI5xxWM3ncqJY3Tctn90cupDvpCr49ikguNhDeYGiQMV1cUiKr2M23sFvJGnvK8-IEV6TeUdh7CGgl-UZiesNwSfrRnpwbsMrDIsv9-L4njW1xKtssnNbi7igURWU09xR5i7UEW04oO7BeiBltA2uPk7L2mwbKNzWFg-ItBNePwnTg8MOSLoSeCEojdgNcco2InX3qpDbYKT3ymXP4_BbbG49bb2Nq02ETkC__ZJAjbVXo5Yg.jpg",
-      "posted_at": "2026-12-21T02:59:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T03:01:50.511Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T03:01:53.524Z",
-          "price": 110
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "POWERTEC TR-601 Profesyonel Fön Makinesi & Saç Kurutma…",
-      "url": "https://www.amazon.com.tr/dp/B0C868L6DY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 778,
-      "image_url": "https://cdn4.telesco.pe/file/tbDJuXJy_5FOeoTRSs4EPP5nuZABe8Y1Ua9TwSJDqITJqIbaxfym9bgAc9TGiolUxiTUkRccn2mkg3tZ18b_R0WH85zJWrPifznEHoHQA-KlNQv1eAN0qB2Jts9kOAuc6tSefIClVh1ga_Yc8ktwbjHJnlT5_Vr9eW5CBk2ovj0evORHYAtmmYOXI2lGfCP3MSWu36dPwdJBT1wCdJJMMVQVhIdd3GeBE-WSe9OrlLaPnbAkS4sjW3DAdnrf3uF7EkWPS5pLC0C2048N8gP6gWw2eN-IORxWqsYb9oRr44LhGE1h6qmRrzEInMTWxqEiMkE48pPvRPc1enMu4ekyNg.jpg",
-      "posted_at": "2026-12-18T18:58:24+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T22:25:04.223Z",
-      "coupon": {
-        "code": "BAKIM250",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-20T22:25:10.482Z",
-          "price": 778
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Boxerlarda İndirimlere Ek Sepette 400STAR…",
-      "url": "https://yakaladin.com/firsat.php?id=20261219233924-74879f4c",
-      "price": 84,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219233924-74879f4c-k.jpg",
-      "posted_at": "2026-12-19T23:39:24+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T22:20:41.693Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:20:51.726Z",
-          "price": 84
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3496,7 +3499,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:40:47.078Z"
+      "added_at": "2026-12-21T14:46:21.267Z"
     },
     {
       "store": "Hepsiburada",
@@ -3521,6 +3524,14 @@
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
       "added_at": "2026-12-21T14:35:49.430Z"
+    },
+    {
+      "store": "amazonozel",
+      "code": "tükendi",
+      "text": ".",
+      "url": null,
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T14:46:21.267Z"
     }
   ]
 }
