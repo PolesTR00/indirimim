@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T14:30:28.870Z",
+  "updated_at": "2026-12-21T14:31:18.139Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Arındırma ve Parlaklık Kepeğe Karşı…",
+      "url": "https://www.amazon.com.tr/dp/B0DT9VS2Q1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 95.2,
+      "image_url": "https://cdn4.telesco.pe/file/HtldNDj-5UuX9pyeb7IP6QaBvQe9ixyTKbZtAleUaXVtI9OhmIcShJtBKKRp0GQ3wgp1HhkqsnLNrAd4YS0eroBQL8ks3-ZyX_qPNfQ3UDjHdYPmnExBsxL-3o6SlAi9s8DcjWfwY3wQzxkVty1ACFxClgs0KfuXxZnXtPprMTh0CyXZpwP3Ka0Zg_ADzRsix3ySdbryZVwvty3gPBaTpvaMe1URbzFgjj-at58IJrhvH1ocaTx6xoP5bmdhLED34GQlcXdN3P8aDBieJGKrXUZjK2fjG3QgaWGd8mTgMeHQ1EiufxpPIg1SvPuOdQhcFtTTYuhZH9Ixn4hD22Zgpg.jpg",
+      "posted_at": "2026-12-21T14:30:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:31:15.114Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:31:18.131Z",
+          "price": 95.2
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Palamidas Soğuk Sıkım Natürel Sızma Zeytinyağı 5 lt",
@@ -3368,23 +3385,6 @@
           "price": 89
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Familia Jumbo Kağıt Havlu 1Xxxl 6 Rulo X 2 Adet Ultra…",
-      "url": "https://onual.com/urun/familia-jumbo-kagit-havlu-1xxxl-6-rulo-x-2-adet-ultra-emici-ve-dayanikli-kagit-p-3465542",
-      "price": 160,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001616545795.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:12:55.594Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:12:55.594Z",
-          "price": 160
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3474,7 +3474,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:30:22.353Z"
+      "added_at": "2026-12-21T14:31:11.268Z"
     },
     {
       "store": "AMAZON",
@@ -3490,7 +3490,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:30:22.353Z"
+      "added_at": "2026-12-21T14:31:11.268Z"
     },
     {
       "store": "Hepsiburada",
@@ -3514,7 +3514,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:30:25.848Z"
+      "added_at": "2026-12-21T14:31:15.114Z"
     }
   ]
 }
