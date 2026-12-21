@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T06:55:49.255Z",
+  "updated_at": "2026-12-21T07:01:19.398Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261221095826-1d3e1ba0",
+      "price": 1099,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221095826-1d3e1ba0-k.jpg",
+      "posted_at": "2026-12-21T09:58:26+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T07:01:08.544Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T07:01:19.392Z",
+          "price": 1099
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas Terrex Hikster LT Erkek Outdoor Ayakkabı",
@@ -3389,23 +3406,6 @@
           "price": 39.27
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Yüzey Temizleyici Beyaz İnci 900 Ml",
-      "url": "https://www.amazon.com.tr/dp/B09S3Q2SC5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43.93,
-      "image_url": "https://cdn4.telesco.pe/file/bJpGojU-nAh65q1dXJJIgKdpxSLwsEc-cBsZkKm2U1CCU3n2a0XeGbqSR7_G_o_8ipdx_EQpQVYF3dN_zFLR59gfANnqnWCc1qlGPg0oBGs8Tes9Wd3MJkFxdY25cCVspM1znmSxIX-2C1_9Fuks1_72A32bj_6h649gelR5YiW_QneH8A2YddL9JYMDz0WHx3IkrYABfesxLbMXSrMSgMYMkd88qNZFmNewLjazLkIH-zyXp8p_5aFkTy9BOBDytSxBWcvdxExK0fIa3FzX1mBtp1dztQXcC13tkQCUYEuQxuVJDjExeNlseoXe2H7Vtp2HTEATgMLY8yQwxABUfQ.jpg",
-      "posted_at": "2026-12-20T15:07:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:10:49.840Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:10:52.853Z",
-          "price": 43.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3431,7 +3431,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T06:55:42.837Z"
+      "added_at": "2026-12-21T07:01:12.830Z"
     },
     {
       "store": "Amazon",
@@ -3447,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T06:55:42.837Z"
+      "added_at": "2026-12-21T07:01:12.830Z"
     },
     {
       "store": "Amazon",
@@ -3455,7 +3455,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T06:55:42.837Z"
+      "added_at": "2026-12-21T07:01:12.830Z"
     },
     {
       "store": "Amazon",
