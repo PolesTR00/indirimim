@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T10:15:58.952Z",
+  "updated_at": "2026-12-21T10:21:24.087Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MERRELL MORPHAXIS AyakkabıErkek",
+      "url": "https://www.amazon.com.tr/dp/B0GR3W7D62?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2380,
+      "image_url": "https://cdn4.telesco.pe/file/aIFkDr6tllNNsYskxpDl2mF8bw6p5KjlZ7OtzcM5gwzwL9lKX9zTtkNzIQteIeodd5-B84T_lVG1b3agOSHT0VVfVN39anN7x3am7-jLMsXryer9JqNfSvxOExGH5Z7p6a5Yqe6YHb2EL2SDGKyDcrn7iztKjoeqcohnNT6J7SfiWakbif_a-ejRt_IfNeW5SBkbQkqGG_Ccr2ALbcfVh1bdQTOJco45AdweuJ-0K7oW7cqbTq1cZRiJ-b6Ii-0twtPnRvCrTlLRyCmesEhWMq99pCSOON5QlDjvSO9kIpySxxuDHtCFbcDcgjXgeelBYqKlSBCBGyqUoLijrKm1vQ.jpg",
+      "posted_at": "2026-12-21T10:19:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T10:21:17.680Z",
+      "coupon": {
+        "code": "ARALIK500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T10:21:24.082Z",
+          "price": 2380
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Home and Garden Yüksek Basınçlı Yıkama…",
@@ -3378,23 +3398,6 @@
           "price": 588
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Vardem Can Ali Toys Türkçe Müzikli Eğitici Piyano",
-      "url": "https://yakaladin.com/firsat.php?id=20261220190332-d6191e8c",
-      "price": 401,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190332-d6191e8c-k.jpg",
-      "posted_at": "2026-12-20T19:03:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:05:35.756Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:05:46.276Z",
-          "price": 401
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3444,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:15:52.567Z"
+      "added_at": "2026-12-21T10:21:17.680Z"
     },
     {
       "store": "Amazon",
@@ -3468,7 +3471,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:15:52.567Z"
+      "added_at": "2026-12-21T10:21:17.680Z"
     },
     {
       "store": "AMAZON",
@@ -3476,7 +3479,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T10:15:55.934Z"
+      "added_at": "2026-12-21T10:21:21.070Z"
     },
     {
       "store": "Amazon",
@@ -3484,7 +3487,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:15:52.567Z"
+      "added_at": "2026-12-21T10:21:17.680Z"
     },
     {
       "store": "AMAZON",
@@ -3492,7 +3495,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T10:15:55.934Z"
+      "added_at": "2026-12-21T10:21:21.070Z"
     }
   ]
 }
