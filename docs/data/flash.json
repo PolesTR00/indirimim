@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-21T07:45:57.940Z",
+  "updated_at": "2026-12-21T07:50:57.428Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI CYBORG 15 B13WFKG-490XTR Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0FW4NDN4K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/iLeHTjoVcqhyFgJekBqEwtxuieOpcaBFleMAIP29FwOhWjkd8eK2rEWfb5YCKqitZMbRTNoodyk3qI28C6sxsbYcZrvkSGpds9mgTBL73fKP7Amzqk4Omqk6Vm9C7WfOS366cT9lZrRfJh-9qLPlI1qz0w6p-3zs9RFZVgtJfr94CsB3K8PrLB5FW0q-UdfV4RoDDOB2VIgjdJhuL_u9gkxxQdUn4FbaoB5iu4KUHLU5_wM7SpMfWsZzu78FaVH-n-fS5-IvyTC_MDNq3OX7WUm8w7m7YiPaUC9hqqA0dHyFxbjz2eQAHGF9GIA5A_J1qXhz1SZpedn4_LxRpSHXEg.jpg",
+      "posted_at": "2026-12-21T07:45:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T07:50:54.407Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Bosch Home & Garden Easy Rotak 32-235 Çim Biçme…",
@@ -3389,23 +3401,6 @@
           "price": 899
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé 1927 Çifte Kavrulmuş Fındıklı Gofret",
-      "url": "https://www.amazon.com.tr/dp/B0BYDKQ3DS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 224.17,
-      "image_url": "https://cdn4.telesco.pe/file/PZluPK6j2W9pIbto8pbXXEQdLjJ-iNuEyi9uq1fPA6gJ3L7bH_US5UHa86X36OUtWKzVh6eu27FAmUz3SWXyPR5bt767IJpQUNfCnG3MATW2Fd0Q3BNo9ZJPcIxs14zZC_B8TqT-E0tk3Jt9fXNk7HZ96QUsBeEAlwPKxnHlNVtCC2Qpa8sLNiWNSXB254UjVHJRJc3kVzv-vBlZwS7Rr_w6ZtKlsuRUxbfm4JU6Twq-rd77HGYM4Pwx1-QxlCTUKG0v4FZ5iFWU3n89fglscrbw1ptv9khkSgmrFqhVgoAtNKfUafqQm8-qyFbvXYPy-Qy1sABNMEKxJGJEwdLTJQ.jpg",
-      "posted_at": "2026-12-20T15:10:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:15:51.027Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:15:54.039Z",
-          "price": 224.17
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3431,7 +3426,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T07:45:51.387Z"
+      "added_at": "2026-12-21T07:50:50.884Z"
     },
     {
       "store": "Amazon",
@@ -3447,7 +3442,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T07:45:51.387Z"
+      "added_at": "2026-12-21T07:50:50.884Z"
     },
     {
       "store": "Amazon",
@@ -3455,7 +3450,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T07:45:51.387Z"
+      "added_at": "2026-12-21T07:50:50.884Z"
     },
     {
       "store": "Amazon",
