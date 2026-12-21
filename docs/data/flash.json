@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T12:56:20.922Z",
+  "updated_at": "2026-12-21T13:01:21.756Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Daisy 6 Parça Döküm Yanmaz Yapışmaz Omlet Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261221154910-4436e82e",
+      "price": 959,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221154910-4436e82e-k.jpg",
+      "posted_at": "2026-12-21T15:49:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T13:01:11.483Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:01:21.748Z",
+          "price": 959
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Star Wars: Klon Savaşları Yüzbaşı Rex Y–Wing…",
@@ -3376,23 +3393,6 @@
           "price": 775
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Baxter Erkek Dik Yakalı Fermuarlı Relaxed Sweatshirt",
-      "url": "https://onual.com/urun/baxter-erkek-dik-yakali-fermuarli-relaxed-sweatshirt-p-3765027",
-      "price": 419,
-      "image_url": "https://m.media-amazon.com/images/I/51CYchrJYpL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 419
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3466,7 +3466,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:56:14.051Z"
+      "added_at": "2026-12-21T13:01:15.393Z"
     },
     {
       "store": "AMAZON",
@@ -3482,7 +3482,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:56:14.051Z"
+      "added_at": "2026-12-21T13:01:15.393Z"
     },
     {
       "store": "AMAZON",
@@ -3498,7 +3498,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:56:14.051Z"
+      "added_at": "2026-12-21T13:01:15.393Z"
     },
     {
       "store": "Hepsiburada",
@@ -3514,7 +3514,15 @@
       "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:56:17.906Z"
+      "added_at": "2026-12-21T13:01:18.733Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "SEPET500",
+      "text": "Amazon Süpermarket Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:01:15.393Z"
     }
   ]
 }
