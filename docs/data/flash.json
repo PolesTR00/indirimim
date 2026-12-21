@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T08:10:57.284Z",
+  "updated_at": "2026-12-21T08:16:21.390Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221111056-04af52a4",
+      "price": 86,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221111056-04af52a4-k.jpg",
+      "posted_at": "2026-12-21T11:10:56+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T08:16:10.642Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T08:16:21.385Z",
+          "price": 86
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Philips Siyah 1140 Joule 2’li Akım Korumalı Priz",
+      "url": "https://yakaladin.com/firsat.php?id=20261220182005-a931c754",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220182005-a931c754-k.jpg",
+      "posted_at": "2026-12-20T18:20:05+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T08:16:10.642Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T08:16:21.385Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Omo Express Fresh Sıvı Çamaşır Deterjanı 840 ml",
@@ -3367,40 +3401,6 @@
           "price": 37282.15
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Nesquik Duo Sütlü Kakaolu Tahıl Gevreği 310g",
-      "url": "https://www.amazon.com.tr/dp/B08G1TVFJ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 134.93,
-      "image_url": "https://cdn4.telesco.pe/file/tZx5Y0kjR3zk3lazxgduD_GG1fuXLTPYsfYG0lVipQGh_xCi6u3jw4G9o5OIVFb4259BPndLKRW9K2HTr1ohM-ucf_msN-us5u3XctiiPMOF3Pqxry-kOW6KlKg2vstONLyQCvc1D1O2WFSz6IDZPNjmxnIJ877tKK9ldN023BN0p2iwo2rRvBqcJtztZG3GKxiq4x-E7zb1vD6Jd930RiDbL4jRBFjUQMaaziNM3AziGwdFXZztI9pDF-KZvm6gB_ctHWLnYnGZoadKABYgDsblUwrUdwReAhnjJ6qOreqtwSBrfBLioX6VmZ5r8gyYdiNA-i9kDHPX2eJWs1KiBw.jpg",
-      "posted_at": "2026-12-20T15:17:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:20:27.674Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:20:30.691Z",
-          "price": 134.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Kitkat Chunky Kakaolu Kurabiye Parçacıklı Beyaz…",
-      "url": "https://www.amazon.com.tr/dp/B0G5YS27WZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 293.17,
-      "image_url": "https://cdn4.telesco.pe/file/luUvo4e8y1T1k3nPm4Wk2a8mgR2GBUf38U-KRk9sqKeZc6akHO8SWtXdOGgpqUz6sdiOqOiBF0Zs_z20hwuN-MaxoRyT1ei1pNL0Kgyd6-5C0XYoOCUDxZnX--1YdV29XnrY-niGzRJ-tpCJrf5VAGisBYKvw5i7cBoXldi6iniEYwbew0akZzfS96iYkXlMp0WPukCpql49-vw-cv5lL0b0o3JdVL970y5xFv5JYFxot3MHk6a6HvOLlTypvih94WqhZevHs1rR41OK7OizDnMwDnhhH-64pncXz7WXoo8wmHJurrl86blWvyU7FNdBPffsZJ5m2zxhASx4tjVqYw.jpg",
-      "posted_at": "2026-12-20T15:20:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:20:27.674Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:20:30.691Z",
-          "price": 293.17
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3426,7 +3426,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:10:50.689Z"
+      "added_at": "2026-12-21T08:16:14.811Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3442,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:10:50.689Z"
+      "added_at": "2026-12-21T08:16:14.811Z"
     },
     {
       "store": "Amazon",
@@ -3450,7 +3450,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:10:50.689Z"
+      "added_at": "2026-12-21T08:16:14.811Z"
     },
     {
       "store": "Amazon",
