@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-21T13:31:13.725Z",
+  "updated_at": "2026-12-21T13:36:16.639Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Prime Üyelerine Özel: Nestle Çikolata Gevrek Sepette…",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2X4X1KOIAK9WE?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/tgD_OJi9WloSBWlcvL8ZZuXddyxDTQyfG1jlL9mYUuCHEYLdxT8mnpnv3CSKjepz3-2LsImAKk3qC5QNn8RE4AvFf9l4zyBrI377pK18hx4LAlEBvXmLKfq7HdyM05aHx8W76TT3iPmWQZciF9gi3CB4jm0GYRV9mIR7j1br43ES_vnx_wwHFXiy0DqcAJlpasMMA-1pGpGtsBQRnhcW3uOcNwU_hglD1tTZ9iHtrh0k0aG-zxzRIsc7mmHyvvPK-_HUZ2I4_EQIktk3cDLm8hLTK5uUTtjKcL3RKKS-qXJ9gu8sPYlq40XK3awEJmWXYo-OuHuYpJczR6x9uBeZEw.jpg",
+      "posted_at": "2026-12-21T13:30:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:36:10.180Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Sütlü Çikolata Kaplı Antep Fıstıklı Draje",
+      "url": "https://www.amazon.com.tr/dp/B09TFQCKXQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 41,
+      "image_url": "https://cdn4.telesco.pe/file/lfYZulDWVSufL66aVhe8hTH6j0dlB74vakzlFpgRxMJ38AcNtL6BcCFXM5M63durByC0VAvMIzlSpKCmxemnzSYxQGj9KIr6NeGsIjbf-1sOMv87mI-dr1JQ4hIdcAFDMv3b3aibVMmZtCPbyl9ao9-5jHgT4u5vyV66eEQ2H8wJDVgnPUZhBBRzOl0cQ2xnEPLF2uSadxF4c-UP7qtte2QAtNvhdVniVqkTJ4LWF-aI_zi8HuO1JjsECyG2MR7EusvWnsjZMcSKp-P-tP6X0DodkjNQ0QRFfBJpGKq8RMXfcZrNPkPdZ5cXdTr1Kmr0oJXG0O_XonNw5wJSByHk8w.jpg",
+      "posted_at": "2026-12-21T13:33:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:36:10.180Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:36:16.634Z",
+          "price": 41
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Gece Antep Fıstıklı Bitter Çikolata 60 G",
+      "url": "https://www.amazon.com.tr/dp/B08QXFS7MM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 52,
+      "image_url": "https://cdn4.telesco.pe/file/gNTMdcLKV9ZAQHSc5Z-pJ1RwfF5r-4H-vKV68IGifv7VzInKlDawgfEfaHtzvl1weTNfA0KbIu8cKPSnkFTm3zrsAayTjIglbowm1B8AOAYJYX6sTdKQcms_LRZZ9GzqO8bEL0VszaCJTeMdXq1ylR2nEjnC3vbE6lsSlh6i3IqQnRhcaCsMXAWjCtl8NsGA81OquS054UBqE6H9ok1EJyOXRYr9NPqIUXl8paUKi18GhtXnAORS7oSYu35LQJYYELzW0ljKH0JyFJs2mzE39kRSZj9FkQ8TAVW3L0vgny9eY1IlcfsCTxLen1JeovKWE113yKaqCOxNnkni5rfBzg.jpg",
+      "posted_at": "2026-12-21T13:34:34+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:36:10.180Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:36:16.634Z",
+          "price": 52
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé KitKat Chunky Bol Sütlü Çikolatalı Gofret 12 x…",
@@ -3327,57 +3373,6 @@
           "price": 473
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Taviloğlu Fotoğraf 60 Adet Solmaz 5X7 Fotoğraf Baskısı",
-      "url": "https://onual.com/urun/taviloglu-fotograf-60-adet-solmaz-5x7-fotograf-baskisi-p-3762773",
-      "price": 174,
-      "image_url": "https://cdn.dsmcdn.com/ty2067/prod/QC_ENRICHMENT/20261216/17/70e42f51-11c5-368d-b807-1b780a36aef2/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 174
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mmetalic Siyah Relaxed Fit Bisiklet Yaka Sweatshirt…",
-      "url": "https://onual.com/urun/mmetalic-siyah-relaxed-fit-bisiklet-yaka-sweatshirt-duz-paca-erkek-esofman-takimi-p-3747139",
-      "price": 359,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001192087644.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 359
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Perotti Mikro Kapitone Silikon Yastık 50X70 Cm",
-      "url": "https://onual.com/urun/perotti-mikro-kapitone-silikon-yastik-50x70-cm-800-gram-p-3371477",
-      "price": 198,
-      "image_url": "https://cdn.dsmcdn.com/ty1721/prod/QC_ENRICHMENT/20250801/14/d081eec4-54c3-3292-bf15-1aa9efb45476/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 198
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3446,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:31:07.133Z"
+      "added_at": "2026-12-21T13:36:10.180Z"
     },
     {
       "store": "AMAZON",
@@ -3467,7 +3462,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:31:07.133Z"
+      "added_at": "2026-12-21T13:36:10.180Z"
     },
     {
       "store": "AMAZON",
@@ -3483,7 +3478,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:31:07.133Z"
+      "added_at": "2026-12-21T13:36:10.180Z"
     },
     {
       "store": "Hepsiburada",
@@ -3507,7 +3502,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:31:10.711Z"
+      "added_at": "2026-12-21T13:36:13.623Z"
     }
   ]
 }
