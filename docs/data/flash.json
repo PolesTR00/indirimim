@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T17:51:52.503Z",
+  "updated_at": "2026-12-21T17:55:46.869Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Selin Limon Kolonya 900 ml 80° Alkol İçeren…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221205303-2cec8341",
+      "price": 110,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221205303-2cec8341-k.jpg",
+      "posted_at": "2026-12-21T20:53:03+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:55:36.167Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:55:46.864Z",
+          "price": 110
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 17 Pro Max 2 TB:ProMotion teknolojisine…",
@@ -1346,14 +1363,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T15:41:00.833Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:41:00.833Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:45:56.199Z",
           "price": 249
         },
@@ -1583,6 +1592,14 @@
         },
         {
           "at": "2026-12-21T17:51:52.498Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:55:46.864Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:55:46.864Z",
           "price": 230
         }
       ]
@@ -3729,26 +3746,6 @@
           "price": 66
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 600 serisi AC0651/10 Hava Temizleyici",
-      "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4799,
-      "image_url": "https://cdn4.telesco.pe/file/asLmTdANeeSJawwTeyvl7-PMkjQxSVKDkc7HqQx7yGrjz5-hJxaWJOJI4XcetkUtzjllEhZpv2YiDjxFfJjblTLSwTRjNo_6-LCNyS8tMLPg9-hQASo2n1TrT-4hNrw71oSp5LBhyu66WFy0SGddzkyfyYNbsCc2a5ZzL-TKfvHccGfmfUK_CZ9H3RcEWJ7VNhIHIsh-KphoMZaFvZtoVpBJ5-t2u59WplF_xWqGEF3_LymDUl0Ypr622wjYyWL5o85Vel96MbCQtKQ4_kXopdC9TeUaZALCLt25gA6riJv3YVjNtZdqCDeA0vSg0fxfTcL-Jr6v-cG70LRMhIPpww.jpg",
-      "posted_at": "2026-12-21T09:06:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T09:10:50.259Z",
-      "coupon": {
-        "code": "SEPET1000",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T09:10:53.270Z",
-          "price": 4799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3886,7 +3883,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:51:45.685Z"
+      "added_at": "2026-12-21T17:55:40.326Z"
     },
     {
       "store": "amazonozel",
@@ -3894,7 +3891,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:51:45.685Z"
+      "added_at": "2026-12-21T17:55:40.326Z"
     },
     {
       "store": "Amazon",
@@ -3910,7 +3907,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:51:49.488Z"
+      "added_at": "2026-12-21T17:55:43.854Z"
     }
   ]
 }
