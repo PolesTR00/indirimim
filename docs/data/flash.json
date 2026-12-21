@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:35:51.525Z",
+  "updated_at": "2026-12-21T15:41:00.837Z",
   "deals": [
     {
       "store": "Amazon",
@@ -644,6 +644,14 @@
         },
         {
           "at": "2026-12-21T15:35:51.520Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T15:41:00.833Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T15:41:00.833Z",
           "price": 230
         }
       ]
@@ -3610,7 +3618,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:35:44.735Z"
+      "added_at": "2026-12-21T15:40:54.259Z"
     },
     {
       "store": "amazonozel",
@@ -3618,7 +3626,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:35:44.735Z"
+      "added_at": "2026-12-21T15:40:54.259Z"
     },
     {
       "store": "Amazon",
@@ -3626,7 +3634,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:35:48.509Z"
+      "added_at": "2026-12-21T15:40:57.824Z"
     }
   ]
 }
