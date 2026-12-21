@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-21T09:05:50.038Z",
+  "updated_at": "2026-12-21T09:10:53.276Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 600 serisi AC0651/10 Hava Temizleyici",
+      "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4799,
+      "image_url": "https://cdn4.telesco.pe/file/asLmTdANeeSJawwTeyvl7-PMkjQxSVKDkc7HqQx7yGrjz5-hJxaWJOJI4XcetkUtzjllEhZpv2YiDjxFfJjblTLSwTRjNo_6-LCNyS8tMLPg9-hQASo2n1TrT-4hNrw71oSp5LBhyu66WFy0SGddzkyfyYNbsCc2a5ZzL-TKfvHccGfmfUK_CZ9H3RcEWJ7VNhIHIsh-KphoMZaFvZtoVpBJ5-t2u59WplF_xWqGEF3_LymDUl0Ypr622wjYyWL5o85Vel96MbCQtKQ4_kXopdC9TeUaZALCLt25gA6riJv3YVjNtZdqCDeA0vSg0fxfTcL-Jr6v-cG70LRMhIPpww.jpg",
+      "posted_at": "2026-12-21T09:06:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T09:10:50.259Z",
+      "coupon": {
+        "code": "SEPET1000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T09:10:53.270Z",
+          "price": 4799
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 600 serisi AC0651/10 Hava Temizleyici",
+      "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4799,
+      "image_url": "https://cdn4.telesco.pe/file/OUnHVIKwH4VW49ndsNxj7pB1XepIQRp_o6NwxsG0piKE6VYxK-tNJMZSyrraD65XHEhjfvEdyF80BglOO5xjqwIrdp1iQtWypQ5f-_iChNDzjJxCDNQJFhmZSDW4L_CXHuRxqAqGgM2XNkwU0JQioDN3xItboSRtBnKgEkRRMXsjdFUX_H9KIZM5cjYYmzsSVpoLjFboN8cYpIJf97yVdb9Tf7OyCbUzV7mZMYvgOG4y9_YAYo7xn1bmlKQUJsV834hV9ulx_Jh5IVZ131I2dOwsYZ3TGF7MS7Z5k7550NwVA8e7u6GvbrswEFvOB9BiKtHTnIN3GPTWi3ib1bZxxA.jpg",
+      "posted_at": "2026-12-21T09:06:51+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T09:10:46.867Z",
+      "coupon": {
+        "code": "SEPET1000",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T09:10:53.270Z",
+          "price": 4799
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kiperin Multivitamin Kapsül",
@@ -3352,43 +3392,6 @@
           "price": 614
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "BEE'O 500 Gr Çam Balı Ham Bal Türkiye Menşeli Doğal ve…",
-      "url": "https://app.hb.biz/Fx7TJxMi8LBX",
-      "price": 300,
-      "image_url": "https://cdn4.telesco.pe/file/fxB0LVHPP9ST4RT9v5MrumiGcjiLkHJrenB-yUQHuPNHXFluUHSqd0XzJd-p3gueCT21Acu7umvV0Dc5GZrmcMLEhOJ3Nq9k3XIkmWtY6jbKbzQoC9r4ejjhzLRBdgrVr95-iNAfoVGa2ljs2LYelszDddj9yKUrC476FYptsd0oGOydnQxJN-C4e421RuNOrZEH_nJqB9vg6WQ0NQcnz1FlYO8IfR8UocnvRcw2eW5I0ydUho9zWM-rkkw2iDBHPoGPcwxEm3zlWgYcSsVksy2DSkexIGBHPC5CL8YEt68A8f-bf4RW3f8-97tS2WGgaHeleAvGoxAfqduGiL_viw.jpg",
-      "posted_at": "2026-12-20T15:48:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:51:18.634Z",
-      "coupon": {
-        "code": "NETGIDA100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-20T15:51:21.646Z",
-          "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jacobs Selection Filtre Kahve 250 g x 12 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0C8124DZX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1991.94,
-      "image_url": "https://cdn4.telesco.pe/file/hw_-Gx40WFSONO2SGWjpYq2plBsWFuE_3K-JNUA4n1PdQFcBMi6ATVuEfw4C-L8ew1Hgw4zBYWEqhWCeByUCwaqcdJssKEzHJWgeXKPhbbN_Jfqny1-4C21_zY-VtdrNlM93aRxkTVT-2Rx8MpUBF3C9Gn370z10zpQ4q8Kf7ybN09MtVaipzRVXa9djcJXwyVnrehJkEilcQdyxU5rqzzafF8GPjx-sXLN8R8_u2LGb5kPvJCNpfkcghN6MYATzR4LT9pozZwSsm5B_Di5ggzjAeXszWG2XvrpLM70tT8R2s1wWTLo_4JQ1liWEJjz7-lTK4IeCNvKW0oa8iXjuDw.jpg",
-      "posted_at": "2026-12-20T15:49:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:51:18.634Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:51:21.646Z",
-          "price": 1991.94
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3414,7 +3417,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:05:43.658Z"
+      "added_at": "2026-12-21T09:10:46.867Z"
     },
     {
       "store": "Amazon",
@@ -3430,7 +3433,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:05:43.658Z"
+      "added_at": "2026-12-21T09:10:46.867Z"
     },
     {
       "store": "Amazon",
@@ -3438,7 +3441,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:05:43.658Z"
+      "added_at": "2026-12-21T09:10:46.867Z"
     },
     {
       "store": "Amazon",
@@ -3462,7 +3465,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:05:43.658Z"
+      "added_at": "2026-12-21T09:10:46.867Z"
     },
     {
       "store": "AMAZON",
@@ -3470,7 +3473,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T09:05:47.017Z"
+      "added_at": "2026-12-21T09:10:50.259Z"
     }
   ]
 }
