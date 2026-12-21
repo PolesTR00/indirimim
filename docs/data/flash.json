@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T13:25:46.609Z",
+  "updated_at": "2026-12-21T13:31:13.725Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé KitKat Chunky Bol Sütlü Çikolatalı Gofret 12 x…",
+      "url": "https://www.amazon.com.tr/dp/B08CVM3S4K?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 180,
+      "image_url": "https://cdn4.telesco.pe/file/qqdTCa6UraEbnspR6L-6M59_P4ES-XP8igGXIDtjFFOkU70LkQsbEEbTXijgxSnz4Y92kLeyV08cEpIsB-yvHLu1LisRMsto8iDAxEUxYf57AUye_Brvo8FLbKpwVE9f55c1oW4r9YMWMm9TRCQOhdA2JiJfDeLswVyMm9kQ7HiM-bEsxS9gE7WQjgnNlpqAoQsUUfD3kMF1-KUEksegH_L7Ironhhu9N2fcDAv5elalSVZH2maAqFjg5MzRGS80gbGzkUXtfQZ51pO5ubBFV0371HKbsbbH16BQ8Req1b5qZsdgzUPHWbwdMid0AitTDeNCtrad3blLbONRMbdEww.jpg",
+      "posted_at": "2026-12-21T13:26:39+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:31:07.133Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:31:13.720Z",
+          "price": 180
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé 1927 Fındıklı",
@@ -195,7 +212,7 @@
       "title": "Nestlé Crunch Tam Tahıl Ve Pirinç Gevreği",
       "url": "https://www.amazon.com.tr/dp/B0CNQ114PK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 77.93,
-      "image_url": "https://cdn4.telesco.pe/file/WQhujrevGv1bxLMuzczn-QD14aLIzyQfiaJUhQLOFDUqS0UddqlIoRO6sBiBJu5bMTV1Wh6J3amvGyyNPPZ4hMFbiHn3kgZOE-If5TBwP_4fBENW-sVnlQoYU33mGwfsIFLJsvBuI37mkH1EHe3dzJue4Z6DJHsufrlw8b205SJzxeqdIp-nBIRNRnXzZzVfIc4HtZXiGG6ezr4Mn76C5DfzsuH8Ou5Ke81R95ZB0KB0ryOHE9rdPD1Eki2Puv-QSWBKVId9Ahqgok-xbidAeGB-MKGPuVOoPgn_PunMTmEL4W4dd4-Kj4C-5_BNaeeIa1oOUOggl-lz3gpfmq6hwQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/PCmI41IhFTl-m6cizIVJoLi_AF4JrsMbv_MJgRlkV5NBSb_x72w-_hIsmzUM-WjxiMDQxNxoCsqO6kFMyK1IZTUOTYvcZbXZo2WYYShUJjWt-9c3TS3HCmuqj0OhW8LOHoXeXFR5LByw-Y694nrSQ09GLXhpl-U3BKzdYDP50TeqPOKMrc37cvDTYPpfRZmF0vKo9O11QAybBxzTU7rK--AWTYENk5Dld-yokts92C1TRhMuTcybj2DZDcfxh3XljKp5_6CwrRGEGeA3L1YdsR0G1XQy3OFDD7ne4WBFL22F457Il1aXb2yT4jKPkbsWLk0So97yNWLh6MLGR1XMVg.jpg",
       "posted_at": "2026-12-21T13:04:11+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-21T13:05:49.592Z",
@@ -3361,23 +3378,6 @@
           "price": 198
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Urban Care Turmeric Honey Cilt Tonu Eşitleyici Ve…",
-      "url": "https://onual.com/urun/urban-care-turmeric-honey-cilt-tonu-esitleyici-ve-aydinlatici-dus-jeli-750-ml-p-1821633",
-      "price": 66,
-      "image_url": "https://m.media-amazon.com/images/I/51i8jA6TrnL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 66
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3451,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:25:40.240Z"
+      "added_at": "2026-12-21T13:31:07.133Z"
     },
     {
       "store": "AMAZON",
@@ -3467,7 +3467,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:25:40.240Z"
+      "added_at": "2026-12-21T13:31:07.133Z"
     },
     {
       "store": "AMAZON",
@@ -3483,7 +3483,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:25:40.240Z"
+      "added_at": "2026-12-21T13:31:07.133Z"
     },
     {
       "store": "Hepsiburada",
@@ -3507,7 +3507,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:25:43.591Z"
+      "added_at": "2026-12-21T13:31:10.711Z"
     }
   ]
 }
