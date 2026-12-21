@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-21T17:07:59.961Z",
+  "updated_at": "2026-12-21T17:10:58.628Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA Men Fresh Sensation Roll on Deodorant 50 ml,72…",
+      "url": "https://www.amazon.com.tr/dp/B0C5XX2NVJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 97.75,
+      "image_url": "https://cdn4.telesco.pe/file/jC-mXhiEYp93ablNEhXhdq9hRMD8casqcnhxyLeIGheH1okQyNLi8rqXvazpu5qr-Vd3oYxPQWJeAh7JH_SUGAIPf7A8rEDcfx_I_ySx7LO2tDSXMeFVWhI2y_6dS2uZr4T21lZVynVRg2HAmyw9dBUWDTzD0WViSaNGkMNfOvfsMa_vrz8oYvUDLGn0SN6d8YusIiv4sZ_U07-rjzTgyoxEUawyVWz5h-b7--M8-xFYadHqI4bXNQf3r8KorQANlvpb-CgXPmXF8S6F8LA46ttbL2ZQxvwERuv3YZbjZOLrkPt1bbLWHCBBGrvVCa-ck0ktECL3qR_9sWQIizDX0A.jpg",
+      "posted_at": "2026-12-21T17:08:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:10:55.614Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:10:58.623Z",
+          "price": 97.75
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS ROG Pelta Beyaz Kablosuz Oyun Kulaklığı",
+      "url": "https://www.amazon.com.tr/dp/B0FLDBZMWP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4689,
+      "image_url": "https://cdn4.telesco.pe/file/hFJtGZFbWPfZY0TwbIyhviQ7gFvh9ODzySh6CYIF8VmCYncOGbJmYq2jJVgvGD-Gcl4OcXFcnIW0_O8nDmFu2P_V395fLzTIK-0FAjwFyZxAdRlEQR1gcrYymCr_95iloS0G269eEefFP9t0qZQal1IDo-X7iQOSxu7K_OZJlp8WxreG1T5AHrpen5u4SivBksOCD6sm8V8MO0UexDe3z7gifFXTnuNd-m_otJD7A57yyWqE0U401RoAiCRH6dHk-oSiLw3GzHFAIZvHf-AJSqsRDLhVb67fqJXviZquugzPX3upSm305UIklqHtzuAu-v9569qpBGVSucKumNMedQ.jpg",
+      "posted_at": "2026-12-21T17:09:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:10:55.614Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:10:58.623Z",
+          "price": 4689
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA MEN Erkek Sprey Deodorant Fresh Active 150…",
@@ -1091,6 +1128,14 @@
         },
         {
           "at": "2026-12-21T17:07:59.956Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:10:58.623Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:10:58.623Z",
           "price": 230
         }
       ]
@@ -3646,40 +3691,6 @@
           "price": 416.75
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Danone Disney Karakterli Yarım Yağlı Sade Süt 180 ml…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220172727-2f9c1ff1",
-      "price": 130,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220172727-2f9c1ff1-k.jpg",
-      "posted_at": "2026-12-20T17:27:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T06:25:36.660Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T06:25:46.856Z",
-          "price": 130
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas Essentials Sırt Çantası",
-      "url": "https://yakaladin.com/firsat.php?id=20261220172625-8c6bb7fa",
-      "price": 760,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220172625-8c6bb7fa-k.jpg",
-      "posted_at": "2026-12-20T17:26:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T06:25:36.660Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T06:25:46.856Z",
-          "price": 760
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3817,7 +3828,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:07:53.298Z"
+      "added_at": "2026-12-21T17:10:50.384Z"
     },
     {
       "store": "amazonozel",
@@ -3825,7 +3836,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:07:53.298Z"
+      "added_at": "2026-12-21T17:10:50.384Z"
     },
     {
       "store": "Amazon",
@@ -3841,7 +3852,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:07:56.943Z"
+      "added_at": "2026-12-21T17:10:55.614Z"
     }
   ]
 }
