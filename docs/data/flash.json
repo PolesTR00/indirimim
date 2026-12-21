@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-21T13:55:46.948Z",
+  "updated_at": "2026-12-21T14:01:26.809Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Roborock Qrevo Curv 2 Flow Robot Süpürge Ve Paspas",
+      "url": "https://www.amazon.com.tr/dp/B0FXG2BDTJ?tag=ozelfirsat-38063-21&smid=A2R5UCKYJNXQHA&th=1",
+      "price": 35998,
+      "image_url": "https://cdn4.telesco.pe/file/nE8WEG_JFWwRjG56e9IDgdBxnveeQKqrGycNf5zsARLshSqB-jYHrCcJY8xFy3MqtPqehK_MtLsQ00LAbEHUEcH6S5ggwvv7gCxRB277WZWeDTmNlav0HVegzeMYfDq4BitlOARDEgneF4RIa6-4w-_JIswpZAlIetMKSNlqo_stLQzfNrF-2fux40dmL-03N37omN_msoZ-SxyUpY2qyh7JixEusyuYDkhXdMul-zz_W3HeACelxhdOyxHn2etn3pQQLZeeMYOhrogYARSbqRPsD2nkK4ybfp0nm5RbQ8D4qV2nVGqLkmirLWd12_PAhIAi7R_7t-Unyk20MM7i1A.jpg",
+      "posted_at": "2026-12-21T13:57:04+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T14:01:20.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:01:26.801Z",
+          "price": 35998
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Pepsi Zero Sugar 1.5L",
+      "url": "https://www.amazon.com.tr/dp/B0DM5WWS34?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 43,
+      "image_url": "https://cdn4.telesco.pe/file/mjKrPt1-WKT50AHnZdTfiP0oHRXvFFi_6bUzpEoq5h-ue0w9gan7tkgWP_jL_-ZBzbtIMyo76ZPgFtBnCnvXF7o7iMmBGDX98ra3ibOj_mZGy1foJRvjcJDgp5pvhkm7C8V5K1usFEJAvmJB9sIJJPrWrUytOFcYyRopqusooj7lAzm08bCjjRfUqLf-pkm7k1pWkV5zxp_7hLFY35pnZoXepLxO0opdMVVrZxYtjDU5xEfzsmbmeiPEf5YcaHQYSND-FeENEcNtvSMDdIcHt-kguN529SGMI0aCs0Nyogl5EZZFmJNz7zVL9Bt6tHtf09Qs0-CjrL1D3_-3g_iprw.jpg",
+      "posted_at": "2026-12-21T13:59:00+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T14:01:20.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:01:26.801Z",
+          "price": 43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare%60 Bitter Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827C1TFD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29,
+      "image_url": "https://cdn4.telesco.pe/file/UXIT9XBNcMersOxj49FgK9qFzSJpUzMFqAzi25mgo1YI0K4sPbGP1NZGwAsTGrDnY8mWLwD-SU2mU8EcSxqDOdVLHd9HuPQaGbV9YL9oPrP3lxjtfFBuNl-1Vr_NU3R35foyjWDxgVACWFnbEU2J_1GMlqkPr7VQk5jMYFK5-TkZSkrFWvt09W7fhdWg3iuiLgKeDadVDILF8lln7dY2nyS5__Athq-xexhUji98wMA77fpBzL1dDR0Me1xHmISkjhUEfMSeZ2-VTFeqn8QnetTtXuWZEhheXDbmSPesCBa_7Y51t5qS3gSrUK0pS4YMUm8orEEdZBpsf5R6P_v13g.jpg",
+      "posted_at": "2026-12-21T14:00:36+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T14:01:20.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:01:26.801Z",
+          "price": 29
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
@@ -3325,57 +3376,6 @@
           "price": 99
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Vienev 6'Lı Isıya Dayanıklı Kulplu Borosilikat Cam…",
-      "url": "https://onual.com/urun/vienev-6-li-isiya-dayanikli-kulplu-borosilikat-cam-kupa-bardagi-seffaf-desensiz-6-parcali-set-p-3764036",
-      "price": 169,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000691868444.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:07:52.114Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:07:52.114Z",
-          "price": 169
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Kanz Th1110N Dijital Temassız Alından Ateş Ölçer",
-      "url": "https://onual.com/urun/kanz-th1110n-dijital-temassiz-alindan-ates-olcer-p-2747048",
-      "price": 869,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/16/13/93/15/IMG-475743125709509653.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:07:52.114Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:07:52.114Z",
-          "price": 869
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Beta Aksesuar Pulse 110X70 Gaming Oyuncu Masası",
-      "url": "https://onual.com/urun/beta-aksesuar-pulse-110x70-gaming-oyuncu-masasi-kulaklik-takma-aparatli-modern-metal-ayakli-p-3764034",
-      "price": 3134,
-      "image_url": "https://cdn.dsmcdn.com/ty2034/prod/QC_ENRICHMENT/20261126/10/a284ac25-d3d1-3919-8887-dadde9a97db4/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:07:52.114Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:07:52.114Z",
-          "price": 3134
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3465,7 +3465,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:55:40.655Z"
+      "added_at": "2026-12-21T14:01:20.071Z"
     },
     {
       "store": "AMAZON",
@@ -3481,7 +3481,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:55:40.655Z"
+      "added_at": "2026-12-21T14:01:20.071Z"
     },
     {
       "store": "Hepsiburada",
@@ -3505,7 +3505,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:55:43.929Z"
+      "added_at": "2026-12-21T14:01:23.786Z"
     }
   ]
 }
