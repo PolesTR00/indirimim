@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T08:45:59.405Z",
+  "updated_at": "2026-12-21T08:50:51.301Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER ÜLKER Sade Çubuk Kraker 40 GR",
+      "url": "https://www.amazon.com.tr/dp/B00RFZUKJ4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6.67,
+      "image_url": "https://cdn4.telesco.pe/file/I80eV1siZf9FgiIUIYlnrp1RkwbZL8M1bgmemdcrBWOk83DA7FMQ-jrOTH3SSsksshCkpbb83vNSupq8qQY_qQp-di2Gl_fE8fPymTJAfj3hl0PrLyHnJ_k7sxnd8ZsT-nFRaq5BxE8rYF4MKx02XM_f8eEBDTcO7EO2gG9jlPHDEteJQplAe76NGwmMKpHKH-hwgMRsaMdauln2RDegtYStPG7GneF0-M2tmLoStnTRcj-I1Am0nnn1UeXALdBTJDMNp-8E0Lp0DfrA4oiqcLRqOML-vYoBS65sc8DOmiQHO7MbmMjfLJvtfIIZPVi6jqY4_agJUV1DI-simjROEg.jpg",
+      "posted_at": "2026-12-21T08:48:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T08:50:48.289Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T08:50:51.296Z",
+          "price": 6.67
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Dubai Kadayıflı Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827D3DWR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66.63,
+      "image_url": "https://cdn4.telesco.pe/file/RORZN24vngiVcaaAvdJ8OL4-WH7LE2As1TjJ0gptPO08SpFqnUZ01QcH7OshQaXyw7Jyp-vbkLZ62DNwOx5oYgHYA0_eNpAYW_1irkp4FRhc-e4Y2hcMpC3nlCSeCxL83xJFTOsGqrQuCbMO4ChuinIuT-fgD2xNx2OQDOZlDh6aOpGViunzH1JvRgCOVJ8hx0Vk-3amJH3RowKEQUBWKpyy8oy3So1oFakztM0yKwBx1dlOsHYw9vJ3yYLSLyDX9dyuAvGP-A2QvHwq1jzRWJRovRhckPaApydvGmx0L-lPjM-G8iK8F-4yd4dUTKrvFGlVE4_ae7CA2m9V28Adlw.jpg",
+      "posted_at": "2026-12-21T08:48:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T08:50:48.289Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T08:50:51.296Z",
+          "price": 66.63
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Orkid Platinum Endişesiz Gece Paketi Gece Extra Plus…",
@@ -3361,46 +3395,6 @@
           "price": 59
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dasher Akrobat Uzaktan Kumandalı Araba 6",
-      "url": "https://app.hb.biz/hcj9UKaKhUA2",
-      "price": 359,
-      "image_url": "https://cdn4.telesco.pe/file/DraZ-6yTQjQshH_N0M2Ev5o42NsqCWyqLGkC7MaaSkU2sFO5BMuxyEm22PlD-ZAMbDlVcjxvgyCTW2MUE_jvuoN3bMiIuDIEZM6M3fa6sGm7m-jB9w_ka5AnhVn4XE7UuAol5oTb64ESM4EZ801e6AFSt27A22LNMxOUSZVdr4641DvhTIuQPQrPkJp3FR1_OtCaev0VxIsJNXfEQ1MgpyaT8bM9To0z8mTScdXFJ-NznkiW16abeoSE7o3nCUp6Bko1cBDFjSdPGv364j9MBsSFBtEdUtAdISn7-SJGVEoFqEQ5GnujFzj37JjU0e_CNo5KM6QZM6dKgnU_YD3rOQ.jpg",
-      "posted_at": "2026-12-20T15:25:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:31:09.456Z",
-      "coupon": {
-        "code": "PLAY150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-20T15:31:12.465Z",
-          "price": 359
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Addis Ababa Coffee Sıcak Çikolata 1000 Gr.",
-      "url": "https://app.hb.biz/zVll32eSEQ5g",
-      "price": 356,
-      "image_url": "https://cdn4.telesco.pe/file/mVBTHp2Xrvg7llF3bvvRn8EpmB1js6syZ5ZlLNFY0Dac5eeMabByXIAuC4ZbKM9TfD61vw-i3_FHh6cybKJJ3exFLFaKFFDtOyTcHdXRnQ-GHlV9eYOdgBMhYAiGpJR21fp55kRF9-fgyWpKyHQbGUxK_kmti9I5GxZ-tJfBt7XAIlyRgxd7jumN9HqFMppKYMoCr6xJ_Hu7Co4fPOxkmwtbuwT_GIfUmeSgAOjUpJ505fTzxNdfaMKqpY-qC8yru8AImDpL9_IvzvdovrfbQ_YkEiIldYFOVlEGbQh-pcl1rtbIKaDLZvY2A689_5MAs-p8yEkrECrU3OANaOt_Aw.jpg",
-      "posted_at": "2026-12-20T15:26:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:31:09.456Z",
-      "coupon": {
-        "code": "NETGIDA100",
-        "text": "kullanın Hepsiburada (Satıcı : Addis Ababa Coffee"
-      },
-      "history": [
-        {
-          "at": "2026-12-20T15:31:12.465Z",
-          "price": 356
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3426,7 +3420,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:45:52.904Z"
+      "added_at": "2026-12-21T08:50:44.856Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3436,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:45:52.904Z"
+      "added_at": "2026-12-21T08:50:44.856Z"
     },
     {
       "store": "Amazon",
@@ -3450,7 +3444,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:45:52.904Z"
+      "added_at": "2026-12-21T08:50:44.856Z"
     },
     {
       "store": "Amazon",
