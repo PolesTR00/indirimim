@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T13:11:12.687Z",
+  "updated_at": "2026-12-21T13:16:06.904Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261221160736-0055cf01",
+      "price": 13861,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221160736-0055cf01-k.jpg",
+      "posted_at": "2026-12-21T16:07:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T13:15:56.743Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:16:06.899Z",
+          "price": 13861
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kedi Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261221160635-7c62781e",
+      "price": 200,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221160635-7c62781e-k.jpg",
+      "posted_at": "2026-12-21T16:06:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T13:15:56.743Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:16:06.899Z",
+          "price": 200
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Damak Antep Fıstıklı Sütlü Çikolata",
@@ -3359,40 +3393,6 @@
           "price": 588
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bee'o 500 Gr Çam Balı Ham Bal Türkiye Menşeli Doğal Ve…",
-      "url": "https://onual.com/urun/bee-o-500-gr-cam-bali-ham-bal-turkiye-menseli-dogal-ve-saf-besin-degeri-korunmus-p-3263076",
-      "price": 300,
-      "image_url": "https://productimages.hepsiburada.net/s/497/424-600/110000549222320.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fisher-Price Renkli Bloklar İle Sıralama Oyuncağı",
-      "url": "https://onual.com/urun/fisher-price-renkli-bloklar-ile-siralama-oyuncagi-aslan-ve-timsah-temali-dayanikli-ve-tasimasi-kolay-p-47723",
-      "price": 409,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001010832167.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 409
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3466,7 +3466,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:11:05.442Z"
+      "added_at": "2026-12-21T13:16:00.559Z"
     },
     {
       "store": "AMAZON",
@@ -3482,7 +3482,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:11:05.442Z"
+      "added_at": "2026-12-21T13:16:00.559Z"
     },
     {
       "store": "AMAZON",
@@ -3498,7 +3498,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:11:05.442Z"
+      "added_at": "2026-12-21T13:16:00.559Z"
     },
     {
       "store": "Hepsiburada",
@@ -3522,7 +3522,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:11:09.673Z"
+      "added_at": "2026-12-21T13:16:03.890Z"
     }
   ]
 }
