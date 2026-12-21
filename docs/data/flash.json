@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-21T12:20:54.714Z",
+  "updated_at": "2026-12-21T12:25:46.633Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Merrell Morphlite erkek parkur koşu ayakkabısı",
+      "url": "https://www.amazon.com.tr/dp/B0C59DNSJ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3272.88,
+      "image_url": "https://cdn4.telesco.pe/file/pjNGY2jrYif1rS2fwaSeQjgqe_rMa3NB6JcToN4RAidsBYRyVE-SJ77yLxVz_Q03g_imvs99MXyEbeT-YmY4JEKkkBfyLf6H8ztmPc6jOvAxFWaQ61fEi1nwejW9w2i1N2St1-us6hcuQf_VqkqTxRsXZPxptAzTV1NKJXUObNcJ1Z5StPP-Alw4z4HS-ReLh5YFKkg2mSZ0qycq-FNcADzyyjENwm2Rh1haSi-JWRmAC5i9BHMxxlOlPNKpDHlDXu5MKhwUfQSG2SdV9VjkgALw94JsIWCqiWlcsrwcS6CNCgRIJrNfVLpxyOFcXsclAfDRK2NgBT-vLTQ8IcP86w.jpg",
+      "posted_at": "2026-12-21T12:21:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:25:43.620Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T12:25:46.628Z",
+          "price": 3272.88
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Süpermarket ürünlerinde 3 al 2 öde",
+      "url": "https://www.amazon.com.tr/promotion/psp/AF7W1EH0IHG2P?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/aANL3crJ9ChEe4v_-XyqBOiEwLBI8AFYT07vHlvP7b1imz36m138TjeXuSdXHNA6UpEMU7WQaw_U1EgBjkxJrV027UWhfiWoRya6pT7mZ0bIc1jU03lwSe5kq6qVFwi_ut2OS8v-V2ihpCggwcOYATA-MUULrvbfmxCguPPweadbI1dQUB1PJp0sHxazq-lQtAq4fyME4lJ147aW2rcHiU5332hOgg3GqV79kxpx6tflrDVXqjbZwIrLEQBjYFTe0IoiklaFcWnji2YfpZGl7VDJZTkYQoPr1_FlejKGrmRMAdJANx_Em-OVJz9Xs6HUC40sf20mlLHqi-oPmpVFFg.jpg",
+      "posted_at": "2026-12-20T21:02:01+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T12:25:38.632Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Urban Care Turmeric Honey Cilt Tonu Eşitleyici ve…",
+      "url": "https://www.amazon.com.tr/dp/B0CVBG43D2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66,
+      "image_url": "https://cdn4.telesco.pe/file/gXBKZJkjnoGMhBbKkN6qDdgGqx7oJaJbH9x7WXu_7FMNl5o4NcExV5YzrFZhCIrGpN2CTgN8EVSWMcUTXBqVExe6Y5o6D2dEp3M6QzdsjXn0syVwxOgi13wiu5Awj0xqm0hLHA25t2EjcvqBFbkj65C4b0iDiX0HvhT7ogruSd01sj3lb89qXwIioSRQ9und1SKZyNvtM4wkDhAXZ2AlfBHyZz9-TiGiKxlJbbsAakhjTq8WS2j-XjvmlhvoHS_DL_mFwMrDq8FJr7FvahvVogCYdv9s5qxLc2234cYsK8HdQSt9_N9E1FvDK0z6L-DFm_kCshoSDYTg4F2gFSJx4Q.jpg",
+      "posted_at": "2026-12-20T21:02:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T12:25:38.632Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T12:25:46.628Z",
+          "price": 66
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Peros 3 L Sıvı Çamaşır Deterjanı Renkli Giysiler İçin…",
@@ -3341,57 +3387,6 @@
           "price": 165
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig Rhb 1410 B 1500 Watt 1,5 L Blender Seti",
-      "url": "https://onual.com/urun/grundig-rhb-1410-b-1500-watt-1-5-l-blender-seti-p-2318103",
-      "price": 1599,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000916706179.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 1599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası 6Lı Bitter Kaşık Çikolata",
-      "url": "https://onual.com/urun/kahve-dunyasi-6li-bitter-kasik-cikolata-p-3475958",
-      "price": 54,
-      "image_url": "https://m.media-amazon.com/images/I/61V6PCtJqVL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Casio Erkek Kol Saati Mtp-V002L-7Avd Gri Oval Kasa…",
-      "url": "https://onual.com/urun/casio-erkek-kol-saati-mtp-v002l-7avd-gri-oval-kasa-celik-suya-dayanikli-deri-kordon-p-3765022",
-      "price": 999,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001646831461.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3465,7 +3460,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:20:48.285Z"
+      "added_at": "2026-12-21T12:25:38.632Z"
     },
     {
       "store": "AMAZON",
@@ -3481,7 +3476,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:20:48.285Z"
+      "added_at": "2026-12-21T12:25:38.632Z"
     },
     {
       "store": "AMAZON",
@@ -3494,10 +3489,10 @@
     {
       "store": "Amazon",
       "code": "FIRSAT1000",
-      "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:20:51.694Z"
+      "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T12:25:38.632Z"
     },
     {
       "store": "Hepsiburada",
@@ -3505,7 +3500,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:20:51.694Z"
+      "added_at": "2026-12-21T12:25:43.620Z"
     },
     {
       "store": "Amazon",
@@ -3513,7 +3508,7 @@
       "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:20:51.694Z"
+      "added_at": "2026-12-21T12:25:43.620Z"
     }
   ]
 }
