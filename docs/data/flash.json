@@ -1,6 +1,856 @@
 {
-  "updated_at": "2026-12-21T22:05:55.473Z",
+  "updated_at": "2026-12-21T22:07:52.535Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lego ǀ Marvel Örümcek Adam Robotu",
+      "url": "https://onual.com/urun/lego-marvel-orumcek-adam-robotu-anti-venom-a-karsi-76308-6-yas-ve-uzeri-cocuklar-icin-figur-iceren-p-2397695",
+      "price": 504,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000835241010.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 504
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Stanley Classic Legendary 2.5Qt Vakumlu Termos 2.3…",
+      "url": "https://onual.com/urun/stanley-classic-legendary-2-5qt-vakumlu-termos-2-3-litre-siyah-paslanmaz-celik-p-3112895",
+      "price": 1799,
+      "image_url": "https://m.media-amazon.com/images/I/61iOvGqAirL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 1799
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Loft Regular Fit Erkek Mont Lf2038832 Q1.V1 Siyah",
+      "url": "https://onual.com/urun/loft-regular-fit-erkek-mont-lf2038832-q1-v1-siyah-p-3766005",
+      "price": 1080,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/15/98/42/39/IMG-6849771923011800653.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 1080
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Okey Klasık 40'Lı",
+      "url": "https://onual.com/urun/okey-klasik-40-li-p-3731720",
+      "price": 279,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003385444501.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 279
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Ülker Kare%80 Bitter Çikolata",
+      "url": "https://onual.com/urun/ulker-kare-80-bitter-cikolata-60-gr-p-3512054",
+      "price": 29,
+      "image_url": "https://m.media-amazon.com/images/I/31pN6xuWOPL._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 29
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "V-Fıt By Voit Origami Compact Koşu Bandı Ev Tipi…",
+      "url": "https://onual.com/urun/v-fit-by-voit-origami-compact-kosu-bandi-ev-tipi-katlanabilir-yuruyus-bandi-750w-energy-saver-motor-p-3528926",
+      "price": 4240,
+      "image_url": "https://m.media-amazon.com/images/I/71YldZyPFFL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 4240
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Azur Buharlı Ütü",
+      "url": "https://onual.com/urun/philips-8000-serisi-azur-buharli-utu-3000w-p-1259506",
+      "price": 4372,
+      "image_url": "https://m.media-amazon.com/images/I/71EFmq2CqCL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 4372
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Xb2142/10 850 W Toz Torbasız Süpürge Türk…",
+      "url": "https://onual.com/urun/philips-xb2142-10-850-w-toz-torbasiz-supurge-turk-kahve-makinesi-hediyeli-p-3058210",
+      "price": 4999,
+      "image_url": "https://m.media-amazon.com/images/I/51UB9rvi3wL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 4999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 8000 Serisi Kablosuz Islak Kuru Epilatör…",
+      "url": "https://onual.com/urun/philips-8000-serisi-kablosuz-islak-kuru-epilator-bre709-05-lityum-iyon-sarjli-60-dakika-kullanim-p-3672784",
+      "price": 1724,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001818104916.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 1724
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Wamoss Micro Ipli Casual Pantolon 2026 İp13",
+      "url": "https://onual.com/urun/wamoss-micro-ipli-casual-pantolon-2026-ip13-p-3270687",
+      "price": 344,
+      "image_url": "https://cdn.dsmcdn.com/ty1822/prod/QC_PREP/20260208/17/f2c75a04-89c6-3f9a-9ba5-9809896c38a1/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 344
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Varol 2 Adet Boncuk Silikon Yastık 800Gr/Adet 50X70",
+      "url": "https://onual.com/urun/varol-2-adet-boncuk-silikon-yastik-800gr-adet-50x70-p-3554982",
+      "price": 337,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000780930847.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 337
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas Terrex Rockadıa W Unisex Outdoor Ayakkabısı…",
+      "url": "https://onual.com/urun/adidas-terrex-rockadia-w-unisex-outdoor-ayakkabisi-kz9170-siyah-p-3766002",
+      "price": 1983,
+      "image_url": "https://m.media-amazon.com/images/I/41EiF6n-EML._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 1983
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas Terrex Hıkster Lt W Unisex Outdoor Ayakkabısı…",
+      "url": "https://onual.com/urun/adidas-terrex-hikster-lt-w-unisex-outdoor-ayakkabisi-kj3091-kahverengi-p-3766001",
+      "price": 2319,
+      "image_url": "https://m.media-amazon.com/images/I/41uY-Md28sL._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 2319
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas Terrex Rockadıa M Unisex Outdoor Ayakkabısı…",
+      "url": "https://onual.com/urun/adidas-terrex-rockadia-m-unisex-outdoor-ayakkabisi-kj0412-siyah-p-3766000",
+      "price": 2182,
+      "image_url": "https://m.media-amazon.com/images/I/41CLPAnbfnL._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 2182
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Asus Rog Pelta Beyaz Kablosuz Oyun Kulaklığı (Bt…",
+      "url": "https://onual.com/urun/asus-rog-pelta-beyaz-kablosuz-oyun-kulakligi-bt-mikrofon-speednova-2-4ghz-usb-c-hafif-309g-50mm-p-3537894",
+      "price": 4689,
+      "image_url": "https://m.media-amazon.com/images/I/81ysBAnL6dL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 4689
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "U.s. Polo Assn. Erkek Taş Basic Sweatshirt…",
+      "url": "https://onual.com/urun/u-s-polo-assn-erkek-tas-basic-sweatshirt-50333230-vr049-p-3765998",
+      "price": 670,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/07/25/84/20/IMG-8021119847160364645.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 670
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Defacto Pamuklu Regular Fıt Uzun Kollu Okula Dönüş…",
+      "url": "https://onual.com/urun/defacto-pamuklu-regular-fit-uzun-kollu-okula-donus-kapusonlu-fermuarli-kanguru-cepli-sweat-hirka-p-3765997",
+      "price": 479,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/03/58/90/72/IMG-9211941443388952807.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 479
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Hot Wheels Tır",
+      "url": "https://onual.com/urun/hot-wheels-tir-yeni-hot-wheels-tir-yeni-firlaticisi-olan-ve-40-cmlik-piste-donusen-kamyon-9-oyuncak-p-2192663",
+      "price": 599,
+      "image_url": "https://m.media-amazon.com/images/I/71aRxRGP-BL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 599
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Lego Speed Champions Bmw M3 77263",
+      "url": "https://onual.com/urun/lego-speed-champions-bmw-m3-e30-77263-9-yas-ve-uzeri-cocuklar-icin-1-minifigur-iceren-yaratici-p-3560833",
+      "price": 932,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001899134903.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 932
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Adidas Response Pace M Erkek Koşu Ayakkabısı Kj1774 Gri",
+      "url": "https://onual.com/urun/adidas-response-pace-m-erkek-kosu-ayakkabisi-kj1774-gri-p-3765996",
+      "price": 2124,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/13/86/37/46/IMG-3185659347345038393.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 2124
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Manuka Urban Tote Kadın Çanta",
+      "url": "https://onual.com/urun/manuka-urban-tote-kadin-canta-siyah-p-1732274",
+      "price": 1633,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/05/19/96/11/IMG-7804778480859407660.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 1633
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Magly Magnetic Cars Manyetik Araç Oyun Seti",
+      "url": "https://onual.com/urun/magly-magnetic-cars-manyetik-arac-oyun-seti-manyetik-yapi-bloklari-araba-eklentisi-p-3765995",
+      "price": 254,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002682443461.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 254
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 5000 Serisi El Blender",
+      "url": "https://onual.com/urun/philips-5000-serisi-el-blender-speedtrigger-kontrolu-1200w-motor-paslanmaz-celik-bicaklar-bebek-p-1975522",
+      "price": 2955,
+      "image_url": "https://m.media-amazon.com/images/I/61sJYSFFMfL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 2955
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sinbo Smx-2771 Stand Mikser",
+      "url": "https://onual.com/urun/sinbo-smx-2771-stand-mikser-1300w-5l-cok-fonksiyonlu-stand-mikser-mutfak-sefi-p-3765994",
+      "price": 2599,
+      "image_url": "https://m.media-amazon.com/images/I/51qcenJwF4L._AC_SL1024_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 2599
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma",
+      "url": "https://onual.com/urun/philips-lumea-9900-serisi-bri951-03-ipl-tuy-alma-skinai-vucut-yuz-koltuk-alti-bikini-4-baslik-canta-p-3598570",
+      "price": 15669,
+      "image_url": "https://m.media-amazon.com/images/I/71pUzxn6GSL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 15669
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Aquacare Series 4 Ağız Duşu",
+      "url": "https://onual.com/urun/oral-b-aquacare-series-4-agiz-dusu-oxyjet-teknolojisine-sahip-p-1944712",
+      "price": 2899,
+      "image_url": "https://m.media-amazon.com/images/I/61iPRfE5sAL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 2899
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro…",
+      "url": "https://onual.com/urun/oral-b-sarjli-elektrikli-dis-fircasi-vitality-pro-siyah-koruma-ve-temizlik-p-793464",
+      "price": 961,
+      "image_url": "https://m.media-amazon.com/images/I/61-K19ino4L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 961
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Powertec Tr-701 Profesyonel Saç Kurutma & Fön Makinesi",
+      "url": "https://onual.com/urun/powertec-tr-701-profesyonel-sac-kurutma-fon-makinesi-p-245844",
+      "price": 737,
+      "image_url": "https://m.media-amazon.com/images/I/51GPSUKWPHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 737
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
+      "price": 13111,
+      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 13111
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Urban Care Coconut Coffee Yenileyici Ve…",
+      "url": "https://onual.com/urun/urban-care-coconut-coffee-yenileyici-ve-puruzsuzlestirici-dus-jeli-750-ml-p-1821435",
+      "price": 58,
+      "image_url": "https://m.media-amazon.com/images/I/514Hk0egJ7L._AC_SL1000_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 58
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Çaykur Tiryaki 1000 Gr Çay 3 Adet",
+      "url": "https://onual.com/urun/caykur-tiryaki-1000-gr-cay-3-adet-p-3706985",
+      "price": 822,
+      "image_url": "https://m.media-amazon.com/images/I/61ak+StotqL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 822
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sütas Kaşar Peyniri 1000 G X 2 Adet",
+      "url": "https://onual.com/urun/sutas-kasar-peyniri-1000-g-x-2-adet-p-3690171",
+      "price": 719,
+      "image_url": "https://m.media-amazon.com/images/I/41vNniDPHnL._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 719
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "3 Lt Teneke Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://onual.com/urun/3-lt-teneke-soguk-sikim-naturel-sizma-zeytinyagi-2026-2027-yeni-hasat-p-3699856",
+      "price": 550,
+      "image_url": "https://m.media-amazon.com/images/I/71LynkoNLqL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 550
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Oral-B Cross Action X-Filament Diş Fırçası Yedek…",
+      "url": "https://onual.com/urun/oral-b-cross-action-x-filament-dis-fircasi-yedek-basligi-4-adet-orta-sertlikte-firca-killari-p-51738",
+      "price": 507,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000999546203.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 507
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Gillette Venus Comfort Glide Breeze 4 Adet Yedek Başlık",
+      "url": "https://onual.com/urun/gillette-venus-comfort-glide-breeze-4-adet-yedek-baslik-p-1235517",
+      "price": 359,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001005453538.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 359
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Reebok Unıc Run Iı Kadın Günlük Ayakkabı 101989420",
+      "url": "https://onual.com/urun/reebok-unic-run-ii-kadin-gunluk-ayakkabi-101989420-p-2605445",
+      "price": 1118,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000998061610.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 1118
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Evo Ecam292.81.Sb Tam Otomatik…",
+      "url": "https://onual.com/urun/delonghi-magnifica-evo-ecam292-81-sb-tam-otomatik-espresso-cappuccino-makinesi-p-3232948",
+      "price": 22999,
+      "image_url": "https://m.media-amazon.com/images/I/61N1O88SDRL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 22999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Roborock Qrevo Curv 2 Flow Robot Süpürge Ve Paspas",
+      "url": "https://onual.com/urun/roborock-qrevo-curv-2-flow-robot-supurge-ve-paspas-spiraflow-gercek-zamanli-kendi-kendini-p-3044952",
+      "price": 39257,
+      "image_url": "https://m.media-amazon.com/images/I/61JgrZeigxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 39257
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Ülker Kare%60 Bitter Çikolata",
+      "url": "https://onual.com/urun/ulker-kare-60-bitter-cikolata-60-gr-p-2128778",
+      "price": 29,
+      "image_url": "https://m.media-amazon.com/images/I/41nOgPo8nTL._AC_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 29
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Lego City Go-Kartlar Ve Yarış Sürücüleri 60400",
+      "url": "https://onual.com/urun/lego-city-go-kartlar-ve-yaris-suruculeri-60400-5-yas-ve-uzeri-icin-minifigur-iceren-yaratici-p-2365159",
+      "price": 232,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001284763345.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 232
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Gece Antep Fıstıklı Bitter Çikolata 60 G",
+      "url": "https://onual.com/urun/nestl-damak-gece-antep-fistikli-bitter-cikolata-60-g-p-3500233",
+      "price": 52,
+      "image_url": "https://m.media-amazon.com/images/I/61pfSYFrIzL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 52
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Sütlü Çikolata Kaplı Antep Fıstıklı Draje",
+      "url": "https://onual.com/urun/nestl-damak-sutlu-cikolata-kapli-antep-fistikli-draje-50-g-1-adet-p-44166",
+      "price": 41,
+      "image_url": "https://m.media-amazon.com/images/I/61i69TqBU1L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 41
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nesquik Çokokare Çikolatalı Tahıl Gevreği",
+      "url": "https://onual.com/urun/nesquik-cokokare-cikolatali-tahil-gevregi-310-g-p-179783",
+      "price": 61,
+      "image_url": "https://m.media-amazon.com/images/I/718HYOH-1mL._AC_SL1496_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 61
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Kitkat Chunky Bol Sütlü Çikolatalı Gofret 12 X…",
+      "url": "https://onual.com/urun/nestl-kitkat-chunky-bol-sutlu-cikolatali-gofret-12-x-38-gr-p-1792025",
+      "price": 180,
+      "image_url": "https://m.media-amazon.com/images/I/71p+Y4DoefL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 180
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Fındıklı",
+      "url": "https://onual.com/urun/nestl-1927-findikli-sutlu-cikolatali-gofret-28-g-x-12-p-3510064",
+      "price": 160,
+      "image_url": "https://m.media-amazon.com/images/I/81D90iH4rdL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 160
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Pepsi 1.5L",
+      "url": "https://onual.com/urun/pepsi-1-5l-icecek-p-3475708",
+      "price": 43,
+      "image_url": "https://m.media-amazon.com/images/I/71vkI-FmB1L._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
+      "price": 13861,
+      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 13861
+        }
+      ]
+    },
+    {
+      "store": "Karaca",
+      "title": "Karaca Flora Porselen 24 Parça 6 Kişilik Yemek Takımı",
+      "url": "https://onual.com/urun/karaca-flora-porselen-24-parca-6-kisilik-yemek-takimi-p-3765991",
+      "price": 1499,
+      "image_url": "https://cdn.karaca.com/rcman/cw695h695q90gm/image/cdndata/185/202211/153.03.08.5037/8683650117261-200.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 1499
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Loft Regular Fit Erkek Sweatshirt Lf2041191 Q1.V1 Siyah",
+      "url": "https://onual.com/urun/loft-regular-fit-erkek-sweatshirt-lf2041191-q1-v1-siyah-p-3765989",
+      "price": 401,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/09/23/49/88/IMG-3939905313951182722.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 401
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Daisy 6 Parça Döküm Yanmaz Yapışmaz Omlet Seti",
+      "url": "https://onual.com/urun/amboss-daisy-6-parca-dokum-yanmaz-yapismaz-omlet-sahan-seti-cam-kapakli-p-3765990",
+      "price": 959,
+      "image_url": "https://productimages.hepsiburada.net/s/524/424-600/110000580628959.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 959
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
@@ -2901,863 +3751,6 @@
           "price": 13861
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kedi Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221160635-7c62781e",
-      "price": 200,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221160635-7c62781e-k.jpg",
-      "posted_at": "2026-12-21T16:06:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T13:15:56.743Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:16:06.899Z",
-          "price": 200
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak Antep Fıstıklı Sütlü Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B07YSQBFNS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 387.27,
-      "image_url": "https://cdn4.telesco.pe/file/rALeTpwMLw962Bsfth_311nI98lhlp9E6K9_JRXKk3jTc2pXHFwu7IqhTHfZ7ADbbcqlpYT4zvhAWPpAitafYeIGyhnmRTMRhUgEePhOmWjdfrmGJngZgB6DNEaL17MTM1-KMSfvJRGSNxWubZKrR4lGXiQVjej0hZyBY-Snm6SQ_Ry3up_BoKhvu7qDUAPIoE1m1Goic0h97D-yDC0Fifmira7cw7vtJ0HaOzwQNRyZQi81R5TvZuJeHrUqRuSdObP93lP8WuZ2rx47V-yOpDX7ogonP2xvcXmeVhYfkmyo2Zi3PAvWIIqmWFVpmeR1NnPBjvJLlbK3qn5NtZAxZw.jpg",
-      "posted_at": "2026-12-21T13:05:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:11:09.673Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:11:12.682Z",
-          "price": 387.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé 1927 Fındıklı",
-      "url": "https://www.amazon.com.tr/dp/B0BYDM6RFW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 160.6,
-      "image_url": "https://cdn4.telesco.pe/file/hgkzUj3D8Tyds0y4RXcDVkYoHNvUvAPeGfTmfvo0ySR8eOy_bsDQZ67FW4OlW0XHmfR7ZVvOxCp5lMzmwuKxm03nn2JhfcP04WJpQGdftatTvVKy7GsrhE8gxLv4rExucD13tzzlmMcBYoSRQEnoWFUlBPj3MfoI16h-jcjC-1J4WmNa3-VUKeVMl6bwAm6ftWMPD15xdUWqr_wzZb5L-p1ymznq1WUjrqNlOClsLrOch03JJQcX--WAt0pVm88jsPYaa-0uDbIWPuyuuFGXQ21EDlXDAYLNw_nI_1w74pr0kSXaoL0dcv17hXJwIU3369TWPS0KQ8EvH4kiC6wfrw.jpg",
-      "posted_at": "2026-12-21T13:05:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:11:09.673Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:11:12.682Z",
-          "price": 160.6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips OneTurn 2’si 1 Arada Günlük Ütü",
-      "url": "https://www.amazon.com.tr/dp/B0GH835X72?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7037.99,
-      "image_url": "https://cdn4.telesco.pe/file/YeYVQTXmjeuBDtCxqbxmFAUHWCbXKDVh82kgaCzvPMPhLp8dtvm0CMtgZoSGEFXUw5qUeuLjyPp94sWn6YY4FwcjnqAo1YAOgg-fC82mfbAT3tSROywbmjY-0iTItgCglUFAVm3F60jKSboo8x4b0g9CW6f-TlNr1wB6tjwrkBc8f9vMPgoHpGvTIryOnJb-qdzUnANlPXK3t7PMYDUj3eclLgpVlVrdpL6QBf7n9iQ4nhrplvhupZ_m1nQ7GD6_TcLAyQjEofFh98l8H9IvARMvzHv-yBbYM-oeHC5eA-wWYBf0mKyA7TxOXOQ3uGvDZ6bH5d_wZJsVaA52uQuyYg.jpg",
-      "posted_at": "2026-12-21T13:08:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:11:09.673Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:11:12.682Z",
-          "price": 7037.99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak İnci Antep Fıstıklı Beyaz Kare Çikolata…",
-      "url": "https://www.amazon.com.tr/dp/B0B4BKRVDL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 299.27,
-      "image_url": "https://cdn4.telesco.pe/file/NRQJVhF7mr6ZZUp0XZyejt7d4V0cT5RG1RTRxsEHv9yE_9BUm1OAqWImAtzLsZKp_wEYNlt_lYJbw8rmeKYW2mZY_QUVuCDQ9L42SDfVS34sBaZBl4xlk1iN3P7VayyDnC8QyFty_ltzvUTWrpbM00LhcJy4HL-0yzcan9mGIS6AjFFt5aoHGpt_kC3B8XhO_s1TqNMf8i6Ufctmt2p-oxPIRkDR5nIAkYBdAjfrM2tYuFCklngHFNIa7Hz1g3BsuL1Yqt0jrO4bDrUoj-kU7eYrAeWDc7glAURnLTSVahwyYJ0esTaCZ-UgO4pWFg_zCqxXCbz7SBLTfW_Pvi9Ffg.jpg",
-      "posted_at": "2026-12-21T13:01:44+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:05:49.592Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:05:52.608Z",
-          "price": 299.27
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Gold Honey Flakes Ballı Mısır Gevreği",
-      "url": "https://www.amazon.com.tr/dp/B09Z379RW7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 77.98,
-      "image_url": "https://cdn4.telesco.pe/file/NCcuWs1juTH9ymX08-HbczsOmWGOTmKwDGIqzN0F7dZ5kF2iF-PUN0NEKN5IVWlsIVNLTkMXCi_s2TA8xU8ov9Hy7UJYUWWMfn3u3edE1p6INKAFvhB8Z0Qup7QeBWxAag5I8mFhEvEIsaOlpdad7R_eWmDFDHHYmSNIp2hojV37Tb3QxzQkvfDFWui4Y6O8969IFMTHiSCHVT6KisxxZHernOGBTv0rb5K1IT8x2AhrA6wFqmQAjYkci6vle77MlFVkVpaxkLwGe1OEZwlDVnnrRPm_fv2X_4HOlBca5uJYnAdXMisgGnzZ-8bbKNzrpWnzcH5P-AHxnux2KVuV_A.jpg",
-      "posted_at": "2026-12-21T13:02:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:05:49.592Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:05:52.608Z",
-          "price": 77.98
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Crunch Tam Tahıl Ve Pirinç Gevreği",
-      "url": "https://www.amazon.com.tr/dp/B0CNQ114PK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 77.93,
-      "image_url": "https://cdn4.telesco.pe/file/PCmI41IhFTl-m6cizIVJoLi_AF4JrsMbv_MJgRlkV5NBSb_x72w-_hIsmzUM-WjxiMDQxNxoCsqO6kFMyK1IZTUOTYvcZbXZo2WYYShUJjWt-9c3TS3HCmuqj0OhW8LOHoXeXFR5LByw-Y694nrSQ09GLXhpl-U3BKzdYDP50TeqPOKMrc37cvDTYPpfRZmF0vKo9O11QAybBxzTU7rK--AWTYENk5Dld-yokts92C1TRhMuTcybj2DZDcfxh3XljKp5_6CwrRGEGeA3L1YdsR0G1XQy3OFDD7ne4WBFL22F457Il1aXb2yT4jKPkbsWLk0So97yNWLh6MLGR1XMVg.jpg",
-      "posted_at": "2026-12-21T13:04:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:05:49.592Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:05:52.608Z",
-          "price": 77.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 14611.01,
-      "image_url": "https://cdn4.telesco.pe/file/Uxqn7Wl4mJhxCRxnyUcT6sczr1MMbcGHhTRAI-Tzp1oGDsQK7pmaAz7e4aynopbxPYbbV_hDAP4HUp6QEl8f2jxjThCrBkXm6SBwUAJaL84ujrilPnbFsAHkAhB9BAPhB_Kw5tGKMBY1r1XG45gEu5KBJ-4G1KZFUCt2mCGW9H3gczjm59MYo0zl84D25vShfmsSFj81vfiJMiLaioba8_UtU83gj8yDektGnTKX0kf9CihquVbmQF4MgUfDwkoBEYG5bC8rzmqWZdTVCjMBwpxf5Q9NRwZR64yRMc4IIIfnV4YRS-8CGKEqc9N-cv-Llz-DLIYVAtCnkuk5zG_-lQ.jpg",
-      "posted_at": "2026-12-21T13:04:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:05:49.592Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:05:52.608Z",
-          "price": 14611.01
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 13861,
-      "image_url": "https://cdn4.telesco.pe/file/jHx-filOo9YPUJ4kkyaTkCr09550j-V6-NMejXJU_1qibQFlX-9q0uAFCjD_mmnwyQSPtL8JchAfg_viBxND1Nhsat0CbNoej-oq8LpkMncjqxQaFdQzJnfAN93z449LzsGK1N1gP5lQJ-wdSub8mtbXsbrud5NHBcLGBZD-r3NyXujpM8itpXgf5IImrp-y4F1Q8ti88JkBm_M_enWtINStaN1fUAaj07s01ldA-667UWPRuP0DZGuhhc00BRc4j7jn6wZswWIUThbZps2YwTlXXgDXW2c0mFgKKsYQuC0ZAtwuyO_hPtT6B-4eZyTzIurUe1Hojo5uB-05HsRoYQ.jpg",
-      "posted_at": "2026-12-21T13:05:04+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:05:45.492Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:05:52.608Z",
-          "price": 13861
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Daisy 6 Parça Döküm Yanmaz Yapışmaz Omlet Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261221154910-4436e82e",
-      "price": 959,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221154910-4436e82e-k.jpg",
-      "posted_at": "2026-12-21T15:49:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T13:01:11.483Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:01:21.748Z",
-          "price": 959
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LEGO Star Wars: Klon Savaşları Yüzbaşı Rex Y–Wing…",
-      "url": "https://www.amazon.com.tr/dp/B0CWH2RPXN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 669.99,
-      "image_url": "https://cdn4.telesco.pe/file/iGTXHK3vhfj2FUm7OAjUOQ8NqQdFf9JzcbJ_QHXb0d6lLrp8H53TiEMt4S6HQnYUTjlvGTyW9TWmzgLbLRVmlx6GZIlRydGhRaWJfHYfD2kD1-kIbzPd-c5ixLdm70rfI05s32gDRNMJ2OiX1tgRBbhRdDA25Rt_gxEMpMjNuYuZ-CvZohdyQq2jJZRPVQEtA3rSyl34S54zIgxiwZ54CKVREBjKA0ku7H2Dzu6KEzYziS1Y3EhozhGFCn7YarUaBtIeiwXsGebIWDbOxWpMSNTQx4rTu8lxuqkLNoi6O6R8mokurYtQM06k6vhStoEKx-4tKwbvDo91QSm5NnaSbQ.jpg",
-      "posted_at": "2026-12-21T12:45:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:51:30.595Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:51:33.606Z",
-          "price": 669.99
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "LOFT Regular Fit Erkek Sweatshirt Lf2041191 Q1.v1 Siyah",
-      "url": "https://sl.n11.com/n/vErnFPr",
-      "price": 401,
-      "image_url": "https://cdn4.telesco.pe/file/rnxlOOGKOG8UnP8AwT2pAjCOJzwalBahpcOKTft5TwS9U9rVx4JBhsKeziii2dBNRMYZdosSxEQoY_SMlUNM6eLLIROiY7AR4Hpf8QFEmL_05yrKZ0sxfmIZZKHCXfKXgokfBzsAwnET1O1J8oqEfylLhVIiGh1tMYyxcLmRsJhEOZUUJWaZyTJub3cKCRf1NXmaCdiZWc39jsNsXzyx3ssqB7sYTLPlRbqouE74nLCys0Ffe6YbF_Q4K7-bqSA_LH5SPtX9l_7AWFVmNevAyCdoWLIXconJDLQZNPK5ZGS7kVwCba_a3WW7YGCZ_FtQ-ZrjhhHa_4hzQ3BFFsASPA.jpg",
-      "posted_at": "2026-12-21T12:47:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:51:30.595Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:51:33.606Z",
-          "price": 401
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doritos Biftek ve Soğan Aromalı Mısır Cipsi Süper Boy…",
-      "url": "https://www.amazon.com.tr/dp/B0HCVK6JNX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 45,
-      "image_url": "https://cdn4.telesco.pe/file/l6drB1_PpNBAja3XMD0SrJtjIad99YvMcHeZcY2TAuA9gHets65vh_BmKDZpvlgeEpHEGi-W4o3OAYWqGlCYiqoDYZIgtc7xxdpgxURSsxYWmZRcXmKKbEwwsKE8c8cazJnEXiLtpYzfKxWL94FrYMtASGhQ17y0q9BF5v1kvXvIMBddhnbVc62BUj6LxdDQoHUHknk_IUze-b6JjdmIGFLOwlzN7KRuGY3v-3EUN4R4jouNSDaZJzbFIFGaWSZIqcLLpUCtPzhVVwpj4A91yPJglcxEz0VcdU7r7shnyzxogiGtDTAGuoIAKWKP1U4_a-cVkOcXkrMd5orFIu3xqg.jpg",
-      "posted_at": "2026-12-21T12:47:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:51:30.595Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:51:33.606Z",
-          "price": 45
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Daisy 6 Parça Döküm Yanmaz Yapışmaz Omlet Seti",
-      "url": "https://app.hb.biz/QW1Kr4kAKi6r",
-      "price": 959,
-      "image_url": "https://cdn4.telesco.pe/file/sih3CXq-O3KfJagdbkwaTpkwJBvJ2VL8Ecry3sbGRozdrBfc6QzNmuVUmJmJtyh8BYJXwwxKLIAUY2mPkkhcniMQx3c7nNqDee3kPX0pyrNSPfxUeFnyd5vBM2sJbnAfsum7d3Pc1eo_pLJjzRQmElctHbXfTCSFnl7UoGJybR_6GP3ONYRHsxG0mzWRA2WftjmWmEds8JG7Caxt5lxwvpCQsnl_H0DIkM2cd7VzSFTsIPOMB42zlVH4izcCC9l7w0OUEbHxvPFoqkbTzBcyHOPHafUuQxuKSZVk4dE4BQx2UfMWbnVZd4UJlCCdFERFvrHb-vyzMqH0GUT14uyX-A.jpg",
-      "posted_at": "2026-12-21T12:44:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:45:52.838Z",
-      "coupon": {
-        "code": "SEF100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T12:45:55.852Z",
-          "price": 959
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mabbels L.O.L Abaküslü Yazı Tahtası",
-      "url": "https://app.hb.biz/ztYUvPhqCe5J",
-      "price": 125,
-      "image_url": "https://cdn4.telesco.pe/file/k5SBUYMBh-nbK_B9HKfWDN1gFY0VkpiBjNt1zmH4TJJ6CAqNWgDJ053zzRudvFucQnd0Kh8w-p7vGDa-KsPv3kPojfiG3S6kz6Rw2bUsKZCdsIBd1sf1fHKqG_39_cRJlHiFYedsZe-jPy8MPwxnTaRDiYAp6IbrZW0mI6FhQAQvZUaeamPfBbWxeLLIML4Rj_5s1tBAkc0IXwrNQtKNuD0VhdSCaeEWuVdheX_8a4wje4XaBQ3EEzYv3dUl4ogJF4M8wuDN2WHoZbya2ByTbtS4x4bM4QCMG4eBF9F5u0HAzb692h2oo68WfphBoOiziX3OD7VSCx-3flp1q7JAlQ.jpg",
-      "posted_at": "2026-12-21T12:29:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:31:11.764Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:31:14.781Z",
-          "price": 125
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Peros 3 L Sıvı Çam Det. Bakım Siyahlar",
-      "url": "https://app.hb.biz/DbczxrOFZDJR",
-      "price": 135,
-      "image_url": "https://cdn4.telesco.pe/file/FGC94By_rYwv4Re4bQ4VQFlMDVS1r8r6iifBibcFxieUhOBL6h8T9aJue4TWeQUDhoYi6h-u4RLsjrjoVF-cBiPCCjGcK0cMldvrGMi9gm3sgSsPDQE7p91v8P3MFkYeSnIkoeGtveSqUS2NTCWra3bIisIsG3PFCkyStvQgMLzUrNnFc5CM9v1VrEp72FqUB-mdWWH3vCPfKDCtu-ZYduUO4_p81LQZywE40S_GpheX7LS4jSJA0ROzEbuZTAgtSlZh605ffveuKe5DiPee85onbugtodfUh0UyWSdYq3B2iHLYLHc6DxyEQ6ARqhK04ZYjfMEwl-C3jLgPgwZ0GA.jpg",
-      "posted_at": "2026-12-21T12:27:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:28:43.938Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T12:28:46.949Z",
-          "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Merrell Morphlite erkek parkur koşu ayakkabısı",
-      "url": "https://www.amazon.com.tr/dp/B0C59DNSJ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3272.88,
-      "image_url": "https://cdn4.telesco.pe/file/pjNGY2jrYif1rS2fwaSeQjgqe_rMa3NB6JcToN4RAidsBYRyVE-SJ77yLxVz_Q03g_imvs99MXyEbeT-YmY4JEKkkBfyLf6H8ztmPc6jOvAxFWaQ61fEi1nwejW9w2i1N2St1-us6hcuQf_VqkqTxRsXZPxptAzTV1NKJXUObNcJ1Z5StPP-Alw4z4HS-ReLh5YFKkg2mSZ0qycq-FNcADzyyjENwm2Rh1haSi-JWRmAC5i9BHMxxlOlPNKpDHlDXu5MKhwUfQSG2SdV9VjkgALw94JsIWCqiWlcsrwcS6CNCgRIJrNfVLpxyOFcXsclAfDRK2NgBT-vLTQ8IcP86w.jpg",
-      "posted_at": "2026-12-21T12:21:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:25:43.620Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:25:46.628Z",
-          "price": 3272.88
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Süpermarket ürünlerinde 3 al 2 öde",
-      "url": "https://www.amazon.com.tr/promotion/psp/AF7W1EH0IHG2P?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/aANL3crJ9ChEe4v_-XyqBOiEwLBI8AFYT07vHlvP7b1imz36m138TjeXuSdXHNA6UpEMU7WQaw_U1EgBjkxJrV027UWhfiWoRya6pT7mZ0bIc1jU03lwSe5kq6qVFwi_ut2OS8v-V2ihpCggwcOYATA-MUULrvbfmxCguPPweadbI1dQUB1PJp0sHxazq-lQtAq4fyME4lJ147aW2rcHiU5332hOgg3GqV79kxpx6tflrDVXqjbZwIrLEQBjYFTe0IoiklaFcWnji2YfpZGl7VDJZTkYQoPr1_FlejKGrmRMAdJANx_Em-OVJz9Xs6HUC40sf20mlLHqi-oPmpVFFg.jpg",
-      "posted_at": "2026-12-20T21:02:01+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:25:38.632Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Urban Care Turmeric Honey Cilt Tonu Eşitleyici ve…",
-      "url": "https://www.amazon.com.tr/dp/B0CVBG43D2?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66,
-      "image_url": "https://cdn4.telesco.pe/file/gXBKZJkjnoGMhBbKkN6qDdgGqx7oJaJbH9x7WXu_7FMNl5o4NcExV5YzrFZhCIrGpN2CTgN8EVSWMcUTXBqVExe6Y5o6D2dEp3M6QzdsjXn0syVwxOgi13wiu5Awj0xqm0hLHA25t2EjcvqBFbkj65C4b0iDiX0HvhT7ogruSd01sj3lb89qXwIioSRQ9und1SKZyNvtM4wkDhAXZ2AlfBHyZz9-TiGiKxlJbbsAakhjTq8WS2j-XjvmlhvoHS_DL_mFwMrDq8FJr7FvahvVogCYdv9s5qxLc2234cYsK8HdQSt9_N9E1FvDK0z6L-DFm_kCshoSDYTg4F2gFSJx4Q.jpg",
-      "posted_at": "2026-12-20T21:02:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:25:38.632Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:25:46.628Z",
-          "price": 66
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Peros 3 L Sıvı Çamaşır Deterjanı Renkli Giysiler İçin…",
-      "url": "https://app.hb.biz/18HZSwkFkAKW",
-      "price": 135,
-      "image_url": "https://cdn4.telesco.pe/file/HnLHJrngIV9ZXMakhgqUvq0l0hpuwwBdwhIzLnrVyfoXNZ9WqbZIRj7Vz9mh2SGf6Dgqp7BaUL-_L_Rt8XxDZ5RjvhA6kpV3gUjEhxGYSxVwNgKrZtuJOSNYk-ngmCWsD3Pq1RxcPdKVURrwFnw-qokUVMQf5HQJKtciQmtEmtVRrzX6p-xvXYoYdwPLu_hdNd7mSfPKZIsfSoeYBTjUqDKnXVFcVVzqIkRSmmveUKegaFtlq732uT4W2iMTNTMoxD8opg2nnjcD9RRyHz8xoD94iubpqW6F383mo6y0dMj06Yp7QNMwyV4W8XsU6ucky4WNPEAWQOJz0Zj5eR5TvQ.jpg",
-      "posted_at": "2026-12-21T12:18:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:20:51.694Z",
-      "coupon": {
-        "code": "PAZARTESI100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T12:20:54.707Z",
-          "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pierre Cardin Erkek Lacivert Pantolon 50302667-VR033",
-      "url": "https://www.amazon.com.tr/dp/B0GY673ZTT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1000,
-      "image_url": "https://cdn4.telesco.pe/file/qI2CR2kmoEX-AyhY-edEDjjWjHLNEgAL7qc2Vvfg4bXjQNeaY0jfLpcsKrhOP3Y4wEs-aoiX7ph0Sa1LvEPA7d5H-JVMqE-xnGoDb_dDYcKAGhhcHvdie5dU6ry0cLqBGF947Wlkfx-OqpwFoPF0J0X-1WyFGIiiH6bwEefeU_QufrSymlTxyc8fGY2nOynr7qqQlmm9uYa6zos7bKinHcRnGoJgtJm9HjNrqHegz1nkLdoLyBi-ldzuMQZG7UtEvQlvOXiGMhdcdTsjjeoQN873TGkWbQTTD943styUrX-jiVO1Ilt77tyQANOC_NZDM43rDBoAIJQlh5XXxh3C8g.jpg",
-      "posted_at": "2026-12-20T20:58:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:20:48.285Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:20:54.707Z",
-          "price": 1000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pierre Cardin Erkek Lacivert Pantolon 50317280-VR033",
-      "url": "https://www.amazon.com.tr/dp/B0GW2YTL4L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1000,
-      "image_url": "https://cdn4.telesco.pe/file/B4gQFzlxBOTRtT8ctcQ-ZKiSpT32GD1O3tVGkzyqb5Ij9g0rBebs8Jf0A1hKYlm6Kn-0tPZ_rhtFI_BEAZf-Vj0JzRgV9xSOJGz0LF5MI-VVDzPGJcdt7rKbhZM9HzmlJ4TBd6OELRuyuR-bpMAfdvV1Y2AVYnm31FlZyA34hlsSUc-W8zrDsughicTxxcEEzAADBfY8NjoZJ9l6ptcoZ1-xAMJFjs2nbwaZqktODLSJUX2XmgXzdmGUwAf6MzyaVvyxTrelF9VDcNLxft2SpkOPCq-hThx6_9P2MttdEGpP3hE5VbqiwUpEeDJuk9IaIQDqUQdfONl-ySG2tn1h3A.jpg",
-      "posted_at": "2026-12-20T21:00:39+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:20:48.285Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:20:54.707Z",
-          "price": 1000
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Züber Ice Tea Soğuk Çay Deneme Paketi 250ml x 24 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261221152029-9fda7a43",
-      "price": 35,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221152029-9fda7a43-k.jpg",
-      "posted_at": "2026-12-21T15:20:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:20:44.431Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:20:54.707Z",
-          "price": 35
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Slazenger Haunted 2 Li Set Erkek Beyaz",
-      "url": "https://yakaladin.com/firsat.php?id=20261220224503-2cea7a94",
-      "price": 580,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220224503-2cea7a94-k.jpg",
-      "posted_at": "2026-12-20T22:45:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:20:44.431Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:20:54.707Z",
-          "price": 580
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Maylo Puf Mendil 150'li 12 Paket",
-      "url": "https://yakaladin.com/firsat.php?id=20261220222712-458f26ae",
-      "price": 367,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220222712-458f26ae-k.jpg",
-      "posted_at": "2026-12-20T22:27:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:20:44.431Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:20:54.707Z",
-          "price": 367
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas TERREX HIKSTER LT Unisex Outdoor Ayakkabısı…",
-      "url": "https://www.amazon.com.tr/dp/B0HTRXJ9Y9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2595,
-      "image_url": "https://cdn4.telesco.pe/file/gM_sUABxx6wYzf2HfhEi6nibsUKUCbY59YWGRg3iliY7P11Miuz2E_XGAxY-mkY0Pkhh-xX_l67X6i6ofyKwHwMz9Vdp356BoEIDF5i_FWzyGUA_6KFAeC7_-kyJ4qhk2Nfm_YvQ6QfB39pppdEgc4xSLJSDzk015Xu6a-0BOiQF5tMQE-7Ao9fAKvZSGuZlWhl2S4abAzcQPEX4R8YWNwvxvAxR7wxugZkM0IdSKQu8wtDB70KZdWwrJseqYipJ2gxcRK2MWGvFaRC-ASSG8PEakozMIz48ctaqnm0Fow19ogVAYd08GXY2RCzJrbpdPz9VaH7b_A66p0TMHKaJEQ.jpg",
-      "posted_at": "2026-12-21T12:12:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:15:54.654Z",
-      "coupon": {
-        "code": "STIL500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T12:15:57.662Z",
-          "price": 2595
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Atelier Rebul İstanbul Çubuklu Oda Kokusu 120 ml",
-      "url": "https://www.amazon.com.tr/dp/B07NNMN6Z8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1775,
-      "image_url": "https://cdn4.telesco.pe/file/VK0WqD9n2hfphttZLXG65jR48XiYbR8hpRul0uqgfgVgidGy8R0JiG0z_EPaHQL93JgOkqnJ-Qjr5oUpTx-sYvYJUhWzA68D1vj-hWsF2ds_FaIkIG7PMWNm3xJ1Ax35Pa2zu19stuGLuVfY9JhZDja2N9mFPJC6zyh6x0d_CMjW6tRtCQryfY5jnXPKA-dm3T0EeHIvQkFdFDBGks0shOfesHStKGQjPbBgN01EMw3OppePuOIaH-0Fpxh2NXHgR9ZYMjCkpfwDy71oEVkFyuNzQJJ5Xn8YpOA0FscrSFHDvdbsuWZFArtL8cH9fsQLcrVb5Y5IzcpJMr8GagUtVQ.jpg",
-      "posted_at": "2026-12-21T12:13:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:15:54.654Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT! KAMPANYA: Kupon ile 200"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T12:15:57.662Z",
-          "price": 1775
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ülker Haylayf Kremalı Bisküvi 3x84 G",
-      "url": "https://www.amazon.com.tr/dp/B08278PKFF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66.92,
-      "image_url": "https://cdn4.telesco.pe/file/snMppylqW3zs63Q6kSnXgrFRBxbx9oCgRvMfe74MJ6JyKE2GBKi_fDFj7wDEoiVb7paOZnU1Cw-ORNLvfUbuWZaaKly7PnaOINICZRo_v12pRIQZ6W6rDF1KNWwS3xloSW8Hy1lBfqrzs-N2o6iSm6a0AX6YVL0Q3hhNEkCYxx6PU18piUiPQuxI-TaNiWikc9S4VXO5LGM-6NHO-qWjAEWaC8v1eKPxfLUkEN_FfZ-H22_XFBlDNS0kIuhYFypjyMOAXX-6jOenUu_Xee5zNRaYNlDV75zcbhJaVDrFe0PX_OquzEhKaYR0VLD_tmb_kvr_-Q5fqySwUwQotihZZA.jpg",
-      "posted_at": "2026-12-21T12:15:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:15:54.654Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:15:57.662Z",
-          "price": 66.92
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Us Polo Ürünlerinde 400USPA Kodu 1000 TL ve Üzerine…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220220047-7f28cadc",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220220047-7f28cadc-k.jpg",
-      "posted_at": "2026-12-20T22:00:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:15:47.251Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz Sabun 48…",
-      "url": "https://app.hb.biz/Mi15K8iFECLB",
-      "price": 146,
-      "image_url": "https://cdn4.telesco.pe/file/dtvudMkRRd4NFGlzFOOFQvc-amoJpAVfzLvCD5Q3TvtcQYBMEoBmQTY307JQWSRuy1PrCODmNmFTsHLjOGlMFonf8ISpisi5MZEwUEescxiq4UUwAfdGwPpLDUSZdbNuJOE54UuZ95fhq2sMw6Wsuz0WbTa6ydGue1GUi5sJcuz5rg0QSDIFdNeZvPuUaHxiaL2Oh4UUMn6fdtSWBOvM_gLMIcAYbcxbia2hq4SU5-824m9qPfjxNUhWJrSH4rWKZWXbV5_x7aOoV2NRIqMOVGIILPqhKwSAWTy4T368N14Zt1Uv7Hw2NU05Foby3vzaRE2yFDY0WgXZqXS2l6YlsQ.jpg",
-      "posted_at": "2026-12-21T12:06:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:10:56.472Z",
-      "coupon": {
-        "code": "ALGEÇ50",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T12:10:59.484Z",
-          "price": 146
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Tam Ekstra Beyaz Diş Macunu 100ml",
-      "url": "https://www.amazon.com.tr/dp/B0GN9GWSM1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 86,
-      "image_url": "https://cdn4.telesco.pe/file/MDmQ1GfgVsgBQLjWFJq3keMLF8c0OGT4leEqzBF8NYnF4FnORipXmxet0Ch3OqaSyxxLNS-kCNnjDcAOfLew3cF-XdryJ4F4Ft5axNyS2W1teIJ4PtITPUyD6mC5Sh-f-_K9cr5-gvQbzPDn2NQ0swSi-_BCHb-KO_3WPKReBnM1rxv4OU-pc2R3FmsU51QcSHDQ_rq_pV1cIZjis4pOaUWKi16hFZnvBH5Ap_TzafOu33mRFTY6OOtCVwri2DS_sunShivImkZWzVIdnz7fv0L4PpXsyU9KqRuPkFu3owbQGIu5AZQpaorCWjGDLuB7j0oKPoVMYFB_fcHFcV6MnA.jpg",
-      "posted_at": "2026-12-21T12:07:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:10:56.472Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:10:59.484Z",
-          "price": 86
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Elidor Superblend Saç Bakım Şampuanı Güçlü ve Parlak E…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221150348-f28c3992",
-      "price": 104,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221150348-f28c3992-k.jpg",
-      "posted_at": "2026-12-21T15:03:49+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:05:38.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:05:49.133Z",
-          "price": 104
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson Big Ball Turbine Kablolu Süpürge Turbo Başlık…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220210957-d5db0a67",
-      "price": 12849,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220210957-d5db0a67-k.jpg",
-      "posted_at": "2026-12-20T21:09:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:05:38.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:05:49.133Z",
-          "price": 12849
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Adidas Terrex Hıkster Lt Unisex Outdoor Ayakkabısı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221150032-dff8d121",
-      "price": 2994,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221150032-dff8d121-k.jpg",
-      "posted_at": "2026-12-21T15:00:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:01:12.821Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:01:23.261Z",
-          "price": 2994
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Adidas Terrex Rockadıa M Unisex Outdoor Ayakkabısı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221145942-ff86adeb",
-      "price": 2769,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221145942-ff86adeb-k.jpg",
-      "posted_at": "2026-12-21T14:59:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:01:12.821Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:01:23.262Z",
-          "price": 2769
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Sleepy Sensitive Islak Bebek Havlusu 12X70",
-      "url": "https://yakaladin.com/firsat.php?id=20261220210514-10f79dac",
-      "price": 327,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220210514-10f79dac-k.jpg",
-      "posted_at": "2026-12-20T21:05:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T12:01:12.821Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T12:01:23.262Z",
-          "price": 327
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER İstanbul Fındıklı ve Çıtır Kadayıflı Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0FMYDPDJ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 73.3,
-      "image_url": "https://cdn4.telesco.pe/file/OvEdHe5S1fTVnM1ndADDjKlOWixXV4taIp15GOCPo6VI_aAxneunafBw-5pmUXCIXTz38aA4-AH-AXgIYN8gafRl0O4ANDGioDH4FItqvD0TUEbBeXkCnUuGX05lD_dXfOpJQIhqnk-oAq4PK7AbhJj6zJLzlKDbtRLNfEsYZWu-UHn1YTeEf8u_mf_5BRzvjV4M-R46VpGWSz_Keww2tmzL1u_lqrcwI7Ert4BP4hiCaqCnw-8QdI_IgeWJszonhvC4t0llN1UMPMVrTvoVUerGdXEv8rhO9DtMvdIR-GP_5nElmQfthIEgeMSnD7QMCzokclaeILPXcw8bHfSrnQ.jpg",
-      "posted_at": "2026-12-21T11:51:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:55:44.278Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:55:47.291Z",
-          "price": 73.3
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Rondo Çilekli Kremalı Bisküvi",
-      "url": "https://www.amazon.com.tr/dp/B082GJ717G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 12.63,
-      "image_url": "https://cdn4.telesco.pe/file/Hx90RazIY07FvM6I93kOPJmjOYZAJY2zL-WLTbTki3_9QwYbU-XPlHGNAYfdNiym0UvMBpak_CloDn6Po8WVl0Bg3GH7awTCDUU24uoxc_h-blK7-pQ3bozoe8m6j31gBDs8CdRSJ3pqzde7HqGWasnhinGN_Y6Zo_G4kSKbMGwYwVgGMO2Q7k-V6zJ0CsUxMGaM230nwdNzn3Rj9GEYx72AgczvzqMNa-Ar-j-i_el3lem67uZq4KiV-8oSIkdEDR8SYt6BInq7FspmO4rWGT6TuVa8RlZzkoRG89JiOIqlVFUEoMsna82q6fTvjoh381xmPa4pODJREdNCNKjHGQ.jpg",
-      "posted_at": "2026-12-21T11:52:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:55:44.278Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:55:47.291Z",
-          "price": 12.63
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Biskrem Büyük Boy Rulo Bisküvi",
-      "url": "https://www.amazon.com.tr/dp/B082GK33C6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29.97,
-      "image_url": "https://cdn4.telesco.pe/file/fpzvUbYbUkr4EaMCPwnokyHS_tLAD0uI4QUCSzEnfuGsk0YcwMul1LvGs5SgeoeIbq5nG1iFzojCbh10BqKOUg_UJLrZDMMJevzXLdEcYBKoBWj3kAX-qq9A_oVF0puH--OwYiK2Pwu5tx7uHSV0drPm2UuzbpohgNRUzl0zLx_5_hKh8_Yavtie4I686AwBWW9Y4PJX51RZjIcEFRfYFtP5XojJ3RWEa-94aVPFdQLYR2oSGY2mjCx4vghY_BAUMR10mLGo7fd9TbmqnxkEj0mT3s2cMkA7kQvNn-uYZIF-IhssVqmaGqRIy2PFf1337tlYoF5q9QOL21dhyhG6TQ.jpg",
-      "posted_at": "2026-12-21T11:52:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:55:44.278Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:55:47.291Z",
-          "price": 29.97
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "D'S Damat Slim Fit Beyaz Armürlü Düğmeli Yaka Pamuklu…",
-      "url": "https://app.hb.biz/PTJ5vjuXw9tU",
-      "price": 369,
-      "image_url": "https://cdn4.telesco.pe/file/aMo_fWrhbA7KDJ_7aEzYxCQVXupALMcbeN8yypHcw-H6a8Q7huA128CI5ml2apJVTvTRV5VwuPCTalREEbxOnHVH1O0CSDqeYrPmtYKptH2PiATGj1zEs_WHowblD9wx8r3Vzu-zX5fErnHAlha15rDTraZoqAbNogqQWZ0H_5TxapGuBcRavbbKBv6BL7MkDZCUiBzUv9Lfm9DQ-X9l9u9tu9mlzLIs2ShK5dkSiOomvu9El9xnYluCG8A8MhfRsaTyWqNEfzpsrX6p2PTIH28qPASEIPtBGwPT09CQLvga7TENuQr9_Ay8eisSFP1GvbHbso7yszoFw2faE5H6WA.jpg",
-      "posted_at": "2026-12-21T11:52:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:55:44.278Z",
-      "coupon": {
-        "code": "DAMAT300",
-        "text": "uygula"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T11:55:47.291Z",
-          "price": 369
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "D'S Damat Regular Fit Antrasit Pamuk Karışımlı Yarım…",
-      "url": "https://app.hb.biz/C3nCApOquWDR",
-      "price": 549,
-      "image_url": "https://cdn4.telesco.pe/file/U-yQzUNmQq4xW9eEoGQrar87uIjGlJtdNhtGkOB0aER8s8PFEyP8cOBaDVgDZpCJJkNUiwdjR4fHrXHsPWamPi5VtYatVJ1LANErTfPWCeAWuqDBEImPGuSSAlW_lhnsQ0tyQYZqg6pdr2rUzlBo3EuSLIKoy9sV9ADjMat3bWkacMP4x6gqXSX3jFCraFQ0OnwQ2YGaJRpguULvwZreHlhpxcyi0Xi06fGcpzh7CW6ibajWve2KhasyRCEpwPtlYOULtBZXCf9wISmJDl8oUaxvgfWhNVhiSBnDc6o_jYJyZUmdpbvalAQxF3i2IrEW6bC1D0cnDd08A2r2Godzgg.jpg",
-      "posted_at": "2026-12-21T11:53:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:55:44.278Z",
-      "coupon": {
-        "code": "SÜPER250",
-        "text": "uygula"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T11:55:47.291Z",
-          "price": 549
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Kare Sütlü Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827D7XHZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29.93,
-      "image_url": "https://cdn4.telesco.pe/file/I1me-QTd8ImGIiP5DL48iTL-sdKI4_xkqFlcCUIAwZjd4KJfYzH6815zeKxwwr5XBthcDzUvfI9T4rmJtAL3pEVSRiGIBQ8PAvieJUsThDWuUqIgZjx2ePfLA9uo8L6x8NbRhjGk21zNciyTX0iNLf0qw5Clrz7CBnO-Y4uwP7bMdkMPbGkDXL4GcdqN2dVMhLUo_0Uyqt7yN9Iu_GMMPkAo2AwjDo1dllf6bBjaUvJWeFh7IcTkjPZRO8PETaWhOfg_O6MxJzMdel0OYUd-ymZ43oiJMA9qjoOCmAx_44xSEVIvnss5UnXD3PlHtoOCxuShDzI8Z9jankyK--ibvQ.jpg",
-      "posted_at": "2026-12-21T11:44:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:45:57.148Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:46:00.158Z",
-          "price": 29.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Kare Sütlü Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827D7XHZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29,
-      "image_url": "https://cdn4.telesco.pe/file/KnVHplvV98i3iu6ljm_HXVstXBy0NqRuvgpNNNHlOS88YV4-qjZyZ-zr3UJtRSpzqq7oOvrZcyT7W0gmmZfRCAYCYElPeP0_4nF5eh3gV8J0Jc19GxfQ7h2efNxnmJfmviA1wVO37sDyuIbv_1xy12_OfDEP23Ryd8Mvz5jFCYSEq7IiOsbBDZyzxRAZ1jqg82ufYtawwGCchvtk5YS9zzMmhDQPM5zo7Y86EDKNMlCqBTKle3gJaf8FeXxp202zFtA4GUUVLNJOCQwmdlEoDXwOiHlBE_DJn2rxZ7Of5ubJSkxd0fj28iB6XtOX57uw18-nUiutnOu_fcaTBWJU7A.jpg",
-      "posted_at": "2026-12-21T11:44:44+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:45:53.545Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:46:00.158Z",
-          "price": 29
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çokomel Çilekli Marshmallowlu Bisküvi",
-      "url": "https://www.amazon.com.tr/dp/B082GJPRJ9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 69.97,
-      "image_url": "https://cdn4.telesco.pe/file/qVpnOUrnfUDzZT56ScfEuurvvEvb8vvYVyUtwi88f387invGDzYEQYhVZ9h9xUqTS3beIADHxJjvUZlhSibKhKiTqApOiZjm3lOhwgjvFaZ2aY0nujsqNVBXzB8gP1kII62cqXKXl9Y9eArPICZJQa02Z13wphvgfohDUaFzxeMTZWIjewiFCdBLqst6iSX6GIMhTNT9HJ8yVjkO0cU8tI5sz5324ZLq5TdmT8U7RSnROGYI0wlvGUqT-6VoT26JaVeEpKVEGmaWmErjAxP1FUspu7vmCgWs7Mv5I4VwZVCsIVeL-iDPu3DEPBXFNV8pL7SOngAW_df2bVFJza-QaA.jpg",
-      "posted_at": "2026-12-21T11:39:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:41:16.957Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:41:19.967Z",
-          "price": 69.97
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gillette Sensor3+ Special Edition 4'lü Yedek Bıçağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221143538-3fd65077",
-      "price": 194,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221143538-3fd65077-k.jpg",
-      "posted_at": "2026-12-21T14:35:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T11:35:43.691Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:35:54.571Z",
-          "price": 194
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221142947-b5b9fc0d",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221142947-b5b9fc0d-k.jpg",
-      "posted_at": "2026-12-21T14:29:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T11:31:04.148Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gillette Mach3 Start Tıraş Makinesi + Yedek Tıraş…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221142700-61aa8532",
-      "price": 189,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221142700-61aa8532-k.jpg",
-      "posted_at": "2026-12-21T14:27:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T11:31:04.148Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:31:14.538Z",
-          "price": 189
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Nutraxin Magnezyum Complex+ Vitamin B6 60 Tablet",
-      "url": "https://yakaladin.com/firsat.php?id=20261221142403-5fd23622",
-      "price": 229,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221142403-5fd23622-k.jpg",
-      "posted_at": "2026-12-21T14:24:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T11:25:37.991Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:25:48.417Z",
-          "price": 229
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dyson HushJet Kompakt Hava Temizleyici",
-      "url": "https://www.amazon.com.tr/dp/B0GQNKN7RJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 13499,
-      "image_url": "https://cdn4.telesco.pe/file/Wbt9BrpbBRuKViWAdVds70Gvjknwi4g-c4GvM398FUaR4aPbzZY2tGhzd6mKm0tY5Oa7Aw0_19mElsJFO_IL6frAuitZMqgDrTI-qEqhQDYMe91NrTCn7M9Aq253El9xQ2Kow8O-c0ZYRA85-u-Oc4x8X4rEBijgOLpbuHTuaBDaGa1XXAt3heEljoH-ARg-JKESAK6V44_7JHt0S5LTUypmAUE36cjTfVZwpfyhepYzKSfRNKCgkJ_mTs6CTFLATw_OY7OZe8upp58I14_3rT9dqsYeKs07IzXSExSJ-_H3Cx6B6LZUatEZqOPB_VAZ7P-vMbpsSu6E42o82gPRWA.jpg",
-      "posted_at": "2026-12-21T11:15:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:20:57.092Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T11:21:00.106Z",
-          "price": 13499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kip Mağazasında KIP400 Kodu 1500 TL ve Üzeri 400 TL…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221141715-448b1ba6",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221141715-448b1ba6-k.jpg",
-      "posted_at": "2026-12-21T14:17:15+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T11:20:47.831Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
