@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T15:21:02.296Z",
+  "updated_at": "2026-12-21T15:23:42.310Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sütas Tereyağı 1000 g x 2 adet",
+      "url": "https://www.amazon.com.tr/dp/B0CMMK2MTT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1189,
+      "image_url": "https://cdn4.telesco.pe/file/uPVbhdOAB-sQjjhtmYjLf3vOf1UB8JpjkQ3PnsxgjcszoGrq6S2amNEK5BgddBHChc17iXOru7xq9hXMiIuGnn_QmSeOgS9WeNEjNlIwuRKJ8x-GQgE7vMJLIhtExibF3SgvoBI7kzUCzCBUa1aevS0Z5OrTEUNZ8ZQwFCmgDo4g-wcZjrf7_eDIBf-LnzfMDhGYQyLwL_RLQzSI_58xLbgfCHz0rGemD2EAtBDI-292rKGwAGmy01L5hnGUheJbIgW9ewOaTCFhGvM7lydaByBlejD9AEZrbA5sEiwvUVTMXy2hdJAGS9FlE3_RkGoEQBuDLbZk4o-xIx--K7dfMg.jpg",
+      "posted_at": "2026-12-21T15:22:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:23:39.289Z",
+      "coupon": {
+        "code": "ZELQBRL",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:23:42.302Z",
+          "price": 1189
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sinbo SMX-2771 Stand Mikser",
@@ -556,6 +576,14 @@
         {
           "at": "2026-12-21T15:21:02.290Z",
           "price": 230
+        },
+        {
+          "at": "2026-12-21T15:23:42.302Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T15:23:42.302Z",
+          "price": 230
         }
       ]
     },
@@ -652,13 +680,13 @@
       "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
       "url": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 719,
-      "image_url": "https://cdn4.telesco.pe/file/mKYk-prUBhgUqdSbrpTdRIh9u3o-v93symyOeJVD_2_iBSHnZrs8inFweHuL6qwhNEHCCl-o_j3FlRqMr0qG-tfztGTfHC3JWYEF8wuVVGWSBFQS7PqYfQLtO1YWh_A4q3y00i4svtFXsKSaSmlJlc6xCwPirP5EgqKhn-a4O6oqLPcgYd27kOqaCHnmJsM0oLtA7tzmcKFmGhlRKF1XtPpy5DfuahxmpD11KBCmmRGbI-rvF29i8h7fwTFykc0vpe94xDWR9dqZmeSb0D9CVZWrOvWryftggnxyoBKcvnVDdXI5xkda32VlVFRtva5WUEkM3KltqaxATAiG95lg7Q.jpg",
-      "posted_at": "2026-12-21T14:40:35+00:00",
+      "image_url": "https://cdn4.telesco.pe/file/Gh7izQjWiyV_zmJPdRxS39HPouSG4GFfbTwg0taHBmgiJSHNjrbPF1ayUQNZ5_flw0mq3dGQM-voVEhmGuxA9GEElwXm1WcAf-H2QDckasy75nHV3zOKYdNmXfDku55LHkkex1rD8mr3bxIguWHFXDuDtG1OMs5_1PoCw6H9g3DXrkpaMyRmNIaaaEqwWOY8q3d-5J8bcr8G072z32ycQdSUtkkt0FFExOTjrByRFuovskjLLuNYgmGQFT0boyb04yN11uafkhyid2rBAlLNBHR4w3kB94YddthyhOBpkT2Gf086-cPLwtjR8SHFCpOrHVhftzzXCoVqJ_8wx8ysXw.jpg",
+      "posted_at": "2026-12-21T15:21:33+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-21T14:46:21.267Z",
       "coupon": {
-        "code": "ALV6UT",
-        "text": "kullanın"
+        "code": "ZELQBRL",
+        "text": "ile"
       },
       "history": [
         {
@@ -3418,23 +3446,6 @@
           "price": 60
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sirma Doğal Maden Suyu 24x200 ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261220133011-35ed1fa4",
-      "price": 6,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220133011-35ed1fa4-k.jpg",
-      "posted_at": "2026-12-20T13:30:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3572,7 +3583,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:20:55.851Z"
+      "added_at": "2026-12-21T15:23:34.561Z"
     },
     {
       "store": "amazonozel",
@@ -3580,7 +3591,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:20:55.851Z"
+      "added_at": "2026-12-21T15:23:34.561Z"
     },
     {
       "store": "Amazon",
@@ -3588,7 +3599,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:20:59.279Z"
+      "added_at": "2026-12-21T15:23:39.289Z"
     }
   ]
 }
