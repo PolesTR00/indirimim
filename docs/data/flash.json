@@ -1,6 +1,59 @@
 {
-  "updated_at": "2026-12-21T13:21:03.623Z",
+  "updated_at": "2026-12-21T13:25:46.609Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Fındıklı",
+      "url": "https://www.amazon.com.tr/dp/B0BYDM6RFW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 160,
+      "image_url": "https://cdn4.telesco.pe/file/JHqSuNs_PPmsqjwBw8ELmRGiCSyZqLvBwexeARdGvQ_JBunMHF6uyqF0edQbYF1N_9JEwWESHUR9EqiQ75UkomBaSHCJoZezM0gO1B1Z2wEvgwAr-1G8dHoJzEZZm5Pw4vf4Vg3GpFIUTr6QR8XXmNGyXCDvbA_EhsOWzPz3X6tpHtyQ9Jay_S3Xomt4Yf3-bO9UhmJ5AfSn9SgkrUVRiwklIgyVS7INVYhNiVKNaNw65OyQTTKr10rv4zidh7czfIyRq3f6lMXjuTwWYGjlEkelpXS7eBapK1jYRUWSk6Xc4HlIM7O32S7hWE82WnGjBhkgIl2hYxPvySll7Hsvmw.jpg",
+      "posted_at": "2026-12-21T13:20:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:25:40.240Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:25:46.603Z",
+          "price": 160
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Fındıklı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221162254-98d93150",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221162254-98d93150-k.jpg",
+      "posted_at": "2026-12-21T16:22:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T13:25:36.178Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Pepsi 1.5L",
+      "url": "https://yakaladin.com/firsat.php?id=20261221162200-3f5efe9d",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221162200-3f5efe9d-k.jpg",
+      "posted_at": "2026-12-21T16:22:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T13:25:36.178Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Yedigün Özel Lezzet Tatlı Portakal Aroması 1.5 Lt",
+      "url": "https://yakaladin.com/firsat.php?id=20261221162130-7ffd0dc1",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221162130-7ffd0dc1-k.jpg",
+      "posted_at": "2026-12-21T16:21:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T13:25:36.178Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Pepsi 1.5L",
@@ -3325,74 +3378,6 @@
           "price": 66
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pierre Cardin Erkek Lacivert Pantolon 50302667-Vr033",
-      "url": "https://onual.com/urun/pierre-cardin-erkek-lacivert-pantolon-jean-50302667-vr033-p-3765036",
-      "price": 618,
-      "image_url": "https://m.media-amazon.com/images/I/716wof+AjjL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 618
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello 757 Erkek 50 Ml Oriental Parfüm Edp",
-      "url": "https://onual.com/urun/bargello-757-erkek-50-ml-oriental-parfum-edp-p-3765035",
-      "price": 200,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002264181459.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 200
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aga Konsept Ledli Gold Orjin 24",
-      "url": "https://onual.com/urun/aga-konsept-ledli-gold-orjin-24-orta-boy-40-x-60-cm-modern-dekoratif-sarkacli-metal-duvar-saati-p-3765033",
-      "price": 576,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003137749884.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 576
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
-      "url": "https://onual.com/urun/my-story-lastikli-carsafli-cift-kisilik-nevresim-takimi-okaliptus-pembe-p-3765031",
-      "price": 397,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001537283384.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 397
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3466,7 +3451,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:20:56.880Z"
+      "added_at": "2026-12-21T13:25:40.240Z"
     },
     {
       "store": "AMAZON",
@@ -3482,7 +3467,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:20:56.880Z"
+      "added_at": "2026-12-21T13:25:40.240Z"
     },
     {
       "store": "AMAZON",
@@ -3498,7 +3483,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:20:56.880Z"
+      "added_at": "2026-12-21T13:25:40.240Z"
     },
     {
       "store": "Hepsiburada",
@@ -3522,7 +3507,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:21:00.599Z"
+      "added_at": "2026-12-21T13:25:43.591Z"
     }
   ]
 }
