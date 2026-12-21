@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T12:40:58.987Z",
+  "updated_at": "2026-12-21T12:45:55.860Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Daisy 6 Parça Döküm Yanmaz Yapışmaz Omlet Seti",
+      "url": "https://app.hb.biz/QW1Kr4kAKi6r",
+      "price": 959,
+      "image_url": "https://cdn4.telesco.pe/file/sih3CXq-O3KfJagdbkwaTpkwJBvJ2VL8Ecry3sbGRozdrBfc6QzNmuVUmJmJtyh8BYJXwwxKLIAUY2mPkkhcniMQx3c7nNqDee3kPX0pyrNSPfxUeFnyd5vBM2sJbnAfsum7d3Pc1eo_pLJjzRQmElctHbXfTCSFnl7UoGJybR_6GP3ONYRHsxG0mzWRA2WftjmWmEds8JG7Caxt5lxwvpCQsnl_H0DIkM2cd7VzSFTsIPOMB42zlVH4izcCC9l7w0OUEbHxvPFoqkbTzBcyHOPHafUuQxuKSZVk4dE4BQx2UfMWbnVZd4UJlCCdFERFvrHb-vyzMqH0GUT14uyX-A.jpg",
+      "posted_at": "2026-12-21T12:44:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:45:52.838Z",
+      "coupon": {
+        "code": "SEF100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T12:45:55.852Z",
+          "price": 959
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mabbels L.O.L Abaküslü Yazı Tahtası",
@@ -3373,23 +3393,6 @@
           "price": 9
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Arnica Omega Yumurta Pişirme Makinesi",
-      "url": "https://onual.com/urun/arnica-omega-yumurta-pisirme-makinesi-p-302166",
-      "price": 949,
-      "image_url": "https://productimages.hepsiburada.net/s/8/424-600/8924835938354.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 949
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3463,7 +3466,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:40:52.528Z"
+      "added_at": "2026-12-21T12:45:49.512Z"
     },
     {
       "store": "AMAZON",
@@ -3479,7 +3482,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:40:52.528Z"
+      "added_at": "2026-12-21T12:45:49.512Z"
     },
     {
       "store": "AMAZON",
@@ -3495,7 +3498,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:40:52.528Z"
+      "added_at": "2026-12-21T12:45:49.512Z"
     },
     {
       "store": "Hepsiburada",
@@ -3503,7 +3506,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:40:55.962Z"
+      "added_at": "2026-12-21T12:45:52.838Z"
     },
     {
       "store": "Amazon",
@@ -3511,7 +3514,7 @@
       "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:40:55.962Z"
+      "added_at": "2026-12-21T12:45:52.838Z"
     }
   ]
 }
