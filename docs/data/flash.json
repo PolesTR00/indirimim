@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T20:01:22.301Z",
+  "updated_at": "2026-12-21T20:05:48.728Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips PerfectCare 8000 Serisi Buhar Kazanlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B0GZHBJWNY?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 14558.59,
+      "image_url": "https://cdn4.telesco.pe/file/Xs5ZjCup2ZwKHBvy_cPrCR-BB2WdIrdYKqMKlVtbMDnN9yWkLKr-cGGSuM2EKd2hh_EzrS6Bcqk6X0CE4984JysL05w60fXu9Y6hqOxNyRP6GTHR9nBk4tlEn8up9eUU78P2yTUx5uuMm1Tgdl6evGUHU6aLe1Cx5X9b51y5h_ZhEmTKPsBRb2MIk506Eagbjl9v0zVsv1Horf99dvJTq-uL_niU4AMw_XVhmGvV2FsMWrpS_rSgeYz6tlqH2xyOfuX58RNcTAs34BdYTMS5QjUyACD0Wg-KjysykoKxNz7r0IwOrZQDCh4Sbtcg3_8ierPrf7Xu__Ipg-MkQdfVig.jpg",
+      "posted_at": "2026-12-21T20:01:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T20:05:45.710Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T20:05:48.722Z",
+          "price": 14558.59
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "High Peak Minitarp 2 Kişilik Çadır",
@@ -3741,23 +3758,6 @@
           "price": 100
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hobby Life Coral 12 Lt Kapaklı Soğan Patates Saklama…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220201833-d6b70c07",
-      "price": 350,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220201833-d6b70c07-k.jpg",
-      "posted_at": "2026-12-20T20:18:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T11:10:50.899Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:11:01.442Z",
-          "price": 350
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3919,7 +3919,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T20:01:16.003Z"
+      "added_at": "2026-12-21T20:05:42.494Z"
     },
     {
       "store": "Amazon",
@@ -3927,7 +3927,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:01:19.277Z"
+      "added_at": "2026-12-21T20:05:45.710Z"
     },
     {
       "store": "AMAZON",
@@ -3935,7 +3935,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:01:19.277Z"
+      "added_at": "2026-12-21T20:05:45.710Z"
     },
     {
       "store": "N11",
@@ -3943,7 +3943,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:01:19.277Z"
+      "added_at": "2026-12-21T20:05:45.710Z"
     },
     {
       "store": "N11",
@@ -3951,7 +3951,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:01:19.277Z"
+      "added_at": "2026-12-21T20:05:45.710Z"
     },
     {
       "store": "Amazon",
@@ -3959,7 +3959,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:01:19.277Z"
+      "added_at": "2026-12-21T20:05:45.710Z"
     }
   ]
 }
