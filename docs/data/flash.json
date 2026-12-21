@@ -1,6 +1,120 @@
 {
-  "updated_at": "2026-12-21T10:25:45.793Z",
+  "updated_at": "2026-12-21T10:31:11.295Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DARDANEL Aç Ye Meksika Fasulyeli Ton Balığı 160 gr",
+      "url": "https://www.amazon.com.tr/dp/B0D8BM3HH6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 195.02,
+      "image_url": "https://cdn4.telesco.pe/file/VoMvAFcGJMtJ9zxQ9iKvihNsEqkzDETgHlOs3YmFQEzk9VqX0hFso5qzlqGkYYe1E1btLFfeQVwwAyEFJQeRVYuMRW-7UFVviEHplk7-m7pEkVuJROstVhHtc2ljyQQSy2DqztDUIj6n2xASjt_2PV70Xay8x4YdGb2hpP5w7KdvhYKYR9aIw5FFoWDsMCrx8-LDczZcwaw7nNjTfdMGjziWsavjgwNecOjNa2iVK80NGhcF5wZ6mfxk5-LdHggTKm_JSPQHHgdw5rOcEQNvyCazLRVznqlQS6M5KOwvrYtj6yliepQBkkKjtgu8zwRPH3UYv2Lrga3fVK7KZUCD0A.jpg",
+      "posted_at": "2026-12-21T10:27:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T10:31:08.275Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T10:31:11.288Z",
+          "price": 195.02
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Bargello 120 ML Oda Kokuları",
+      "url": "https://yakaladin.com/firsat.php?id=20261221133049-79d37484",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221133049-79d37484-k.jpg",
+      "posted_at": "2026-12-21T13:30:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T10:31:00.800Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kısmet Zagori 60 Parça Paslanmaz Çelik 12 Kişilik…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221132828-ed97c96d",
+      "price": 422,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221132828-ed97c96d-k.jpg",
+      "posted_at": "2026-12-21T13:28:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T10:31:00.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T10:31:11.288Z",
+          "price": 422
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261220190958-556bd1c6",
+      "price": 329,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190958-556bd1c6-k.jpg",
+      "posted_at": "2026-12-20T19:09:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T10:31:00.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T10:31:11.288Z",
+          "price": 329
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Çikolata 300 g",
+      "url": "https://yakaladin.com/firsat.php?id=20261220190836-fcdedecc",
+      "price": 161,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190836-fcdedecc-k.jpg",
+      "posted_at": "2026-12-20T19:08:36+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T10:31:00.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T10:31:11.288Z",
+          "price": 161
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Fisher-Price Renkli Bloklar ile Sıralama Oyuncağı",
+      "url": "https://yakaladin.com/firsat.php?id=20261220190631-7f142faa",
+      "price": 409,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190631-7f142faa-k.jpg",
+      "posted_at": "2026-12-20T19:06:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T10:31:00.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T10:31:11.288Z",
+          "price": 409
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "LEGO City İtfaiye Kurtarma Teknesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261220190446-8d50c755",
+      "price": 588,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190446-8d50c755-k.jpg",
+      "posted_at": "2026-12-20T19:04:46+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T10:31:00.800Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T10:31:11.288Z",
+          "price": 588
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kütahya Porselen Marcus 12 Parça 6 Kişilik Kahve Takımı",
@@ -3276,128 +3390,6 @@
           "price": 10335
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Çaykur Rize Turist Çay 1000 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261220192921-6c340612",
-      "price": 330,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220192921-6c340612-k.jpg",
-      "posted_at": "2026-12-20T19:29:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:30:59.197Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:31:10.406Z",
-          "price": 330
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku Erkek Beyaz Atlet %100 Pamuk 6'lı Paket İç Giyim",
-      "url": "https://yakaladin.com/firsat.php?id=20261220192721-33c40c0c",
-      "price": 60,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220192721-33c40c0c-k.jpg",
-      "posted_at": "2026-12-20T19:27:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:30:59.197Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:31:10.406Z",
-          "price": 60
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220191858-4f008cdc",
-      "price": 397,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220191858-4f008cdc-k.jpg",
-      "posted_at": "2026-12-20T19:18:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:20:41.168Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:20:51.458Z",
-          "price": 397
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargelo Oda Kokuları 120ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261220191351-58eb638c",
-      "price": 183,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220191351-58eb638c-k.jpg",
-      "posted_at": "2026-12-20T19:13:51+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:15:45.912Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:15:58.646Z",
-          "price": 183
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz",
-      "url": "https://www.amazon.com.tr/dp/B0H5KZLG8X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2889,
-      "image_url": "https://cdn4.telesco.pe/file/L9YCKZvaPfNVA2FbLrEHpmn1NbeEJtUSD3NKL2lW8djZyjwkX7AxdE-vZwMBqa5iIabBxDGAUslkkImINdz1-I0RzafaarL5ZRyY2Ei8U-ABBhl_CggT51VF6-AL2Sv3aDqVnhHXgotH7R18r2_81rwkegLWf0RvO_36PGxxLTgzvHgK-VF9pTz4rLeGHQPSiuRKabtK4CmHskANdnhWYhQmuQ5f8Ix0hJ_92BP0hA8jGG--KoGeiBPuK8DVKjW0x2WmQWyE6a69vK4Vb5KVKyp7_-GuCA5N4Ynt3tx_oTqYJbpTi4M8ZTCb90WkPy84RFt3FL93FB4Mhdn6O-rlaA.jpg",
-      "posted_at": "2026-12-19T11:03:36+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T16:10:55.494Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:11:02.286Z",
-          "price": 2889
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anthony Jackson Ultra Hafif ABS Valiz TRION 2.809 TL /…",
-      "url": "https://www.amazon.com.tr/dp/B0FKH96YTH?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2809,
-      "image_url": "https://cdn4.telesco.pe/file/eGnO8o3GXkYMhSETvPYITObGBb01dBttzsIfnY0RR6zHdRWEvqSf71dxiiuRb2rRxeQQZ018v0KQRAkNu0CxredTCVc8soRv0iAovEPp8s2Yh_6B_zDuqhDn5ezEHHeE4Z-abCTnt4PdUOzl9ZL_Y8MLA1gLV0oI3sCn29QCUQJ-E-Qj0F0dRus1Dq2Hs4Qcps30k9X5VlxB8JFXR8WmnZEAhh8ZFj5xy2f3HjG409b-g-7oMfU2OooU9D2FZByOmmmrhTSEfzVWxLi29DibAGcLnq1Ul7rQxoW31Wdzpp-YWbRCXOvsPr8muNgH64ZSroyKM6rsR4fGOgyZu4PM8A.jpg",
-      "posted_at": "2026-12-19T11:36:27+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T16:10:55.494Z",
-      "coupon": {
-        "code": null,
-        "text": "Kuponlar birleşiyor."
-      },
-      "history": [
-        {
-          "at": "2026-12-20T16:11:02.286Z",
-          "price": 2809
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Roborock Qrevo L Pro Akıllı Robot Süpürge 18.500 Pa",
-      "url": "https://yakaladin.com/firsat.php?id=20261220191042-bff9b94f",
-      "price": 32699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220191042-bff9b94f-k.jpg",
-      "posted_at": "2026-12-20T19:10:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T16:10:50.221Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:11:02.286Z",
-          "price": 32699
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3439,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:25:39.344Z"
+      "added_at": "2026-12-21T10:31:04.961Z"
     },
     {
       "store": "Amazon",
@@ -3471,7 +3463,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:25:39.344Z"
+      "added_at": "2026-12-21T10:31:04.961Z"
     },
     {
       "store": "AMAZON",
@@ -3479,7 +3471,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T10:25:42.775Z"
+      "added_at": "2026-12-21T10:31:08.275Z"
     },
     {
       "store": "Amazon",
@@ -3487,7 +3479,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:25:39.344Z"
+      "added_at": "2026-12-21T10:31:04.961Z"
     },
     {
       "store": "AMAZON",
@@ -3495,7 +3487,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T10:25:42.775Z"
+      "added_at": "2026-12-21T10:31:08.275Z"
     }
   ]
 }
