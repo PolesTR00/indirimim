@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T09:25:53.738Z",
+  "updated_at": "2026-12-21T09:31:11.596Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Steelseries QcK Performans XL Gaming Mousepad- Balance",
+      "url": "https://www.amazon.com.tr/dp/B0DVZ4YT8T?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1039,
+      "image_url": "https://cdn4.telesco.pe/file/VDjUG08thgdWZxi_aUKnOueuDnyRVPJREXMIZdcIVGcjLpuPGYGv4CcJ77FCcRGXlZWekmKpJ7zrDiu2mYXnhEI6u26Ktww8dDLGUgaYwfnA-ddeTIFkUg-FX0URpoa7jQtSvxRUAPXnhiH0l2H3LaQ-j-zEKiLBiDsBP_8dMIMcgkoZyuW4WE19vjj0pjo8jO-5aUACyUnWHJqp4LYEKZ0vATM60--1Odl4IusVOtP8vbrU1jg0BPxeIjoXX3J3CgA_ccbmMr7JCeFAIxCf6elFmPdUvZRHfq_1VvQWVO8EsD3ZMP_d0UHyymqv4i66aYAoRrwrU5nXfZIXR26MDQ.jpg",
+      "posted_at": "2026-12-21T09:29:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T09:31:05.269Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T09:31:11.589Z",
+          "price": 1039
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Spigen 3in1 Kablosuz Şarj Cihazı / iPhone & Apple…",
@@ -3369,23 +3386,6 @@
           "price": 440
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Dankek Mini Çilekli Tart",
-      "url": "https://www.amazon.com.tr/dp/B0827D3XN2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 48.6,
-      "image_url": "https://cdn4.telesco.pe/file/Z5iCk3ai73sKbwuJeCwxMFq63GgOXkgxFWgEK8eAIGQevieMAMzhILIjzmCzzSD0kDi3sRJB8UUgFtqOV9wv-U2mhzkUiXic2e1VRUjtjNpfd1ep01xciQZQQ-mmotghNK9phcfUKXtQdojTZAzsY6kch5tJJDM0ZWfDtG9nRW4xOos_uix221ZJkvPXByhH8GIdhpvZcs4XFQ9MSwugZAmBEqiG41WxZS0CqkvjzHHYQwkMW8XXQtOlojnqAzcFL6_fIFJpjUX-BYbQS4xpd1lkdNQDaitVVaMjWIMAfyOisHut5RrwcXxoPddCXYIPE8a-RGBQS74mpI_7iHs_jg.jpg",
-      "posted_at": "2026-12-20T15:56:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:59:58.312Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T16:00:01.323Z",
-          "price": 48.6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3427,7 +3427,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:25:47.232Z"
+      "added_at": "2026-12-21T09:31:05.269Z"
     },
     {
       "store": "Amazon",
@@ -3435,7 +3435,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:25:47.232Z"
+      "added_at": "2026-12-21T09:31:05.269Z"
     },
     {
       "store": "Amazon",
@@ -3459,7 +3459,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:25:47.232Z"
+      "added_at": "2026-12-21T09:31:05.269Z"
     },
     {
       "store": "AMAZON",
@@ -3467,7 +3467,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T09:25:50.721Z"
+      "added_at": "2026-12-21T09:31:08.574Z"
     }
   ]
 }
