@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T19:11:01.776Z",
+  "updated_at": "2026-12-21T19:15:56.371Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy S26 FE Su Yeşili",
+      "url": "https://www.amazon.com.tr/dp/B0HJGRPVNC?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 41020.18,
+      "image_url": "https://cdn4.telesco.pe/file/LeLbBJgAQ1URiUjnGCNNpvIpLuDLTYlWkVeBT38Y26hXk7u8ue8UULDXm9WQV_arUb9shWEOB6abRfisgkN7tlBKrtkKcrkGfCU0epNm_dcRz46ENvzK4xAR25QnPtVVMWEd1geZgVhYFPJK5GBZfKOsfhck3ma8Ap_U8tybz6T9RVK6kIDtpEJUPKThfcxIqP8aRICdwMUCdHaP1gbt0UIoMcQGUGx94a0zTJRKeZd6wTZ3tEDoJVNpNA_WN7NgTYB2oe0OW-c3dbQXALFdNdge4qgYKJvIjlYIinKsTHNXaJchdnjGM_0xkw8NmThx0Nzu_XWt44gDE_PdaKwhHg.jpg",
+      "posted_at": "2026-12-21T19:15:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T19:15:53.353Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T19:15:56.365Z",
+          "price": 41020.18
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221221106-51256327",
+      "price": 1799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221221106-51256327-k.jpg",
+      "posted_at": "2026-12-21T22:11:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T19:15:45.970Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T19:15:56.365Z",
+          "price": 1799
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro 2'li…",
@@ -3736,35 +3770,6 @@
           "price": 250
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Chakra Wanda 3'lü Kurutma Topu Seti Beyaz",
-      "url": "https://yakaladin.com/firsat.php?id=20261221134945-980d3f97",
-      "price": 420,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221134945-980d3f97-k.jpg",
-      "posted_at": "2026-12-21T13:49:45+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:50:46.899Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:50:57.035Z",
-          "price": 420
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 g",
-      "url": "https://yakaladin.com/firsat.php?id=20261221134155-34ff4b94",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221134155-34ff4b94-k.jpg",
-      "posted_at": "2026-12-21T13:41:55+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:45:50.793Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3926,7 +3931,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T19:10:54.402Z"
+      "added_at": "2026-12-21T19:15:49.986Z"
     },
     {
       "store": "Amazon",
@@ -3934,7 +3939,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:10:58.752Z"
+      "added_at": "2026-12-21T19:15:53.353Z"
     },
     {
       "store": "AMAZON",
@@ -3942,7 +3947,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:10:58.752Z"
+      "added_at": "2026-12-21T19:15:53.353Z"
     },
     {
       "store": "N11",
@@ -3950,7 +3955,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:10:58.752Z"
+      "added_at": "2026-12-21T19:15:53.353Z"
     },
     {
       "store": "N11",
@@ -3958,7 +3963,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:10:58.752Z"
+      "added_at": "2026-12-21T19:15:53.353Z"
     },
     {
       "store": "Amazon",
@@ -3966,7 +3971,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:10:58.752Z"
+      "added_at": "2026-12-21T19:15:53.353Z"
     }
   ]
 }
