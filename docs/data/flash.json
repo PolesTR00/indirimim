@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-21T15:10:59.606Z",
+  "updated_at": "2026-12-21T15:16:01.560Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sinbo SMX-2771 Stand Mikser",
+      "url": "https://www.amazon.com.tr/dp/B0F13SFFB4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2599,
+      "image_url": "https://cdn4.telesco.pe/file/r2582Vgsmux0AkJED5oXsMBbgl9K-waYVDQYcn5BKin3wsRjI7h4sm41tNXbAAp-kL0yDsFcdmmdugjOO3l3rL_lvDAMwjzRhnZFnkDmjQPEE7bmbA7cmbyqjE2dmpH30GdO_R6Wxoj5LVc_AeLDdKH40idAubKbcr_tu-euNaM5UVCkzdgv7yy4hbD_tLYR-Mgp9UCbvGTAXfaeA_ZnglLmtQp7oQQSDDrLHyNLUPqfZGEER46o8MlLxbAd0lp0KfnjQtrhIOPQ2uPC1ATdmbS-cx2CCvi7Fh-Xb9993xj2b_1OgqKhz3FrpBPs2-zwoCNnEEZEVrgm9xh7gWJeIw.jpg",
+      "posted_at": "2026-12-21T15:13:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:15:58.538Z",
+      "coupon": {
+        "code": "EV500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:16:01.552Z",
+          "price": 2599
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sinbo SMX-2771 Stand Mikser",
+      "url": "https://yakaladin.com/firsat.php?id=20261221181435-41ab5b1d",
+      "price": 2599,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221181435-41ab5b1d-k.jpg",
+      "posted_at": "2026-12-21T18:14:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T15:15:50.822Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T15:16:01.552Z",
+          "price": 2599
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Lumea 9900 Serisi BRI951/03 IPL Tüy Alma",
@@ -3394,40 +3431,6 @@
           "price": 6
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Koza İç Giyim Erkek Pamuklu Uzun Kollu Ekose Desenli…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220124804-19d1b6be",
-      "price": 403,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220124804-19d1b6be-k.jpg",
-      "posted_at": "2026-12-20T12:48:04+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 403
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kral Socks Renkli Likralı Pamuklu Penye Kadın Patik…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220123750-3a010d28",
-      "price": 133,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220123750-3a010d28-k.jpg",
-      "posted_at": "2026-12-20T12:37:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 133
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3565,7 +3568,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:10:53.019Z"
+      "added_at": "2026-12-21T15:15:55.088Z"
     },
     {
       "store": "amazonozel",
@@ -3573,7 +3576,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:10:53.019Z"
+      "added_at": "2026-12-21T15:15:55.088Z"
     },
     {
       "store": "Amazon",
@@ -3581,7 +3584,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:10:56.590Z"
+      "added_at": "2026-12-21T15:15:58.538Z"
     }
   ]
 }
