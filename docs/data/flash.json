@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-21T15:31:41.165Z",
+  "updated_at": "2026-12-21T15:35:51.525Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hot Wheels 5'li Ferrari Araba Seti",
+      "url": "https://www.amazon.com.tr/dp/B0FHKLTSS6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 480,
+      "image_url": "https://cdn4.telesco.pe/file/dY8RDJ-J1pgPXzSJ_OvUBZDXY_m5i_cq1U8mtu1Bbx7SHtp6UT3CAD4Fi5T7VTpmNjZw2QR19D7uPLnH9wDBiXxBFXmtN9hKTi3wl1_iYpcCLCiNRM1FcwTfFN1lMBrbA7zHX5LjDxJHBLWRj925gHoTuhlADRa9BgHxoijUnjB3BHTjwhRZtYqumEwgFtMYHMUoa39oXsrX5e4kgKD30oF8T3RvBNo7cB2gXhxcmr3qu-xxLjI1IIsD0AL6WBEjaObIadgmr64tP1tae0DGoCuPLdiuPVqAfESrIQ0FMtm_YlBSlCFdcAQfvHvn78uBTnzk7xxUZjQ-B1wgyOD6wA.jpg",
+      "posted_at": "2026-12-21T15:32:44+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T15:35:44.735Z",
+      "coupon": {
+        "code": "OYUNCAK200",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:35:51.520Z",
+          "price": 480
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261221183419-efc5f1a6",
+      "price": 200,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221183419-efc5f1a6-k.jpg",
+      "posted_at": "2026-12-21T18:34:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T15:35:40.133Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T15:35:51.520Z",
+          "price": 200
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sütas Tereyağı 1000 g x 2 adet",
@@ -599,6 +636,14 @@
         },
         {
           "at": "2026-12-21T15:31:41.159Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T15:35:51.520Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T15:35:51.520Z",
           "price": 230
         }
       ]
@@ -3428,40 +3473,6 @@
           "price": 62
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Blaupunkt C30 Halı ve Koltuk Yıkama Makinesi 600W",
-      "url": "https://yakaladin.com/firsat.php?id=20261220140105-fe49c44e",
-      "price": 3350,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220140105-fe49c44e-k.jpg",
-      "posted_at": "2026-12-20T14:01:05+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 3350
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çankırı Kaya Tuzu Öğütülmüş 1000 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261220133459-bcf9c3e3",
-      "price": 60,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220133459-bcf9c3e3-k.jpg",
-      "posted_at": "2026-12-20T13:34:59+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 60
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3599,7 +3610,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:31:34.359Z"
+      "added_at": "2026-12-21T15:35:44.735Z"
     },
     {
       "store": "amazonozel",
@@ -3607,7 +3618,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:31:34.359Z"
+      "added_at": "2026-12-21T15:35:44.735Z"
     },
     {
       "store": "Amazon",
@@ -3615,7 +3626,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:31:38.148Z"
+      "added_at": "2026-12-21T15:35:48.509Z"
     }
   ]
 }
