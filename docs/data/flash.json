@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-21T17:46:02.194Z",
+  "updated_at": "2026-12-21T17:51:00.427Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 17 Pro Max 2 TB:ProMotion teknolojisine…",
+      "url": "https://www.amazon.com.tr/dp/B0FQFP4XDG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 139122.4,
+      "image_url": "https://cdn4.telesco.pe/file/cYSzTomTFQ7gEUVD5Gajlp50Xwm0EAnx6VXmx-HGIgyV5xZyKl66Twru6JLhVUAJ4IhJ5UnyKqNFPt0D1PazYXJr9aGimoYptCU128PImJfNRUpWmwf9TuJ527v4CmHV8s8VaEmkLi-JBWkFQLJOYR04BdVXI8Yzk6-V9NdBo7WVNrnVADgS4xI-brDeDoDCX7704VLYmwHJFffAesFa_CqTMN94Am_cBXdQkLUOB1utwREqQvwcwGBjm0KyJ3EShWCGCB_VPWY5XQUghegm0VpT7ptJLwRU7S-vbzg8YH8kDKmcXFjOKiKGQRlpRcbaVOpC_9eEwKn7c95CwR8Mbw.jpg",
+      "posted_at": "2026-12-21T17:46:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:50:57.406Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:51:00.419Z",
+          "price": 139122.4
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy Z Fold6",
+      "url": "https://www.amazon.com.tr/dp/B0D8T2ZB11?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 71917,
+      "image_url": "https://cdn4.telesco.pe/file/erkIcGxnCUqDwi7LXqkmTbfkxeRXzwjxdbUpnzgQLa-iwukstNbOHigZBFTo7uR91M-n2Rj1PF6i_wqPANqMnRJ_lKVmvgT9-2qOyg8109NV3ny8ibZ8TW_tRKXyRqy7mXsvzoDUDB0pFF2oI3mMxHHZv4tyYkYvaQ3E865GdpSGXeJuUxwx3lGM_VaFWEGotGiOUrsD0RPQfg_ynJxknH_RyRvoiT-RVbzEj7hm7_ZCSf2tU22gEoF3174Herq4Xc9YhDXmfMkjTfZ2QawEsYBe4p9zcbz6_00sUsM5HyIMcFYePz9n0NEErRjjdZriQ_fq9lkxN32A011J5O4wrQ.jpg",
+      "posted_at": "2026-12-21T17:47:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:50:57.406Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:51:00.419Z",
+          "price": 71917
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple Mac mini ve M6 çip",
+      "url": "https://www.amazon.com.tr/dp/B0HGGDFSPB?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 51722.75,
+      "image_url": "https://cdn4.telesco.pe/file/dM1bk9Bxo7cAitXIDUkpnG3LYU9B7R-0vDlQtqwby0OFXszEeJW-wUoFsaTm1YjFsBbjT8YbLyLrptFmVF_awkmLfkQ5kQSx1j8JZz8ISq1sMiv2fCUrmmOCzzVW-VM7fJOKBvrHpzyPTYBote93urldXh6YnCpl0EVRcbQdTU6ke-u27Bjb-pFKgvoeuFqzyvpJkoUQ_tWUpyQkzeVIlLVqwojzy9sqjuJ0FsaLYrnrr4xT_Nz62_UfXc6QTboXsC7c82rKhVW9SHkLB27ZkX0Y-V4m77d3BTTOmIwFC691iIEct56o8GqkpBuKmvc6A-JSlyDVD7fAmX-r0efqRg.jpg",
+      "posted_at": "2026-12-21T17:47:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:50:57.406Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:51:00.419Z",
+          "price": 51722.75
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çokoprens Kakaolu Kremalı Bisküvi",
@@ -1295,14 +1346,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T15:31:41.159Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:31:41.159Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:35:51.520Z",
           "price": 249
         },
@@ -1532,6 +1575,14 @@
         },
         {
           "at": "2026-12-21T17:46:02.187Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:51:00.419Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:51:00.419Z",
           "price": 230
         }
       ]
@@ -3698,60 +3749,6 @@
           "price": 4799
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 600 serisi AC0651/10 Hava Temizleyici",
-      "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4799,
-      "image_url": "https://cdn4.telesco.pe/file/OUnHVIKwH4VW49ndsNxj7pB1XepIQRp_o6NwxsG0piKE6VYxK-tNJMZSyrraD65XHEhjfvEdyF80BglOO5xjqwIrdp1iQtWypQ5f-_iChNDzjJxCDNQJFhmZSDW4L_CXHuRxqAqGgM2XNkwU0JQioDN3xItboSRtBnKgEkRRMXsjdFUX_H9KIZM5cjYYmzsSVpoLjFboN8cYpIJf97yVdb9Tf7OyCbUzV7mZMYvgOG4y9_YAYo7xn1bmlKQUJsV834hV9ulx_Jh5IVZ131I2dOwsYZ3TGF7MS7Z5k7550NwVA8e7u6GvbrswEFvOB9BiKtHTnIN3GPTWi3ib1bZxxA.jpg",
-      "posted_at": "2026-12-21T09:06:51+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:10:46.867Z",
-      "coupon": {
-        "code": "SEPET1000",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T09:10:53.270Z",
-          "price": 4799
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kiperin Multivitamin Kapsül",
-      "url": "https://www.amazon.com.tr/dp/B0GXWGKNH6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 238,
-      "image_url": "https://cdn4.telesco.pe/file/f_KtS9ULQSsWIMHoETdi0r3EM5T-CSrbzgNVW_cUsIJQePYYomyrXV9grmbrKlkxGOWxnEr4h3dNXm2BNnyDALZRu1-Hv8hcpPVQZHQZfzcwmDAKJj2ldktWMMv3UAMXhYRP7zgOSuzhevi5GuYwZ_fEuJM7N8Pw3G92c6Il6bXGYNnfMbBPZCm2o8TEDBjvRh20LrkqfZq3QvQSrcLIdBXduedPhfT_p-O1vO8oFjH2QbF60x0GaNwIfzIkprwD_ZVMDWnQbKUOHwWN2cxYHIOTFOIPtwXck6meRaGPXU5DftwUqZrPygLypZqqHsN3dBbPrAu6nWT_k-YcOGW8cA.jpg",
-      "posted_at": "2026-12-21T08:59:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T09:01:21.175Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T09:01:24.187Z",
-          "price": 238
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Selpak El ve Yüz Havlusu 80 Yaprak Kutulu",
-      "url": "https://yakaladin.com/firsat.php?id=20261220183528-2f292687",
-      "price": 59,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220183528-2f292687-k.jpg",
-      "posted_at": "2026-12-20T18:35:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T09:01:13.904Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T09:01:24.187Z",
-          "price": 59
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3889,7 +3886,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:45:55.685Z"
+      "added_at": "2026-12-21T17:50:52.069Z"
     },
     {
       "store": "amazonozel",
@@ -3897,7 +3894,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:45:55.685Z"
+      "added_at": "2026-12-21T17:50:52.069Z"
     },
     {
       "store": "Amazon",
@@ -3913,7 +3910,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:45:59.171Z"
+      "added_at": "2026-12-21T17:50:57.406Z"
     }
   ]
 }
