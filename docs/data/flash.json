@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T18:50:51.549Z",
+  "updated_at": "2026-12-21T18:55:47.560Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Nivea Kadın Sprey Deodorant Black&white",
+      "url": "https://yakaladin.com/firsat.php?id=20261221215434-eb54031b",
+      "price": 74,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215434-eb54031b-k.jpg",
+      "posted_at": "2026-12-21T21:54:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T18:55:36.862Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T18:55:47.554Z",
+          "price": 74
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "KS Games LüKS Tombala",
+      "url": "https://yakaladin.com/firsat.php?id=20261221215230-d688d5c2",
+      "price": 254,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215230-d688d5c2-k.jpg",
+      "posted_at": "2026-12-21T21:52:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T18:55:36.862Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T18:55:47.554Z",
+          "price": 254
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kütahya Porselen Marcus 12 Parça 6 Kişilik Kahve Takımı",
@@ -1656,14 +1690,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T16:40:59.876Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T16:40:59.876Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T16:45:55.836Z",
           "price": 249
         },
@@ -1893,6 +1919,14 @@
         },
         {
           "at": "2026-12-21T18:50:51.544Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T18:55:47.554Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T18:55:47.554Z",
           "price": 230
         }
       ]
@@ -3721,40 +3755,6 @@
       "added_at": "2026-12-21T10:31:00.800Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kısmet Zagori 60 Parça Paslanmaz Çelik 12 Kişilik…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221132828-ed97c96d",
-      "price": 422,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221132828-ed97c96d-k.jpg",
-      "posted_at": "2026-12-21T13:28:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:31:00.800Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:31:11.288Z",
-          "price": 422
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261220190958-556bd1c6",
-      "price": 329,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190958-556bd1c6-k.jpg",
-      "posted_at": "2026-12-20T19:09:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:31:00.800Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:31:11.288Z",
-          "price": 329
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3916,7 +3916,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:50:45.174Z"
+      "added_at": "2026-12-21T18:55:41.043Z"
     },
     {
       "store": "Amazon",
@@ -3924,7 +3924,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:50:48.534Z"
+      "added_at": "2026-12-21T18:55:44.544Z"
     },
     {
       "store": "AMAZON",
@@ -3932,7 +3932,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:50:48.534Z"
+      "added_at": "2026-12-21T18:55:44.544Z"
     }
   ]
 }
