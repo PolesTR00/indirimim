@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-21T11:15:59.962Z",
+  "updated_at": "2026-12-21T11:21:00.113Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Dyson HushJet Kompakt Hava Temizleyici",
+      "url": "https://www.amazon.com.tr/dp/B0GQNKN7RJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13499,
+      "image_url": "https://cdn4.telesco.pe/file/Wbt9BrpbBRuKViWAdVds70Gvjknwi4g-c4GvM398FUaR4aPbzZY2tGhzd6mKm0tY5Oa7Aw0_19mElsJFO_IL6frAuitZMqgDrTI-qEqhQDYMe91NrTCn7M9Aq253El9xQ2Kow8O-c0ZYRA85-u-Oc4x8X4rEBijgOLpbuHTuaBDaGa1XXAt3heEljoH-ARg-JKESAK6V44_7JHt0S5LTUypmAUE36cjTfVZwpfyhepYzKSfRNKCgkJ_mTs6CTFLATw_OY7OZe8upp58I14_3rT9dqsYeKs07IzXSExSJ-_H3Cx6B6LZUatEZqOPB_VAZ7P-vMbpsSu6E42o82gPRWA.jpg",
+      "posted_at": "2026-12-21T11:15:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T11:20:57.092Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T11:21:00.106Z",
+          "price": 13499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kip Mağazasında KIP400 Kodu 1500 TL ve Üzeri 400 TL…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221141715-448b1ba6",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221141715-448b1ba6-k.jpg",
+      "posted_at": "2026-12-21T14:17:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T11:20:47.831Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Emsan New Marly Porselen 60 Parça 12 Kişilik Yuvarlak…",
@@ -3355,43 +3387,6 @@
           "price": 1326
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "YUI M-108 Easy Chef 1300 W Stand Mikser Kırmızı",
-      "url": "https://www.amazon.com.tr/dp/B0C3HWF39L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2599,
-      "image_url": "https://cdn4.telesco.pe/file/GINZLeq4vgQaTyNWOfJsyFG-At0hBTjjFDW5Js3hJw7FL5rTnU77uRugQVAaXnRvEk8BIy89KGCwI0Qyw-m1SXNamZwwh_3KZfl-8KLDkONn0_bSByMNdzPapJXEYuJSmB3kQEDYQdTDfbHDuTwFwXhIZ2G4JvQGaWBaHZJLIFRKxPFd7DKCJOpiUYInxTlHXtHOcZUy1IvroCczXhui10a88rRmhU_yD2EGCR7M31KChRmTmI_adDsLSz3TwH8AFiPLac_un7CazF6uOXGHVJ85MYanwNObDgB4hL-dPUQFm38vvMb6uY6tl5cnIHUlJo8SNVMrpYYmUYXsV7cb0w.jpg",
-      "posted_at": "2026-12-19T16:18:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T17:46:07.628Z",
-      "coupon": {
-        "code": "MUTFAK400",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-20T17:46:14.721Z",
-          "price": 2599
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Jouis Solar Güneş Enerjili Bahçe Lambası 7 LED’li",
-      "url": "https://yakaladin.com/firsat.php?id=20261219192745-fad6d768",
-      "price": 584,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219192745-fad6d768-k.jpg",
-      "posted_at": "2026-12-19T19:27:46+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T17:46:03.323Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T17:46:14.721Z",
-          "price": 584
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3436,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:15:53.347Z"
+      "added_at": "2026-12-21T11:20:53.392Z"
     },
     {
       "store": "Amazon",
@@ -3465,7 +3460,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:15:53.347Z"
+      "added_at": "2026-12-21T11:20:53.392Z"
     },
     {
       "store": "AMAZON",
@@ -3473,7 +3468,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:15:56.945Z"
+      "added_at": "2026-12-21T11:20:57.092Z"
     },
     {
       "store": "Amazon",
@@ -3481,7 +3476,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:15:53.347Z"
+      "added_at": "2026-12-21T11:20:53.392Z"
     },
     {
       "store": "AMAZON",
@@ -3489,7 +3484,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:15:56.945Z"
+      "added_at": "2026-12-21T11:20:57.092Z"
     },
     {
       "store": "Amazon",
@@ -3497,7 +3492,15 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:15:56.945Z"
+      "added_at": "2026-12-21T11:20:57.092Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "ALGEÇ50",
+      "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
+      "url": "https://app.hb.biz/itF1FXRGjnog",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T11:20:57.092Z"
     }
   ]
 }
