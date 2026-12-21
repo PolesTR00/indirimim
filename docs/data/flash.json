@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-21T14:25:49.558Z",
+  "updated_at": "2026-12-21T14:30:28.870Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Palamidas Soğuk Sıkım Natürel Sızma Zeytinyağı 5 lt",
+      "url": "https://www.amazon.com.tr/dp/B0926Z567N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1263,
+      "image_url": "https://cdn4.telesco.pe/file/paoxnYxqSEYFUxhE5W8-ElqB6mmQbrxU2UtB9PaPzKt2MNThG9T_3F6LQB5EoJv9Gzf3QHAFC6fC5bB8znr7DiGAXTbY8E_pHCD2Za8z9HGnf5WsZCEJM4X5GhvaVlpPdB7Wfv1Di0uiOU1bAVixnNpqWa4P76XrJ_XHOYKp-ik5ZXop8X0-g3hxcdWsGeBFcSSgerEhZSg47gx_-XWdNBnSbj3j5aNXGCblyVSyqp1DRySLjKfxHEpybDHuJyEDKSYg_wf73RVEQSjs_jWkgYbbkx3916Bx26K4TN-kg1M5VxtwAVnW2J2F1T7PMWSUYPhjeWJvJ5GZrmCNVN-08w.jpg",
+      "posted_at": "2026-12-21T14:28:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:30:25.848Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT! KAMPANYA: Kupon ile 150"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T14:30:28.862Z",
+          "price": 1263
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare%60 Bitter Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827C1TFD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29.93,
+      "image_url": "https://cdn4.telesco.pe/file/WLLSiIocBDfaMiEggsnh7S3DhiZ6UButqqwzA3RYJ-3IybBFzMd3t-FWsjCpIaUWYQw3afMP7kBykuUfCRxbnhCxET7WRrdWWISXlBEJNi9Em_tWZrC9TveHNQksrTbA-TYKuoP2zVyEivajefOyTeb39Q1aEt3NJR3rGyVJ_rlz3hcp7lkxLC-hNTk9GY3ZlFn9i3ocrQ3jaBIeL2mCb8bV5qYNMgtDBfzgbqXk88jfsX52eJauyfuWhGgWKU-2Q8iH68qp9K75E0EVXLsgz8kCcnxjQXOmDZAQ0MHjdqKgzeugb4KoFu2EjZj0winTTxfR1b4-9xcHZA8-Mb5biw.jpg",
+      "posted_at": "2026-12-21T14:28:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:30:25.848Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:30:28.862Z",
+          "price": 29.93
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Omo Active Beyazlar & Renkliler Toz Deterjanı 9 KG",
+      "url": "https://app.hb.biz/GODea6ue6jdc",
+      "price": 394,
+      "image_url": "https://cdn4.telesco.pe/file/rduiCBWUEnbRiher_k8i8WOnhzwCw7qqSeOV6kvfZoPPl39SpFiuqmqjxa85-6u1ymgpZPn-q24C2dBGgjv0x5r4j0yLM4e-b-M5N-lw7fn5mGylWUSOXjnhKiCeE2ZT6XAoYWv8EWt6Gc7kQ4y_MP8L5gh4Xh1Huo6KkY_Pu_WECMghl1AcG0ofH046F_naUaJSDg51wPDWfckOk_kasIWBVXMsmYe3LTudkoPMNcqmwTVsfpw-AUrmcdebGQINctzVM_h6jhGj82bFAZfpzgxQBU1D2TDz5KZ6s3skC7At7JbJ7GTKScUL14FY6p_GMH6aKYNRZMrw2zFVfVqIxA.jpg",
+      "posted_at": "2026-12-21T14:29:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:30:25.848Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T14:30:28.862Z",
+          "price": 394
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
+      "url": "https://app.hb.biz/lHQ53nKKc3AU",
+      "price": 103,
+      "image_url": "https://cdn4.telesco.pe/file/WU88WyuyohRXzeiacHouUz685tyOTU6Tkg2st5vRUbE8ajABeqBoHJaIgYhGtpaNRXnq8sbQuVUsdp6RyjCnF6YdhCuBVFXi6HockNVtRAiU0nj80_KKZQ8eXX2VPGwCz_YaYkBGH3_ai-SGnZxIVtfw6b0OM12nUf9KjxNyp4LKNPQdcENE83EF9hNXLpg873TbFbyXBxJ3EGifRse2FeQ_jiGB0E-h1iQgph0OeKp7p504JoNE0A7J-m-62bFXhHkgweTeCpUFO8Ed55g7TgnB0APDke6LL8DrByxrDaHE9_CsYERSKHgVFbbCi2rVYaUKaLXgbKF8f7f4vrK35g.jpg",
+      "posted_at": "2026-12-21T14:29:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:30:25.848Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T14:30:28.862Z",
+          "price": 103
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Roborock Qrevo Curv 2 Flow Robot Süpürge Ve Paspas",
@@ -3308,74 +3385,6 @@
           "price": 160
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Showlıght Güçlü Vantuzlu Telefon Tutucu 360° Dönebilen…",
-      "url": "https://onual.com/urun/showlight-guclu-vantuzlu-telefon-tutucu-vantuzu-suyla-siliniz-daha-guclu-tutar-360-donebilen-arac-p-3654988",
-      "price": 174,
-      "image_url": "https://cdn.dsmcdn.com/ty1970/prod/QC_PREP/20261004/03/4b60c58c-449c-33d9-a3b4-952777ad9fee/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:12:55.594Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:12:55.594Z",
-          "price": 174
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Combine Michail Erkek Uzun Kol Bisiklet Yaka 3 Lü…",
-      "url": "https://onual.com/urun/combine-michail-erkek-uzun-kol-bisiklet-yaka-3-lu-swetshirt-p-3475331",
-      "price": 697,
-      "image_url": "https://cdn.dsmcdn.com/ty1964/prod/QC_ENRICHMENT/20260922/23/39e220cb-90b9-3867-9664-c91ec25e1f35/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:12:55.594Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:12:55.594Z",
-          "price": 697
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
-      "url": "https://onual.com/urun/fissler-vitaquick-elemental-duduklu-tencere-6-litre-p-3418393",
-      "price": 10335,
-      "image_url": "https://m.media-amazon.com/images/I/51HCZ1LxxGL._AC_SL1200_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:12:55.594Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:12:55.594Z",
-          "price": 10335
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pronto Sabun Bazlı Ahşap Temizleyici Klasik",
-      "url": "https://onual.com/urun/pronto-sabun-bazli-ahsap-temizleyici-klasik-1-x-750-ml-p-1897331",
-      "price": 99,
-      "image_url": "https://m.media-amazon.com/images/I/71W6khofujS._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:07:52.114Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:07:52.114Z",
-          "price": 99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3465,7 +3474,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:25:43.079Z"
+      "added_at": "2026-12-21T14:30:22.353Z"
     },
     {
       "store": "AMAZON",
@@ -3481,7 +3490,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:25:43.079Z"
+      "added_at": "2026-12-21T14:30:22.353Z"
     },
     {
       "store": "Hepsiburada",
@@ -3505,7 +3514,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:25:46.537Z"
+      "added_at": "2026-12-21T14:30:25.848Z"
     }
   ]
 }
