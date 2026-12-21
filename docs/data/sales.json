@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-21T17:43:52.413Z",
+ "updated_at": "2026-12-21T18:50:51.997Z",
  "pp_at": null,
  "steam_at": "2026-12-21T09:59:13.199Z",
- "live_at": "2026-12-21T15:51:12.986Z",
+ "live_at": "2026-12-21T18:50:48.130Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -17,6 +17,36 @@
    "src": "live",
    "regions": [
     "ALL"
+   ]
+  },
+  {
+   "id": "nintendo-us-play-the-hits",
+   "store": "Nintendo",
+   "kind": "sale",
+   "live": true,
+   "title": "Nintendo eShop: Play the Hits indirimi",
+   "start": null,
+   "end": null,
+   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/play-the-hits/",
+   "src": "live",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "nintendo-us-aksys-games",
+   "store": "Nintendo",
+   "kind": "sale",
+   "live": true,
+   "title": "Nintendo eShop: Aksys Games indirimi",
+   "start": null,
+   "end": null,
+   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/aksys-games/",
+   "src": "live",
+   "regions": [
+    "US"
    ]
   },
   {
@@ -50,30 +80,15 @@
    ]
   },
   {
-   "id": "nintendo-us-mega-man",
+   "id": "nintendo-us-devolver-digital",
    "store": "Nintendo",
    "kind": "sale",
    "live": true,
-   "title": "Nintendo eShop: Mega Man indirimi",
+   "title": "Nintendo eShop: Devolver Digital indirimi",
    "start": null,
    "end": null,
    "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
-   "url": "https://www.nintendo.com/us/store/sales-and-deals/mega-man/",
-   "src": "live",
-   "regions": [
-    "US"
-   ]
-  },
-  {
-   "id": "nintendo-us-untold-tales",
-   "store": "Nintendo",
-   "kind": "sale",
-   "live": true,
-   "title": "Nintendo eShop: Untold Tales indirimi",
-   "start": null,
-   "end": null,
-   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
-   "url": "https://www.nintendo.com/us/store/sales-and-deals/untold-tales/",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/devolver-digital/",
    "src": "live",
    "regions": [
     "US"
@@ -115,21 +130,6 @@
    "url": null,
    "news_url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
    "src": "blog",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "epic-free-graveyard-keeper-fa5116",
-   "store": "Epic Games",
-   "kind": "free",
-   "title": "Ücretsiz: Graveyard Keeper",
-   "start": "2026-12-20",
-   "end": "2026-12-21",
-   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/graveyard-keeper-fa5116",
-   "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
-   "src": "live",
    "regions": [
     "ALL"
    ]
