@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T19:46:21.018Z",
+  "updated_at": "2026-12-21T19:50:54.062Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Men Spor Ferahlığı Ferahlatıcı Mentol…",
+      "url": "https://www.amazon.com.tr/dp/B0GNYV8DBW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 99.93,
+      "image_url": "https://cdn4.telesco.pe/file/u5h9SG5F9qVeRiXzWHAgFeGgO0bLc44S4r90NFy1Mt33RJx5uusWi3eRWGemKzmA7xYag4ZdxzfdfHe_Vm5c4ST3_KCMCbJhe9ieKq2QrS1dDPOIIDEM9PEvPLX6RpVH0mV0gDDnyPVBFivADkKjLt1MPMHvAfCBVQudhU5n-3H9nENBIYmTWVlwPm7MR3AWqX7FLr7jsdeIK65ABDB0IbWxDvF9Ne4Fuq4uwe_RFh8qr1wUiDOhRaDwA2Z8NEEFB17f26om5PCnP2rlZDFgyQT4xAUnQ3U0m0EmnDHX7G9rsqaaR9H4OZOjST7lEuElIf_a8Idzity5WOjzvrihjA.jpg",
+      "posted_at": "2026-12-21T19:46:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T19:50:51.042Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T19:50:54.055Z",
+          "price": 99.93
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Caso 1879 Hw 660 Sıcak Su Dispanseri",
@@ -3747,23 +3764,6 @@
           "price": 4309
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aga Konsept Ledli Gold Orjin 24",
-      "url": "https://yakaladin.com/firsat.php?id=20261220194024-472af6bd",
-      "price": 576,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220194024-472af6bd-k.jpg",
-      "posted_at": "2026-12-20T19:40:24+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T11:05:45.120Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:05:55.832Z",
-          "price": 576
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3925,7 +3925,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T19:46:14.271Z"
+      "added_at": "2026-12-21T19:50:47.469Z"
     },
     {
       "store": "Amazon",
@@ -3933,7 +3933,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:46:18.001Z"
+      "added_at": "2026-12-21T19:50:51.042Z"
     },
     {
       "store": "AMAZON",
@@ -3941,7 +3941,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:46:18.001Z"
+      "added_at": "2026-12-21T19:50:51.042Z"
     },
     {
       "store": "N11",
@@ -3949,7 +3949,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:46:18.001Z"
+      "added_at": "2026-12-21T19:50:51.042Z"
     },
     {
       "store": "N11",
@@ -3957,7 +3957,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:46:18.001Z"
+      "added_at": "2026-12-21T19:50:51.042Z"
     },
     {
       "store": "Amazon",
@@ -3965,7 +3965,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:46:18.001Z"
+      "added_at": "2026-12-21T19:50:51.042Z"
     }
   ]
 }
