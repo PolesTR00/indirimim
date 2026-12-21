@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T17:55:46.869Z",
+  "updated_at": "2026-12-21T18:01:22.607Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Siyah-Antrasit-Lacivert Erkek Düz Paça Rahat…",
+      "url": "https://app.hb.biz/7A75BdMHc2R8",
+      "price": 612,
+      "image_url": "https://cdn4.telesco.pe/file/p32mz0mMJmuZWfQdfovP0RHCF02UwoXFyLrb88_VRZTZ3p3GXD7CZ9D5oiyRgAIutspzWWA_9IV6IBLQU2bxJHnK9VFFCpkkYK2ZgZEp50ZsoAv6IAWi_nFvK12ToSYqizKl_NOuBzY8Yx4uJru7dpTzOU2NkvvcgB6SozgKrl9xBxAg2HbaeAwryddPO-MtOLG9dp1iulKNsJUqP3Zklfl-0-Je2qpgnxvEgcw9CMAfJI9RSDrXWKJLNSmuyFIb4_-cKJc9Jc0RR-U9jfwgShjNhcOOvVd85lDUXLPJ6semYooQz1l6bO852v6lkO1V7pwVb86h5p6zaniv5kCRJA.jpg",
+      "posted_at": "2026-12-21T17:57:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T18:01:19.587Z",
+      "coupon": {
+        "code": "METALIC400",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T18:01:22.600Z",
+          "price": 612
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Selin Limon Kolonya 900 ml 80° Alkol İçeren…",
@@ -1363,14 +1383,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T15:45:56.199Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:45:56.199Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:51:02.385Z",
           "price": 249
         },
@@ -1600,6 +1612,14 @@
         },
         {
           "at": "2026-12-21T17:55:46.864Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T18:01:22.600Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T18:01:22.600Z",
           "price": 230
         }
       ]
@@ -3729,23 +3749,6 @@
           "price": 48.33
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prime Üyelerine Özel: Seçili Ülker ürünlerinde 3 al 2…",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2ZMXXW2F075EZ?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/qXcN3Jew3DNmPYXkG5DLWXp3x-n5w2t3yS1ZvEqptoKQNlzGDARl2eAZD1V_kA3YyzlC1CSFThz6rx6eUAJCgYVqGNLYFOolI5_81Nq1WNAEDs9e63UBh74molqHWx7zvc9Zi6a7tvjE5nG5J8crFw-W67SH3_yfe7292jxdMiiK2J3g-zMTesCC8y5eriIeZHdBypaTesQf6e5agqXVk3AzcDYYygAIzMP9XBfruacwCGh2fzd25Lwl7ICe_NfHmytIYTj1JsvyTOnOnu3LP-RH2z949wVXgL9sxjRCpVj1I5Ai0vfDBVjhVsDUhAPj4QsDbuYtDRGBZ4MlKdm3CQ.jpg",
-      "posted_at": "2026-12-21T11:49:54+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T09:15:49.616Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T09:15:56.128Z",
-          "price": 66
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3883,7 +3886,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:55:40.326Z"
+      "added_at": "2026-12-21T18:01:15.821Z"
     },
     {
       "store": "amazonozel",
@@ -3891,7 +3894,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:55:40.326Z"
+      "added_at": "2026-12-21T18:01:15.821Z"
     },
     {
       "store": "Amazon",
@@ -3907,7 +3910,15 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:55:43.854Z"
+      "added_at": "2026-12-21T18:01:19.587Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "GECE1000",
+      "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T18:01:15.821Z"
     }
   ]
 }
