@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:15:56.057Z",
+  "updated_at": "2026-12-21T05:21:35.707Z",
   "deals": [
     {
       "store": "Amazon",
@@ -402,8 +402,8 @@
       "title": "NIVEA MEN Erkek Sprey Deodorant Deep Darkwood 150ml",
       "url": "https://www.amazon.com.tr/dp/B07L7PJS6L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 86.67,
-      "image_url": "https://cdn4.telesco.pe/file/HX7K6KiZByxQIxnvKbKGGiuJ8c96E-tBje__s-cy9LA2yVBLdchnchs6ZmRB-dy-pd3UUHKLwBdErSxAZB9LVe7_3T-DU4qjqj0f4uiFp70edL1_BI_NDvKyTNGSWYWbs8rV5w6tmnvDLtlSdo4-gRY5dA4pnG_N9M4dOtrmAfDxm2fD_0QvzDZWqZQaThQzy85eVPADnjkD21nH7bPMIwGtLQabkM861lbjQRWo_vItio221Vr-_c2F_a1HSafEq74u04uP9_ipL1gIawFs3Y40w80HxxJ-HkKi-4KgiR4y2W1uThGKo1BVLu5XSYMTzHOswv3Xi3IyhDmpSlD_KQ.jpg",
-      "posted_at": "2026-12-21T04:23:29+00:00",
+      "image_url": "https://cdn4.telesco.pe/file/mrtMiCL_KqXWdRFiDn11T83O5pAN-AXooKclDT3020l1SOhIWqMcCNN9u0uUlBXx3E6SouLEUHFs2NIM3gNAm4xWoMWJKDhavDFtbfg_DxyR2zttAYgNM5Qh3eSZ59LxWsLXHejbeN5HZ2ozHZtPQ7QeNfIJmk8gkZnsLUV3tc_nZkpjMzJMCEP1FaFj-FLoag6fUTtensPLNurmI8FU9b3k6oJWntvPnAOaHdSxKgEvj-J3-qUDAEEr1y0hV6lvKZ92ji1CRu5WIZnFWBE6KwDoPYde_2dgfzqSzM2MFqz02p8L0h4wOndokH1MgcmO4Mlgm0qeCJVpGZl6kGs3Ow.jpg",
+      "posted_at": "2026-12-21T05:16:40+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-21T04:25:45.983Z",
       "coupon": null,
@@ -2407,9 +2407,9 @@
       "store": "Amazon",
       "title": "NIVEA Men Erkek Sprey Deodorant Deep Beat 150ml",
       "url": "https://www.amazon.com.tr/dp/B0CNTJTTW9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 102,
-      "image_url": "https://cdn4.telesco.pe/file/AmzyK45kSfZDIY9s6oWrxVU_dVR71lli8UFM9JIGKWaufYw9tr6V-KAqgwfWb39ZzfCrqmCDolOlWpIJTORU8qpi8CI172lbKD2C-XrRMvpFbgMQa-3M0ev-zYmN6FpTEXNiHopYowAA39eCmWIFiE6T579WnoEY9j6z_AbMyNwCfaXw955xyMhmtI5LYPrCmdKIOU4_fsDcoPniPRcgge8HAa6uBQCOoNJamew4SY4-Pg6FF-dNvf283JFgDtev1536M-_v1IAf5-LpaYr455h-9MX50ar0xr_TpSpRHbC55mbFZAO3g64oAC7xGNZzrCKhQQYv52eCC71_7HGBGQ.jpg",
-      "posted_at": "2026-12-20T16:35:00+00:00",
+      "price": 80,
+      "image_url": "https://cdn4.telesco.pe/file/Lms1lh2-UKn393ENRx68UeClAWUl1_OHq8R7XaIX_kLAD7AILgECaZfORnuN7UdXSvhmVlGC7hvqJ-YyDZODrGaAGkBtmEUUrNBpotMlMqbbNy84LW68q8cxCFpGQv55ZuPsjBrEEGhRqfEG9hssX8DQ06lmZ0OpWQZTDUPxglW6vxNRhLJc6zUCkGiMRtyXdGaXBz1pnSFA-k-yyldh-cWvGifyn1OdWK8d_T0R_o5HoRppzPb4xcTYjLayk1-IbF6s2cdMaatwdFxapjHBbLkgw313MoXz0rDrn4197x17g6CR3qql5I2hVa1zYb1VYWId4PP0wwf7KtHuv1Vg7w.jpg",
+      "posted_at": "2026-12-21T05:17:54+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-20T16:35:48.994Z",
       "coupon": null,
@@ -2417,6 +2417,10 @@
         {
           "at": "2026-12-20T16:35:52.006Z",
           "price": 102
+        },
+        {
+          "at": "2026-12-21T05:21:35.702Z",
+          "price": 80
         }
       ]
     },
@@ -3457,7 +3461,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T05:15:49.579Z"
+      "added_at": "2026-12-21T05:21:29.075Z"
     },
     {
       "store": "Amazon",
@@ -3473,7 +3477,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T05:15:49.579Z"
+      "added_at": "2026-12-21T05:21:29.075Z"
     },
     {
       "store": "Amazon",
@@ -3481,7 +3485,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T05:15:49.579Z"
+      "added_at": "2026-12-21T05:21:29.075Z"
     },
     {
       "store": "Amazon",
