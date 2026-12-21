@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T07:10:57.090Z",
+  "updated_at": "2026-12-21T07:16:31.466Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI RAIDER A16 HX B8WH-011TR Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0H4Z6DRKG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 171901.55,
+      "image_url": "https://cdn4.telesco.pe/file/WNaF9LzlSshgBRF6uhUyHG7sK1jtso3jqkhvtLAVoux33-_Z3NNjG06zAA8z_HrX92Sg2FN1UUmSab7mfryfYvNI3xbz6eNhBxj1TnA-K6m6SrFUhmimn6P04E1dv6qXn_olL9g2pqCfSInjvQXbtKiaf2rx0Wbo12f_QygSShu0tK0Hhi2US3jkdMNq3JiTXkBxNIYo6iDFhiJQxVKjPlKuNgp6XYfvvBTveLJYqZz_ShFq72g0HA2VeePO3FGsOUEzEXliZOi1U5z032LIUb0nMNfOlaq30xVA64A65t_MInZP9SurzOR_YBZvnrvS0j_dxmtT6us7VZ8toOffkQ.jpg",
+      "posted_at": "2026-12-21T07:14:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T07:16:28.449Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T07:16:31.460Z",
+          "price": 171901.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Wahl 05604-616 Wahl Deluxe Travel Kit / 05604-616…",
@@ -3389,23 +3406,6 @@
           "price": 74.97
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Mr Muscle Rezervuar Blok 2'li Paket",
-      "url": "https://www.amazon.com.tr/dp/B00GVLAC3M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 62.31,
-      "image_url": "https://cdn4.telesco.pe/file/CPD_JEq3qvDZtrG6wYyG5aEiy4dwHlijVzj4fZ-dA-VPAGEeurQTXTPJpogmrruPJ16WS8vMzg_DedRz6ayf6wh_GWA5i1uUzaetQ_jrBrJXVwBBbykuAcIEshw2G1SZM9AMrKqLPT2xKBXbnvZH8HYxFi3aU1G3is_C2wYhWiIFMteMTOXaA6N_wqmfMTWmQ5oYRC_9wxmciXGGV3nFBEpYNIMH1poUlEh4g5oVt4ZFpNoJ3RH7q7fRnmOYzu2Zi95OIuW2UdOIeLmMpuJVJqtXOg8vmDx76K0KY8arc3QIUvRQ5mTO4WVPgcTme4rG1gPfwC177wnJbSSp4CL7Ow.jpg",
-      "posted_at": "2026-12-20T15:06:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:10:49.840Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:10:52.853Z",
-          "price": 62.31
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3431,7 +3431,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T07:10:50.719Z"
+      "added_at": "2026-12-21T07:16:25.061Z"
     },
     {
       "store": "Amazon",
@@ -3447,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T07:10:50.719Z"
+      "added_at": "2026-12-21T07:16:25.061Z"
     },
     {
       "store": "Amazon",
@@ -3455,7 +3455,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T07:10:50.719Z"
+      "added_at": "2026-12-21T07:16:25.061Z"
     },
     {
       "store": "Amazon",
