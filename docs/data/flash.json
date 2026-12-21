@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-21T18:16:04.538Z",
+  "updated_at": "2026-12-21T18:21:00.793Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koton Slim Fit Gömlek Yaka Fermuarlı Cepli Suni Deri…",
+      "url": "https://app.hb.biz/td0YiUxlP2rD",
+      "price": 1184,
+      "image_url": "https://cdn4.telesco.pe/file/F5nVliwogmlBTnP0ni8aLn9ZJZ61copU7qOqErbHYMnUnpcXSZkYLHXDJwL14ePrwCET6Nm7_GRnNZQbt5_nXC7uHVaxKhVKp9kyHk64DY4ho-aw3dpnjaCTOHdiB2yu2dltsJJlvpP4iQf6r3xKvguVlG7qhnBU0hrjGIo_R3sMQvg3RGuxeUfegRC0NrAE6aBI7qkRKXZNyfp9pqrK40NHWBoXUwD41OT5RJLukZ2-scEUiS7ag1JqJn6lLDe0HINXOcgP-ALq_BuV3V1AKpmIXnWgITHkWVg5qyU68Isqq-Imli6iuWxNpXIJm20wdX5C_1wwmyjkpj9GiSZfcw.jpg",
+      "posted_at": "2026-12-21T18:16:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T18:20:57.772Z",
+      "coupon": {
+        "code": "KOTON21",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T18:21:00.787Z",
+          "price": 1184
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Xb2142/10 850 W Toz Torbasız Süpürge Türk…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221211803-43393f67",
+      "price": 4999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211803-43393f67-k.jpg",
+      "posted_at": "2026-12-21T21:18:03+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T18:20:47.516Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T18:21:00.787Z",
+          "price": 4999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "V-FIT by Voit Origami Compact Koşu Bandı Ev Tipi…",
@@ -1548,14 +1585,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T16:05:50.297Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T16:05:50.297Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T16:10:57.836Z",
           "price": 249
         },
@@ -1785,6 +1814,14 @@
         },
         {
           "at": "2026-12-21T18:16:04.531Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T18:21:00.787Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T18:21:00.787Z",
           "price": 230
         }
       ]
@@ -3715,40 +3752,6 @@
           "price": 549
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Katia Bony Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221132405-842fba0d",
-      "price": 300,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221132405-842fba0d-k.jpg",
-      "posted_at": "2026-12-21T13:24:05+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:25:35.299Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:25:45.788Z",
-          "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BISSELL Little Green Mini Halı Koltuk yıkama makinesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261221131903-827be837",
-      "price": 2999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221131903-827be837-k.jpg",
-      "posted_at": "2026-12-21T13:19:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:25:35.299Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:25:45.788Z",
-          "price": 2999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3894,7 +3897,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:15:57.411Z"
+      "added_at": "2026-12-21T18:20:52.077Z"
     },
     {
       "store": "Amazon",
@@ -3910,7 +3913,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:15:57.411Z"
+      "added_at": "2026-12-21T18:20:52.077Z"
     },
     {
       "store": "Amazon",
@@ -3918,7 +3921,15 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:16:01.514Z"
+      "added_at": "2026-12-21T18:20:57.772Z"
+    },
+    {
+      "store": "AMAZON",
+      "code": "JULIUS100",
+      "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T18:20:57.772Z"
     }
   ]
 }
