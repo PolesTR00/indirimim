@@ -1,6 +1,59 @@
 {
-  "updated_at": "2026-12-21T22:12:48.820Z",
+  "updated_at": "2026-12-21T22:15:53.506Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Fındıklı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221162254-98d93150",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221162254-98d93150-k.jpg",
+      "posted_at": "2026-12-21T16:22:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T22:15:43.541Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Pepsi 1.5L",
+      "url": "https://yakaladin.com/firsat.php?id=20261221162200-3f5efe9d",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221162200-3f5efe9d-k.jpg",
+      "posted_at": "2026-12-21T16:22:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T22:15:43.541Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Yedigün Özel Lezzet Tatlı Portakal Aroması 1.5 Lt",
+      "url": "https://yakaladin.com/firsat.php?id=20261221162130-7ffd0dc1",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221162130-7ffd0dc1-k.jpg",
+      "posted_at": "2026-12-21T16:21:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T22:15:43.541Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261221160736-0055cf01",
+      "price": 13861,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221160736-0055cf01-k.jpg",
+      "posted_at": "2026-12-21T16:07:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T22:15:43.541Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:15:53.501Z",
+          "price": 13861
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kedi Ürünlerinde Tüm İndirimlere Ek",
@@ -629,7 +682,7 @@
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
       "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13111,
+      "price": 13861,
       "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -647,6 +700,10 @@
         {
           "at": "2026-12-21T22:12:48.820Z",
           "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:15:53.501Z",
+          "price": 13861
         }
       ]
     },
@@ -936,27 +993,6 @@
         {
           "at": "2026-12-21T22:07:52.535Z",
           "price": 43
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
-      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13861,
-      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 13111
-        },
-        {
-          "at": "2026-12-21T22:10:58.112Z",
-          "price": 13861
         }
       ]
     },
@@ -3727,52 +3763,6 @@
           "price": 41.31
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pepsi 1.5L",
-      "url": "https://www.amazon.com.tr/dp/B0DM5WWNF9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43.97,
-      "image_url": "https://cdn4.telesco.pe/file/WHb2TB1gVsqoSH179IIchsnNT52qHxvk0CAmaMR8tnH973hIWvwt9Jpa795soyRv3dL5fMz-KCydKTYVMiSoMjzPwiG7UGAlFEimHizpH3C_6yrNez1JHptVptZFYN7eP6fvpwEcBjdT7vvzvTXXsPdAsvuxSKuXImX9uZHfVua20QLdpGeR7haGA-nS6uC4gveuLnP4u8XLateOJr6RbPCaflnGZ0pLr3Cowfzfcz77_gbnT4AiGKAyVsW351B289E5se2Z_AkkcaL0x9aDLZLtlDmUSbOf13SZ1GTAy_WvSYbSon8t5uRJ6lPVJzRqmIE7QdJNWBduusOyBoFOBA.jpg",
-      "posted_at": "2026-12-21T13:39:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:40:55.218Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:40:58.229Z",
-          "price": 43.97
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Krono 4 Kişilik Aluminyum Katlanır Piknik Kamp…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221164034-0af84a65",
-      "price": 901,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221164034-0af84a65-k.jpg",
-      "posted_at": "2026-12-21T16:40:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T13:40:48.106Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:40:58.229Z",
-          "price": 901
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Prime Üyelerine Özel: Nestle Çikolata Gevrek Sepette…",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2X4X1KOIAK9WE?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/tgD_OJi9WloSBWlcvL8ZZuXddyxDTQyfG1jlL9mYUuCHEYLdxT8mnpnv3CSKjepz3-2LsImAKk3qC5QNn8RE4AvFf9l4zyBrI377pK18hx4LAlEBvXmLKfq7HdyM05aHx8W76TT3iPmWQZciF9gi3CB4jm0GYRV9mIR7j1br43ES_vnx_wwHFXiy0DqcAJlpasMMA-1pGpGtsBQRnhcW3uOcNwU_hglD1tTZ9iHtrh0k0aG-zxzRIsc7mmHyvvPK-_HUZ2I4_EQIktk3cDLm8hLTK5uUTtjKcL3RKKS-qXJ9gu8sPYlq40XK3awEJmWXYo-OuHuYpJczR6x9uBeZEw.jpg",
-      "posted_at": "2026-12-21T13:30:50+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:36:10.180Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3934,7 +3924,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T22:10:51.788Z"
+      "added_at": "2026-12-21T22:15:47.265Z"
     },
     {
       "store": "Amazon",
@@ -3942,7 +3932,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T22:10:51.788Z"
+      "added_at": "2026-12-21T22:15:47.265Z"
     },
     {
       "store": "AMAZON",
@@ -3950,7 +3940,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:10:55.099Z"
+      "added_at": "2026-12-21T22:15:50.492Z"
     },
     {
       "store": "N11",
@@ -3958,7 +3948,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:10:55.099Z"
+      "added_at": "2026-12-21T22:15:50.492Z"
     },
     {
       "store": "N11",
@@ -3966,7 +3956,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:10:55.099Z"
+      "added_at": "2026-12-21T22:15:50.492Z"
     },
     {
       "store": "Amazon",
@@ -3974,7 +3964,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:10:55.099Z"
+      "added_at": "2026-12-21T22:15:50.492Z"
     }
   ]
 }
