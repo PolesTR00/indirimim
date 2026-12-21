@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-21T11:25:48.423Z",
+  "updated_at": "2026-12-21T11:31:14.546Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221142947-b5b9fc0d",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221142947-b5b9fc0d-k.jpg",
+      "posted_at": "2026-12-21T14:29:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T11:31:04.148Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Gillette Mach3 Start Tıraş Makinesi + Yedek Tıraş…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221142700-61aa8532",
+      "price": 189,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221142700-61aa8532-k.jpg",
+      "posted_at": "2026-12-21T14:27:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T11:31:04.148Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T11:31:14.538Z",
+          "price": 189
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Nutraxin Magnezyum Complex+ Vitamin B6 60 Tablet",
@@ -1359,7 +1388,7 @@
       "title": "En Uzun Geceye Özel Fırsatlar ve Kuponlar İçin Takipte…",
       "url": "https://publicis.link/amzn-38063-w04bnhu",
       "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/R5WshfkUFB2aPkQWvBseUa0HYZI_y3TRfQe6XQv-VaoasS7Cnq0AOmiMzg_1bpaick4c3zQ-JI_f-t5flTncnLQn-VLRiEjqbZE637rGy4_apQG4SoYnxUzHhXMOtPMJ7j2GAK4D58ACSMtqpPUW_iaQUOR-8VykiWdDTkQfy93la7XUoLIWms64fdCK2dKZA0KobBXjKLdNYGN6bg-s0IvIW0TFShYtVXh0cVDDZeq5yHyB22maB4z70eTRB5azENMavfM84lR3P8fC2JrF1GfnC6UxdBIAJ6Q2kd-C_CywaInbCSO0lp_eLI-MaLU3WXmPMoxvcAK71fkFSiL9Yw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/M2tdMhX1P6QJfcAWOKpV6kVRi0RDsbGsV7VGdUijykZiN3yUbqO31zwUK7OZA8k5J0ddStYRpq8ZPYv6DwPzP0UqLtdISwkHHGEJlTszeMigdSYE-cOet_ZJKTcDOxXGgeV4mm5cnjQnFkl6tfyTrTkm-_ZmHB8i9H3lum8zLanspaTZ-cpUUKIbZr_2r78y5S3MZ61fhlgyuJtphGUjpom_sCdoAeS6vnhTOoRdGqEZg1CspfwSyG8BKM_eShwj0huVhKqu3mP35teRjhisbaxYIdJ-PML31JggiqNT7-aNfeYO7_h3EtAtqhUQSt6HL_imRDVlRj3Z9MSLrCKSjQ.jpg",
       "posted_at": "2026-12-20T11:43:46+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-21T04:40:45.692Z",
@@ -3358,35 +3387,6 @@
           "price": 3950.1
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Adidas Terrex Anylander Mid Rain.Rdy JR6594 Erkek…",
-      "url": "https://yakaladin.com/firsat.php?id=20261219201600-28d0df53",
-      "price": 3977,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219201600-28d0df53-k.jpg",
-      "posted_at": "2026-12-19T20:16:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T17:49:38.123Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T17:49:48.485Z",
-          "price": 3977
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Eti Cicibebe Bebek Bisküvisi 212 Gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261219193139-34a02785",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219193139-34a02785-k.jpg",
-      "posted_at": "2026-12-19T19:31:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T17:49:38.123Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3436,7 +3436,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:25:41.790Z"
+      "added_at": "2026-12-21T11:31:07.994Z"
     },
     {
       "store": "Amazon",
@@ -3460,7 +3460,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:25:41.790Z"
+      "added_at": "2026-12-21T11:31:07.994Z"
     },
     {
       "store": "AMAZON",
@@ -3468,7 +3468,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:25:45.406Z"
+      "added_at": "2026-12-21T11:31:11.527Z"
     },
     {
       "store": "Amazon",
@@ -3476,7 +3476,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:25:41.790Z"
+      "added_at": "2026-12-21T11:31:07.994Z"
     },
     {
       "store": "AMAZON",
@@ -3484,7 +3484,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:25:45.406Z"
+      "added_at": "2026-12-21T11:31:11.527Z"
     },
     {
       "store": "Amazon",
@@ -3492,7 +3492,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:25:45.406Z"
+      "added_at": "2026-12-21T11:31:11.527Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3500,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:25:45.406Z"
+      "added_at": "2026-12-21T11:31:11.527Z"
     }
   ]
 }
