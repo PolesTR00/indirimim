@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T13:16:06.904Z",
+  "updated_at": "2026-12-21T13:21:03.623Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pepsi 1.5L",
+      "url": "https://www.amazon.com.tr/dp/B0DM5WWNF9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 43,
+      "image_url": "https://cdn4.telesco.pe/file/WxYAsNE_QpImH_zpDMAcPyG-s_SL0OeYsSwruxrvKg4T5YCIz_VMLhv5o_rdgOQt-xAUB7I-pGplURjcsGUTw0ChVR-UdlJk0bNyGcz7IS5YYcV5t-HN50teW_dDLnrYalxS5LAkDAG6dZIAFFK43LyzNNGj9tBJR_ZWCXQsxsgzmiJFSRoq6dnIwcj0RKiZV_2Rz_FYB4fQbj-u9dICpNCk3dxi3iWppdjSQaLgeiR4pwhc_FzFa-RR5OJlQt1V7TTBJ2ENsskEJ5Ge5qpR4PXqb_PoS3Hf9emFrpcwOm2-L7lO2WKP6ZqJzo4Uw9ylfNidUw2Us3KFYlR33tHtFA.jpg",
+      "posted_at": "2026-12-21T13:16:20+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T13:20:56.880Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:21:03.614Z",
+          "price": 43
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
@@ -3376,23 +3393,6 @@
           "price": 397
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lego City İtfaiye Kurtarma Teknesi 60373",
-      "url": "https://onual.com/urun/lego-city-itfaiye-kurtarma-teknesi-60373-5-yas-uzeri-cocuklar-icin-yaratici-oyuncak-yapim-seti-144-p-3551898",
-      "price": 588,
-      "image_url": "https://productimages.hepsiburada.net/s/341/424-600/110000347744152.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 588
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3466,7 +3466,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:16:00.559Z"
+      "added_at": "2026-12-21T13:20:56.880Z"
     },
     {
       "store": "AMAZON",
@@ -3482,7 +3482,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:16:00.559Z"
+      "added_at": "2026-12-21T13:20:56.880Z"
     },
     {
       "store": "AMAZON",
@@ -3498,7 +3498,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:16:00.559Z"
+      "added_at": "2026-12-21T13:20:56.880Z"
     },
     {
       "store": "Hepsiburada",
@@ -3522,7 +3522,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:16:03.890Z"
+      "added_at": "2026-12-21T13:21:00.599Z"
     }
   ]
 }
