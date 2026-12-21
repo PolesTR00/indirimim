@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T13:45:59.344Z",
+  "updated_at": "2026-12-21T13:50:57.077Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221164822-d6e965bb",
+      "price": 1448,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221164822-d6e965bb-k.jpg",
+      "posted_at": "2026-12-21T16:48:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T13:50:46.769Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T13:50:57.071Z",
+          "price": 1448
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kodak KAAHZ-4 30951044-Blisterli Çinko Karbon Kalem Pil",
@@ -3359,23 +3376,6 @@
           "price": 3134
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Yuı M-108 Easy Chef 1300 W Stand Mikser Kırmızı",
-      "url": "https://onual.com/urun/yui-m-108-easy-chef-1300-w-stand-mikser-kirmizi-p-3213425",
-      "price": 2599,
-      "image_url": "https://m.media-amazon.com/images/I/516MmhfDnvL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:07:52.114Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:07:52.114Z",
-          "price": 2599
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3449,7 +3449,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:45:52.989Z"
+      "added_at": "2026-12-21T13:50:50.620Z"
     },
     {
       "store": "AMAZON",
@@ -3465,7 +3465,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:45:52.989Z"
+      "added_at": "2026-12-21T13:50:50.620Z"
     },
     {
       "store": "AMAZON",
@@ -3481,7 +3481,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:45:52.989Z"
+      "added_at": "2026-12-21T13:50:50.620Z"
     },
     {
       "store": "Hepsiburada",
@@ -3505,7 +3505,7 @@
       "text": "Amazon'da Süpermarket kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:45:56.320Z"
+      "added_at": "2026-12-21T13:50:54.060Z"
     }
   ]
 }
