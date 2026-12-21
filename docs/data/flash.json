@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-21T14:35:52.452Z",
+  "updated_at": "2026-12-21T14:40:54.023Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming A16 FA608UHI-TU277",
+      "url": "https://www.amazon.com.tr/dp/B09CHBYF6Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 77000,
+      "image_url": "https://cdn4.telesco.pe/file/hcu8ZIRW8SN60TWhvXZiKuvRup4p6clBYH0PXF7Fg3-B208K63dt_con3E0RaN0DioQ0NZax24I7AQSq8e5ZmcoIGA8O4DGYmCsYhimldN7SIaAxPxxj6KZ-AhSgX3dyC32t0cXbrTAdEmp3LtxmL7_jpoZI7xBXz29xhfKc_TebWpHaUkRM1vhRr5j6zv4o4KyUxyjAuufIaxOAue_BsexRGwAgqmjTiIZeVwqk_n0GL1AgcKahCvGkPC5XrOvwL7iSQAl6102t9hzLo64y6-4konVsIC3FQfcR1QOzS83ZeVHKnAOoFROS-odTSYy9vDrJYG1a4btLqkyJAr6rog.jpg",
+      "posted_at": "2026-12-21T14:37:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:40:51.007Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:40:54.018Z",
+          "price": 77000
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple MacBook Pro Laptop",
+      "url": "https://www.amazon.com.tr/dp/B0HPGY7R1T?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 113999,
+      "image_url": "https://cdn4.telesco.pe/file/Rp3sQLcIk3kh4DMHZHBMkDkRaa87P29mj-H5C6zHm7175wazhleB1tF0uC3BrBVRXFkAdtfARVy4aPHrRe6AcnATXq_leOpdv3dddlcaaZV2-wYmZ2AleV-FmER0RF3zBOgBG7SJMAybl_psL9IkINYz1n_Al_qg9X3x4pcAMTK63fmpeuudaf3AjMCYV-T9SH-1hF2wB2NkC_NyWuTVY2upSbs88sNS6WvTAbAtjF8_0LHBmga-VoeLpyTZjLOf4pnYbbYgOdDj7HExUss59fOPG6aHVHaD8EQPB4P1a5zHBWz886ZTvq8lYWQl9Lq4xWkYuw17iRqCVmNBXXIzrQ.jpg",
+      "posted_at": "2026-12-21T14:39:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:40:51.007Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:40:54.018Z",
+          "price": 113999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
+      "url": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 719,
+      "image_url": "https://cdn4.telesco.pe/file/kEfGRR5HHrwNKG_qkMCT1awqfYpiX1E3ekPE1p0j2BN4KsFXdJf4txrhmuUVkFTb-JQZXOiNnbx1C3YizI8IVkwvxEMzW0QAZ28UnDd2aAmzE_A6zTKPPX0eGgKjPdNYxTNTl1QFsOTGid7azr0EJWqu0Rt5EVMtObqFwj_xIHXS-zpqavOvQtOGz4f-l9rb4KTGYhLaDVrjEzGOA0OLpv-S_aNt3RlRtA2h6BteDTHY4VXL7L1zVQ53Nxdud2boNguvKux5pDssxXiBU23T07OA8uOicd3MJN-07_O4WLCXiRRJVA-MUn9wGpIz3asc1rCKAeEu-dHSjMBHat-8Zw.jpg",
+      "posted_at": "2026-12-21T14:39:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:40:51.007Z",
+      "coupon": {
+        "code": "ALV6UT",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T14:40:54.018Z",
+          "price": 719
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Daily Collection Çelik Su Isıtıcı",
+      "url": "https://www.amazon.com.tr/dp/B075FC8ZJ3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1156.02,
+      "image_url": "https://cdn4.telesco.pe/file/FsovtFxzWZwfz9O0CHY-an8rr3CWMT2bqOBSqGtCXPM5jmAUTL8Y_VoUdEBY-pbLOSMPlFMnJ9rL0SpnYB9HJFPR6kQOw7o_K5LIequRCoy0W0wXGVEwa3Y7jxvXEjMJRtaUVqUtilEbjYChcI6mopp3zOmTooHj-MrEzwvalrmVwPUHV4BCTBfCvs7RRm09phghEfipXNDbJ4z-2DkCicMmmbmyEBK_3e4-wKZbauknMlofKpS8EwOUORAExSeNXTI8IrYn0oJM0ZwL8aQRWgk01AlRv1tyBlZg354aeHZte6NB-XIGgNphnDZdt-XSg5acnw177nTlZwbRvwRtRQ.jpg",
+      "posted_at": "2026-12-21T14:40:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:40:51.007Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:40:54.018Z",
+          "price": 1156.02
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "3 LT Teneke Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://www.amazon.com.tr/dp/B0C5N5C99B?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 550,
+      "image_url": "https://cdn4.telesco.pe/file/LyBxFBSStUc1bnaTfEv__zOKvdu4syzv6J9QFRZ7bggWCtu0UUlN7MdbDV1IwsKrsrNQfDgWtJqPwuNXUOuAyJLWpYZyWl8uy4DUPE7eUWaHGK5UisvbFqUH9E-QegXVG2MR8wEs3IDe1QWyfr30hM4fvsdiPxHxVe1_6Dcp2CfLnXDhJ11QGKd6hXYLySh9stLlpL8OuT8QY_Tr9MXB1DcihOh8SJRGTRu3CCl_9Tsl1P-i8CPKnqKYWEeGj8aAS_3qR2q_5xq7MA2IfNnU9nUaABiS2L67L9V_151raAfs58ojBIsjUiWs1vB2r34pcJ58WoZmDrVMXBIXV67oYg.jpg",
+      "posted_at": "2026-12-21T14:39:07+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T14:40:47.078Z",
+      "coupon": {
+        "code": "ALV6UT",
+        "text": "ve Ürün sayfasındaki kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T14:40:54.017Z",
+          "price": 550
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Ice Tea Karışık Orman Meyveli Aromalı Soğuk Çay…",
@@ -3300,91 +3391,6 @@
           "price": 84
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Okey Klasik 40’lı",
-      "url": "https://yakaladin.com/firsat.php?id=20261219230917-b0dfa408",
-      "price": 329,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219230917-b0dfa408-k.jpg",
-      "posted_at": "2026-12-19T23:09:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T22:20:41.693Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:20:51.726Z",
-          "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Keramika Lemon Bliss Ege Pasta Tabağı 20 Cm 4 Parça…",
-      "url": "https://onual.com/urun/keramika-lemon-bliss-ege-pasta-tabagi-20-cm-4-parca-22089-92-p-3316676",
-      "price": 264,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000958878161.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:17:48.681Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:17:48.681Z",
-          "price": 264
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Avva Erkek Siyah Dik Yaka İçi Kareli Şardonlu Teknik…",
-      "url": "https://onual.com/urun/avva-erkek-siyah-dik-yaka-ici-kareli-sardonlu-teknik-kumas-regular-fit-sweatshirt-a52y1219-p-3764038",
-      "price": 658,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/04/65/65/52/IMG-5310538753365048781.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:17:48.681Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:17:48.681Z",
-          "price": 658
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
-      "url": "https://onual.com/urun/philips-8000-serisi-aqua-plus-kablosuz-dik-supurge-p-3187789",
-      "price": 12919,
-      "image_url": "https://m.media-amazon.com/images/I/51T9kjVKzgL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:17:48.681Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:17:48.681Z",
-          "price": 12919
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge",
-      "url": "https://onual.com/urun/philips-6000-serisi-kablosuz-dikey-supurge-powercyclone-11-p-2335627",
-      "price": 8659,
-      "image_url": "https://m.media-amazon.com/images/I/515zgtRUikL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T22:17:48.681Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T22:17:48.681Z",
-          "price": 8659
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3474,7 +3480,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:35:45.934Z"
+      "added_at": "2026-12-21T14:40:47.078Z"
     },
     {
       "store": "AMAZON",
@@ -3490,7 +3496,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:35:45.934Z"
+      "added_at": "2026-12-21T14:40:47.078Z"
     },
     {
       "store": "Hepsiburada",
