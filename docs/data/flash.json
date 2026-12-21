@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:10:58.119Z",
+  "updated_at": "2026-12-21T22:12:48.820Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -629,7 +629,7 @@
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
       "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13861,
+      "price": 13111,
       "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -643,6 +643,10 @@
         {
           "at": "2026-12-21T22:10:58.112Z",
           "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:12:48.820Z",
+          "price": 13111
         }
       ]
     },
@@ -932,6 +936,27 @@
         {
           "at": "2026-12-21T22:07:52.535Z",
           "price": 43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
+      "price": 13861,
+      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:10:58.112Z",
+          "price": 13861
         }
       ]
     },
@@ -3748,23 +3773,6 @@
       "added_at": "2026-12-21T13:36:10.180Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak Sütlü Çikolata Kaplı Antep Fıstıklı Draje",
-      "url": "https://www.amazon.com.tr/dp/B09TFQCKXQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 41,
-      "image_url": "https://cdn4.telesco.pe/file/lfYZulDWVSufL66aVhe8hTH6j0dlB74vakzlFpgRxMJ38AcNtL6BcCFXM5M63durByC0VAvMIzlSpKCmxemnzSYxQGj9KIr6NeGsIjbf-1sOMv87mI-dr1JQ4hIdcAFDMv3b3aibVMmZtCPbyl9ao9-5jHgT4u5vyV66eEQ2H8wJDVgnPUZhBBRzOl0cQ2xnEPLF2uSadxF4c-UP7qtte2QAtNvhdVniVqkTJ4LWF-aI_zi8HuO1JjsECyG2MR7EusvWnsjZMcSKp-P-tP6X0DodkjNQ0QRFfBJpGKq8RMXfcZrNPkPdZ5cXdTr1Kmr0oJXG0O_XonNw5wJSByHk8w.jpg",
-      "posted_at": "2026-12-21T13:33:08+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:36:10.180Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:36:16.634Z",
-          "price": 41
-        }
-      ]
     }
   ],
   "coupons": [
