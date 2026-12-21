@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T11:31:14.546Z",
+  "updated_at": "2026-12-21T11:35:54.578Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Gillette Sensor3+ Special Edition 4'lü Yedek Bıçağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221143538-3fd65077",
+      "price": 194,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221143538-3fd65077-k.jpg",
+      "posted_at": "2026-12-21T14:35:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T11:35:43.691Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T11:35:54.571Z",
+          "price": 194
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
@@ -3370,23 +3387,6 @@
           "price": 174
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5000 Serisi Izgara Ve Tost Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CZ9SHW6W?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 3950.1,
-      "image_url": "https://cdn4.telesco.pe/file/j1MH4n_NSz0jeLJZPRYNbCVZpllPxgT5_U8zVqS-XhxmgMpB7tB1T-7NBkp4fYGoA1-9GrBX0Le_71Z52iwVXubD2gM6zAKaDnumRsoMtnShf7lKjjb0k30u7B59AYdjRwrdt3wzl2lekuAWnCCOdYqNsGUGI6FSCADXsYhTuoChmy9nYVo3bXiq-2vOVp1C3v1Y0v__yrY9w0bzBHrJT0tjybDvHitkPOyxo31MKc8PEEfa70osLMPxiYV4seFcz_FmLdGq6IBnJMzcGGBxyJxNxu7ZMRGBXulsC2NibugAoz8wS40TyOKOjjZCeJN08EH-XVvj0sxb9fq-R-o-ZQ.jpg",
-      "posted_at": "2026-12-20T17:46:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T17:49:45.472Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T17:49:48.485Z",
-          "price": 3950.1
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3436,7 +3436,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:31:07.994Z"
+      "added_at": "2026-12-21T11:35:47.790Z"
     },
     {
       "store": "Amazon",
@@ -3460,7 +3460,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:31:07.994Z"
+      "added_at": "2026-12-21T11:35:47.790Z"
     },
     {
       "store": "AMAZON",
@@ -3468,7 +3468,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:31:11.527Z"
+      "added_at": "2026-12-21T11:35:51.558Z"
     },
     {
       "store": "Amazon",
@@ -3476,7 +3476,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:31:07.994Z"
+      "added_at": "2026-12-21T11:35:47.790Z"
     },
     {
       "store": "AMAZON",
@@ -3484,7 +3484,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:31:11.527Z"
+      "added_at": "2026-12-21T11:35:51.558Z"
     },
     {
       "store": "Amazon",
@@ -3492,7 +3492,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:31:11.527Z"
+      "added_at": "2026-12-21T11:35:51.558Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3500,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:31:11.527Z"
+      "added_at": "2026-12-21T11:35:51.558Z"
     }
   ]
 }
