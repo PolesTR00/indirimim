@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T18:26:37.491Z",
+  "updated_at": "2026-12-21T18:31:12.230Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kütahya Porselen Marcus 12 Parça 6 Kişilik Kahve Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221132515-ecd7ddf2",
+      "price": 549,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221132515-ecd7ddf2-k.jpg",
+      "posted_at": "2026-12-21T13:25:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T18:31:00.049Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T18:31:12.224Z",
+          "price": 549
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Koton Normal Bel Pamuklu Cepli Slim Fit Jean Pantolon",
@@ -1639,14 +1656,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T16:16:03.042Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T16:16:03.042Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T16:16:47.006Z",
           "price": 249
         },
@@ -1876,6 +1885,14 @@
         },
         {
           "at": "2026-12-21T18:26:37.485Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T18:31:12.224Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T18:31:12.224Z",
           "price": 230
         }
       ]
@@ -3738,23 +3755,6 @@
           "price": 329
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Sütlü Çikolata 300 g",
-      "url": "https://yakaladin.com/firsat.php?id=20261220190836-fcdedecc",
-      "price": 161,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190836-fcdedecc-k.jpg",
-      "posted_at": "2026-12-20T19:08:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:31:00.800Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:31:11.288Z",
-          "price": 161
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3916,7 +3916,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:26:30.718Z"
+      "added_at": "2026-12-21T18:31:03.920Z"
     },
     {
       "store": "Amazon",
@@ -3924,7 +3924,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:26:34.473Z"
+      "added_at": "2026-12-21T18:31:09.217Z"
     },
     {
       "store": "AMAZON",
@@ -3932,7 +3932,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:26:34.473Z"
+      "added_at": "2026-12-21T18:31:09.217Z"
     }
   ]
 }
