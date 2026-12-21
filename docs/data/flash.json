@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T20:46:35.129Z",
+  "updated_at": "2026-12-21T20:51:30.545Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
+      "url": "https://www.amazon.com.tr/dp/B09M7PQ82X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4309,
+      "image_url": "https://cdn4.telesco.pe/file/YoDS3vZT3yvN4MdwJgzvPT2h0n1mzzpit6y_rhw8-h5AIZ3i09bKk8EPf-npKLgy0pCIZhVfhJkgl59uO5sydbFIjbbp2XnFcxD5dDjeKIIORSu2rp8Qk2DcuRDLzPhO8Sp-TYM_mfK4SAK9E_eFYy6-ePhPbgnueB4Qj_3_QqSKAIVfTd3JdpEF7rDB9tTHD4uvT4YnpNhutzX4IU5rpP9WOj_PMuNf7qSZX8gVH_w-uDNrab7sKBWKr1ILBSVSGN6RU3cfVivU0qZmBucz3OGyItd-rqhHYgxYPqpzX2FOTE-CyOEcjvUVCuHPmt9onm1jeLb9u-bVuXYCHcadkg.jpg",
+      "posted_at": "2026-12-21T18:05:19+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T20:51:24.205Z",
+      "coupon": {
+        "code": "GECE1000",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T20:51:30.540Z",
+          "price": 4309
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
@@ -3738,23 +3758,6 @@
       "added_at": "2026-12-21T11:20:47.831Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Emsan New Marly Porselen 60 Parça 12 Kişilik Yuvarlak…",
-      "url": "https://www.amazon.com.tr/dp/B0CNH54W6Y?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 7783.12,
-      "image_url": "https://cdn4.telesco.pe/file/gPVciSy3qY6FN7ufnyzVizpbqwVGmtHNoxLfe7CxGwV_A-coIBALQL5S7p_AVwlfl9zbt4_8dzOZcFkty2w7PyPbFzF_OGfa4vJyz4laos_QNXrpZYUIp1Z3QrmxoImmF-npyJgwK593KsdVohxVMIR3syE5L77HYkjHbtElIfhFw9o8GEvgCBJQ6MExReUvxyxKbvu_zTUOVrvTkoziu8ow3C0WmVmGkhUls9q10-ESDQvXDoXaT7EDOdqeqHYZ5xtz2wtPD4TCf3zzx4ARfjfY1WdufDrIuEobaK_IAGB4lKelH651PsYE7WdGB1yeM0yUo7xcAPtUU3mJEZbibA.jpg",
-      "posted_at": "2026-12-21T11:13:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:15:56.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T11:15:59.956Z",
-          "price": 7783.12
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3916,7 +3919,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T20:46:28.770Z"
+      "added_at": "2026-12-21T20:51:24.205Z"
     },
     {
       "store": "Amazon",
@@ -3924,7 +3927,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T20:46:28.770Z"
+      "added_at": "2026-12-21T20:51:24.205Z"
     },
     {
       "store": "AMAZON",
@@ -3932,7 +3935,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:46:32.112Z"
+      "added_at": "2026-12-21T20:51:27.529Z"
     },
     {
       "store": "N11",
@@ -3940,7 +3943,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:46:32.112Z"
+      "added_at": "2026-12-21T20:51:27.529Z"
     },
     {
       "store": "N11",
@@ -3948,7 +3951,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:46:32.112Z"
+      "added_at": "2026-12-21T20:51:27.529Z"
     },
     {
       "store": "Amazon",
@@ -3956,7 +3959,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:46:32.112Z"
+      "added_at": "2026-12-21T20:51:27.529Z"
     }
   ]
 }
