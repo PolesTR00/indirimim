@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T18:01:22.607Z",
+  "updated_at": "2026-12-21T18:05:51.707Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Koroplast Çift Taraflı Düz Bulaşık Süngeri 5'li",
+      "url": "https://www.amazon.com.tr/dp/B08HVSDQ21?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 70.83,
+      "image_url": "https://cdn4.telesco.pe/file/kT1m2KLl4wsb81x8gAfL51lZY6VitRFC2Mz3OsddhL0rb_JuljhcK34IGFPfKGuznSORo_Y4_zU5l_AAKxJ66pOp2AbzH393cHVCH3MMqCyQerw3oj795ZmfrxyJPbXoLZD9dSSmI41UluyPfDPqzv_A2aVJSl_EBdJiUOqbiLmPntebLS7AgtYa_i4BRzhrP37NIVpZ8De7_LCZ89GYy7o0kUQVycJsWCDCxbyGKw5RKspPhcuK8TNUounOI0BvV2dXylPyw3hmM-JxeBG5ZqRWnrHquCTk1yMC2ZDN6CIesg9L4eKUZST15u7U_vrviv8MJvxPhE2GZpEUlTD_Wg.jpg",
+      "posted_at": "2026-12-21T18:04:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T18:05:48.688Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T18:05:51.702Z",
+          "price": 70.83
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mmetalic Siyah-Antrasit-Lacivert Erkek Düz Paça Rahat…",
@@ -1383,14 +1400,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T15:51:02.385Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:51:02.385Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:55:47.464Z",
           "price": 249
         },
@@ -1620,6 +1629,14 @@
         },
         {
           "at": "2026-12-21T18:01:22.600Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T18:05:51.702Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T18:05:51.702Z",
           "price": 230
         }
       ]
@@ -3732,23 +3749,6 @@
           "price": 156.63
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Kare Fındıklı Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827CZG3F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 48.33,
-      "image_url": "https://cdn4.telesco.pe/file/vXGGfiDMgWeyqlWfpwN7igHBOzZLxGO7haegYx9bTR_v1IIzo2LoiVX6Ami9x4lbGpCXh_dDdYbXarmtn_VmQz-OHBbbszUuzdH3Jr-j2i_OqgsmhQBsmo5moZr_94rb0GeWvplG73BphjjPc_pJEbxVboskj3AgAlkYujyB0piNni1tPAmJ2gPZe_q9LnRX67Fo5ctOSt2dvwBuBx1kG5cAvFuWV7lYC1cfsifbmeSAebuINCEkTYona6SxfJRIb9prrHgot__2HLXqtm9ED-ViKCq2aFrNaSssvHU42JkQ5yetM_YcQvv3Zo-1scw0IG1npA5uJ44-PoXexpbunQ.jpg",
-      "posted_at": "2026-12-21T09:13:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T09:15:53.114Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T09:15:56.128Z",
-          "price": 48.33
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3886,7 +3886,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:01:15.821Z"
+      "added_at": "2026-12-21T18:05:44.783Z"
     },
     {
       "store": "amazonozel",
@@ -3894,7 +3894,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:01:15.821Z"
+      "added_at": "2026-12-21T18:05:44.783Z"
     },
     {
       "store": "Amazon",
@@ -3910,15 +3910,15 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:01:19.587Z"
+      "added_at": "2026-12-21T18:05:48.688Z"
     },
     {
       "store": "Amazon",
       "code": "GECE1000",
-      "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:01:15.821Z"
+      "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T18:05:48.688Z"
     }
   ]
 }
