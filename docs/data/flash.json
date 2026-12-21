@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:15:53.506Z",
+  "updated_at": "2026-12-21T22:17:55.864Z",
   "deals": [
     {
       "store": "Amazon",
@@ -682,7 +682,7 @@
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
       "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13861,
+      "price": 13111,
       "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -704,6 +704,10 @@
         {
           "at": "2026-12-21T22:15:53.501Z",
           "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:17:55.864Z",
+          "price": 13111
         }
       ]
     },
@@ -993,6 +997,35 @@
         {
           "at": "2026-12-21T22:07:52.535Z",
           "price": 43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
+      "price": 13861,
+      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-21T22:07:52.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T22:07:52.535Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:10:58.112Z",
+          "price": 13861
+        },
+        {
+          "at": "2026-12-21T22:12:48.820Z",
+          "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:15:53.501Z",
+          "price": 13861
         }
       ]
     },
@@ -3744,23 +3777,6 @@
         {
           "at": "2026-12-21T13:45:59.335Z",
           "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Yedigün Özel Lezzet Tatlı Portakal Aroması 1.5 Lt",
-      "url": "https://www.amazon.com.tr/dp/B00QVHN85U?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 41.31,
-      "image_url": "https://cdn4.telesco.pe/file/u7-IZbNawK3LsM1JprwLAzlPhT-cZCZBjUNNwJ_7zW7kq_psGt14B2fYOqpyAEW0wMINRnVDNFtgoclIaDJ2yqlEljop2xlfIdCxzHxYzRNhbxhH-PObZIh4NgLualBDUFSBWJ1p4rlIXgXD8N-uVAyRzHEugY25RMK5MTTDT9AOj4Co_TxS-UhnlzdG_V85VZWy6fNqo5vr2a2h8iITznxHCFWueDYj45_aWHKRRfhEEddXgCH7xdD5ZJ3n5zoNp0Vz4fxzosYMKn4DOQX-UtakAZjjN00-cnQxMea3MY6kx68DnMTA5nKM1gfEhU31-f5cS5_9TXCXgPIItnE49w.jpg",
-      "posted_at": "2026-12-21T13:39:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:40:55.218Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:40:58.229Z",
-          "price": 41.31
         }
       ]
     }
