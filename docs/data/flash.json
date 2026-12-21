@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-21T18:21:00.793Z",
+  "updated_at": "2026-12-21T18:26:37.491Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koton Normal Bel Pamuklu Cepli Slim Fit Jean Pantolon",
+      "url": "https://app.hb.biz/wBPC0hNYcTS0",
+      "price": 624,
+      "image_url": "https://cdn4.telesco.pe/file/cbDBT5_veBCpz7A2IE2NG7nWHDHAQw60HQcNsb1VHeZr3hPHtxE9vtZrHhrToCwDXJwyPTei0ptc1S2rW_dIX3S34mtRfq_CT9uy8aPHxofvEVgUFL6y1qWO333EYDgumub0I0vvouy8ko771xRvSiT66kDFuaK_kpSigkHEqPKXkdNMhyNTMVZdJzwBmsteNlLyyjT3dcV3D47S-m9yZ38RcrOYrOgttrN6q5StNNK8mpuPribRrwBItPhp-7e7v5RFJhX_g-DLrHrfI-6yN1J6v0WJmOPusFG-LPQMhoiEAoYIYEdJ19j20UMHAvCXedSwFBS6K5kYkiBzcPVgzA.jpg",
+      "posted_at": "2026-12-21T18:21:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T18:26:34.473Z",
+      "coupon": {
+        "code": "KOTON21",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T18:26:37.485Z",
+          "price": 624
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare%80 Bitter Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827DDDW3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29.93,
+      "image_url": "https://cdn4.telesco.pe/file/O3CikAoaUvM5HWc5GUUnCM-M3dOJzc0vlkdQWvrwIvlnmbQKFHTgvPvG-Iu8gt3uRpoTsxR__735BcMt8Z7kX-NR6GbhOUOdTnlm7lha06YFJvxp8S7jT6QZX9RB8B8A77BNvyyOnjgrT6tcXVGWDtaG1RdfSZ5uTXSYsRfNOvI9AdW_rEJH8bY2iWZkBzAWiMwvXpuSGUmfhPvsZQL1RKJarGMKzsG3LMdfXNocpWXzRjoPn9eSkVMevhO5rwE2NaBxnF_1HJj7T5DLKYALS9wTuXdUzQ8fzxnWQZ9Aped3E88aHxdC2PeIPsZhWNNdS9koqyYjK07OFq8ldsiEKA.jpg",
+      "posted_at": "2026-12-21T18:25:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T18:26:34.473Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T18:26:37.485Z",
+          "price": 29.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare%80 Bitter Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827DDDW3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29,
+      "image_url": "https://cdn4.telesco.pe/file/Ov351OXgpm3bR0byP2tDWTin0bj1SojGM_2tMgU_uucjQ1hQ1-yK_IxeFyMzSkqa9Y92g2ukvjQhuhlVPxvtdDM8p42URv1pF5cLXh58cUrCRy6cvHmbzIkpdjW_qxFyEB6EX_4YbBBQEARB6RESuvf6brmlyx3ymp-utpseolfitcpWTB_rm6yw6Wbb2T5A1m0OqpGhfO1cAFrb2cGI3ieT0AxJ9jq8ohkaD_3gPXY2i1JQmo_zsJRNuqXA29-k4wv_lpwTst-qIFPSKB-M4BgSWbdDYxqrjJXggUrpiBkUY8qy8oS_IGC9yrMr67UmlRhreuiC6zW6hZWSz8zIHQ.jpg",
+      "posted_at": "2026-12-21T18:23:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T18:26:30.718Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T18:26:37.485Z",
+          "price": 29
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Koton Slim Fit Gömlek Yaka Fermuarlı Cepli Suni Deri…",
@@ -1585,14 +1639,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T16:10:57.836Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T16:10:57.836Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T16:16:03.042Z",
           "price": 249
         },
@@ -1822,6 +1868,14 @@
         },
         {
           "at": "2026-12-21T18:21:00.787Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T18:26:37.485Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T18:26:37.485Z",
           "price": 230
         }
       ]
@@ -3701,57 +3755,6 @@
           "price": 161
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fisher-Price Renkli Bloklar ile Sıralama Oyuncağı",
-      "url": "https://yakaladin.com/firsat.php?id=20261220190631-7f142faa",
-      "price": 409,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190631-7f142faa-k.jpg",
-      "posted_at": "2026-12-20T19:06:31+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:31:00.800Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:31:11.288Z",
-          "price": 409
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "LEGO City İtfaiye Kurtarma Teknesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261220190446-8d50c755",
-      "price": 588,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220190446-8d50c755-k.jpg",
-      "posted_at": "2026-12-20T19:04:46+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:31:00.800Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:31:11.288Z",
-          "price": 588
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kütahya Porselen Marcus 12 Parça 6 Kişilik Kahve Takımı",
-      "url": "https://yakaladin.com/firsat.php?id=20261221132515-ecd7ddf2",
-      "price": 549,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221132515-ecd7ddf2-k.jpg",
-      "posted_at": "2026-12-21T13:25:15+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:25:35.299Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:25:45.787Z",
-          "price": 549
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3913,7 +3916,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:20:52.077Z"
+      "added_at": "2026-12-21T18:26:30.718Z"
     },
     {
       "store": "Amazon",
@@ -3921,7 +3924,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:20:57.772Z"
+      "added_at": "2026-12-21T18:26:34.473Z"
     },
     {
       "store": "AMAZON",
@@ -3929,7 +3932,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:20:57.772Z"
+      "added_at": "2026-12-21T18:26:34.473Z"
     }
   ]
 }
