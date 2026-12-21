@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T06:41:00.727Z",
+  "updated_at": "2026-12-21T06:45:53.836Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Akmina Limon Aromalı 200ml x 24",
+      "url": "https://yakaladin.com/firsat.php?id=20261221094535-7f80f5f6",
+      "price": 8,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221094535-7f80f5f6-k.jpg",
+      "posted_at": "2026-12-21T09:45:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T06:45:43.679Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T06:45:53.828Z",
+          "price": 8
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Siyah-Antrasit-Lacivert Erkek/Kadın Düz Paça…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221094136-74c00744",
+      "price": 612,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221094136-74c00744-k.jpg",
+      "posted_at": "2026-12-21T09:41:36+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T06:45:43.679Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T06:45:53.828Z",
+          "price": 612
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fellas Protein Bar",
@@ -3372,40 +3406,6 @@
           "price": 259.42
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak Antep Fıstıklı Sütlü Kare Çikolata 60 g",
-      "url": "https://www.amazon.com.tr/dp/B08C3Z2PGH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 59.18,
-      "image_url": "https://cdn4.telesco.pe/file/CshkyGDNBsSA722S-S-uJbbsC8C3jwnpKzWpnQZsuzg5AYULe06bzzU9DV3pQgf5F5ZnoCPr0Nex6gfHC0DJiRaeS96MCnTAvxZGIY8DuqplhbU6YnPPKXQMtPCxnZcG51i-zZH_KgBPBXftMc6GfXDkNCr-dXcfJy3p-3itXDmvSS8zZbDSQZjBf_OK0lGLL0GKNPD4IEKxcvkw6Id0yjDEWU7HQqqtBizX5eqo9uZtDbchQJaX2i2p7Jv5Mx0ldxfIm_NZRfBMWP3MqnMeQYMUHXr_cFodlC63yZIunPdxVkqsSIUbz0e7ha0TUnqDa55Mc7sstckkzkLMR7tsyA.jpg",
-      "posted_at": "2026-12-20T15:09:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:10:49.840Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:10:52.854Z",
-          "price": 59.18
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Cam Temizleyici Çiçek Bahçesi 500 Ml",
-      "url": "https://www.amazon.com.tr/dp/B0FH6YWJ85?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39.93,
-      "image_url": "https://cdn4.telesco.pe/file/LZXc1KnYe6b5efgBAjTZD75B_gfENcPD_EHkDGcXQ_YQBHnrc4i89Dpx0OYfeUyLxikQBQ1_Af8c0qs2xi3we9UCtGMt2g76JQoHE0Izj24k2uWbHzv0BsKTXuO8iT8QVUi48F_PGk0AotdSSpM1uPzjALaQJuOv_3DhzNGmUCQdC-6emAihe1X77XwnTqhUMRbbHCGx0V26SjCYe8onzXVTYn4iOThC8muSmU5Gg8gvAgoLxUJ9OZ5zHGVYlfvb90pLxn-HB0M9HnyWOQlVfHdbi83dm8oEw-hUpxN7-xMDIAFYNdvta9LodOJ2igsAINMKMyV0nJkpNKvHylr8eg.jpg",
-      "posted_at": "2026-12-20T15:04:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:05:41.622Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:05:44.633Z",
-          "price": 39.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3431,7 +3431,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T06:40:54.367Z"
+      "added_at": "2026-12-21T06:45:47.574Z"
     },
     {
       "store": "Amazon",
@@ -3447,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T06:40:54.367Z"
+      "added_at": "2026-12-21T06:45:47.574Z"
     },
     {
       "store": "Amazon",
@@ -3455,7 +3455,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T06:40:54.367Z"
+      "added_at": "2026-12-21T06:45:47.574Z"
     },
     {
       "store": "Amazon",
