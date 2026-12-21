@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T03:01:53.529Z",
+  "updated_at": "2026-12-21T03:10:52.202Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
+      "url": "https://yakaladin.com/firsat.php?id=20261220000140-ac69332b",
+      "price": 575,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220000140-ac69332b-k.jpg",
+      "posted_at": "2026-12-20T00:01:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T03:10:42.174Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T03:10:52.195Z",
+          "price": 575
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Milka Spread Fındıklı Sürülebilir Çikolata Kreması 350…",
@@ -3400,23 +3417,6 @@
           "price": 1599
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Duru Güçlendirici ve Parlaklık Veren Şampuan",
-      "url": "https://www.amazon.com.tr/dp/B0G5PRLDHS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 70.51,
-      "image_url": "https://cdn4.telesco.pe/file/JrXFaBwJOhJgom2JKB5aEnIU2ZqQEKCtOOMjZ4MVRofDTpaqYKvOk_K1HCN4EzTtLEs89R1-oVq-v3iA8VLRkGkf56KNYR9_aIqq0-ufOBO6LOumuK2gkVxP6WHNrakoA91Gy0UyhKbvhclvhqfv6cNQSd0NAYREWOjpwWNcsyP15_ch2le4XD07_UR_anSLdJUlndcxGVDUSq_0yFBQLUWwi5y43Ls8oz57aNZBLw9IAO7ct15QmHpW6ikR4ROLzhMV_Rw1wzbrxMIHC74RbYnaaic6rVoWP_h4i6u3JYmPrqkTEvr7TRF_KbtkQPlyNXKZLjFpitWWO3nfXzbv1g.jpg",
-      "posted_at": "2026-12-20T06:46:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T06:50:50.892Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T06:50:53.907Z",
-          "price": 70.51
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3442,7 +3442,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T03:01:47.132Z"
+      "added_at": "2026-12-21T03:10:45.939Z"
     },
     {
       "store": "Amazon",
@@ -3458,7 +3458,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T03:01:47.132Z"
+      "added_at": "2026-12-21T03:10:45.939Z"
     },
     {
       "store": "Amazon",
@@ -3466,7 +3466,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T03:01:47.132Z"
+      "added_at": "2026-12-21T03:10:45.939Z"
     },
     {
       "store": "Amazon",
@@ -3482,7 +3482,7 @@
       "text": "Hepsiburada'da Temel Tüketim için 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/zWwzYjGz8JKf",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T03:01:50.511Z"
+      "added_at": "2026-12-21T03:10:49.183Z"
     }
   ]
 }
