@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:46:00.162Z",
+  "updated_at": "2026-12-21T11:51:01.794Z",
   "deals": [
     {
       "store": "Amazon",
@@ -819,11 +819,11 @@
     },
     {
       "store": "Amazon",
-      "title": "ÜLKER Dubai Kadayıflı Çikolata",
+      "title": "Prime Üyelerine Özel: Seçili Ülker ürünlerinde 3 al 2…",
       "url": "https://www.amazon.com.tr/promotion/psp/A2ZMXXW2F075EZ?tag=ozelfirsat-38063-21",
-      "price": 66,
-      "image_url": "https://cdn4.telesco.pe/file/NJbjE3SWmQ8h3Msh_0TsjoDMMRm0ViEevX-i57ADMPs-La6aD4cTIyzti22FkSwMp-k0JPZ4Duq4Q95CtNp23sG_uNtufS3FBEq3tASnjompHHcQOV_AFehXaFivb9Hp_lI0VJ1iq-3hCUFTl17cZ9DN0_DtsAsCUjyRv0RfPEV92FYhDKbKQ2BMBubqldgauh9Sn-9ZeMaFw9GnXAiZ0KBlEUGpj56-0_mbyTQ88N-C7G3bVj48RXbZSBkStTHwtNzo-dhElX-fWC6g3xjzz0mIZOUl4YHtHsM7h9giMgZ-1BpdXlhfX0R6c5pBDXNi7DGeLrTEbJdDTlE_sMpL1w.jpg",
-      "posted_at": "2026-12-21T08:53:05+00:00",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/qXcN3Jew3DNmPYXkG5DLWXp3x-n5w2t3yS1ZvEqptoKQNlzGDARl2eAZD1V_kA3YyzlC1CSFThz6rx6eUAJCgYVqGNLYFOolI5_81Nq1WNAEDs9e63UBh74molqHWx7zvc9Zi6a7tvjE5nG5J8crFw-W67SH3_yfe7292jxdMiiK2J3g-zMTesCC8y5eriIeZHdBypaTesQf6e5agqXVk3AzcDYYygAIzMP9XBfruacwCGh2fzd25Lwl7ICe_NfHmytIYTj1JsvyTOnOnu3LP-RH2z949wVXgL9sxjRCpVj1I5Ai0vfDBVjhVsDUhAPj4QsDbuYtDRGBZ4MlKdm3CQ.jpg",
+      "posted_at": "2026-12-21T11:49:54+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-21T09:15:49.616Z",
       "coupon": null,
@@ -3460,7 +3460,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:45:53.545Z"
+      "added_at": "2026-12-21T11:50:55.388Z"
     },
     {
       "store": "AMAZON",
@@ -3468,7 +3468,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:45:57.148Z"
+      "added_at": "2026-12-21T11:50:58.773Z"
     },
     {
       "store": "Amazon",
@@ -3476,7 +3476,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:45:53.545Z"
+      "added_at": "2026-12-21T11:50:55.388Z"
     },
     {
       "store": "AMAZON",
@@ -3484,7 +3484,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:45:57.148Z"
+      "added_at": "2026-12-21T11:50:58.773Z"
     },
     {
       "store": "Amazon",
@@ -3492,7 +3492,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:45:57.148Z"
+      "added_at": "2026-12-21T11:50:58.773Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3500,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:45:57.148Z"
+      "added_at": "2026-12-21T11:50:58.773Z"
     }
   ]
 }
