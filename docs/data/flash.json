@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-21T17:35:52.109Z",
+  "updated_at": "2026-12-21T17:41:00.230Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Fast Flow Su Termos",
+      "url": "https://www.amazon.com.tr/dp/B0F5WYGR6B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3999,
+      "image_url": "https://cdn4.telesco.pe/file/V5icRR2ArmWlgYY5qCYgk81XYqDAPacBE1JOOJrJdAoPTwlYtsENU2uVSuxtWHCNdz69H0RRX_luU_PeiAC1Pm8GdNvWbgIrB-VI705KQCJxrsz9fEwTfrTiU7W7kV_JpM6nuWug8XFEBWJwd-Af5vFRVEFLtooM4zzy09FIPQBsUjnuTlKRfQ_lQ_jVYb7GlXbCN9SWEarocQZg77rM1lqSLLAL8n0IDAHHrAs1HONV8cWA19TT0If-ohG7qxDAtBB9encB3N9S-TSIxcb7mLukznAo6tIidTJDVElv_x1hTlIGnpJ6bcuZ1Jn1uU8IX0gVa66hDyLm6CYd0jPsLA.jpg",
+      "posted_at": "2026-12-21T17:36:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:40:57.201Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:41:00.220Z",
+          "price": 3999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Varol 2 Adet Boncuk Silikon Yastık 800gr/adet 50x70",
+      "url": "https://app.hb.biz/aGH9amsoXa8K",
+      "price": 337,
+      "image_url": "https://cdn4.telesco.pe/file/VZ5nPriUV1wPSfgQJZJs36aAd5OfQO7ccB5NEkYhKGQj1dIHcU_dRUNpm6-z5CHpG2aoQr108rj4c_QHGGOwcEjROHksaXi9ts45TOJ72MKV3M7r4pZGSoFTyOMxmbPOAee_aP29pDa61xvDGxsiVScrijCXMRwjgiOgMf0VoSXX1pPhIsYtOhqZZEQWgBmqYlUvZp-5cDqp9OXgfRo9gaheuM4SXIprnA-E5G_rARmDQmVSJ_bhREA-o_gQ2wTQj7g7MN-wc6Et4rOmzlLqdee8aNiFB-QXZfZhZgVXMFfxvKROHIXzHCnStH2P_JfKSRepyzGi6nWjKlP2ce4XrQ.jpg",
+      "posted_at": "2026-12-21T17:40:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:40:57.201Z",
+      "coupon": {
+        "code": "HUZUR200",
+        "text": "uygula - 2 adet ekle"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:41:00.220Z",
+          "price": 337
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221111056-04af52a4",
+      "price": 86,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221111056-04af52a4-k.jpg",
+      "posted_at": "2026-12-21T11:10:56+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:40:44.962Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:41:00.220Z",
+          "price": 86
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX ROCKADIA W Unisex Outdoor Ayakkabısı…",
@@ -1224,14 +1278,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T15:23:42.302Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:23:42.302Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:25:47.698Z",
           "price": 249
         },
@@ -1461,6 +1507,14 @@
         },
         {
           "at": "2026-12-21T17:35:52.101Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:41:00.220Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:41:00.220Z",
           "price": 230
         }
       ]
@@ -3698,57 +3752,6 @@
           "price": 66
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER ÜLKER Sade Çubuk Kraker 40 GR",
-      "url": "https://www.amazon.com.tr/dp/B00RFZUKJ4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 6.67,
-      "image_url": "https://cdn4.telesco.pe/file/I80eV1siZf9FgiIUIYlnrp1RkwbZL8M1bgmemdcrBWOk83DA7FMQ-jrOTH3SSsksshCkpbb83vNSupq8qQY_qQp-di2Gl_fE8fPymTJAfj3hl0PrLyHnJ_k7sxnd8ZsT-nFRaq5BxE8rYF4MKx02XM_f8eEBDTcO7EO2gG9jlPHDEteJQplAe76NGwmMKpHKH-hwgMRsaMdauln2RDegtYStPG7GneF0-M2tmLoStnTRcj-I1Am0nnn1UeXALdBTJDMNp-8E0Lp0DfrA4oiqcLRqOML-vYoBS65sc8DOmiQHO7MbmMjfLJvtfIIZPVi6jqY4_agJUV1DI-simjROEg.jpg",
-      "posted_at": "2026-12-21T08:48:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T08:50:48.289Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:50:51.296Z",
-          "price": 6.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Dubai Kadayıflı Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827D3DWR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66.63,
-      "image_url": "https://cdn4.telesco.pe/file/RORZN24vngiVcaaAvdJ8OL4-WH7LE2As1TjJ0gptPO08SpFqnUZ01QcH7OshQaXyw7Jyp-vbkLZ62DNwOx5oYgHYA0_eNpAYW_1irkp4FRhc-e4Y2hcMpC3nlCSeCxL83xJFTOsGqrQuCbMO4ChuinIuT-fgD2xNx2OQDOZlDh6aOpGViunzH1JvRgCOVJ8hx0Vk-3amJH3RowKEQUBWKpyy8oy3So1oFakztM0yKwBx1dlOsHYw9vJ3yYLSLyDX9dyuAvGP-A2QvHwq1jzRWJRovRhckPaApydvGmx0L-lPjM-G8iK8F-4yd4dUTKrvFGlVE4_ae7CA2m9V28Adlw.jpg",
-      "posted_at": "2026-12-21T08:48:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T08:50:48.289Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:50:51.296Z",
-          "price": 66.63
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Orkid Platinum Endişesiz Gece Paketi Gece Extra Plus…",
-      "url": "https://www.amazon.com.tr/dp/B0GTRHL361?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66,
-      "image_url": "https://cdn4.telesco.pe/file/h7iDwJ0J1wRMuaaazxuoRmzrovJjr4VzaAIJico3aJ-uVtalZHOcMh5-JaPr195rFJxzneZo9C51E1K3hQDxUgjhC77qwlTXoyR5C2SOdNOIUTH9i6Hd3jQhkBIs7ZIZxpJcRrnQb6N22AB464RbTyrsxg2WocDWvGozrdl_kv654SQeUgrIdraysTemimAyp0vPRVhkRXyq6WyHE-oagK7Zcy7DjxpmcudAemMPlCaHl3PqgRVumL0WeMT89WAqglnJTuag3oYcYMY0x5_s79vtVBmNh7X_ySja4DlPlu72o1ikXKipV1576NZhHjKVTJv3agvtpd2OVboKlOP0ZA.jpg",
-      "posted_at": "2026-12-21T08:31:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T08:35:42.885Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:35:45.897Z",
-          "price": 66
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3886,7 +3889,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:35:43.356Z"
+      "added_at": "2026-12-21T17:40:52.200Z"
     },
     {
       "store": "amazonozel",
@@ -3894,7 +3897,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:35:43.356Z"
+      "added_at": "2026-12-21T17:40:52.200Z"
     },
     {
       "store": "Amazon",
@@ -3910,7 +3913,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:35:49.089Z"
+      "added_at": "2026-12-21T17:40:57.201Z"
     }
   ]
 }
