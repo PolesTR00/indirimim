@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T14:46:28.009Z",
+  "updated_at": "2026-12-21T14:50:58.955Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA Men Erkek Stick Deodorant Black&White Invisible…",
+      "url": "https://www.amazon.com.tr/dp/B0BNJJX2D1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 106,
+      "image_url": "https://cdn4.telesco.pe/file/VFrwU7N5HXSgBxBzL46ZzC0B8XJ_CSZpyPHwUj2qrbWRn2ICa1uEON_Ldlz3tX8AkUAB_Sk4eCz_WEp4tGdGXQLA9_v3ycFpPVj5kvK0PED2kviJCFmFH85uGo4-LcpEov21Z3buN7BbF3VX4ziC1f758QW09RTj_whVxmbEJzvGuBgO-m9UiCzujD6m1UIfEETigBsv5JhEC00v0C_yUbzX8WLboNz0dA9Z0VQiAvYF7_P-VOpKOe6GXOGF7D8_F0Icw6HvDwXrILagrANvtaW_y4quxw1Bq0Zr0ZZIdHv2a6WHMUEDSSASvUxAiS_JD8Ed6gGtGPzW8FkrH8TjXg.jpg",
+      "posted_at": "2026-12-21T14:48:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T14:50:55.934Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:50:58.947Z",
+          "price": 106
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "3 Lt Teneke Soğuk Sıkım Natürel Sızma Zeytinyağı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221174811-0cd7c030",
+      "price": 183,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221174811-0cd7c030-k.jpg",
+      "posted_at": "2026-12-21T17:48:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T14:50:46.163Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T14:50:58.947Z",
+          "price": 183
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Çaykur Tiryaki 1000 Gr Çay 3 Adet",
@@ -3360,40 +3394,6 @@
           "price": 93.33
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
-      "url": "https://yakaladin.com/firsat.php?id=20261220000140-ac69332b",
-      "price": 575,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220000140-ac69332b-k.jpg",
-      "posted_at": "2026-12-20T00:01:40+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T03:10:42.174Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T03:10:52.195Z",
-          "price": 575
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Milka Spread Fındıklı Sürülebilir Çikolata Kreması 350…",
-      "url": "https://www.amazon.com.tr/dp/B0DFMK28TV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 133.27,
-      "image_url": "https://cdn4.telesco.pe/file/qkn417UTCWwg4FGKhWESmcbGGheVOuV_KyNXluGQLNq2nQP7lhvyUtRhU1lsZfeHP9yhf_9FQkPSscwY_GxdVmC7RfseXyA9Wq404K3YB8ZNsCejzLF16HN2QuFJNpMPVU5u8LM7UnN48EQjpxl3yiFPrULrPvc9sGXg2GXNb3pblgRghNJMhWCyHjzyd3NzOb8-dp8_Ss0rR24hxer0FGdkS6i5dVTA3ifzHFIMlUqN5iMtp7wlNoXhTM0W5SHky6dJ26weY9QZj96eCdd20HKuQhtYQObWFqA3iuUHoFdr68kqoZqizM4_j2D-XGzMGhdOgfaZQ9U_JPouW-ShBA.jpg",
-      "posted_at": "2026-12-21T02:59:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T03:01:50.511Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T03:01:53.524Z",
-          "price": 133.27
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3499,7 +3499,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:46:21.267Z"
+      "added_at": "2026-12-21T14:50:50.040Z"
     },
     {
       "store": "Hepsiburada",
@@ -3531,7 +3531,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:46:21.267Z"
+      "added_at": "2026-12-21T14:50:50.040Z"
     }
   ]
 }
