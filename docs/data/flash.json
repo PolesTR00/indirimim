@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T17:21:06.474Z",
+  "updated_at": "2026-12-21T17:26:26.138Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HTS7XH97?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2319,
+      "image_url": "https://cdn4.telesco.pe/file/m4W4jLRLs9WbhIuz3JvbLooIXr5JC4_9PWFm4GEMzXYwCg83LIqgfP6OEcgq5p3bRTndFaVnsQ_cTx5MxR8YuNn2SrRUgoMIQw6tdnMNSf_NdK9HA8CE6Aos4rKwwDCjTmZUZoVwtbqTjfw82QLa_HcgGe4j3G0XqtpqeaESRZgpVaE8GThwP5XViSVYkBDAcoUs9mdGkmsjMqeT6oCYjYDX8XrJka8RI27i8JngMu9PSzVs-Gi78azD4a03vt9vxPEs6fuYXzNkzWcr-rpQWMhKuvEVNgeccQ4EJBNLmuK5LyZuBUWGu45021S8AqV4gYmlf2aLNJP0tyw2UsN7qA.jpg",
+      "posted_at": "2026-12-21T17:24:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:26:23.120Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:26:26.133Z",
+          "price": 2319
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
@@ -1297,6 +1317,14 @@
         },
         {
           "at": "2026-12-21T17:21:06.468Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:26:26.133Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:26:26.133Z",
           "price": 230
         }
       ]
@@ -3699,23 +3727,6 @@
           "price": 3738
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home & Garden Easy Rotak 32-235 Çim Biçme…",
-      "url": "https://www.amazon.com.tr/dp/B0DN5Y8SRT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3738.51,
-      "image_url": "https://cdn4.telesco.pe/file/Oe2woBcexHfPKUoVQwRlB4aaQyUpA4paak86dGnbicU1yMlpiAjTZxpjkJ44AOZ9ir0foT6WRpldacsvKgFPpI67H28mts-9htAWWci2Wn1CVGd5-R_EU8LO81c9wtaC024jifkgw6loJADhtXXqVHAz7JfqMLFdp-r6hdCHwu5Qyi2A-kjHQptQfh8Cz1cUOIC1xQ8BHsdfVwuDz19L9csaK688i55_GTCtuc4qmYU7ZMx21Qt23dx19BNoK0V-QmJwz1DN_4S5CC05IBe7fl4cLip3acIaWfZzPiGvtg1_GxW_ZV7SMUqbOJX1wh7o-DjpBVDO99OWTaiPZQ9s7g.jpg",
-      "posted_at": "2026-12-21T07:24:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T07:25:39.759Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T07:25:42.768Z",
-          "price": 3738.51
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3853,7 +3864,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:20:56.583Z"
+      "added_at": "2026-12-21T17:26:19.614Z"
     },
     {
       "store": "amazonozel",
@@ -3861,7 +3872,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:20:56.583Z"
+      "added_at": "2026-12-21T17:26:19.614Z"
     },
     {
       "store": "Amazon",
@@ -3877,7 +3888,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:21:03.457Z"
+      "added_at": "2026-12-21T17:26:23.120Z"
     }
   ]
 }
