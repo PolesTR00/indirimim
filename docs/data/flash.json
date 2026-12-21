@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-21T16:40:59.882Z",
+  "updated_at": "2026-12-21T16:45:55.841Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Magly Manyetik Yapı Blokları",
+      "url": "https://app.hb.biz/AhJEmlPq4cSm",
+      "price": 1580,
+      "image_url": "https://cdn4.telesco.pe/file/Mw7KOBVq6sSVL5uxKHPPJcEzdY3A8fzsbDvsE6SEkZi_CylFDQZkmXdahjpXZL_sLC8mvU0mkf3mizI62qLqehBiwPmKjHe2oZGq-YPkFuYT5aK-VtxL-7xd7RARv1ZJMt5bRdMweQU1ZZPiw8VRXQFvlvkhJQOx0heoMmQYPr1tAqg5tw3us21DDtHyymq-1PYM2XribeRRSo-hyKRHaRrOpvMe19NvckaGhL0XkxsJCY1G8vyyU989PylhYqGCyTxR7V56yP3Pyj0U6ufBYYAJRGdO8iRYu8_a3j5ozGEzv5JUb2do8FheJA8gRtmVw8-35IZqtZ--NoniIW9_9Q.jpg",
+      "posted_at": "2026-12-21T16:41:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T16:45:52.828Z",
+      "coupon": {
+        "code": "MUTLU200",
+        "text": "kullanın Hepsiburada (Satıcı : Magly)"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T16:45:55.836Z",
+          "price": 1580
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Old Spice Whitewater Erkek Hediye Seti: Whitewater…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194521-dfdc3b81",
+      "price": 219,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194521-dfdc3b81-k.jpg",
+      "posted_at": "2026-12-21T19:45:21+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T16:45:44.832Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:45:55.836Z",
+          "price": 219
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194440-da976dae",
+      "price": 240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194440-da976dae-k.jpg",
+      "posted_at": "2026-12-21T19:44:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T16:45:44.832Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:45:55.836Z",
+          "price": 240
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Pantene Onaricı & Koruyucu Şampuan 800 ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194334-418b18a4",
+      "price": 213,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194334-418b18a4-k.jpg",
+      "posted_at": "2026-12-21T19:43:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T16:45:44.832Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:45:55.836Z",
+          "price": 213
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Omo Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194245-c07653b5",
+      "price": 150,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194245-c07653b5-k.jpg",
+      "posted_at": "2026-12-21T19:42:45+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T16:45:44.832Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T16:45:55.836Z",
+          "price": 150
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "LEGO Speed Champions Ferrari 499P 77261",
@@ -813,6 +901,14 @@
         },
         {
           "at": "2026-12-21T16:40:59.876Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T16:45:55.836Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T16:45:55.836Z",
           "price": 230
         }
       ]
@@ -3508,89 +3604,6 @@
           "price": 580.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Red Bull Enerji İçeceği Şekersiz 250 ML",
-      "url": "https://www.amazon.com.tr/dp/B088M22GFC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1178.58,
-      "image_url": "https://cdn4.telesco.pe/file/tH42Dr2sHMtrtPLN8bqY3_euB7SduaQnWob5iI9fvDArFIKwYJgJBNVroC22MFdN5I4MKyM6vecE997vKwIdEO0rxkJ8aFg0ufmsrWjtcgYDRjdSatGEBAlGFyA6V5Vyy4mslV2geJV44ouYvlVDbMR5B4NZffG6oOXFvu0wTrdnj6oSLaefF8AbpjLaeePXlRukwhxcuFgSP-JIzS4pVfc0gswnERWl-qJ5LfmuQ3nvkRmPfIck93tY1ZSJ51RQkpVdMyQ-P0FApO6BY1l6wb7okMXp3f0w_8sdzzu8p7p71n35qST4cfIP6b2_O-i1bEmzZky088noDkttAdHjHg.jpg",
-      "posted_at": "2026-12-21T06:18:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T06:20:55.753Z",
-          "price": 1178.58
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Red Bull Enerji İçeceği",
-      "url": "https://www.amazon.com.tr/dp/B01G7F3UGC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1235.99,
-      "image_url": "https://cdn4.telesco.pe/file/vJWuOCYjxgESPvcpunUINg_NkxuLFcPxF5TJ12O1R1GxbaRpG87PHFnLWfrsDOIUIBSS11UnJfJEOx0xcrf6ECsglpqTKlVIU0s25LW1z82DtMHd8ujjXHcPZQ8nwUXqv1vefR4TrDsF12uBL7U8z9YB7fCSPeYGfKcH6rRTi_T9dL-t9CCrpUrJtuWHUInfejTNUKOrr688k4h8_ImYSxocl6mdVMVA-evgbeE7gNzZo154R7faahLBE-uKSdujOU4LB88XSwFGdJtx-SOy_9y0-yk47psF08RUCur9XQhW3m7N_8dI5gY2C_e6KFV7V45vnMXFjrGacWCtD39j4g.jpg",
-      "posted_at": "2026-12-21T06:19:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T06:20:55.753Z",
-          "price": 1235.99
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pro Plan Pouch Okyanus Balıklı Yetişkin Kedi…",
-      "url": "https://www.amazon.com.tr/dp/B0CF1S3FFQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39.67,
-      "image_url": "https://cdn4.telesco.pe/file/fEBnp9JRBdzu6noZjRZqVJBhQ6QP7LXg6Rbyx0ZDZamAMHkQOmb4F6jb3bRQ5LtoWoIv41yYRcwSNxmv6YcqAX_N6X91tI-hVWgpHxAaYcXOv5e5ThXEkF0FtSTxLhM70u2EU0d6HJNdOrtlYTb1Q8jvbpFU3PORTRuzccdvYDvXiH4J6zu_tsMj_ytqlsHjKHk9PAUl33_CknRL1QlC0UAeAlLMbymcCWJnHLmims_hDXholIdkHn0bLKH0qOwWXOJKecrY9KXykKdhEb2gyXpOo0tK6z9GHn8Z7LSos4nGkDARhJ1AD-Hp-K4gSJnwrqa2B41pbFtMlEIBaoqt2w.jpg",
-      "posted_at": "2026-12-21T06:20:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T06:20:55.753Z",
-          "price": 39.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dijital Baskül Bluetooth Vücut Analizi",
-      "url": "https://yakaladin.com/firsat.php?id=20261220172534-65f08ddd",
-      "price": 284,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220172534-65f08ddd-k.jpg",
-      "posted_at": "2026-12-20T17:25:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:45:45.016Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:45:55.684Z",
-          "price": 284
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "En Uzun Geceye Özel Fırsatlar ve Kuponlar İçin Takipte…",
-      "url": "https://publicis.link/amzn-38063-w04bnhu",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/M2tdMhX1P6QJfcAWOKpV6kVRi0RDsbGsV7VGdUijykZiN3yUbqO31zwUK7OZA8k5J0ddStYRpq8ZPYv6DwPzP0UqLtdISwkHHGEJlTszeMigdSYE-cOet_ZJKTcDOxXGgeV4mm5cnjQnFkl6tfyTrTkm-_ZmHB8i9H3lum8zLanspaTZ-cpUUKIbZr_2r78y5S3MZ61fhlgyuJtphGUjpom_sCdoAeS6vnhTOoRdGqEZg1CspfwSyG8BKM_eShwj0huVhKqu3mP35teRjhisbaxYIdJ-PML31JggiqNT7-aNfeYO7_h3EtAtqhUQSt6HL_imRDVlRj3Z9MSLrCKSjQ.jpg",
-      "posted_at": "2026-12-20T11:43:46+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T04:40:45.692Z",
-      "coupon": {
-        "code": null,
-        "text": "Özel Fırsatlar ve Kuponlar İçin Takipte"
-      },
-      "history": []
     }
   ],
   "coupons": [
@@ -3728,7 +3741,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T16:40:53.450Z"
+      "added_at": "2026-12-21T16:45:49.228Z"
     },
     {
       "store": "amazonozel",
@@ -3736,7 +3749,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T16:40:53.450Z"
+      "added_at": "2026-12-21T16:45:49.228Z"
     },
     {
       "store": "Amazon",
@@ -3744,7 +3757,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T16:40:56.864Z"
+      "added_at": "2026-12-21T16:45:52.828Z"
     }
   ]
 }
