@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T12:25:46.633Z",
+  "updated_at": "2026-12-21T12:28:46.954Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Peros 3 L Sıvı Çam Det. Bakım Siyahlar",
+      "url": "https://app.hb.biz/DbczxrOFZDJR",
+      "price": 135,
+      "image_url": "https://cdn4.telesco.pe/file/FGC94By_rYwv4Re4bQ4VQFlMDVS1r8r6iifBibcFxieUhOBL6h8T9aJue4TWeQUDhoYi6h-u4RLsjrjoVF-cBiPCCjGcK0cMldvrGMi9gm3sgSsPDQE7p91v8P3MFkYeSnIkoeGtveSqUS2NTCWra3bIisIsG3PFCkyStvQgMLzUrNnFc5CM9v1VrEp72FqUB-mdWWH3vCPfKDCtu-ZYduUO4_p81LQZywE40S_GpheX7LS4jSJA0ROzEbuZTAgtSlZh605ffveuKe5DiPee85onbugtodfUh0UyWSdYq3B2iHLYLHc6DxyEQ6ARqhK04ZYjfMEwl-C3jLgPgwZ0GA.jpg",
+      "posted_at": "2026-12-21T12:27:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:28:43.938Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T12:28:46.949Z",
+          "price": 135
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Merrell Morphlite erkek parkur koşu ayakkabısı",
@@ -3370,23 +3390,6 @@
           "price": 60
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Luis Bien Organik Aktif Karbonlu Diş Beyazlatıcı Macun…",
-      "url": "https://onual.com/urun/luis-bien-organik-aktif-karbonlu-dis-beyazlatici-macun-75-ml-x-2-adet-p-2903549",
-      "price": 165,
-      "image_url": "https://cdn.dsmcdn.com/ty2034/prod/QC_ENRICHMENT/20261125/13/8a4aaf8c-ff14-36c0-a466-72993f760e0e/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-20T21:57:55.882Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:57:55.882Z",
-          "price": 165
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3460,7 +3463,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:25:38.632Z"
+      "added_at": "2026-12-21T12:28:40.580Z"
     },
     {
       "store": "AMAZON",
@@ -3476,7 +3479,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:25:38.632Z"
+      "added_at": "2026-12-21T12:28:40.580Z"
     },
     {
       "store": "AMAZON",
@@ -3492,7 +3495,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:25:38.632Z"
+      "added_at": "2026-12-21T12:28:40.580Z"
     },
     {
       "store": "Hepsiburada",
@@ -3500,7 +3503,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:25:43.620Z"
+      "added_at": "2026-12-21T12:28:43.938Z"
     },
     {
       "store": "Amazon",
@@ -3508,7 +3511,7 @@
       "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:25:43.620Z"
+      "added_at": "2026-12-21T12:28:43.938Z"
     }
   ]
 }
