@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:37:49.032Z",
+  "updated_at": "2026-12-21T22:40:57.203Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -699,7 +699,7 @@
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
       "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13111,
+      "price": 13861,
       "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
       "posted_at": null,
       "source": "onual",
@@ -757,6 +757,10 @@
         {
           "at": "2026-12-21T22:37:49.032Z",
           "price": 13111
+        },
+        {
+          "at": "2026-12-21T22:40:57.195Z",
+          "price": 13861
         }
       ]
     },
@@ -1046,67 +1050,6 @@
         {
           "at": "2026-12-21T22:07:52.535Z",
           "price": 43
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
-      "url": "https://onual.com/urun/philips-3300-serisi-tam-otomatik-espresso-makinesi-lattego-sut-sistemi-p-2904628",
-      "price": 13861,
-      "image_url": "https://m.media-amazon.com/images/I/61bPWkyrHHL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 13111
-        },
-        {
-          "at": "2026-12-21T22:10:58.112Z",
-          "price": 13861
-        },
-        {
-          "at": "2026-12-21T22:12:48.820Z",
-          "price": 13111
-        },
-        {
-          "at": "2026-12-21T22:15:53.501Z",
-          "price": 13861
-        },
-        {
-          "at": "2026-12-21T22:17:55.864Z",
-          "price": 13111
-        },
-        {
-          "at": "2026-12-21T22:20:49.920Z",
-          "price": 13861
-        },
-        {
-          "at": "2026-12-21T22:22:48.545Z",
-          "price": 13111
-        },
-        {
-          "at": "2026-12-21T22:26:20.151Z",
-          "price": 13861
-        },
-        {
-          "at": "2026-12-21T22:27:48.871Z",
-          "price": 13111
-        },
-        {
-          "at": "2026-12-21T22:31:11.280Z",
-          "price": 13861
-        },
-        {
-          "at": "2026-12-21T22:32:49.423Z",
-          "price": 13111
-        },
-        {
-          "at": "2026-12-21T22:35:44.624Z",
-          "price": 13861
         }
       ]
     },
@@ -4001,7 +3944,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T22:35:38.379Z"
+      "added_at": "2026-12-21T22:40:50.954Z"
     },
     {
       "store": "Amazon",
@@ -4009,7 +3952,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T22:35:38.379Z"
+      "added_at": "2026-12-21T22:40:50.954Z"
     },
     {
       "store": "AMAZON",
@@ -4017,7 +3960,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:35:41.610Z"
+      "added_at": "2026-12-21T22:40:54.180Z"
     },
     {
       "store": "N11",
@@ -4025,7 +3968,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:35:41.610Z"
+      "added_at": "2026-12-21T22:40:54.180Z"
     },
     {
       "store": "N11",
@@ -4033,7 +3976,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:35:41.610Z"
+      "added_at": "2026-12-21T22:40:54.180Z"
     },
     {
       "store": "Amazon",
@@ -4041,7 +3984,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T22:35:41.610Z"
+      "added_at": "2026-12-21T22:40:54.180Z"
     }
   ]
 }
