@@ -1,6 +1,149 @@
 {
-  "updated_at": "2026-12-21T15:05:50.680Z",
+  "updated_at": "2026-12-21T15:10:59.606Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Lumea 9900 Serisi BRI951/03 IPL Tüy Alma",
+      "url": "https://www.amazon.com.tr/dp/B0G4D99ZFF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 15669,
+      "image_url": "https://cdn4.telesco.pe/file/iecVuUNR1J57LRtxjaIxZ2SKSoziA7pKZhVeH7XQuBGCciReLR-w2a7V7Yf38ALUb61n2RwEAaAKDMFLDVkfFcrbewgeoyJkyQdXHOhvRfrplfREyr6B5Dc5Gn-NndanA4Jb_lW5sCb24Hkto5cc4RtR3oYHSJ78oZHze5rLqjlG_Gpsa_LG3w9x7hkGp4iZ5H0rts4jKCh1OR17hkI2Ljvxv3CmL45BLeqehvYzC2EpA8oIq4mhjQ7P4aYKXIELWSkvk3-EkkbgRMUqPRvSWwEpwf7h1-yMUuWw2cdmjbm8g8UcSkIETJW1JcnCFvT812BrQjNwWKirUWDHZn3Isg.jpg",
+      "posted_at": "2026-12-21T15:08:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:10:56.590Z",
+      "coupon": {
+        "code": "BAKIM2000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:10:59.600Z",
+          "price": 15669
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B AquaCare Series 4 Ağız Duşu",
+      "url": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2899,
+      "image_url": "https://cdn4.telesco.pe/file/l2ka-H021L3olQLmf5U6qNa7LQGOl05G8mBt3bf1MMyoPveZnUXj0YiTI0-IofrGNbGWkj58sUnR9NVbIp6rGDfGsliRZnCFAC0EtAVz-HSlFoMvtA6EooSCm6agrJO0f1HI4Vr1d5-fLA_EV59V1uvhAVw-RP4Mz-9_R3QkSSMThWM8rHdklQZsx23bUbzlfcF9wZXb-b4BtK9IaWwhLsHUVhxuPTfQ2sOlKUxiXCrUKyA_rIh3pmp6b1cDAJnLzq_gzXznFwbncWNn1lMwMnwHRrdWHI0uKuj2TtZjVbspE2SDQqH--_ruuksh0nY2Ox9J6ez93nfl0Nq4YJGUuA.jpg",
+      "posted_at": "2026-12-21T15:08:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:10:56.590Z",
+      "coupon": {
+        "code": "GUZEL300",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:10:59.600Z",
+          "price": 2899
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bepanthol Derma Yoğun Nemlendirici Günlük Vücut Losyonu",
+      "url": "https://www.amazon.com.tr/dp/B09GDMD537?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/sR4TlNedZCsjDJL9sgATqzi7lmRc3XHoUfp07eizn6hlzq2p_7GY3v6n4uuv7JsTd7NZnCevEBBcRoa-EYQO6JadYp0iHhdoZesB4sKH_mMaqhCnMfySwNkmvDuTZ94v3aE5qO7-BfOTYO5IKN1tt6K-n2mifeDJXG1-60xfrAT74l59MvPsCCBeeVp7NTx5kmQQxKFheQTlMNYRfXKSETUlJ-b6cx6PphvHHoXjsWTK_g38GrIlDWxlmyUQ3bfRjr78u879diqT_sDB8PCln6NPCpPgTxYAWzGkf569DufJ6axpo4o24Im-o-Xm35hvtQg6FsyviiIJpq2242Nl6Q.jpg",
+      "posted_at": "2026-12-21T15:09:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:10:56.590Z",
+      "coupon": {
+        "code": "GUZEL300",
+        "text": "Kupon"
+      },
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "NIVEA Kadın Roll On Deodorant Black & White Invisible…",
+      "url": "https://www.amazon.com.tr/dp/B07MJC7XTD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 84,
+      "image_url": "https://cdn4.telesco.pe/file/nAjO53SFAX3d8apW1o7WPC9zsJaWtJ8rvCrrn0DwCZXnmivKy9t_3ifVn1jvKolwcQSbtxkkSMBEupZ9ATQtyGd4lRShX_nXehIgl9RTSmeaUnSgALEGjYLBhOmZu4SrH18q6tNul5grRUu07FwCOcbp8wTv4Cx4lZftOXnOCQoBSzVJstg-dtQnlJVqfuaNyAM1OuTBYulWbAWIpLVVTM5DQ_zDKqTsLo6bDcmO1YVtQEBeiCcv0Le3sliAsuzjnSco5TbrEqtbc2_nO4coTnyTDfClSKhIDAx6s5VtdFYmobYfhxucu2ttFv10iEfbeRIoFXTHoYFwTc44qDFunw.jpg",
+      "posted_at": "2026-12-21T15:10:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T15:10:56.590Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T15:10:59.600Z",
+          "price": 84
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
+      "url": "http://ECAM292.81.SB/",
+      "price": 21499,
+      "image_url": "https://cdn4.telesco.pe/file/EtcTnP9SF7l6Wqabq3OV36K5ZG2L0tQtmk4ZDX925AItOvR1dwu3HuiDqW_54DxJAiRdnyYg7bYSZNpQWxF_-ubYwFn7WBXhgoIFPeVzMr51gwDIUKyT15MIz6TWjGWrSiqi0RY3PiZfRBGfVRkYn74-16S0uQqLTE3IUfByGkaddnivqdXM7X168DcP8KcyxNYQ00g8CkXpvaUZTpms8Fa4bdzIPHi2As4IqxIW0SDKTI9kYyT5kpFy-x_vWKTPk7uIUx0hDQ5hrqIPBKj1VNbL4VczhZV-G0gn2zhJ-MfY43kAhX1J1MVy4h9b4g6IKObL1RW0lRaMtKIbZbZxmw.jpg",
+      "posted_at": "2026-12-21T15:06:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T15:10:53.019Z",
+      "coupon": {
+        "code": "KAHVE1500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T15:10:59.600Z",
+          "price": 21499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180851-b08de893",
+      "price": 15669,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180851-b08de893-k.jpg",
+      "posted_at": "2026-12-21T18:08:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T15:10:48.702Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T15:10:59.600Z",
+          "price": 15669
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180806-e954ebb9",
+      "price": 21499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180806-e954ebb9-k.jpg",
+      "posted_at": "2026-12-21T18:08:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T15:10:48.702Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T15:10:59.600Z",
+          "price": 21499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180630-af27be48",
+      "price": 961,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180630-af27be48-k.jpg",
+      "posted_at": "2026-12-21T18:06:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T15:10:48.702Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T15:10:59.600Z",
+          "price": 961
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Extra Dem Dökme Çay",
@@ -3285,132 +3428,6 @@
           "price": 133
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tudors Erkek Relax Fit Rahat Kesim Çift Cep Denim…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220122755-5749047c",
-      "price": 637,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220122755-5749047c-k.jpg",
-      "posted_at": "2026-12-20T12:27:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 637
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Casio Erkek Kol Saati Oval Kasa Çelik",
-      "url": "https://yakaladin.com/firsat.php?id=20261220122217-9d336cc6",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220122217-9d336cc6-k.jpg",
-      "posted_at": "2026-12-20T12:22:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Pirge Ecco Şef Baba Bıçak Seti 35175 Paslanmaz Çelik 3…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220121951-15ab78e9",
-      "price": 875,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220121951-15ab78e9-k.jpg",
-      "posted_at": "2026-12-20T12:19:51+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 875
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "L'Oréal Paris Elseve Colorvive Renk Koruyucu Bakım…",
-      "url": "https://www.amazon.com.tr/dp/B07L7RM525?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 79.29,
-      "image_url": "https://cdn4.telesco.pe/file/B6JjZsMvSnECvzkv8CdgsU6QKMQXX9erz1X74hwLHQeGVGGUo1u5mNxlS72OpPRgZam6W-5BQ7X0KK6dn9JS3sW5XwcpUTecutMqiyYuIWIukderLTZ8S8bh942CwT_h182uAiXGik-MDCZskC7UTMdDatabWWF_yxWFJem8qxXITrdwlpq5gL86YkRyD-fdBs5lqcrShp5wVG-J41Z_kc1fjquzQjWgmS5VL4T3JJ141MmxGneEZcJUu7r8NT9cQbSCSbOKZy0i4OjbAh0V-m1yu7yiu4XFtw2z4GkiDLn2-1dGetDTBZ7BjvwL-I0bgSWgHRKIFHYiQ4-4XRfYOw.jpg",
-      "posted_at": "2026-12-21T04:25:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T04:31:18.070Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:31:21.082Z",
-          "price": 79.29
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Yüz Yıkama Köpüğü Yatıştırıcı 150 ml",
-      "url": "https://www.amazon.com.tr/dp/B07HS2VPV9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 80,
-      "image_url": "https://cdn4.telesco.pe/file/Ue6Pq1zMGu2icjBhRYfdL64uaTtgoe2gbeUkh6kD29s_5MYMO_7ZeJeREyJZe7HRJhpHym_3lLq-WY8D6xX-uGGe9yU352FS8E9dp6kon9vVCBFs_JDoKhZTjh-Tu2sk0a-QWWlycNlXEnGXaLPRDreKXLgPYp-bjqOAmMSFm8p6TyaBJf6XOkims92UyxWDJWkv8DnKHQaQJZjKWwgSWDAKozhubXDIx6h_JRjnl5lB001ktJt30O97D60E8i193PG8Wy1faqFyMhyj9FvyMcz8X2fSmCCX3oRCTrq2iUSQ9ZmH4tmBOtQYQ3IKmLrA0A2VheSfYeUdnsT5ELRh6A.jpg",
-      "posted_at": "2026-12-21T04:25:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T04:31:18.070Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:31:21.082Z",
-          "price": 80
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "North Bayou NB F80 17-32\" LCD/LED Monitor Mount…",
-      "url": "https://www.amazon.com.tr/dp/B01AI2YGK4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 899,
-      "image_url": "https://cdn4.telesco.pe/file/Ry7i4Mcdeltm34ORJJd6D2-OLSYd-xeEisQjur_Eol9qYHNhfnNh156edv3KK0lXTRuHj4O2We9Acs1DZW7a6Q7yLECsqpGcnadiVA6rfOJGmVAJNJS48jfSkx_eBlSRJU7Ao0kGzdGpwTmQk0XwfDDkBaHRZ2W9GIpC-ghF1F-oxFItHkmkQw4pFubQ2dv4QTpiWdpMvk1CVBb3jDQhEx0IVwSH5-qOTiFOk-GxJHxC-aDZ-S2A5YRjYzlHcInkVON2oJwSvDBu17qzK69NxZjSNx1ZS_HWJNVSBMZ2MOTM0boT3FCED6J16Q5MjCmVfyFfMzAbdqjqjXMG3hYMmA.jpg",
-      "posted_at": "2026-12-18T21:24:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T04:31:14.688Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:31:21.082Z",
-          "price": 899
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Pro 3D White Advanced Luxe Glamorous White Diş…",
-      "url": "https://www.amazon.com.tr/dp/B0D4F6523X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 53,
-      "image_url": "https://cdn4.telesco.pe/file/NUipZiUx3wXLJrSrudZspGRP_WJ9ZD9FwsSdCZpEq6NfJkgd1Ho9WgSxWhD-YhqWH-IsOQAjqCP95_ldBh6AH8rE9HMCdrEppkathyYPpcU5TZD4zbMCAH3s8-Qq53CgKd8iyHI1mhBu6a1JBoOkJM_2Yjh3WzZfFqa6YkSN1YzdDZqmGiR74I96P_J-tzUxltEJk9G41lr4qT6CNQBmGEbc6Bj4J1QGcPB7wishaDSnRN58ACKdaByhBwORemBWFAXze0C9_ijICsVH2YIZpXMQpfwbV_1y7SaChJ8AuKho3HzaFR8_0eXtqdxYvaqbC9uHdB2HOz5acDxhpJ1mMA.jpg",
-      "posted_at": "2026-12-20T08:46:13+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T04:31:14.688Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:31:21.082Z",
-          "price": 53
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kral Socks 12 Çift Erkek Lambswool Termal Kışlık Çorap",
-      "url": "https://yakaladin.com/firsat.php?id=20261220120401-60f87b43",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220120401-60f87b43-k.jpg",
-      "posted_at": "2026-12-20T12:04:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:31:10.329Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3548,7 +3565,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:05:44.254Z"
+      "added_at": "2026-12-21T15:10:53.019Z"
     },
     {
       "store": "amazonozel",
@@ -3556,7 +3573,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:05:44.254Z"
+      "added_at": "2026-12-21T15:10:53.019Z"
     },
     {
       "store": "Amazon",
@@ -3564,7 +3581,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:05:47.659Z"
+      "added_at": "2026-12-21T15:10:56.590Z"
     }
   ]
 }
