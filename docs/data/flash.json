@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T12:01:23.267Z",
+  "updated_at": "2026-12-21T12:05:49.140Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Elidor Superblend Saç Bakım Şampuanı Güçlü ve Parlak E…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221150348-f28c3992",
+      "price": 104,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221150348-f28c3992-k.jpg",
+      "posted_at": "2026-12-21T15:03:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T12:05:38.574Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T12:05:49.133Z",
+          "price": 104
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson Big Ball Turbine Kablolu Süpürge Turbo Başlık…",
+      "url": "https://yakaladin.com/firsat.php?id=20261220210957-d5db0a67",
+      "price": 12849,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220210957-d5db0a67-k.jpg",
+      "posted_at": "2026-12-20T21:09:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T12:05:38.574Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T12:05:49.133Z",
+          "price": 12849
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Adidas Terrex Hıkster Lt Unisex Outdoor Ayakkabısı…",
@@ -3339,60 +3373,6 @@
           "price": 1387
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
-      "url": "https://www.amazon.com.tr/dp/B0DT9VRHPT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 199.2,
-      "image_url": "https://cdn4.telesco.pe/file/PRAZGG0pWwCKTOWrWsjsWGhXr76S0_nl2nqW35JAmt2KfUNcLd2agddd2PYa1sK9Pon8IrmCF_3Mg9za0qgOt6tOmeEHq09SbEa19sWjV00QEdBDLvMfEKg2X6AX-fgKDaCZVFAXlUjgfUnFexmv9MuNqIK8VrZl1nJGmkhA6rcIPbb5qaknf-JTlVi-AjK_zqY8O5mSx10CSHgUdCs3TkeBdHIm7MoLCQC0ZAlZ6wkkOS52Kvqo9UMJnM1hSp6NkMZVD3GDkO4RfyuKP51sSF2wewyanop6MlnkVO60cGA80XBngnsS7KKQdW6WM0-a74B7lCmZPBuS-rq0EFbqVQ.jpg",
-      "posted_at": "2026-12-20T18:31:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T18:35:41.421Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T18:35:44.432Z",
-          "price": 199.2
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Diş Macunu Diş Eti Bakımı Derinlemesine…",
-      "url": "https://www.amazon.com.tr/dp/B097JV4G2S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 52.67,
-      "image_url": "https://cdn4.telesco.pe/file/EMCWbXc_RPRaVpuN7RS-No5WMzfLx6Lj0pXtohyVwETyGQVh9UNVFRXFO1XQSMfVos7VJbWWCONtNRJWRQNSEz3__xhPSJjZI0dHPNNjHQOYOW4vlwxo8XRR8LMd1p8qs-cXlvUISMPuIg2KdF1eyNnSWC9hcBeKjMegdUnX8qoe9kKY2P8dX7XPvFeQzSRQQOlQeyznXpAKq3t13o1xovkbyD9v3eFK9UOT2LF4iNjMViZO0k09pFsHXfE7TLZaQNH_7-0QHIUVvYlimzFClzrz80z24sdhvXm5zd7GQE-DRUFePInR6KIcAx1eP4hYOiB9OFIgSs1V4RalUpC5cg.jpg",
-      "posted_at": "2026-12-21T04:18:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T18:35:41.421Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T18:35:44.432Z",
-          "price": 63.2
-        },
-        {
-          "at": "2026-12-21T04:15:51.739Z",
-          "price": 52.67
-        },
-        {
-          "at": "2026-12-21T04:20:52.498Z",
-          "price": 63.2
-        },
-        {
-          "at": "2026-12-21T04:20:52.498Z",
-          "price": 52.67
-        },
-        {
-          "at": "2026-12-21T04:23:17.335Z",
-          "price": 63.2
-        },
-        {
-          "at": "2026-12-21T04:23:17.335Z",
-          "price": 52.67
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3466,7 +3446,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:01:16.819Z"
+      "added_at": "2026-12-21T12:05:42.485Z"
     },
     {
       "store": "AMAZON",
@@ -3482,7 +3462,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:01:16.819Z"
+      "added_at": "2026-12-21T12:05:42.485Z"
     },
     {
       "store": "AMAZON",
@@ -3490,7 +3470,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:01:20.251Z"
+      "added_at": "2026-12-21T12:05:46.121Z"
     },
     {
       "store": "Amazon",
@@ -3498,7 +3478,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:01:20.251Z"
+      "added_at": "2026-12-21T12:05:46.121Z"
     },
     {
       "store": "Hepsiburada",
@@ -3506,7 +3486,15 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:01:20.251Z"
+      "added_at": "2026-12-21T12:05:46.121Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "STIL500",
+      "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:05:46.121Z"
     }
   ]
 }
