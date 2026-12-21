@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T19:40:53.952Z",
+  "updated_at": "2026-12-21T19:46:21.018Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Caso 1879 Hw 660 Sıcak Su Dispanseri",
+      "url": "https://yakaladin.com/firsat.php?id=20261221224515-ce07a4ac",
+      "price": 10999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221224515-ce07a4ac-k.jpg",
+      "posted_at": "2026-12-21T22:45:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T19:46:10.034Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T19:46:21.013Z",
+          "price": 10999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Braun Silk-ÉPil 9 Flex 9-030 3D Epilatör",
+      "url": "https://yakaladin.com/firsat.php?id=20261221224056-2d59fc57",
+      "price": 6126,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221224056-2d59fc57-k.jpg",
+      "posted_at": "2026-12-21T22:40:56+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T19:46:10.034Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T19:46:21.013Z",
+          "price": 6126
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Dankek Kakaolu Baton Kek",
@@ -3730,46 +3764,6 @@
           "price": 576
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Bitter Dolgulu Çikolata 300gr",
-      "url": "https://app.hb.biz/T2UXCOphk8SS",
-      "price": 161,
-      "image_url": "https://cdn4.telesco.pe/file/mN-nSNbZAsfOWy1rSCA2an9kLrXao_k2AHP5XhtI3Zh-TTKD8GN6-2Q49fN-vniO64HroTyoYT3Inv1szb4gpsvCffPATPnT554Ay8CqG2EoyGuLeq0PpSdCU2XlUNlJzxKPmWkYALGTNPpbO72mVRiP5tH1uaXgJUrWcETRfAUAPAXwDdw9MBiaagjcPA4MP6I2oxj4hRy52yL6Aw_gkiDhnmJOocT3Rbpie-QzUnAabjlYNgvmbQaKEDneyF6_R9tVQvvgD3U-NvnokleVKKatZPS0ygIxXBryz1y_FDsxBuVBanjvdckndovsgdqmhrqIuVDU_j1BPRGwS9Hy_w.jpg",
-      "posted_at": "2026-12-21T10:59:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:01:17.992Z",
-      "coupon": {
-        "code": "YESCHEF100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T11:01:21.002Z",
-          "price": 161
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Sütlü Dolgulu Çikolata 300gr",
-      "url": "https://app.hb.biz/fAYIhX4APFI2",
-      "price": 161,
-      "image_url": "https://cdn4.telesco.pe/file/d1ll95Js8qHA3Q8F-cWwBOOBN2KZIkkmS_uut85w_ptG-U2dayMA3bANJHRrZ3pwOsP27lKN5JlmVspj5In0pDrUXSh2K1bVCV3v0xqMlL7JqNT6nSlsV2XsdWMOOLk0WTMdbscjjNfKgva92c2mH8VKACseQpl-MOilsxns2mCf9sZLBRw75u0yt3KBaz9Xt5cd3nJ01phpppZ_l6wq8CtxGadcf4eCHYAL3yDXH-dfV8YCA09inYhAV8a0vRszn4Yk8czEbhmeUmlx9TrB_ZhOrTYmLVLUH8lCUhGv3-GNB_urRR3V0fN8PsiGNkZYP2fuh9jeCyFghuWL7XiTzA.jpg",
-      "posted_at": "2026-12-21T11:00:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:01:17.992Z",
-      "coupon": {
-        "code": "YESCHEF100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T11:01:21.002Z",
-          "price": 161
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3931,7 +3925,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T19:40:46.701Z"
+      "added_at": "2026-12-21T19:46:14.271Z"
     },
     {
       "store": "Amazon",
@@ -3939,7 +3933,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:40:50.938Z"
+      "added_at": "2026-12-21T19:46:18.001Z"
     },
     {
       "store": "AMAZON",
@@ -3947,7 +3941,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:40:50.938Z"
+      "added_at": "2026-12-21T19:46:18.001Z"
     },
     {
       "store": "N11",
@@ -3955,7 +3949,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:40:50.938Z"
+      "added_at": "2026-12-21T19:46:18.001Z"
     },
     {
       "store": "N11",
@@ -3963,7 +3957,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:40:50.938Z"
+      "added_at": "2026-12-21T19:46:18.001Z"
     },
     {
       "store": "Amazon",
@@ -3971,7 +3965,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:40:50.938Z"
+      "added_at": "2026-12-21T19:46:18.001Z"
     }
   ]
 }
