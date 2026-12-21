@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T08:21:02.711Z",
+  "updated_at": "2026-12-21T08:26:29.928Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Napoliten 33 gr",
+      "url": "https://www.amazon.com.tr/dp/B07FTKKZKR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29.97,
+      "image_url": "https://cdn4.telesco.pe/file/JozlA5irrYjVxXOuyhj9KyMnjNrZ_UARNcB0fxNM4IHOTcevV0GBgFbxtbw8gvGfLpuuinSsR36V9UDHVtOQwNaS6etLy1dh7JfunCWugEC6pDKNWPKWVm3GRqppHOCCMHtWh4EUm5FsjUlysFARCQrCQtM4HA7-NHDbfBg03_o2tPNB2vIGEXY_vX7ejI-piB4L7gbLh0ERdcKIDoS0kpdnBWae9sbU_Iqg9uEOhznbynqnBZ9QJ9Sqh5Jt5XcRWe1vJExk3LGJ81esWhl4AuXwFe9maHBuQ3YP4SgiXgw9w8XA-y42VUapBO3DXmWmJI5Wd2i0qWavLZYCEEzlcQ.jpg",
+      "posted_at": "2026-12-21T08:25:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T08:26:26.911Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T08:26:29.923Z",
+          "price": 29.97
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Titanium Hassas Ciltlere özel SİR Ağda Seti",
@@ -3384,23 +3401,6 @@
           "price": 849
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak Antep Fıstıklı Sütlü Çikolata Stick",
-      "url": "https://www.amazon.com.tr/dp/B0BYDKSCF3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 269.92,
-      "image_url": "https://cdn4.telesco.pe/file/q4nwFFn0swCFjxbEeMuC0HXX-8sH32tPr78T7woCtYh8S1N9T6o88QFWZMM_oGxkepcmTpSZ2bk9pZ_Lg2iv4J6EdDJ81TncpRTa_djnKWy5Mldk_E18DjzYGpmPeO9dXDjAeKhaMm9qvvfxpyTIuuTE9aIuwTix5hnuXHQATAEZ2nWXnvvbfTmSX1O_wvbBiUMJSqpWgswfcPH7NDWHU3ypmPPHJz1Fx4HkDd1zU7x2khTdX6dnh-17-Ewnz_Gl2onSAKFO8hxi0j5Hz4Gkcf2ZbUx4TTwuAf0CHkjOcV9UHHt24ubZJo4W2VwVvYjdiQjXK3xt_3WSMRFtghVyBA.jpg",
-      "posted_at": "2026-12-20T15:21:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:25:42.381Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:25:45.395Z",
-          "price": 269.92
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3426,7 +3426,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:20:56.256Z"
+      "added_at": "2026-12-21T08:26:23.482Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3442,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:20:56.256Z"
+      "added_at": "2026-12-21T08:26:23.482Z"
     },
     {
       "store": "Amazon",
@@ -3450,7 +3450,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:20:56.256Z"
+      "added_at": "2026-12-21T08:26:23.482Z"
     },
     {
       "store": "Amazon",
