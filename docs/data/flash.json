@@ -1,6 +1,75 @@
 {
-  "updated_at": "2026-12-21T12:10:59.490Z",
+  "updated_at": "2026-12-21T12:15:57.667Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX HIKSTER LT Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HTRXJ9Y9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2595,
+      "image_url": "https://cdn4.telesco.pe/file/gM_sUABxx6wYzf2HfhEi6nibsUKUCbY59YWGRg3iliY7P11Miuz2E_XGAxY-mkY0Pkhh-xX_l67X6i6ofyKwHwMz9Vdp356BoEIDF5i_FWzyGUA_6KFAeC7_-kyJ4qhk2Nfm_YvQ6QfB39pppdEgc4xSLJSDzk015Xu6a-0BOiQF5tMQE-7Ao9fAKvZSGuZlWhl2S4abAzcQPEX4R8YWNwvxvAxR7wxugZkM0IdSKQu8wtDB70KZdWwrJseqYipJ2gxcRK2MWGvFaRC-ASSG8PEakozMIz48ctaqnm0Fow19ogVAYd08GXY2RCzJrbpdPz9VaH7b_A66p0TMHKaJEQ.jpg",
+      "posted_at": "2026-12-21T12:12:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:15:54.654Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T12:15:57.662Z",
+          "price": 2595
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Atelier Rebul İstanbul Çubuklu Oda Kokusu 120 ml",
+      "url": "https://www.amazon.com.tr/dp/B07NNMN6Z8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1775,
+      "image_url": "https://cdn4.telesco.pe/file/VK0WqD9n2hfphttZLXG65jR48XiYbR8hpRul0uqgfgVgidGy8R0JiG0z_EPaHQL93JgOkqnJ-Qjr5oUpTx-sYvYJUhWzA68D1vj-hWsF2ds_FaIkIG7PMWNm3xJ1Ax35Pa2zu19stuGLuVfY9JhZDja2N9mFPJC6zyh6x0d_CMjW6tRtCQryfY5jnXPKA-dm3T0EeHIvQkFdFDBGks0shOfesHStKGQjPbBgN01EMw3OppePuOIaH-0Fpxh2NXHgR9ZYMjCkpfwDy71oEVkFyuNzQJJ5Xn8YpOA0FscrSFHDvdbsuWZFArtL8cH9fsQLcrVb5Y5IzcpJMr8GagUtVQ.jpg",
+      "posted_at": "2026-12-21T12:13:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:15:54.654Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT! KAMPANYA: Kupon ile 200"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T12:15:57.662Z",
+          "price": 1775
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Ülker Haylayf Kremalı Bisküvi 3x84 G",
+      "url": "https://www.amazon.com.tr/dp/B08278PKFF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66.92,
+      "image_url": "https://cdn4.telesco.pe/file/snMppylqW3zs63Q6kSnXgrFRBxbx9oCgRvMfe74MJ6JyKE2GBKi_fDFj7wDEoiVb7paOZnU1Cw-ORNLvfUbuWZaaKly7PnaOINICZRo_v12pRIQZ6W6rDF1KNWwS3xloSW8Hy1lBfqrzs-N2o6iSm6a0AX6YVL0Q3hhNEkCYxx6PU18piUiPQuxI-TaNiWikc9S4VXO5LGM-6NHO-qWjAEWaC8v1eKPxfLUkEN_FfZ-H22_XFBlDNS0kIuhYFypjyMOAXX-6jOenUu_Xee5zNRaYNlDV75zcbhJaVDrFe0PX_OquzEhKaYR0VLD_tmb_kvr_-Q5fqySwUwQotihZZA.jpg",
+      "posted_at": "2026-12-21T12:15:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T12:15:54.654Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T12:15:57.662Z",
+          "price": 66.92
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Us Polo Ürünlerinde 400USPA Kodu 1000 TL ve Üzerine…",
+      "url": "https://yakaladin.com/firsat.php?id=20261220220047-7f28cadc",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220220047-7f28cadc-k.jpg",
+      "posted_at": "2026-12-20T22:00:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T12:15:47.251Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz Sabun 48…",
@@ -3310,74 +3379,6 @@
       "added_at": "2026-12-20T21:05:41.381Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Pierre Cardin Erkek Lacivert Pantolon 50302667-VR033",
-      "url": "https://www.amazon.com.tr/dp/B0GY673ZTT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1000,
-      "image_url": "https://cdn4.telesco.pe/file/qI2CR2kmoEX-AyhY-edEDjjWjHLNEgAL7qc2Vvfg4bXjQNeaY0jfLpcsKrhOP3Y4wEs-aoiX7ph0Sa1LvEPA7d5H-JVMqE-xnGoDb_dDYcKAGhhcHvdie5dU6ry0cLqBGF947Wlkfx-OqpwFoPF0J0X-1WyFGIiiH6bwEefeU_QufrSymlTxyc8fGY2nOynr7qqQlmm9uYa6zos7bKinHcRnGoJgtJm9HjNrqHegz1nkLdoLyBi-ldzuMQZG7UtEvQlvOXiGMhdcdTsjjeoQN873TGkWbQTTD943styUrX-jiVO1Ilt77tyQANOC_NZDM43rDBoAIJQlh5XXxh3C8g.jpg",
-      "posted_at": "2026-12-20T20:58:19+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T21:01:15.116Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:01:21.489Z",
-          "price": 1000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pierre Cardin Erkek Lacivert Pantolon 50317280-VR033",
-      "url": "https://www.amazon.com.tr/dp/B0GW2YTL4L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1000,
-      "image_url": "https://cdn4.telesco.pe/file/B4gQFzlxBOTRtT8ctcQ-ZKiSpT32GD1O3tVGkzyqb5Ij9g0rBebs8Jf0A1hKYlm6Kn-0tPZ_rhtFI_BEAZf-Vj0JzRgV9xSOJGz0LF5MI-VVDzPGJcdt7rKbhZM9HzmlJ4TBd6OELRuyuR-bpMAfdvV1Y2AVYnm31FlZyA34hlsSUc-W8zrDsughicTxxcEEzAADBfY8NjoZJ9l6ptcoZ1-xAMJFjs2nbwaZqktODLSJUX2XmgXzdmGUwAf6MzyaVvyxTrelF9VDcNLxft2SpkOPCq-hThx6_9P2MttdEGpP3hE5VbqiwUpEeDJuk9IaIQDqUQdfONl-ySG2tn1h3A.jpg",
-      "posted_at": "2026-12-20T21:00:39+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-20T21:01:15.116Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T21:01:21.489Z",
-          "price": 1000
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Slazenger Haunted 2 Li Set Erkek Beyaz",
-      "url": "https://yakaladin.com/firsat.php?id=20261220224503-2cea7a94",
-      "price": 580,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220224503-2cea7a94-k.jpg",
-      "posted_at": "2026-12-20T22:45:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T19:45:46.399Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T19:45:56.863Z",
-          "price": 580
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Maylo Puf Mendil 150'li 12 Paket",
-      "url": "https://yakaladin.com/firsat.php?id=20261220222712-458f26ae",
-      "price": 367,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220222712-458f26ae-k.jpg",
-      "posted_at": "2026-12-20T22:27:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T19:31:01.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T19:31:13.174Z",
-          "price": 367
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3452,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:10:53.131Z"
+      "added_at": "2026-12-21T12:15:51.299Z"
     },
     {
       "store": "AMAZON",
@@ -3467,7 +3468,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T12:10:53.131Z"
+      "added_at": "2026-12-21T12:15:51.299Z"
     },
     {
       "store": "AMAZON",
@@ -3483,7 +3484,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:10:56.472Z"
+      "added_at": "2026-12-21T12:15:54.654Z"
     },
     {
       "store": "Hepsiburada",
@@ -3491,7 +3492,7 @@
       "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
       "url": "https://app.hb.biz/itF1FXRGjnog",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:10:56.472Z"
+      "added_at": "2026-12-21T12:15:54.654Z"
     },
     {
       "store": "Amazon",
@@ -3499,7 +3500,7 @@
       "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:10:56.472Z"
+      "added_at": "2026-12-21T12:15:54.654Z"
     }
   ]
 }
