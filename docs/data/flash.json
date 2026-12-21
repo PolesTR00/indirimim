@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-21T17:16:04.571Z",
+  "updated_at": "2026-12-21T17:21:06.474Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HD7RHRRW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2182,
+      "image_url": "https://cdn4.telesco.pe/file/urCwjiGMOTeErkb4NoBCAA1JEA_x2GvqUwefr2d-ZqXALzNBPlTeAH6u4n6GV9jFzkLmhWm1EoraHHUgBpRtkd6-PukC0J8g2Yv3dU1J6LO6fkw2iXfq1-1r3NZpa42N6PrVMp-bZMIZ4OtPSaONZ1Nk7N80RHz81nN1ei0knJCs7V1KQ_lmABNNyTz_eNM9llnyYuRyYPkRSI9gq0EpITMa0gHUcAndyjqtFQPYrU9w-LLwieCetLR9vNAymfjE5_g2aEfVoATHaXYSYDKqAFIec4awo1cZ_MEdVYZyOQLTND9yQ6wMGn6iTKWkZAVTHIEQ5UKp-2yKf_PiGxQpFQ.jpg",
+      "posted_at": "2026-12-21T17:16:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:21:03.457Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:21:06.468Z",
+          "price": 2182
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HD7N59YK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2182,
+      "image_url": "https://cdn4.telesco.pe/file/rfda19MU_QjWcCVSErkdCXfLJNkxS8uX5HfgHA16z-gMjW5wWOxE4p-bWqHQ751Zx9J1ZJCvGRPeMEKML69bbN5zbLw0GHL8FT6R4sPIkmFNbzVtzs0wK0VL7PfnW3clb4Ldz59K5rly8MVMfhFS1HVPcG3tm16RIZ0f9_akH8qSElsCmsaLqZ029vwCS8_298qzM6XByZTgbpl8q0rA-2rbGRcaComY9pNVBNB_SZj69h6bx_22Eu879d-XvFwEfFAdyV45WN-eagbPfnkAg48dFIhQ6tDYCTIZdhE_SSd-5z45kgQZCAfEU0-6BfbBKkoNUsDMExU2QBgIagzSKQ.jpg",
+      "posted_at": "2026-12-21T17:16:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T17:20:56.583Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:21:06.468Z",
+          "price": 2182
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221202012-b165d59e",
+      "price": 2182,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221202012-b165d59e-k.jpg",
+      "posted_at": "2026-12-21T20:20:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:20:52.626Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:21:06.468Z",
+          "price": 2182
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas Terrex Hikster LT Erkek Outdoor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221094749-b53ac966",
+      "price": 3016,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221094749-b53ac966-k.jpg",
+      "posted_at": "2026-12-21T09:47:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:20:52.626Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:21:06.468Z",
+          "price": 3016
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisible…",
@@ -1215,6 +1289,14 @@
         },
         {
           "at": "2026-12-21T17:16:04.565Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:21:06.468Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:21:06.468Z",
           "price": 230
         }
       ]
@@ -3634,74 +3716,6 @@
           "price": 3738.51
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Çocuk Giyim Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221102047-7e94d43a",
-      "price": 400,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221102047-7e94d43a-k.jpg",
-      "posted_at": "2026-12-21T10:20:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T07:25:32.518Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T07:25:42.768Z",
-          "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI RAIDER A16 HX B8WH-011TR Dizüstü Bilgisayar",
-      "url": "https://www.amazon.com.tr/dp/B0H4Z6DRKG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 171901.55,
-      "image_url": "https://cdn4.telesco.pe/file/WNaF9LzlSshgBRF6uhUyHG7sK1jtso3jqkhvtLAVoux33-_Z3NNjG06zAA8z_HrX92Sg2FN1UUmSab7mfryfYvNI3xbz6eNhBxj1TnA-K6m6SrFUhmimn6P04E1dv6qXn_olL9g2pqCfSInjvQXbtKiaf2rx0Wbo12f_QygSShu0tK0Hhi2US3jkdMNq3JiTXkBxNIYo6iDFhiJQxVKjPlKuNgp6XYfvvBTveLJYqZz_ShFq72g0HA2VeePO3FGsOUEzEXliZOi1U5z032LIUb0nMNfOlaq30xVA64A65t_MInZP9SurzOR_YBZvnrvS0j_dxmtT6us7VZ8toOffkQ.jpg",
-      "posted_at": "2026-12-21T07:14:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T07:16:28.449Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T07:16:31.460Z",
-          "price": 171901.55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Wahl 05604-616 Wahl Deluxe Travel Kit / 05604-616…",
-      "url": "https://www.amazon.com.tr/dp/B077TBDLR6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/ME0PZGyl5DYRBu83CTfeOmgsIEd-okjCs4Gwr9S1hr7ZpWhSy8qWSXSJ3pDSYgyMnTnbFIPfQXlaYofgO_hPrUjNIRftgp8E_JPhN62054Rmn2rhEFyz5LJIPVV6VdYUinR83VXQHamKeNhQJhe9t25tA5yr4gSx7k9vQFHQF7eOPhqJthXLW8Oa8jHmF_O73PHfsZIzfrlLklCppUN58H4rq0hmgRfeEuWNve9wWTnEWdf9UwsV6qx2Fyn16GzrNgRWLvRpp4ocbUK5ue8cLvya9xyeWU_X74iUjiDd4j1apN3F1-7oL_FMe83aID0NUUN-lCOlKH37QGOeL3uCmA.jpg",
-      "posted_at": "2026-12-21T07:00:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T07:05:42.138Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T07:05:45.149Z",
-          "price": 499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
-      "url": "https://yakaladin.com/firsat.php?id=20261221095826-1d3e1ba0",
-      "price": 1099,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221095826-1d3e1ba0-k.jpg",
-      "posted_at": "2026-12-21T09:58:26+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T07:01:08.544Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T07:01:19.392Z",
-          "price": 1099
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3839,7 +3853,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:15:56.597Z"
+      "added_at": "2026-12-21T17:20:56.583Z"
     },
     {
       "store": "amazonozel",
@@ -3847,7 +3861,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:15:56.597Z"
+      "added_at": "2026-12-21T17:20:56.583Z"
     },
     {
       "store": "Amazon",
@@ -3863,7 +3877,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:16:01.555Z"
+      "added_at": "2026-12-21T17:21:03.457Z"
     }
   ]
 }
