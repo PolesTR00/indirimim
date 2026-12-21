@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-21T18:55:47.560Z",
+  "updated_at": "2026-12-21T19:01:24.302Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
+      "url": "https://yakaladin.com/firsat.php?id=20261221215823-efd901d3",
+      "price": 1080,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215823-efd901d3-k.jpg",
+      "posted_at": "2026-12-21T21:58:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T19:01:11.131Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T19:01:24.294Z",
+          "price": 1080
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Okey Klasik 40’lı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221215704-99cf916f",
+      "price": 279,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215704-99cf916f-k.jpg",
+      "posted_at": "2026-12-21T21:57:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T19:01:11.131Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T19:01:24.295Z",
+          "price": 279
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Nivea Kadın Sprey Deodorant Black&white",
@@ -1690,14 +1724,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T16:45:55.836Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T16:45:55.836Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T16:50:55.660Z",
           "price": 249
         },
@@ -1927,6 +1953,14 @@
         },
         {
           "at": "2026-12-21T18:55:47.554Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T19:01:24.295Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T19:01:24.295Z",
           "price": 230
         }
       ]
@@ -3726,35 +3760,6 @@
           "price": 32699
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "DARDANEL Aç Ye Meksika Fasulyeli Ton Balığı 160 gr",
-      "url": "https://www.amazon.com.tr/dp/B0D8BM3HH6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 195.02,
-      "image_url": "https://cdn4.telesco.pe/file/VoMvAFcGJMtJ9zxQ9iKvihNsEqkzDETgHlOs3YmFQEzk9VqX0hFso5qzlqGkYYe1E1btLFfeQVwwAyEFJQeRVYuMRW-7UFVviEHplk7-m7pEkVuJROstVhHtc2ljyQQSy2DqztDUIj6n2xASjt_2PV70Xay8x4YdGb2hpP5w7KdvhYKYR9aIw5FFoWDsMCrx8-LDczZcwaw7nNjTfdMGjziWsavjgwNecOjNa2iVK80NGhcF5wZ6mfxk5-LdHggTKm_JSPQHHgdw5rOcEQNvyCazLRVznqlQS6M5KOwvrYtj6yliepQBkkKjtgu8zwRPH3UYv2Lrga3fVK7KZUCD0A.jpg",
-      "posted_at": "2026-12-21T10:27:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T10:31:08.275Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T10:31:11.288Z",
-          "price": 195.02
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello 120 ML Oda Kokuları",
-      "url": "https://yakaladin.com/firsat.php?id=20261221133049-79d37484",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221133049-79d37484-k.jpg",
-      "posted_at": "2026-12-21T13:30:49+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T10:31:00.800Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3916,7 +3921,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:55:41.043Z"
+      "added_at": "2026-12-21T19:01:16.063Z"
     },
     {
       "store": "Amazon",
@@ -3924,7 +3929,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:55:44.544Z"
+      "added_at": "2026-12-21T19:01:21.283Z"
     },
     {
       "store": "AMAZON",
@@ -3932,7 +3937,23 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:55:44.544Z"
+      "added_at": "2026-12-21T19:01:21.283Z"
+    },
+    {
+      "store": "N11",
+      "code": null,
+      "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
+      "url": "https://sl.n11.com/n/vEsSNaw",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T19:01:21.283Z"
+    },
+    {
+      "store": "N11",
+      "code": null,
+      "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
+      "url": "https://sl.n11.com/n/vEsSTb4",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T19:01:21.283Z"
     }
   ]
 }
