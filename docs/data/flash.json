@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-21T16:35:50.170Z",
+  "updated_at": "2026-12-21T16:40:59.882Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "LEGO Speed Champions Ferrari 499P 77261",
+      "url": "https://app.hb.biz/elB8oUMjWuDn",
+      "price": 849,
+      "image_url": "https://cdn4.telesco.pe/file/PVv2-7kxppdoPgn2-a8wQx_SAr4Bc1BDJGcJXt8-mv6GJMl_pQk1a8fdCnUJmQTK3euCRgZ1uOOBq9TEaGoYdQbfjSqAETanb8Sb-5eU4MDW89QLKtQxvZQuTVIuSP83xXr74A_DUwSJ1ivWmXBO8tqvfTKDOKlxRt8PbQoQGD9A3kGumrHeHiiCdyI23DFyx8O1CgA_Yct1Xeg_zGSw2QNQ6t7e2lHD_zf8aDX67Aqhul3UHFVcIv8YPohzxBRRPVv1ryFgBs84UEWlCik-VpUmTTOvQzi53vP-b-3Bxdxx_f-CxjUUTcfbQkS6gggIqv7axVv0Vzc7s4IrMz4trA.jpg",
+      "posted_at": "2026-12-21T16:37:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T16:40:56.864Z",
+      "coupon": {
+        "code": "MUTLU200",
+        "text": "kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T16:40:59.876Z",
+          "price": 849
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "LEGO Speed Champions Bugatti Centodieci Hiper Spor…",
+      "url": "https://app.hb.biz/gTIDhoIp6tdc",
+      "price": 883,
+      "image_url": "https://cdn4.telesco.pe/file/hUQWjNxtVpoXcai8rbpDMrHug9ZZdnk7AnTcwKgTd3r_O8DcyBSEByhTOM7P6GMXG1rtyKDRo473upUHBHjJEl_xRB7SzoRbjqDK9Wjpp7-aR5EyLFgTfzgvokTr1N0bXMK6f6iAzm1LnW96W6jfe2kcVsTFUepav_HLOMN-d6dTc9_IxTijsPSvHs0YD9RQAhfItXiyl0z0ARo91EJ6O-xl8RUU_A5KokOB1QRsvixHKtwzZ4bx51Xyefq_hCaR3z5R0JtUAB-J1ldOsrQWu6GnLNxhOHL0LuxqNgOcBkCTK8sWK3XaA3BDzuUENW9oAnfp7fDjiap5ndvqb3TYBA.jpg",
+      "posted_at": "2026-12-21T16:39:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T16:40:56.864Z",
+      "coupon": {
+        "code": "MUTLU200",
+        "text": "kullanın Hepsiburada Tanıtım"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T16:40:59.876Z",
+          "price": 883
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aptamil Ürünlerinde Tüm İndirimlere Ek",
@@ -765,6 +805,14 @@
         },
         {
           "at": "2026-12-21T16:35:50.165Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T16:40:59.876Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T16:40:59.876Z",
           "price": 230
         }
       ]
@@ -3543,40 +3591,6 @@
         "text": "Özel Fırsatlar ve Kuponlar İçin Takipte"
       },
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Powertec TR-901 Turbo Profesyonel 2500 W Saç Kurutma…",
-      "url": "https://yakaladin.com/firsat.php?id=20261220141020-920d7ef8",
-      "price": 848,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220141020-920d7ef8-k.jpg",
-      "posted_at": "2026-12-20T14:10:20+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:40:41.641Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:40:51.960Z",
-          "price": 848
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Rowenger NB301 Mini Seyahat Ütüsü",
-      "url": "https://yakaladin.com/firsat.php?id=20261220140345-d20896cb",
-      "price": 767,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220140345-d20896cb-k.jpg",
-      "posted_at": "2026-12-20T14:03:45+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 767
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,7 +3728,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T16:35:43.156Z"
+      "added_at": "2026-12-21T16:40:53.450Z"
     },
     {
       "store": "amazonozel",
@@ -3722,7 +3736,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T16:35:43.156Z"
+      "added_at": "2026-12-21T16:40:53.450Z"
     },
     {
       "store": "Amazon",
@@ -3730,7 +3744,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T16:35:47.153Z"
+      "added_at": "2026-12-21T16:40:56.864Z"
     }
   ]
 }
