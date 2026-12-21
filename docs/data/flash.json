@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T17:05:53.502Z",
+  "updated_at": "2026-12-21T17:07:59.961Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA MEN Erkek Sprey Deodorant Fresh Active 150…",
+      "url": "https://www.amazon.com.tr/dp/B07K48CKL6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 96.9,
+      "image_url": "https://cdn4.telesco.pe/file/hjDZ9OjHbpp8Hn7wnXZU4pqvge-tbIAww6ebTAmtUQXfxv0udX7YXCpBmOUHdsesCK7hM1rCOEJMCV0I6J7Rw4aF_QwuSUFDRM6NXLjuQCm3Paeui7SADf3KYEkx5XOzEooS9xxKLz67befAsYI38eZu-izgy5chTXo4iONesIekXaAZtQygfgpx8lSjwBSQk-oEdK3ppGrq3eI6uXzuhm2J_CEThc7lSrX6Jg1vexQbq7ZG8Np3OqB5AyHHF4pI7KnC1dVkGzItXMVnDSNZzAT0d65zGDCaKteExp-Vmyu49SucoaSKqQKGwwYM8K1P_6noAWGj1Ra4_M1saXGp1A.jpg",
+      "posted_at": "2026-12-21T17:05:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:07:56.943Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:07:59.956Z",
+          "price": 96.9
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Defacto Pamuklu Regular Fıt Uzun Kollu Okula Dönüş…",
@@ -1066,6 +1083,14 @@
         },
         {
           "at": "2026-12-21T17:05:53.497Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:07:59.956Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:07:59.956Z",
           "price": 230
         }
       ]
@@ -3655,18 +3680,6 @@
           "price": 760
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sirma Doğal Maden Suyu 24x200 ml",
-      "url": "https://www.amazon.com.tr/dp/B09CLWYM52?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/lZh6TXsq5X8Vud0eDFQptnqSBiCrd_Kor6K39vbjR-4N5Wm2j_TCQ8glWOPhHxAv6HvBYkucReF1pNMzXYJTsUFA9dQ6ro2kUsR5MRuQQxTdMIVfX2gShcYQWIjckjR9-AuPnFM8kfgnsCHI9hAMnAEFhwNIW-r-h2lSSQMuWTOzF9Vye-O0fk1edYnMl3i1FxAxRTl47ELtXdwhvJOzy8-emKb7XOsVW19vy_zN9XCUFC6Oji7nsShX-dwQtr6qwuyKPwjShzyoH7bdaaZj3oBgsmWSc15zzG1SsY5tN44Px2PjqwXyAOeiSOrchsYi5SNxIw1LXJyRYCxxXHxEYQ.jpg",
-      "posted_at": "2026-12-21T06:15:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T06:20:52.740Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3804,7 +3817,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:05:44.596Z"
+      "added_at": "2026-12-21T17:07:53.298Z"
     },
     {
       "store": "amazonozel",
@@ -3812,7 +3825,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:05:44.596Z"
+      "added_at": "2026-12-21T17:07:53.298Z"
     },
     {
       "store": "Amazon",
@@ -3828,7 +3841,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:05:50.486Z"
+      "added_at": "2026-12-21T17:07:56.943Z"
     }
   ]
 }
