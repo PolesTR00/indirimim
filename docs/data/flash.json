@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T15:41:00.837Z",
+  "updated_at": "2026-12-21T15:45:56.206Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aptamil Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261221184144-02b62fa2",
+      "price": 200,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221184144-02b62fa2-k.jpg",
+      "posted_at": "2026-12-21T18:41:44+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T15:45:46.011Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T15:45:56.199Z",
+          "price": 200
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hot Wheels 5'li Ferrari Araba Seti",
@@ -652,6 +669,14 @@
         },
         {
           "at": "2026-12-21T15:41:00.833Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T15:45:56.199Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T15:45:56.199Z",
           "price": 230
         }
       ]
@@ -3464,23 +3489,6 @@
           "price": 767
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Çankırı Kaya Tuzu 1000 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261220140310-00f70e5c",
-      "price": 62,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220140310-00f70e5c-k.jpg",
-      "posted_at": "2026-12-20T14:03:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T04:35:39.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T04:35:50.043Z",
-          "price": 62
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3618,7 +3626,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:40:54.259Z"
+      "added_at": "2026-12-21T15:45:49.805Z"
     },
     {
       "store": "amazonozel",
@@ -3626,7 +3634,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:40:54.259Z"
+      "added_at": "2026-12-21T15:45:49.805Z"
     },
     {
       "store": "Amazon",
@@ -3634,7 +3642,7 @@
       "text": "Amazon'da 900 TL'ye 300 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:40:57.824Z"
+      "added_at": "2026-12-21T15:45:53.185Z"
     }
   ]
 }
