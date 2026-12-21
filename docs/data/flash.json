@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:31:12.230Z",
+  "updated_at": "2026-12-21T18:32:30.904Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -1656,14 +1656,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T16:16:47.006Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T16:16:47.006Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T16:20:57.446Z",
           "price": 249
         },
@@ -1893,6 +1885,14 @@
         },
         {
           "at": "2026-12-21T18:31:12.224Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T18:32:30.899Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T18:32:30.899Z",
           "price": 230
         }
       ]
@@ -3916,7 +3916,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:31:03.920Z"
+      "added_at": "2026-12-21T18:32:21.265Z"
     },
     {
       "store": "Amazon",
@@ -3924,7 +3924,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:31:09.217Z"
+      "added_at": "2026-12-21T18:32:27.888Z"
     },
     {
       "store": "AMAZON",
@@ -3932,7 +3932,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:31:09.217Z"
+      "added_at": "2026-12-21T18:32:27.888Z"
     }
   ]
 }
