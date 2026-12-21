@@ -1,6 +1,77 @@
 {
-  "updated_at": "2026-12-21T17:26:26.138Z",
+  "updated_at": "2026-12-21T17:31:12.617Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HTS2DCVR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2319,
+      "image_url": "https://cdn4.telesco.pe/file/QSjf8HgY0a0vXzkURfHnmoVvm6PgS8Unkj0HB8meTjTVwsR489MyvOkOLqWJyI-5fjSb3WWrWFaiWR8VSQKElHmhcPHSf_DBO2xBL8-gRzERN9l36jsmUBva1UVEs3sAdpvdm7SpRPdvucM0deIvVBCvJZBnuYzfAt01HLeCwoACly51vD_eEJkyvhbePixn_woPhyJbEoyJCfj7mfSRwCKSbCj9NOHvTysYzPAjO7x0em5AEpNi132xlwV6WK0u5HTSypBlFb3X_Gezzwwd5ikiQol0AOHnAaAOresdWsfYAKG54WAg3E8UwPcWWNLcm9tU7POnjG26WDzK48meDg.jpg",
+      "posted_at": "2026-12-21T17:27:04+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T17:31:06.098Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:31:12.610Z",
+          "price": 2319
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Unisex 2'li Paket Standart Fit…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221202211-3219d190",
+      "price": 301,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221202211-3219d190-k.jpg",
+      "posted_at": "2026-12-21T20:22:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:31:02.096Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:31:12.610Z",
+          "price": 301
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Çocuk Giyim Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261221102047-7e94d43a",
+      "price": 400,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221102047-7e94d43a-k.jpg",
+      "posted_at": "2026-12-21T10:20:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:31:02.096Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:31:12.610Z",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
+      "url": "https://yakaladin.com/firsat.php?id=20261221095826-1d3e1ba0",
+      "price": 1099,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221095826-1d3e1ba0-k.jpg",
+      "posted_at": "2026-12-21T09:58:26+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:31:02.096Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:31:12.610Z",
+          "price": 1099
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı…",
@@ -1325,6 +1396,14 @@
         },
         {
           "at": "2026-12-21T17:26:26.133Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:31:12.610Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:31:12.610Z",
           "price": 230
         }
       ]
@@ -3664,69 +3743,6 @@
           "price": 86
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips Siyah 1140 Joule 2’li Akım Korumalı Priz",
-      "url": "https://yakaladin.com/firsat.php?id=20261220182005-a931c754",
-      "price": 899,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261220182005-a931c754-k.jpg",
-      "posted_at": "2026-12-20T18:20:05+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T08:16:10.642Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:16:21.385Z",
-          "price": 899
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Omo Express Fresh Sıvı Çamaşır Deterjanı 840 ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261221110856-85257708",
-      "price": 125,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221110856-85257708-k.jpg",
-      "posted_at": "2026-12-21T11:08:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T08:10:43.101Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:10:57.276Z",
-          "price": 125
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI CYBORG 15 B13WFKG-490XTR Dizüstü Bilgisayar",
-      "url": "https://www.amazon.com.tr/dp/B0FW4NDN4K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/iLeHTjoVcqhyFgJekBqEwtxuieOpcaBFleMAIP29FwOhWjkd8eK2rEWfb5YCKqitZMbRTNoodyk3qI28C6sxsbYcZrvkSGpds9mgTBL73fKP7Amzqk4Omqk6Vm9C7WfOS366cT9lZrRfJh-9qLPlI1qz0w6p-3zs9RFZVgtJfr94CsB3K8PrLB5FW0q-UdfV4RoDDOB2VIgjdJhuL_u9gkxxQdUn4FbaoB5iu4KUHLU5_wM7SpMfWsZzu78FaVH-n-fS5-IvyTC_MDNq3OX7WUm8w7m7YiPaUC9hqqA0dHyFxbjz2eQAHGF9GIA5A_J1qXhz1SZpedn4_LxRpSHXEg.jpg",
-      "posted_at": "2026-12-21T07:45:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T07:50:54.407Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home & Garden Easy Rotak 32-235 Çim Biçme…",
-      "url": "https://www.amazon.com.tr/dp/B0DN5Y8SRT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3738,
-      "image_url": "https://cdn4.telesco.pe/file/AFjk5Uhbz0gPYkMatxyQqBpHlKaB4PyP2CCnTxQgJA6AuaJh98Z_FmAMHnPWlriXzUSUNEikflQDChfuYmOnEOqjimBKtUhcd3cQbq_AsZA14SeG5l7y4JsHhGBEQN978OZDVtMnzucsuTF-2qoNdq5FICLhBG2OlJbumWzl6M_4eP5WN2Zjh8zuAkINeNkewIXHrv4uvBZIuUmWZWVq30BTPGzsqrM9IOFOn_9_aiKt5QiLJBZP_WaLkFgT0m4Irom53OfA6DK26WmjIYAKfFB6dGTh7T8oH12zS2kWF3src4Vjd2i1DXSHZupCz6F680_R-IKaeCZ23RxdfvgqZA.jpg",
-      "posted_at": "2026-12-21T07:27:17+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T07:31:04.763Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T07:31:10.991Z",
-          "price": 3738
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3864,7 +3880,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:26:19.614Z"
+      "added_at": "2026-12-21T17:31:06.098Z"
     },
     {
       "store": "amazonozel",
@@ -3872,7 +3888,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:26:19.614Z"
+      "added_at": "2026-12-21T17:31:06.098Z"
     },
     {
       "store": "Amazon",
@@ -3888,7 +3904,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:26:23.120Z"
+      "added_at": "2026-12-21T17:31:09.598Z"
     }
   ]
 }
