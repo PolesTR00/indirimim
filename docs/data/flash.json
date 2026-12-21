@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-21T17:31:12.617Z",
+  "updated_at": "2026-12-21T17:35:52.109Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA W Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0H7SL7RFG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1983,
+      "image_url": "https://cdn4.telesco.pe/file/XV_gTa6gyJPrq1Lg8DOFEdOD_wz9FcupVQUZ00VK0Pwa3RUllz240ae4TgL1pvkWlqXaB5pvmGPG7NxY4cgpKwo0kR19v5yGj7NUgGnR3t58i6vHOhiC0n04e-r7GJUS4j5dbwhewnzXzRQHnWGCszasRHMTLmCTLxOTeTSbScqsO7vAVLejXrSFAhLr6d_Ud2QviC5F6uh1h1e6TlputQ3hOcgDGdj-OSmw3xTuBLa5Fnjy1GzsWoymodESpT-xWmxpo2JiKMhnC7FcQbKdaCiX18sIUn0pG8qO2z08uGLEoCl7ZxA9ih96bkCEeyeLYhfLPguvYYPsw729MomhZA.jpg",
+      "posted_at": "2026-12-21T17:33:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T17:35:49.089Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:35:52.102Z",
+          "price": 1983
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA W Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0H7SHNKDW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1983,
+      "image_url": "https://cdn4.telesco.pe/file/lHgAgTZuK6CgqQHaKm9U5IErQPka6iHvCN5UQa0GkQtyv1G11mlz4Ad8iTHKpEmTKV8iuA7D4bs2N9JNXdtO-luXh6s9CeiK6b-Bfpjv9Ttpzkb_JNv70mf0qihOS76yt6M8wtajoM9oDjGkLUs_rCtc9HJyIyJhJtYhWzIngd3PV2IJYae7b5YXFniIoOGglFwWgUsFiBB6kOjvJfgSnKphpGFOZU8qgHFIWN287uGKqCoXWBN8iptdoD2cnAl9ADgKZVCqcHUx-NdNtvy9-ZxIfT-isxmu4QkJBd2Jy2rCe-omORkKNxIWKCIyCjkbIIieo1GQFbIn48LKSGpZlA.jpg",
+      "posted_at": "2026-12-21T17:33:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-21T17:35:43.356Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-21T17:35:52.102Z",
+          "price": 1983
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Omo Express Fresh Sıvı Çamaşır Deterjanı 840 ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261221110856-85257708",
+      "price": 125,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221110856-85257708-k.jpg",
+      "posted_at": "2026-12-21T11:08:56+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-21T17:35:37.275Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T17:35:52.101Z",
+          "price": 125
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı…",
@@ -1167,14 +1224,6 @@
       },
       "history": [
         {
-          "at": "2026-12-21T14:55:50.173Z",
-          "price": 249
-        },
-        {
-          "at": "2026-12-21T15:21:02.290Z",
-          "price": 230
-        },
-        {
           "at": "2026-12-21T15:23:42.302Z",
           "price": 249
         },
@@ -1404,6 +1453,14 @@
         },
         {
           "at": "2026-12-21T17:31:12.610Z",
+          "price": 230
+        },
+        {
+          "at": "2026-12-21T17:35:52.101Z",
+          "price": 249
+        },
+        {
+          "at": "2026-12-21T17:35:52.101Z",
           "price": 230
         }
       ]
@@ -3692,57 +3749,6 @@
           "price": 66
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Napoliten 33 gr",
-      "url": "https://www.amazon.com.tr/dp/B07FTKKZKR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29.97,
-      "image_url": "https://cdn4.telesco.pe/file/JozlA5irrYjVxXOuyhj9KyMnjNrZ_UARNcB0fxNM4IHOTcevV0GBgFbxtbw8gvGfLpuuinSsR36V9UDHVtOQwNaS6etLy1dh7JfunCWugEC6pDKNWPKWVm3GRqppHOCCMHtWh4EUm5FsjUlysFARCQrCQtM4HA7-NHDbfBg03_o2tPNB2vIGEXY_vX7ejI-piB4L7gbLh0ERdcKIDoS0kpdnBWae9sbU_Iqg9uEOhznbynqnBZ9QJ9Sqh5Jt5XcRWe1vJExk3LGJ81esWhl4AuXwFe9maHBuQ3YP4SgiXgw9w8XA-y42VUapBO3DXmWmJI5Wd2i0qWavLZYCEEzlcQ.jpg",
-      "posted_at": "2026-12-21T08:25:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T08:26:26.911Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:26:29.923Z",
-          "price": 29.97
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Titanium Hassas Ciltlere özel SİR Ağda Seti",
-      "url": "https://www.amazon.com.tr/dp/B0HDTQ2611?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 50,
-      "image_url": "https://cdn4.telesco.pe/file/OnJRZuwmUM8l5dpJ85LbuJmRnqcE-kjD9pvMnxdr5basL5fKcS6M-o6BTYtoR0ry-OGsR7z0n_KA5yxm8xJ8llheFrVvy3zId-RXQX4GxwrbYHrraAkx59cPN7zDe18oTO_dTq_8UErmrmgx7DYnrRQA0Mse2glsuwXWQIucq5Is5KRuhQYB66hbBKjnARmHFWX1hWEp5-3BgcfIduVsf9Ca2GTYOMZdLx_6yqmU8je_9tFjbA-HDhV_4XUOSKVZnilZYWKk4xQsUQmYbxAoDqzlzdRRUu7vc5dROCKG9coEAhqXzkbXZdzzn__hAvTGXLZY3KHPfaa9Kd_VojVewQ.jpg",
-      "posted_at": "2026-12-21T08:17:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T08:20:59.686Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:21:02.703Z",
-          "price": 50
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221111056-04af52a4",
-      "price": 86,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221111056-04af52a4-k.jpg",
-      "posted_at": "2026-12-21T11:10:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T08:16:10.642Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T08:16:21.385Z",
-          "price": 86
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3880,7 +3886,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:31:06.098Z"
+      "added_at": "2026-12-21T17:35:43.356Z"
     },
     {
       "store": "amazonozel",
@@ -3888,7 +3894,7 @@
       "text": "Yeni kodu kullanabilirsiniz",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:31:06.098Z"
+      "added_at": "2026-12-21T17:35:43.356Z"
     },
     {
       "store": "Amazon",
@@ -3904,7 +3910,7 @@
       "text": "Amazon'da Teknoloji kategorisinde 5.000 TL'ye 1.000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:31:09.598Z"
+      "added_at": "2026-12-21T17:35:49.089Z"
     }
   ]
 }
