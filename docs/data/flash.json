@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T11:11:01.448Z",
+  "updated_at": "2026-12-21T11:15:59.962Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Emsan New Marly Porselen 60 Parça 12 Kişilik Yuvarlak…",
+      "url": "https://www.amazon.com.tr/dp/B0CNH54W6Y?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 7783.12,
+      "image_url": "https://cdn4.telesco.pe/file/gPVciSy3qY6FN7ufnyzVizpbqwVGmtHNoxLfe7CxGwV_A-coIBALQL5S7p_AVwlfl9zbt4_8dzOZcFkty2w7PyPbFzF_OGfa4vJyz4laos_QNXrpZYUIp1Z3QrmxoImmF-npyJgwK593KsdVohxVMIR3syE5L77HYkjHbtElIfhFw9o8GEvgCBJQ6MExReUvxyxKbvu_zTUOVrvTkoziu8ow3C0WmVmGkhUls9q10-ESDQvXDoXaT7EDOdqeqHYZ5xtz2wtPD4TCf3zzx4ARfjfY1WdufDrIuEobaK_IAGB4lKelH651PsYE7WdGB1yeM0yUo7xcAPtUU3mJEZbibA.jpg",
+      "posted_at": "2026-12-21T11:13:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T11:15:56.945Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T11:15:59.956Z",
+          "price": 7783.12
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
@@ -3375,23 +3392,6 @@
           "price": 584
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Züber Üçlü Yer Fıstığı Ezmesi Paketi",
-      "url": "https://yakaladin.com/firsat.php?id=20261219184420-3189d058",
-      "price": 413,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261219184420-3189d058-k.jpg",
-      "posted_at": "2026-12-19T18:44:20+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-20T17:46:03.323Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T17:46:14.721Z",
-          "price": 413
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:10:55.011Z"
+      "added_at": "2026-12-21T11:15:53.347Z"
     },
     {
       "store": "Amazon",
@@ -3465,7 +3465,7 @@
       "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:10:55.011Z"
+      "added_at": "2026-12-21T11:15:53.347Z"
     },
     {
       "store": "AMAZON",
@@ -3473,7 +3473,7 @@
       "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:10:58.429Z"
+      "added_at": "2026-12-21T11:15:56.945Z"
     },
     {
       "store": "Amazon",
@@ -3481,7 +3481,7 @@
       "text": "Amazon mobil uygulamada geçerli 2500 TL'ye 500 TL İndirim kodu",
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T11:10:55.011Z"
+      "added_at": "2026-12-21T11:15:53.347Z"
     },
     {
       "store": "AMAZON",
@@ -3489,7 +3489,7 @@
       "text": "2500 TL ve üzeri alışverişe 500 TL indirim kodu:",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:10:58.429Z"
+      "added_at": "2026-12-21T11:15:56.945Z"
     },
     {
       "store": "Amazon",
@@ -3497,7 +3497,7 @@
       "text": "Amazon'da Ev & Mutfak & Spor kategorisinde 5.000 TL'ye 1.000 TL indirim",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:10:58.429Z"
+      "added_at": "2026-12-21T11:15:56.945Z"
     }
   ]
 }
