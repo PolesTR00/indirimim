@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-21T08:16:21.390Z",
+  "updated_at": "2026-12-21T08:21:02.711Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Titanium Hassas Ciltlere özel SİR Ağda Seti",
+      "url": "https://www.amazon.com.tr/dp/B0HDTQ2611?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 50,
+      "image_url": "https://cdn4.telesco.pe/file/OnJRZuwmUM8l5dpJ85LbuJmRnqcE-kjD9pvMnxdr5basL5fKcS6M-o6BTYtoR0ry-OGsR7z0n_KA5yxm8xJ8llheFrVvy3zId-RXQX4GxwrbYHrraAkx59cPN7zDe18oTO_dTq_8UErmrmgx7DYnrRQA0Mse2glsuwXWQIucq5Is5KRuhQYB66hbBKjnARmHFWX1hWEp5-3BgcfIduVsf9Ca2GTYOMZdLx_6yqmU8je_9tFjbA-HDhV_4XUOSKVZnilZYWKk4xQsUQmYbxAoDqzlzdRRUu7vc5dROCKG9coEAhqXzkbXZdzzn__hAvTGXLZY3KHPfaa9Kd_VojVewQ.jpg",
+      "posted_at": "2026-12-21T08:17:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-21T08:20:59.686Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-21T08:21:02.703Z",
+          "price": 50
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
@@ -3384,23 +3401,6 @@
           "price": 269.92
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Watch Series 11 GPS + Cellular 42 mm Arduvaz…",
-      "url": "https://www.amazon.com.tr/dp/B0FQG1M2WW?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 37282.15,
-      "image_url": "https://cdn4.telesco.pe/file/iZ8JxQj35SJQFNuZEzMSKM_6NTvW3O9a7BnE9qNQE4pVDEeEs9AvEu6_wvOw73eIYCd8DjZ80FVldPs-xTc31NtH8XC2epLgJOIVXeHSBSJ88fWT2ZwxU92-Ry_mUh4K6o6Dsc9gjSo0v9xB_MRkUKXfaefmDQIgqHPAJjszQqZ3Jk5EtzakFdODout3mhAHxGBxiZh144g8NdSjZ7Nc6TbGjpElsSMR4r5N0jt9ozqlKN1elXlEvmqIX2WLNzFS78yHop1dYgjjflYkhvnkt2O78tJ8h_UcUxofkG-j8QHBrm35j7Dhd09USN86DAXUdOhuLWFbvrzYulQnYDpujQ.jpg",
-      "posted_at": "2026-12-20T15:23:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-20T15:25:42.381Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-20T15:25:45.395Z",
-          "price": 37282.15
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3426,7 +3426,7 @@
       "text": "Amazon Giyim Alışverişlerinizde Geçerli 3.000 TL'ye 750 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:16:14.811Z"
+      "added_at": "2026-12-21T08:20:56.256Z"
     },
     {
       "store": "Amazon",
@@ -3442,7 +3442,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:16:14.811Z"
+      "added_at": "2026-12-21T08:20:56.256Z"
     },
     {
       "store": "Amazon",
@@ -3450,7 +3450,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T08:16:14.811Z"
+      "added_at": "2026-12-21T08:20:56.256Z"
     },
     {
       "store": "Amazon",
