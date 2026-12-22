@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T09:46:00.131Z",
+  "updated_at": "2026-12-22T09:50:52.750Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pantene Onaricı & Koruyucu Şampuan 800 ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194334-418b18a4",
+      "price": 213,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194334-418b18a4-k.jpg",
+      "posted_at": "2026-12-21T19:43:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T09:50:42.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T09:50:52.742Z",
+          "price": 213
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Omo Ürünlerinde Tüm İndirimlere Ek",
@@ -3564,23 +3581,6 @@
           "price": 219
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
-      "url": "https://yakaladin.com/firsat.php?id=20261221194440-da976dae",
-      "price": 240,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194440-da976dae-k.jpg",
-      "posted_at": "2026-12-21T19:44:40+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T16:45:44.832Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T16:45:55.836Z",
-          "price": 240
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3734,7 +3734,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:45:53.656Z"
+      "added_at": "2026-12-22T09:50:46.494Z"
     },
     {
       "store": "Amazon",
@@ -3742,7 +3742,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:45:53.656Z"
+      "added_at": "2026-12-22T09:50:46.494Z"
     },
     {
       "store": "AMAZON",
@@ -3774,7 +3774,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:45:53.656Z"
+      "added_at": "2026-12-22T09:50:46.494Z"
     },
     {
       "store": "Hepsiburada",
