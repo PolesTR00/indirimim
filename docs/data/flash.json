@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T16:31:18.472Z",
+  "updated_at": "2026-12-22T16:35:46.313Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Roll-Up Kahverengi Ağartılmamış Hazır Kesilmiş Pişirme…",
+      "url": "https://app.hb.biz/SpF74ClwxD1I",
+      "price": 225,
+      "image_url": "https://cdn4.telesco.pe/file/vTvVb_rzlWZEg0NrMm2HEXtFRVeTDae1tOBRNmdGH3ntRpLaLahDBSIQUAm7oqlS76_prfNlRQBbFXq5rufPfltck0IRgyCCsV-UJl4IKZrSW9xx8LT9HNloeP4u0-H9L7SAUvPKnk62Y9856lCcOTTZ5dbG8A7GTAssKG1LuT0GPj_cyhIt5_NmDBI0ssgi0bo9iYh5xYm0YqPc7EAECBOseS5waCDiTDCOctXrDj3Zhk-LHPgdMvwJutapVT7scKWQsR583-tgU--Rwy7bbt96C-kRv4yBtnV3E3hDKeZRAEPnI0M_Fsf3E-TrONL-hk7JAg6GglvGGywxAwz6Rw.jpg",
+      "posted_at": "2026-12-22T16:33:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T16:35:43.297Z",
+      "coupon": {
+        "code": "TAMBENLİK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T16:35:46.308Z",
+          "price": 225
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Emsan Bello 18 Parça 6 Kişilik Çatal Kaşık Bıçak Takımı",
@@ -3449,23 +3469,6 @@
           "price": 29
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "V-Fıt By Voit Origami Compact Koşu Bandı Ev Tipi…",
-      "url": "https://onual.com/urun/v-fit-by-voit-origami-compact-kosu-bandi-ev-tipi-katlanabilir-yuruyus-bandi-750w-energy-saver-motor-p-3528926",
-      "price": 4240,
-      "image_url": "https://m.media-amazon.com/images/I/71YldZyPFFL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 4240
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3611,7 +3614,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:31:11.260Z"
+      "added_at": "2026-12-22T16:35:39.965Z"
     },
     {
       "store": "Amazon",
@@ -3619,7 +3622,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:31:11.260Z"
+      "added_at": "2026-12-22T16:35:39.965Z"
     },
     {
       "store": "AMAZON",
@@ -3651,7 +3654,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:31:11.260Z"
+      "added_at": "2026-12-22T16:35:39.965Z"
     },
     {
       "store": "Hepsiburada",
