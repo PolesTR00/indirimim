@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T10:25:46.565Z",
+  "updated_at": "2026-12-22T10:31:09.548Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HD7N59YK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2182,
+      "image_url": "https://cdn4.telesco.pe/file/rfda19MU_QjWcCVSErkdCXfLJNkxS8uX5HfgHA16z-gMjW5wWOxE4p-bWqHQ751Zx9J1ZJCvGRPeMEKML69bbN5zbLw0GHL8FT6R4sPIkmFNbzVtzs0wK0VL7PfnW3clb4Ldz59K5rly8MVMfhFS1HVPcG3tm16RIZ0f9_akH8qSElsCmsaLqZ029vwCS8_298qzM6XByZTgbpl8q0rA-2rbGRcaComY9pNVBNB_SZj69h6bx_22Eu879d-XvFwEfFAdyV45WN-eagbPfnkAg48dFIhQ6tDYCTIZdhE_SSd-5z45kgQZCAfEU0-6BfbBKkoNUsDMExU2QBgIagzSKQ.jpg",
+      "posted_at": "2026-12-21T17:16:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T10:31:03.028Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T10:31:09.541Z",
+          "price": 2182
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
@@ -3552,26 +3572,6 @@
           "price": 2319
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
-      "url": "https://www.amazon.com.tr/dp/B0HD7RHRRW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2182,
-      "image_url": "https://cdn4.telesco.pe/file/urCwjiGMOTeErkb4NoBCAA1JEA_x2GvqUwefr2d-ZqXALzNBPlTeAH6u4n6GV9jFzkLmhWm1EoraHHUgBpRtkd6-PukC0J8g2Yv3dU1J6LO6fkw2iXfq1-1r3NZpa42N6PrVMp-bZMIZ4OtPSaONZ1Nk7N80RHz81nN1ei0knJCs7V1KQ_lmABNNyTz_eNM9llnyYuRyYPkRSI9gq0EpITMa0gHUcAndyjqtFQPYrU9w-LLwieCetLR9vNAymfjE5_g2aEfVoATHaXYSYDKqAFIec4awo1cZ_MEdVYZyOQLTND9yQ6wMGn6iTKWkZAVTHIEQ5UKp-2yKf_PiGxQpFQ.jpg",
-      "posted_at": "2026-12-21T17:16:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:21:03.457Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T17:21:06.468Z",
-          "price": 2182
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3725,7 +3725,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:25:40.080Z"
+      "added_at": "2026-12-22T10:31:03.028Z"
     },
     {
       "store": "Amazon",
@@ -3733,7 +3733,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:25:40.080Z"
+      "added_at": "2026-12-22T10:31:03.028Z"
     },
     {
       "store": "AMAZON",
@@ -3765,7 +3765,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:25:40.080Z"
+      "added_at": "2026-12-22T10:31:03.028Z"
     },
     {
       "store": "Hepsiburada",
@@ -3774,6 +3774,14 @@
       "url": "https://app.hb.biz/vg5gsMohMxjB",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T07:26:14.555Z"
+    },
+    {
+      "store": "AMAZON",
+      "code": "KOZMO150",
+      "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T10:31:06.528Z"
     }
   ]
 }
