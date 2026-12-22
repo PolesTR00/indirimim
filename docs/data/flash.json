@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T17:25:44.185Z",
+  "updated_at": "2026-12-22T17:31:11.785Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lenovo Idea Tab 8GB 128GB 11\" Tablet + Kalem + Kılıf…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222202801-a7823317",
+      "price": 11999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222202801-a7823317-k.jpg",
+      "posted_at": "2026-12-22T20:28:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T17:30:59.374Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:31:11.777Z",
+          "price": 11999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 36oz Pipetli…",
@@ -80,7 +97,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/CjKEJVHE85Cm1BmnjqkxM1MYZ-OWQO9ELJpZZN11_9u6FIRDHdTyZjczijOuXI07PQhVEVD2OEwelT_CsnD7jhICrlkq-XLekNAkFaSQwu8qF66LxMQTPlS63-Se9vpnM68npF3CY67Dv4IdmSwFbA4N4O5hrjv2SI6rTWFcpanbeEHv7LwmVd7G520edqtAfgo2NxK5k6nX_RhRj62PoxI6e2Lyknr9Bfuco6JRKdPy1uxZwcZw3lMHZT0dz9uoAAuO78M7j6bpdtPX8PzqEHt3S2ZGh9tXMQ5r6t3HV6H1t8th1JPS-nOJvsUfOnF_Cd3u6yH-8I--idxJDxFJLA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/doB1lBajSzuE8UGRGz2RQnwKdUvPjK5qNHv9qTSiZsN65BVYdKTke25IbJ8-256lyLKc2v0rCAge2GkfqObJevc18nDSiw7wKjaEZvgVY2TvikGDSRyj18heZyD1K0CLtG8LpM6mtGU_D0zbtsH4jNfz-Fs-xDASm804k-GjJCAo6tukFuPt65eNRMDDKSSJSQ5inBtyEa8URSSIvVmxNdcLp7VXaiWK0-OCEGG_c107h5oBZzcGwXWliW3kWMoE-vVuBh3v-dJknYE1oda8gTlWtz8GwGXi0xuoIxMDd7CJdqNX1ZJiyUyYPu1GNhHZJuFoHSwdEXo-BG2x1DUKew.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3461,23 +3478,6 @@
           "price": 200
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Daisy 6 Parça Döküm Yanmaz Yapışmaz Omlet Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261221154910-4436e82e",
-      "price": 959,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221154910-4436e82e-k.jpg",
-      "posted_at": "2026-12-21T15:49:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T22:10:47.803Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:10:58.112Z",
-          "price": 959
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3623,7 +3623,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:25:37.825Z"
+      "added_at": "2026-12-22T17:31:03.637Z"
     },
     {
       "store": "Amazon",
@@ -3631,7 +3631,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:25:37.825Z"
+      "added_at": "2026-12-22T17:31:03.637Z"
     },
     {
       "store": "AMAZON",
@@ -3663,7 +3663,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:25:37.825Z"
+      "added_at": "2026-12-22T17:31:03.637Z"
     },
     {
       "store": "Hepsiburada",
