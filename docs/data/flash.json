@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T11:05:45.974Z",
+  "updated_at": "2026-12-22T11:10:56.105Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hot Wheels Premium Formula 1 2'li Paket",
+      "url": "https://app.hb.biz/ic7t251YV8yB",
+      "price": 988.58,
+      "image_url": "https://cdn4.telesco.pe/file/gxTawYJcO2BfZBzk1bOiAp000IE9a6aOkfM8JtUNgRuztASsbx3TmZxFJBALIy7_tNjPl7fQIs7ejp8vpccsrAToyqb4b5Mx30siQ_xDb5kAudH_8G8SXdNSIu4F1dLpLVOlY_LTBSA0NMaG9V2yVv-X9NvZqVZEOyf6hcQ20d9hrLuIMgsnMricBR6woVvdb9577ESB80pwC4Nr_1n5k6wwM3_DfYlr5yYQjro3KySEV3pldz15Szq-McgxAnMEU7DDbWPMG7YCGV4zf3v4XtXjBrwmwMGXiTBhZ_WwOC06ZKgZSymag7xxcJRmaqSW2dtu4K02UaluvTbqHUiEzg.jpg",
+      "posted_at": "2026-12-22T11:09:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T11:10:53.087Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T11:10:56.099Z",
+          "price": 988.58
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Ofçay Tiryakisine Dökme Çay 1 kg x 2",
@@ -3547,23 +3564,6 @@
           "price": 139122.4
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung Galaxy Z Fold6",
-      "url": "https://www.amazon.com.tr/dp/B0D8T2ZB11?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 71917,
-      "image_url": "https://cdn4.telesco.pe/file/erkIcGxnCUqDwi7LXqkmTbfkxeRXzwjxdbUpnzgQLa-iwukstNbOHigZBFTo7uR91M-n2Rj1PF6i_wqPANqMnRJ_lKVmvgT9-2qOyg8109NV3ny8ibZ8TW_tRKXyRqy7mXsvzoDUDB0pFF2oI3mMxHHZv4tyYkYvaQ3E865GdpSGXeJuUxwx3lGM_VaFWEGotGiOUrsD0RPQfg_ynJxknH_RyRvoiT-RVbzEj7hm7_ZCSf2tU22gEoF3174Herq4Xc9YhDXmfMkjTfZ2QawEsYBe4p9zcbz6_00sUsM5HyIMcFYePz9n0NEErRjjdZriQ_fq9lkxN32A011J5O4wrQ.jpg",
-      "posted_at": "2026-12-21T17:47:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:50:57.406Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:51:00.419Z",
-          "price": 71917
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3717,7 +3717,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:05:37.893Z"
+      "added_at": "2026-12-22T11:10:49.404Z"
     },
     {
       "store": "Amazon",
@@ -3725,7 +3725,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:05:37.893Z"
+      "added_at": "2026-12-22T11:10:49.404Z"
     },
     {
       "store": "AMAZON",
@@ -3757,7 +3757,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:05:37.893Z"
+      "added_at": "2026-12-22T11:10:49.404Z"
     },
     {
       "store": "Hepsiburada",
@@ -3773,7 +3773,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:05:42.961Z"
+      "added_at": "2026-12-22T11:10:53.087Z"
     },
     {
       "store": "Hepsiburada",
@@ -3781,7 +3781,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:05:42.961Z"
+      "added_at": "2026-12-22T11:10:53.087Z"
     }
   ]
 }
