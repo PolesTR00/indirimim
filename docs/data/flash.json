@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T15:51:03.022Z",
+  "updated_at": "2026-12-22T15:55:49.662Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Metabo 602217500 BS 18 QUICK Akülü Matkap",
+      "url": "https://www.amazon.com.tr/dp/B00S9KAOWW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 10999,
+      "image_url": "https://cdn4.telesco.pe/file/tfpDbSLDC7zni2eFuW7pwx1_1XazhNbB_cuJPgLPnsYtRIzDs_dBYOf0ZOz3SELnG4fyf7_CkLapTtUHTspPjl-9-CnE8EUANI-TdQz-42uln2MakkF6DOCa1qbn3XnN7iMpbvvRE8YBt36j8ghL8aqXJ_ofxQoJ_8ysQZLSgowP-UF2q2aBD-dyFMB33c83c6pT5pnccJ29j1Qgy9oF2SfuB6TmbiQdDoqS9AnYxeJaFH6h5i0HqIdCpxkIad50kvCSfC6jAXOa4fe_e2TkpZfFIgPlp1fyYzSeKYG5GZG3EEGicWf6AZyIzM9v1xWd3H3MB6hpFjjVd3DQMvhX2A.jpg",
+      "posted_at": "2026-12-22T15:52:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T15:55:46.643Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T15:55:49.656Z",
+          "price": 10999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bingo Akıllı Kapsül Pro Bulaşık Makinesi Deterjanı…",
@@ -3439,23 +3456,6 @@
           "price": 4689
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "U.s. Polo Assn. Erkek Taş Basic Sweatshirt…",
-      "url": "https://onual.com/urun/u-s-polo-assn-erkek-tas-basic-sweatshirt-50333230-vr049-p-3765998",
-      "price": 670,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/07/25/84/20/IMG-8021119847160364645.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 670
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3601,7 +3601,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:50:56.227Z"
+      "added_at": "2026-12-22T15:55:42.716Z"
     },
     {
       "store": "Amazon",
@@ -3609,7 +3609,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:50:56.227Z"
+      "added_at": "2026-12-22T15:55:42.716Z"
     },
     {
       "store": "AMAZON",
@@ -3641,7 +3641,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:50:56.227Z"
+      "added_at": "2026-12-22T15:55:42.716Z"
     },
     {
       "store": "Hepsiburada",
