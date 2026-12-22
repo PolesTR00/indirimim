@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-22T09:50:52.750Z",
+  "updated_at": "2026-12-22T09:55:52.127Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Gastro 22 cm Kapaksız Tava",
+      "url": "https://app.hb.biz/EYLc7swJKbKf",
+      "price": 346,
+      "image_url": "https://cdn4.telesco.pe/file/RehQOVLs7TZDDSlcG-OfiQ0SiXiBUe38aUHwzaX-wSHnLC5biQ882u7l0PdffboaNNbvvLGaX8utLGOOhSkSRt320CCrm158o-Sq8Q-IzI-GLxkTJRC46Rq4fKJfUuYFs2DDCj3mZ0fyJINJgyPwt0891TZBn1CEBVrGggAjafcVj_gDviyqakhWGXWsOuwMKdL3QTxNp5T_eZ7XHo9A5X464xIH2ynQgPPJz4XWbRJkdtGSWw3_ZvFZFH2USPw5ki6_LihI03PVzOrKNTbxO7E2TE4b58shUmK8NpXDnS7FUqLSb9i6MjLlFlIpg4TlD4ggirzmLuC2hmbmoxn-ow.jpg",
+      "posted_at": "2026-12-22T09:52:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T09:55:49.110Z",
+      "coupon": {
+        "code": "SUNUMDA100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T09:55:52.120Z",
+          "price": 346
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221194440-da976dae",
+      "price": 240,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194440-da976dae-k.jpg",
+      "posted_at": "2026-12-21T19:44:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T09:55:41.256Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T09:55:52.120Z",
+          "price": 240
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pantene Onaricı & Koruyucu Şampuan 800 ml",
@@ -3544,43 +3581,6 @@
           "price": 150
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Magly Manyetik Yapı Blokları",
-      "url": "https://app.hb.biz/AhJEmlPq4cSm",
-      "price": 1580,
-      "image_url": "https://cdn4.telesco.pe/file/Mw7KOBVq6sSVL5uxKHPPJcEzdY3A8fzsbDvsE6SEkZi_CylFDQZkmXdahjpXZL_sLC8mvU0mkf3mizI62qLqehBiwPmKjHe2oZGq-YPkFuYT5aK-VtxL-7xd7RARv1ZJMt5bRdMweQU1ZZPiw8VRXQFvlvkhJQOx0heoMmQYPr1tAqg5tw3us21DDtHyymq-1PYM2XribeRRSo-hyKRHaRrOpvMe19NvckaGhL0XkxsJCY1G8vyyU989PylhYqGCyTxR7V56yP3Pyj0U6ufBYYAJRGdO8iRYu8_a3j5ozGEzv5JUb2do8FheJA8gRtmVw8-35IZqtZ--NoniIW9_9Q.jpg",
-      "posted_at": "2026-12-21T16:41:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T16:45:52.828Z",
-      "coupon": {
-        "code": "MUTLU200",
-        "text": "kullanın Hepsiburada (Satıcı : Magly)"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T16:45:55.836Z",
-          "price": 1580
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Old Spice Whitewater Erkek Hediye Seti: Whitewater…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221194521-dfdc3b81",
-      "price": 219,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194521-dfdc3b81-k.jpg",
-      "posted_at": "2026-12-21T19:45:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T16:45:44.832Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T16:45:55.836Z",
-          "price": 219
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3734,7 +3734,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:50:46.494Z"
+      "added_at": "2026-12-22T09:55:45.523Z"
     },
     {
       "store": "Amazon",
@@ -3742,7 +3742,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:50:46.494Z"
+      "added_at": "2026-12-22T09:55:45.523Z"
     },
     {
       "store": "AMAZON",
@@ -3774,7 +3774,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:50:46.494Z"
+      "added_at": "2026-12-22T09:55:45.523Z"
     },
     {
       "store": "Hepsiburada",
