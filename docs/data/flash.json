@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T12:36:24.808Z",
+  "updated_at": "2026-12-22T12:40:54.148Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SAPPHIRE NITRO+ AMD RADEON RX 9060 XT GAMING OC 16GB…",
+      "url": "https://www.amazon.com.tr/dp/B0F8C4RQ2R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 22499,
+      "image_url": "https://cdn4.telesco.pe/file/KwxQofEt9Bk1zp8sF8Z56WKI1UIk6VRHHrtyl-2j07DsxySYb5DpP0GOfMnjvxU6jqocEsK2mLSaxD_kDKomK8NAQg-kKmLIyged758pLX82WZdelwVGGj3UYZS6sGJdc-aF_iOPu4IgahxEM3ZDx03zZCNXR1tFQabi7BwGtiJ7cPB_Y14Xc93ZU_23uSGiHAnF8QPDGuH5n9GB_w3sL1mPIuhqjHVyNQwr1uq-UA3R9YngCuKo2z6jMsxcm78lK5U6C64FSC8W_khJMsw1X8wewvXbWlWij4RUupkRP0cJ8Jnk3_jdcFR4CsJCMJuLjMfrfLR0D3WZv75ku9Evyg.jpg",
+      "posted_at": "2026-12-22T12:37:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T12:40:51.125Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T12:40:54.139Z",
+          "price": 22499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Sıvı Performans Deterjanı Beyazlar 2145 ml",
@@ -3533,23 +3550,6 @@
           "price": 254
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kütahya Porselen Marcus 12 Parça 6 Kişilik Kahve Takımı",
-      "url": "https://yakaladin.com/firsat.php?id=20261221132515-ecd7ddf2",
-      "price": 549,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221132515-ecd7ddf2-k.jpg",
-      "posted_at": "2026-12-21T13:25:15+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T18:31:00.049Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:31:12.224Z",
-          "price": 549
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3695,7 +3695,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:36:18.103Z"
+      "added_at": "2026-12-22T12:40:47.304Z"
     },
     {
       "store": "Amazon",
@@ -3703,7 +3703,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:36:18.103Z"
+      "added_at": "2026-12-22T12:40:47.304Z"
     },
     {
       "store": "AMAZON",
@@ -3735,7 +3735,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:36:18.103Z"
+      "added_at": "2026-12-22T12:40:47.304Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3751,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:36:21.791Z"
+      "added_at": "2026-12-22T12:40:51.125Z"
     },
     {
       "store": "Hepsiburada",
@@ -3759,7 +3759,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:36:21.791Z"
+      "added_at": "2026-12-22T12:40:51.125Z"
     },
     {
       "store": "AMAZON",
@@ -3767,7 +3767,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:36:21.791Z"
+      "added_at": "2026-12-22T12:40:51.125Z"
     }
   ]
 }
