@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T18:49:59.455Z",
+  "updated_at": "2026-12-22T18:50:52.709Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Siyah İnci Yumuşak Tuşe Kışlık Fitilli Pamuklu Örme…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222214848-e8de5361",
+      "price": 339,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222214848-e8de5361-k.jpg",
+      "posted_at": "2026-12-22T21:48:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T18:50:42.182Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T18:50:52.702Z",
+          "price": 339
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hayat Sporcu Kapak Su 12x750 ML",
@@ -250,7 +267,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/qO_WsV9Emutvyc0Md9-_fzsmUWKLnEAcgdKmQ4y81gUS2vwu2aRIUX0eHhQ6xPzHy1YlxA6NJuUg-cgnqWrlH4Tqwpa4oIccKFVqoazWZHBmON2P1sEHwNKo7jKVBY2hIbRhO6o90z2BRmsBrdiZjdRo552-rGx4yFgPjG5Z_CLWqZaTsd7w1tclfR4vEuykUd8bYhKsOWk5sssdRZgasSiWqrUpff3xOt0IHY_3hWjPT9SEsrxdOOIlR7kG5x66IcqOCkqnG9qMcRfI8QZHoY3FyN8oMHU7CwzWC3qgb94s1F_FHpL8o8jhiqXAg-jInvAZ4nvEkB3gcdt972XK9A.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/dihZ5hGCNerBiwuzjJrfklMPZuxTbzB_5NySUI2DFixELeO3bPB2yVhBqaUMXPJX42CuRck9bNRlh4lupbDC406ns99S7JYF9_OM7hx_lJRvJCexZCFfFd1QCd6m2CkAWtCzKSP_VELwCJw-gk-g58QA38gQeiE8NDL_r5vcENDaUSdbn9VOZzJXvIK84a6g5Pi-SOfy2wS_xLUoCC5EGmzKmSEz3R47dA5Q2ZuMUe8WwrZ9uDaSk43vEUCvoyLMiHn5sECWBwgicPiUVGxdWcBIzQy4EsboM7LSAB6fT4_ISVLy_drYXMz0QECO0iTG6wHDJVj6d3TEbODhfKCUkA.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3476,23 +3493,6 @@
           "price": 1126.25
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221164822-d6e965bb",
-      "price": 1448,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221164822-d6e965bb-k.jpg",
-      "posted_at": "2026-12-21T16:48:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T05:05:37.168Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T05:05:47.259Z",
-          "price": 1448
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3638,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:49:52.473Z"
+      "added_at": "2026-12-22T18:50:46.284Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3646,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:49:52.473Z"
+      "added_at": "2026-12-22T18:50:46.284Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3678,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:49:52.473Z"
+      "added_at": "2026-12-22T18:50:46.284Z"
     },
     {
       "store": "Hepsiburada",
