@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-22T12:20:50.950Z",
+  "updated_at": "2026-12-22T12:25:45.397Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Sıvı Performans Deterjanı Beyazlar 2145 ml",
+      "url": "https://www.amazon.com.tr/dp/B07N764YV2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 113.93,
+      "image_url": "https://cdn4.telesco.pe/file/JkBzTwCC4Fxnn99jBEhY2R0zYlfFLXAgU6p-NR4z_FayxQnz2mEIlFjIwZZcWV6DWCqmEI4bjtc_2UcLd5JqxOJ49fPxli2bDjNI4C8uhRWXDSASz16-KGWHq9LAsLsMP26Qgf6IdjGNliWZlG8sZ_QsXaVorJcplH_bz3I31IrRRc_jG3TRhTShQeDgOscSyIWwZv2yWCUnwQcUfj4irsa2ovYxnFGuV-qjM2_t9_BUoCRlJEcitkCeTQG7jkT9XQyTmsyTNAAUo_xjEQwOZ8FQRhFnzAS_MI36oXs3E_wSrhwH1LYJwtLk1Bap4SdGyCxoO3K6w59QNH054cDQFg.jpg",
+      "posted_at": "2026-12-22T12:23:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T12:25:42.380Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T12:25:45.388Z",
+          "price": 113.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Kare%80 Bitter Çikolata",
+      "url": "https://www.amazon.com.tr/dp/B0827DDDW3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29,
+      "image_url": "https://cdn4.telesco.pe/file/Ov351OXgpm3bR0byP2tDWTin0bj1SojGM_2tMgU_uucjQ1hQ1-yK_IxeFyMzSkqa9Y92g2ukvjQhuhlVPxvtdDM8p42URv1pF5cLXh58cUrCRy6cvHmbzIkpdjW_qxFyEB6EX_4YbBBQEARB6RESuvf6brmlyx3ymp-utpseolfitcpWTB_rm6yw6Wbb2T5A1m0OqpGhfO1cAFrb2cGI3ieT0AxJ9jq8ohkaD_3gPXY2i1JQmo_zsJRNuqXA29-k4wv_lpwTst-qIFPSKB-M4BgSWbdDYxqrjJXggUrpiBkUY8qy8oS_IGC9yrMr67UmlRhreuiC6zW6hZWSz8zIHQ.jpg",
+      "posted_at": "2026-12-21T18:23:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T12:25:38.060Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T12:25:45.388Z",
+          "price": 29
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Xb2142/10 850 W Toz Torbasız Süpürge Türk…",
@@ -3516,43 +3550,6 @@
           "price": 549
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Koton Normal Bel Pamuklu Cepli Slim Fit Jean Pantolon",
-      "url": "https://app.hb.biz/wBPC0hNYcTS0",
-      "price": 624,
-      "image_url": "https://cdn4.telesco.pe/file/cbDBT5_veBCpz7A2IE2NG7nWHDHAQw60HQcNsb1VHeZr3hPHtxE9vtZrHhrToCwDXJwyPTei0ptc1S2rW_dIX3S34mtRfq_CT9uy8aPHxofvEVgUFL6y1qWO333EYDgumub0I0vvouy8ko771xRvSiT66kDFuaK_kpSigkHEqPKXkdNMhyNTMVZdJzwBmsteNlLyyjT3dcV3D47S-m9yZ38RcrOYrOgttrN6q5StNNK8mpuPribRrwBItPhp-7e7v5RFJhX_g-DLrHrfI-6yN1J6v0WJmOPusFG-LPQMhoiEAoYIYEdJ19j20UMHAvCXedSwFBS6K5kYkiBzcPVgzA.jpg",
-      "posted_at": "2026-12-21T18:21:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:26:34.473Z",
-      "coupon": {
-        "code": "KOTON21",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T18:26:37.485Z",
-          "price": 624
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Kare%80 Bitter Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827DDDW3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29.93,
-      "image_url": "https://cdn4.telesco.pe/file/O3CikAoaUvM5HWc5GUUnCM-M3dOJzc0vlkdQWvrwIvlnmbQKFHTgvPvG-Iu8gt3uRpoTsxR__735BcMt8Z7kX-NR6GbhOUOdTnlm7lha06YFJvxp8S7jT6QZX9RB8B8A77BNvyyOnjgrT6tcXVGWDtaG1RdfSZ5uTXSYsRfNOvI9AdW_rEJH8bY2iWZkBzAWiMwvXpuSGUmfhPvsZQL1RKJarGMKzsG3LMdfXNocpWXzRjoPn9eSkVMevhO5rwE2NaBxnF_1HJj7T5DLKYALS9wTuXdUzQ8fzxnWQZ9Aped3E88aHxdC2PeIPsZhWNNdS9koqyYjK07OFq8ldsiEKA.jpg",
-      "posted_at": "2026-12-21T18:25:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:26:34.473Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:26:37.485Z",
-          "price": 29.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3698,7 +3695,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:20:44.617Z"
+      "added_at": "2026-12-22T12:25:38.060Z"
     },
     {
       "store": "Amazon",
@@ -3706,7 +3703,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:20:44.617Z"
+      "added_at": "2026-12-22T12:25:38.060Z"
     },
     {
       "store": "AMAZON",
@@ -3738,7 +3735,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:20:44.617Z"
+      "added_at": "2026-12-22T12:25:38.060Z"
     },
     {
       "store": "Hepsiburada",
@@ -3754,7 +3751,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:20:47.935Z"
+      "added_at": "2026-12-22T12:25:42.380Z"
     },
     {
       "store": "Hepsiburada",
@@ -3762,7 +3759,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:20:47.935Z"
+      "added_at": "2026-12-22T12:25:42.380Z"
     },
     {
       "store": "AMAZON",
@@ -3770,7 +3767,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:20:47.935Z"
+      "added_at": "2026-12-22T12:25:42.380Z"
     }
   ]
 }
