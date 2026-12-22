@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T13:55:45.662Z",
+  "updated_at": "2026-12-22T14:01:54.001Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Fellas Meyve Bar Karma Kutu",
+      "url": "https://app.hb.biz/dtYpQRdh8QzY",
+      "price": 259,
+      "image_url": "https://cdn4.telesco.pe/file/oiVt7Gm9ZAW9WnZWLNFzpVmlfuxoZbr3x0_-SudDugqoh3eurWxWSEpArkF8lgRqVsd_1T07vrkeqhZ-S22Sr-igmfLPeqrIeId0oQtvjLoihXOnaPcpJ-OEfvAPo9kP-5PHUHOY5m7-K7CdCobNxuYlIPwDCQiaBdtl5HTsIqkF4xRiPOoZG-HrkRxSxsjo5-quTfbQTdx9bnovRPdqmWpjdM7tdX_vfAzbLQIsEw-3y4-o3SakyfvE9_ko38fW7_DyldkdecxT6Uq6NtM8hU-zCLG-tDMVyIZH6sT_DTmfMpPPezK0c0XrFzNOd16SdVtxVByagnWMc5gLbK6n7A.jpg",
+      "posted_at": "2026-12-22T13:55:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T14:01:50.984Z",
+      "coupon": {
+        "code": "YERİM100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T14:01:53.996Z",
+          "price": 259
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Loft Rıcardo Erkek Koyu Mavi Dar Paça Düşük Bel Slim…",
@@ -3530,23 +3550,6 @@
           "price": 6126
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Dankek Kakaolu Baton Kek",
-      "url": "https://www.amazon.com.tr/dp/B0827BYN44?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 55.65,
-      "image_url": "https://cdn4.telesco.pe/file/CuBUtEIp8QTj7nbDsinIanvzHmDPZsM5PWlUjJPWORoU6vll9i7HZb3h39BgpuWmNLr55mBAGVZhYWrOHdqvkxbDnfSezjf1KUoQQ9gUhhFV1GNTnMcKLa67kmgiaGJY_aQ9Egz2tPsT8GZbwM_rQQbRsTdB2SSouqFHp5fquIexH_3XYnW12chuTCoCoSc_cdFAgOYEOztmdtF9i4xrOF-Dd2O-r3pw7Pzvl0R4OGbbX9NLftrQ9Simw-Fmgt01p7qxoH3nWZcGRjIjLIhwN__vmgWGvtHI6A5JROwq2BHdTgsfr84n-nu46o7ok0ICygCNzVejNLE-jz2KnRAaNQ.jpg",
-      "posted_at": "2026-12-21T19:28:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:31:09.774Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T19:31:12.785Z",
-          "price": 55.65
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3692,7 +3695,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:55:39.310Z"
+      "added_at": "2026-12-22T14:01:47.381Z"
     },
     {
       "store": "Amazon",
@@ -3700,7 +3703,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:55:39.310Z"
+      "added_at": "2026-12-22T14:01:47.381Z"
     },
     {
       "store": "AMAZON",
@@ -3732,7 +3735,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:55:39.310Z"
+      "added_at": "2026-12-22T14:01:47.381Z"
     },
     {
       "store": "Hepsiburada",
@@ -3748,7 +3751,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:55:42.645Z"
+      "added_at": "2026-12-22T14:01:50.984Z"
     },
     {
       "store": "Hepsiburada",
@@ -3756,7 +3759,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:55:42.645Z"
+      "added_at": "2026-12-22T14:01:50.984Z"
     },
     {
       "store": "AMAZON",
@@ -3764,7 +3767,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:55:42.645Z"
+      "added_at": "2026-12-22T14:01:50.984Z"
     }
   ]
 }
