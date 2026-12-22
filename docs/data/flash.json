@@ -1,6 +1,58 @@
 {
-  "updated_at": "2026-12-22T16:25:53.525Z",
+  "updated_at": "2026-12-22T16:31:18.472Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Bello 18 Parça 6 Kişilik Çatal Kaşık Bıçak Takımı",
+      "url": "https://app.hb.biz/Jz4mW1D8V9We",
+      "price": 699,
+      "image_url": "https://cdn4.telesco.pe/file/o6eHCT1zvkSXbXKbEjKzu0iTMiYh3TD5gD8THJmG41-9UBnkgGlAQ1tJpSQQBPSv5UC1Fnzt7IPlcZJrJC1WBFey8fLO14zXQXi9OBlD5q3ZCIU8i9nY3iJGlCntm5zW-GrvzJrljR5SKwqfnu4Q4EgY9IxqfeLIfb9ckZCyLooimf7-3DPYRDP6FohkPXnJ3YR6bMRuu-AvdsbAUj1lxUC14m1m4BN0Q0R1ghODfZjGueTJBNus4nvUPCXEAd0W8_qalmoGYKLUtt_x_UsxMQIyZ-rZ1n5oJjlPUOcIJ1xQgziN9Zf-cmX9yIjLnhOFUePkfhRiU3BFqWcU8xo8aA.jpg",
+      "posted_at": "2026-12-22T16:25:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T16:31:15.455Z",
+      "coupon": {
+        "code": "TAMTAKIM150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T16:31:18.466Z",
+          "price": 699
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Mayi Tuzlu Sürülebilir Krema Deneme Paketi",
+      "url": "https://www.amazon.com.tr/dp/B0HW8D14KM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/nGBvxDoMQH1XGWRuzYoNaMSmPwP5sqjcaYHm-VDtT1F9SJmCGV34QSMj9EegKzljMerspcoQI0o6i0KqIrNYw0yRySos1ro38ZQN9mw0EuL-Wfb7VXJQ-v-LyVel3Hk-S_shR-2EtvEp1bV_wVNIT72i-iibsQM58-exRkAjquYCgIS_yDWoug6wS3aFr40tuI4OtvJ8zus3PJPU4e7WLPIu4hN0_t0fnJe7rY1ZRXLP0ftysKmx-DLaY5ekvB4U9uNKZEbVo0VcrgdhRir7_7uP2MoIyMzeiF6Tn_YQEygGFa92cKL-57eKLQOaXme6gXuJV5RmZmbERjg9ybVejQ.jpg",
+      "posted_at": "2026-12-22T16:29:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T16:31:15.455Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Asperox Sparx Bulaşık Makinesi Tableti 60'lı",
+      "url": "https://app.hb.biz/R1jZt1YNHtX2",
+      "price": 209,
+      "image_url": "https://cdn4.telesco.pe/file/T_wBf78tvougD1Ew8-mVVU0SOQ6AMjeQ5AKZQNXYij9U5jEhCA3eUlaCxCVuIilQv9JyULNYSN0J7gJ83SBRTETJMOCMWpLZ0zVZZLh5-piIaRFKXNifbfCCVRyEQCS256yq6CYvO1buKRPGZRrcwk4ST32mWznw9cCTZFFDDZ1PTqePc5LrfGbfGzVEqQ32tKyM1NHdiB5YrUfJehIzh3405F1XyX-aM_DQLoaJDlkZqqxFOGinNPx3I69-dFf6qthRWuDrLNZ4vxjtQyT8LcNqJaAZ70WpH7jeMXYuD_FMavDLzeBst-goruV4HTFsX80zT-Yl6SQlsC_U9T4YSw.jpg",
+      "posted_at": "2026-12-22T16:29:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T16:31:11.260Z",
+      "coupon": {
+        "code": "TAMBENLİK100",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T16:31:18.466Z",
+          "price": 209
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pure Baby Organik Bambu Özlü Islak Havlu 12×90",
@@ -3414,57 +3466,6 @@
           "price": 4240
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi Azur Buharlı Ütü",
-      "url": "https://onual.com/urun/philips-8000-serisi-azur-buharli-utu-3000w-p-1259506",
-      "price": 4372,
-      "image_url": "https://m.media-amazon.com/images/I/71EFmq2CqCL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 4372
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Xb2142/10 850 W Toz Torbasız Süpürge Türk…",
-      "url": "https://onual.com/urun/philips-xb2142-10-850-w-toz-torbasiz-supurge-turk-kahve-makinesi-hediyeli-p-3058210",
-      "price": 4999,
-      "image_url": "https://m.media-amazon.com/images/I/51UB9rvi3wL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 4999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 8000 Serisi Kablosuz Islak Kuru Epilatör…",
-      "url": "https://onual.com/urun/philips-8000-serisi-kablosuz-islak-kuru-epilator-bre709-05-lityum-iyon-sarjli-60-dakika-kullanim-p-3672784",
-      "price": 1724,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001818104916.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 1724
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3610,7 +3611,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:25:47.110Z"
+      "added_at": "2026-12-22T16:31:11.260Z"
     },
     {
       "store": "Amazon",
@@ -3618,7 +3619,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:25:47.110Z"
+      "added_at": "2026-12-22T16:31:11.260Z"
     },
     {
       "store": "AMAZON",
@@ -3650,7 +3651,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:25:47.110Z"
+      "added_at": "2026-12-22T16:31:11.260Z"
     },
     {
       "store": "Hepsiburada",
