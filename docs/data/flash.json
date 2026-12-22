@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T07:05:50.469Z",
+  "updated_at": "2026-12-22T07:10:58.705Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 230,
+      "image_url": "https://cdn4.telesco.pe/file/BKwzY2uc5bhHJ7u-x48vNKLYlLgqTyIsIXK30_uKyyKL9YPUkaJT6zAviFDtlZCTxlkRkcfd0xs95S1lpwU2wwPygTLnzd93sbJq0Bdsm-nUrh-YqfVfL6UE5Dw31oGjdUrYlYxHWB5JL7oC2-BjNB85Fqu4Bnd1HUarGb4OZeHzNdxqnoTafpI931Jky76f9QZpUOyPg4OxXzlAblFtC1bRHlUSNroE_Oh5uYm7NQuyl3x6uQ2rSnfmQhP4lEos15iZJJtkPvAvB1hHvb1kMZm0qVztEUkEf1LVwc8iysceqS1zueov-uwoHIi_DY_hTFFgKcGhZ_-cxB_5Q4DaGg.jpg",
+      "posted_at": "2026-12-21T15:19:54+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T07:10:52.229Z",
+      "coupon": {
+        "code": "ZELQBRL",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:10:58.699Z",
+          "price": 230
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nescafe Gold 600g%100 Çözünebilir Kahve",
@@ -3566,23 +3586,6 @@
           "price": 47.93
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doritos Hot Corn Acı Biber Parti Boy 180g",
-      "url": "https://www.amazon.com.tr/dp/B0GJFSGWQX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 270.82,
-      "image_url": "https://cdn4.telesco.pe/file/FYtzU1v1bd7ZbgHk-p9h7jWnMOksY9pEoJdA2il4sOqXXnswpGRWAPoueBsrRsRqU1eneDaLCVFPe2KWng7Sv9Z1HqSj3L6LQ29vkS-MWg5be6QTRbbabPJToca2EtvsNOagGdX4RjvJAvSiclh2cZ4F6kwD3d1gTxneCS5kzVdvqjtjlZA_Gr4yuzZstk6hcFaI242RqOr73gOWCiUzrkQx5ngEOwvtec9MpzPCJta0sStQX-c84T_joDfUP9uJU-SQB2WVD3DE8BFZCQ8_2_hNDuktbUKvPGoyvVJdSHaZ07MnkKpivIX2obPrGdY2CYuR4mZSwCHGZQyM9JIpyw.jpg",
-      "posted_at": "2026-12-21T14:52:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:55:47.165Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:55:50.173Z",
-          "price": 270.82
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3736,7 +3739,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:05:44.014Z"
+      "added_at": "2026-12-22T07:10:52.229Z"
     },
     {
       "store": "Amazon",
@@ -3744,7 +3747,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:05:44.014Z"
+      "added_at": "2026-12-22T07:10:52.229Z"
     },
     {
       "store": "AMAZON",
@@ -3776,7 +3779,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:05:44.014Z"
+      "added_at": "2026-12-22T07:10:52.229Z"
     },
     {
       "store": "Hepsiburada",
@@ -3784,7 +3787,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/vg5gsMohMxjB",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:05:47.456Z"
+      "added_at": "2026-12-22T07:10:55.684Z"
     }
   ]
 }
