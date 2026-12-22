@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T07:17:47.231Z",
+  "updated_at": "2026-12-22T07:20:56.870Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
+      "url": "https://app.hb.biz/PQIqKZQVeMNI",
+      "price": 215,
+      "image_url": "https://cdn4.telesco.pe/file/NaSPwHN0QDSKf-khqZgpTxTmpzbMgTcvwninQl1TFg4Rbg7Ggtn84bpeMrDRcX68QOk-6B70rbvm0pqueA6OMsHKkIrVxo49DjOiuXdYbMY6g1z_Qi_URw5oAHjvJa8blG39kSkCPjISCigxElFW_J2TvPY0wh-jV5SC3BTigRAbXLIWMBGlwWN0DuZJpRWK-rEur_vY9SFOnwh-o5fUi-HOMU-tgoG41b-J6z7j1yq6aEoWKisjIZBJkRhd3h299IA4BH7aagEwHAQQoQrtWPMToa7UstRuXxkf8uT7sHeVOD5cQJ0Qp-6CyFTnz_QPdTsmK-kc1IhmQ7KfeIdMrg.jpg",
+      "posted_at": "2026-12-22T07:19:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T07:20:53.853Z",
+      "coupon": {
+        "code": "IHTIYAC100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:20:56.864Z",
+          "price": 215
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Doğu Karadeniz Dökme Çay",
@@ -3569,23 +3589,6 @@
           "price": 66.67
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Karpuz Aromalı İçecek Kutu 330 ml",
-      "url": "https://www.amazon.com.tr/dp/B0H9T2DT9V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 47.93,
-      "image_url": "https://cdn4.telesco.pe/file/HDo2n38ybnRnqwfHDSo-PbC0XxKKbS8hVojec8-0fB4OkMYHeMHHMtO187bUN3ah6Tvy4Hn23HXEPlYHl0MuLwD6GghjMFt8N1AqdG_K-aTqHFYTq9G3f9H7GCwCIJ6-qNnPgE3rKEMVzyPE0dsk6ZCQSYdW9XCFDfT0OOwxR3uAuUIgJ9XptXbJECZNsXFKT4WSdBI7i4yLohCaDMUgYkrk54_ueXZK4-mCqlQ_A-b7fvc3BwDLJjZVZ0yz76Knoe3EvDYXLXDyNGDvnW4rrsHN3mbxJKqbeYa6Sv8Wv3hwAi-ISWJhD9I8Yu4B6S96mYSpHfCHsQInkS2aGLVVDQ.jpg",
-      "posted_at": "2026-12-21T14:52:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:55:47.165Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:55:50.173Z",
-          "price": 47.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3739,7 +3742,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:17:40.751Z"
+      "added_at": "2026-12-22T07:20:50.143Z"
     },
     {
       "store": "Amazon",
@@ -3747,7 +3750,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:17:40.751Z"
+      "added_at": "2026-12-22T07:20:50.143Z"
     },
     {
       "store": "AMAZON",
@@ -3779,7 +3782,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:17:40.751Z"
+      "added_at": "2026-12-22T07:20:50.143Z"
     },
     {
       "store": "Hepsiburada",
@@ -3787,7 +3790,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/vg5gsMohMxjB",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:17:44.212Z"
+      "added_at": "2026-12-22T07:20:53.853Z"
     }
   ]
 }
