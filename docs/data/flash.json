@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T05:25:46.777Z",
+  "updated_at": "2026-12-22T05:31:08.975Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Ice Flow Flip Straw Termos",
+      "url": "https://www.amazon.com.tr/dp/B0FQJXVT4M?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1126.25,
+      "image_url": "https://cdn4.telesco.pe/file/DEK_Bvul5txz_cQpPJC4VicsZE4gZ8EaiS7oqTC74xKEOl8Ysym7ozL-6dTsfCzAeK8lDGoghUJUgcLcWXQuIY0pGarOn4kOSn6FCV_PxZ_SxGTtbIr5arcm77InW-mcQthQN7SkoVOb9i2uSCrkoIU9XPjYMIaJ8uE6PEoXNFVdbuGXezQKSteJAL-rzpEk_0rbj3C1NcPREP3kSW_4QMg7ssKINPY5J6RCbdKftYd-h0nGXTCTejAY64qjTmxOsTb4dtZ8d0cm0xzFdM1kSU3xNOEV4z0x6E7Te8ANC73qszWXuusC6aBrF6cBZPK7syYbf3ah-wzSZZu9m-rRQA.jpg",
+      "posted_at": "2026-12-22T05:28:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T05:31:05.955Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T05:31:08.968Z",
+          "price": 1126.25
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
@@ -3823,23 +3840,6 @@
           "price": 35998
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pepsi Zero Sugar 1.5L",
-      "url": "https://www.amazon.com.tr/dp/B0DM5WWS34?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43,
-      "image_url": "https://cdn4.telesco.pe/file/mjKrPt1-WKT50AHnZdTfiP0oHRXvFFi_6bUzpEoq5h-ue0w9gan7tkgWP_jL_-ZBzbtIMyo76ZPgFtBnCnvXF7o7iMmBGDX98ra3ibOj_mZGy1foJRvjcJDgp5pvhkm7C8V5K1usFEJAvmJB9sIJJPrWrUytOFcYyRopqusooj7lAzm08bCjjRfUqLf-pkm7k1pWkV5zxp_7hLFY35pnZoXepLxO0opdMVVrZxYtjDU5xEfzsmbmeiPEf5YcaHQYSND-FeENEcNtvSMDdIcHt-kguN529SGMI0aCs0Nyogl5EZZFmJNz7zVL9Bt6tHtf09Qs0-CjrL1D3_-3g_iprw.jpg",
-      "posted_at": "2026-12-21T13:59:00+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:01:20.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:01:26.801Z",
-          "price": 43
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4001,7 +4001,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T05:25:40.414Z"
+      "added_at": "2026-12-22T05:31:02.682Z"
     },
     {
       "store": "Amazon",
@@ -4009,7 +4009,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T05:25:40.414Z"
+      "added_at": "2026-12-22T05:31:02.682Z"
     },
     {
       "store": "AMAZON",
@@ -4017,7 +4017,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:25:43.757Z"
+      "added_at": "2026-12-22T05:31:05.955Z"
     },
     {
       "store": "N11",
@@ -4025,7 +4025,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:25:43.757Z"
+      "added_at": "2026-12-22T05:31:05.955Z"
     },
     {
       "store": "N11",
@@ -4033,7 +4033,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:25:43.757Z"
+      "added_at": "2026-12-22T05:31:05.955Z"
     },
     {
       "store": "Amazon",
@@ -4041,7 +4041,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:25:43.757Z"
+      "added_at": "2026-12-22T05:31:05.955Z"
     }
   ]
 }
