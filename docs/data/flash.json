@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-22T10:55:47.564Z",
+  "updated_at": "2026-12-22T10:58:33.714Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0HTS2DCVR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2319,
+      "image_url": "https://cdn4.telesco.pe/file/QSjf8HgY0a0vXzkURfHnmoVvm6PgS8Unkj0HB8meTjTVwsR489MyvOkOLqWJyI-5fjSb3WWrWFaiWR8VSQKElHmhcPHSf_DBO2xBL8-gRzERN9l36jsmUBva1UVEs3sAdpvdm7SpRPdvucM0deIvVBCvJZBnuYzfAt01HLeCwoACly51vD_eEJkyvhbePixn_woPhyJbEoyJCfj7mfSRwCKSbCj9NOHvTysYzPAjO7x0em5AEpNi132xlwV6WK0u5HTSypBlFb3X_Gezzwwd5ikiQol0AOHnAaAOresdWsfYAKG54WAg3E8UwPcWWNLcm9tU7POnjG26WDzK48meDg.jpg",
+      "posted_at": "2026-12-21T17:27:04+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T10:58:27.317Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T10:58:33.707Z",
+          "price": 2319
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA W Unisex Outdoor Ayakkabısı…",
+      "url": "https://www.amazon.com.tr/dp/B0H7SHNKDW?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1983,
+      "image_url": "https://cdn4.telesco.pe/file/lHgAgTZuK6CgqQHaKm9U5IErQPka6iHvCN5UQa0GkQtyv1G11mlz4Ad8iTHKpEmTKV8iuA7D4bs2N9JNXdtO-luXh6s9CeiK6b-Bfpjv9Ttpzkb_JNv70mf0qihOS76yt6M8wtajoM9oDjGkLUs_rCtc9HJyIyJhJtYhWzIngd3PV2IJYae7b5YXFniIoOGglFwWgUsFiBB6kOjvJfgSnKphpGFOZU8qgHFIWN287uGKqCoXWBN8iptdoD2cnAl9ADgKZVCqcHUx-NdNtvy9-ZxIfT-isxmu4QkJBd2Jy2rCe-omORkKNxIWKCIyCjkbIIieo1GQFbIn48LKSGpZlA.jpg",
+      "posted_at": "2026-12-21T17:33:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T10:58:27.317Z",
+      "coupon": {
+        "code": "STIL500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T10:58:33.707Z",
+          "price": 1983
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Nizip Online Kuruyemiş Fındık Içi Kavrulmuş Eko",
+      "url": "https://yakaladin.com/firsat.php?id=20261222135600-da9a8f55",
+      "price": 365,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222135600-da9a8f55-k.jpg",
+      "posted_at": "2026-12-22T13:56:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T10:58:23.507Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T10:58:33.707Z",
+          "price": 365
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Unisex 2'li Paket Standart Fit…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221202211-3219d190",
+      "price": 301,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221202211-3219d190-k.jpg",
+      "posted_at": "2026-12-21T20:22:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T10:58:23.507Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T10:58:33.707Z",
+          "price": 301
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kristal Natürel Sızma Zeytinyağı Dolgun Güçlü Lezzet 3…",
@@ -3490,77 +3564,6 @@
           "price": 51722.75
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çokoprens Kakaolu Kremalı Bisküvi",
-      "url": "https://www.amazon.com.tr/dp/B08279NJ14?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7,
-      "image_url": "https://cdn4.telesco.pe/file/mnA5NdYgZDyBMaCSYsunsQLahVgavsyFCNUqjwiCveBl_ACCVvrAObubgvKWQKicpOiKxRYvmpE8aC3d3IJ4SyGms1RcbNiLc-o5iN9Jj5ti6OTQ7Cd5WJ_9kw5UpIjuUwrs6edD10z1LgfWMav7r4CbEZM6sOAaBwuUoJov37eX3lR2E8PJ-BcGERmWuRr6zbldYeZ-57uIvDCpXgfOfZBm8mCw3e6jVStJ2zBjseCD_iflXQ7lC2tjj8nBQrhXVwIi_fzWT9D70GmYifsJaablEfLO3muS0OU_TfEn_CyOUobu1z06Rs0y0b0mix7-QZKbwpAkztQRr0Kpsiluwg.jpg",
-      "posted_at": "2026-12-21T17:44:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:45:59.171Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:46:02.187Z",
-          "price": 7
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Fast Flow Su Termos",
-      "url": "https://www.amazon.com.tr/dp/B0F5WYGR6B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3999,
-      "image_url": "https://cdn4.telesco.pe/file/V5icRR2ArmWlgYY5qCYgk81XYqDAPacBE1JOOJrJdAoPTwlYtsENU2uVSuxtWHCNdz69H0RRX_luU_PeiAC1Pm8GdNvWbgIrB-VI705KQCJxrsz9fEwTfrTiU7W7kV_JpM6nuWug8XFEBWJwd-Af5vFRVEFLtooM4zzy09FIPQBsUjnuTlKRfQ_lQ_jVYb7GlXbCN9SWEarocQZg77rM1lqSLLAL8n0IDAHHrAs1HONV8cWA19TT0If-ohG7qxDAtBB9encB3N9S-TSIxcb7mLukznAo6tIidTJDVElv_x1hTlIGnpJ6bcuZ1Jn1uU8IX0gVa66hDyLm6CYd0jPsLA.jpg",
-      "posted_at": "2026-12-21T17:36:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:40:57.201Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:41:00.220Z",
-          "price": 3999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Varol 2 Adet Boncuk Silikon Yastık 800gr/adet 50x70",
-      "url": "https://app.hb.biz/aGH9amsoXa8K",
-      "price": 337,
-      "image_url": "https://cdn4.telesco.pe/file/VZ5nPriUV1wPSfgQJZJs36aAd5OfQO7ccB5NEkYhKGQj1dIHcU_dRUNpm6-z5CHpG2aoQr108rj4c_QHGGOwcEjROHksaXi9ts45TOJ72MKV3M7r4pZGSoFTyOMxmbPOAee_aP29pDa61xvDGxsiVScrijCXMRwjgiOgMf0VoSXX1pPhIsYtOhqZZEQWgBmqYlUvZp-5cDqp9OXgfRo9gaheuM4SXIprnA-E5G_rARmDQmVSJ_bhREA-o_gQ2wTQj7g7MN-wc6Et4rOmzlLqdee8aNiFB-QXZfZhZgVXMFfxvKROHIXzHCnStH2P_JfKSRepyzGi6nWjKlP2ce4XrQ.jpg",
-      "posted_at": "2026-12-21T17:40:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:40:57.201Z",
-      "coupon": {
-        "code": "HUZUR200",
-        "text": "uygula - 2 adet ekle"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T17:41:00.220Z",
-          "price": 337
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221111056-04af52a4",
-      "price": 86,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221111056-04af52a4-k.jpg",
-      "posted_at": "2026-12-21T11:10:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T17:40:44.962Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:41:00.220Z",
-          "price": 86
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,7 +3717,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:55:41.110Z"
+      "added_at": "2026-12-22T10:58:27.317Z"
     },
     {
       "store": "Amazon",
@@ -3722,7 +3725,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:55:41.110Z"
+      "added_at": "2026-12-22T10:58:27.317Z"
     },
     {
       "store": "AMAZON",
@@ -3754,7 +3757,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:55:41.110Z"
+      "added_at": "2026-12-22T10:58:27.317Z"
     },
     {
       "store": "Hepsiburada",
@@ -3770,7 +3773,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:55:44.540Z"
+      "added_at": "2026-12-22T10:58:30.691Z"
     },
     {
       "store": "Hepsiburada",
@@ -3778,7 +3781,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:55:44.540Z"
+      "added_at": "2026-12-22T10:58:30.691Z"
     }
   ]
 }
