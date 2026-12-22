@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T07:35:54.459Z",
+  "updated_at": "2026-12-22T07:40:52.012Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Perwoll Renkliler ve Siyahlar Için Hızlı Yıkama 2l",
+      "url": "https://app.hb.biz/74NT0Sf9Qptj",
+      "price": 94,
+      "image_url": "https://cdn4.telesco.pe/file/O27E5ccS7iBtecBLOHw3BVHi7vhXBrpggwm3X2nX9RXwCcByaf9s2GLetdeBXPeNgpmAzm8OJAeDpHffhZfKihlFAWK7mOadVvuuRHTUs_jt5_vjmtM6XUeGCDBU6iAM9t03n79yPVHwGsS-v90UakBCSuGwL4xGKbl4r8V1tvl5Axdso0IZR63XDU4VvbW2EoAeiCBCZzE--L_XZBOcSV8MM_zp-XIJ2W8MGO8TVkJ29q55KTIEvmab-uVIMltIopzcArEyrqStszU2SNDRu3YpQFoqQQy53IWu63QSvikgwnU-MIcP7jiCYTxOzKLKGsJ9IY-Qv6jGLPel1O0G7A.jpg",
+      "posted_at": "2026-12-22T07:39:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T07:40:48.989Z",
+      "coupon": {
+        "code": "IHTIYAC100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:40:52.004Z",
+          "price": 94
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Peros Ultra Güçlü Çamaşır Suyu 4 Kg Bahar Ferahlığı…",
@@ -3576,23 +3596,6 @@
           "price": 961
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Extra Dem Dökme Çay",
-      "url": "https://www.amazon.com.tr/dp/B07TXGL1QH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 231.13,
-      "image_url": "https://cdn4.telesco.pe/file/hZGnL4_kdLuuTPUmvSG7JJVR4F6movDBMZj0Xuc2hCw0L4EDPOT6KfmHWaUoYFwGExJiHOhUAQaDerfQQT6F5POICRV1XnXOf3jDDDHmQDDhT2WnxbJThZdIQHAgXJxRjPHbBVxi-xakBNBAs6jIKMpO6fE_GB05zqwK5xREdOBxTM--fm9yUPrTri4bkcrDI1gKExoY9tWcpRFAPE2yBHkEQetfJpoVFCtNKWUtvHYOrcjrFMfAQ75TPSObUvONHqo5bYHMAxMDYsZvglMCp3Nw_9gfeaDegcLMJc1xbcqIjeD388WEn8wIt-8wEEvOsWHzWL_TBOBGt0HCBN1Mjw.jpg",
-      "posted_at": "2026-12-21T15:02:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:05:47.659Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:05:50.673Z",
-          "price": 231.13
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3746,7 +3749,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:35:48.083Z"
+      "added_at": "2026-12-22T07:40:45.685Z"
     },
     {
       "store": "Amazon",
@@ -3754,7 +3757,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:35:48.083Z"
+      "added_at": "2026-12-22T07:40:45.685Z"
     },
     {
       "store": "AMAZON",
@@ -3786,7 +3789,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:35:48.083Z"
+      "added_at": "2026-12-22T07:40:45.685Z"
     },
     {
       "store": "Hepsiburada",
