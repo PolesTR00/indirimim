@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T10:20:51.316Z",
+  "updated_at": "2026-12-22T10:25:46.565Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221202012-b165d59e",
+      "price": 2182,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221202012-b165d59e-k.jpg",
+      "posted_at": "2026-12-21T20:20:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T10:25:35.808Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T10:25:46.560Z",
+          "price": 2182
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung Galaxy Tab S9 Ultra Tablet 12 GB RAM",
@@ -3555,26 +3572,6 @@
           "price": 2182
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
-      "url": "https://www.amazon.com.tr/dp/B0HD7N59YK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2182,
-      "image_url": "https://cdn4.telesco.pe/file/rfda19MU_QjWcCVSErkdCXfLJNkxS8uX5HfgHA16z-gMjW5wWOxE4p-bWqHQ751Zx9J1ZJCvGRPeMEKML69bbN5zbLw0GHL8FT6R4sPIkmFNbzVtzs0wK0VL7PfnW3clb4Ldz59K5rly8MVMfhFS1HVPcG3tm16RIZ0f9_akH8qSElsCmsaLqZ029vwCS8_298qzM6XByZTgbpl8q0rA-2rbGRcaComY9pNVBNB_SZj69h6bx_22Eu879d-XvFwEfFAdyV45WN-eagbPfnkAg48dFIhQ6tDYCTIZdhE_SSd-5z45kgQZCAfEU0-6BfbBKkoNUsDMExU2QBgIagzSKQ.jpg",
-      "posted_at": "2026-12-21T17:16:33+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T17:20:56.583Z",
-      "coupon": {
-        "code": "STIL500",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T17:21:06.468Z",
-          "price": 2182
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3728,7 +3725,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:20:44.926Z"
+      "added_at": "2026-12-22T10:25:40.080Z"
     },
     {
       "store": "Amazon",
@@ -3736,7 +3733,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:20:44.926Z"
+      "added_at": "2026-12-22T10:25:40.080Z"
     },
     {
       "store": "AMAZON",
@@ -3768,7 +3765,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:20:44.926Z"
+      "added_at": "2026-12-22T10:25:40.080Z"
     },
     {
       "store": "Hepsiburada",
