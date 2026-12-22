@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T06:31:08.974Z",
+  "updated_at": "2026-12-22T06:35:42.943Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
+      "url": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 719,
+      "image_url": "https://cdn4.telesco.pe/file/Gh7izQjWiyV_zmJPdRxS39HPouSG4GFfbTwg0taHBmgiJSHNjrbPF1ayUQNZ5_flw0mq3dGQM-voVEhmGuxA9GEElwXm1WcAf-H2QDckasy75nHV3zOKYdNmXfDku55LHkkex1rD8mr3bxIguWHFXDuDtG1OMs5_1PoCw6H9g3DXrkpaMyRmNIaaaEqwWOY8q3d-5J8bcr8G072z32ycQdSUtkkt0FFExOTjrByRFuovskjLLuNYgmGQFT0boyb04yN11uafkhyid2rBAlLNBHR4w3kB94YddthyhOBpkT2Gf086-cPLwtjR8SHFCpOrHVhftzzXCoVqJ_8wx8ysXw.jpg",
+      "posted_at": "2026-12-21T15:21:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T06:35:36.696Z",
+      "coupon": {
+        "code": "ZELQBRL",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T06:35:42.938Z",
+          "price": 719
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Dankek Lokmalık Kakaolu Kek",
@@ -3805,23 +3825,6 @@
           "price": 189.99
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Şekersiz Şeftali Şekersiz İçecek 1000…",
-      "url": "https://www.amazon.com.tr/dp/B0FNDWNXMF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 89.33,
-      "image_url": "https://cdn4.telesco.pe/file/Yvmq38RfBqD1qa3oYXk2VZYHVczRziTK5mONX-bNZVZahiS1eE6OOarHMnQlWRPZXccDyVVnA4Hp26Ik_kNenEApAGAlbcWuXm_7QEJGt9rXM_IDi4BGvSzw03FgEwdymvPQZJqBOuQKia3UuavDTJW-Ri_2vcROFVRSMs1MxkakHl-aYQ-DRA_KUH98kc48rwciJqajKiHfjemlAcz7DH-X2uV-6qCAhv9F2-GLOyDuoRITigzyIEPE2GoKeCB25-DAlz2Rhy6jO0mPwaUt1zTlunSdmI1jtEUcLMbkIAMfQ3Xw2lvr-KUb0lQRsuZjyPfFOQc7x_zgt2XPlmSKFA.jpg",
-      "posted_at": "2026-12-21T14:43:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:46:24.991Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:46:28.003Z",
-          "price": 89.33
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3975,7 +3978,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:31:02.695Z"
+      "added_at": "2026-12-22T06:35:36.696Z"
     },
     {
       "store": "Amazon",
@@ -3983,7 +3986,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:31:02.695Z"
+      "added_at": "2026-12-22T06:35:36.696Z"
     },
     {
       "store": "AMAZON",
@@ -4015,7 +4018,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:31:02.695Z"
+      "added_at": "2026-12-22T06:35:36.696Z"
     },
     {
       "store": "Hepsiburada",
@@ -4023,7 +4026,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/vg5gsMohMxjB",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:31:05.961Z"
+      "added_at": "2026-12-22T06:35:39.926Z"
     }
   ]
 }
