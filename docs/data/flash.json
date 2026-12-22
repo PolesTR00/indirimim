@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T11:50:55.606Z",
+  "updated_at": "2026-12-22T11:56:01.908Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4799,
+      "image_url": "https://cdn4.telesco.pe/file/ZVhMIn_Eh2dmu6j1i6sAb4ypNg4tqHFWJpmHuW-m4R7jMgIFBDrvYwDO5s__XndeCSi4baJAFOZFOxsHxj3YMwLRE22EcaNqyuFbXjwqDBePjkEB-S1X4ownLfw7nJPVhEVJlqCAN094l3S5UwLSU1wuHfNGuVadv8XyB4JHCQ8dQWe9Y-5-S153QIflxFd9iZo7qfW31CFZ09jUJmK4JUWoiRtja9dDyUkBINCxPrS0pES5eJ4HgZLK1hZPfclzLrGjUh6DUmutlrY5ocO-qaL3S_XCBRh88cpnE5DQKKEyK0d7Qn2UjTK0Gxr14ntIZbUA7vpYUFw5a8oqtWIiJg.jpg",
+      "posted_at": "2026-12-21T18:07:36+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T11:55:55.458Z",
+      "coupon": {
+        "code": "GECE1000",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T11:56:01.903Z",
+          "price": 4799
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Mağazasında Tüm İndirimlere Ek",
@@ -3536,26 +3556,6 @@
           "price": 1499
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 8000 Serisi Kablosuz Islak Kuru Epilatör…",
-      "url": "https://app.hb.biz/hjFPSLTG9VaS",
-      "price": 1499,
-      "image_url": "https://cdn4.telesco.pe/file/vRF5IP3-J3MmzDva1ny5VAQ60vYvi2juc6Q5UuZlzeRxZ0Ghaj2jh55gfTf2FQOccIrab089ctDuJmLvX0dShHuVfylhh7XbWuESnq-4i34AXzb7hGnfrJOeH9i30dpXdv3lwkuLgr_4a6TrR69MsAgGVFiMFUZcI9BRSeaiwXOTSFhLVjMCfjJUhwubT759-NipVFAXHebgahxvKS87nWZVuVuDDV2D4AE3OAYd22LstD3ZN19LpyZzOSYW8cJIcBOj9quZ_qTwEhkQ0zdtg_fy4D-pR6GAL67-t02HsC7qG8LGMeMVBQR52TXSiHXqhFahTMpHhTzMNOQOBlOCfQ.jpg",
-      "posted_at": "2026-12-21T18:10:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T18:11:29.071Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T18:11:32.083Z",
-          "price": 1499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3701,7 +3701,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:50:49.140Z"
+      "added_at": "2026-12-22T11:55:55.458Z"
     },
     {
       "store": "Amazon",
@@ -3709,7 +3709,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:50:49.140Z"
+      "added_at": "2026-12-22T11:55:55.458Z"
     },
     {
       "store": "AMAZON",
@@ -3741,7 +3741,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:50:49.140Z"
+      "added_at": "2026-12-22T11:55:55.458Z"
     },
     {
       "store": "Hepsiburada",
@@ -3757,7 +3757,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:50:52.583Z"
+      "added_at": "2026-12-22T11:55:58.891Z"
     },
     {
       "store": "Hepsiburada",
@@ -3765,7 +3765,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:50:52.583Z"
+      "added_at": "2026-12-22T11:55:58.891Z"
     },
     {
       "store": "AMAZON",
@@ -3773,7 +3773,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:50:52.583Z"
+      "added_at": "2026-12-22T11:55:58.891Z"
     }
   ]
 }
