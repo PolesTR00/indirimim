@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T07:56:15.879Z",
+  "updated_at": "2026-12-22T08:01:15.751Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180851-b08de893",
+      "price": 15669,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180851-b08de893-k.jpg",
+      "posted_at": "2026-12-21T18:08:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T08:01:05.230Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T08:01:15.746Z",
+          "price": 15669
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
@@ -3584,26 +3601,6 @@
           "price": 15669
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B AquaCare Series 4 Ağız Duşu",
-      "url": "https://www.amazon.com.tr/dp/B0CBPLVVTC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2899,
-      "image_url": "https://cdn4.telesco.pe/file/l2ka-H021L3olQLmf5U6qNa7LQGOl05G8mBt3bf1MMyoPveZnUXj0YiTI0-IofrGNbGWkj58sUnR9NVbIp6rGDfGsliRZnCFAC0EtAVz-HSlFoMvtA6EooSCm6agrJO0f1HI4Vr1d5-fLA_EV59V1uvhAVw-RP4Mz-9_R3QkSSMThWM8rHdklQZsx23bUbzlfcF9wZXb-b4BtK9IaWwhLsHUVhxuPTfQ2sOlKUxiXCrUKyA_rIh3pmp6b1cDAJnLzq_gzXznFwbncWNn1lMwMnwHRrdWHI0uKuj2TtZjVbspE2SDQqH--_ruuksh0nY2Ox9J6ez93nfl0Nq4YJGUuA.jpg",
-      "posted_at": "2026-12-21T15:08:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:10:56.590Z",
-      "coupon": {
-        "code": "GUZEL300",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T15:10:59.600Z",
-          "price": 2899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3757,7 +3754,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:56:09.507Z"
+      "added_at": "2026-12-22T08:01:09.233Z"
     },
     {
       "store": "Amazon",
@@ -3765,7 +3762,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:56:09.507Z"
+      "added_at": "2026-12-22T08:01:09.233Z"
     },
     {
       "store": "AMAZON",
@@ -3797,7 +3794,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:56:09.507Z"
+      "added_at": "2026-12-22T08:01:09.233Z"
     },
     {
       "store": "Hepsiburada",
