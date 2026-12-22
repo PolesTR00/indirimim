@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-22T09:31:37.137Z",
+  "updated_at": "2026-12-22T09:35:49.600Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hot Wheels 5'li Ferrari Araba Seti",
+      "url": "https://www.amazon.com.tr/dp/B0FHKLTSS6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 480,
+      "image_url": "https://cdn4.telesco.pe/file/dY8RDJ-J1pgPXzSJ_OvUBZDXY_m5i_cq1U8mtu1Bbx7SHtp6UT3CAD4Fi5T7VTpmNjZw2QR19D7uPLnH9wDBiXxBFXmtN9hKTi3wl1_iYpcCLCiNRM1FcwTfFN1lMBrbA7zHX5LjDxJHBLWRj925gHoTuhlADRa9BgHxoijUnjB3BHTjwhRZtYqumEwgFtMYHMUoa39oXsrX5e4kgKD30oF8T3RvBNo7cB2gXhxcmr3qu-xxLjI1IIsD0AL6WBEjaObIadgmr64tP1tae0DGoCuPLdiuPVqAfESrIQ0FMtm_YlBSlCFdcAQfvHvn78uBTnzk7xxUZjQ-B1wgyOD6wA.jpg",
+      "posted_at": "2026-12-21T15:32:44+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T09:35:43.153Z",
+      "coupon": {
+        "code": "OYUNCAK200",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T09:35:49.592Z",
+          "price": 480
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261221183419-efc5f1a6",
+      "price": 200,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221183419-efc5f1a6-k.jpg",
+      "posted_at": "2026-12-21T18:34:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T09:35:38.992Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T09:35:49.592Z",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sinbo SMX-2771 Stand Mikser",
+      "url": "https://yakaladin.com/firsat.php?id=20261221181435-41ab5b1d",
+      "price": 2599,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221181435-41ab5b1d-k.jpg",
+      "posted_at": "2026-12-21T18:14:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T09:35:38.992Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T09:35:49.592Z",
+          "price": 2599
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ABC DETERJAN Parfumia Zarif Orkide 60 Yıkama Çamaşır…",
@@ -3527,63 +3581,6 @@
           "price": 150
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "LEGO Speed Champions Ferrari 499P 77261",
-      "url": "https://app.hb.biz/elB8oUMjWuDn",
-      "price": 849,
-      "image_url": "https://cdn4.telesco.pe/file/PVv2-7kxppdoPgn2-a8wQx_SAr4Bc1BDJGcJXt8-mv6GJMl_pQk1a8fdCnUJmQTK3euCRgZ1uOOBq9TEaGoYdQbfjSqAETanb8Sb-5eU4MDW89QLKtQxvZQuTVIuSP83xXr74A_DUwSJ1ivWmXBO8tqvfTKDOKlxRt8PbQoQGD9A3kGumrHeHiiCdyI23DFyx8O1CgA_Yct1Xeg_zGSw2QNQ6t7e2lHD_zf8aDX67Aqhul3UHFVcIv8YPohzxBRRPVv1ryFgBs84UEWlCik-VpUmTTOvQzi53vP-b-3Bxdxx_f-CxjUUTcfbQkS6gggIqv7axVv0Vzc7s4IrMz4trA.jpg",
-      "posted_at": "2026-12-21T16:37:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T16:40:56.864Z",
-      "coupon": {
-        "code": "MUTLU200",
-        "text": "kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T16:40:59.876Z",
-          "price": 849
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "LEGO Speed Champions Bugatti Centodieci Hiper Spor…",
-      "url": "https://app.hb.biz/gTIDhoIp6tdc",
-      "price": 883,
-      "image_url": "https://cdn4.telesco.pe/file/hUQWjNxtVpoXcai8rbpDMrHug9ZZdnk7AnTcwKgTd3r_O8DcyBSEByhTOM7P6GMXG1rtyKDRo473upUHBHjJEl_xRB7SzoRbjqDK9Wjpp7-aR5EyLFgTfzgvokTr1N0bXMK6f6iAzm1LnW96W6jfe2kcVsTFUepav_HLOMN-d6dTc9_IxTijsPSvHs0YD9RQAhfItXiyl0z0ARo91EJ6O-xl8RUU_A5KokOB1QRsvixHKtwzZ4bx51Xyefq_hCaR3z5R0JtUAB-J1ldOsrQWu6GnLNxhOHL0LuxqNgOcBkCTK8sWK3XaA3BDzuUENW9oAnfp7fDjiap5ndvqb3TYBA.jpg",
-      "posted_at": "2026-12-21T16:39:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T16:40:56.864Z",
-      "coupon": {
-        "code": "MUTLU200",
-        "text": "kullanın Hepsiburada Tanıtım"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T16:40:59.876Z",
-          "price": 883
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aptamil Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221184144-02b62fa2",
-      "price": 200,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221184144-02b62fa2-k.jpg",
-      "posted_at": "2026-12-21T18:41:44+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T15:45:46.011Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:45:56.199Z",
-          "price": 200
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3737,7 +3734,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:31:30.668Z"
+      "added_at": "2026-12-22T09:35:43.153Z"
     },
     {
       "store": "Amazon",
@@ -3745,7 +3742,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:31:30.668Z"
+      "added_at": "2026-12-22T09:35:43.153Z"
     },
     {
       "store": "AMAZON",
@@ -3777,7 +3774,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:31:30.668Z"
+      "added_at": "2026-12-22T09:35:43.153Z"
     },
     {
       "store": "Hepsiburada",
