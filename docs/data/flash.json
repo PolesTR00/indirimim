@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T04:45:51.225Z",
+  "updated_at": "2026-12-22T04:50:56.279Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Çokomel Çilekli Marshmallowlu Bisküvi",
+      "url": "https://www.amazon.com.tr/dp/B082GJPRJ9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 69.97,
+      "image_url": "https://cdn4.telesco.pe/file/UJphxVBb5ijHZziPF7RxCcWKFZ3y1o0cSPZwlNFPqMtdLn8I-AYRoMf7tytnF1z6enDUXboMB265u-2bnz2Dd2XMWXQ7UhvNyl6P1J00D-hlLMJGWa96KI09qG9ZzOO_d8e60yeaIVvFg4Kx7U09OhwviSQxD_AzarpGV9EerQOmwuls9uVdehRmv2JIruu1NXQ3e8G22FSXP2jXkEhWOESycj5dSSU920ZrKXFJtuNSo6IkMOB-IYilFHxiL-MYYQ-P8m_evzVQretN1az2YzvQf_1weQut6U2E3C7CdO10y-5TNOQ7vgr0o3MjYbovNeQQx1n23wDe04XfFn59FA.jpg",
+      "posted_at": "2026-12-22T04:45:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T04:50:53.256Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T04:50:56.271Z",
+          "price": 69.97
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Suwen Uzun Gecelik %13 Elastan Koyu Mavi Kadın Örme…",
@@ -3984,7 +4001,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T04:45:44.951Z"
+      "added_at": "2026-12-22T04:50:50.033Z"
     },
     {
       "store": "Amazon",
@@ -3992,7 +4009,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T04:45:44.951Z"
+      "added_at": "2026-12-22T04:50:50.033Z"
     },
     {
       "store": "AMAZON",
@@ -4000,7 +4017,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:45:48.208Z"
+      "added_at": "2026-12-22T04:50:53.256Z"
     },
     {
       "store": "N11",
@@ -4008,7 +4025,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:45:48.208Z"
+      "added_at": "2026-12-22T04:50:53.256Z"
     },
     {
       "store": "N11",
@@ -4016,7 +4033,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:45:48.208Z"
+      "added_at": "2026-12-22T04:50:53.256Z"
     },
     {
       "store": "Amazon",
@@ -4024,7 +4041,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:45:48.208Z"
+      "added_at": "2026-12-22T04:50:53.256Z"
     }
   ]
 }
