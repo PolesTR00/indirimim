@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T17:45:56.839Z",
+  "updated_at": "2026-12-22T17:50:56.243Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bir Tık Home Yeniden Kullanılabilir 100'lü Esnek…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222204548-a5f788bc",
+      "price": 25,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222204548-a5f788bc-k.jpg",
+      "posted_at": "2026-12-22T20:45:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T17:50:45.785Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:50:56.238Z",
+          "price": 25
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Suwen Treasure Night Erkek Eşofman Üstü",
@@ -199,7 +216,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/aTHvpXCnNBw1HDF1JkMSv-q-7tvqPywcG3RosiDybRQ4RwYIuwYUS3I80t24TsoVd01zFhrMVToHHz6VG1fQpRXwoOVb2ZetlF2O-p9eFZ0BUur-oAIkFXMn7b3RWokc3LzFUWU5h1lobhlx-tSWpxTD8vCtZhdS0OPywRJA6KOqZHszMcwr5lEmmdlZ-6gteS08WJ9zdKlU9B_U7MwFvsJhFeWFye00fwhxN-Rv544T0ApyxJFjVI26BUSDNsqrnKI0k1Un9Ywr8Maf9qYzJWC0UhJvCV8IcYB1TdITXwr8A5McwIbZ027HN3dDfN4n9EesNBNYrQGpBDfq2gTRTQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/liMmZfnG_zkF0k4NLOyY2ygwLV9rDTo_hc8cModGGBmdZiTQ3eXC6jcG6qXMxTnzSy6B3Gjc37vvPjdh38uOq6q6zobvZwkBtAx_jDacX5Yf-fqTFGtXCq93Go9ihE6miVtzUDJhG3sJRKI1u2CVHO3SyjugyoCcn1lRVQuJAeXyfDx82KMlfugj1aWbyLXDQ071IRZaZEqVf--dwrpySNwOJcmxu3vtOh-yy5364HgRNXgbTbPRxR1wcmvl-N_ntilDM6jkOyeTIQKcupTKeesSWCDs-Y4pniH7MLz3Y5z50JTi58we0zRGq1qFxqoXEnYwA5Dc4zXd8k0k6mGPCA.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3476,23 +3493,6 @@
           "price": 69.97
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Suwen Uzun Gecelik %13 Elastan Koyu Mavi Kadın Örme…",
-      "url": "https://onual.com/urun/suwen-uzun-gecelik-13-elastan-koyu-mavi-kadin-orme-kumas-ile-rahat-kullanim-p-3766810",
-      "price": 299,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001463424112.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:47:51.803Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:47:51.803Z",
-          "price": 299
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3638,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:45:50.338Z"
+      "added_at": "2026-12-22T17:50:49.867Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3646,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:45:50.338Z"
+      "added_at": "2026-12-22T17:50:49.867Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3678,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:45:50.338Z"
+      "added_at": "2026-12-22T17:50:49.867Z"
     },
     {
       "store": "Hepsiburada",
