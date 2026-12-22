@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T13:10:55.746Z",
+  "updated_at": "2026-12-22T13:15:55.792Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro 2'li…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221221022-991c3aea",
+      "price": 1729,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221221022-991c3aea-k.jpg",
+      "posted_at": "2026-12-21T22:10:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T13:15:45.053Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T13:15:55.784Z",
+          "price": 1729
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Classic Legendary Vakumlu Çelik Termos",
@@ -3530,26 +3547,6 @@
           "price": 1799
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro 2'li…",
-      "url": "https://www.amazon.com.tr/dp/B0B51F586W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1719,
-      "image_url": "https://cdn4.telesco.pe/file/gumZdlC5X5shQnUybyz3AY0kxDnan15uShXgWlE8pMegoScokIQO3SeYaKEGYnJ1cwS9On15zH7243DhL_bR1ZlT18mxnDGgg9QDSXV8FENFu3Y-_7y9Y66nLp4CcoypDmbNktDMleHxWXswiIX3a5DMzHDGOYmGbb142-6SWWwYVKCLkLnuZt51orHkdYfG2yZATBVFoq7uA0zZvbMyXqs3YrCs-Zb3Pz14NTezDAu4DJXhEOAG-6aXMS12GYgYNLlmpbPmN0UG1zWrMpIAm7Q09gwdZztVT39UDm4NDicMEBxA2TYCVgRtfCufvDG2hv7aLTx-QKseRGxfNf0peQ.jpg",
-      "posted_at": "2026-12-21T19:08:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:10:58.752Z",
-      "coupon": {
-        "code": "FINAL500",
-        "text": "kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T19:11:01.769Z",
-          "price": 1719
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3695,7 +3692,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:10:49.323Z"
+      "added_at": "2026-12-22T13:15:49.380Z"
     },
     {
       "store": "Amazon",
@@ -3703,7 +3700,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:10:49.323Z"
+      "added_at": "2026-12-22T13:15:49.380Z"
     },
     {
       "store": "AMAZON",
@@ -3735,7 +3732,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:10:49.323Z"
+      "added_at": "2026-12-22T13:15:49.380Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3748,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:10:52.724Z"
+      "added_at": "2026-12-22T13:15:52.770Z"
     },
     {
       "store": "Hepsiburada",
@@ -3759,7 +3756,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:10:52.724Z"
+      "added_at": "2026-12-22T13:15:52.770Z"
     },
     {
       "store": "AMAZON",
@@ -3767,7 +3764,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:10:52.724Z"
+      "added_at": "2026-12-22T13:15:52.770Z"
     }
   ]
 }
