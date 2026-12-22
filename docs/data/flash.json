@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T19:46:32.522Z",
+  "updated_at": "2026-12-22T19:50:58.451Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestle Coffee Mate Kahve Beyazlatıcı 625 g Ekonomik…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222224931-814a377c",
+      "price": 161,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222224931-814a377c-k.jpg",
+      "posted_at": "2026-12-22T22:49:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T19:50:47.779Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T19:50:58.444Z",
+          "price": 161
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Gold Honey Flakes Ballı Mısır Gevreği",
@@ -3476,23 +3493,6 @@
           "price": 45.27
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Black+Decker BDCDD12K-QW 10.8V 1.5 Ah Li-Ion Darbesiz…",
-      "url": "https://sl.n11.com/n/vEvCOpk",
-      "price": 1649,
-      "image_url": "https://cdn4.telesco.pe/file/pbkt_44R6wUcCcAaCWHaApHZYivWgy8Nb4HYvgAD2KPQucqsh_2-52vrhejqHyemvxU1_E4rzIw-sGJ85jCOuIYY5Xt1TbZf-GZ4y4e4M8AUY4dVDHtNNFZO_VBG_2nZFMUWZt1L1eeJdqAHP1T1qqq930iBwpKD3g7QwPjfM9R29xCDdl8eo1vY6fQCgBORAoyeq6IEZ2us47Tlr7iQLJXRVMwdXpYlmR1ORKvyAIYAkxR95kCHudVTWWRoieAa12f5rlpsJ7VLcR0vKGn-AglWNMCPvd4mwQhs6yMBGWDbLstpSIlvGc6jJ5BW3vGo2CmCyt9zqNYXeqZ5Y_hFAg.jpg",
-      "posted_at": "2026-12-22T06:12:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:15:50.990Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T06:15:53.999Z",
-          "price": 1649
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3638,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:46:25.773Z"
+      "added_at": "2026-12-22T19:50:52.150Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3646,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:46:25.773Z"
+      "added_at": "2026-12-22T19:50:52.150Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3678,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:46:25.773Z"
+      "added_at": "2026-12-22T19:50:52.150Z"
     },
     {
       "store": "Hepsiburada",
