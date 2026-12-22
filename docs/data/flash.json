@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-22T11:46:27.797Z",
+  "updated_at": "2026-12-22T11:50:55.606Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Mağazasında Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261222144727-9775f9c6",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222144727-9775f9c6-k.jpg",
+      "posted_at": "2026-12-22T14:47:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T11:50:45.157Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Selin Limon Kolonya 900 ml 80° Alkol İçeren…",
@@ -3544,26 +3556,6 @@
           "price": 1499
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
-      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4799,
-      "image_url": "https://cdn4.telesco.pe/file/ZVhMIn_Eh2dmu6j1i6sAb4ypNg4tqHFWJpmHuW-m4R7jMgIFBDrvYwDO5s__XndeCSi4baJAFOZFOxsHxj3YMwLRE22EcaNqyuFbXjwqDBePjkEB-S1X4ownLfw7nJPVhEVJlqCAN094l3S5UwLSU1wuHfNGuVadv8XyB4JHCQ8dQWe9Y-5-S153QIflxFd9iZo7qfW31CFZ09jUJmK4JUWoiRtja9dDyUkBINCxPrS0pES5eJ4HgZLK1hZPfclzLrGjUh6DUmutlrY5ocO-qaL3S_XCBRh88cpnE5DQKKEyK0d7Qn2UjTK0Gxr14ntIZbUA7vpYUFw5a8oqtWIiJg.jpg",
-      "posted_at": "2026-12-21T18:07:36+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:11:23.806Z",
-      "coupon": {
-        "code": "GECE1000",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T18:11:32.083Z",
-          "price": 4799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3709,7 +3701,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:46:21.248Z"
+      "added_at": "2026-12-22T11:50:49.140Z"
     },
     {
       "store": "Amazon",
@@ -3717,7 +3709,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:46:21.248Z"
+      "added_at": "2026-12-22T11:50:49.140Z"
     },
     {
       "store": "AMAZON",
@@ -3749,7 +3741,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:46:21.248Z"
+      "added_at": "2026-12-22T11:50:49.140Z"
     },
     {
       "store": "Hepsiburada",
@@ -3765,7 +3757,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:46:24.779Z"
+      "added_at": "2026-12-22T11:50:52.583Z"
     },
     {
       "store": "Hepsiburada",
@@ -3773,7 +3765,15 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:46:24.779Z"
+      "added_at": "2026-12-22T11:50:52.583Z"
+    },
+    {
+      "store": "AMAZON",
+      "code": "BAKIM2000",
+      "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T11:50:52.583Z"
     }
   ]
 }
