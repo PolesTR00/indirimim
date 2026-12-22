@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-22T12:56:22.826Z",
+  "updated_at": "2026-12-22T13:01:20.433Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Ve-Ge 6'lı Şeffaf Fil Koli Bandı 45 x 40 cm Paketleme…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222155805-c76caeca",
+      "price": 41,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222155805-c76caeca-k.jpg",
+      "posted_at": "2026-12-22T15:58:05+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T13:01:10.099Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T13:01:20.428Z",
+          "price": 41
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "KS Games LüKS Tombala",
+      "url": "https://yakaladin.com/firsat.php?id=20261221215230-d688d5c2",
+      "price": 254,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215230-d688d5c2-k.jpg",
+      "posted_at": "2026-12-21T21:52:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T13:01:10.099Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T13:01:20.428Z",
+          "price": 254
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Belirtilmemiş Direkçi Koli Bandı 6 Adet Şeffaf…",
@@ -3519,40 +3553,6 @@
           "price": 1080
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Okey Klasik 40’lı",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215704-99cf916f",
-      "price": 279,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215704-99cf916f-k.jpg",
-      "posted_at": "2026-12-21T21:57:04+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T19:01:11.131Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T19:01:24.295Z",
-          "price": 279
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Nivea Kadın Sprey Deodorant Black&white",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215434-eb54031b",
-      "price": 74,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215434-eb54031b-k.jpg",
-      "posted_at": "2026-12-21T21:54:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T18:55:36.862Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:55:47.554Z",
-          "price": 74
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3698,7 +3698,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:56:16.260Z"
+      "added_at": "2026-12-22T13:01:14.035Z"
     },
     {
       "store": "Amazon",
@@ -3706,7 +3706,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:56:16.260Z"
+      "added_at": "2026-12-22T13:01:14.035Z"
     },
     {
       "store": "AMAZON",
@@ -3738,7 +3738,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:56:16.260Z"
+      "added_at": "2026-12-22T13:01:14.035Z"
     },
     {
       "store": "Hepsiburada",
@@ -3754,7 +3754,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:56:19.810Z"
+      "added_at": "2026-12-22T13:01:17.419Z"
     },
     {
       "store": "Hepsiburada",
@@ -3762,7 +3762,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:56:19.810Z"
+      "added_at": "2026-12-22T13:01:17.419Z"
     },
     {
       "store": "AMAZON",
@@ -3770,7 +3770,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:56:19.810Z"
+      "added_at": "2026-12-22T13:01:17.419Z"
     }
   ]
 }
