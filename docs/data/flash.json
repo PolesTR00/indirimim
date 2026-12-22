@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T19:50:58.451Z",
+  "updated_at": "2026-12-22T19:56:13.556Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Just Home Medium Mono 7 Sepetli Oyuncak Dolabı Beyaz",
+      "url": "https://yakaladin.com/firsat.php?id=20261222225122-f28fd55f",
+      "price": 1324,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222225122-f28fd55f-k.jpg",
+      "posted_at": "2026-12-22T22:51:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T19:56:02.690Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T19:56:13.550Z",
+          "price": 1324
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestle Coffee Mate Kahve Beyazlatıcı 625 g Ekonomik…",
@@ -335,7 +352,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/DnhcPFkDCYKVjE5mM-TDwb8Jn1g4jlu2o305KUZMqF4xFO4eNk99HWisX0wdZYhsCCYpL47fAJsgs8KqXJcM0rQo04ppY2C80yeVJyRGYkyfMG9sLTexnpGL3eSjCVyy9Y8f8iUAO0g034Kd8kjQoYeOxev-6IWQ3GEeO8dkoKaTRLYlpnJ9BSckN_YiPKBzYoz_fKuZhnfkV7XgGjKNiOlPOxNWuqtXL56_q2wSzUZrjq5Ygt54udtyKmejtid2xJNvSXqeW18KRyg0bmfaTFb7XCL77PdWqXUF7WaJa8TlGS12ShyPTHVBYmV6AUnFVKYfkyxBM2ZK0GRzk6w9tA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/CPDfXgHvwKBmKEzKdoBUyTggaeQUmYQg1t0huzRcYxjJHgZl8i_hSDUWTzKhJBmmrFhubwpzDucoCZN5QMtdCvFwzO9eqx4TH5qYW1vt7fzSsee9OhOh7YMdsddPx7uk7s7qprVweeS8FX82eO6qQw24TOKV-0ON4-POEUSEhoGP4n1HqX2jGDkM1nA1XfDUQ8T2u1rLIy6iWrVXnxxbVN31dfX7CfrvzQaspmtAzQZjONTniybAqkVH9Gcg0YvBqJtuJI68QUq0kCVcDYPWxCeICtsQeRrROveWMvbyekFXD7JCttYE2vQC11_2DhfvYmBXavG2m0_obHU2LIW6Lg.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3476,23 +3493,6 @@
           "price": 39.93
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Dankek Lokmalık Havuçlu Tarçınlı Kek",
-      "url": "https://www.amazon.com.tr/dp/B0827C1CC2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 45.27,
-      "image_url": "https://cdn4.telesco.pe/file/NFXqWAXKP4DliEy6kGaq1PTwxYnpM2_pzB0EWwpgaXWReYIEEreVwTxT0rv6JTIrgHPrrqwoCZyywjUXJhss8gX1czPCkXMBRdfZ2ffwOSsKDLT6icgaP017JCLJkQvuMXXJKqk9j-6aF4FNLWjvxgItmvYl6xN13sIJmtLB7rL8QBf0F6A12ipaWtsRvdsmd-2SuGDK4eCjvW6eBZkLPR2Vfsabi3UzweteNmH5RDAh6raZwpVP68T7MgrIvK2olQu-Rhmi3VrSUefCMipbmwasiNrHqBvBE8a-nvh40rr-gAgVWqdEyPqPY8BX1z5XI3aSKnNi7TO3eEpHuRb_bA.jpg",
-      "posted_at": "2026-12-22T06:25:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:25:44.062Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T06:25:47.078Z",
-          "price": 45.27
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3638,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:50:52.150Z"
+      "added_at": "2026-12-22T19:56:07.090Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3646,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:50:52.150Z"
+      "added_at": "2026-12-22T19:56:07.090Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3678,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:50:52.150Z"
+      "added_at": "2026-12-22T19:56:07.090Z"
     },
     {
       "store": "Hepsiburada",
