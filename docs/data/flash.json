@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-22T10:15:54.663Z",
+  "updated_at": "2026-12-22T10:20:51.316Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy Tab S9 Ultra Tablet 12 GB RAM",
+      "url": "https://www.amazon.com.tr/dp/B0CBHTHDXR?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 37480,
+      "image_url": "https://cdn4.telesco.pe/file/InBcf34cttqFeeDhj9sx6BW3rog9KTC122DeF2Y0CIeqrXfa74n6YJmI8K05Y9WWX3T8_RZgaaOzNkX13aI_it7OdveogniD2HJ5m9WsZoKmowoLvarsj-tC2MUhofokyGipWrU4bK7FXLcDb_cij8GrLsOlTKJO5QrnGz-NSYVLOznL0V2NkLa6GmLcnJZADEViaUJTum_shV_OPp7qjhUxR2ncIlEf3UudAmVfZyf06Iw501ymM4eeIu2JnO2OXhuwS5i66QUp9PPHAtfrFSQzqd60g8T1JETDAexujMd9lDhIMjmXV5D44nG3mJw6TvO0XfofS0xIRYhFIfONWA.jpg",
+      "posted_at": "2026-12-22T10:17:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T10:20:48.299Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T10:20:51.311Z",
+          "price": 37480
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS ROG Pelta Beyaz Kablosuz Oyun Kulaklığı",
+      "url": "https://www.amazon.com.tr/dp/B0FLDBZMWP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4689,
+      "image_url": "https://cdn4.telesco.pe/file/JCAetHLFBQMbwo3_rY-mnaHnvy5NdyoYGDlaQ4uFDRVP0kK0RJbChuyDKivPQPyEECx4f43JSmxKiBfHnN7kObXykepFQ5D5vI8ubouv211qK-YugVCr96_FDvgAJgXTrA9uCcQ7t514DoYVi1iusWmLpKB2pWD27tPsuOZwDOGOUebSZEyG2w_NoFMxOSd4NW1Rx5Lnrzw4AmOmoXpA_P1uVyhinBPZyI_tqD5Ru_m9RGeKZUO-XJEBJsj6KQkd9fo972e7osITxwyu0IESAfvKOvUBqOwEFbwwmMnHngpzg3pCCQGqGxvsVjh6TsnV8CQserBzVqcPLl6K0injJQ.jpg",
+      "posted_at": "2026-12-21T17:11:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T10:20:44.926Z",
+      "coupon": {
+        "code": "YILDIZ1000",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T10:20:51.311Z",
+          "price": 4689
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "HascevherGastro 22 cm Kapaksız Tava",
+      "url": "https://yakaladin.com/firsat.php?id=20261222131821-62c57579",
+      "price": 346,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222131821-62c57579-k.jpg",
+      "posted_at": "2026-12-22T13:18:21+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T10:20:41.105Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T10:20:51.311Z",
+          "price": 346
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Marvel Avengers: Endgame Son Savaş 76323",
@@ -3521,57 +3575,6 @@
           "price": 2182
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221202012-b165d59e",
-      "price": 2182,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221202012-b165d59e-k.jpg",
-      "posted_at": "2026-12-21T20:20:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T17:20:52.626Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:21:06.468Z",
-          "price": 2182
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas Terrex Hikster LT Erkek Outdoor Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261221094749-b53ac966",
-      "price": 3016,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221094749-b53ac966-k.jpg",
-      "posted_at": "2026-12-21T09:47:49+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T17:20:52.626Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:21:06.468Z",
-          "price": 3016
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA MEN Erkek Sprey Deodorant Black&White Invisible…",
-      "url": "https://www.amazon.com.tr/dp/B08HX8M7RQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99.45,
-      "image_url": "https://cdn4.telesco.pe/file/GkHrvdaYc395fsvEDpudhd9nu90D8Fj2XwC4uRcGQM-b4KqIKQXqFHhNXvcvYkT5VVHzgrNNXew1cPeaFQ3OJ2JA3e7j3mjZfn3dNrXxrFxVA7ug9TtPdJOPZMvwSaHqe7GMrUCxzIbbCrw5Ef4lQByYa6SvRuWPH9sCEUydYu32gmgW_2VNcSMleSNjfaepoAPlJFDmGyad2Jim6LKCi2E6p9qX71ca7CIK-eSsVdwVOz0_zJ_g_hM5yQXtdYL2sNn0aR71ujsQ58zY87EnJNbN3z4R1nDzH0ukuDQ1uvImsfQcZM1RwuumCetf-GVey1Wi3qRhsj1R4YFK9u2IFQ.jpg",
-      "posted_at": "2026-12-21T17:10:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:16:01.555Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:16:04.565Z",
-          "price": 99.45
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3725,7 +3728,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:15:48.172Z"
+      "added_at": "2026-12-22T10:20:44.926Z"
     },
     {
       "store": "Amazon",
@@ -3733,7 +3736,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:15:48.172Z"
+      "added_at": "2026-12-22T10:20:44.926Z"
     },
     {
       "store": "AMAZON",
@@ -3765,7 +3768,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:15:48.172Z"
+      "added_at": "2026-12-22T10:20:44.926Z"
     },
     {
       "store": "Hepsiburada",
