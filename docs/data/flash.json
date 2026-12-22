@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-22T15:25:46.175Z",
+  "updated_at": "2026-12-22T15:31:17.805Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0GBXNGQT5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1599,
+      "image_url": "https://cdn4.telesco.pe/file/g0rNeDHiYWgrQiGb4Vcw4JpyRzYmdvTmu0P2CdjwdWNkp4cgG969SURI_yITxOEUYGnq7r82oPLgDNR3lXwyaPbzcg_XwTJ6otD3IdffXAvlDMGQ-6ZLyi5oZzj_mi5YOTmCIozUSCwhVgfvJP4t3SQEplktUiUJPyOgidYIqEwCtjfe7TTt0gNk2EjczoOSiu7-g3F7zbZPfq0r-GU03mljZoG_r2eyDOGCM13pbS4EtgsgzeFUT29y8in8Qn1IpxUkqsINbLufnKaO_ploiuD28m1soVh22yZfS9660kTCou9pukBrc6Ry1oHQvkAxNpveA5c9lM9LQlPZ0DznLg.jpg",
+      "posted_at": "2026-12-22T15:26:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T15:31:14.781Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T15:31:17.799Z",
+          "price": 1599
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Nesquik Duo Sütlü Kakaolu Tahıl Gevreği 310g",
+      "url": "https://www.amazon.com.tr/dp/B08G1TVFJ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 134.93,
+      "image_url": "https://cdn4.telesco.pe/file/cs-HgDWRRRt0yo8Yil5CKOflyPD9fdwmtG5AaitN9REOBcFlURM1_A98YFoYPIIMso5hsMET3ifNSoE2GFeOgv-0DQItJnEOD8e28-DKb5RYbpFSufH3fvxaOHPSN-k300TM4d1uer7EkG7qilCW9xzhgAQpVt0eY6Vyl8gqrImfZ8qXRRhr9iZD5RNwWTxMwABg2xkeYPkC9s00BUhILPEj1MtRw2jp-IDeQuHFln0qpj8dE9mQgCulul38ANC3yTewnvj9oaVZpk-Rf64ZVzeNw-uoMmbLLHL8e0EHq8o2Nmkb3js-b4fqq651rWLnVQpvxypAUKF4X77uhF_IgA.jpg",
+      "posted_at": "2026-12-22T15:29:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T15:31:14.781Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T15:31:17.799Z",
+          "price": 134.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Gece Antep Fıstıklı Bitter Çikolata 60 G",
+      "url": "https://www.amazon.com.tr/dp/B08QXFS7MM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.18,
+      "image_url": "https://cdn4.telesco.pe/file/dmu1flcdL9vLxXsoQelPoSqwVxrjr0VJpfGp9BCR9JTQ1LG7xRD9QBum0xiAfzKNr75AJQc_m0YmEED_K8vJQxXMbmi-Enj0bxThvH0RJH2dUyCjpnG-fPT-ktlcSvjL-FKro4r7CZ3tRwagBttfAgScwjQD7F41IMh4Wna01Lbd3DKlWUb35AS4YFLbiR6TLEJd6FCIzEO9RGk6wutXJCmpNLIr5GKYCbhbQF1hAdDOfql1T4Z4_RD6bPHVIOIzqP9_wEa_Wd6R-PNaS115fLoP-t6nmUp0KxZVTXZU_0Bz4B0gs7vTU3g99wR126I9qkpYgV82EI-bfR6by6MHag.jpg",
+      "posted_at": "2026-12-22T15:29:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T15:31:14.781Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T15:31:17.799Z",
+          "price": 59.18
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Seher Yıldızı",
+      "url": "https://yakaladin.com/firsat.php?id=20261222183003-091bf23a",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222183003-091bf23a-k.jpg",
+      "posted_at": "2026-12-22T18:30:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T15:31:06.273Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Damak İlk Hasat Sütlü Antep Fıstıklı Kare…",
@@ -3393,74 +3456,6 @@
           "price": 932
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "Adidas Response Pace M Erkek Koşu Ayakkabısı Kj1774 Gri",
-      "url": "https://onual.com/urun/adidas-response-pace-m-erkek-kosu-ayakkabisi-kj1774-gri-p-3765996",
-      "price": 2124,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/13/86/37/46/IMG-3185659347345038393.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 2124
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Manuka Urban Tote Kadın Çanta",
-      "url": "https://onual.com/urun/manuka-urban-tote-kadin-canta-siyah-p-1732274",
-      "price": 1633,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/05/19/96/11/IMG-7804778480859407660.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 1633
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Magly Magnetic Cars Manyetik Araç Oyun Seti",
-      "url": "https://onual.com/urun/magly-magnetic-cars-manyetik-arac-oyun-seti-manyetik-yapi-bloklari-araba-eklentisi-p-3765995",
-      "price": 254,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002682443461.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 254
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5000 Serisi El Blender",
-      "url": "https://onual.com/urun/philips-5000-serisi-el-blender-speedtrigger-kontrolu-1200w-motor-paslanmaz-celik-bicaklar-bebek-p-1975522",
-      "price": 2955,
-      "image_url": "https://m.media-amazon.com/images/I/61sJYSFFMfL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 2955
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3606,7 +3601,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:25:39.850Z"
+      "added_at": "2026-12-22T15:31:10.445Z"
     },
     {
       "store": "Amazon",
@@ -3614,7 +3609,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:25:39.850Z"
+      "added_at": "2026-12-22T15:31:10.445Z"
     },
     {
       "store": "AMAZON",
@@ -3646,7 +3641,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:25:39.850Z"
+      "added_at": "2026-12-22T15:31:10.445Z"
     },
     {
       "store": "Hepsiburada",
