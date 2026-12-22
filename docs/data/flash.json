@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T16:19:18.306Z",
+  "updated_at": "2026-12-22T16:20:58.471Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nivea Men Cool Kick Fresh Sprey Deodorant 150 ml 1…",
+      "url": "https://www.amazon.com.tr/dp/B095XNHGN4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 93.5,
+      "image_url": "https://cdn4.telesco.pe/file/e0Fov6By2E-s0CmsAz8_vYiZ6kkCSbeK_9_m7H7rDgDeecobU_0rvp71gJRpSBZYZE8hhXsMDGTTMOTu2T34tGadKUnrUADcj8VWCmXDz5LuvbJkbTUGnFiZt20RySZW7q_bfiQUfdcRHtEVnpepv9IIGAxZ3Ca6P0jyDtENtb6SYwtCm7pbFvZgegpYpEdObYmyKfVq9aQvVM_IGHOPyzYoU24ii0NostG4w6zWPYs-WDjvn9rpgf50UWof9aNs0cfp58q5QamJ_936FyCoXRNvqGyOU6QFsvAUBktow9RbraF-g8Xi0BmCsKPACnAugLhC3lDBy_R02K3sVryJIQ.jpg",
+      "posted_at": "2026-12-22T16:18:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T16:20:55.457Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T16:20:58.467Z",
+          "price": 93.5
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Gillette Fusion5 Tıraş Makinesi ve Yedek Bıçağı 5li…",
@@ -3439,23 +3456,6 @@
           "price": 1983
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas Terrex Hıkster Lt W Unisex Outdoor Ayakkabısı…",
-      "url": "https://onual.com/urun/adidas-terrex-hikster-lt-w-unisex-outdoor-ayakkabisi-kj3091-kahverengi-p-3766001",
-      "price": 2319,
-      "image_url": "https://m.media-amazon.com/images/I/41uY-Md28sL._AC_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 2319
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3601,7 +3601,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:19:11.732Z"
+      "added_at": "2026-12-22T16:20:51.994Z"
     },
     {
       "store": "Amazon",
@@ -3609,7 +3609,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:19:11.732Z"
+      "added_at": "2026-12-22T16:20:51.994Z"
     },
     {
       "store": "AMAZON",
@@ -3641,7 +3641,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:19:11.732Z"
+      "added_at": "2026-12-22T16:20:51.994Z"
     },
     {
       "store": "Hepsiburada",
