@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-22T08:31:15.748Z",
+  "updated_at": "2026-12-22T08:35:47.670Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Palmolive Moments Duş Jeli 4’lü Set 500 Ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261222113103-c38c01be",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222113103-c38c01be-k.jpg",
+      "posted_at": "2026-12-22T11:31:03+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T08:35:37.487Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma",
@@ -3581,26 +3593,6 @@
           "price": 2599
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Lumea 9900 Serisi BRI951/03 IPL Tüy Alma",
-      "url": "https://www.amazon.com.tr/dp/B0G4D99ZFF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 15669,
-      "image_url": "https://cdn4.telesco.pe/file/iecVuUNR1J57LRtxjaIxZ2SKSoziA7pKZhVeH7XQuBGCciReLR-w2a7V7Yf38ALUb61n2RwEAaAKDMFLDVkfFcrbewgeoyJkyQdXHOhvRfrplfREyr6B5Dc5Gn-NndanA4Jb_lW5sCb24Hkto5cc4RtR3oYHSJ78oZHze5rLqjlG_Gpsa_LG3w9x7hkGp4iZ5H0rts4jKCh1OR17hkI2Ljvxv3CmL45BLeqehvYzC2EpA8oIq4mhjQ7P4aYKXIELWSkvk3-EkkbgRMUqPRvSWwEpwf7h1-yMUuWw2cdmjbm8g8UcSkIETJW1JcnCFvT812BrQjNwWKirUWDHZn3Isg.jpg",
-      "posted_at": "2026-12-21T15:08:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:10:56.590Z",
-      "coupon": {
-        "code": "BAKIM2000",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T15:10:59.600Z",
-          "price": 15669
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3754,7 +3746,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T08:31:09.374Z"
+      "added_at": "2026-12-22T08:35:41.364Z"
     },
     {
       "store": "Amazon",
@@ -3762,7 +3754,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T08:31:09.374Z"
+      "added_at": "2026-12-22T08:35:41.364Z"
     },
     {
       "store": "AMAZON",
@@ -3794,7 +3786,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T08:31:09.374Z"
+      "added_at": "2026-12-22T08:35:41.364Z"
     },
     {
       "store": "Hepsiburada",
