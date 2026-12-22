@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T06:10:56.128Z",
+  "updated_at": "2026-12-22T06:15:54.004Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Black+Decker BDCDD12K-QW 10.8V 1.5 Ah Li-Ion Darbesiz…",
+      "url": "https://sl.n11.com/n/vEvCOpk",
+      "price": 1649,
+      "image_url": "https://cdn4.telesco.pe/file/pbkt_44R6wUcCcAaCWHaApHZYivWgy8Nb4HYvgAD2KPQucqsh_2-52vrhejqHyemvxU1_E4rzIw-sGJ85jCOuIYY5Xt1TbZf-GZ4y4e4M8AUY4dVDHtNNFZO_VBG_2nZFMUWZt1L1eeJdqAHP1T1qqq930iBwpKD3g7QwPjfM9R29xCDdl8eo1vY6fQCgBORAoyeq6IEZ2us47Tlr7iQLJXRVMwdXpYlmR1ORKvyAIYAkxR95kCHudVTWWRoieAa12f5rlpsJ7VLcR0vKGn-AglWNMCPvd4mwQhs6yMBGWDbLstpSIlvGc6jJ5BW3vGo2CmCyt9zqNYXeqZ5Y_hFAg.jpg",
+      "posted_at": "2026-12-22T06:12:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T06:15:50.990Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T06:15:53.999Z",
+          "price": 1649
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Gastro 10 in 1 Pizza Pide Lahmacun ve Tandır…",
@@ -3817,26 +3834,6 @@
           "price": 29.93
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Omo Active Beyazlar & Renkliler Toz Deterjanı 9 KG",
-      "url": "https://app.hb.biz/GODea6ue6jdc",
-      "price": 394,
-      "image_url": "https://cdn4.telesco.pe/file/rduiCBWUEnbRiher_k8i8WOnhzwCw7qqSeOV6kvfZoPPl39SpFiuqmqjxa85-6u1ymgpZPn-q24C2dBGgjv0x5r4j0yLM4e-b-M5N-lw7fn5mGylWUSOXjnhKiCeE2ZT6XAoYWv8EWt6Gc7kQ4y_MP8L5gh4Xh1Huo6KkY_Pu_WECMghl1AcG0ofH046F_naUaJSDg51wPDWfckOk_kasIWBVXMsmYe3LTudkoPMNcqmwTVsfpw-AUrmcdebGQINctzVM_h6jhGj82bFAZfpzgxQBU1D2TDz5KZ6s3skC7At7JbJ7GTKScUL14FY6p_GMH6aKYNRZMrw2zFVfVqIxA.jpg",
-      "posted_at": "2026-12-21T14:29:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:30:25.848Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T14:30:28.862Z",
-          "price": 394
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3990,7 +3987,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:10:49.886Z"
+      "added_at": "2026-12-22T06:15:47.668Z"
     },
     {
       "store": "Amazon",
@@ -3998,7 +3995,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:10:49.886Z"
+      "added_at": "2026-12-22T06:15:47.668Z"
     },
     {
       "store": "AMAZON",
@@ -4014,7 +4011,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:10:53.107Z"
+      "added_at": "2026-12-22T06:15:50.990Z"
     },
     {
       "store": "N11",
@@ -4022,7 +4019,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:10:53.107Z"
+      "added_at": "2026-12-22T06:15:50.990Z"
     },
     {
       "store": "Amazon",
@@ -4030,7 +4027,15 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:10:53.107Z"
+      "added_at": "2026-12-22T06:15:50.990Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "SÜPER75",
+      "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
+      "url": "https://app.hb.biz/vg5gsMohMxjB",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T06:15:50.990Z"
     }
   ]
 }
