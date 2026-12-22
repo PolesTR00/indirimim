@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T19:06:25.545Z",
+  "updated_at": "2026-12-22T19:10:53.452Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Harley Davidson Colmar Bej Hakiki Deri Kadın Bot",
+      "url": "https://yakaladin.com/firsat.php?id=20261222220257-d9ff7f1c",
+      "price": 1544,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222220257-d9ff7f1c-k.jpg",
+      "posted_at": "2026-12-22T22:02:57+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T19:10:41.822Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T19:10:53.446Z",
+          "price": 1544
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Sleepy Bioped Günlük Ped 4’lü Süper Paket Uzun 128 Adet",
@@ -284,7 +301,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/cciLvSmDQ-5niXJpBlgjjjc4PGI_JbRDy4EyJg7LDWpc-tLsPfWtePmZb0bu8Nv8HWOEiWcMnzk98n6ECeWXdiyrcr9g-YGfyuAfMQcs8xvqt2BmhPxIj3LlJ99p_L_i0zlXaK7W2WaUuFIoMNqPnueRMxT3Z_QAp56qbX3CyM522ZWebFD2GVvXcn0NG0yCVpV5Qmlp6CdLQ4erH5o2TNpbgkHmhYWqFpmPuFzbEXUiHWH-PpCUUQOTPQRLZIzbjVTJPgrLKmoBQ1eoVvLsnoTkgu30Cn9jeIfLe0Jwym8ccobBNBwsTtIQxk1-0C3axeDJk1-5PBQxsjqX5mJTDg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/cXJVXjNzyKDVrBU2JW8_B9HxHm_P-gOxxNiaqwaJUdGEYybycTpbimG8-c00H6Q5yr8a9nPqZI1gb86OzZYOELLEIOcLJQw7yoRVbI33xEW6zUcc_lIUxgcytHNRjLisUFwnRdhBMcaxShU2jcMPzrDbjszRNi7LWA7z6KhXWXa13Nr0pqsdjfdzWjUdA46nWzVdvW4c0Mp1nzaoM3jdkaNfy_wqlAzlqsKTJ3zUx5T1DQx57mblMvalZtAxK2FbkEEG8v6WE32J1Ud7lMblP0K1pxFNFvPg7a63ajxWCKpplr6NWJSe49gbehH5ULqbgxGRlr1r8ZaOEhdJP-WeUQ.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3476,23 +3493,6 @@
           "price": 4516.1
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca BakeXL Reçel",
-      "url": "https://www.amazon.com.tr/dp/B09VXWR2MH?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 3948.89,
-      "image_url": "https://cdn4.telesco.pe/file/Df0GC4Rng6cDuUz9jZ2lORqVJuGh_srAkYMt8_jYrytNqK7iICVHCi8w-jhxv_rxH64OTltcfjSOb7SoPSKWq2fFYCjPLvNSkZEJoyN6fbsnIVUvl5EqypJLym8Xnr_0DLvBCgoy3jplSEyZOgQcI5y5hpuOI-Q-8d7K4570b5rMB4sPlvYhNnQtGfAPekhc0UOgHIUJ8PWKiQkFUfqTSKJKbT_rpTKBRcHOSTA6oYahPyrNFAj3SeQtOrghcHN8vM_0ozowWv_QUieJ_EPb63Xq5BWEFCvSVekTI2xMOjEpOB2EjSAdmwfyENsasiATOKHp-pyN870licKYQwvbwQ.jpg",
-      "posted_at": "2026-12-22T05:33:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:35:50.459Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T05:35:53.472Z",
-          "price": 3948.89
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3638,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:06:18.946Z"
+      "added_at": "2026-12-22T19:10:46.098Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3646,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:06:18.946Z"
+      "added_at": "2026-12-22T19:10:46.098Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3678,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T19:06:18.946Z"
+      "added_at": "2026-12-22T19:10:46.098Z"
     },
     {
       "store": "Hepsiburada",
