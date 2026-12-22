@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-22T06:25:47.086Z",
+  "updated_at": "2026-12-22T06:31:08.974Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Dankek Lokmalık Kakaolu Kek",
+      "url": "https://www.amazon.com.tr/dp/B0827CF2R6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 45.27,
+      "image_url": "https://cdn4.telesco.pe/file/Tf0U73EPk2oCVz1tMd1PIVifmLI2NFk2PEPDOiHhA8EEvx1SzLnAPAQQhuelO0ntXKRhh0YrcKgyfXldcgAYa7_2OVy90HM3DfEGXqKZpUI2a1Hd3zC5wibUy4NUPztsn4c7BtcwD7mpVcPcf_U-dx_jZcQ2TQPXzWqsaa6tWTyHVxKIgPzYTLbcdslgcIzC7bAa1Va0Nr7lVGAaCCmQPeWGS_TIYAKW6Q0MCQnBR-h0r7ZOi5DrUI63f16DS-I0KxTBaaHS4LGah_s-XFBuG4jJFvC9E4Ba2i9zAkGyBJGQHHY58yJKtmbq9HzTzcChveZtY7r28pf9gmYNk1dXCA.jpg",
+      "posted_at": "2026-12-22T06:26:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T06:31:05.961Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T06:31:08.969Z",
+          "price": 45.27
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Dankek Çikolatalı Rulo Pasta",
+      "url": "https://www.amazon.com.tr/dp/B0827CB2XW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.27,
+      "image_url": "https://cdn4.telesco.pe/file/t3O-wVFbm977EaDue5SqiT0Vw5oPa5qRnrjNuuCIncJ_DlWYUE0Q6f_vIrCirOyvdvZBf81j7h8rtpoEm-S2gMwlvXwDI7Kn75aGTc6mgFEdOaT3fiinb98Tt0up0rnVrY1x9jjmGChs3a6vH0ZAgRcH6U7-wVPJfSa2a9HpMIWLjBe0xXt_a85QoYBXO9bgmRgg2X6wX0Aig70EykcXyhn01C1Cs-9mbqijE8KsQ78I174fIAvGr-oaKiNp9yeQ6Cu03EclMz5T5BZCIagMizYOIS5geNL6v1bcK9ViqVJvBHmW3jYK-r_ybal61qCYacsBWG2m2wQjnwbDTxMpjg.jpg",
+      "posted_at": "2026-12-22T06:29:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T06:31:05.961Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T06:31:08.969Z",
+          "price": 59.27
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Ritter Whole Hazelnuts 100Gr.",
+      "url": "https://www.amazon.com.tr/dp/B06XCWLD8R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 220,
+      "image_url": "https://cdn4.telesco.pe/file/jeKSxF1MMYoug8iO7hHBHmreDXjR_TYy6lmoJ8ehmSg6JWjkPLhjCUl019cIJUS8KuN2O_j_KdSVqhVcvWJFOAw4YGyfubviVDQ-3KT8RhWxma-jTd2Tl7f9ER0nCDeLTsaqg-DfD3PuZVMeVSRSZm8ijMILyOqbo2BxFKKyOldKO0nBZzpWqYUzLnG7siv_6raz5eTI4u3XPpemMFN9ydanXBtVIVjxifTxt1KUXKKahVPh4__OOorFzUXabRVqKFiKuh9mEeSUhLKmt-t3MBDnqpgeSAEpYruQyBV-iJNS_ghuSGdIgRn-Z6Ef2ziNovHW5Be1QwMWe-Atjik_tg.jpg",
+      "posted_at": "2026-12-22T06:30:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T06:31:05.961Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T06:31:08.969Z",
+          "price": 220
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Hanımeller Tuzlu Karma Kurabiye",
@@ -57,8 +108,8 @@
       "title": "Ülker Cokoprens Sandvic Bisküvi 10 Adet 300g",
       "url": "https://www.amazon.com.tr/dp/B01DI6WW4E?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 53.33,
-      "image_url": "https://cdn4.telesco.pe/file/Ux3taCsRFLkZPtCDA11xyedT3ltG_ob7lxLgeXBvXUsySrkoorl1zWam-asqBDCmMMXUYxrQxAMYSS5gPHLKmifWZi8_G4k9nvIrSlV8eX8CjShcOmnXnvZGxCo9aOa2vaW-Ejsxsw4dnBzMpiWPsy_R1xXFRsQhFhjhIyH2qFqstLCEZPSHD8IDBc6I65KTzRDFVEve_l-0t0uC_A1-bs4PA2RvINZHup23OcuGtZQHhJgzC_pVSTi8nEAEdQPvFKgPyjoM80xAXURpgKNdy8dkll8j6BkISwmHBPTkMuId3DFiZV_kG-mb1Xo2ymXw6ua9ukuupI2v2DJYUI_5xg.jpg",
-      "posted_at": "2026-12-22T06:24:12+00:00",
+      "image_url": "https://cdn4.telesco.pe/file/czmNvDc1wprM5ZmzeGTFfQh37ru1_wjvf_tClnfsmyzYB99W17kXS1XdnCKaCyiD3mvFWFfgbbrqSrHgYgaTUFZKm10gX-ZmZifbJa8sNLCc1VtmeFuGtg4S5IMTaxmFRXSy-dLpYa7uMOx31rfd4Uv7dBWR9wjA4sQHbvw0FXDzRQdvUPhsbMpx0vlfoZrPAD5e-PNHyEclHq_ABe6WHtsiye_rfJFev04nMlwVdazWvvPOARW3PmsgYKmBuZY6XUM78G-YOsESe4jIC5DpH1SKNozav1NdKEPVjy9ZGBMSBfN7KeFMlgGsig6pxyfupRdjSKJzf3dL-jP0377uHg.jpg",
+      "posted_at": "2026-12-22T06:25:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T06:25:44.062Z",
       "coupon": null,
@@ -3771,60 +3822,6 @@
           "price": 89.33
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
-      "url": "https://www.amazon.com.tr/dp/B0CMMLKWMG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 719,
-      "image_url": "https://cdn4.telesco.pe/file/Gh7izQjWiyV_zmJPdRxS39HPouSG4GFfbTwg0taHBmgiJSHNjrbPF1ayUQNZ5_flw0mq3dGQM-voVEhmGuxA9GEElwXm1WcAf-H2QDckasy75nHV3zOKYdNmXfDku55LHkkex1rD8mr3bxIguWHFXDuDtG1OMs5_1PoCw6H9g3DXrkpaMyRmNIaaaEqwWOY8q3d-5J8bcr8G072z32ycQdSUtkkt0FFExOTjrByRFuovskjLLuNYgmGQFT0boyb04yN11uafkhyid2rBAlLNBHR4w3kB94YddthyhOBpkT2Gf086-cPLwtjR8SHFCpOrHVhftzzXCoVqJ_8wx8ysXw.jpg",
-      "posted_at": "2026-12-21T15:21:33+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:46:21.267Z",
-      "coupon": {
-        "code": "ZELQBRL",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T14:46:28.003Z",
-          "price": 719
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS TUF Gaming A16 FA608UHI-TU277",
-      "url": "https://www.amazon.com.tr/dp/B09CHBYF6Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 77000,
-      "image_url": "https://cdn4.telesco.pe/file/hcu8ZIRW8SN60TWhvXZiKuvRup4p6clBYH0PXF7Fg3-B208K63dt_con3E0RaN0DioQ0NZax24I7AQSq8e5ZmcoIGA8O4DGYmCsYhimldN7SIaAxPxxj6KZ-AhSgX3dyC32t0cXbrTAdEmp3LtxmL7_jpoZI7xBXz29xhfKc_TebWpHaUkRM1vhRr5j6zv4o4KyUxyjAuufIaxOAue_BsexRGwAgqmjTiIZeVwqk_n0GL1AgcKahCvGkPC5XrOvwL7iSQAl6102t9hzLo64y6-4konVsIC3FQfcR1QOzS83ZeVHKnAOoFROS-odTSYy9vDrJYG1a4btLqkyJAr6rog.jpg",
-      "posted_at": "2026-12-21T14:37:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:40:51.007Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:40:54.018Z",
-          "price": 77000
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple MacBook Pro Laptop",
-      "url": "https://www.amazon.com.tr/dp/B0HPGY7R1T?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 113999,
-      "image_url": "https://cdn4.telesco.pe/file/Rp3sQLcIk3kh4DMHZHBMkDkRaa87P29mj-H5C6zHm7175wazhleB1tF0uC3BrBVRXFkAdtfARVy4aPHrRe6AcnATXq_leOpdv3dddlcaaZV2-wYmZ2AleV-FmER0RF3zBOgBG7SJMAybl_psL9IkINYz1n_Al_qg9X3x4pcAMTK63fmpeuudaf3AjMCYV-T9SH-1hF2wB2NkC_NyWuTVY2upSbs88sNS6WvTAbAtjF8_0LHBmga-VoeLpyTZjLOf4pnYbbYgOdDj7HExUss59fOPG6aHVHaD8EQPB4P1a5zHBWz886ZTvq8lYWQl9Lq4xWkYuw17iRqCVmNBXXIzrQ.jpg",
-      "posted_at": "2026-12-21T14:39:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:40:51.007Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:40:54.018Z",
-          "price": 113999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3978,7 +3975,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:25:40.607Z"
+      "added_at": "2026-12-22T06:31:02.695Z"
     },
     {
       "store": "Amazon",
@@ -3986,7 +3983,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:25:40.607Z"
+      "added_at": "2026-12-22T06:31:02.695Z"
     },
     {
       "store": "AMAZON",
@@ -4018,7 +4015,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:25:40.607Z"
+      "added_at": "2026-12-22T06:31:02.695Z"
     },
     {
       "store": "Hepsiburada",
@@ -4026,7 +4023,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/vg5gsMohMxjB",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:25:44.062Z"
+      "added_at": "2026-12-22T06:31:05.961Z"
     }
   ]
 }
