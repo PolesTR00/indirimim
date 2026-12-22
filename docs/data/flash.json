@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T17:36:16.356Z",
+  "updated_at": "2026-12-22T17:40:56.476Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Anker soundcore V20i Açık Kulak Teknolojisi",
+      "url": "https://app.hb.biz/uLQmzKfmY7vR",
+      "price": 1439,
+      "image_url": "https://cdn4.telesco.pe/file/PpKaaZ2KNn_CAhzIgnpTKNEuEXFiLgTUJhOlPdfWBdpapjKUxs8khLNqlI933dBoEjHLei4DNVUe-nTlSIJhdwtU2-G_7NT0BCvmBtVJFFhaS00FfFZoDvpbNjKy6d88nyiaXsCp6gtm-IuXBK1PRlHuI0INg8y9VTB9GmwXfrYXdGSH-V6EH6qC02lLXg3QQBnqnuTz7ExM9OvYhHvIJQzG7QoKvv8nHunQADuwrwLeacz-g-OldzvvI4Q9MryupT5JjlA6YarDqrvNqv3JX3DUirqTmuxbjnX4X4VVwYwz-60vxAgXqgUhRVghsRSTUsyMlGdskDy21KA98a1NSQ.jpg",
+      "posted_at": "2026-12-22T17:36:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T17:40:53.461Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:40:56.471Z",
+          "price": 1439
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lenovo Idea Tab 8GB 128GB 11\" Tablet + Kalem + Kılıf…",
@@ -97,7 +114,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/BSks1GrrsLTGknXyodmWXDeRfooNNCyCLhqu8bdFOOq8ViGZ7GEyYXj7Wb2TOGBfdWpAFhxqReRXMdJe6JSFDHrnSb_QqNBXfSrGH3VDkWi-Iv2N8kr4ZLIODYEm0bPYhGrR9_ugrfmVCvSX6mxpX_SpdXLCFVsp4YUDqfgCLonqcmHN2iDUi0Kk2dtjqO3baGHtQIx_8DNefYPmOdFzRD3OAz3yzlr2RY75iBE7qAvRD8xUcpQIRf699jCbK8zQ9GiO_LfiiibHUeCZAjvIxOfpzUSAuRiByqL4_TCKC4eybdks8ywHQmQ36yhKmxNjr2GWMW38bCswOdTNvSwUIw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/PrKKyixLDsBfzYi9gT_fGqPMQrzjLAmdRwA4QFEhY4n-YaeV0SpcURdVXBqdNRo2CU5iHGADd6AD-Wd9gxCAFWXO8CkcJ8gkhMree2qp3xSxe2rMsZNNgOqNI7_sWm65KWlv8mJoPI6ikCxkxKiBjpgnVL3tDGNtBMQ_ZX0p8ayFxtixQCddLBwaIlbQ0l2R-pWwRnVlmov3xDFuEGYE4QiTVdhTlft5xiUPKyL89Rxa4WqEtL_UQgiCsf8KqcHJh7WjL99mktvthdH_Py702xOrFsfiE0OpGK6MNHAj5fO2cTxBl9xL9ut5V2D56FPAo_LJDA7FDdByUDgRH4T3sw.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3461,23 +3478,6 @@
           "price": 13861
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kedi Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221160635-7c62781e",
-      "price": 200,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221160635-7c62781e-k.jpg",
-      "posted_at": "2026-12-21T16:06:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T22:10:47.803Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:10:58.112Z",
-          "price": 200
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3623,7 +3623,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:36:09.090Z"
+      "added_at": "2026-12-22T17:40:45.704Z"
     },
     {
       "store": "Amazon",
@@ -3631,7 +3631,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:36:09.090Z"
+      "added_at": "2026-12-22T17:40:45.704Z"
     },
     {
       "store": "AMAZON",
@@ -3663,7 +3663,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:36:09.090Z"
+      "added_at": "2026-12-22T17:40:45.704Z"
     },
     {
       "store": "Hepsiburada",
