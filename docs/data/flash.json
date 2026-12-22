@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T10:58:33.714Z",
+  "updated_at": "2026-12-22T11:01:24.199Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Ofçay Tiryakisine Dökme Çay 1 kg x 2",
+      "url": "https://yakaladin.com/firsat.php?id=20261222140029-c5d954f2",
+      "price": 287,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222140029-c5d954f2-k.jpg",
+      "posted_at": "2026-12-22T14:00:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T11:01:13.246Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T11:01:24.193Z",
+          "price": 287
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı…",
@@ -3547,23 +3564,6 @@
           "price": 71917
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Mac mini ve M6 çip",
-      "url": "https://www.amazon.com.tr/dp/B0HGGDFSPB?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 51722.75,
-      "image_url": "https://cdn4.telesco.pe/file/dM1bk9Bxo7cAitXIDUkpnG3LYU9B7R-0vDlQtqwby0OFXszEeJW-wUoFsaTm1YjFsBbjT8YbLyLrptFmVF_awkmLfkQ5kQSx1j8JZz8ISq1sMiv2fCUrmmOCzzVW-VM7fJOKBvrHpzyPTYBote93urldXh6YnCpl0EVRcbQdTU6ke-u27Bjb-pFKgvoeuFqzyvpJkoUQ_tWUpyQkzeVIlLVqwojzy9sqjuJ0FsaLYrnrr4xT_Nz62_UfXc6QTboXsC7c82rKhVW9SHkLB27ZkX0Y-V4m77d3BTTOmIwFC691iIEct56o8GqkpBuKmvc6A-JSlyDVD7fAmX-r0efqRg.jpg",
-      "posted_at": "2026-12-21T17:47:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:50:57.406Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:51:00.419Z",
-          "price": 51722.75
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3717,7 +3717,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:58:27.317Z"
+      "added_at": "2026-12-22T11:01:17.553Z"
     },
     {
       "store": "Amazon",
@@ -3725,7 +3725,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:58:27.317Z"
+      "added_at": "2026-12-22T11:01:17.553Z"
     },
     {
       "store": "AMAZON",
@@ -3757,7 +3757,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:58:27.317Z"
+      "added_at": "2026-12-22T11:01:17.553Z"
     },
     {
       "store": "Hepsiburada",
@@ -3773,7 +3773,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:58:30.691Z"
+      "added_at": "2026-12-22T11:01:21.182Z"
     },
     {
       "store": "Hepsiburada",
@@ -3781,7 +3781,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:58:30.691Z"
+      "added_at": "2026-12-22T11:01:21.182Z"
     }
   ]
 }
