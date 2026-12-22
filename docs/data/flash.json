@@ -1,12 +1,32 @@
 {
-  "updated_at": "2026-12-22T17:05:46.944Z",
+  "updated_at": "2026-12-22T17:11:04.469Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Baby Toys İlk Bisikletim",
+      "url": "https://app.hb.biz/7mIghg4ZMcbp",
+      "price": 698,
+      "image_url": "https://cdn4.telesco.pe/file/Rk1WWqlAl31viLSVLeBnnRSge5BEw0eLAa_eszFDWSTV76BFExajxPzP_FFwHUWbom5sFimVbnuqFVNFoBjImLyD3eoplI6Cdh27NJbRmOrS_A700AHnGMysjo2o3FzhgDd04UsRUsURcfn0MbXasgpTkgJFXsj-w8PX-1L7_ZnUYthkpa6SF5JrntZ0EhpBf9ZPI8itLk_Y5lUzfCOIaC5CLetttpNS1WUxOUF2dlCi4kQuHZruR4WPd6hGZfhNsZARDZaz-vShKd0vgecG8SPsBrx_cZNSW9PvYmIlFgZm-A5-cEyOBPCL--GjMe3aqir6IVJNr0jxbL5ccsYgVA.jpg",
+      "posted_at": "2026-12-22T17:05:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T17:11:01.450Z",
+      "coupon": {
+        "code": "TAMBENLIK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T17:11:04.464Z",
+          "price": 698
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/ryZ-DNPVgkGtwb1uuBAHUlkbJpBKwQe7pVyALXHWawW2bwL3bCHmK-0b5H3b66F1FPw-4buw3UEZUuyYyDnXbVmkEyE1_qTac6GmYwW3TOFOrkwFDMMxNWlnE-b-L1XkZZZhiTpvXo5TaFltTZBYtLinEowzncVMk6m7gdilucvvYObKncChYFoBpAUVoSaIAh1VPGy6og1b93DdWBcwL5UbWP1QdzO7JR-1PFa7B0mjOOzXr_u5DtzlATDYj01RHBEiyxWV5WZbKWrILnk6IdIhc4NiHT6Tb1aQLZa_UAR04QQCnbkFihrOAVL3Ay99iAo2gDN9RBHY_NfSNyMMmw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/eXlfsWFM2P5LA-vo0I2i2MexIl38j9W7SQle8VQ2Awih3a_U2o-68SuZUoUpfa4EhcGQwKdXK1HSug9sENpVndw6pSs5Cbtomf6YycZOyxjgLPAYJWC2CrO-BNTZnVeBb9_FwuPT7AT82ykwhyrq79bmPUmn4f87VsbbcbZlmRUx9QN037Jx-XRR49agH39Tz_hTg9Cm3Dipo2els-iHSYHi_34xnhiiksnsNCBUcx2_JdmIQtFQaHfneABl6PEAKRC_EIANzuxTkcDdfh9i_hk5jW4GtZNTxWXM4KbHlvFJj7M2OvCJUrSKccSEvHMh7htBiPiyRC4EBzlT53BU5Q.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3455,23 +3475,6 @@
           "price": 2994
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Adidas Terrex Rockadıa M Unisex Outdoor Ayakkabısı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221145942-ff86adeb",
-      "price": 2769,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221145942-ff86adeb-k.jpg",
-      "posted_at": "2026-12-21T14:59:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T22:10:47.803Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:10:58.112Z",
-          "price": 2769
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3617,7 +3620,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:05:39.436Z"
+      "added_at": "2026-12-22T17:10:57.099Z"
     },
     {
       "store": "Amazon",
@@ -3625,7 +3628,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:05:39.436Z"
+      "added_at": "2026-12-22T17:10:57.099Z"
     },
     {
       "store": "AMAZON",
@@ -3657,7 +3660,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:05:39.436Z"
+      "added_at": "2026-12-22T17:10:57.099Z"
     },
     {
       "store": "Hepsiburada",
