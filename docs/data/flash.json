@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-22T07:31:32.568Z",
+  "updated_at": "2026-12-22T07:35:54.459Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Peros Ultra Güçlü Çamaşır Suyu 4 Kg Bahar Ferahlığı…",
+      "url": "https://app.hb.biz/MzBImIrChFnY",
+      "price": 109,
+      "image_url": "https://cdn4.telesco.pe/file/Hc6R1fT3P43vuLXoSgUPiyewkXQdejs2WY7PfC6Ez-zNOA2V9YaCLS77BP1_mdTohOFHibL6NhS_3COVQ8Q43KkTca2QhL2VU6UjYdEZSi30W0XlL8Zpqfhn_ZATeEYtOTXfnXBN6-izd_LhD3UKz7V7tOC2iZjSuN0hMGqeKEtVpjtfnMUHhk0TAbVP4zd4JKxnutVuiWJK19QeDnxjVgs_teYJp9i5VbywtK-XmtYGY_gd4eER3mKTCIrSAqOxgs9wmhxTG_6G8P_TPGAao9lsQR3Fd0Na2bnaUiPxufn9t6Tu1_4pZwuP-ZclVTrUnohHE_TMHDRfhNJ2mwPpgA.jpg",
+      "posted_at": "2026-12-22T07:34:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T07:35:51.434Z",
+      "coupon": {
+        "code": "IHTIYAC100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:35:54.451Z",
+          "price": 109
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro…",
+      "url": "https://www.amazon.com.tr/dp/B0B51CWCN7?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 961,
+      "image_url": "https://cdn4.telesco.pe/file/DDnYIL9NBm9Od9WJp5xIZI2R7YrsEGuxAgTJ8R2ND8hhE81Z8CkOR6oTkJs-RCY5LSvWzOmuUuAYowf7k86ah4D3yJs5d8GUpAYdwqIJ6S2I3gZ_wLcIoXobLrb_Fr_cANk0WCB0BmGAI4WV4yObcbaIvQTjRLINhopwdkJLB_pr_YKQBhtpET1hisnflbZHrlGKWPCKj1ibTeWCFJ612ao8uXPNm1I6yaRYp29vIXE0P_LnJTFMsytxoqaJewAGPiY23kcwvOPxDfNp7LEaE1--Y2CnnKa-shrTbWria91u3MJNaAdA3KHBjaoGBAXZy8-Gvm3T-5lLjZ6T-Xjxrw.jpg",
+      "posted_at": "2026-12-21T15:05:07+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T07:35:48.083Z",
+      "coupon": {
+        "code": "GUZEL300",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:35:54.451Z",
+          "price": 961
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 5000Serisi 10in1",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180511-5f417192",
+      "price": 1305,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180511-5f417192-k.jpg",
+      "posted_at": "2026-12-21T18:05:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T07:35:43.831Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T07:35:54.451Z",
+          "price": 1305
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Defacto Kız Çocuk Su İtici Kapüşonlu Fermuarlı Şişme…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180302-5512f1d2",
+      "price": 500,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180302-5512f1d2-k.jpg",
+      "posted_at": "2026-12-21T18:03:03+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T07:35:43.831Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T07:35:54.451Z",
+          "price": 500
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://yakaladin.com/firsat.php?id=20261221175631-e49c0b9a",
+      "price": 249,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221175631-e49c0b9a-k.jpg",
+      "posted_at": "2026-12-21T17:56:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T07:35:43.831Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T07:35:54.451Z",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Oral-B Cross Action X-Filament Diş Fırçası Yedek…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221175607-1cfead8b",
+      "price": 507,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221175607-1cfead8b-k.jpg",
+      "posted_at": "2026-12-21T17:56:07+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T07:35:43.831Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T07:35:54.451Z",
+          "price": 507
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Asperox Sparx Bulaşık Makinesi Tableti 60'lı",
@@ -3485,110 +3593,6 @@
           "price": 231.13
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LIPTON YELLOW LABEL CAY 500 GR",
-      "url": "https://www.amazon.com.tr/dp/B0784WV1F8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 207.23,
-      "image_url": "https://cdn4.telesco.pe/file/j7jBkJd7pkWx6UnW9ZI22gG4yYriEi9YkXyMKXvPdebedECJJtNfgL2WFRkQUwvkiPCAAcXM7r9WJ0fFLXGlnI-H62rmIycTSI2WwQWmxOX0wERuxodCkMJBz-k6DaGRL8T_7Ud30RptBpReRdh-r5zs4iHnNhJwNV2vZojllpfycRvB94m82Gh9XYhu_TpDnH3p7_aglqueP7lmvkgbUdirOovRaZb4pPhcCfIw4yV0CaeDjyCuGIaSV2BSUFa0WFcKqDtB-qxtMi296W4ghk-qRaE8D3zIcy0wLnRJoL-Lq02yiiHLYUsqREr8vgDGdLUwG3oNJVs3o0jUNlNfWw.jpg",
-      "posted_at": "2026-12-21T15:02:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:05:47.659Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:05:50.673Z",
-          "price": 207.23
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA MEN Erkek Nemlendirici Bakım Kremi 30 ml",
-      "url": "https://www.amazon.com.tr/dp/B07YQ8D8XV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 70.67,
-      "image_url": "https://cdn4.telesco.pe/file/QCQbfBaPVUNBp6TkkuOTke2EH4WW0pQ1pb9VX4vgEgq4a3jPq1RrOjWvTmwtO0bjYgad44b2eBYbp5Di-aHs0_5-H3NiSEnR5YQzADU_gtFRqX3jlNyf92dUup2NrvGkOGIILMQguymGgUuzwwyCZ9Gj9gnxhP_22P-3AwHGlT_RJmwhe4EXdEjNB7szau8ITZsUelsFS5CP47mFhPDDY3lDbFnin89DzPGVB3uIzlGBbIToO4S7Rtw2jYW8bzbnBPevN4ZWKJ8LgzmkZDEdajSyFsD3jgSmPSMM8nFn3DiXptZQ9k2jsVAQGaBONMi20pHX-1JiRgopFXNwyCl-kA.jpg",
-      "posted_at": "2026-12-21T15:03:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:05:47.659Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:05:50.673Z",
-          "price": 70.67
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5000Serisi 10in1",
-      "url": "https://www.amazon.com.tr/dp/B0G8CGL9TN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/vKumcTOfxOwCdwhBZoJd6NyVtnc8R0GLI8c_cnxO5cxddVqxM0qBN5W2FzvSASTlJ4EcDCbIozXJcD4ntFxlgIjrynRrPYA-wMzB-6kBZz1edeYfvC2PSBwMqwntWU1m_8Z5PvWvxp0IZxKezVK634mlDL955sTy3sRpLYj27rACtLIYBar37tfgc5dkO230ofTHYIbD6xDkJB19o3i-i7H0ZHlm6YupcZ9HVuBvh7Gp8QmPOromjzCD0cG1MB9lnbckVwl3Ge7km_NaoXU0WfWOtzBg266qvShtIcTrnNGHvlkWIhlqJm411NrilirumHm7Sob2kuml7ExHmOF8Ig.jpg",
-      "posted_at": "2026-12-21T15:03:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:05:47.659Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro…",
-      "url": "https://www.amazon.com.tr/dp/B0B51CWCN7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/vuJ8s0VU0NTYqnUNEFpVzDvOCV8oZHZfPdlPjVBxMPOdqZ-qGTV5yD6V-tQROjv6tsu4rj6zfa81ijww5p5EN2pqzD8AUe-vVWblQOzWVSIlGYHtzUXoSPgyfW0WQok5FJVetiL-TZrTgDVPlpo-jPKXvmFoLyulgf1o9Dv9eBrCFrBZHh1ygCeK8czoNIgobhQPUVX3RwBKhZvjuuzRksdaguSuCRU2z4oLmzHd_17LHGxhJ0y7FcGuxJ3oY0js6kYB7gg3pFFi_QgKS1VpvT2rRB05ZckWfcLaWZLPDvuSNh078RvaK3fVwUXAhga9ctAngqm4JV3Wps4Wb8ZlHQ.jpg",
-      "posted_at": "2026-12-21T15:04:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:05:47.659Z",
-      "coupon": {
-        "code": "GUZEL300",
-        "text": "Kupon"
-      },
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5000Serisi 10in1",
-      "url": "https://www.amazon.com.tr/dp/B0G8CGL9TN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1305,
-      "image_url": "https://cdn4.telesco.pe/file/Dqd8cIE2WkTE9UVWxuDuCRNuZ0EmOhlQVIfVx4XZ5bCPy0iRW-PobbCZh0fk-14m4ocJN2ohWZ7UXpEtrbk10eUkzcbrLpxgWZzFIcmWV-hpX5Xls30KsWUcaXcBoky4ftbGHIYq9Ftv6dI1Q8iVTnCHinxaSv23i0QHLDVucAADDb7znaXulBIOGq5HBouAVgIT3uT4Qgr6vb7RzYvHmglkJFLM_YB72WViICcm0JVUboM_9bJuQn0mXk5kdApWkq9hsSXUtyHPO7q8dbTadBCQzwWxlgPK5uzV0lq4wONGhJZYAlMRIwqyE6_yt3mOHDBkq4Ww5AKrFbdnkH9nLQ.jpg",
-      "posted_at": "2026-12-21T15:01:38+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:05:44.254Z",
-      "coupon": {
-        "code": "GUZEL300",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T15:05:50.673Z",
-          "price": 1305
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Amazon Güncel İndirim Kodları",
-      "url": "https://publicis.link/amzn-38063-6jbl4u3",
-      "price": 900,
-      "image_url": "https://cdn4.telesco.pe/file/FIR0ZlHBC7MnQfzV2gISb8oM0xndxBQKcjCHS-2tOblAuDFHvgRgJcPQxdAgslHviCnIHPmwXCwv2etUCE-f-LLrNg1_jrCS_Y9NmiSVJhOc5aWfZzIwET7H4nMdMwr2ncdGbq1kPonypPXHXZh74rjN8FSR97GVR_0EqFwaoOOQETXl7p_Ip6HuIlM6hWOv7s1ZC8CVPiKlxDjgnEARbDNWFTZK5FlhYX6zSLSoL8uXP-u_I9j9yAW6ldzIn6fpu4FPQmSbEdRraVJ1Hy3_F7naZeJdw3HEJPd5HQrc94C1-R-jGUyN-S4otyh5Unm6Wf-YbkOm5HuE1vYmZ_Y5DA.jpg",
-      "posted_at": "2026-12-21T15:04:33+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:05:44.254Z",
-      "coupon": {
-        "code": "GUZEL300",
-        "text": "Kozmetik, Takviye & Kişisel Bakım 600 TL'ye 150 TL indirim K"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T15:05:50.673Z",
-          "price": 900
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3742,7 +3746,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:31:26.071Z"
+      "added_at": "2026-12-22T07:35:48.083Z"
     },
     {
       "store": "Amazon",
@@ -3750,7 +3754,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:31:26.071Z"
+      "added_at": "2026-12-22T07:35:48.083Z"
     },
     {
       "store": "AMAZON",
@@ -3782,7 +3786,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:31:26.071Z"
+      "added_at": "2026-12-22T07:35:48.083Z"
     },
     {
       "store": "Hepsiburada",
