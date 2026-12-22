@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T12:51:28.440Z",
+  "updated_at": "2026-12-22T12:56:22.826Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Belirtilmemiş Direkçi Koli Bandı 6 Adet Şeffaf…",
+      "url": "https://app.hb.biz/aqrR79sCWS6T",
+      "price": 230,
+      "image_url": "https://cdn4.telesco.pe/file/eHlaJDz7Y0JDvDatbCSU4b17rmVcV6Lcnjle0JGhncCfOGXT4Nlj8q1cYeUEjcquv4TXnanpMhOiaw3VqpLyPEH8jgwZKFvR0Z3GaJN6ID1sEtxjCO7nhovNGoZWNFZticJxhWvOPRSpISna3VfOcy6gLgZ7E9I1Lod0E9i17nqKt2mb9bMv0hrliDobl7mVx1PCCSx6lgLrsMeht5NIadwsayCbYzDYfaHF7vRW9SwP2wuMvymn9pNVBdtherI7oyZsj6x8gyviWuLdYMzZ-HBw0n_0pBYTZr6MarOWuu-5HDwfekf-c8uG7HGTH_EbyBK8FxphelOyEQN_TWqcoA.jpg",
+      "posted_at": "2026-12-22T12:55:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T12:56:19.810Z",
+      "coupon": {
+        "code": "BOOK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T12:56:22.820Z",
+          "price": 230
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SAPPHIRE NITRO+ AMD RADEON RX 9060 XT GAMING OC 16GB…",
@@ -3533,23 +3553,6 @@
           "price": 74
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "KS Games LüKS Tombala",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215230-d688d5c2",
-      "price": 254,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215230-d688d5c2-k.jpg",
-      "posted_at": "2026-12-21T21:52:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T18:55:36.862Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:55:47.554Z",
-          "price": 254
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3695,7 +3698,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:51:22.054Z"
+      "added_at": "2026-12-22T12:56:16.260Z"
     },
     {
       "store": "Amazon",
@@ -3703,7 +3706,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:51:22.054Z"
+      "added_at": "2026-12-22T12:56:16.260Z"
     },
     {
       "store": "AMAZON",
@@ -3735,7 +3738,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:51:22.054Z"
+      "added_at": "2026-12-22T12:56:16.260Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3754,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:51:25.423Z"
+      "added_at": "2026-12-22T12:56:19.810Z"
     },
     {
       "store": "Hepsiburada",
@@ -3759,7 +3762,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:51:25.423Z"
+      "added_at": "2026-12-22T12:56:19.810Z"
     },
     {
       "store": "AMAZON",
@@ -3767,7 +3770,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:51:25.423Z"
+      "added_at": "2026-12-22T12:56:19.810Z"
     }
   ]
 }
