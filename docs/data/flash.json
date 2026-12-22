@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T04:55:46.162Z",
+  "updated_at": "2026-12-22T05:01:55.439Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Oral-B Pro 3D White Advanced Luxe Glamorous White Diş…",
+      "url": "https://www.amazon.com.tr/dp/B0D4F6523X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 53.18,
+      "image_url": "https://cdn4.telesco.pe/file/qYHkFqv3Jgczns7088ZUVS5uSiDrBaF1igITb_QRgqk8UWfICdiWI2NeDks0zSdaOPgPCGpdu9itok0_LQt3yrUojpubKYa9_vmxBr2BeoQGkE3L-qD9Lug6Z4tzbE-wh5gFyybP_ddDrgy3-65c5wzGzIbKYyzeuZANBTXuCL9YZKGkPPVVPLiMUmF0lJGNxwTFNLgxViC690eNSGB15vQPtJcxOpLGAbKGEzWD9wTDAI0yjes2jFNrKLrJBaT-uj6MLdRTSfJY7TwgJWrp8_tUvwaMqXUA4nqVP9XDqcRl4L2Z02zGmKUcYweezYfOuDGpR8jg5vdj7LWQfFAzUQ.jpg",
+      "posted_at": "2026-12-22T04:59:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T05:01:52.421Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T05:01:55.433Z",
+          "price": 53.18
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çokomel Çilekli Marshmallowlu Bisküvi",
@@ -3823,23 +3840,6 @@
           "price": 29
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221164822-d6e965bb",
-      "price": 1448,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221164822-d6e965bb-k.jpg",
-      "posted_at": "2026-12-21T16:48:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T13:50:46.769Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T13:50:57.071Z",
-          "price": 1448
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4001,7 +4001,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T04:55:39.878Z"
+      "added_at": "2026-12-22T05:01:49.075Z"
     },
     {
       "store": "Amazon",
@@ -4009,7 +4009,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T04:55:39.878Z"
+      "added_at": "2026-12-22T05:01:49.075Z"
     },
     {
       "store": "AMAZON",
@@ -4017,7 +4017,7 @@
       "text": "Julius Meinl Kahvelerde 500 TL'ye 100 TL Kupon",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:55:43.141Z"
+      "added_at": "2026-12-22T05:01:52.421Z"
     },
     {
       "store": "N11",
@@ -4025,7 +4025,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:55:43.141Z"
+      "added_at": "2026-12-22T05:01:52.421Z"
     },
     {
       "store": "N11",
@@ -4033,7 +4033,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:55:43.141Z"
+      "added_at": "2026-12-22T05:01:52.421Z"
     },
     {
       "store": "Amazon",
@@ -4041,7 +4041,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:55:43.141Z"
+      "added_at": "2026-12-22T05:01:52.421Z"
     }
   ]
 }
