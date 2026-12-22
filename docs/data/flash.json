@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T14:05:46.577Z",
+  "updated_at": "2026-12-22T14:10:53.506Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Defacto Slim Fit Dar Kesim Balıkçı Yaka Basic Düz…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222170914-c8c2ae74",
+      "price": 280,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222170914-c8c2ae74-k.jpg",
+      "posted_at": "2026-12-22T17:09:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T14:10:43.030Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T14:10:53.498Z",
+          "price": 280
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Fellas Meyve Bar Karma Kutu",
@@ -3533,23 +3550,6 @@
           "price": 10999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Braun Silk-ÉPil 9 Flex 9-030 3D Epilatör",
-      "url": "https://yakaladin.com/firsat.php?id=20261221224056-2d59fc57",
-      "price": 6126,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221224056-2d59fc57-k.jpg",
-      "posted_at": "2026-12-21T22:40:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T19:46:10.034Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T19:46:21.013Z",
-          "price": 6126
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3695,7 +3695,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:05:39.426Z"
+      "added_at": "2026-12-22T14:10:47.024Z"
     },
     {
       "store": "Amazon",
@@ -3703,7 +3703,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:05:39.426Z"
+      "added_at": "2026-12-22T14:10:47.024Z"
     },
     {
       "store": "AMAZON",
@@ -3735,7 +3735,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:05:39.426Z"
+      "added_at": "2026-12-22T14:10:47.024Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3751,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:05:43.563Z"
+      "added_at": "2026-12-22T14:10:50.485Z"
     },
     {
       "store": "Hepsiburada",
@@ -3759,7 +3759,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:05:43.563Z"
+      "added_at": "2026-12-22T14:10:50.485Z"
     },
     {
       "store": "AMAZON",
@@ -3767,7 +3767,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:05:43.563Z"
+      "added_at": "2026-12-22T14:10:50.485Z"
     }
   ]
 }
