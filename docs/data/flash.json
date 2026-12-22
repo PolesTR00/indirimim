@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:40:51.007Z",
+  "updated_at": "2026-12-22T11:43:46.244Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3585,14 +3585,6 @@
     },
     {
       "store": "Amazon",
-      "code": null,
-      "text": "Kuponlar birleşiyor.",
-      "url": null,
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-19T11:40:51.783Z"
-    },
-    {
-      "store": "Amazon",
       "code": "KOS1000",
       "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
@@ -3717,7 +3709,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:40:44.616Z"
+      "added_at": "2026-12-22T11:43:39.867Z"
     },
     {
       "store": "Amazon",
@@ -3725,7 +3717,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:40:44.616Z"
+      "added_at": "2026-12-22T11:43:39.867Z"
     },
     {
       "store": "AMAZON",
@@ -3757,7 +3749,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:40:44.616Z"
+      "added_at": "2026-12-22T11:43:39.867Z"
     },
     {
       "store": "Hepsiburada",
@@ -3773,7 +3765,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:40:47.992Z"
+      "added_at": "2026-12-22T11:43:43.222Z"
     },
     {
       "store": "Hepsiburada",
@@ -3781,7 +3773,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:40:47.992Z"
+      "added_at": "2026-12-22T11:43:43.222Z"
     }
   ]
 }
