@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T14:45:54.771Z",
+  "updated_at": "2026-12-22T14:50:56.560Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Elart Rainbow Havlu Seti Pamuklu 4 Adet 50x90 Cm Mavi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221225117-ad6422fb",
+      "price": 329,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221225117-ad6422fb-k.jpg",
+      "posted_at": "2026-12-21T22:51:17+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T14:50:45.945Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T14:50:56.552Z",
+          "price": 329
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Chicco Bebek Ayıcık",
@@ -3533,23 +3550,6 @@
           "price": 14558.59
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "High Peak Minitarp 2 Kişilik Çadır",
-      "url": "https://www.amazon.com.tr/dp/B0F9PNF17B?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2933.1,
-      "image_url": "https://cdn4.telesco.pe/file/NNfo-OMiW5QhDFD-vBP3zNk9t2am-y-4MUEhH9XLi-OzIf5y2ub__bdk6Y-iCqFjt4zRCq8YG0jwRDtH_jUGGw-CspIL2cruDHxDruG3E1kp4R8HgvMCarfblFr0NcKrsGKHOeCFyYtd4v-WEJ6Eyl18iuDSfhyHNA8YJmFSJAr-O_EFLLpVqrm3oSbdxx2FeRIWhfH49zdXr5GOFmjyK6ZNQ_iF9lE-_MFwUcJwa9ba-Z19zUvNzw7d6E4EsG6V7lhvER0-hPmI9IN2KGjqYrgAznqIcun50iEf58qLxiinI3BIaDL-TU4OsqB0UUfaH1diHWAu7JGLJ13nGW4u6A.jpg",
-      "posted_at": "2026-12-21T20:00:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:01:19.277Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T20:01:22.293Z",
-          "price": 2933.1
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3695,7 +3695,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:45:48.294Z"
+      "added_at": "2026-12-22T14:50:50.041Z"
     },
     {
       "store": "Amazon",
@@ -3703,7 +3703,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:45:48.294Z"
+      "added_at": "2026-12-22T14:50:50.041Z"
     },
     {
       "store": "AMAZON",
@@ -3735,7 +3735,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:45:48.294Z"
+      "added_at": "2026-12-22T14:50:50.041Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3751,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:45:51.755Z"
+      "added_at": "2026-12-22T14:50:53.538Z"
     },
     {
       "store": "Hepsiburada",
@@ -3759,7 +3759,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:45:51.755Z"
+      "added_at": "2026-12-22T14:50:53.538Z"
     },
     {
       "store": "AMAZON",
@@ -3767,7 +3767,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:45:51.755Z"
+      "added_at": "2026-12-22T14:50:53.538Z"
     }
   ]
 }
