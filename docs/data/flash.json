@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-22T10:35:49.631Z",
+  "updated_at": "2026-12-22T10:40:56.953Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Robustech CS-200 20V Kömürsüz Akülü Mini Zincirli…",
+      "url": "https://www.amazon.com.tr/dp/B0FCP3X1FY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1392,
+      "image_url": "https://cdn4.telesco.pe/file/NGPkJYyrPcz8ugnhSnOUvo2bIDrN9OKpRIiWIoIBybsjVSIiUrZ1en-x5Uc1zWnw3LgWwn7WQRMuONMznu6WzZnrkgJFuKgeIorRViu_99Dhi9pacr_hwoT43j5mseMFuG37DmzfIq2Gi-5BajhKzaacqCSLgpYOOAxcOEIABvcxPQFGhMg-YYeB0_YQuZhJ1TJzAi3vsWELFIeJQdooDuREVddfSNTAoEi4fp_uJces97zReY6jF0rF1ZnCOGXv6D9OnnUTSTDymgJbhhFd50LaLBmlyEFoyS47c3B_5QcZh73mSAh9RS6IHKxWdhxb5y38HjH6d66hO64afg6nhw.jpg",
+      "posted_at": "2026-12-22T10:39:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T10:40:53.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T10:40:56.942Z",
+          "price": 1392
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "CS-100 Akülü Mini Zincirli Budama Testeresi 20V",
+      "url": "https://www.amazon.com.tr/dp/B0FCNNMJWN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1056,
+      "image_url": "https://cdn4.telesco.pe/file/MCOIJEw2gHGbMyOXfB7sEKo6PrRrSTQwBm0FQGr8jSWFWZRvh8LW3MdChYB4OUo-o8Co8pu5tmtIgddtgFS1bireLQM-nnibU-9YjN0NQo2TwrdSPOTLKUDhBZzH_CC-7PlkjRN8mrQvMW8SsdjHR1QY2_yj_3LYZM0hl0nhdSLSDYAUPAHFVnkI5sTCnVN-JR2oxqqVsXeNXBjWMQiWesDd22uvINZTSf27Q5C3LW-6GuXrQp0PmrUadRVt2cWz4O62SLBzSvoj7GzQLlqluolRZZiTs7u8YCtzzA-er5wAbs3guRP4o0NTRZh9oTxX6RZ0veQGXIGlmicpyBX6zQ.jpg",
+      "posted_at": "2026-12-22T10:37:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T10:40:50.418Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T10:40:56.942Z",
+          "price": 1056
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Jacobs Cafe Crema Yumuşak İçimli Çekirdek Kahve 500 Gr…",
@@ -3538,40 +3572,6 @@
           "price": 301
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "U.S. Polo Çocuk Giyim Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221102047-7e94d43a",
-      "price": 400,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221102047-7e94d43a-k.jpg",
-      "posted_at": "2026-12-21T10:20:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T17:31:02.096Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:31:12.610Z",
-          "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Belkin USB C Taşınabilir Powerbank 20000 mAh",
-      "url": "https://yakaladin.com/firsat.php?id=20261221095826-1d3e1ba0",
-      "price": 1099,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221095826-1d3e1ba0-k.jpg",
-      "posted_at": "2026-12-21T09:58:26+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T17:31:02.096Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T17:31:12.610Z",
-          "price": 1099
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3725,7 +3725,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:35:43.255Z"
+      "added_at": "2026-12-22T10:40:50.418Z"
     },
     {
       "store": "Amazon",
@@ -3733,7 +3733,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:35:43.255Z"
+      "added_at": "2026-12-22T10:40:50.418Z"
     },
     {
       "store": "AMAZON",
@@ -3765,7 +3765,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:35:43.255Z"
+      "added_at": "2026-12-22T10:40:50.418Z"
     },
     {
       "store": "Hepsiburada",
@@ -3781,7 +3781,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:35:46.613Z"
+      "added_at": "2026-12-22T10:40:53.923Z"
     },
     {
       "store": "Hepsiburada",
@@ -3789,7 +3789,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:35:46.613Z"
+      "added_at": "2026-12-22T10:40:53.923Z"
     }
   ]
 }
