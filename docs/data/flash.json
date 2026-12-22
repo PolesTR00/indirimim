@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-22T17:01:26.349Z",
+  "updated_at": "2026-12-22T17:05:46.944Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
+      "url": "https://app.hb.biz/xyv1vogqcfnb",
+      "price": 241,
+      "image_url": "https://cdn4.telesco.pe/file/ryZ-DNPVgkGtwb1uuBAHUlkbJpBKwQe7pVyALXHWawW2bwL3bCHmK-0b5H3b66F1FPw-4buw3UEZUuyYyDnXbVmkEyE1_qTac6GmYwW3TOFOrkwFDMMxNWlnE-b-L1XkZZZhiTpvXo5TaFltTZBYtLinEowzncVMk6m7gdilucvvYObKncChYFoBpAUVoSaIAh1VPGy6og1b93DdWBcwL5UbWP1QdzO7JR-1PFa7B0mjOOzXr_u5DtzlATDYj01RHBEiyxWV5WZbKWrILnk6IdIhc4NiHT6Tb1aQLZa_UAR04QQCnbkFihrOAVL3Ay99iAo2gDN9RBHY_NfSNyMMmw.jpg",
+      "posted_at": "2026-12-22T17:01:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T17:05:43.930Z",
+      "coupon": {
+        "code": "TAMBENLIK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T17:05:46.939Z",
+          "price": 241
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "PALMOLIVE Feel The Massage Duş Jeli 250ml",
+      "url": "https://www.amazon.com.tr/dp/B0DZ2GKWLX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 69,
+      "image_url": "https://cdn4.telesco.pe/file/WqXvYCUN24omvb69pvdEczTG3QL3uThg1IhQurdhLS2iP7iBnKGvsQhnAdwY-vwa3EhMbe2lkCiJOflEXL5glRfIU49CsUoh24k7Vv7_0t_SI5W0viJciW-_62A4SQQVEfbUZuFd391e9w5QmjCbKd2sB0cadNkC-dI3oJ5JGbU4dXpxS6ayEKo2nuedeSmSZbFGRw2HjlVa0OKdE2OFbKNPoDJ0P7f-BO_MeGWdLx57BMkF0ralXZQb5xoX5u4as1jZwpzGvxNUpO-Pk-_lqCrDUlwzB04vK9qO-3K7rcSEJLV2BK1Sa9DsDUgvTTs8pxG-Ag1DnSpwjPY4IiEy3A.jpg",
+      "posted_at": "2026-12-22T17:03:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T17:05:43.930Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:05:46.939Z",
+          "price": 69
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Pepsi 1.5L",
+      "url": "https://www.amazon.com.tr/promotion/psp/A1OE27M9F1HAM0?tag=ozelfirsat-38063-21",
+      "price": 43,
+      "image_url": "https://cdn4.telesco.pe/file/ZCig2hednRYvSq8y_YJslrek8CtRnsioT9SNhpZSqKjYawQ-R4cg-dpfkaeOvHKJBIoFwjGNjsAH84pGwKySrqQ2v-IjaZS0c3R3W6OU8y9oghX_wdOQwfYFEIlaSUr5AYiI79fXv02gUumMXUKF4fyyHi7b-0eMzLpKOfmY_XJy0338PhjB3quDX9qlFx7CMSgbyUwBNVW0K2bneGAfBB9HHo0XLDM6TD2WpyIdkTjBOlPCDSgXePTuOelRPIGCbypHFrsjaIBijsHTHRLeQCC-xlJQf_x1dLv-cn8sgroFMDEoFOR71tWB-S0IAQJqyctElhAP0ohcJK3tX-7lUg.jpg",
+      "posted_at": "2026-12-22T17:03:00+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T17:05:39.436Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T17:05:46.939Z",
+          "price": 43
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Emsan Bello 18 Parça 6 Kişilik Çatal Kaşık Bıçak Takımı",
@@ -1792,7 +1846,7 @@
       "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
       "url": "https://www.amazon.com.tr/dp/B0HD7N59YK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 2182,
-      "image_url": "https://cdn4.telesco.pe/file/rfda19MU_QjWcCVSErkdCXfLJNkxS8uX5HfgHA16z-gMjW5wWOxE4p-bWqHQ751Zx9J1ZJCvGRPeMEKML69bbN5zbLw0GHL8FT6R4sPIkmFNbzVtzs0wK0VL7PfnW3clb4Ldz59K5rly8MVMfhFS1HVPcG3tm16RIZ0f9_akH8qSElsCmsaLqZ029vwCS8_298qzM6XByZTgbpl8q0rA-2rbGRcaComY9pNVBNB_SZj69h6bx_22Eu879d-XvFwEfFAdyV45WN-eagbPfnkAg48dFIhQ6tDYCTIZdhE_SSd-5z45kgQZCAfEU0-6BfbBKkoNUsDMExU2QBgIagzSKQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/JnT2l_TubOUZvsQImiYgYLisdu4KioUqjS83hYNvpO0SUOmu99NzuxJg66A7eyVG6FfeWylG78mr3AYrNrSu4v2wZFYQBxsxtfhGkkmVbaHDRHdEbsdmAg8jSYGyItBrBDIzJz95vqMDsPkoLfYCpCZUeT4DLzT3XULU0eHM97uUQtbM4BeGPluqvh4RF0VJG4mlQYuc_k7OuHXyF7N6w20zjF8Kf9hxn92RqbXTqwSzSQC-Bef2cm5EYu1sZHdP65CBKr_SPeSI7Xw7BY3nS4K3hJXSGD7sXDs9wwHdq4AJOH5W_VypufnxFWHRy2hfEFcvr9Ae7IzeX7C1J2v7kg.jpg",
       "posted_at": "2026-12-21T17:16:33+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-22T10:31:03.028Z",
@@ -3418,52 +3472,6 @@
           "price": 2769
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gillette Sensor3+ Special Edition 4'lü Yedek Bıçağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221143538-3fd65077",
-      "price": 194,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221143538-3fd65077-k.jpg",
-      "posted_at": "2026-12-21T14:35:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T22:10:47.803Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:10:58.112Z",
-          "price": 194
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221142947-b5b9fc0d",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221142947-b5b9fc0d-k.jpg",
-      "posted_at": "2026-12-21T14:29:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T22:10:47.803Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gillette Mach3 Start Tıraş Makinesi + Yedek Tıraş…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221142700-61aa8532",
-      "price": 189,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221142700-61aa8532-k.jpg",
-      "posted_at": "2026-12-21T14:27:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T22:10:47.803Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:10:58.112Z",
-          "price": 189
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3609,7 +3617,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:01:19.620Z"
+      "added_at": "2026-12-22T17:05:39.436Z"
     },
     {
       "store": "Amazon",
@@ -3617,7 +3625,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:01:19.620Z"
+      "added_at": "2026-12-22T17:05:39.436Z"
     },
     {
       "store": "AMAZON",
@@ -3649,7 +3657,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T17:01:19.620Z"
+      "added_at": "2026-12-22T17:05:39.436Z"
     },
     {
       "store": "Hepsiburada",
