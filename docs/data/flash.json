@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-22T15:35:42.586Z",
+  "updated_at": "2026-12-22T15:40:58.802Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 15034.46,
+      "image_url": "https://cdn4.telesco.pe/file/SX7beUmV_DrfDmeqXSCXXd_AcGE_1LxvKU5iGRJBTRWd_CmQ9qs2EqpNkhqeLxYluuiBBO5tC17h6Od_nV1NOcHC0S446oO-wT3ba4VM_kROpcKsCkQDq0FYGhqyNTbp8JvpEOuGCoEtE3hTIc84elBaTJ_T_rRqse4mFK_wtnEfM2IHDB5kndxKZNiJpZT2nOhRrmsq9-vxv5h_buzs3D7Jpn1QDopWJXeLywy6TkFFJO7XtWN0UPbCaJk0fPNYNXzjzKRZfq24Wwhb9NBUOe_J6N8Lfw3PlP-u3bqASUEGHPaaEuZdQRkk63a8O6Wii4FqtPrbQuTWH8cLCyIV1A.jpg",
+      "posted_at": "2026-12-22T15:35:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T15:40:55.782Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T15:40:58.796Z",
+          "price": 15034.46
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Seher Yıldızı Seher Yıldız 6'lı Paket Erkek Likralı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222183606-0afb68fd",
+      "price": 37,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222183606-0afb68fd-k.jpg",
+      "posted_at": "2026-12-22T18:36:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T15:40:48.023Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T15:40:58.796Z",
+          "price": 37
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -3422,40 +3456,6 @@
           "price": 479
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hot Wheels Tır",
-      "url": "https://onual.com/urun/hot-wheels-tir-yeni-hot-wheels-tir-yeni-firlaticisi-olan-ve-40-cmlik-piste-donusen-kamyon-9-oyuncak-p-2192663",
-      "price": 599,
-      "image_url": "https://m.media-amazon.com/images/I/71aRxRGP-BL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 599
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lego Speed Champions Bmw M3 77263",
-      "url": "https://onual.com/urun/lego-speed-champions-bmw-m3-e30-77263-9-yas-ve-uzeri-cocuklar-icin-1-minifigur-iceren-yaratici-p-3560833",
-      "price": 932,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001899134903.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 932
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3601,7 +3601,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:35:36.111Z"
+      "added_at": "2026-12-22T15:40:52.307Z"
     },
     {
       "store": "Amazon",
@@ -3609,7 +3609,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:35:36.111Z"
+      "added_at": "2026-12-22T15:40:52.307Z"
     },
     {
       "store": "AMAZON",
@@ -3641,7 +3641,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T15:35:36.111Z"
+      "added_at": "2026-12-22T15:40:52.307Z"
     },
     {
       "store": "Hepsiburada",
