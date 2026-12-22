@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-22T13:01:20.433Z",
+  "updated_at": "2026-12-22T13:05:46.928Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sage SCG600 The Dose Control Pro Kahve Öğütücü",
+      "url": "https://www.amazon.com.tr/dp/B00VVHHPGS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 18999,
+      "image_url": "https://cdn4.telesco.pe/file/Zgd-QZbHMjAlzcT1ldeQAurr0BbSvCXqs9TyQsLNWpup3kvvjhYk_CmKbiTW41cZOQjAtOi83tX1jbBheqknxHMdHtiCyG7Kw2wq_D1-igMUUE4Ng8E3MoFuA2YLUsJWnIT_pNiQSPwOmrMmMSXn9206I6U-DjxSaz5kL1mjZpbHCqUfd7HzFExiocQx1JbG1p73OWflG_gnWj1MquKuaMDTnbXO_-GYca5l2ePpAHQHoU51FuQwNz9yB0uzkpkXWdAyP_vhWIcysYxlANisvAnpmmid7BAwPVGCDVaYfEqUhxMQ9ROZgga1EQFOUzXHKCTy7ApGPOxwB0EqGtOvLg.jpg",
+      "posted_at": "2026-12-22T13:03:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T13:05:43.910Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T13:05:46.921Z",
+          "price": 18999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Okey Klasik 40’lı",
+      "url": "https://yakaladin.com/firsat.php?id=20261221215704-99cf916f",
+      "price": 279,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215704-99cf916f-k.jpg",
+      "posted_at": "2026-12-21T21:57:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T13:05:34.629Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T13:05:46.921Z",
+          "price": 279
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Nivea Kadın Sprey Deodorant Black&white",
+      "url": "https://yakaladin.com/firsat.php?id=20261221215434-eb54031b",
+      "price": 74,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215434-eb54031b-k.jpg",
+      "posted_at": "2026-12-21T21:54:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T13:05:34.629Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T13:05:46.921Z",
+          "price": 74
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Ve-Ge 6'lı Şeffaf Fil Koli Bandı 45 x 40 cm Paketleme…",
@@ -3496,63 +3547,6 @@
           "price": 1799
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Classic Legendary Vakumlu Çelik Termos",
-      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1500,
-      "image_url": "https://cdn4.telesco.pe/file/cGV_9xwCh4qNmmSPVLlF5yVz1Ax7gp4Vsk2RhABqjkEAuhhRERBGy2nQ_Gx3mtLhW1j-wTML5br2g4typJMfPmzZ33Yfs66JjpA5acYikrSVaJlrhwalRfdN1QNFHhNqJeSBIdzH5vk0JKu1QUTo6gGDhQQNUXgB2z8JsZZJ_e1RknFgWWldtaleeZndaUIFyPHtKTdfcACdGP_cQceDkNXsi3hWalqBFZl_E4NDR9ctHrU_RiTFF02YXx1Z-QAlGZyNDaLDVhHdF2AKkiUf1s_m_lPF5knTS6FTf9qZsVqGxJ7GUdrmKEtaVtki7wpvwCL4FNXFPLDbEewQ2GVPpQ.jpg",
-      "posted_at": "2026-12-21T19:00:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T19:05:49.483Z",
-      "coupon": {
-        "code": "FINAL500",
-        "text": "ödeme adımında kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-21T19:05:55.926Z",
-          "price": 1500
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
-      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1799,
-      "image_url": "https://cdn4.telesco.pe/file/o_cBtUXSWazuGxXwCA-3dPXrG0XJ6WTVZr0kqMngYxA6Kf-lIjFU400I0MTJFAImk3abJ_ayjpqPyryBhcgxwSmQyXp49XDHMMu3C8nF7QQkqQOuudwV3SJLKJyPul74pNVlCcfm0FIOjdlG4mNigdR1BVYzUyLOZupcfXXVu7shjyH1sDeqViLcP7pDLEFeU801KemkEZl08yF5D9Am1bWVwTOVZ-evNQCCsKfkHze5o2cgwwa7_n9vmyqO-pcS86yT_4TR_IfsZqvD-SzF3xcEFFkWvL5RGha5QeR2eV3NEHjneEWdI0PneID3jOoLsmprlvwIz5G4BmQD0Pm-Ww.jpg",
-      "posted_at": "2026-12-21T19:01:32+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T19:05:49.483Z",
-      "coupon": {
-        "code": "FINAL500",
-        "text": "ödeme adımında kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-21T19:05:55.926Z",
-          "price": 1799
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215823-efd901d3",
-      "price": 1080,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215823-efd901d3-k.jpg",
-      "posted_at": "2026-12-21T21:58:23+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T19:01:11.131Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T19:01:24.294Z",
-          "price": 1080
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3698,7 +3692,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:01:14.035Z"
+      "added_at": "2026-12-22T13:05:38.487Z"
     },
     {
       "store": "Amazon",
@@ -3706,7 +3700,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:01:14.035Z"
+      "added_at": "2026-12-22T13:05:38.487Z"
     },
     {
       "store": "AMAZON",
@@ -3738,7 +3732,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T13:01:14.035Z"
+      "added_at": "2026-12-22T13:05:38.487Z"
     },
     {
       "store": "Hepsiburada",
@@ -3754,7 +3748,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:01:17.419Z"
+      "added_at": "2026-12-22T13:05:43.910Z"
     },
     {
       "store": "Hepsiburada",
@@ -3762,7 +3756,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:01:17.419Z"
+      "added_at": "2026-12-22T13:05:43.910Z"
     },
     {
       "store": "AMAZON",
@@ -3770,7 +3764,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:01:17.419Z"
+      "added_at": "2026-12-22T13:05:43.910Z"
     }
   ]
 }
