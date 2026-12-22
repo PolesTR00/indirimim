@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-22T12:05:46.517Z",
+  "updated_at": "2026-12-22T12:10:56.392Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
+      "url": "https://yakaladin.com/firsat.php?id=20261221211117-3271beec",
+      "price": 4799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211117-3271beec-k.jpg",
+      "posted_at": "2026-12-21T21:11:17+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T12:10:45.945Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T12:10:56.385Z",
+          "price": 4799
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Yakut SF-400 Beyaz Hassas Mutfak Terazisi Dijital LCD…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221210854-08412f12",
+      "price": 96,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221210854-08412f12-k.jpg",
+      "posted_at": "2026-12-21T21:08:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T12:10:45.945Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T12:10:56.385Z",
+          "price": 96
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pierre Cardin Erkek Lacivert Slim Fit Jean Pantolon…",
@@ -3522,43 +3556,6 @@
           "price": 4240
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "V-FIT by Voit Origami Compact Koşu Bandı Ev Tipi…",
-      "url": "https://www.amazon.com.tr/dp/B0GKPBBL2S?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4240,
-      "image_url": "https://cdn4.telesco.pe/file/g8Wo_3wd7xPAYDut_O-lFAgyJzqSOhd0lwayyFFFwixBi180EN2343q1gntw6WGWdhHnzPjqcZqUyEF8w-wcaFtd-eXY_Lw2dRK3k_zz3klS3ItuedEsMDsveF_gFLzhZ2xpoXmhal9cUbzvSHavXgWyMMc524S7wfgmaZz27iLqCbiaFo6BBRL7YGFm2kIQkFqzVbVGPNv55gyFs5MsI_jGYiqSgyzKmvSBmuE3OynN0Zzbo6qDhUhCq6ehaSjvWd-uCAwKRzGGJjI8elfM0Ig9aDRTqUUcnbgU9S8X9kn3DV5NR6Hlj9Czrb1c2rGDRDpBD1yvmuj3G16eCUpITA.jpg",
-      "posted_at": "2026-12-21T18:11:00+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:15:57.411Z",
-      "coupon": {
-        "code": "GECE1000",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T18:16:04.531Z",
-          "price": 4240
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "V-FIT by Voit Origami Compact Koşu Bandı Ev Tipi…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221211219-0f6ee8e2",
-      "price": 4240,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211219-0f6ee8e2-k.jpg",
-      "posted_at": "2026-12-21T21:12:19+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T18:15:51.096Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:16:04.531Z",
-          "price": 4240
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3704,7 +3701,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:05:40.066Z"
+      "added_at": "2026-12-22T12:10:49.948Z"
     },
     {
       "store": "Amazon",
@@ -3712,7 +3709,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:05:40.066Z"
+      "added_at": "2026-12-22T12:10:49.948Z"
     },
     {
       "store": "AMAZON",
@@ -3744,7 +3741,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:05:40.066Z"
+      "added_at": "2026-12-22T12:10:49.948Z"
     },
     {
       "store": "Hepsiburada",
@@ -3760,7 +3757,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:05:43.501Z"
+      "added_at": "2026-12-22T12:10:53.372Z"
     },
     {
       "store": "Hepsiburada",
@@ -3768,7 +3765,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:05:43.501Z"
+      "added_at": "2026-12-22T12:10:53.372Z"
     },
     {
       "store": "AMAZON",
@@ -3776,7 +3773,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:05:43.501Z"
+      "added_at": "2026-12-22T12:10:53.372Z"
     }
   ]
 }
