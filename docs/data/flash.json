@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T18:50:52.709Z",
+  "updated_at": "2026-12-22T18:55:49.705Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Sleepy Bioped Günlük Ped 4’lü Süper Paket Uzun 128 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261222215210-ba98666b",
+      "price": 202,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222215210-ba98666b-k.jpg",
+      "posted_at": "2026-12-22T21:52:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T18:55:37.297Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T18:55:49.700Z",
+          "price": 202
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Siyah İnci Yumuşak Tuşe Kışlık Fitilli Pamuklu Örme…",
@@ -267,7 +284,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/dihZ5hGCNerBiwuzjJrfklMPZuxTbzB_5NySUI2DFixELeO3bPB2yVhBqaUMXPJX42CuRck9bNRlh4lupbDC406ns99S7JYF9_OM7hx_lJRvJCexZCFfFd1QCd6m2CkAWtCzKSP_VELwCJw-gk-g58QA38gQeiE8NDL_r5vcENDaUSdbn9VOZzJXvIK84a6g5Pi-SOfy2wS_xLUoCC5EGmzKmSEz3R47dA5Q2ZuMUe8WwrZ9uDaSk43vEUCvoyLMiHn5sECWBwgicPiUVGxdWcBIzQy4EsboM7LSAB6fT4_ISVLy_drYXMz0QECO0iTG6wHDJVj6d3TEbODhfKCUkA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Zj2NkeS-jRpMDe3cfEGkiTnoL1wPJvif2_4Mb8JKx9lHgjSGoDd513qEIORMUIkL9FTx6eoX9sYouGibtgwqIV6SSeStb-1qLLg1P0WlZtffqrIIbnGTqXVpAidTgw5QxKPbypFMHJDJ-BbCv8nyJgcLYGM6zOVb6DGNA0YojqFq4WVhuWGNdGSr92vSQujGc8a11yZcEWcfvQqpAAuNvYZF96UgJ9s2T8UzvZSOmbegegj6JqcchftSSAxQ7iLMDQ6R4Iqfh9xobDlDKo7EIFdAoUSX1MN8aes73VTsZ5WLqKtSuXqqQoB7oOiA4JmvA95eGPquR8li1kfviqiF0A.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3476,23 +3493,6 @@
           "price": 3948.89
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Ice Flow Flip Straw Termos",
-      "url": "https://www.amazon.com.tr/dp/B0FQJXVT4M?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1126.25,
-      "image_url": "https://cdn4.telesco.pe/file/DEK_Bvul5txz_cQpPJC4VicsZE4gZ8EaiS7oqTC74xKEOl8Ysym7ozL-6dTsfCzAeK8lDGoghUJUgcLcWXQuIY0pGarOn4kOSn6FCV_PxZ_SxGTtbIr5arcm77InW-mcQthQN7SkoVOb9i2uSCrkoIU9XPjYMIaJ8uE6PEoXNFVdbuGXezQKSteJAL-rzpEk_0rbj3C1NcPREP3kSW_4QMg7ssKINPY5J6RCbdKftYd-h0nGXTCTejAY64qjTmxOsTb4dtZ8d0cm0xzFdM1kSU3xNOEV4z0x6E7Te8ANC73qszWXuusC6aBrF6cBZPK7syYbf3ah-wzSZZu9m-rRQA.jpg",
-      "posted_at": "2026-12-22T05:28:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:31:05.955Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T05:31:08.968Z",
-          "price": 1126.25
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3638,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:50:46.284Z"
+      "added_at": "2026-12-22T18:55:42.997Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3646,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:50:46.284Z"
+      "added_at": "2026-12-22T18:55:42.997Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3678,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:50:46.284Z"
+      "added_at": "2026-12-22T18:55:42.997Z"
     },
     {
       "store": "Hepsiburada",
