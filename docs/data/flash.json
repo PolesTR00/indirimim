@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-22T16:35:46.313Z",
+  "updated_at": "2026-12-22T16:41:02.311Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Papia Platinum Ultra Yumuşak Pratik Mendil 125'li x 4…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222193819-4c9568dc",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222193819-4c9568dc-k.jpg",
+      "posted_at": "2026-12-22T19:38:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T16:40:47.202Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Roll-Up Kahverengi Ağartılmamış Hazır Kesilmiş Pişirme…",
@@ -422,7 +434,7 @@
       "title": "Nestlé Kitkat Chunky Bitter Çikolatalı Gofret 38 Gram…",
       "url": "https://www.amazon.com.tr/dp/B0GCJFQFK6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 249.67,
-      "image_url": "https://cdn4.telesco.pe/file/F_S0XqS1OFotq4nltMqh1GFn08k9UMORJcofMJyx9inI1r2bRLPZKpoLoPtvsb9Bq7ihDHPDFNxWgbfJt7x0pPxjwwruwFfsUUixCS26RvPitoOxVxF3y44YPefWOgP-ywy29_JhDK_yTok_uIkIobS1batXxfb66GV4RYJMS6byLvfK2S9T-fXAeJa4essXchaQlb3PNFjD6eJvJEeNAO2IR426Swjdrj1h_aWk8vYkkgjWbBjuEa9zl4gF_3nk7vlY-CbqRyqYQKS-2DxBMDn2Z8d87e2K8q42P9saMIJ9s9sNY48HJN1syzCFxElJDv_cVozfcV02yYSQ9L3WnQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/sQCB86yxku8fCp1LPbJ3bXM5ToA1uJGzGNSX6nu-Nau-h2g4kSx2ZAhHNhTFh9ecBM37_onQru0WRdxYCCrsX4xcEgMc3GXTvAl9gbcl5qK-yBToZxgBdAzYqQQaptgsI6hSmX9u66LfybxbRCGMThcmwFU3vI3m1VYBQaxU0-6NtlzblbMxbdl0Zi69zwCJywK8xv9mvDc8Fhz-UOdJEGAKqnNfKaJNtgkzt5jt-0kltRdfmvO8hINZULtnpaxnrwRHHr_bSR1iwM0-AGcKw2ipojIJ8zgdObpExaDOA9vhb5cnn59lotSLF7emW6teWdSzQ_p6gfDewMo5Gj6vYQ.jpg",
       "posted_at": "2026-12-22T15:21:41+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T15:23:00.765Z",
@@ -3452,23 +3464,6 @@
           "price": 279
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ülker Kare%80 Bitter Çikolata",
-      "url": "https://onual.com/urun/ulker-kare-80-bitter-cikolata-60-gr-p-3512054",
-      "price": 29,
-      "image_url": "https://m.media-amazon.com/images/I/31pN6xuWOPL._AC_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-21T22:07:52.535Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T22:07:52.535Z",
-          "price": 29
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3614,7 +3609,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:35:39.965Z"
+      "added_at": "2026-12-22T16:40:51.546Z"
     },
     {
       "store": "Amazon",
@@ -3622,7 +3617,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:35:39.965Z"
+      "added_at": "2026-12-22T16:40:51.546Z"
     },
     {
       "store": "AMAZON",
@@ -3654,7 +3649,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T16:35:39.965Z"
+      "added_at": "2026-12-22T16:40:51.546Z"
     },
     {
       "store": "Hepsiburada",
