@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T10:31:09.548Z",
+  "updated_at": "2026-12-22T10:35:49.631Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Jacobs Cafe Crema Yumuşak İçimli Çekirdek Kahve 500 Gr…",
+      "url": "https://app.hb.biz/8rXuYScJZmWS",
+      "price": 615,
+      "image_url": "https://cdn4.telesco.pe/file/ia_ovT4ezGrlylmSs7VIbUq4rjY5owtTCdMLBsLdFg7xp7aWD3FhDs_fi68piqY17hX6kjGNa4eC5FMe8rtuCM83sswupTD2mRAn1nzfHRCVXsP8ryien-NHpqfT1XX5jyXdE2ghFyy7y7b1c6wMMnlleX0AdGC1IGSbks4g0TCFye-5qQZyHpPnehoz_BG02Q11J8Myf2sV3f6H6DscWsHTB5dL9r-nLskZ0HhRklmA9hUuwYMYQyY69z1RaqLTvLaz4LoIaKQTUg3zvKf2eLahE4JZOPtriMNgF3ZqfT3C6ZNzl7bOOIllBmFHVDdTP_N6sdT5qd3Ltpnyhs4bkA.jpg",
+      "posted_at": "2026-12-22T10:35:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T10:35:46.613Z",
+      "coupon": {
+        "code": "YUMMY150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T10:35:49.625Z",
+          "price": 615
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı…",
@@ -3552,26 +3572,6 @@
           "price": 1099
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı…",
-      "url": "https://www.amazon.com.tr/dp/B0HTS7XH97?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2319,
-      "image_url": "https://cdn4.telesco.pe/file/m4W4jLRLs9WbhIuz3JvbLooIXr5JC4_9PWFm4GEMzXYwCg83LIqgfP6OEcgq5p3bRTndFaVnsQ_cTx5MxR8YuNn2SrRUgoMIQw6tdnMNSf_NdK9HA8CE6Aos4rKwwDCjTmZUZoVwtbqTjfw82QLa_HcgGe4j3G0XqtpqeaESRZgpVaE8GThwP5XViSVYkBDAcoUs9mdGkmsjMqeT6oCYjYDX8XrJka8RI27i8JngMu9PSzVs-Gi78azD4a03vt9vxPEs6fuYXzNkzWcr-rpQWMhKuvEVNgeccQ4EJBNLmuK5LyZuBUWGu45021S8AqV4gYmlf2aLNJP0tyw2UsN7qA.jpg",
-      "posted_at": "2026-12-21T17:24:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T17:26:23.120Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T17:26:26.133Z",
-          "price": 2319
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3725,7 +3725,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:31:03.028Z"
+      "added_at": "2026-12-22T10:35:43.255Z"
     },
     {
       "store": "Amazon",
@@ -3733,7 +3733,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:31:03.028Z"
+      "added_at": "2026-12-22T10:35:43.255Z"
     },
     {
       "store": "AMAZON",
@@ -3765,7 +3765,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:31:03.028Z"
+      "added_at": "2026-12-22T10:35:43.255Z"
     },
     {
       "store": "Hepsiburada",
@@ -3781,7 +3781,15 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:31:06.528Z"
+      "added_at": "2026-12-22T10:35:46.613Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "YUMMY150",
+      "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
+      "url": "https://app.hb.biz/0la7Ojzq0hft",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T10:35:46.613Z"
     }
   ]
 }
