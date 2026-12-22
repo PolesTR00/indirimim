@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-22T05:31:08.975Z",
+  "updated_at": "2026-12-22T05:35:53.479Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Gastro 10 in 1 Pizza Pide Lahmacun ve Tandır…",
+      "url": "https://www.amazon.com.tr/dp/B0C27P4D9P?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 4516.1,
+      "image_url": "https://cdn4.telesco.pe/file/iDYjoyhJ37kgXpmVWqRfjAcOeN7kkMZCTeq-ZBGxRI0dIySYhsyduD9Kz-LTTMrs8KG7KpgUtnEkiKvgsgqynyqf6egCRKIzf9zfeBodka4FGqZxrKb-SSorH646sxUzKMlI5-tZBzjVgyeuugRvtSMg37q-q9KzxT2jXH-MxPsBExxDjMQwH0g5ymE8hKHk-aGGZAE2R0iRZc9QTYY6UrEmcwfVt5lGnjwOo09VE2309sBLAEWpMZnLLfOpZama5MXGW6WPl4IL11mOODntx5ox9AaTbq9H_pNcScZ96KzuayHnksz2UzTDj8c5fDxNEdjAwuxN-uhDi1c_xAP4tA.jpg",
+      "posted_at": "2026-12-22T05:30:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T05:35:50.459Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T05:35:53.472Z",
+          "price": 4516.1
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Karaca BakeXL Reçel",
+      "url": "https://www.amazon.com.tr/dp/B09VXWR2MH?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3948.89,
+      "image_url": "https://cdn4.telesco.pe/file/Df0GC4Rng6cDuUz9jZ2lORqVJuGh_srAkYMt8_jYrytNqK7iICVHCi8w-jhxv_rxH64OTltcfjSOb7SoPSKWq2fFYCjPLvNSkZEJoyN6fbsnIVUvl5EqypJLym8Xnr_0DLvBCgoy3jplSEyZOgQcI5y5hpuOI-Q-8d7K4570b5rMB4sPlvYhNnQtGfAPekhc0UOgHIUJ8PWKiQkFUfqTSKJKbT_rpTKBRcHOSTA6oYahPyrNFAj3SeQtOrghcHN8vM_0ozowWv_QUieJ_EPb63Xq5BWEFCvSVekTI2xMOjEpOB2EjSAdmwfyENsasiATOKHp-pyN870licKYQwvbwQ.jpg",
+      "posted_at": "2026-12-22T05:33:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T05:35:50.459Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T05:35:53.472Z",
+          "price": 3948.89
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Ice Flow Flip Straw Termos",
@@ -3803,43 +3837,6 @@
           "price": 394
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
-      "url": "https://app.hb.biz/lHQ53nKKc3AU",
-      "price": 103,
-      "image_url": "https://cdn4.telesco.pe/file/WU88WyuyohRXzeiacHouUz685tyOTU6Tkg2st5vRUbE8ajABeqBoHJaIgYhGtpaNRXnq8sbQuVUsdp6RyjCnF6YdhCuBVFXi6HockNVtRAiU0nj80_KKZQ8eXX2VPGwCz_YaYkBGH3_ai-SGnZxIVtfw6b0OM12nUf9KjxNyp4LKNPQdcENE83EF9hNXLpg873TbFbyXBxJ3EGifRse2FeQ_jiGB0E-h1iQgph0OeKp7p504JoNE0A7J-m-62bFXhHkgweTeCpUFO8Ed55g7TgnB0APDke6LL8DrByxrDaHE9_CsYERSKHgVFbbCi2rVYaUKaLXgbKF8f7f4vrK35g.jpg",
-      "posted_at": "2026-12-21T14:29:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:30:25.848Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T14:30:28.862Z",
-          "price": 103
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Roborock Qrevo Curv 2 Flow Robot Süpürge Ve Paspas",
-      "url": "https://www.amazon.com.tr/dp/B0FXG2BDTJ?tag=ozelfirsat-38063-21&smid=A2R5UCKYJNXQHA&th=1",
-      "price": 35998,
-      "image_url": "https://cdn4.telesco.pe/file/nE8WEG_JFWwRjG56e9IDgdBxnveeQKqrGycNf5zsARLshSqB-jYHrCcJY8xFy3MqtPqehK_MtLsQ00LAbEHUEcH6S5ggwvv7gCxRB277WZWeDTmNlav0HVegzeMYfDq4BitlOARDEgneF4RIa6-4w-_JIswpZAlIetMKSNlqo_stLQzfNrF-2fux40dmL-03N37omN_msoZ-SxyUpY2qyh7JixEusyuYDkhXdMul-zz_W3HeACelxhdOyxHn2etn3pQQLZeeMYOhrogYARSbqRPsD2nkK4ybfp0nm5RbQ8D4qV2nVGqLkmirLWd12_PAhIAi7R_7t-Unyk20MM7i1A.jpg",
-      "posted_at": "2026-12-21T13:57:04+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:01:20.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:01:26.801Z",
-          "price": 35998
-        }
-      ]
     }
   ],
   "coupons": [
@@ -4001,7 +3998,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T05:31:02.682Z"
+      "added_at": "2026-12-22T05:35:47.226Z"
     },
     {
       "store": "Amazon",
@@ -4009,7 +4006,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T05:31:02.682Z"
+      "added_at": "2026-12-22T05:35:47.226Z"
     },
     {
       "store": "AMAZON",
@@ -4025,7 +4022,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSNaw",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:31:05.955Z"
+      "added_at": "2026-12-22T05:35:50.459Z"
     },
     {
       "store": "N11",
@@ -4033,7 +4030,7 @@
       "text": "LOFT Regular Fit Erkek Mont Lf2038831 Q1.v1 Siyah",
       "url": "https://sl.n11.com/n/vEsSTb4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:31:05.955Z"
+      "added_at": "2026-12-22T05:35:50.459Z"
     },
     {
       "store": "Amazon",
@@ -4041,7 +4038,7 @@
       "text": "Amazon'da 2.000 TL'ye 500 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T05:31:05.955Z"
+      "added_at": "2026-12-22T05:35:50.459Z"
     }
   ]
 }
