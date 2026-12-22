@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T14:50:56.560Z",
+  "updated_at": "2026-12-22T14:55:47.509Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bosch 10 Parçalı Cırcırlı El Tornavidası",
+      "url": "https://yakaladin.com/firsat.php?id=20261222175411-645b9343",
+      "price": 369,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222175411-645b9343-k.jpg",
+      "posted_at": "2026-12-22T17:54:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T14:55:37.033Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T14:55:47.501Z",
+          "price": 369
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Elart Rainbow Havlu Seti Pamuklu 4 Adet 50x90 Cm Mavi…",
@@ -1470,7 +1487,7 @@
       "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
       "url": "http://ECAM292.81.SB/",
       "price": 21499,
-      "image_url": "https://cdn4.telesco.pe/file/EtcTnP9SF7l6Wqabq3OV36K5ZG2L0tQtmk4ZDX925AItOvR1dwu3HuiDqW_54DxJAiRdnyYg7bYSZNpQWxF_-ubYwFn7WBXhgoIFPeVzMr51gwDIUKyT15MIz6TWjGWrSiqi0RY3PiZfRBGfVRkYn74-16S0uQqLTE3IUfByGkaddnivqdXM7X168DcP8KcyxNYQ00g8CkXpvaUZTpms8Fa4bdzIPHi2As4IqxIW0SDKTI9kYyT5kpFy-x_vWKTPk7uIUx0hDQ5hrqIPBKj1VNbL4VczhZV-G0gn2zhJ-MfY43kAhX1J1MVy4h9b4g6IKObL1RW0lRaMtKIbZbZxmw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/anckfkv1DSIe4xqJ0IKjnaFQy_3L3zv5JHh53diXDJs8Am3MjG1Fs5ykkYZfEVzxSk_TkHiIyfEes1Xh7ZWPFsetL7xiYOfcsZSiHdmxRtmgjWXsNept_lFOt8CTi-Fu4mrxXFKe4rYBzY6bhxOZVfvB4Duw6VPnu-BOhnZKyR7p4vOZQWBBaIg3_5GGO-DDf3ngezOGXipV6LY31fcWe3Gmz1OeEJwNjooJ1x8bkNOQWYUUwM1Cu0HwgndXxFwTorXa4VO1Wn8JPGxMurHxWzlR2rYxWAcKB45Lu73pKle7cwNLsCUSYvtMjnWD7jpDUPD2OUV77IkDzroISLpzeA.jpg",
       "posted_at": "2026-12-21T15:06:57+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-22T07:56:09.507Z",
@@ -3533,23 +3550,6 @@
           "price": 899
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips PerfectCare 8000 Serisi Buhar Kazanlı Ütü",
-      "url": "https://www.amazon.com.tr/dp/B0GZHBJWNY?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 14558.59,
-      "image_url": "https://cdn4.telesco.pe/file/Xs5ZjCup2ZwKHBvy_cPrCR-BB2WdIrdYKqMKlVtbMDnN9yWkLKr-cGGSuM2EKd2hh_EzrS6Bcqk6X0CE4984JysL05w60fXu9Y6hqOxNyRP6GTHR9nBk4tlEn8up9eUU78P2yTUx5uuMm1Tgdl6evGUHU6aLe1Cx5X9b51y5h_ZhEmTKPsBRb2MIk506Eagbjl9v0zVsv1Horf99dvJTq-uL_niU4AMw_XVhmGvV2FsMWrpS_rSgeYz6tlqH2xyOfuX58RNcTAs34BdYTMS5QjUyACD0Wg-KjysykoKxNz7r0IwOrZQDCh4Sbtcg3_8ierPrf7Xu__Ipg-MkQdfVig.jpg",
-      "posted_at": "2026-12-21T20:01:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T20:05:45.710Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T20:05:48.722Z",
-          "price": 14558.59
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3695,7 +3695,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:50:50.041Z"
+      "added_at": "2026-12-22T14:55:41.019Z"
     },
     {
       "store": "Amazon",
@@ -3703,7 +3703,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:50:50.041Z"
+      "added_at": "2026-12-22T14:55:41.019Z"
     },
     {
       "store": "AMAZON",
@@ -3735,7 +3735,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:50:50.041Z"
+      "added_at": "2026-12-22T14:55:41.019Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3751,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:50:53.538Z"
+      "added_at": "2026-12-22T14:55:44.486Z"
     },
     {
       "store": "Hepsiburada",
@@ -3759,7 +3759,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:50:53.538Z"
+      "added_at": "2026-12-22T14:55:44.486Z"
     },
     {
       "store": "AMAZON",
@@ -3767,7 +3767,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:50:53.538Z"
+      "added_at": "2026-12-22T14:55:44.486Z"
     }
   ]
 }
