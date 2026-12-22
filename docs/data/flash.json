@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-22T12:01:18.657Z",
+  "updated_at": "2026-12-22T12:05:46.517Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pierre Cardin Erkek Lacivert Slim Fit Jean Pantolon…",
+      "url": "https://app.hb.biz/WGCeq6bavcni",
+      "price": 619,
+      "image_url": "https://cdn4.telesco.pe/file/sNiTgy-Q7ODD0mAyVa5hnh5PaW8DBWQBAQVDcg5YR5ylp4hGN7bcBjzN0ihsY0KTGGc7Cm_meoF3wbsc-O7hM29kz9XBUiWftZ2isFZbTuKyVmAlw61c4QxkHpeUzi-r85eL3lKDUEvHIFLkZlFYL3xTSoA7MaEYbTv_tVvPemdVcphTgglKFHHplAKHrRZ1ZLH0BQ9xzAqrI4AY6P7xTl882wbPOrBY2CDXb6yjh2Yn5qN58WeT-w144otpQ6bP__6CKppPKy9FvsEXMUscWM3j5AnSYbJ7XKxQktyVQCjAbe-WNtH7Uf311i6vjoxYRwTAviZs8Uc5FNHI-JFHBQ.jpg",
+      "posted_at": "2026-12-22T12:02:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T12:05:43.501Z",
+      "coupon": {
+        "code": "PC400",
+        "text": "1.000 TL'ye 400 TL kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T12:05:46.512Z",
+          "price": 619
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 8000 Serisi Kablosuz Islak Kuru Epilatör…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221210745-3a1e24eb",
+      "price": 1499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221210745-3a1e24eb-k.jpg",
+      "posted_at": "2026-12-21T21:07:45+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T12:05:36.162Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T12:05:46.512Z",
+          "price": 1499
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pierre Cardin Erkek Lacivert Slim Fit Jean Pantolon…",
@@ -3522,40 +3559,6 @@
           "price": 4240
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
-      "url": "https://yakaladin.com/firsat.php?id=20261221211117-3271beec",
-      "price": 4799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211117-3271beec-k.jpg",
-      "posted_at": "2026-12-21T21:11:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T18:15:51.096Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:16:04.531Z",
-          "price": 4799
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Yakut SF-400 Beyaz Hassas Mutfak Terazisi Dijital LCD…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221210854-08412f12",
-      "price": 96,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221210854-08412f12-k.jpg",
-      "posted_at": "2026-12-21T21:08:54+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T18:15:51.096Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:16:04.531Z",
-          "price": 96
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3701,7 +3704,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:01:12.180Z"
+      "added_at": "2026-12-22T12:05:40.066Z"
     },
     {
       "store": "Amazon",
@@ -3709,7 +3712,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:01:12.180Z"
+      "added_at": "2026-12-22T12:05:40.066Z"
     },
     {
       "store": "AMAZON",
@@ -3741,7 +3744,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:01:12.180Z"
+      "added_at": "2026-12-22T12:05:40.066Z"
     },
     {
       "store": "Hepsiburada",
@@ -3757,7 +3760,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:01:15.644Z"
+      "added_at": "2026-12-22T12:05:43.501Z"
     },
     {
       "store": "Hepsiburada",
@@ -3765,7 +3768,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:01:15.644Z"
+      "added_at": "2026-12-22T12:05:43.501Z"
     },
     {
       "store": "AMAZON",
@@ -3773,7 +3776,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:01:15.644Z"
+      "added_at": "2026-12-22T12:05:43.501Z"
     }
   ]
 }
