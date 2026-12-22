@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:10:56.105Z",
+  "updated_at": "2026-12-22T11:15:54.996Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -10,7 +10,10 @@
       "posted_at": "2026-12-22T11:09:55+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T11:10:53.087Z",
-      "coupon": null,
+      "coupon": {
+        "code": "SUPER75",
+        "text": "kullanın Sepette, Hot Wheels Legends Tour Promo Car JKD35 he"
+      },
       "history": [
         {
           "at": "2026-12-22T11:10:56.099Z",
@@ -3717,7 +3720,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:10:49.404Z"
+      "added_at": "2026-12-22T11:15:48.596Z"
     },
     {
       "store": "Amazon",
@@ -3725,7 +3728,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:10:49.404Z"
+      "added_at": "2026-12-22T11:15:48.596Z"
     },
     {
       "store": "AMAZON",
@@ -3757,7 +3760,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:10:49.404Z"
+      "added_at": "2026-12-22T11:15:48.596Z"
     },
     {
       "store": "Hepsiburada",
@@ -3773,7 +3776,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:10:53.087Z"
+      "added_at": "2026-12-22T11:15:51.977Z"
     },
     {
       "store": "Hepsiburada",
@@ -3781,7 +3784,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:10:53.087Z"
+      "added_at": "2026-12-22T11:15:51.977Z"
     }
   ]
 }
