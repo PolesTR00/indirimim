@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T06:40:50.205Z",
+  "updated_at": "2026-12-22T06:45:54.065Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Linkteki Suwen Ürünlerinde Bir Çok Ürün Fiyat 299 TL…",
+      "url": "https://yakaladin.com/firsat.php?id=20261222094401-567adca1",
+      "price": 299,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222094401-567adca1-k.jpg",
+      "posted_at": "2026-12-22T09:44:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T06:45:43.938Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T06:45:54.057Z",
+          "price": 299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
@@ -3808,23 +3825,6 @@
           "price": 822
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Karaca Bade 2'li Kesme Tahtası 28/33 Cm",
-      "url": "https://ty.gl/w50djhdu7jx32",
-      "price": 189.99,
-      "image_url": "https://cdn4.telesco.pe/file/PonxNbGHaZ9_9fTirnPo5V1pV2iiIT2Geg1AH6s4QXF2_Ab3lWnCzjmb7iV7V6uJJPCx7FVh05orgO3MaqHIwQ2B0hleLmvbX1mRY3NTqDmQbf4VKPWszmqwrheutYGU7B4jpkdgP-svK2yo-9T1aTrm0NxrKeCT5ZG81dmxqkPU7Q3VNBHEsBBmh2VsfjpeCd_kd9578YaceWQNQxGDOAm1Z9lvuQObmLtue9fh13rSQsGuxi_Yn46ULaTfonm__NV5RYRXzI2fstmJLhVmKTGYLupeSCblpJH6qUxxnsRWGv7A3P9CP40NJDEUFVZUoopeWFrg6SNI6Yo6-s0nOQ.jpg",
-      "posted_at": "2026-12-21T14:43:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T14:46:24.991Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T14:46:28.003Z",
-          "price": 189.99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3978,7 +3978,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:40:43.832Z"
+      "added_at": "2026-12-22T06:45:47.825Z"
     },
     {
       "store": "Amazon",
@@ -3986,7 +3986,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:40:43.832Z"
+      "added_at": "2026-12-22T06:45:47.825Z"
     },
     {
       "store": "AMAZON",
@@ -4018,7 +4018,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T06:40:43.832Z"
+      "added_at": "2026-12-22T06:45:47.825Z"
     },
     {
       "store": "Hepsiburada",
@@ -4026,7 +4026,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/vg5gsMohMxjB",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:40:47.188Z"
+      "added_at": "2026-12-22T06:45:51.041Z"
     }
   ]
 }
