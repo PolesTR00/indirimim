@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T07:50:59.117Z",
+  "updated_at": "2026-12-22T07:56:15.879Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
+      "url": "http://ECAM292.81.SB/",
+      "price": 21499,
+      "image_url": "https://cdn4.telesco.pe/file/EtcTnP9SF7l6Wqabq3OV36K5ZG2L0tQtmk4ZDX925AItOvR1dwu3HuiDqW_54DxJAiRdnyYg7bYSZNpQWxF_-ubYwFn7WBXhgoIFPeVzMr51gwDIUKyT15MIz6TWjGWrSiqi0RY3PiZfRBGfVRkYn74-16S0uQqLTE3IUfByGkaddnivqdXM7X168DcP8KcyxNYQ00g8CkXpvaUZTpms8Fa4bdzIPHi2As4IqxIW0SDKTI9kYyT5kpFy-x_vWKTPk7uIUx0hDQ5hrqIPBKj1VNbL4VczhZV-G0gn2zhJ-MfY43kAhX1J1MVy4h9b4g6IKObL1RW0lRaMtKIbZbZxmw.jpg",
+      "posted_at": "2026-12-21T15:06:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T07:56:09.507Z",
+      "coupon": {
+        "code": "KAHVE1500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:56:15.873Z",
+          "price": 21499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Vernel max Taze Lale Kokulu 60 Yıkama Konsantre…",
@@ -3584,21 +3604,6 @@
           "price": 2899
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bepanthol Derma Yoğun Nemlendirici Günlük Vücut Losyonu",
-      "url": "https://www.amazon.com.tr/dp/B09GDMD537?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/sR4TlNedZCsjDJL9sgATqzi7lmRc3XHoUfp07eizn6hlzq2p_7GY3v6n4uuv7JsTd7NZnCevEBBcRoa-EYQO6JadYp0iHhdoZesB4sKH_mMaqhCnMfySwNkmvDuTZ94v3aE5qO7-BfOTYO5IKN1tt6K-n2mifeDJXG1-60xfrAT74l59MvPsCCBeeVp7NTx5kmQQxKFheQTlMNYRfXKSETUlJ-b6cx6PphvHHoXjsWTK_g38GrIlDWxlmyUQ3bfRjr78u879diqT_sDB8PCln6NPCpPgTxYAWzGkf569DufJ6axpo4o24Im-o-Xm35hvtQg6FsyviiIJpq2242Nl6Q.jpg",
-      "posted_at": "2026-12-21T15:09:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:10:56.590Z",
-      "coupon": {
-        "code": "GUZEL300",
-        "text": "Kupon"
-      },
-      "history": []
     }
   ],
   "coupons": [
@@ -3752,7 +3757,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:50:52.735Z"
+      "added_at": "2026-12-22T07:56:09.507Z"
     },
     {
       "store": "Amazon",
@@ -3760,7 +3765,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:50:52.735Z"
+      "added_at": "2026-12-22T07:56:09.507Z"
     },
     {
       "store": "AMAZON",
@@ -3792,7 +3797,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:50:52.735Z"
+      "added_at": "2026-12-22T07:56:09.507Z"
     },
     {
       "store": "Hepsiburada",
