@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-22T07:40:52.012Z",
+  "updated_at": "2026-12-22T07:45:52.505Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Toz Çamaşır Deterjanı Sık Yıkananlar 9 Kg",
+      "url": "https://app.hb.biz/d96byhUE7hk8",
+      "price": 277,
+      "image_url": "https://cdn4.telesco.pe/file/GWieONSLqGKY1nKR4h45NEwoubEMwraqumFYZ8xVUL4WPlm3HSqS9mF1Kh91UYuLGptdHiIJNMEm39s2KNuDroUMZp6_7FWDspD6K0KEtqyLqtFQ6JcRpKythiOVOeuhsgk1yUaAEHfjDEMgRma5BT_DQIG0P_AhbspQa02uNg0hnBRjG1_tJU-7fAlIMHEpdv6OmqjZJZo1w2iVj6dL02RlPREHGcameg1xTr-50_RuItCEAQ1EzYJQzVlllugGF6JqbkKoCKLyrWxMDVHM_d04kqPDQctCOq94ttF7izajN2B3GnYLMtKf8hiaHbALaN__Pf-5UCPaLlaibTt50w.jpg",
+      "posted_at": "2026-12-22T07:41:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T07:45:49.490Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:45:52.500Z",
+          "price": 277
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
+      "url": "https://app.hb.biz/Ya1qXWH4LuDe",
+      "price": 215,
+      "image_url": "https://cdn4.telesco.pe/file/shtgxp2iKXUwr_Na6VAAPsQ4rJf-xrElRFj-ZVZL2kf0s9V3n8HxjfqqS65c7VYTDjtUQa8Hyhgv0umBGtRhTjN02Gehxx_J5svXjiWtCGcjCZbSGX7o-CKlAiE5YBXRmI2AhGqlyrmkhLJG3emxOjSOPUTku7Y73WpSqvkLX9PCR-2XHIdKXI7boLMUqI7AZa8_JR05bg7ZUqgu0tQNqmpr1ypzsYabhEpYkBG2ASXIZ4A6568sbv4Mx90tQwST7GFlr-LeBUn5ZJjk32nPICfRpwu4w1KqL2LGqRq3xG59m_DqcnkooXlfJbXDWwwHEHAeSt3ZS1xPY7HLBDeGOw.jpg",
+      "posted_at": "2026-12-22T07:40:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-22T07:45:46.182Z",
+      "coupon": {
+        "code": "İHTİYAÇ100",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-22T07:45:52.500Z",
+          "price": 215
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Perwoll Renkliler ve Siyahlar Için Hızlı Yıkama 2l",
@@ -3562,40 +3602,6 @@
           "price": 15669
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180806-e954ebb9",
-      "price": 21499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180806-e954ebb9-k.jpg",
-      "posted_at": "2026-12-21T18:08:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T15:10:48.702Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:10:59.600Z",
-          "price": 21499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180630-af27be48",
-      "price": 961,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180630-af27be48-k.jpg",
-      "posted_at": "2026-12-21T18:06:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T15:10:48.702Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:10:59.600Z",
-          "price": 961
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3749,7 +3755,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:40:45.685Z"
+      "added_at": "2026-12-22T07:45:46.182Z"
     },
     {
       "store": "Amazon",
@@ -3757,7 +3763,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:40:45.685Z"
+      "added_at": "2026-12-22T07:45:46.182Z"
     },
     {
       "store": "AMAZON",
@@ -3789,7 +3795,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:40:45.685Z"
+      "added_at": "2026-12-22T07:45:46.182Z"
     },
     {
       "store": "Hepsiburada",
