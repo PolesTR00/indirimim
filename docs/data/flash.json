@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T12:15:55.302Z",
+  "updated_at": "2026-12-22T12:20:50.950Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Xb2142/10 850 W Toz Torbasız Süpürge Türk…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221211803-43393f67",
+      "price": 4999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211803-43393f67-k.jpg",
+      "posted_at": "2026-12-21T21:18:03+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T12:20:40.470Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T12:20:50.945Z",
+          "price": 4999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Puma Lite Runner Tdp Günlük Ayakkabı",
@@ -3536,23 +3553,6 @@
           "price": 29.93
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Kare%80 Bitter Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827DDDW3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29,
-      "image_url": "https://cdn4.telesco.pe/file/Ov351OXgpm3bR0byP2tDWTin0bj1SojGM_2tMgU_uucjQ1hQ1-yK_IxeFyMzSkqa9Y92g2ukvjQhuhlVPxvtdDM8p42URv1pF5cLXh58cUrCRy6cvHmbzIkpdjW_qxFyEB6EX_4YbBBQEARB6RESuvf6brmlyx3ymp-utpseolfitcpWTB_rm6yw6Wbb2T5A1m0OqpGhfO1cAFrb2cGI3ieT0AxJ9jq8ohkaD_3gPXY2i1JQmo_zsJRNuqXA29-k4wv_lpwTst-qIFPSKB-M4BgSWbdDYxqrjJXggUrpiBkUY8qy8oS_IGC9yrMr67UmlRhreuiC6zW6hZWSz8zIHQ.jpg",
-      "posted_at": "2026-12-21T18:23:17+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:26:30.718Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T18:26:37.485Z",
-          "price": 29
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3698,7 +3698,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:15:48.809Z"
+      "added_at": "2026-12-22T12:20:44.617Z"
     },
     {
       "store": "Amazon",
@@ -3706,7 +3706,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:15:48.809Z"
+      "added_at": "2026-12-22T12:20:44.617Z"
     },
     {
       "store": "AMAZON",
@@ -3738,7 +3738,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:15:48.809Z"
+      "added_at": "2026-12-22T12:20:44.617Z"
     },
     {
       "store": "Hepsiburada",
@@ -3754,7 +3754,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:15:52.278Z"
+      "added_at": "2026-12-22T12:20:47.935Z"
     },
     {
       "store": "Hepsiburada",
@@ -3762,7 +3762,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:15:52.278Z"
+      "added_at": "2026-12-22T12:20:47.935Z"
     },
     {
       "store": "AMAZON",
@@ -3770,7 +3770,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:15:52.278Z"
+      "added_at": "2026-12-22T12:20:47.935Z"
     }
   ]
 }
