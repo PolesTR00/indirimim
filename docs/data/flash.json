@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-22T07:45:52.505Z",
+  "updated_at": "2026-12-22T07:50:59.117Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Vernel max Taze Lale Kokulu 60 Yıkama Konsantre…",
+      "url": "https://www.amazon.com.tr/dp/B07KCW8T8C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 125.9,
+      "image_url": "https://cdn4.telesco.pe/file/IeJUxNHMRkk_ah6sG1Cy1bEdzKZOHYUIvugQaXRYnrolVqkFY4hsGOtI99cFBMc5AV-CBL5o3yX683l5__DvVGRBOujVXe_3wf6t2XQXYQm3iDKLLxF_tzTLs2VTsGhxgT-Y7TLMCx-HJdEjfbGBxa-QvAgOOiy8rkdu2sWSdvytUb_VuY3qLmM-KyAMtz5KSjNqPRkEvuwhBArm688OCakycUF3U7c28jgqhMPGfRp4AkomlxVI0-6Ew5iuUwKz_Z1c-ovNmrf-itnazLQkO14ICiMSuaUcfmz1jNNk4mnI_7DUJ34pDwLa8qjkTzh9QB223kHB18Ab9wrY9i67ww.jpg",
+      "posted_at": "2026-12-22T07:45:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-22T07:50:56.094Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T07:50:59.110Z",
+          "price": 125.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180806-e954ebb9",
+      "price": 21499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180806-e954ebb9-k.jpg",
+      "posted_at": "2026-12-21T18:08:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T07:50:48.375Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T07:50:59.110Z",
+          "price": 21499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro…",
+      "url": "https://yakaladin.com/firsat.php?id=20261221180630-af27be48",
+      "price": 961,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180630-af27be48-k.jpg",
+      "posted_at": "2026-12-21T18:06:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T07:50:48.375Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T07:50:59.110Z",
+          "price": 961
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Toz Çamaşır Deterjanı Sık Yıkananlar 9 Kg",
@@ -3548,60 +3599,6 @@
         "text": "Kupon"
       },
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Kadın Roll On Deodorant Black & White Invisible…",
-      "url": "https://www.amazon.com.tr/dp/B07MJC7XTD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84,
-      "image_url": "https://cdn4.telesco.pe/file/nAjO53SFAX3d8apW1o7WPC9zsJaWtJ8rvCrrn0DwCZXnmivKy9t_3ifVn1jvKolwcQSbtxkkSMBEupZ9ATQtyGd4lRShX_nXehIgl9RTSmeaUnSgALEGjYLBhOmZu4SrH18q6tNul5grRUu07FwCOcbp8wTv4Cx4lZftOXnOCQoBSzVJstg-dtQnlJVqfuaNyAM1OuTBYulWbAWIpLVVTM5DQ_zDKqTsLo6bDcmO1YVtQEBeiCcv0Le3sliAsuzjnSco5TbrEqtbc2_nO4coTnyTDfClSKhIDAx6s5VtdFYmobYfhxucu2ttFv10iEfbeRIoFXTHoYFwTc44qDFunw.jpg",
-      "posted_at": "2026-12-21T15:10:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T15:10:56.590Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:10:59.600Z",
-          "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
-      "url": "http://ECAM292.81.SB/",
-      "price": 21499,
-      "image_url": "https://cdn4.telesco.pe/file/EtcTnP9SF7l6Wqabq3OV36K5ZG2L0tQtmk4ZDX925AItOvR1dwu3HuiDqW_54DxJAiRdnyYg7bYSZNpQWxF_-ubYwFn7WBXhgoIFPeVzMr51gwDIUKyT15MIz6TWjGWrSiqi0RY3PiZfRBGfVRkYn74-16S0uQqLTE3IUfByGkaddnivqdXM7X168DcP8KcyxNYQ00g8CkXpvaUZTpms8Fa4bdzIPHi2As4IqxIW0SDKTI9kYyT5kpFy-x_vWKTPk7uIUx0hDQ5hrqIPBKj1VNbL4VczhZV-G0gn2zhJ-MfY43kAhX1J1MVy4h9b4g6IKObL1RW0lRaMtKIbZbZxmw.jpg",
-      "posted_at": "2026-12-21T15:06:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T15:10:53.019Z",
-      "coupon": {
-        "code": "KAHVE1500",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-21T15:10:59.600Z",
-          "price": 21499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180851-b08de893",
-      "price": 15669,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180851-b08de893-k.jpg",
-      "posted_at": "2026-12-21T18:08:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-21T15:10:48.702Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T15:10:59.600Z",
-          "price": 15669
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3755,7 +3752,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:45:46.182Z"
+      "added_at": "2026-12-22T07:50:52.735Z"
     },
     {
       "store": "Amazon",
@@ -3763,7 +3760,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:45:46.182Z"
+      "added_at": "2026-12-22T07:50:52.735Z"
     },
     {
       "store": "AMAZON",
@@ -3795,7 +3792,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:45:46.182Z"
+      "added_at": "2026-12-22T07:50:52.735Z"
     },
     {
       "store": "Hepsiburada",
