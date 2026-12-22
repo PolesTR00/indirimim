@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T18:01:18.009Z",
+  "updated_at": "2026-12-22T18:05:49.066Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Ayakkabılar Tek Fiyat",
+      "url": "https://yakaladin.com/firsat.php?id=20261222210353-639a48c0",
+      "price": 799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222210353-639a48c0-k.jpg",
+      "posted_at": "2026-12-22T21:03:53+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T18:05:38.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T18:05:49.059Z",
+          "price": 799
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bir Tık Home Yeniden Kullanılabilir 100'lü Esnek…",
@@ -216,7 +233,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/SraBEkmDDKv1NoRoYmRNLly3jaK6shB4g6-zwwvhPLy6sfGL_BE0kfv32npilgIjstquYCRgA5S9DxKLbHgrlBSVAJYUNtGz3aHTWKv2PV5Cn-ywlfmobNcPbf2FmLmIhctoi0SWSuMVSqt_bJCbYOTsJmqukE1cdDk4obnfc97CrM8DVxBzbhlMQ-np3BOnVorgfjAYKtDCyJsUaWerNg3X7PYx3S3awVO3bDbKkot9m4Sa3x1daUgEkRozlqsuxw5TBRu4q3_b96xPBIdrzIlo98CGQqVGSJ2h4X9xhfJvzQE-VNOoQV3RIV3uNOiiygNoJUOMLJL3QcOibIPcYg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/QE1xrhGVGUmYBbTLFaiCsF14064tV-BpXYq8x3J4G19Ze9qH5UT6YTLKebEbtyJfqELUis7pzlyz5svkNJcbE4vnNn-VNvSmRn8g39CIyWifiJ8f2Z3AJh4kFqtl0L7SiEfPQNx0gO31TgvsTYkIHhpY3f35nCJDTGfkiXqBcb08j_NMozXi9bAWrCqdM-1CwihQZtdnsPbNAO08Znw9AKeOl4ev9odKxwPpOxokK-in12IUEenvEQkwQjRpuV-vQc0AAtlsHMdX_4yr7bXko8UzupkBqDjrNTk5sArIew0pX31tGj92235Vvi9SdBuOsebBGzuPj3oIqfhAnAHuig.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3476,23 +3493,6 @@
           "price": 53.18
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çokomel Çilekli Marshmallowlu Bisküvi",
-      "url": "https://www.amazon.com.tr/dp/B082GJPRJ9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 69.97,
-      "image_url": "https://cdn4.telesco.pe/file/UJphxVBb5ijHZziPF7RxCcWKFZ3y1o0cSPZwlNFPqMtdLn8I-AYRoMf7tytnF1z6enDUXboMB265u-2bnz2Dd2XMWXQ7UhvNyl6P1J00D-hlLMJGWa96KI09qG9ZzOO_d8e60yeaIVvFg4Kx7U09OhwviSQxD_AzarpGV9EerQOmwuls9uVdehRmv2JIruu1NXQ3e8G22FSXP2jXkEhWOESycj5dSSU920ZrKXFJtuNSo6IkMOB-IYilFHxiL-MYYQ-P8m_evzVQretN1az2YzvQf_1weQut6U2E3C7CdO10y-5TNOQ7vgr0o3MjYbovNeQQx1n23wDe04XfFn59FA.jpg",
-      "posted_at": "2026-12-22T04:45:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T04:50:53.256Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T04:50:56.271Z",
-          "price": 69.97
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3638,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:01:11.470Z"
+      "added_at": "2026-12-22T18:05:42.596Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3646,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:01:11.470Z"
+      "added_at": "2026-12-22T18:05:42.596Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3678,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T18:01:11.470Z"
+      "added_at": "2026-12-22T18:05:42.596Z"
     },
     {
       "store": "Hepsiburada",
