@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-22T14:15:59.109Z",
+  "updated_at": "2026-12-22T14:20:53.251Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Caso 1879 Hw 660 Sıcak Su Dispanseri",
+      "url": "https://yakaladin.com/firsat.php?id=20261221224515-ce07a4ac",
+      "price": 10999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221224515-ce07a4ac-k.jpg",
+      "posted_at": "2026-12-21T22:45:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-22T14:20:41.987Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-22T14:20:53.244Z",
+          "price": 10999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Braun Silk-ÉPil 9 Flex 9-030 3D Epilatör",
@@ -3533,23 +3550,6 @@
           "price": 329
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Head & Shoulders Men Spor Ferahlığı Ferahlatıcı Mentol…",
-      "url": "https://www.amazon.com.tr/dp/B0GNYV8DBW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 99.93,
-      "image_url": "https://cdn4.telesco.pe/file/u5h9SG5F9qVeRiXzWHAgFeGgO0bLc44S4r90NFy1Mt33RJx5uusWi3eRWGemKzmA7xYag4ZdxzfdfHe_Vm5c4ST3_KCMCbJhe9ieKq2QrS1dDPOIIDEM9PEvPLX6RpVH0mV0gDDnyPVBFivADkKjLt1MPMHvAfCBVQudhU5n-3H9nENBIYmTWVlwPm7MR3AWqX7FLr7jsdeIK65ABDB0IbWxDvF9Ne4Fuq4uwe_RFh8qr1wUiDOhRaDwA2Z8NEEFB17f26om5PCnP2rlZDFgyQT4xAUnQ3U0m0EmnDHX7G9rsqaaR9H4OZOjST7lEuElIf_a8Idzity5WOjzvrihjA.jpg",
-      "posted_at": "2026-12-21T19:46:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T19:50:51.042Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-21T19:50:54.055Z",
-          "price": 99.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3695,7 +3695,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:15:52.541Z"
+      "added_at": "2026-12-22T14:20:46.541Z"
     },
     {
       "store": "Amazon",
@@ -3703,7 +3703,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:15:52.541Z"
+      "added_at": "2026-12-22T14:20:46.541Z"
     },
     {
       "store": "AMAZON",
@@ -3735,7 +3735,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T14:15:52.541Z"
+      "added_at": "2026-12-22T14:20:46.541Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3751,7 @@
       "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:15:56.085Z"
+      "added_at": "2026-12-22T14:20:50.231Z"
     },
     {
       "store": "Hepsiburada",
@@ -3759,7 +3759,7 @@
       "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/0la7Ojzq0hft",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:15:56.085Z"
+      "added_at": "2026-12-22T14:20:50.231Z"
     },
     {
       "store": "AMAZON",
@@ -3767,7 +3767,7 @@
       "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:15:56.085Z"
+      "added_at": "2026-12-22T14:20:50.231Z"
     }
   ]
 }
