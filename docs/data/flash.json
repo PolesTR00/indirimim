@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-23T14:31:11.974Z",
+  "updated_at": "2026-12-23T14:35:46.738Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket",
+      "url": "https://www.amazon.com.tr/dp/B00X3I71W6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 68,
+      "image_url": "https://cdn4.telesco.pe/file/sTZbnW6CcZ4OY9DUKaNRpOSs3aTaTcKrSzJ7rO98Zi0_6LQL71ZhqeTS72CDw5BpAFJHhkHTUyYTU93hl7L9l6R4rdEH84yIQ9EnSZLKh5elcfgxqxmQBD2fCqF_7TCTz3vQE1cr0YgABn9jEBg31doJFkNncXZYix4v_o05iyeYcvRDegs7mvrbPxvBe7lAzuaDDQ11-bCX_-dCEC7KCMA9Hs7qmbYHu5jITySSC9xWlRfqx8YIzg752a3dtO4CMIOnpR4b1PXK7a8nIjk8Jxd1-L-7iNIicpVSnvjsnHNeZitEcp8MKLwpmWR9Yr8pjDaEFSuR96nJ0bEeteJTZw.jpg",
+      "posted_at": "2026-12-23T14:32:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T14:35:40.279Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:35:46.732Z",
+          "price": 68
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nescafé 3'ü 1 Arada Sütlü Köpüklü Çözünebilir Kahve…",
+      "url": "https://www.amazon.com.tr/dp/B08QWRZ5XG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 49,
+      "image_url": "https://cdn4.telesco.pe/file/MPptCq19-5jsZuu9C3l59itNWTT5nPUfS7vFVvO413W5yVgLKr8JsxbDCvBuKrLMLT98u51ShJwnzcD1PehdvxOaswuzMS7MBRfDQRel_H5p7kVOybch7oIuYFpfXnxy_DJgO4YWMUukP4GzQuYmUVv0ce2CTBRmwVR4c4PQOrTN6p6drEwVraQYxkY0Bc5wVPHHIvTDQHiDOpQMtUx4hSALcl-EMPTpgYmVufYRfPElS3Zts1Er9ptblcd_d-RNe5nNP9KUmoqH102FgTQ0IWb-y-NtCk5oZ-1dAODmzZSZZGd8SlekqT9NHC9YrB535ZLWzeZe-QodVzsEwGcJQA.jpg",
+      "posted_at": "2026-12-23T14:34:05+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T14:35:40.279Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:35:46.732Z",
+          "price": 49
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nescafe 3ü1 Arada 10'lu paket",
+      "url": "https://www.amazon.com.tr/dp/B07N5HFQTM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 49,
+      "image_url": "https://cdn4.telesco.pe/file/eQsglZDGotdp4eZQ56wGonDKbKaq-W1nwKCg2HnXO-jb2rWZboxtyepx3W1P1B0HdhTrDLCYMs9MhVGMZEDghKHOYuoRptBtz6ZsboXZoIsw56WYb9hgz26B91g1odQLLgjmanqVsxjV61uPvSFKUzJCuuqlsMR5Tec5fbqwcIKgvdn0XVDrH5uFmEhBCPBApOMtpHU2A2vDaR4HmPS931wB98BfexCmzlEHasvgJmNN949UNxVPts3QA2ZXE0wgFAP4OB3t65rad5CchRmzSRtkZF8CJQyGfeOrWYydERBht90DyA8nPTM-BmsZ6jEWcHSkJVVjRPNYvasXdRYvPg.jpg",
+      "posted_at": "2026-12-23T14:34:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T14:35:40.279Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:35:46.732Z",
+          "price": 49
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nescafé Gold Filtre Kahve",
@@ -3453,60 +3513,6 @@
           "price": 619
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 8000 Serisi Kablosuz Islak Kuru Epilatör…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221210745-3a1e24eb",
-      "price": 1499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221210745-3a1e24eb-k.jpg",
-      "posted_at": "2026-12-21T21:07:45+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T12:05:36.162Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:05:46.512Z",
-          "price": 1499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Pierre Cardin Erkek Lacivert Slim Fit Jean Pantolon…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222145732-94d4286f",
-      "price": 619,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222145732-94d4286f-k.jpg",
-      "posted_at": "2026-12-22T14:57:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T12:01:08.008Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:01:18.651Z",
-          "price": 619
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
-      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4799,
-      "image_url": "https://cdn4.telesco.pe/file/rJ1xCOb7HTpx13ypmPcWk2tfQDORbrx0Jgc7QaAXlRdYMkzZuL6Pvi2pxlYHoie287_bUjcYLOm-9EN4gME0EYhi2bvm0a3b4kgkmyn1DCIx6K5gjZnrZJZ0DYj1pVEMZcvSADTXTrA-yRHSVB79vd3nXMhIf5BLTHg4jXzH6kCl5nAnOzzd2EXc2f8eW9ft93fqx5r8dBIEX9wKWHY5RAP_f1sSvlyWHZo85ySP0hFz2aiN33-5VYTH9Vujj-Cr9IdRgMyc7zlkMz6zrhvleqE1buWsb9VzKtxITbKPoERcrDv62aNu9MYDkcqxQAOSkMsVW4hjTfDfdOsW6ZF9ZA.jpg",
-      "posted_at": "2026-12-21T18:07:36+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T11:55:55.458Z",
-      "coupon": {
-        "code": "GECE1000",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T11:56:01.903Z",
-          "price": 4799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3676,7 +3682,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:31:04.916Z"
+      "added_at": "2026-12-23T14:35:40.279Z"
     },
     {
       "store": "Hepsiburada",
