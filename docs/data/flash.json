@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T10:40:52.812Z",
+  "updated_at": "2026-12-23T10:45:51.607Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Cam Temizleyici 500 Ml",
+      "url": "https://www.amazon.com.tr/dp/B0FH6ZN696?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 33.27,
+      "image_url": "https://cdn4.telesco.pe/file/q8rLTOacPh8aTObTn17db0ygEEQu1lAODziQa5lQuAoCVqSTf-DR_LpQXAdt4WdZesvgPw3W7oDziFvNGpbhTtNL1nWTfi91Z1PpmwmuOoXtt1Hp0iqcC8rcQddOcnHClYv6MGp4wC3iw7IRg3d7NgJ6RLgtXHGXx3jKpoC5ISWwfEpu1HzgaBD_EmoTtd2U87Y6eBmZMVdMS-2qHMEytBwrF-d15xIOK8BdiD6SSK3pPP-o6ztPx2PMl8QgRnafVTxr6mfSif82Qw_-CpT0nYKxlYQnZnyu8y9Zb-wwk6zJZNlLkEdBEoB83voPh46Wt9iiBBNCwkixqOfSMGoL3Q.jpg",
+      "posted_at": "2026-12-23T10:42:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T10:45:48.592Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T10:45:51.602Z",
+          "price": 33.27
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Asperox Sparx Diamond Plus Limon Kokusuyla 50'Li…",
@@ -3491,23 +3508,6 @@
           "price": 213
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Omo Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221194245-c07653b5",
-      "price": 150,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221194245-c07653b5-k.jpg",
-      "posted_at": "2026-12-21T19:42:45+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T09:45:49.451Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T09:46:00.123Z",
-          "price": 150
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3645,7 +3645,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:40:46.460Z"
+      "added_at": "2026-12-23T10:45:45.277Z"
     },
     {
       "store": "AMAZON",
@@ -3677,7 +3677,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:40:46.460Z"
+      "added_at": "2026-12-23T10:45:45.277Z"
     },
     {
       "store": "Hepsiburada",
