@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:05:45.172Z",
+  "updated_at": "2026-12-23T20:07:48.666Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -868,6 +868,23 @@
         {
           "at": "2026-12-23T20:00:37.669Z",
           "price": 193
+        }
+      ]
+    },
+    {
+      "store": "n11",
+      "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
+      "url": "https://onual.com/urun/kakaolu-findik-kremasi-315-g-x-3-adet-p-3491549",
+      "price": 503,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/12/72/82/27/IMG-3970092278432410204.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-23T20:00:37.669Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T20:00:37.669Z",
+          "price": 503
         }
       ]
     },
@@ -3486,23 +3503,6 @@
         {
           "at": "2026-12-23T06:01:18.360Z",
           "price": 1550.64
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Metaquartz Aksesuar Siyah-beyaz",
-      "url": "https://sl.n11.com/n/vEBijZ5",
-      "price": 450,
-      "image_url": "https://cdn4.telesco.pe/file/YdM3VyHO-qz98cTS13QuUr2UVnVx7N5hA8X-juiXKSbRINCz2A47uzaylOb1pI7aDuYFRTTH63aZRmxh-6w6n2dNoF_PqA-a6XiRWBL-o8fMVnxZ2Qjl_H6I4t2sNcB50hltUSFjoTols4LhPhEdEUifmLDcGr68x127ckoFFZvSsYAVLqzF8yu-FFEOGUPpjPnH9dF1mNwoL7VmkoiGYF-Y3-1xbh2Yw4tuPygH2l6zKsRUks_C_RRSNoVh56rdkHkN2Sd7_l7_pfZJ-cgO_J-LLENXinss6zhu3VUbzfFZbDawTkXd5yazTCZtGv2LRWR3t6RyjXJs54g-EX-Z2Q.jpg",
-      "posted_at": "2026-12-23T05:28:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T05:31:03.692Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T05:31:06.708Z",
-          "price": 450
         }
       ]
     }
