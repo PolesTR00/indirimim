@@ -1,6 +1,89 @@
 {
-  "updated_at": "2026-12-23T15:05:49.070Z",
+  "updated_at": "2026-12-23T15:10:53.454Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
+      "url": "https://www.hepsiburada.com/dreame-x40-ultra-robot-supurge-beyaz-12-000pa-emis-gucu-p-HBCV00006WWJMV?magaza=Hepsiburada",
+      "price": 26299,
+      "image_url": "https://cdn4.telesco.pe/file/tzcrrMOGrNvU67r_HU92Kjc2yYGwmDczzf4KeqoV-Qc0iqIG4ySsFoctYQpeNmaaZvoJ04kNthND3ey7RMLf7V2sLr2uueAHrA5kP068TsFj5i6FwvHnLj5w7rwkIHOe8gv3TS7FglFiZyw7JnMRwOP6CvW8_CqZh7aMuDFQxxCQPW8fGkeKPpC0VV5PxRKzSOWlD1_nleKRbzP35beaA2NXfVRBYIDKXhbsF8LoqZnrhvvO5NhKovhabwe5IhG_w2-XpxQ1CP2k6fyWM9fFa6UlMjly5iz4C75M5Uz47ytfRflPLgKSKMCGb7hzq_0GlXPKaFZXSOtcwIUrxprI_g.jpg",
+      "posted_at": "2026-12-23T15:05:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T15:10:50.438Z",
+      "coupon": {
+        "code": "ROBOT1500",
+        "text": "uygulayın ve ödeme aşamasında Visa kart bilgilerinizi girin"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T15:10:53.449Z",
+          "price": 26299
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Sıvı Sabun Bal & Süt 3 L",
+      "url": "https://www.amazon.com.tr/dp/B0BX6DJ3X4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 70,
+      "image_url": "https://cdn4.telesco.pe/file/W5A_6wcmJ8vgrV-VOfh1uVkaoZBRsfmOC0v_tm5iR-UbihyqF1RCr_W9UnM4rqTv9a9uxcfJvSQlCeAvT3Bdffp3Azi0hgzv8yyhtw71qzWAbt2kGvBO7vkEZ7Ebmzy1UNNgG2GQB1qYCoFVChbjzqrhOCZxf75t1Evxqg1B0k06oS6o6-CIerwewi1-Yoid8x2jUZhss-CivZOwn5q9Ot6qRPJ0eGyO6LH0ETr6jnoZmSxkzZJDXdyFvNhRNrx_s5NfIhUhgUde1nB2zwzuO-aJ3s_3EYvhqL-Z2gGli5aDMTKjO0UP-HYcEQp4aBifromZoBQhsd1c5HZ9ejjxmw.jpg",
+      "posted_at": "2026-12-23T15:09:18+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T15:10:46.734Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:10:53.449Z",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Sıvı Sabun Bal & Süt 3 L",
+      "url": "https://yakaladin.com/firsat.php?id=20261223181016-00ba9232",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223181016-00ba9232-k.jpg",
+      "posted_at": "2026-12-23T18:10:16+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T15:10:41.947Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Shark Powerdetect Turbo Başlıklı Şarjlı Dikey Süpürge",
+      "url": "https://yakaladin.com/firsat.php?id=20261223180734-04e3232e",
+      "price": 20899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223180734-04e3232e-k.jpg",
+      "posted_at": "2026-12-23T18:07:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T15:10:41.947Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:10:53.449Z",
+          "price": 20899
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame D20 Ultra Robot Süpürge Beyaz",
+      "url": "https://yakaladin.com/firsat.php?id=20261223180621-f608a4fc",
+      "price": 18399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223180621-f608a4fc-k.jpg",
+      "posted_at": "2026-12-23T18:06:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T15:10:41.947Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:10:53.449Z",
+          "price": 18399
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Shark Powerdetect Turbo Başlıklı Şarjlı Dikey Süpürge",
@@ -3431,94 +3514,6 @@
           "price": 41
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "KS Games LüKS Tombala",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215230-d688d5c2",
-      "price": 254,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215230-d688d5c2-k.jpg",
-      "posted_at": "2026-12-21T21:52:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:01:10.099Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:01:20.428Z",
-          "price": 254
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Belirtilmemiş Direkçi Koli Bandı 6 Adet Şeffaf…",
-      "url": "https://app.hb.biz/aqrR79sCWS6T",
-      "price": 230,
-      "image_url": "https://cdn4.telesco.pe/file/eHlaJDz7Y0JDvDatbCSU4b17rmVcV6Lcnjle0JGhncCfOGXT4Nlj8q1cYeUEjcquv4TXnanpMhOiaw3VqpLyPEH8jgwZKFvR0Z3GaJN6ID1sEtxjCO7nhovNGoZWNFZticJxhWvOPRSpISna3VfOcy6gLgZ7E9I1Lod0E9i17nqKt2mb9bMv0hrliDobl7mVx1PCCSx6lgLrsMeht5NIadwsayCbYzDYfaHF7vRW9SwP2wuMvymn9pNVBdtherI7oyZsj6x8gyviWuLdYMzZ-HBw0n_0pBYTZr6MarOWuu-5HDwfekf-c8uG7HGTH_EbyBK8FxphelOyEQN_TWqcoA.jpg",
-      "posted_at": "2026-12-22T12:55:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:56:19.810Z",
-      "coupon": {
-        "code": "BOOK100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T12:56:22.820Z",
-          "price": 230
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SAPPHIRE NITRO+ AMD RADEON RX 9060 XT GAMING OC 16GB…",
-      "url": "https://www.amazon.com.tr/dp/B0F8C4RQ2R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 22499,
-      "image_url": "https://cdn4.telesco.pe/file/KwxQofEt9Bk1zp8sF8Z56WKI1UIk6VRHHrtyl-2j07DsxySYb5DpP0GOfMnjvxU6jqocEsK2mLSaxD_kDKomK8NAQg-kKmLIyged758pLX82WZdelwVGGj3UYZS6sGJdc-aF_iOPu4IgahxEM3ZDx03zZCNXR1tFQabi7BwGtiJ7cPB_Y14Xc93ZU_23uSGiHAnF8QPDGuH5n9GB_w3sL1mPIuhqjHVyNQwr1uq-UA3R9YngCuKo2z6jMsxcm78lK5U6C64FSC8W_khJMsw1X8wewvXbWlWij4RUupkRP0cJ8Jnk3_jdcFR4CsJCMJuLjMfrfLR0D3WZv75ku9Evyg.jpg",
-      "posted_at": "2026-12-22T12:37:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:40:51.125Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:40:54.139Z",
-          "price": 22499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Performans Deterjanı Beyazlar 2145 ml",
-      "url": "https://www.amazon.com.tr/dp/B07N764YV2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 113.93,
-      "image_url": "https://cdn4.telesco.pe/file/JkBzTwCC4Fxnn99jBEhY2R0zYlfFLXAgU6p-NR4z_FayxQnz2mEIlFjIwZZcWV6DWCqmEI4bjtc_2UcLd5JqxOJ49fPxli2bDjNI4C8uhRWXDSASz16-KGWHq9LAsLsMP26Qgf6IdjGNliWZlG8sZ_QsXaVorJcplH_bz3I31IrRRc_jG3TRhTShQeDgOscSyIWwZv2yWCUnwQcUfj4irsa2ovYxnFGuV-qjM2_t9_BUoCRlJEcitkCeTQG7jkT9XQyTmsyTNAAUo_xjEQwOZ8FQRhFnzAS_MI36oXs3E_wSrhwH1LYJwtLk1Bap4SdGyCxoO3K6w59QNH054cDQFg.jpg",
-      "posted_at": "2026-12-22T12:23:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:25:42.380Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:25:45.388Z",
-          "price": 113.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Kare%80 Bitter Çikolata",
-      "url": "https://www.amazon.com.tr/dp/B0827DDDW3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29,
-      "image_url": "https://cdn4.telesco.pe/file/gh4aIbQn1GyXQ_-xBNxA8OxvDTnikX0yDyvLHWeMk5iHB2IW3J8fzVnr4Ankd0QvMMp4wB1NpeUwIIBDFV23PGSmdwrSbqItyhr41Ym6azyWeYk-XV8JMipoZs6DKGdvtRUKBE0MkLigClJyUrCri3zkZj9B4bq9s04toTWA2FJx0NS_FEy5vHTCDNhredzbFcK1sRSvEfMpDENg0UAbZGILVreCZOD_mpUy0J5Won0L6N3OgA8ltq0osg_TteBegMevKTeufAD90zhT6gw98Db-WPpBkU7pOK3CAPOmkhKhZAZeQxuEBc53pcTQNTlsU43DyGO9Ysu2BGA5ViBIAg.jpg",
-      "posted_at": "2026-12-21T18:23:17+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:25:38.060Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:25:45.388Z",
-          "price": 29
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3728,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T15:05:41.736Z"
+      "added_at": "2026-12-23T15:10:46.734Z"
     }
   ]
 }
