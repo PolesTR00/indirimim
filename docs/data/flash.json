@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T16:01:18.467Z",
+  "updated_at": "2026-12-23T16:05:49.181Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Japandi Bohem Doğa Ve Ay Temalı 45 Cm Sessiz Akar…",
+      "url": "https://sl.n11.com/n/vEDSClu",
+      "price": 399,
+      "image_url": "https://cdn4.telesco.pe/file/dGo3bQffLifHJAUrLZX_nPIa5qrE5BSUAmrwHg5Xt7gtXROesAX3IEgyVhRaeSDDqdUsu18484Vmiqx-LuXAX_VenBFZJd6-QvApvSuzdgExrsASGhtjIWWx-82oyw_G8HBayyE_Mo-G3jQHcyDyLuEk-iQjOURNlVgmjhpFXfbrsAFIQfiaBrJRiyc5GF7lNzjnu3VHtkD90imL-h2Jhy7B0yigjXNi4gzXqP8qL6T0y7vfHOHnWyynu9rse7Jjbwn93zwhY6FiReQBY2NYDj4LCnRWUPCzb24M2A17zJ0BuHb2GnFqUmzWqOtG5N1A9bowuA8HldAQ5HaGoAsWEA.jpg",
+      "posted_at": "2026-12-23T16:05:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T16:05:46.166Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:05:49.176Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "WMF Perfect One Pot 2 Parça Düdüklü Tencere Seti",
@@ -3497,23 +3514,6 @@
           "price": 1080
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sage SCG600 The Dose Control Pro Kahve Öğütücü",
-      "url": "https://www.amazon.com.tr/dp/B00VVHHPGS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 18999,
-      "image_url": "https://cdn4.telesco.pe/file/Zgd-QZbHMjAlzcT1ldeQAurr0BbSvCXqs9TyQsLNWpup3kvvjhYk_CmKbiTW41cZOQjAtOi83tX1jbBheqknxHMdHtiCyG7Kw2wq_D1-igMUUE4Ng8E3MoFuA2YLUsJWnIT_pNiQSPwOmrMmMSXn9206I6U-DjxSaz5kL1mjZpbHCqUfd7HzFExiocQx1JbG1p73OWflG_gnWj1MquKuaMDTnbXO_-GYca5l2ePpAHQHoU51FuQwNz9yB0uzkpkXWdAyP_vhWIcysYxlANisvAnpmmid7BAwPVGCDVaYfEqUhxMQ9ROZgga1EQFOUzXHKCTy7ApGPOxwB0EqGtOvLg.jpg",
-      "posted_at": "2026-12-22T13:03:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T13:05:43.910Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:05:46.921Z",
-          "price": 18999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T16:01:12.109Z"
+      "added_at": "2026-12-23T16:05:42.340Z"
     }
   ]
 }
