@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T15:01:25.223Z",
+  "updated_at": "2026-12-23T15:05:49.070Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Shark Powerdetect Turbo Başlıklı Şarjlı Dikey Süpürge",
+      "url": "https://app.hb.biz/tSH7Zt7oIZoJ",
+      "price": 20899,
+      "image_url": "https://cdn4.telesco.pe/file/MoSHnMU4C0R_Dmr3EpzDpsOuA2ce_ooKWIPBTU8vogj5udBb2nENTvW_D_OXhJvkVw55ftDvjv7tV_kbcYNvkwlQ_SKMBok8h4qK57QGKbviBAcoEPAGHHqNtyFxXV27oFxEXdsZSlo1TUGcTbiNrZWfEG4zKOIlwwPaVRwlNkcS5ZbcvjusYnM9LmmDluVf-a7VkO0BBOS7NaX8vdNr2bH9rPsqJdfHbbFElFamfmRkJ-a5Iv1FAgaGgMBpnIc1k6QTxjC-2rfGOhsgZpTVQt65-IF46wSDevL7CXmFl-z8Jk9HAKUQYsbLmCcVVA58EaABiuuGsxb0YquTS6C8ZA.jpg",
+      "posted_at": "2026-12-23T15:03:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T15:05:46.056Z",
+      "coupon": {
+        "code": "SHARK1000",
+        "text": "uygulayın ve ödeme aşamasında Visa kart bilgilerinizi girin"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T15:05:49.065Z",
+          "price": 20899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kazak,Sweatshirt ve Eşofman Ürünlerinde Tüm…",
@@ -3499,23 +3519,6 @@
           "price": 29
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Xb2142/10 850 W Toz Torbasız Süpürge Türk…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221211803-43393f67",
-      "price": 4999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211803-43393f67-k.jpg",
-      "posted_at": "2026-12-21T21:18:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T12:20:40.470Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:20:50.945Z",
-          "price": 4999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3725,7 +3728,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T15:01:18.856Z"
+      "added_at": "2026-12-23T15:05:41.736Z"
     }
   ]
 }
