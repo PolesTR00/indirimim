@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-23T10:15:57.799Z",
+  "updated_at": "2026-12-23T10:21:31.204Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Toz Çamaşır Deterjanı Sık Yıkananlar 9 Kg",
+      "url": "https://app.hb.biz/b09u6nZXMhSb",
+      "price": 268,
+      "image_url": "https://cdn4.telesco.pe/file/V6mi2Mxg3C1CFoQ6GQrGRaTsCLGv5pTGbf4RzdPtYGvRmIj1Z8xc5LmIOg79rrWSGBk74F98NUPpFxVHh5qMzrw52DAGsOAJmiNYvcohvRlR7khCmjEQQAtkDPBAR1hmZ6u5yEn0vTiSljNhDySmDsvaapv9TXV_yZMv2f9AZBpckOfbd85XeX4oZwBJjJMTgGgXqiJL50q7vy77toeC5AQT-gBSXfYXFpkbAMe65HxdjTQqLZckSUGNzFrjl9eBR6KWgjeiybggVrg0kuI4wytnwrH0lN7riYp91XZE60foVo3FEqu6PrG5zutckBPif7bBMaOXhAC74UkvkJqLIw.jpg",
+      "posted_at": "2026-12-23T10:14:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T10:21:28.187Z",
+      "coupon": {
+        "code": "CLEAN100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T10:21:31.198Z",
+          "price": 268
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Jetjel Renkli & Beyaz 1480 ml",
+      "url": "https://app.hb.biz/7Gro8EVmtDha",
+      "price": 139,
+      "image_url": "https://cdn4.telesco.pe/file/MycM4Lcby-bWGAtoK_Zi9vutiETN08QNDHdozJdTjSe4ShK1a08PRDqEuZ5xNP6EAORomSXlYxz2Tc6sve03IyW7rAqgsG1d0cOFOvPbbTnphVIZIDfReO51pk9WwUHp5oDW6wz95-df5sAgT6A3Rma26kybpU6ySFZKH2usjl7pJlSmdpWjH--QKDc-IxvN8XYap2HDmWOnceCa535tVNH86bAZDq8t6cszQ3Eo-4HW4AC1BpxKC9jEUY-JZXg-lY234OBgoB8ExZqYzwVo9OuyPaYrqcszy-F47Qt_OlwMuvWBO1wvp5NHwe-nplR3b055IDwMqPsJMIK5PrL_8g.jpg",
+      "posted_at": "2026-12-23T10:15:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T10:21:28.187Z",
+      "coupon": {
+        "code": "CLEAN100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T10:21:31.198Z",
+          "price": 139
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "HP LaserJet Pro MFP 3103FDW 3G632A Wi-Fi + Tarayıcı +…",
+      "url": "https://www.amazon.com.tr/dp/B0BQLLQTQ4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 16097.07,
+      "image_url": "https://cdn4.telesco.pe/file/Nf1AUDxvQqDuHmVguuLx-x3TbLRdeJh0r0bmRLcQN9UOi42Yq4qtQuA1sfUT59aLfbmMl_72Svq_lzpIuOC1s5sFYjeQdEg7WrYxXR6gmHj1W_9WnMhzsyOoyTIXyUYiKOwGrQL3iGHrS33RmTy0tYU-uY6JYig5gNLBk1nszHAOpfDi5nwGBXHYkHV6q9jTOroA1a0_eOs5rGI3QmecZ9AM_uASBTb0bI29bjgp-rmfCBALnwls4KppIzfT7t1pZ0ju5MQl2yf3OPTPqH8iFiofci1Q67uuAnaZbzO8GBlo7qOkIoPUpHIYtoD0xlwDeKL33N2Tvz5uZT7zoqTv9Q.jpg",
+      "posted_at": "2026-12-23T10:15:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T10:21:28.187Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T10:21:31.198Z",
+          "price": 16097.07
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Baby Turco Islak Havlu 12x90'lı",
@@ -3459,57 +3516,6 @@
           "price": 91.93
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Çamaşır Deterjanı Siyahlar 3 L",
-      "url": "https://www.amazon.com.tr/dp/B07KCZP66H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 137.93,
-      "image_url": "https://cdn4.telesco.pe/file/p-6ZlWLeqIxGzLC4LYFyQybBckHG20dIadEZhC8zD8opaNpP_QP10bLwdnmKAdlt5y4d9fs-89kYRDgCwy0JrYVK39qsTKH9rmms3fgoVhNB--gZl44mzJVmGQ1HhL6SUCiYpooSuKRRn3nhqmUMB_i9Z5tzxOJnRmVF4DSZjiAQOnAYTNdlJDYdbG27pugAPeUuv3UYpdGstcnHWEuO54M-PEKrCz8noy5JuPKQ-3fsUVOmP3QCF4Lef1PbeOUiHZNsBQWIWUrzTa07x8-VBRzGI-1Ov1B3CTdto_rjHQYpdXvNf4L7DjueBrpdDxHu_0fj2RYlGZnMZp3tCtlYZA.jpg",
-      "posted_at": "2026-12-22T09:29:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T09:31:34.118Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T09:31:37.131Z",
-          "price": 137.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA PUMA BUZZ Backpack II Sırt Çantası Unisex Yetişkin",
-      "url": "https://www.amazon.com.tr/dp/B0FY2Y31YC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 987.33,
-      "image_url": "https://cdn4.telesco.pe/file/WhdHLGmiGlG4t0a99urPSrStpDTy6P5EXdISNiPGiZHo-LOxYOw8ijZLjCxvqDmEjegVBj0RNxALD8dvz8y07pzBHSKv024cP4ZQbdsgbjHsxftzMYNjEOnd6mVWWHg9xS22aapKhp1Xyp_M-P3V_xbktbajqhgu0-xbc8ZuXAia78tT-TsGZ7ITZzJnQU_dKvEDNkzAIDODTBrCEXUgZaR9qad23-0TadxsGPf-F2EWbDa8Bz60sRjK661yF46suLiydaLXF1shkOeQLUP6fNWNIYHkilPzZcev29kwBRGnMTWOSYdWHYXnczcTS-Auiqmfy6a5yqBSrJtQCne2fQ.jpg",
-      "posted_at": "2026-12-22T09:21:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T09:25:43.666Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T09:25:46.681Z",
-          "price": 987.33
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC Parfumia Tutkulu Dahlia 60 Yıkama Çamaşır…",
-      "url": "https://www.amazon.com.tr/dp/B07N18XX7W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84.6,
-      "image_url": "https://cdn4.telesco.pe/file/oVZZ3NswzZSuRW8ARpLP-aHjTF57UoaiCPj36wkpSDn3_1pjobZ8ZQB3oVqMajKgbvoDQuptnmsriOuVgncHExjHoGtwQueCPNlvutxve4PTTQ-_yzy4waktmAtrE6Ob2eEOIekIKQYRQ1Jr2W_U6qiBNYkJEhY14slT9hQeuFzTkGGoHadoJnPwoHd0i1j2_lMch0TSZGgXY3U7fMvl9z4bQES9PfZKmFqlrbqYYb-iUZ1ckfo7kQMs71hhLZxDMjaF8jlpc5TE4BlaVegGfYzlpNjAOkrq_FJpI7XQupxO8r7fnVDtXzCn8tAV2ZzTXQtyyDR2O6mXW54NqeFkaQ.jpg",
-      "posted_at": "2026-12-22T09:22:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T09:25:43.666Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T09:25:46.681Z",
-          "price": 84.6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3647,7 +3653,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:15:51.441Z"
+      "added_at": "2026-12-23T10:21:24.603Z"
     },
     {
       "store": "AMAZON",
@@ -3679,7 +3685,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:15:51.441Z"
+      "added_at": "2026-12-23T10:21:24.603Z"
     },
     {
       "store": "Hepsiburada",
