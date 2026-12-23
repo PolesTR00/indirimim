@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-23T09:05:48.217Z",
+  "updated_at": "2026-12-23T09:10:54.099Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Fellas Meyve Bar Karma Kutu 12 Adet 4 Çeşit 35 G",
+      "url": "https://sl.n11.com/n/vECbfh1",
+      "price": 193,
+      "image_url": "https://cdn4.telesco.pe/file/YhNQUKmO3fcm6HH45xgCFxWY83xwqBOSjIkNow76dq6XiWG0feDFII3AL_UmLxPUJV3dBSKXSughN7OCa5g0brSF0NIfGRtbvLlmtwnC1LfhnI86zcY7_hc3fA7mlZ7qWEhqqShp-FEJQR_Fud0rIDM2EoAUigK-lguhYAupdzcKRnKjf71Rthlk3sPoGzSmq-YVXWefLfgbFQy9tLPDtfo6LCZfpdfbdA0vUMOavy05m4xJhXOuIWkzQyRxmEgj2Btlo7tT4bm8XUoB-W6KoOtNjs-vDX3Q_zfBObeonQYqaqED3lzVjl3yiddrI7n5jQl6Q3rdA7CSc2s5TfibmA.jpg",
+      "posted_at": "2026-12-23T09:06:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T09:10:51.076Z",
+      "coupon": {
+        "code": null,
+        "text": "- 500 TL KUPONU UYGULA"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T09:10:54.091Z",
+          "price": 193
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Bulaşık Deterjanı Power 1370 Gr",
+      "url": "https://www.amazon.com.tr/dp/B08WQW1C69?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 69.93,
+      "image_url": "https://cdn4.telesco.pe/file/Fdpt-wW_lZ4eGqo3Lf67Hx6x2vlYbyMZzNcc5ZwoJ-ckzXQQ1fGUqJM4AcscFRXaK5bSl_LZDkFLnGHTmrL2GAt5VATXQ3xX6qvJUZKJH9TloAY9NrhJkIbSp0V9PsgZvg8zLKXchkAdM_XUZ2N0CQuU55Q81EvgZbhDxaqCtaQ7I_TT4JQKs9cY_fmvu4LqAnsKc_S5vHHmhRC8e2Fie1K_08PJwiaX630uXmeaXDv-6Sd6yzdiAx8-705P38ni3H4mVMnidu1vgjhukHARLR9mJkjAYtOI7RQYraJAIwGUlmvjgSYTy_SmEnN-Tm_dDtGynAVPO5Lrs7FPl4JhSA.jpg",
+      "posted_at": "2026-12-23T09:07:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T09:10:51.076Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T09:10:54.091Z",
+          "price": 69.93
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "FIRSATA GİT!",
+      "url": "https://www.n11.com/arama?influencerAdIds=267359&utm_source=affiliate&utm_medium=influencer_tool",
+      "price": 1000,
+      "image_url": null,
+      "posted_at": "2026-12-23T09:08:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T09:10:51.076Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T09:10:54.091Z",
+          "price": 1000
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
+      "url": "https://sl.n11.com/n/vEC8vsR",
+      "price": 167,
+      "image_url": "https://cdn4.telesco.pe/file/CCzE9440uGe8JJmpigjqWzqshXp3SZ1VwSJ34Trc7lQ3UCPm5Wz5fxL7NbiUM1B7Ovk33lh30DICyvpM2kKjuXqFB-nJwsclm2-znFicweptkyGY8pfkcVgzqLb7-5Vc_rSsd9V3cR4-q8IkqZ2b73gzE8YsfdCO037vpuydHIECtI2zpK_GIRINRG5hKOd5A2PuQsb8C7SX2HNHZdfUNL-8fRWl99c_MzJoZ9OVXXAvcjTD1husKu7YUTcSnw-N5W1yOV4lIqwfMS5KIXdOR6JNhHAOT_i_A158ohN74_uVV_Kjf-UGs-m5MPSPjf8q097RqJJvHXu0Lu6UnKoyJg.jpg",
+      "posted_at": "2026-12-23T09:08:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T09:10:47.607Z",
+      "coupon": {
+        "code": null,
+        "text": "sayfasındaki 500 TL Kuponu kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-23T09:10:54.091Z",
+          "price": 167
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Fellas Choco",
@@ -3440,74 +3514,6 @@
           "price": 961
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5000Serisi 10in1",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180511-5f417192",
-      "price": 1305,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180511-5f417192-k.jpg",
-      "posted_at": "2026-12-21T18:05:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:35:43.831Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:35:54.451Z",
-          "price": 1305
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Defacto Kız Çocuk Su İtici Kapüşonlu Fermuarlı Şişme…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180302-5512f1d2",
-      "price": 500,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180302-5512f1d2-k.jpg",
-      "posted_at": "2026-12-21T18:03:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:35:43.831Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:35:54.451Z",
-          "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Doğu Karadeniz Dökme Çay",
-      "url": "https://yakaladin.com/firsat.php?id=20261221175631-e49c0b9a",
-      "price": 249,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221175631-e49c0b9a-k.jpg",
-      "posted_at": "2026-12-21T17:56:31+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:35:43.831Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:35:54.451Z",
-          "price": 249
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Oral-B Cross Action X-Filament Diş Fırçası Yedek…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221175607-1cfead8b",
-      "price": 507,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221175607-1cfead8b-k.jpg",
-      "posted_at": "2026-12-21T17:56:07+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:35:43.831Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:35:54.451Z",
-          "price": 507
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3645,7 +3651,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:05:41.900Z"
+      "added_at": "2026-12-23T09:10:47.607Z"
     },
     {
       "store": "AMAZON",
@@ -3677,7 +3683,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:05:41.900Z"
+      "added_at": "2026-12-23T09:10:47.607Z"
     },
     {
       "store": "Hepsiburada",
