@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T15:15:55.170Z",
+  "updated_at": "2026-12-23T15:21:19.436Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Shark Neverchange5 Clean Sense Iq Hava Temizleyicisi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223181626-50c3bfae",
+      "price": 11399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223181626-50c3bfae-k.jpg",
+      "posted_at": "2026-12-23T18:16:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T15:21:07.138Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:21:19.431Z",
+          "price": 11399
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Şımart katya Ü Akıllı Robot Süpürge 15000PA Otomatik…",
@@ -3497,23 +3514,6 @@
           "price": 279
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Nivea Kadın Sprey Deodorant Black&white",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215434-eb54031b",
-      "price": 74,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215434-eb54031b-k.jpg",
-      "posted_at": "2026-12-21T21:54:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:05:34.629Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:05:46.921Z",
-          "price": 74
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T15:15:48.664Z"
+      "added_at": "2026-12-23T15:21:12.697Z"
     }
   ]
 }
