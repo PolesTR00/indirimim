@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T14:56:14.212Z",
+  "updated_at": "2026-12-23T15:01:25.223Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kazak,Sweatshirt ve Eşofman Ürünlerinde Tüm…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223175827-0527b6e8",
+      "price": 250,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223175827-0527b6e8-k.jpg",
+      "posted_at": "2026-12-23T17:58:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T15:01:15.025Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:01:25.216Z",
+          "price": 250
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Kapüşonlu Antrasit Şişme Yelek 0110744-89939",
@@ -2909,7 +2926,7 @@
       "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
       "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 1914,
-      "image_url": "https://cdn4.telesco.pe/file/jx1CdJzd6TzKDyp2VSv4Q-MGa_xd42UooD2Fv_bhSXXSk3nNqEjYlV8Zi3TLwcDQW1NQl4kgOaMmqHya8gSMzG3kIB_lLDNoqeQlvlKMUf7U75CUXTTiK-pUM36iMQ8Y-L9TD7sdJ1I5Gciv4feii0vOfs6MYYQSyOCsOkIlCALehVTzpFkdJt8JhhqoSH8xehB5szu1ydvGShH1SmVL4rPXlvwwVs4axwIM_gubbOLs40DNAMhgqfW-9dhFiUZXGaOZzVmLD2oRPX2AwXuS4X5jWA6603eZgKP9pvj5-02LRJYeLgUVUifyZI0H49-aDyXe-rVNMLvRkReAQ5PY7g.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/qTxNUUGiB3kyku5kJ-K-hjVS0kwN6BktP-NIe32bWr8Y4A32wncLXJ8ROL3gpMDCHQPLDm3pfHmd_2utygL5C9KttBlHpJSt3WSNB0hqc1Hv2gu1WI6V6kt8nGarymqu5YqjgpkvzAxiyIAv_J-KsjKu9VDNCTf4dyd__z6HPt_gebVIpt_6FfKJ6LwJiueM7QFJZIHrSw03Di3Z8UFF30OkgXv0MCO7Q59HnshemCRMmjInBW98uPoIZzsLrkIg0Oa0rbv8dbUlbZDYKQ8GSWVcCpGdKrsLSetS0wp1QDUu-0HIRAa8kPYzRWseuSswfQvBEC4S-aJl52tB06XShw.jpg",
       "posted_at": "2026-12-22T15:13:36+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-22T15:15:50.218Z",
@@ -3499,23 +3516,6 @@
           "price": 4999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Puma Lite Runner Tdp Günlük Ayakkabı",
-      "url": "https://www.amazon.com.tr/dp/B0GMTW5Y4Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1208.35,
-      "image_url": "https://cdn4.telesco.pe/file/ZMELO60f4pOf45Uuu0wYgVY8sK_YYNZ07ACdeHMOcBTan4Kh0vqcAjAQdqtgJSkElv8BDOC4DSC3m9juCxvnVPurik9YW04amM5V6Y7Be3pvLfN_XWos7MClYLQKMIZA2hQ_Jn39fmF4Mmcfxgxuqt3K4PnBp3sK0qP2UhzSUKV5FpCsm3XlCfsdXa0B0ZD1UIUPwl_89-iLEOGFT1om_P5wHx2bf3yUJOEvRg-WazmvLp--XHRpkgHNHNyuN0Vnd68p8xc0ADX1zlfi6Y_gWp1ICsaoe8XXASbCMZ2Xx_E0a4WvSl9EcAz7LwCgtBZXV7sQHvmiB6BnTrL9sM3z2g.jpg",
-      "posted_at": "2026-12-22T12:13:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T12:15:52.278Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:15:55.294Z",
-          "price": 1208.35
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3725,7 +3725,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:56:07.136Z"
+      "added_at": "2026-12-23T15:01:18.856Z"
     }
   ]
 }
