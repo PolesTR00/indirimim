@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-23T17:31:07.207Z",
+  "updated_at": "2026-12-23T17:35:50.866Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Starbucks Vanilla Latte Premium Kahve Karışımı",
+      "url": "https://www.amazon.com.tr/dp/B0C6M2XDDD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 249,
+      "image_url": "https://cdn4.telesco.pe/file/qokJcxuzmGSLz-xC9kJamrMOQ8hUdWQmqnh4tfvS01mBM_83Z3O4B7a8MyvEilVe8DK9PrHDGJOF4bUCjJo338BbcwxZB-5VpLoXdIjKnb2bahKmc6SAORZDI9hkTRK4NEOA35ONme081PEi3U_n7L4uPmLod4ZTBCxmugoKSQi4M6FO_FIfeRMF2fZg7HKAZwpwBVQiKgc1ltYnskblGxwD366Ks7RuosGz7fNTxAmH-3_ePA_HxXQQTXBcEWEXI7jG2NZQ9FIFVdxPhT3cs0vypLp08OwvnDYPIgU-3MDl6XUZq1YuFX-it8aZfADEcbPAhWyxfXPZ-_xo2kHuGQ.jpg",
+      "posted_at": "2026-12-23T17:30:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T17:35:47.847Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T17:35:50.859Z",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Samsung 27\" Odyssey G5 G50F QHD 180 Hz 1 ms IPS Gaming…",
+      "url": "https://www.amazon.com.tr/dp/B0G1RX6M8G?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 5753.31,
+      "image_url": "https://cdn4.telesco.pe/file/OYc62UtkysVIqFLzVS1vKOoanQ8hlQsYwqs6FnSj29MklhugXv5Deu-bV3qkYIlDJ4Ed6sxHfT44jkFp3GdJsBsMZRl7RRRcoI-g-Y8rfd2ckwZQmepBtzpgkhd4Kzn_ZVZ16gyPNWvRJ4IQmETI07yuOxgCDQ14abTQCuKbdT4r0rfDg31QIqE4k6RM4DH1NR3Z0UsLozldqPZAJeFS3FN6wcoGFxIlnWUgByar9t5hhfTTb89U53rSmrTNzBE7cB_LYCjiZxEAdFaOjgpR9PuFaG35aW5s9g5WM-7LLbhfjo-0cub-i9ejAigUy5gNxyuZ3QgdkZLtPmVo9wpBBQ.jpg",
+      "posted_at": "2026-12-23T17:31:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T17:35:47.847Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T17:35:50.859Z",
+          "price": 5753.31
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA MEN Erkek Sprey Deodorant Fresh Active 150…",
@@ -3480,40 +3514,6 @@
           "price": 38
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bosch 27 Parça Tornavidalı Vidalama ve Matkap Ucu Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261222175846-cdee428e",
-      "price": 425,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222175846-cdee428e-k.jpg",
-      "posted_at": "2026-12-22T17:58:46+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T15:01:11.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T15:01:22.098Z",
-          "price": 425
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi London Classic Denim Vintage Mavi Jean Pantolon…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222175638-cff5530b",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222175638-cff5530b-k.jpg",
-      "posted_at": "2026-12-22T17:56:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T15:01:11.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T15:01:22.098Z",
-          "price": 699
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T17:31:00.589Z"
+      "added_at": "2026-12-23T17:35:44.489Z"
     }
   ]
 }
