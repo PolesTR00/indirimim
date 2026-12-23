@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T12:25:48.808Z",
+  "updated_at": "2026-12-23T12:31:09.244Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SOĞUK SIKIM NATUREL SIZMA ZEYTİNYAĞI 5 LT TENEKE KUTU",
+      "url": "https://www.amazon.com.tr/dp/B0F818PQS2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1950,
+      "image_url": "https://cdn4.telesco.pe/file/dme444Hmi1RsBh9yEEkXeygR65ssgA7eyV997tjeXPR7tEJotM9tcXfXQX-KHGIBvRL4SHcJb3qQq9dZXoW1NgLL70b5ATxqs3HijIrcnX1C6MZc3sSne5qA4BJeV5trFrNXm3uy7GZn5NdEUwbAstCZc0OfgkRHswElt-G9Qf8JaONuEa9WRRt2OV8wAtEjvGgdmxjdfdA9F-9T24c0k6h4NhlLvkHDn4xlq7RscMF1BmYzc8tYfTO8Lu7G2TYoB5sfru7upmBC6OieEmtSmqQrHFGDDXjWNFd_6wuSAEBCTKm7bEbS-bFO2BRE5GM2Lr-FSFkl7Z9uPxkAh21miQ.jpg",
+      "posted_at": "2026-12-23T12:28:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T12:31:06.227Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T12:31:09.239Z",
+          "price": 1950
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Loobex Şarjlı Taşınabilir Mini Mesh Nebulizatör",
@@ -3468,23 +3485,6 @@
           "price": 346
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LEGO Marvel Avengers: Endgame Son Savaş 76323",
-      "url": "https://www.amazon.com.tr/dp/B0DHSC4841?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 5479.99,
-      "image_url": "https://cdn4.telesco.pe/file/DUJ7TAxua0z27MBmRgfjTq2YFYxaltd6pyp64RmtPBgg5R9skn_Udd0zKQJhZWaZN-cyf-C3iuSS2FpG62KiVkIMCufGNZy-96IHRSVDlW-bqzPzWC6ceY0ethzFH9lWB4yvs08FqTIICkScUtWVqmCM8Owx8ghB2Wcg4gxnG9hEwpxTTyqjMBtLmVEQ4g8MauZmFLSHThtqC2q5Qs7zQn99EVblWVwI8ewf1MAUAPdNlD3j4c26EWldl0f6m1a7vhoV9nGE-ckbrXeZuo6tgl-tfUdOOsOd4BNCPxhW-Ifo2KC7FEEUeEO7xFxwT_ZQ_4Y1MzszA9s34_becuCX2A.jpg",
-      "posted_at": "2026-12-22T10:14:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:15:51.650Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T10:15:54.658Z",
-          "price": 5479.99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3622,7 +3622,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T12:25:42.395Z"
+      "added_at": "2026-12-23T12:31:02.311Z"
     },
     {
       "store": "AMAZON",
@@ -3654,7 +3654,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T12:25:42.395Z"
+      "added_at": "2026-12-23T12:31:02.311Z"
     },
     {
       "store": "Hepsiburada",
