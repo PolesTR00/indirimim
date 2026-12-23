@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T20:27:48.776Z",
+  "updated_at": "2026-12-23T20:31:09.296Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Akademi Çocuk Funny Mat",
+      "url": "https://yakaladin.com/firsat.php?id=20261223232916-b4f5f663",
+      "price": 69,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223232916-b4f5f663-k.jpg",
+      "posted_at": "2026-12-23T23:29:16+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T20:30:58.810Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T20:31:09.288Z",
+          "price": 69
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Akademi Çocuk Funny Mat",
@@ -953,23 +970,6 @@
         {
           "at": "2026-12-23T20:00:37.669Z",
           "price": 193
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
-      "url": "https://onual.com/urun/kakaolu-findik-kremasi-315-g-x-3-adet-p-3491549",
-      "price": 503,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/12/72/82/27/IMG-3970092278432410204.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 503
         }
       ]
     },
@@ -3711,7 +3711,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T20:26:26.339Z"
+      "added_at": "2026-12-23T20:31:02.929Z"
     }
   ]
 }
