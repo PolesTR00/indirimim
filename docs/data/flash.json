@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T09:35:48.922Z",
+  "updated_at": "2026-12-23T09:41:01.657Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Grundig 65 GQ 800A 65\" 164 Ekran Uydu Alıcılı 4K Ultra…",
+      "url": "https://app.hb.biz/TmpEpOzQMgZZ",
+      "price": 35999.1,
+      "image_url": "https://cdn4.telesco.pe/file/DAEEqgqBkC6Ypj7168zUq2eT49yd_DSP4qvTpONmRwdpa-QULViJ2gvpFvYERyoOU5hRhHGi__tgMEHmxPvpiOsIZXs6-jwuATU9XcfIMYmZwzqEgAo3PdRJTdOPAdXugP4vWvCuPScYR6P9seNRz7ziO25LTueehOGu_4IT33GA67CyykPL0_LxAuijZKwEf1nJRsuAP8g-a_PHVnRoEU_7kEzuW_zrK7r0nE2rVzloNmcqcaemVQkb5bcsceb8vb9TtufHc6Qo98D_DyYRYvmzbc9VEn0wYwITwf7rT4oHMyKlN_l4URcNj0e5HpAgeP18hBBDz4D1H3BKBBU88A.jpg",
+      "posted_at": "2026-12-23T09:35:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T09:40:58.635Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T09:41:01.650Z",
+          "price": 35999.1
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
@@ -3488,23 +3505,6 @@
           "price": 125.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180806-e954ebb9",
-      "price": 21499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180806-e954ebb9-k.jpg",
-      "posted_at": "2026-12-21T18:08:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:50:48.375Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:50:59.110Z",
-          "price": 21499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3642,7 +3642,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:35:42.624Z"
+      "added_at": "2026-12-23T09:40:55.225Z"
     },
     {
       "store": "AMAZON",
@@ -3674,7 +3674,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:35:42.624Z"
+      "added_at": "2026-12-23T09:40:55.225Z"
     },
     {
       "store": "Hepsiburada",
