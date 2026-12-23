@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T08:31:11.458Z",
+  "updated_at": "2026-12-23T08:35:31.217Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "CAMPER 17665-011 Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261223113314-98574621",
+      "price": 3773,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223113314-98574621-k.jpg",
+      "posted_at": "2026-12-23T11:33:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T08:35:20.802Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T08:35:31.210Z",
+          "price": 3773
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı 0010645-70490",
@@ -3488,23 +3505,6 @@
           "price": 94
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Peros Matik Canlı Renkler 7 kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261222102534-3869c59a",
-      "price": 219,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222102534-3869c59a-k.jpg",
-      "posted_at": "2026-12-22T10:25:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:31:21.783Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:31:32.562Z",
-          "price": 219
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3642,7 +3642,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:31:04.963Z"
+      "added_at": "2026-12-23T08:35:24.853Z"
     },
     {
       "store": "Amazon",
@@ -3650,7 +3650,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:31:04.963Z"
+      "added_at": "2026-12-23T08:35:24.853Z"
     },
     {
       "store": "AMAZON",
@@ -3682,7 +3682,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:31:04.963Z"
+      "added_at": "2026-12-23T08:35:24.853Z"
     },
     {
       "store": "Hepsiburada",
