@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-23T10:31:15.606Z",
+  "updated_at": "2026-12-23T10:35:47.632Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Asperox Sparx Diamond Plus Limon Kokusuyla 50'Li…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223133358-847bb887",
+      "price": 199,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223133358-847bb887-k.jpg",
+      "posted_at": "2026-12-23T13:33:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T10:35:37.405Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T10:35:47.626Z",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Papia Platinum Ultra Yumuşak Pratik Mendil 125'LI x 2…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223133120-9709a9d1",
+      "price": 32,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223133120-9709a9d1-k.jpg",
+      "posted_at": "2026-12-23T13:31:20+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T10:35:37.405Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T10:35:47.626Z",
+          "price": 32
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Familia Natural tuvalet kağıdı 48'li",
@@ -3474,43 +3508,6 @@
           "price": 150
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aptamil Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261221184144-02b62fa2",
-      "price": 200,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221184144-02b62fa2-k.jpg",
-      "posted_at": "2026-12-21T18:41:44+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T09:40:51.789Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T09:41:02.437Z",
-          "price": 200
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hot Wheels 5'li Ferrari Araba Seti",
-      "url": "https://www.amazon.com.tr/dp/B0FHKLTSS6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 480,
-      "image_url": "https://cdn4.telesco.pe/file/TVqKthZp-ovfwGiHXzp-l8f50jk6GWkAOdkW33i__o2FdcIwkAE3h9gBltq4UaxpJdNucTSRRf6Fczyr9O8nD2gLJw514X04hUZbY0dDfKe0VI5qQXzmYMs8N2cDmsuMfr4DNSdCPJ6-hX17jCKBbxArgwRx8XaRd9e9qxaSXEN3ugMQqCnrqzmU80xuUYheY4L-kiITBqEUQ_CnQlk_D61YzWn9Jsc8qjEtsAfUpgr01zL1lWlq2wE8x7-6GnkJUwf3z4eIUxbGl2ieLFtBVOtbD4uSB2ZJbYXKqL7g80-ZfbeBf6W8pSKfEHo2ZgKgRvZ-RJQXEIHIWZYfGMRotA.jpg",
-      "posted_at": "2026-12-21T15:32:44+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T09:35:43.153Z",
-      "coupon": {
-        "code": "OYUNCAK200",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T09:35:49.592Z",
-          "price": 480
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3648,7 +3645,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:31:09.271Z"
+      "added_at": "2026-12-23T10:35:41.258Z"
     },
     {
       "store": "AMAZON",
@@ -3680,7 +3677,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:31:09.271Z"
+      "added_at": "2026-12-23T10:35:41.258Z"
     },
     {
       "store": "Hepsiburada",
