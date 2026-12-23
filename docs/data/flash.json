@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T17:35:50.866Z",
+  "updated_at": "2026-12-23T17:40:56.129Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Fine Clean 4'lü Mikrofiber Oto Yıkama Kurulama Araba…",
+      "url": "https://app.hb.biz/GVdxN5pP73bz",
+      "price": 323,
+      "image_url": "https://cdn4.telesco.pe/file/P9Tmqw9Ho-tkyzItmDP0AFXEUzORoEqVRnzY2wJW_9sKr2pBf3k0YV0qxord4OBxvDJedyKNwBqVtkEYgrzkXCCrFnpknOGXAfqxvJTGLP8TBYg-73zrzMd_s9A3l4X8Tsn_Fh7SaB3yWt5MR3YWlMMIqc0pMAfbPwXvZIbkM77D1CtiH10cruiOaqCc6mRAU5SI7doH9Jvx__lnh3FemnUCL0iPi90PWDuOMZ66JbmURRVgXqHfYF0y4FYOszbYTwhRGwm5RztHh_QmsiYiV_G9O3j2KbV7jHyUuHKxdtdi60TXZMQC-s-IoV-m_f7CNlujgeDVH6IpLZHhx2sQ8w.jpg",
+      "posted_at": "2026-12-23T17:36:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T17:40:53.116Z",
+      "coupon": {
+        "code": "GELDİ75",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T17:40:56.124Z",
+          "price": 323
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Starbucks Vanilla Latte Premium Kahve Karışımı",
@@ -3497,23 +3517,6 @@
           "price": 899
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Seher Yıldızı 12'li Paket Seher Yıldızı %100 Pamuk…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222175943-a30260b5",
-      "price": 38,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222175943-a30260b5-k.jpg",
-      "posted_at": "2026-12-22T17:59:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T15:01:11.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T15:01:22.098Z",
-          "price": 38
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3726,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T17:35:44.489Z"
+      "added_at": "2026-12-23T17:40:49.074Z"
     }
   ]
 }
