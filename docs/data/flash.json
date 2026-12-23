@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T08:50:53.631Z",
+  "updated_at": "2026-12-23T08:55:48.992Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Bernardo Stone 7 Parça Granit Tencere Seti Siyah",
+      "url": "https://sl.n11.com/n/vEC7O3o",
+      "price": 1599,
+      "image_url": "https://cdn4.telesco.pe/file/Hztm-dLokAXJb2yPetmexSDEo6WU2DM8G_vcLrz2t-d1mcuKeV8ZV5bHWlQ2kuhbH7d19sW-qn3b-j3xaKiZKqk40wsb1x3PJJg5kfd_UE9bM3q0-j24GhK-tJiSaHl2DgEo7mXqoMXlgxAmmDX5RHzAWKr_x2zZ4UBfh_sVausk4qg60_w2VsUt9B4z8DZyO0ADxTEAnDBJL9Skor1R9CqKeGaRTQaw44_KTavb1qByxypK-1FedSXujpF0G6435ErrVX4SIhgkjBHTgbv4kkbWwZHu1diAwVxQYxOBDnXBJ0DBSYRFhVovWAwWs6eXyMuTDjBOvLkq6xE5zQcHRg.jpg",
+      "posted_at": "2026-12-23T08:53:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T08:55:45.970Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T08:55:48.985Z",
+          "price": 1599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı",
@@ -3488,23 +3508,6 @@
           "price": 298
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Asperox Sparx Bulaşık Makinesi Tableti 60'lı",
-      "url": "https://yakaladin.com/firsat.php?id=20261222102828-b2c0d627",
-      "price": 209,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222102828-b2c0d627-k.jpg",
-      "posted_at": "2026-12-22T10:28:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:31:21.783Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:31:32.562Z",
-          "price": 209
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3634,7 +3637,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:50:47.260Z"
+      "added_at": "2026-12-23T08:55:42.538Z"
     },
     {
       "store": "Amazon",
@@ -3642,7 +3645,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:50:47.260Z"
+      "added_at": "2026-12-23T08:55:42.538Z"
     },
     {
       "store": "AMAZON",
@@ -3674,7 +3677,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:50:47.260Z"
+      "added_at": "2026-12-23T08:55:42.538Z"
     },
     {
       "store": "Hepsiburada",
