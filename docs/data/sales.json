@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-23T16:51:35.798Z",
+ "updated_at": "2026-12-23T17:47:52.282Z",
  "pp_at": null,
  "steam_at": "2026-12-23T12:16:39.384Z",
- "live_at": "2026-12-23T14:54:43.939Z",
+ "live_at": "2026-12-23T17:47:47.918Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -150,27 +150,27 @@
    ]
   },
   {
-   "id": "epic-free-dungeon-clawler-e9f16f",
+   "id": "epic-free-fortune-seller-218103",
    "store": "Epic Games",
    "kind": "free",
-   "title": "Ücretsiz: Dungeon Clawler",
-   "start": "2026-12-22",
-   "end": "2026-12-23",
+   "title": "Ücretsiz: Fortune Seller",
+   "start": "2026-12-23",
+   "end": "2026-12-24",
    "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/dungeon-clawler-e9f16f",
-   "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+   "url": "https://store.epicgames.com/tr/p/fortune-seller-218103",
+   "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
    "src": "live",
    "regions": [
     "ALL"
    ]
   },
   {
-   "id": "epic-free-86cc1add6fcb4338a3507126ecb8c12b",
+   "id": "epic-free-b515df1279a240a493e3841f3e6a0dc3",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-23",
-   "end": "2026-12-24",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -184,7 +184,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
