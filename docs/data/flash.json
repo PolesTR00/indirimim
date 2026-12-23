@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T16:05:49.181Z",
+  "updated_at": "2026-12-23T16:11:01.585Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "BenQ Zowie XL2586X+ 24,1'' 600Hz FHD 3xHDMI DP New…",
+      "url": "https://www.amazon.com.tr/dp/B0DMVF934B?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 45955.4,
+      "image_url": "https://cdn4.telesco.pe/file/BAJiPGvgHgOQ9BkDVim_XxmtjQBMse2Bqg05rHSt7uYgxCfSVmXWVGQxkWp0INHLr4ePbYjNY0pkOXEgO4IZRYiRZOs15rZQCAcP1fppUVvYeaGRDU94GfHrkNtE4MZNbfP6RGLdS4mZeNiaUWbFaa1xcIHqaLUFEqD6p0zEJBdrLDUewA9t_zfcl51jwg27i5QYnM8XDG4dSKr_qoW3gY1b65udk-yn6y5f592fOj0iWyFoXYHhv6hf2dfHapoayKgNi6TSFN_eayh1q0EiFlhYrhDnjaL--GlnuXNjIXRGrfflZKVac7RKyYogjEfbIGw4vFA4iKgyCRqMCPvNWg.jpg",
+      "posted_at": "2026-12-23T16:09:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T16:10:58.564Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:11:01.578Z",
+          "price": 45955.4
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Japandi Bohem Doğa Ve Ay Temalı 45 Cm Sessiz Akar…",
@@ -3497,23 +3514,6 @@
           "price": 1799
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "LOFT Regular Fit Erkek Mont Lf2038832 Q1.v1 Siyah",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215823-efd901d3",
-      "price": 1080,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215823-efd901d3-k.jpg",
-      "posted_at": "2026-12-21T21:58:23+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:10:45.002Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:10:55.739Z",
-          "price": 1080
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T16:05:42.340Z"
+      "added_at": "2026-12-23T16:10:51.480Z"
     }
   ]
 }
