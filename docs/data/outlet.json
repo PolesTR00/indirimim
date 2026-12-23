@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:15:34.285Z",
+  "updated_at": "2026-12-23T12:25:10.481Z",
   "products": [
     {
       "store": "troy",
@@ -536,8 +536,8 @@
       "url": "https://www.troyestore.com/airtag-mikro-dokuma-anahtarlik-mercan_214092",
       "price": 1579,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mt2m3zma-airtag-mikro-dokuma-anahtarlik-mercan-638518171540705099.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-02T02:58:14.072Z"
     },
     {
