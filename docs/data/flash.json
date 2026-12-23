@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T15:25:49.639Z",
+  "updated_at": "2026-12-23T15:31:10.601Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "WMF Perfect One Pot 2 Parça Düdüklü Tencere Seti",
+      "url": "https://www.amazon.com.tr/dp/B0C33PDR5S?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 15299.15,
+      "image_url": "https://cdn4.telesco.pe/file/gQNGSL3tMCt98idHCQ_yQJi0e3fNGqcZ-I8mWqo_hGG73oR8PSw7YXS58eNpUmVG3BoWmooJ-feoKPIiOuJLo0ZhpdGfrXznLr8fEt44dJsWM8QMG07Da9HCFBuIsvYy27eoMISEBGQJfwpsxp8SMhZ66E1j_KLtqMLzPjus4dvSGbXKLv1M1flxb5jjENdmEyKJGUeRshXvl--xJ5l9aBCHFVYxb0Js0wt-yOCF3PMRj_QydzrAXSaQS_oS-spS48qn6grNuIMptjiOkWnOXwPwL58QRnof5PVdSmTwBS1GqhQ9m6LVj4rZ50Hqg02cu6aWCBk6oNmBtNxLlJ6lnw.jpg",
+      "posted_at": "2026-12-23T15:26:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T15:31:07.583Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:31:10.595Z",
+          "price": 15299.15
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Shark Neverchange5 Clean Sense Iq Hava Temizleyicisi…",
@@ -3497,23 +3514,6 @@
           "price": 18999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Okey Klasik 40’lı",
-      "url": "https://yakaladin.com/firsat.php?id=20261221215704-99cf916f",
-      "price": 279,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221215704-99cf916f-k.jpg",
-      "posted_at": "2026-12-21T21:57:04+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:05:34.629Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:05:46.921Z",
-          "price": 279
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T15:25:43.047Z"
+      "added_at": "2026-12-23T15:31:04.217Z"
     }
   ]
 }
