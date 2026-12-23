@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-23T07:40:51.770Z",
+  "updated_at": "2026-12-23T07:45:54.406Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Esmila Home 10 Adet Kadın Ayakkabı Kutusu Şeffaf…",
+      "url": "https://app.hb.biz/JUAbW9UZTUZO",
+      "price": 285,
+      "image_url": "https://cdn4.telesco.pe/file/cJlOfvIKdgB91r2OhT4PGLl_4pRX2pHVoqGmlH0pYkjcX7bU4G-9EUxXN9xnfHgHIbb_y2Qow2Y-8mCaEzAg5ZR9ZYPjOKvn3ZrczrrWP9C0J_ZH4tncd4E1JlZp8j3ADHUSWvOl-4sU14UuOegBfVhy0PtElKAVTR6uywEYnG1qaZvRHVPnHAdlt0H7R3pVkwQIVYFpF_3QaQHdwcr0HstPUP99DVaVdp2YMxKqY9FCctlk_MPMIxDup8E5WP7y28LbC0N17YHGhHw-IeXjXL0YOazCfbvuKIV111vD_j6NhqvdVf7BFuj8YjyOUku4TczVmQ7mMgV8zZSskbDIVw.jpg",
+      "posted_at": "2026-12-23T07:44:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T07:45:51.385Z",
+      "coupon": {
+        "code": "EVİMDE100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T07:45:54.398Z",
+          "price": 285
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Nicoletta Kadın Düğmeli Pijama Takımı Uzun Kollu Cepli…",
+      "url": "https://app.hb.biz/yrctQJjmMdOg",
+      "price": 267,
+      "image_url": "https://cdn4.telesco.pe/file/r2N_Hzs3K1ec5cQgFJmcYWxmS2rzmo90X401V7sb_sWev2F_ZteoNQCXfa-YJ8fUj5vt9rdHIKX96dRN_r_EPbBjPegOvfiDyWdxx0rmhYTeMOU4aYpNhKBmUlAqgmfbuuHWfaDwHdvW_Tz07uzF68j5m2bWFd_WjaoCzMLi3vkPqvytJjvz8vByB8S2BTtxE7yPRUT4O-SHMfxldPgoQQ1TYhs-MXIr7k7or7Zp_AuM06LMxQylBEJDNqflZpyulUiWbIcLp6DadaZguzMk_avkzV_N8KWCaCoGfcNv4x2DQECopcOsh8mRZxEUX6k5h6Jsv0dfMv8EQSPhs5nSHQ.jpg",
+      "posted_at": "2026-12-23T07:45:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T07:45:51.385Z",
+      "coupon": {
+        "code": "NİCOLETTA300",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T07:45:54.398Z",
+          "price": 267
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Neutron NTL-IP15GS-3MP Full HD Gece Görüşlü Wi-Fi…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223104438-ed03ceea",
+      "price": 1638,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223104438-ed03ceea-k.jpg",
+      "posted_at": "2026-12-23T10:44:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T07:45:44.111Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T07:45:54.398Z",
+          "price": 1638
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Sütlü Çikolata 300 g",
+      "url": "https://yakaladin.com/firsat.php?id=20261223104346-fbf91ee4",
+      "price": 151,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223104346-fbf91ee4-k.jpg",
+      "posted_at": "2026-12-23T10:43:46+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T07:45:44.111Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T07:45:54.398Z",
+          "price": 151
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Fellas Meyve Bar Karma Kutu",
+      "url": "https://yakaladin.com/firsat.php?id=20261223104231-b0f0f522",
+      "price": 259,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223104231-b0f0f522-k.jpg",
+      "posted_at": "2026-12-23T10:42:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T07:45:44.111Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T07:45:54.398Z",
+          "price": 259
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
@@ -3411,97 +3502,6 @@
           "price": 123
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
-      "url": "https://app.hb.biz/PQIqKZQVeMNI",
-      "price": 215,
-      "image_url": "https://cdn4.telesco.pe/file/NaSPwHN0QDSKf-khqZgpTxTmpzbMgTcvwninQl1TFg4Rbg7Ggtn84bpeMrDRcX68QOk-6B70rbvm0pqueA6OMsHKkIrVxo49DjOiuXdYbMY6g1z_Qi_URw5oAHjvJa8blG39kSkCPjISCigxElFW_J2TvPY0wh-jV5SC3BTigRAbXLIWMBGlwWN0DuZJpRWK-rEur_vY9SFOnwh-o5fUi-HOMU-tgoG41b-J6z7j1yq6aEoWKisjIZBJkRhd3h299IA4BH7aagEwHAQQoQrtWPMToa7UstRuXxkf8uT7sHeVOD5cQJ0Qp-6CyFTnz_QPdTsmK-kc1IhmQ7KfeIdMrg.jpg",
-      "posted_at": "2026-12-22T07:19:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:20:53.853Z",
-      "coupon": {
-        "code": "IHTIYAC100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T07:20:56.864Z",
-          "price": 215
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Doğu Karadeniz Dökme Çay",
-      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 230,
-      "image_url": "https://cdn4.telesco.pe/file/EkDiUrEGt9sII5kUu3N0dHB8WoCCGa5LcC2kKxJZ0kovzyZtfRQX4drwxqYOc3HiMq2KBxP_mwBZzNZxlbIg0dUqWkQreShbnVC6d2lfeBL3Lv8Lj2lwf5ojS78YYQH6Suv_1QVoGYMcm-JIKEJvQ0lVDn42RDVLZ9Q6q2OOKNfIN-5iv3JIEcAFtU53zm1hlIAkQLR1fCGRlRuCYRAKzlAQaqCxFlYb8Li26odsu3RhzUwSi_ZQpwgYv8cKRGRo3FaloXW-T1OdcnA4MblAvxHe8ro0xKAWdOIzS-WBADVBG0-MUix2PwhYYvhFTY7ju-5OUsZAbHxaDuoekcT_zw.jpg",
-      "posted_at": "2026-12-21T15:19:54+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:10:52.229Z",
-      "coupon": {
-        "code": "ZELQBRL",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T07:10:58.699Z",
-          "price": 230
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafe Gold 600g%100 Çözünebilir Kahve",
-      "url": "https://www.amazon.com.tr/dp/B0BW3Q3RKZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 949.95,
-      "image_url": "https://cdn4.telesco.pe/file/H1eG63T2FnZVC9bOrvVe31NQ7fEySd4ZzetYdqv0j7FPVGNk9itKy8n5N7Ca18h8smLzXVETzvwwibVoYBKfr7tC0jf70VWJx5CMpQi07eNz8z3djCsgP4QhcQJ4C-PLyPUw8kOCQ7yk-9JPJ4qZ0pV5czIjoP41t3JdUxwJVKnd6d2lywWvJegW8DnGbYWL81gu4iR4Mlz1mwF_EJux6sNA9_mZKhuRBT1r1tT26d4ATKNX7abQnd3-CBA9Oeu2qeaucBK9k1IWbALdDQ13RkuoNIxlvdWtQCDKeN5AZzJntH7FxI79xRZbSQNnEHUPYjQuKKzuhjj9SAkRyECdyA.jpg",
-      "posted_at": "2026-12-22T07:00:44+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:05:47.456Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:05:50.464Z",
-          "price": 949.95
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher SE 3 Compact Halı Ve Koltuk Yıkama Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0DBLD211L?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 6677.9,
-      "image_url": "https://cdn4.telesco.pe/file/YUqWoAo8NikxcKk2l84gq5PVS2v2XahITxxEXQ2CK40yslCIY7k4dWjWcO0UwwC8XdBItR2MJAPCIuo9ze-IX4SrYvBfsjMhgAlmIHPlqzA2noAyGaHgxU95w1AV5D5-LL7Pms8ET84keQ0poQdfFvpWf57QWOt2l862s22y_1MYRXNMt75fYnEtH6G7JMbtjyv1xBpZk25RtT0hzS_qB_lwlRhTIn3GP0MR6QKAgfcEnfMZcIT86CGE3wvwunLcUQZDM7xicbwCWJii5S0_SKgM37yGmD_Gdy0Qmlzf2dlQX7M-2utoqTULbrf9RfltzYugyyb65RApihuCBGu36g.jpg",
-      "posted_at": "2026-12-22T07:02:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:05:47.456Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:05:50.464Z",
-          "price": 6677.9
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "3 Lt Teneke Soğuk Sıkım Natürel Sızma Zeytinyağı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221174811-0cd7c030",
-      "price": 183,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221174811-0cd7c030-k.jpg",
-      "posted_at": "2026-12-21T17:48:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:05:39.787Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:05:50.464Z",
-          "price": 183
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3639,7 +3639,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:40:45.468Z"
+      "added_at": "2026-12-23T07:45:48.112Z"
     },
     {
       "store": "Amazon",
@@ -3647,7 +3647,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:40:45.468Z"
+      "added_at": "2026-12-23T07:45:48.112Z"
     },
     {
       "store": "AMAZON",
@@ -3679,7 +3679,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:40:45.468Z"
+      "added_at": "2026-12-23T07:45:48.112Z"
     },
     {
       "store": "Hepsiburada",
