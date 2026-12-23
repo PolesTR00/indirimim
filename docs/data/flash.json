@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-23T14:20:55.014Z",
+  "updated_at": "2026-12-23T14:26:10.653Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket",
+      "url": "https://www.amazon.com.tr/dp/B0G4DDXVPJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 329.9,
+      "image_url": "https://cdn4.telesco.pe/file/kJotKZ8HZEJcsbMgHDcdJPeV_8bkaJEI7x57st82cb5vcbUiQ5IuxrpCLTy5CMAqtQ4mhX0fyA1_EGA28CSIZLbRqQzStq1t8zj1lcdeKUjOm8oJzA-ACFfYZsEDORGmBrv1LPJR463bcS_eawap9TtRQhsVFtAJzXtt0qKkhiaONj4M_F_KOHayAQ_EiB5dWLKuuZgnJe3EscYm_obSM7n3xVxYe_ut8zIaKg3ArGOOJOjwDmnrxhnGjUvlpxa3aHLwh3uANpIbH_UKcX9Mfn3zr_zV5v6gLlWVc2pRC5x1Vl4A6Nb2AAOoS23u0sO3tQRFBpeL4n2eut8XvJJNGQ.jpg",
+      "posted_at": "2026-12-23T14:21:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T14:26:07.635Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:26:10.648Z",
+          "price": 329.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nescafé Gold Çözünebilir Kahve Ekopaket",
+      "url": "https://www.amazon.com.tr/dp/B0G4DCG5XV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 90,
+      "image_url": "https://cdn4.telesco.pe/file/SliwVeIIiBZMFx42d34owgfDJgEqvcsNe3y6vTPJVQS445Xa1ahjCPjeg0lVgOQHucmgJmA7S3UQKDXaIGepuyLENPCz5E8wDq3lgxikMfj30Mz7bkHZGtLak8Oj88IdL6GQ9KNF9ALJqB2DYXv1zzoYKRC7djrjOrsI9e0WXq3pTwXQ0WNYDULRCvZ_m9ZDl49hnxQrjSBzdSldyKvdLKZnz_HJ3sa65mupCuKj0SgDb0welZ1Zpe9PG-GkW6M72xaABuMRYJXLHkN49xO51kPZ-kAArSv8vavWmsgFxj0FQXYWsOOfPqK_jztd9QLv6C7hQd0vngy5c_Jvra9RMg.jpg",
+      "posted_at": "2026-12-23T14:23:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T14:26:07.635Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:26:10.648Z",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Logo Baskılı Kahverengi Eşofman Altı",
+      "url": "https://yakaladin.com/firsat.php?id=20261223172359-da1aaafb",
+      "price": 629,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223172359-da1aaafb-k.jpg",
+      "posted_at": "2026-12-23T17:23:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T14:25:59.119Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T14:26:10.648Z",
+          "price": 629
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı",
+      "url": "https://yakaladin.com/firsat.php?id=20261223172314-0b8a13d3",
+      "price": 509,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223172314-0b8a13d3-k.jpg",
+      "posted_at": "2026-12-23T17:23:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T14:25:59.119Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T14:26:10.648Z",
+          "price": 509
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Homend Ironpower 1164H Buharlı Ütü",
@@ -3419,77 +3493,6 @@
           "price": 274
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Viko Yonca Plus Priz",
-      "url": "https://yakaladin.com/firsat.php?id=20261222143312-b2e7a5b7",
-      "price": 234,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222143312-b2e7a5b7-k.jpg",
-      "posted_at": "2026-12-22T14:33:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T11:35:50.929Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T11:36:01.733Z",
-          "price": 234
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "NOY Filtreli Duş Başlığı Yedek Filtre Hediyeli Klor ve…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222143235-1e669a07",
-      "price": 254,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222143235-1e669a07-k.jpg",
-      "posted_at": "2026-12-22T14:32:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T11:35:50.929Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T11:36:01.733Z",
-          "price": 254
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels Premium Formula 1 2'li Paket",
-      "url": "https://app.hb.biz/ic7t251YV8yB",
-      "price": 988.58,
-      "image_url": "https://cdn4.telesco.pe/file/gxTawYJcO2BfZBzk1bOiAp000IE9a6aOkfM8JtUNgRuztASsbx3TmZxFJBALIy7_tNjPl7fQIs7ejp8vpccsrAToyqb4b5Mx30siQ_xDb5kAudH_8G8SXdNSIu4F1dLpLVOlY_LTBSA0NMaG9V2yVv-X9NvZqVZEOyf6hcQ20d9hrLuIMgsnMricBR6woVvdb9577ESB80pwC4Nr_1n5k6wwM3_DfYlr5yYQjro3KySEV3pldz15Szq-McgxAnMEU7DDbWPMG7YCGV4zf3v4XtXjBrwmwMGXiTBhZ_WwOC06ZKgZSymag7xxcJRmaqSW2dtu4K02UaluvTbqHUiEzg.jpg",
-      "posted_at": "2026-12-22T11:09:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T11:10:53.087Z",
-      "coupon": {
-        "code": "SUPER75",
-        "text": "kullanın Sepette, Hot Wheels Legends Tour Promo Car JKD35 he"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T11:10:56.099Z",
-          "price": 988.58
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ofçay Tiryakisine Dökme Çay 1 kg x 2",
-      "url": "https://yakaladin.com/firsat.php?id=20261222140029-c5d954f2",
-      "price": 287,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222140029-c5d954f2-k.jpg",
-      "posted_at": "2026-12-22T14:00:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T11:01:13.246Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T11:01:24.193Z",
-          "price": 287
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3627,7 +3630,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:20:48.636Z"
+      "added_at": "2026-12-23T14:26:03.316Z"
     },
     {
       "store": "AMAZON",
@@ -3659,7 +3662,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:20:48.636Z"
+      "added_at": "2026-12-23T14:26:03.316Z"
     },
     {
       "store": "Hepsiburada",
