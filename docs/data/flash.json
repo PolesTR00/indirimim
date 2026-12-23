@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T13:35:52.353Z",
+  "updated_at": "2026-12-23T13:40:53.294Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su",
+      "url": "https://www.amazon.com.tr/dp/B09RMX52ZC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7,
+      "image_url": "https://cdn4.telesco.pe/file/eYapN1lkNJIkQG4wOoIEfKdWpsfGV5qfdSVra3nt5d_Bsh2xSIkmoyFZqiJYWxB0fqRJpIsnouFgMAfmVLcujE38D7_Qv68yMpqREOt1p9FAZj52XlxwPMB9Fgu-11uOuoZJmY99X-AQk5Y-n839txi-YbVlnpGEp1RLaQkzI2BWJrGE0nknq00r-Io8ZLT9SwubAlcWPCFgxMiFsPdsOfMg8HLs32RHycVkEPVSWhqRGmqFMyU7D_hD8pagiwLz1HSiEfGO76ctRR3eOqSsrvFHxaHKrvhQ8CqswFyJzaDrinIFmjYWRXeZVI77ZZPSDK4Ejk9DtpH5rCfn5PAehw.jpg",
+      "posted_at": "2026-12-23T13:40:04+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T13:40:46.846Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T13:40:53.287Z",
+          "price": 7
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Süvari Siyah Slim Kapitone Mont-34893 Siyah",
@@ -3468,23 +3485,6 @@
           "price": 1392
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "CS-100 Akülü Mini Zincirli Budama Testeresi 20V",
-      "url": "https://www.amazon.com.tr/dp/B0FCNNMJWN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1056,
-      "image_url": "https://cdn4.telesco.pe/file/MCOIJEw2gHGbMyOXfB7sEKo6PrRrSTQwBm0FQGr8jSWFWZRvh8LW3MdChYB4OUo-o8Co8pu5tmtIgddtgFS1bireLQM-nnibU-9YjN0NQo2TwrdSPOTLKUDhBZzH_CC-7PlkjRN8mrQvMW8SsdjHR1QY2_yj_3LYZM0hl0nhdSLSDYAUPAHFVnkI5sTCnVN-JR2oxqqVsXeNXBjWMQiWesDd22uvINZTSf27Q5C3LW-6GuXrQp0PmrUadRVt2cWz4O62SLBzSvoj7GzQLlqluolRZZiTs7u8YCtzzA-er5wAbs3guRP4o0NTRZh9oTxX6RZ0veQGXIGlmicpyBX6zQ.jpg",
-      "posted_at": "2026-12-22T10:37:55+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:40:50.418Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T10:40:56.942Z",
-          "price": 1056
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3622,7 +3622,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T13:35:45.953Z"
+      "added_at": "2026-12-23T13:40:46.846Z"
     },
     {
       "store": "AMAZON",
@@ -3654,7 +3654,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T13:35:45.953Z"
+      "added_at": "2026-12-23T13:40:46.846Z"
     },
     {
       "store": "Hepsiburada",
