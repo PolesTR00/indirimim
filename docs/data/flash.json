@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T09:15:59.905Z",
+  "updated_at": "2026-12-23T09:20:54.882Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
+      "url": "https://app.hb.biz/Ya1qXWH4LuDe",
+      "price": 215,
+      "image_url": "https://cdn4.telesco.pe/file/Rwl-yfjhmeskdzjqsVZCYS825Hz-3HZgQ2mpMzYrjZZIgvH8JVGeyLVtF_DnNnqTCbo9g8sraESQCxpM0CJix7pERm2pXSjtWwlrLLLESSvOZmMYeiapGUDqTjYVV716inCyzHBcx0qVB5ap1HL1Als0ghJWF90ZUGsWYp6aUHIJOR3-Z3-_VHtRwjc2WFGfetBkO4j3AjliaKrSaOHOCRrtshD_0QzyyF-WVSALeIQ9HMNwJAbsaW2XVJJAwls7scEd3SLllzyi3B5Iab2hHOS7uNAmqubkjmdpPy0neGRC-rWpyHWy_bMId_QRwbh1yoyR_S1ptNcowqu1kePnlA.jpg",
+      "posted_at": "2026-12-22T07:40:31+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T09:20:48.561Z",
+      "coupon": {
+        "code": "İHTİYAÇ100",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T09:20:54.876Z",
+          "price": 215
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Uni Baby Vücut Temizleme Havlusu XXL 50 Yaprak",
@@ -3485,23 +3505,6 @@
           "price": 21499
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180630-af27be48",
-      "price": 961,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180630-af27be48-k.jpg",
-      "posted_at": "2026-12-21T18:06:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:50:48.375Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:50:59.110Z",
-          "price": 961
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3639,7 +3642,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:15:53.406Z"
+      "added_at": "2026-12-23T09:20:48.561Z"
     },
     {
       "store": "AMAZON",
@@ -3671,7 +3674,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:15:53.406Z"
+      "added_at": "2026-12-23T09:20:48.561Z"
     },
     {
       "store": "Hepsiburada",
