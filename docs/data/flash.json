@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T14:48:25.705Z",
+  "updated_at": "2026-12-23T14:50:56.984Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek 0110744-89939",
+      "url": "https://yakaladin.com/firsat.php?id=20261223174930-73da4071",
+      "price": 1049,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223174930-73da4071-k.jpg",
+      "posted_at": "2026-12-23T17:49:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T14:50:46.192Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T14:50:56.977Z",
+          "price": 1049
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "REVOX Keratin & Ozone Şampuan 360 ml",
@@ -3499,26 +3516,6 @@
           "price": 1208.35
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "V-FIT by Voit Origami Compact Koşu Bandı Ev Tipi…",
-      "url": "https://www.amazon.com.tr/dp/B0GKPBBL2S?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4240,
-      "image_url": "https://cdn4.telesco.pe/file/ddkgufwHoTLsog6uiYuXDpS1nHc8bVCQFNC5sKreCIOg6FS-ClSOzCEwSL9XbGg6hy9dYb2BuDD2mICGCUrFB9XE3mTQWhc6nRmkNyXhSYrVEnPW5uLiRbouhLe7qO7giSueiI-Bos5KCiJfdD9yHF9cbzToTB_MV8wZAss6QeKmk1Iw35UoYgTi8wFlkap3WNROjHm7k8_eziasCWCVGL7UNRwYG8a5b93hL2I1sl9ZXcRQxaTrKjFB4_ZEW3Q08RGD5SLZkUHqwWRddF1yTCm1aM2ksb0u2HoYsyd1kozgkCn-YJcBYWkxZq1vu8vPmBXcp2DkXWwGoCI87H0Uvg.jpg",
-      "posted_at": "2026-12-21T18:11:00+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T12:15:48.809Z",
-      "coupon": {
-        "code": "GECE1000",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T12:15:55.294Z",
-          "price": 4240
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3728,7 +3725,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:48:19.369Z"
+      "added_at": "2026-12-23T14:50:50.449Z"
     }
   ]
 }
