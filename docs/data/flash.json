@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T09:41:01.657Z",
+  "updated_at": "2026-12-23T09:46:39.989Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Ruffles Ketçap Aromalı Patates Cipsi Süper Boy",
+      "url": "https://www.amazon.com.tr/dp/B0DWFPJ9K5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 52,
+      "image_url": "https://cdn4.telesco.pe/file/YGrdsG2z_Wd-qvMWIw6RUihIvMEvhH37s6I2n2qPrPkd2yL1bfMki5tm1wLy-VH3TtsqDiCHxCKc98b2O40hyreb6wu8jkYU5YOsJdnfFhuGZOM8954AZ39Tz4LvWj9i59sEV1O8YE1lwxXCi_4ayvDAweeMJuTe2c9q7BBK5MpGO35OHkd4CAOtSFZYbUTQkEbjNkT2me3w6NxFwo1HIOuI4iginxGpPUf-yPhMEgaCwkf_RDaUfH0OXtYvPCthLm-n61KaVHp2MaIEq8F_wV0jOYWfu2Ta7LQroAlu-gRmJm3GsUMMUlyjoURF-sQlVKrGm-G3NUKQ9AY7BpWPVg.jpg",
+      "posted_at": "2026-12-23T09:45:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T09:46:36.971Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T09:46:39.983Z",
+          "price": 52
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Grundig 65 GQ 800A 65\" 164 Ekran Uydu Alıcılı 4K Ultra…",
@@ -3488,23 +3505,6 @@
           "price": 21499
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Vernel max Taze Lale Kokulu 60 Yıkama Konsantre…",
-      "url": "https://www.amazon.com.tr/dp/B07KCW8T8C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 125.9,
-      "image_url": "https://cdn4.telesco.pe/file/IeJUxNHMRkk_ah6sG1Cy1bEdzKZOHYUIvugQaXRYnrolVqkFY4hsGOtI99cFBMc5AV-CBL5o3yX683l5__DvVGRBOujVXe_3wf6t2XQXYQm3iDKLLxF_tzTLs2VTsGhxgT-Y7TLMCx-HJdEjfbGBxa-QvAgOOiy8rkdu2sWSdvytUb_VuY3qLmM-KyAMtz5KSjNqPRkEvuwhBArm688OCakycUF3U7c28jgqhMPGfRp4AkomlxVI0-6Ew5iuUwKz_Z1c-ovNmrf-itnazLQkO14ICiMSuaUcfmz1jNNk4mnI_7DUJ34pDwLa8qjkTzh9QB223kHB18Ab9wrY9i67ww.jpg",
-      "posted_at": "2026-12-22T07:45:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:50:56.094Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:50:59.110Z",
-          "price": 125.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3642,7 +3642,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:40:55.225Z"
+      "added_at": "2026-12-23T09:46:33.452Z"
     },
     {
       "store": "AMAZON",
@@ -3674,7 +3674,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:40:55.225Z"
+      "added_at": "2026-12-23T09:46:33.452Z"
     },
     {
       "store": "Hepsiburada",
