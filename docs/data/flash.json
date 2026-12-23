@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T09:55:46.926Z",
+  "updated_at": "2026-12-23T10:01:16.539Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch AdvancedImpact 18 Baretool Akülü Darbeli Vidalama",
+      "url": "https://www.amazon.com.tr/dp/B07669C9YF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6384,
+      "image_url": "https://cdn4.telesco.pe/file/e75t4LKMghPPgUCkqLhb3OpxQsoUzLOm0bzIV-P54hv_WfS8PgOW4zRLvYhDCRPRnhbFkZQ8qx4nAB4tDAhv5DfV2v_-4C0X2TS5Qmo7c_Nf42w_O2sWu1jTnw1BPPsBuHDi9GCrbxQktcnT85FjI3_Lwa7PyFAwqKuVUhzIN8kWCojw5tPwqAO46OKuYFXiuBKy5t3kufiBCLlo-SW0JW9rs_HZkKHHTgjkbSqRxZjPxb4kf2SdAOPzTiQT9hsXkeWLdxSlHgIcj2wKnelziPXlNcMlpEg6BodY-Phi_imKeR8Ij3KLJN54sWQuBjeYSB9loSA_guNq8pqUl4Y-EA.jpg",
+      "posted_at": "2026-12-23T09:56:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T10:01:13.522Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T10:01:16.533Z",
+          "price": 6384
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS TUF Gaming VG279QM5A 27 İnç 1080p 240Hz Fast IPS…",
@@ -3490,18 +3507,6 @@
           "price": 84.6
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Palmolive Moments Duş Jeli 4’lü Set 500 Ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261222113103-c38c01be",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222113103-c38c01be-k.jpg",
-      "posted_at": "2026-12-22T11:31:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T08:35:37.487Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3639,7 +3644,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:55:40.643Z"
+      "added_at": "2026-12-23T10:01:10.038Z"
     },
     {
       "store": "AMAZON",
@@ -3671,7 +3676,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:55:40.643Z"
+      "added_at": "2026-12-23T10:01:10.038Z"
     },
     {
       "store": "Hepsiburada",
