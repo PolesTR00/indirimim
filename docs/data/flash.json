@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T07:45:54.406Z",
+  "updated_at": "2026-12-23T07:50:51.437Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Orret Home Kapı ve Pencere Fitili",
+      "url": "https://yakaladin.com/firsat.php?id=20261223104922-f76e103f",
+      "price": 180,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223104922-f76e103f-k.jpg",
+      "posted_at": "2026-12-23T10:49:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T07:50:41.009Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T07:50:51.432Z",
+          "price": 180
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Esmila Home 10 Adet Kadın Ayakkabı Kutusu Şeffaf…",
@@ -3482,26 +3499,6 @@
           "price": 50
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Vanish Oxi Action Halı",
-      "url": "https://app.hb.biz/pwmTQr7HzQ7g",
-      "price": 123,
-      "image_url": "https://cdn4.telesco.pe/file/hBLgF-ibLiSKGGWsycspltSMMLQHQX4Ijt3SiGZKXnfxbgA6kcIS_IduUN8h2YtcSvFqWd17FliQWaYRdbTNaGdVykqRtEVILiLRC2Sd-4p6bhc4po5uIoIinLvdN-k0EUzj-H7tgw9Og0zAmZ9DBNePbRsJGdiYjKCMgWCKjXb0K3-WP6sHwV4yAJGeUDJFV8dMNKMCk8ikZ2I-EC0yuJYLsSrXvF8VSEBPyVJiLPIY8AER499JWwazL7hRDMMT49y6YSk9yhMiCzp3bJuwRuRTaqBVY17r4mx0hpzQZy9V9viIEAYwFDamVRU2HKcNGmtYVWMeKPyT68SZAe_4JQ.jpg",
-      "posted_at": "2026-12-22T07:24:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:26:14.555Z",
-      "coupon": {
-        "code": "IHTIYAC100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T07:26:17.566Z",
-          "price": 123
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3639,7 +3636,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:45:48.112Z"
+      "added_at": "2026-12-23T07:50:45.008Z"
     },
     {
       "store": "Amazon",
@@ -3647,7 +3644,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:45:48.112Z"
+      "added_at": "2026-12-23T07:50:45.008Z"
     },
     {
       "store": "AMAZON",
@@ -3679,7 +3676,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:45:48.112Z"
+      "added_at": "2026-12-23T07:50:45.008Z"
     },
     {
       "store": "Hepsiburada",
