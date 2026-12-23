@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-23T09:46:39.989Z",
+  "updated_at": "2026-12-23T09:50:55.441Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming VG279QM5A 27 İnç 1080p 240Hz Fast IPS…",
+      "url": "https://www.amazon.com.tr/dp/B0FDBJBG7R?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 5290.67,
+      "image_url": "https://cdn4.telesco.pe/file/q37vS6FfraFZ92M9XlE80U7pwOAQsgttS3Q2Z7UTycCVlyBxnzYukIdtho9BXQYhcRekEjPz_QuBgAhxdYxMgpRRmn8UjtvbpTSGRyLaP7051tmfck2oyQ7irkFex1LpeIV5a81Yr79PR7daHojoTshZuBNKzvaXqZfh5StY5B84Z08KzT4B_xFqbz1VtGUJNizPAqPwzubE_vDDI4OOG-SIx58IcqWuz6VPzPl-Y1WS9wxX45DiWX9jk5pXQ1DSA3esRkAQ8aJevMjPtAB6mgUaASuqpNT0olXNXbmD22l2gwBD5fQKlVNad-5YqXbKnytdT1U7spAgjNv3UOtOvA.jpg",
+      "posted_at": "2026-12-23T09:47:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T09:50:52.420Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T09:50:55.434Z",
+          "price": 5290.67
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mistirik Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261223124401-8998cf05",
+      "price": 300,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223124401-8998cf05-k.jpg",
+      "posted_at": "2026-12-23T12:44:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T09:50:45.103Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T09:50:55.433Z",
+          "price": 300
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ruffles Ketçap Aromalı Patates Cipsi Süper Boy",
@@ -3468,43 +3502,6 @@
       "added_at": "2026-12-22T08:35:37.487Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma",
-      "url": "https://yakaladin.com/firsat.php?id=20261221180851-b08de893",
-      "price": 15669,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221180851-b08de893-k.jpg",
-      "posted_at": "2026-12-21T18:08:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T08:01:05.230Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T08:01:15.746Z",
-          "price": 15669
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Delonghi Magnifica Evo Otomatik Kahve Makinesi",
-      "url": "http://ECAM292.81.SB/",
-      "price": 21499,
-      "image_url": "https://cdn4.telesco.pe/file/anckfkv1DSIe4xqJ0IKjnaFQy_3L3zv5JHh53diXDJs8Am3MjG1Fs5ykkYZfEVzxSk_TkHiIyfEes1Xh7ZWPFsetL7xiYOfcsZSiHdmxRtmgjWXsNept_lFOt8CTi-Fu4mrxXFKe4rYBzY6bhxOZVfvB4Duw6VPnu-BOhnZKyR7p4vOZQWBBaIg3_5GGO-DDf3ngezOGXipV6LY31fcWe3Gmz1OeEJwNjooJ1x8bkNOQWYUUwM1Cu0HwgndXxFwTorXa4VO1Wn8JPGxMurHxWzlR2rYxWAcKB45Lu73pKle7cwNLsCUSYvtMjnWD7jpDUPD2OUV77IkDzroISLpzeA.jpg",
-      "posted_at": "2026-12-21T15:06:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T07:56:09.507Z",
-      "coupon": {
-        "code": "KAHVE1500",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T07:56:15.873Z",
-          "price": 21499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3642,7 +3639,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:46:33.452Z"
+      "added_at": "2026-12-23T09:50:49.012Z"
     },
     {
       "store": "AMAZON",
@@ -3674,7 +3671,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:46:33.452Z"
+      "added_at": "2026-12-23T09:50:49.012Z"
     },
     {
       "store": "Hepsiburada",
