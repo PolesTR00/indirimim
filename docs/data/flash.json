@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-23T11:01:22.849Z",
+  "updated_at": "2026-12-23T11:05:49.608Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Persil Expert Toz Çamaşır Deterjanı Vernel Gülün…",
+      "url": "https://www.amazon.com.tr/dp/B0CSYP5XT7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/guZ4-5VWXMwm29hdVcf7I5Wcgcf9tK-vGCldYokX50q7TZKctegqrviYV6lyYpazTHfjPDGNHdbjXbzHFNAboVB1mBderBjNr77XnwLHE8UoMjWuRnfVpGfdNmOsqKa5WL2g9V5AWLp2NtR383WcgYs695DAyyBy7JBV6p8ix0iHd7tHSIt32pCt_2-gkpw_f94iEJcI-tbKhyIHgdWzZrmcwTA3r3dKpchpP0UZ5Z6puCaZPx5Uz5u2sxIxftfpakt4FoG_y1afkNSL8SXSSg8jaQQcmb8UmGB3i7B5CAoLmGONop4B75EqcfRqxfFMuPARUh7iFweRqh59SxF74Q.jpg",
+      "posted_at": "2026-12-23T11:03:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T11:05:46.588Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Vernel Supreme Blossom Yumuşatıcı 1.2 Litre",
@@ -81,8 +93,8 @@
       "title": "Persil Jel Sık Yıkananlar Çamaşır Deterjanı 2,47 Litre…",
       "url": "https://www.amazon.com.tr/dp/B0F19F2W3K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/l4EsNYMMQ_jy6YDouLAVlDxHOhmLZ-3q8qPxKb7Mn2kRLX7aVdHEtzuBNrpHXmyX82WvvYuFpENlSar2-uJrYPANccZHsavK_BFJQf1mAWUfPBsQezNKRlFV_g0nGUUnEweRNq1Ce_IYdsVw8AszaOHYSImLmZ4ms6444OAJCJSPHOWBg9h9oEXHb2oodpxRmdtMC5PZP9ZQnpxE8Kr15XsRHaZaq6B5R2mQgeeVLyt43qRyIAm3hgMeLpG9MMiNawBYndlORkqC2FneMyKy8vD1OQkbqs5HTqGDiqSjDsvrM2Q-1wXTZdrJZHWhrn_GN4yXGhRS-mhY95SjEsOhJw.jpg",
-      "posted_at": "2026-12-23T10:59:13+00:00",
+      "image_url": "https://cdn4.telesco.pe/file/I6g93o0HZaw4HHf8D7hDJKn3ViBELb-pCXydGM_mN14Eu8LEMfKXFoVerk0QObKOimNYswr9QxNcyFWjXiwZUYErlMwo9peXefzY-pu3jWvjiGUkVmj70EE1Ajj8OTiywfH_omsj3JdpjiARtQXTZKZDZxgnKqE7DbrE5AWFfc73mJu935tNGriCB6UYbojo5rEp-gOk9RnL-TfeJZdUj0E40s2uY34gnMxUfimPVbarQBhHrlkZtxfN3OGeYhLItJl9HGw9TvCB6l6LPkyjKMJjvylE_ixld7S4_l0smjYteY8hEfU8bf7nnlh8Auu41YR91JfKg45NrCLjidy74Q.jpg",
+      "posted_at": "2026-12-23T11:01:11+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-23T11:01:19.834Z",
       "coupon": null,
@@ -3473,23 +3485,6 @@
           "price": 4499
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kiperin B12 Sprey",
-      "url": "https://yakaladin.com/firsat.php?id=20261222130757-2b0699f3",
-      "price": 205,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222130757-2b0699f3-k.jpg",
-      "posted_at": "2026-12-22T13:07:57+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T10:10:22.895Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T10:10:35.512Z",
-          "price": 205
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3627,7 +3622,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T11:01:16.555Z"
+      "added_at": "2026-12-23T11:05:43.142Z"
     },
     {
       "store": "AMAZON",
@@ -3659,7 +3654,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T11:01:16.555Z"
+      "added_at": "2026-12-23T11:05:43.142Z"
     },
     {
       "store": "Hepsiburada",
