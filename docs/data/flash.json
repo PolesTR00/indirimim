@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-23T16:20:52.474Z",
+  "updated_at": "2026-12-23T16:25:48.109Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Revox Men Şampuan",
+      "url": "https://www.amazon.com.tr/dp/B07HS1B96P?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 229.89,
+      "image_url": "https://cdn4.telesco.pe/file/BnP45dwmhfEvzMH1JTcvhWpsDnTVhyCpwKgADaN5XElm4A9TVHBB_U4IHgAKAA7aObFz7P7CaFV93jSEaHGrIkX3snVwXSclzptwMXg5y_jeob7sPkataB-ghjFPIrqDnEIOudCLpCSRfpX4WszJP9PoIW0C9SXGnZaMFohYTOyDzKQU6xJLRGYsS_prEw9W0n3wZrd0zp3SNJwJAKKZrlL_paKhRpkP3o69b_xz-96WEw4Smn71ZH6SIIatEBFKTII1PA9y3QO_FJT_Xx2HfkjDdZaSyC9VF326QaKu0o1MSEUlAaD4NtHOUFMMZns6KV5RBT_3-Be5pI3RetwbqQ.jpg",
+      "posted_at": "2026-12-23T16:21:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T16:25:45.089Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:25:48.102Z",
+          "price": 229.89
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
+      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1799,
+      "image_url": "https://cdn4.telesco.pe/file/lQ1kC2YwLsu17re7I-i9Y5S6ITHh2UtPqnljT27DP3ZNpqeDk6tQKhwAjTc1mG4OIXQkiOjOmYxIKLGgvE7xGezRUs7yC95iPWyrDPhxyrCDVv_7_GR65Fn3ha5RRUh5cwclVIsOGHEOu3igrE1qTATN02LWzuLWyG7wxXwX9T-IzQKlPiPM2Zf2_oLEVuuByWGXwMWs-yvMBUQgwsBAWZotfAqE6-eoWMLld5Y6GDq0ga1mSEu3zdOoc-H4ngkFmgSX5gKmQyNDOdCdvFcM8mhyeoBVOD9iv2vtWWM5i8DGXHPHht7bqKd8zadEbOLHZbz-YgpCpi5uQx5VZnsQzA.jpg",
+      "posted_at": "2026-12-21T19:01:32+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T16:25:41.599Z",
+      "coupon": {
+        "code": "FINAL500",
+        "text": "ödeme adımında kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-23T16:25:48.102Z",
+          "price": 1799
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "TheLifeCo %100 Doğal Roll-On Deodorant",
+      "url": "https://yakaladin.com/firsat.php?id=20261223192443-838c951b",
+      "price": 114,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223192443-838c951b-k.jpg",
+      "posted_at": "2026-12-23T19:24:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T16:25:37.620Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:25:48.102Z",
+          "price": 114
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 3000 serisi leke ve döşeme temizleyici",
@@ -3457,57 +3511,6 @@
           "price": 576
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221221106-51256327",
-      "price": 1799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221221106-51256327-k.jpg",
-      "posted_at": "2026-12-21T22:11:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:36:01.578Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:36:12.393Z",
-          "price": 1799
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Varta Süperlife 48'Li Tek Kullanımlık Pil Paketi 1,5 V…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222162545-47103eca",
-      "price": 6,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222162545-47103eca-k.jpg",
-      "posted_at": "2026-12-22T16:25:45+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:30:57.047Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:31:07.668Z",
-          "price": 6
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro 2'li…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221221022-991c3aea",
-      "price": 1729,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221221022-991c3aea-k.jpg",
-      "posted_at": "2026-12-21T22:10:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:15:45.053Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:15:55.784Z",
-          "price": 1729
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3717,7 +3720,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T16:20:45.998Z"
+      "added_at": "2026-12-23T16:25:41.599Z"
     }
   ]
 }
