@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T19:31:08.837Z",
+  "updated_at": "2026-12-23T19:35:51.017Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA Soft Krem 75 Ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261223223353-cbf046ad",
+      "price": 64,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223223353-cbf046ad-k.jpg",
+      "posted_at": "2026-12-23T22:33:53+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T19:35:39.124Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T19:35:51.011Z",
+          "price": 64
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Adidas Handball Spezial Kadın Spor Ayakkabı",
@@ -3497,23 +3514,6 @@
           "price": 91.93
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Yüzey Temizleyici Mor Çiçekler 2,5 L",
-      "url": "https://www.amazon.com.tr/dp/B07N1BHDL5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 83.27,
-      "image_url": "https://cdn4.telesco.pe/file/T_-52_Gm13azrvUiBEKoqAd1Nm5vF3iQHL8NQSGahZ0XkhrVs04I6UdVZyqyXa4h3L7UR7wmm01b8qtOuEwcbR9UouH1iFnYVUWKjAmtsnroDEpPSjV1Fl8o0gwwNxbM3P9fazd5a3MDmTgK83ABtbQ6RBSzfjoZcxgtbiEAIJPRMjc2kgKCATgBHlNvdEwktWCn1mVW5mLF3NqThGw4IT9dmy6CF2jgwK5OWb8rxmE3aV8EaHy_VlZPMnLlXD4rbdHVs6OsNWwGak8l4g6nuuXxGfK-89vpRSawWUJDa1pbK8WwzxamOGeQVl23HWSAzWCukcf-axLjazF-N1zkOw.jpg",
-      "posted_at": "2026-12-22T15:11:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T15:15:55.936Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T15:15:58.946Z",
-          "price": 83.27
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T19:31:00.949Z"
+      "added_at": "2026-12-23T19:35:43.580Z"
     }
   ]
 }
