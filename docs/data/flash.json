@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T06:11:30.850Z",
+  "updated_at": "2026-12-23T06:15:59.682Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kahve Dünyası Çok Kavrulmuş Türk Kahvesi Çekirdek 1 Kg.",
+      "url": "https://www.amazon.com.tr/dp/B07XSQL6H8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 681,
+      "image_url": "https://cdn4.telesco.pe/file/czVo5RhKkA0YwNxnF4N3LKDGix_mK08uOrju8WhamkYA4BILTQR5giVn9y7eaQqZPk-aQeY8eNsYAnHnHLqKPGioth5VP5mKKD23BD0yzuwR361xH3X_fVdbgQT7nMfYmgvexZ5JjRk5xHR9PIyWkyyOJlYuMGO3IwMO2k7C1xE68QhCgOtTieiNArpDpHtuRZ8M-TemyOvy8ctdSHfmoHnLFWQHFiUBKYykAixZJAkWRGzJVIiKpHaJZwZG9pItLaOq1L9W-lhibhFKWjlRnITfDMPiA_ClviTxoZS7x7XcuR6MbJkkuxLV23YOn1dJX3GotfoRfvjg-GoVHTmQLQ.jpg",
+      "posted_at": "2026-12-23T06:13:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T06:15:56.665Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T06:15:59.676Z",
+          "price": 681
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Jumelles Saks Mavisi Şortlu Saten Gecelik Takımı",
@@ -528,7 +545,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/CQH0DZYH7E7VtSmcArjmE-9sVCPxdUQhlI-VRE8EAZ1Gdb8UZox3wTAw7VU2Idp6FGd1bdm6DRkvjbrYaQafMg1tl-um1gZ5A1p3zZoNOzwRXmiAQedlerdWPi1c6RKYiKLtR2YUxS1G20lfB-1hQfH_L2u9FTuD2BMc0d4eJjFvM1y6sVrUU4K4BS1uUkyTCih1r3rfNYSvb4SyQlOP7_4Yi-Gaxkm2vnfhC_xkczkZo0GUeONEGlbWCeHPROY8pUdT8Kghjj-SKSt9jQcfDRRBgProAQuH0XbM1DJobOSCYNDx6QbxrgdiHQeimcOMJJU4NEGanF4nWNvgqo020A.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/iTTyhOnPWMaXAKbv7m5F9f9ag9zwmz_uopl_UBFrZ0LgHZXu-T6m89iSwtjkkYgYQcfcOW55il1Jn3PR6lGT25vvFu7SWx5QyCLpyUoms5KL_UqWjuY49F5BstQ-BkEpoM17-pD3-V09gLhxfgJsKDQEOae6LXgqc949UAUje_CZk7uuR2MdMMatI-i8H5EmYeBOJm82HkS2NB2qKXzSK2tySvLSFHBrLnYoC8ejMW2BH5xo1bpCetx3G6HfKJGFcdFymF-XGFv6jGZ6v8PIzeSik2vyccVwZZr4TTY-DfM-AdFEQLhBFSLdxazY5YVKzceH-bekEWv8A3RmFUmc6A.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3479,23 +3496,6 @@
           "price": 1999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Linkteki Suwen Ürünlerinde Bir Çok Ürün Fiyat 299 TL…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222094401-567adca1",
-      "price": 299,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222094401-567adca1-k.jpg",
-      "posted_at": "2026-12-22T09:44:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T06:45:43.938Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T06:45:54.057Z",
-          "price": 299
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3641,7 +3641,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T06:11:24.508Z"
+      "added_at": "2026-12-23T06:15:53.289Z"
     },
     {
       "store": "Amazon",
@@ -3649,7 +3649,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T06:11:24.508Z"
+      "added_at": "2026-12-23T06:15:53.289Z"
     },
     {
       "store": "AMAZON",
@@ -3681,7 +3681,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T06:11:24.508Z"
+      "added_at": "2026-12-23T06:15:53.289Z"
     },
     {
       "store": "Hepsiburada",
