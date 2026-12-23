@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T16:40:56.700Z",
+  "updated_at": "2026-12-23T16:45:53.316Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Palmolive Moments Lavanta Yağları ve Böğürtlen ile…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223194055-ceb93d3b",
+      "price": 51,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223194055-ceb93d3b-k.jpg",
+      "posted_at": "2026-12-23T19:40:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T16:45:42.988Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:45:53.310Z",
+          "price": 51
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Homend Ironpower 1164H Buharlı Ütü",
@@ -3494,23 +3511,6 @@
           "price": 6126
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Defacto Slim Fit Dar Kesim Balıkçı Yaka Basic Düz…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222170914-c8c2ae74",
-      "price": 280,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222170914-c8c2ae74-k.jpg",
-      "posted_at": "2026-12-22T17:09:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T14:10:43.030Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T14:10:53.498Z",
-          "price": 280
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3720,7 +3720,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T16:40:50.297Z"
+      "added_at": "2026-12-23T16:45:46.973Z"
     }
   ]
 }
