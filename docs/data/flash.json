@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T16:25:48.109Z",
+  "updated_at": "2026-12-23T16:27:41.857Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Robot Vacuum H50 Beyaz Akıllı Robot Süpürge + Paspas",
+      "url": "https://yakaladin.com/firsat.php?id=20261223192729-a664a6dd",
+      "price": 18499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223192729-a664a6dd-k.jpg",
+      "posted_at": "2026-12-23T19:27:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T16:27:31.446Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T16:27:41.852Z",
+          "price": 18499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Revox Men Şampuan",
@@ -3494,23 +3511,6 @@
           "price": 259
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Loft Rıcardo Erkek Koyu Mavi Dar Paça Düşük Bel Slim…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222164428-9a06c5d9",
-      "price": 576,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222164428-9a06c5d9-k.jpg",
-      "posted_at": "2026-12-22T16:44:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:45:46.087Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:45:56.624Z",
-          "price": 576
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3720,7 +3720,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T16:25:41.599Z"
+      "added_at": "2026-12-23T16:27:35.489Z"
     }
   ]
 }
