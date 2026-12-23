@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T14:40:54.186Z",
+  "updated_at": "2026-12-23T14:46:39.541Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Shark NeverChange5 Compact Pro Hava Temizleyici",
+      "url": "https://sl.n11.com/n/vEDxYLK",
+      "price": 5749,
+      "image_url": "https://cdn4.telesco.pe/file/U7JvEPBdbZ8YPj4qUQdWBY31bm9IGo26WOvYjsnFo5W71jZm8s5Ii6wARG7PNsWKXcC_HFqQjMNMucd0NqA7GuSVJwHGKNn4plN0fNfjbeNmqoJumoNe1aMgJQpt8I04YlUdpIpwrloJYjgzhn26mZ1zbY4G90M7xzHXy5DfuUhFoo6h72uAaFSP-9fPH4KTMq3DIqW-1anIdqbZ1NmUnvoZZtUwHB9VxJMX4tdbBS9amsjN5GEpa5vzvbSTBxt8fqEk5cESRjTCxm9hAE7SAnlW60F5__DRdRtAt1YsGtK_ek5t3tiveJtjk4KHpahCAs0yXHnyC07OCaPWcVZWwQ.jpg",
+      "posted_at": "2026-12-23T14:43:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T14:46:36.524Z",
+      "coupon": {
+        "code": null,
+        "text": "Markalı Ürünlerde aralık1250 Koduyla 1.250 TL"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:46:39.536Z",
+          "price": 5749
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "U.s. Polo Assn. Erkek Koyu Yeşil Eşofman Altı…",
@@ -3499,23 +3519,6 @@
           "price": 4240
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
-      "url": "https://yakaladin.com/firsat.php?id=20261221211117-3271beec",
-      "price": 4799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211117-3271beec-k.jpg",
-      "posted_at": "2026-12-21T21:11:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T12:10:45.945Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:10:56.385Z",
-          "price": 4799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3725,7 +3728,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:40:47.719Z"
+      "added_at": "2026-12-23T14:46:32.956Z"
     }
   ]
 }
