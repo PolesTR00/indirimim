@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T13:40:53.294Z",
+  "updated_at": "2026-12-23T13:45:57.180Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su",
+      "url": "https://www.amazon.com.tr/dp/B09RMX52ZC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 88,
+      "image_url": "https://cdn4.telesco.pe/file/QJU7ANlji9tHVygVXVmmfQqQ0BI_5mlRJrdhadVlt9DiffJRy1JYITZmi7GwZiAnfc0zeALf3wwvy519HMBV3jJ9PGjaktLkGzt6IuYLGuyQbGU9Cd0VnwT6jYVZJmOy2R5uBUPLEh10-qiuA74MEXudrL9VAIRx8a9TCTvlD4W8_RvPw7NUHK6JJIi9OvhUPCPvZyTtfbEUmDKOGMCCAKJ6_YaPgi_IPWa89HGEt1aaTWST2KyZtzquNieOBF27-fxYOtF1CjtpMY1abkOiPXVTMpLLVZVVQzGrW0jxnvCVQY7vNCan8MjPWpqoWj5BR8AUJEfKw9a3e8vt-CX-qA.jpg",
+      "posted_at": "2026-12-23T13:43:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T13:45:54.162Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T13:45:57.174Z",
+          "price": 88
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hayat Doğal Mineralli Su",
@@ -3468,23 +3485,6 @@
           "price": 628
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Robustech CS-200 20V Kömürsüz Akülü Mini Zincirli…",
-      "url": "https://www.amazon.com.tr/dp/B0FCP3X1FY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1392,
-      "image_url": "https://cdn4.telesco.pe/file/NGPkJYyrPcz8ugnhSnOUvo2bIDrN9OKpRIiWIoIBybsjVSIiUrZ1en-x5Uc1zWnw3LgWwn7WQRMuONMznu6WzZnrkgJFuKgeIorRViu_99Dhi9pacr_hwoT43j5mseMFuG37DmzfIq2Gi-5BajhKzaacqCSLgpYOOAxcOEIABvcxPQFGhMg-YYeB0_YQuZhJ1TJzAi3vsWELFIeJQdooDuREVddfSNTAoEi4fp_uJces97zReY6jF0rF1ZnCOGXv6D9OnnUTSTDymgJbhhFd50LaLBmlyEFoyS47c3B_5QcZh73mSAh9RS6IHKxWdhxb5y38HjH6d66hO64afg6nhw.jpg",
-      "posted_at": "2026-12-22T10:39:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:40:53.923Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T10:40:56.942Z",
-          "price": 1392
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3622,7 +3622,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T13:40:46.846Z"
+      "added_at": "2026-12-23T13:45:50.580Z"
     },
     {
       "store": "AMAZON",
@@ -3654,7 +3654,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T13:40:46.846Z"
+      "added_at": "2026-12-23T13:45:50.580Z"
     },
     {
       "store": "Hepsiburada",
