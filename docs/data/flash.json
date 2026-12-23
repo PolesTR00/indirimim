@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T07:35:45.438Z",
+  "updated_at": "2026-12-23T07:38:28.959Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
+      "url": "https://app.hb.biz/BhYvfo0iY99U",
+      "price": 329,
+      "image_url": "https://cdn4.telesco.pe/file/rhjFAjpzh6eC6gutnnuXJd9P3yWBKNudUulqLDtmRPmO9LbF5us22s4VH0_fqM7JnYu5ECgl2zE8YsqaZMMXimNA7T9QIoRUC9_ThC_EKAui6YVyctGsrJg3-SyJv_B5azTZkKjBZ2YhXDI0KB1ZS0r-D6aN3xCwol5zRpA6YmcxULnbH7D_Fyf0byasx67CZAGvbgeON_maTEPit98IqpZjeqHRIMLyZR07WuBIlz4doifbg99SdLUyFf49IRqNP5q-NL44DSU8QZ1ixKxxdk7eNTGzigvSNRTQnHRjCcwIusZ5WVqdd7UwykZC9Fo1qsn2QMIaB8p7nOYI0dmZKQ.jpg",
+      "posted_at": "2026-12-23T07:35:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T07:38:25.942Z",
+      "coupon": {
+        "code": "ACIKTIK100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T07:38:28.953Z",
+          "price": 329
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Fellas Fıstık Ezmesi Deneme Paketi",
@@ -3482,23 +3502,6 @@
           "price": 183
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE ANAKART AMD AM5 ATX X870E A ELITE WF7 ICE",
-      "url": "https://www.amazon.com.tr/dp/B0F4HH4432?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 14065,
-      "image_url": "https://cdn4.telesco.pe/file/pES6uV77CL8n-syXOH4hJ-z8CXO51uD7Wr6fs2fDgD_-C2M6aX961K90Ilbv7DRyOncH00eeIpgFtiR87ueeamR0dm0WsNk36qLqeJckgxJMFqfEzXL8JBfbzJeWDTj6lmT_u5RZHkfxuR90XOq_6tl6HqTGGQJuQiOLrmJJNEtyXePrxcylpA6vk62lH6Tl7FMXwGAfAXLShI_bvxPy9m_bZnPXtoW2m7hY0fsTbMZTkh6ofD9AVXKbuKlrTktCtMn0aSXaPiX179WM2b4csuSBI6yB4Odm-ZUC2G3LNWlONwqeaYqVydWSQ3sOg9MLIWMIwDjngyC23Z4hMG96aQ.jpg",
-      "posted_at": "2026-12-22T06:58:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:01:17.946Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:01:20.960Z",
-          "price": 14065
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3636,7 +3639,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:35:39.090Z"
+      "added_at": "2026-12-23T07:38:22.524Z"
     },
     {
       "store": "Amazon",
@@ -3644,7 +3647,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:35:39.090Z"
+      "added_at": "2026-12-23T07:38:22.524Z"
     },
     {
       "store": "AMAZON",
@@ -3676,7 +3679,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:35:39.090Z"
+      "added_at": "2026-12-23T07:38:22.524Z"
     },
     {
       "store": "Hepsiburada",
