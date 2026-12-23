@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T08:25:59.868Z",
+  "updated_at": "2026-12-23T08:31:11.458Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı 0010645-70490",
+      "url": "https://app.hb.biz/j9MkOkRPmSi7",
+      "price": 559,
+      "image_url": "https://cdn4.telesco.pe/file/UDU_AXJP6FwrpJGpgKQ4q_GLstQJLdcafpq0aLIcMjzU5n3huJVnx_vPc-_dQhMdAhaw_tuXIdEurPcUCvxtaTxr_6sqjyPZut_hOjVQnIUwdeFEiK5LUI5C6_XSTq-JjD-dy6-21qzWE14fXQ2-evtl__yb3tGZfhZ9zWjxApoXAwkpk6C2ciosjFKgy8ug41pyev5HsKnlyHBjEHYjbOq29mFBm4NK-QcQJZLoFoZsZvf5Hbgp2wsRvwWw47TK3Y4BSqcQT3IzX3m7Ef_HDoTFNLSKXRxMvOEE43ZazpsxIOmLX-Zqe3DLNydNQHh5GDyHEUkO5p3b-mhm3o3c_g.jpg",
+      "posted_at": "2026-12-23T08:25:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T08:31:08.431Z",
+      "coupon": {
+        "code": "OUTFİT100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T08:31:11.451Z",
+          "price": 559
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi 2li Fitted Kadın Basic Tişört 1611365-900",
@@ -3485,23 +3505,6 @@
           "price": 219
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Ultra Tuvalet Kağıdı 40'Lı",
-      "url": "https://yakaladin.com/firsat.php?id=20261222102135-67342eab",
-      "price": 215,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222102135-67342eab-k.jpg",
-      "posted_at": "2026-12-22T10:21:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T07:31:21.783Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:31:32.562Z",
-          "price": 215
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3639,7 +3642,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:25:53.466Z"
+      "added_at": "2026-12-23T08:31:04.963Z"
     },
     {
       "store": "Amazon",
@@ -3647,7 +3650,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:25:53.466Z"
+      "added_at": "2026-12-23T08:31:04.963Z"
     },
     {
       "store": "AMAZON",
@@ -3679,7 +3682,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T08:25:53.466Z"
+      "added_at": "2026-12-23T08:31:04.963Z"
     },
     {
       "store": "Hepsiburada",
