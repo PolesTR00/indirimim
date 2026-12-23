@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T12:55:44.120Z",
+  "updated_at": "2026-12-23T13:01:17.973Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bioblas Saç Dökülmesine Karşı Bitkisel Şampuan",
+      "url": "https://www.amazon.com.tr/dp/B07L7R4S3L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 89,
+      "image_url": "https://cdn4.telesco.pe/file/GfpZcTn5uWEvaIzsNV7RVjjX_zdI8oVHkdecXBMCdL2rtDXb2VslVkSXT_4NRdHZBrVwfc6mTdlaHI_5_jB80v5bbiM_CCMtsQU6DpJeX2m83sXYCFaHrh6W0NX7VPNQY2cOWeexUUVEnpjqJO3SiK3nU2tcD378lXURIQkH_ncySxLZ0kR8AbYv7h2TpKA2KtMSW35ExQbAKbWM0Onwf0uTMUe3LGBFM82gBfgfvE8J8ww9E3JmqR048jMmBZ4EQySNJ1XENzZjAmVuxnaTByQte9jFKpxSXIGD2r7OXIuvLcY3jTTbZVy8j8cf9S1IpIccUHEgkzrnVQa_1P520A.jpg",
+      "posted_at": "2026-12-23T12:57:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T13:01:14.953Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T13:01:17.965Z",
+          "price": 89
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI SWORD 17 HX B14VFKG-052XTR Dizüstü Bilgisayar",
@@ -3465,26 +3482,6 @@
           "price": 37480
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS ROG Pelta Beyaz Kablosuz Oyun Kulaklığı",
-      "url": "https://www.amazon.com.tr/dp/B0FLDBZMWP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4689,
-      "image_url": "https://cdn4.telesco.pe/file/VctaH5gnE19cxE_19YfmNteP3xRLtpl2G53wfI4-y_BTxEmxjEsVNPa0SEOz7cIjtxfUFAOoi5kJwLpq56w0o8L-tJqxsKpJzwC91tZuE6coEvFkJH5VraLmprBLfzpogbunU24XcxB9U4OW2twalIGb-SwTus6hIKrnAGBLDl8aRsDryUQBgJDgB8PzS8kvxOYArQl8L_n4-h3tIqbSh8Ni4IbNZehA36_VpgQo29EY7V57zFbAPN8Rm78HrpL9wjF0NC21ZeJIVHrbP7LEFvEKRSUuMlxG-I2f1TvCeHPMDlOSyRxXOBgluVBq7tbc1wpL1ryascNV0KMDA8rCLA.jpg",
-      "posted_at": "2026-12-21T17:11:55+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:20:44.926Z",
-      "coupon": {
-        "code": "YILDIZ1000",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T10:20:51.311Z",
-          "price": 4689
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3622,7 +3619,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T12:55:37.560Z"
+      "added_at": "2026-12-23T13:01:11.440Z"
     },
     {
       "store": "AMAZON",
@@ -3654,7 +3651,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T12:55:37.560Z"
+      "added_at": "2026-12-23T13:01:11.440Z"
     },
     {
       "store": "Hepsiburada",
