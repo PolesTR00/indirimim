@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T14:01:33.020Z",
+  "updated_at": "2026-12-23T14:05:53.056Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Spigen 67W USB-C + USB-A 3 Port Hızlı Şarj Aleti PPS…",
+      "url": "https://app.hb.biz/DIHu3Tly05FJ",
+      "price": 988,
+      "image_url": "https://cdn4.telesco.pe/file/JuC-ImEia8RST5AcPUQ2EpsWWwLxjX5u7RgL-pOEBPtJc_eieJkZqAGXF_iK2nsqJ5AZaYNw0jUpQ1ajWaA9xfWZYBvHB1R2xBerHeBUgZY5OBjaeRDMFxoD63nSFQa9WUB3fZv7xhMP3evOQcrAfeupMVshiIlBUPE-KGIEUkFU2WdUkN7u4BvSxCaCkE4opM3-Nfipxf_S10evjJD-SvzZfFzXH14U1HwAPwVknXB_nuDUeogSkX3lN2TMQARvUEvwWIrxt67zb7agso0XNX13_N7QcvZTuulGjL8mHs_W_XzqYSkeCNbmBlcs_KnksuKGOyWFE3PUASw5Fw_08g.jpg",
+      "posted_at": "2026-12-23T14:03:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T14:05:50.038Z",
+      "coupon": {
+        "code": "SPIGEN150",
+        "text": "kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:05:53.050Z",
+          "price": 988
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Hayat Doğal Mineralli Su",
@@ -3473,26 +3493,6 @@
           "price": 301
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kristal Natürel Sızma Zeytinyağı Dolgun Güçlü Lezzet 3…",
-      "url": "https://app.hb.biz/S7IqbUyKBJYm",
-      "price": 742,
-      "image_url": "https://cdn4.telesco.pe/file/irMZPbmoEt4CCkU6LPr2Dimxrrx1NJ2_wMkL5fTBJj46eaT37xDvOJ-xNv2It-wetZw0ccObbTxTUxrujYlbErXQtXx14JDEm9F59D4cAEnP6EpFktyQ_8hjzFfdRPMFECqJgvmUPqDQcMZa6QkCO_wBk7OcPucmYLRBPyMzMQl_1JnZhfC-dOzTfFkzXqi8brhI_QQ8ZdpmuNmdIDr5YIfBIehmv9R6-YBGA1kdvyyFcLRlddYgur4hdj1nD7wZsMJzPfBYe7xc95oI1PnS7WxgKXnglG7VRBge1URqM1YecadsPrKPHdc7cKtReqAya4_tdM_UZP6DhjMBC0ypQA.jpg",
-      "posted_at": "2026-12-22T10:55:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T10:55:44.540Z",
-      "coupon": {
-        "code": "YUMMY150",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T10:55:47.556Z",
-          "price": 742
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3630,7 +3630,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:01:26.502Z"
+      "added_at": "2026-12-23T14:05:46.653Z"
     },
     {
       "store": "AMAZON",
@@ -3662,7 +3662,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:01:26.502Z"
+      "added_at": "2026-12-23T14:05:46.653Z"
     },
     {
       "store": "Hepsiburada",
