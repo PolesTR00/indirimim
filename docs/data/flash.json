@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T12:11:02.157Z",
+  "updated_at": "2026-12-23T12:15:55.740Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Duru Yoğun Onarım ve Nemlendirici Saç Kremi",
+      "url": "https://www.amazon.com.tr/dp/B0G5H9VVCS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66.32,
+      "image_url": "https://cdn4.telesco.pe/file/BdD-pHjEawvaxTqdrBTNm88SI7XYbxmJD18LpG2p9OKeOKjfG7ijASwpT_rKLFXBTcBZW7zQN8zljmGoWNQWTEUIQFn_YUxz7pw0HBrYVhcOfdTW356bll8w6iJD24pnTHcSuTwIetgAsCOe0sSwh-WDsQhca8a1HH87OX1VtaqC3DfAm4PQEfw0-h2NV0NRrHU7E2jCmLfC7_A7gdTFG3kH86nzb3QMPva0TmYivtNrL3-La2RZORsi6JlnSCGr0UmfO8NLiLBSNnOIo0OpiMxdjf7K36icRu2xSRoaPhO31TypKTfCbThCIaAOYwLCWR8AP-t4jEwLBAqI2NKnYQ.jpg",
+      "posted_at": "2026-12-23T12:12:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T12:15:52.719Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T12:15:55.732Z",
+          "price": 66.32
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KARACA BİOGRANİT LENA 7 PARÇA TENCERE SETİ",
@@ -3465,23 +3482,6 @@
           "price": 269
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Vienev Beyaz Serigrafi Etiketli 24Lü Peggy Kare Erzak…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222131327-585e4024",
-      "price": 219,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222131327-585e4024-k.jpg",
-      "posted_at": "2026-12-22T13:13:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T10:15:44.160Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T10:15:54.658Z",
-          "price": 219
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3619,7 +3619,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T12:10:55.773Z"
+      "added_at": "2026-12-23T12:15:49.439Z"
     },
     {
       "store": "AMAZON",
@@ -3651,7 +3651,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T12:10:55.773Z"
+      "added_at": "2026-12-23T12:15:49.439Z"
     },
     {
       "store": "Hepsiburada",
