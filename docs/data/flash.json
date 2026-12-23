@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T09:01:26.724Z",
+  "updated_at": "2026-12-23T09:05:48.217Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Fellas Choco",
+      "url": "https://sl.n11.com/n/vECa0Vq",
+      "price": 256,
+      "image_url": "https://cdn4.telesco.pe/file/dCtOwXSYN__Ka1D6N6bM3kP8p08Ueb1Um5ZvMDv70wpS2iWKQOWOsoeQMsU9UoxlXHUWzTyCDJmqOD6P0JaQP_uKpdILaSSmgtsgVVegyS3kfJtIsHfYFif0JlQMTpc8J47PMjGGhiwdut4S7AVZW9uU_dCIzhvxp1pItj3FXdLYHOcvtvyEleymrnIWKKNjHubcUEhn0I4kTGaWJNNzuxgrP_UphLtePtYXUX-QcC3iaeUZtx2hexBJL3lgTekR01KHpIniayKUWbnkJDG2IVVMqj0VDYx-FRDomX_9IwnPpcxuqnKC5YUynx43gqH3_cyw4bLiFHk0XPYnV59Piw.jpg",
+      "posted_at": "2026-12-23T09:02:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T09:05:45.196Z",
+      "coupon": {
+        "code": null,
+        "text": "sayfadaki 500 TL kupon ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T09:05:48.210Z",
+          "price": 256
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
@@ -3488,26 +3508,6 @@
           "price": 507
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Asperox Sparx Bulaşık Makinesi Tableti 60'lı",
-      "url": "https://app.hb.biz/1JxLTP7a4XrE",
-      "price": 209,
-      "image_url": "https://cdn4.telesco.pe/file/IRGP4ZTZ0Fgx-gvoIG3UMD09_2mFDt4OogzXqy2eMlbM5DsEbRHhdcQzgnA1NF616ee7fpl4UKj5l9YcIslJ9Xx6j-hOW4Mqum25_koQv9AWq8kBn9BWJiDLO4_13T0XJ5OOlVyHiI6zgeyMJqX0CGt1MrFWhK-VuuFB4E95qIaVbtdZOEOsT-rTeNVsLJRkKof6oHgWjK90BtTflu_2KlP5rH63v9kNFBVT5B6Y8uupykBKIBVjf5qPha9dQda6O5gQi8hhaNQ2CCYO2I2MPKd1NJuNW6EDv443uJoqU-Ftu-XMThWie6J1VUZ2GjxRr7RTVKfqzxipuIL2dzAdgA.jpg",
-      "posted_at": "2026-12-22T07:25:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:31:29.550Z",
-      "coupon": {
-        "code": "IHTIYAC100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T07:31:32.562Z",
-          "price": 209
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3637,7 +3637,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:01:20.288Z"
+      "added_at": "2026-12-23T09:05:41.900Z"
     },
     {
       "store": "Amazon",
@@ -3645,7 +3645,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:01:20.288Z"
+      "added_at": "2026-12-23T09:05:41.900Z"
     },
     {
       "store": "AMAZON",
@@ -3677,7 +3677,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:01:20.288Z"
+      "added_at": "2026-12-23T09:05:41.900Z"
     },
     {
       "store": "Hepsiburada",
