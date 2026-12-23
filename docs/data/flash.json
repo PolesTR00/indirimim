@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T11:16:14.517Z",
+  "updated_at": "2026-12-23T11:20:55.358Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KARACA BİOGRANİT LENA 7 PARÇA TENCERE SETİ",
+      "url": "https://www.amazon.com.tr/dp/B0CM6GRFH8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3750,
+      "image_url": "https://cdn4.telesco.pe/file/OFgfuvQ86-ANccdGSvUXWudXWcr9iIx_Ta4sn9wRk9K5IU0S9DdXkwxEu6-LWjfD7qE3zIU0RRB6yE9CA1zOQEHju8OfW-pSV2RZ14sDcY0WurkjMZLLOrx6myCtFzTfHkON8Ehzgn0M_ak4adZyPwOTznIBnUnnPnv5qWklg3aZS7BOJ-iaU3a6rbgPSPorV8Xm0zVe2n4f6JrCHizudR3AyaX9lHLV34pKCUqj1eYPZyiGDPfishdRoc8K5p_0mv4uce8hNBgxyQwWDmDQVFrv0hUlSva8i9ih9Vn3N6dHtmQ4LdfsiJ79qPcNctLYvIfbQvwVtVX3QLbR25c6Ig.jpg",
+      "posted_at": "2026-12-23T11:16:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T11:20:52.342Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T11:20:55.353Z",
+          "price": 3750
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Persil Expert Toz Çamaşır Deterjanı Vernel Gülün…",
@@ -3465,26 +3482,6 @@
           "price": 219
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Toshiba Canvio Partner 2 TB taşınabilir 2",
-      "url": "https://www.amazon.com.tr/dp/B0BGXZRKQN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4499,
-      "image_url": "https://cdn4.telesco.pe/file/SgG8S4CItpYndemMDjhfn24XMa2SdLvk0d8kzEVU-v9lpoXgQLgySTmL4XN1El9NVUGeI7DABlFICz_eBWb204I9VxAX_bWMW9YvPyTSPScf0fT72dUgCOGIzVOXQB4p5j7KGNcZJVA-caDoMVhx2UiQ7GTdF7UqO8BKbSX7caxOzGK6NUTnjPcKDI9yTEweiZ8dWIzfr_m750owLEE6_3BhDRoIYI-B1KBDtV1kz7Ivphnu8CwOKJL4G8Sk-yyCERuWaIyCyQZJi9iy3sVcJnoj6Ydr61h8yfK47SAllJOO_T_MjIs9bhRSXuhxJBbmRA1W8uPPeusJddMWL7Kb1g.jpg",
-      "posted_at": "2026-12-21T17:02:23+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-22T10:10:26.931Z",
-      "coupon": {
-        "code": "YILDIZ1000",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T10:10:35.512Z",
-          "price": 4499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3622,7 +3619,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T11:16:08.141Z"
+      "added_at": "2026-12-23T11:20:48.883Z"
     },
     {
       "store": "AMAZON",
@@ -3654,7 +3651,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T11:16:08.141Z"
+      "added_at": "2026-12-23T11:20:48.883Z"
     },
     {
       "store": "Hepsiburada",
