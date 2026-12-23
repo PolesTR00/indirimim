@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T10:10:56.436Z",
+  "updated_at": "2026-12-23T10:15:57.799Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Baby Turco Islak Havlu 12x90'lı",
+      "url": "https://app.hb.biz/u1JwSgBppuFW",
+      "price": 298,
+      "image_url": "https://cdn4.telesco.pe/file/cCH64b8jATIMrwr9-d7OG-wWlU_DO8FeAuNlBRnH9USBgf5jv2vMOA-63UW6Q8ZSuBnxNMOgA68ryBiN0MVIDm_Rcv6PW13M8d-nJ1K4WwOkX1gClRY0ZeTzARTtCvVplfJ7L-jcjqMZTJae2jRmnRS--DczMHVQvzspgMc_A04MHelHLbCHgEjFnTOhDgzh92ihHZs3UuXAlsetsW7RZG5dhpTrrn9pNtIs5DlKB3O5I1MLBbv24qTkhyqKl--Y0VKIOzo3oMI1hAAsaa2Rb7-IOE-DED62KiG1A55OT3jKGOFla0MmlLxPI4RyTR1RDUjpsbrfv-N3w9E-yuHD5A.jpg",
+      "posted_at": "2026-12-23T10:14:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T10:15:54.781Z",
+      "coupon": {
+        "code": "CLEAN100",
+        "text": "kullanın Hepsiburada (Satıcı : defnebebek)"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T10:15:57.793Z",
+          "price": 298
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch AdvancedImpact 18 Baretool Akülü Darbeli Vidalama",
@@ -3490,23 +3510,6 @@
           "price": 84.6
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Parfumia Konsantre Yumuşatıcı Romantik…",
-      "url": "https://www.amazon.com.tr/dp/B07N195MWD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84.6,
-      "image_url": "https://cdn4.telesco.pe/file/nmkkyk4xk2Zca8sMZefqlK8rk3lf1x29vipuBouDLQ3Se91bk4QsQJRO-kcm_lhT_0BDh9iLq-wdUWYJxy7lHCkZnb2Elx9ak7wxoeVFL9pOaPwlB2n0miGdjotMofY-yfy-p0uPWBhRxMryLx_RWjF_-OvbKi5R-5GgMlEDy5DIlQRY2sJItSyeXjVKrLoEOwAKQpjWpzIqdMBHrIPxD-vIx52Jc6A44g-fsAjBdafpewLahtRGcN-MUYgBXf_rxI23MLQJog5tYOjubPam4py3cvAqGuFT4ROqlqZvry1H4F6SdIQ20RKrWVUXXDu3a_N9J9kRI2LCRBMkCD9hsg.jpg",
-      "posted_at": "2026-12-22T09:22:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T09:25:43.666Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T09:25:46.681Z",
-          "price": 84.6
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3644,7 +3647,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:10:50.125Z"
+      "added_at": "2026-12-23T10:15:51.441Z"
     },
     {
       "store": "AMAZON",
@@ -3676,7 +3679,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T10:10:50.125Z"
+      "added_at": "2026-12-23T10:15:51.441Z"
     },
     {
       "store": "Hepsiburada",
