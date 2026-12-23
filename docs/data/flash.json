@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-23T05:56:08.613Z",
+  "updated_at": "2026-12-23T06:01:18.366Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mmetalic Siyah-Lacivert-Antrasit Kadın Mevsimlik Salaş…",
+      "url": "https://app.hb.biz/RiCm7Bgisoky",
+      "price": 682,
+      "image_url": "https://cdn4.telesco.pe/file/Sz6TNvjSqoJvqF3l9a2i9pg0mfl8quMlfkCWJVQJCiT1eFoTUDw7_-1Aw-H8wkmsmufAoqv89DUpMmm3a5zTVyuyd08UxjiZUsTpjliYeZC1L7CluxU8BJ3WhZD8KVbXXpbH3rWxX3GEyOhjKLR7jonr5ZKDIuXHohxkon6dPzBBMHyTU66NTkTpxrBcu6A4kBqqbvOxFWYARuOnKTOB324gaa9x-b1trB9YOlLuTPWM5fvsv_TQ0oiQDC5y6DlxDoTDw01ACJ3MN3V1esu-PBrGGk8vCrbwrxPJLT3S216Kbo1cxYG1up121r4UHZt-fuiXWfgSD3fPwwWqtkMxzA.jpg",
+      "posted_at": "2026-12-23T05:56:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T06:01:15.345Z",
+      "coupon": {
+        "code": "METALIC400",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T06:01:18.360Z",
+          "price": 682
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Converse CHUCK TAYLOR ALL STAR LIFT HI Spor…",
+      "url": "https://www.amazon.com.tr/dp/B07BT4C2DX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1550.64,
+      "image_url": "https://cdn4.telesco.pe/file/RRQ8ig9NKeQJZV95NI0XLwJLPBlavT06USnKKsvcVPl_02E0s9lFQ2C6vbjmYTvPQZ5-zmiMe_G9eo2Hu3A6nGr_f_PNdw4gLWMTmMrjJRSsoWaBiPbmsorH7B-BkErQ8wBXhI7unHACyajg7172Lw1KA8I_qbqLxOg6lPRMSQcxUmE2MTvFyAaVf4cJVYh3WoFUnDysJ8Hj6VOcaExQzujVVzUSF6_8sQzX4OwYt_pHzGyYFNNKrmGiFLxyUoAjJCgcYfoNDNbF23Mwlsrgs4PoLgh-vzty-LmWhj9oJYhJymTwxQNCue051S3Hrft4rRt8rJJk_sE22H94Zn5Cwg.jpg",
+      "posted_at": "2026-12-23T05:59:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T06:01:15.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T06:01:18.360Z",
+          "price": 1550.64
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Metaquartz Aksesuar Siyah-beyaz",
@@ -437,7 +474,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/gD9yDiJViE0yd9KjVPabktJSMXYcJ_as_E7BWc2fhQTVlgcHTuK6JOZHLcwfwA7rNOgEHrxa9LgEfDsx6s1HBJnlrMDrQrp_Nd-o7bLzUTZpEjNYDj1DhqgwIDf3_cqEWXW3Opooy4-mpsglz0YfOzITskbHuMsgrumnL_8wW0bH77eK4Ff1NMoxiHVpDmSPc_abWSR-zXQUi8ZAl4K9PQ1kChXT3OO0XFex0Bc09VfDhC5fgCtMTZO3vURXl1Zb79bLoQGtTw6f6rxZov2pDghyWJF6y0Gs0J0jNVEZC-AfghJnSq_LxF9Fa15EfOprOzuMKhAcCZpRFQ04r9P9Vg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Rpol4J8palkXJ7uGczsmWHs9ldSVj9kq4LfekA5o6HDARaJD72kNsD7Sw_prKD2W44Bb8fZQH6j5dkcwqe9PxKeS7jcxKgNJWxWfD1qYxQCRYav1vi3S5lPyotQmDZPArSYX10cFGATJU0KUVvoRC60L3K6ac4rUG2dDDtG5JvmvoTsS0hhz0zVzpwzvUnYREI6ahHgRH4ldkYgNJZTBW6RnXDKQvLGV9orowRoI-34kn4baOxsKfkqQBLHQVsoMUOis6rRXEsE0CTL7XlZE0iHYNIdmOucDkT7MiyxPLNGa7RMXfqkUk0Z8PBBAWQLoUsW1quUqe__f8zuI9rdxPA.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3459,40 +3496,6 @@
           "price": 59.27
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ritter Whole Hazelnuts 100Gr.",
-      "url": "https://www.amazon.com.tr/dp/B06XCWLD8R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 220,
-      "image_url": "https://cdn4.telesco.pe/file/jeKSxF1MMYoug8iO7hHBHmreDXjR_TYy6lmoJ8ehmSg6JWjkPLhjCUl019cIJUS8KuN2O_j_KdSVqhVcvWJFOAw4YGyfubviVDQ-3KT8RhWxma-jTd2Tl7f9ER0nCDeLTsaqg-DfD3PuZVMeVSRSZm8ijMILyOqbo2BxFKKyOldKO0nBZzpWqYUzLnG7siv_6raz5eTI4u3XPpemMFN9ydanXBtVIVjxifTxt1KUXKKahVPh4__OOorFzUXabRVqKFiKuh9mEeSUhLKmt-t3MBDnqpgeSAEpYruQyBV-iJNS_ghuSGdIgRn-Z6Ef2ziNovHW5Be1QwMWe-Atjik_tg.jpg",
-      "posted_at": "2026-12-22T06:30:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:31:05.961Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T06:31:08.969Z",
-          "price": 220
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Hanımeller Tuzlu Karma Kurabiye",
-      "url": "https://www.amazon.com.tr/dp/B0736J9VKD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 27.97,
-      "image_url": "https://cdn4.telesco.pe/file/tNjCPSapBSpA1K39USA-7KZgk4jR_H1uSpeaEj4msDvdce9PJ1-tz8jtwGxD1bUrz01UgiIAh8Pg9rsRv317qnPKblKR3m9x3lYp_fRZBmq6j8_aeZB26ZM_P2-bNVtMNfSJAfHzwJqOnLCnLNXOJDn9dauHesc-4c6CVptVt92BLKC97qh8Y6Ef2KTjPlmW4OCr83t_oTfpikHK-rp4pe2AZFYodnoa7TsEBSA76vopvumGiWdgXQw6XvpJd5bmHSM8taGcJzTXPInbHVKcqmUmmyiBsvN-fIpDjTpC2P0Y4xH2koos5_68H3PdZnN1v6Jlg5sm7pPokD24jWt_lw.jpg",
-      "posted_at": "2026-12-22T06:22:01+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T06:25:44.062Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T06:25:47.078Z",
-          "price": 27.97
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3638,7 +3641,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T05:56:02.101Z"
+      "added_at": "2026-12-23T06:01:12.026Z"
     },
     {
       "store": "Amazon",
@@ -3646,7 +3649,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T05:56:02.101Z"
+      "added_at": "2026-12-23T06:01:12.026Z"
     },
     {
       "store": "AMAZON",
@@ -3678,7 +3681,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T05:56:02.101Z"
+      "added_at": "2026-12-23T06:01:12.026Z"
     },
     {
       "store": "Hepsiburada",
