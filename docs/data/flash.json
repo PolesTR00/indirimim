@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-23T14:26:10.653Z",
+  "updated_at": "2026-12-23T14:31:11.974Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nescafé Gold Filtre Kahve",
+      "url": "https://www.amazon.com.tr/dp/B09Y41MBSD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 124,
+      "image_url": "https://cdn4.telesco.pe/file/kLnOLPcoGHPwsSVztnGr18piH2OG8qA_GI-ZtT4g7XTeo_GH1WefDsagEupPom6F2Pu-XqhZ5ncWSuYogXzxej32F-CIpGeKlvqWGIUuVQ0E5xtdSqBLDYamE6WoNeaLFY97CMbiO9uC_rTG7V6PEzz2B21DWfHT84iZoCxgSr_7Gdk9wxS-MmRe5DLt2_jZA69JSekgfJPYYkT6WkDdvil0lCgpDFIz28Q4G_8x1AJVxc16HJZBmRDpoCxBe9hpDnCaBVeKd4xQJILLrPtSty3SB8GcHSlucLX4h-nddMeoJZMSYB8aR6nn6GNXE5Lj7_85OyTzqr5zFTr6eYe_xA.jpg",
+      "posted_at": "2026-12-23T14:26:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T14:31:08.954Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:31:11.967Z",
+          "price": 124
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nescafe Xpress Original 1 L",
+      "url": "https://www.amazon.com.tr/dp/B0FFF8QMGL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 113,
+      "image_url": "https://cdn4.telesco.pe/file/SpVHfsLz3eU4eD1rduehpkCu-z6eNln3yovYEh5QH-aMLI6SlagNtRxExmX6WuquxYWmUYp8n-EFnh3vlvzXCK-HV4GWFOpMVuIT3ERXedFPtTi4pGUhkbCiW8Z13QkfgDrzOgSY-xC5mvB4TqWt6m78F9AEg1Mh0-hkm8dxQrXC6Wraw41-uw3kC2tqTTVJk7rnIUsCSEGkIoLedQTIpCEmby3a3P_jey3f6kaTRk-Y2uSSV27t9Z0kF--3B33i-2jtXAKxN2pgeEHQl_AzkQPl32wlRVXOR1m8pQQJi8AhOjtIkwyQWHDDZIRy9zObHCGWdb9qhDzyNtE4xt8uUA.jpg",
+      "posted_at": "2026-12-23T14:28:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T14:31:08.954Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:31:11.967Z",
+          "price": 113
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nescafé Gold Filtre Kahve",
+      "url": "https://www.amazon.com.tr/dp/B09Y41MBSD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 124,
+      "image_url": "https://cdn4.telesco.pe/file/cfQfbs-WwMu3XDEHBAcGf51Rd3casseek5TDoCng2087MxjXQc0WmfTyNyA6purRdbdXPiIrYQTVz3o-2zMbl5poQih03KX4aYJhghlxdZfnGb1CAyiZPy1lsmhDo1CL7DWvB27ra7LE8h90_H1kbs-sYFAUcdDb3TVlIZ05jHeBCV76U4HAeVAbBMr4tBxJLzkfFn0QvEeHoME_JLyMs1GMoCzhTHznRfntOrmPzwQv9hMEF42Aa-bH0YVw3Tn7JEKLg7XVA5HAlwKe987d5iZqEE6_E6jq-QtcR7iV-x-9hZdQLx4a6diVJfl5d83MLzFv8tGXVHqRom0i1lWSMA.jpg",
+      "posted_at": "2026-12-23T14:26:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T14:31:04.916Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-23T14:31:11.967Z",
+          "price": 124
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket",
@@ -3447,52 +3507,6 @@
           "price": 4799
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Mağazasında Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261222144727-9775f9c6",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222144727-9775f9c6-k.jpg",
-      "posted_at": "2026-12-22T14:47:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T11:50:45.157Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Selin Limon Kolonya 900 ml 80° Alkol İçeren…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221205303-2cec8341",
-      "price": 110,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221205303-2cec8341-k.jpg",
-      "posted_at": "2026-12-21T20:53:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T11:40:40.631Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T11:40:51.001Z",
-          "price": 110
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Homie Este Antrasit Gri 5 Parça Pedallı Banyo Seti…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222143539-2a92eee6",
-      "price": 274,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222143539-2a92eee6-k.jpg",
-      "posted_at": "2026-12-22T14:35:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T11:35:50.929Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T11:36:01.733Z",
-          "price": 274
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3662,7 +3676,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:26:03.316Z"
+      "added_at": "2026-12-23T14:31:04.916Z"
     },
     {
       "store": "Hepsiburada",
