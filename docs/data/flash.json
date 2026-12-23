@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T19:20:54.556Z",
+  "updated_at": "2026-12-23T19:26:20.982Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1914,
+      "image_url": "https://cdn4.telesco.pe/file/qTxNUUGiB3kyku5kJ-K-hjVS0kwN6BktP-NIe32bWr8Y4A32wncLXJ8ROL3gpMDCHQPLDm3pfHmd_2utygL5C9KttBlHpJSt3WSNB0hqc1Hv2gu1WI6V6kt8nGarymqu5YqjgpkvzAxiyIAv_J-KsjKu9VDNCTf4dyd__z6HPt_gebVIpt_6FfKJ6LwJiueM7QFJZIHrSw03Di3Z8UFF30OkgXv0MCO7Q59HnshemCRMmjInBW98uPoIZzsLrkIg0Oa0rbv8dbUlbZDYKQ8GSWVcCpGdKrsLSetS0wp1QDUu-0HIRAa8kPYzRWseuSswfQvBEC4S-aJl52tB06XShw.jpg",
+      "posted_at": "2026-12-22T15:13:36+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T19:26:14.143Z",
+      "coupon": {
+        "code": null,
+        "text": "Ürün sayfasındaki kuponu kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T19:26:20.976Z",
+          "price": 1914
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "adidas Samba OG FA24 Kadın Spor Ayakkabı",
@@ -3494,23 +3514,6 @@
           "price": 102
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Bulaşık Deterjanı Misket Limonu 685 Gr",
-      "url": "https://www.amazon.com.tr/dp/B0DJTDGZQ3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39.27,
-      "image_url": "https://cdn4.telesco.pe/file/VI1TyF7TRtJwVNrVVcp_-75cDhGJWmStz0CbTVWm2LhFck0zcPpdvx4Gh-4ZnvCWPueTFq93t2c5-ERFkns10k4UmRFI7eL8QgzMb8MavMiTVrIyQrC4i1yvqS_RovzH4ksgep9EVWwteiOIOdAHdROE3ZufcbfLmAID0YAx0B85tVCY33k_FUmTbSKUzEhfW6zonAHdr6dYFFGWVWZyTOXZqIXN_YwdtysdEwRrW7PgyFY8Au_hkn7mWFw8GPyXYKMIwIPl6xHpR9_jzRlqBhFUudCkpgjE7lzfM6rvou3eF9nvmuvYQkC3zNZ2zQoyGcw2fPFp38ehqyQn8AsMJA.jpg",
-      "posted_at": "2026-12-22T15:14:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T15:15:55.936Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T15:15:58.946Z",
-          "price": 39.27
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3720,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T19:20:46.889Z"
+      "added_at": "2026-12-23T19:26:14.143Z"
     }
   ]
 }
