@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T19:26:20.982Z",
+  "updated_at": "2026-12-23T19:31:08.837Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Adidas Handball Spezial Kadın Spor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261223222422-99528d38",
+      "price": 1731,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223222422-99528d38-k.jpg",
+      "posted_at": "2026-12-23T22:24:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T19:30:56.915Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T19:31:08.833Z",
+          "price": 1731
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
@@ -3497,23 +3514,6 @@
           "price": 83.27
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Yedigün Özel Lezzet Tatlı Portakal Aroması 1.5 Lt 2li…",
-      "url": "https://www.amazon.com.tr/dp/B0FNDTZF9N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 102,
-      "image_url": "https://cdn4.telesco.pe/file/BS1kXqUUaW2Kp3X8qphjPbFos_rjwThulve8SBt8mLwCl4vtwK7mR8yRBtfaaTzG5eYBWliA3cSPWmhJLerVhyjxhgruG8hIELtji8qGNKsGGSyxxU52KGaaWpI_K5nieNtvOefbDdeIaIWCCeaGC8vDiprMOJmppMIYBa-3BJDTamsEqIJNl2Da9AkbyoenlbvvjPrmuYFNFWw49oSNPBes07-7OYhS_M8aFz1F--4IAOcce5qxENjejQ6ItDNZev8h9fO4o1yAe1zgb_pfa8RvX-5T2ucMWCWjkMZKPJhLJhm3GgPkfANpspZIbiPF3hUsn48eioX5UCy63ViIaA.jpg",
-      "posted_at": "2026-12-22T15:14:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T15:15:55.936Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T15:15:58.946Z",
-          "price": 102
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T19:26:14.143Z"
+      "added_at": "2026-12-23T19:31:00.949Z"
     }
   ]
 }
