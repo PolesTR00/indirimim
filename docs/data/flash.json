@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T14:46:39.541Z",
+  "updated_at": "2026-12-23T14:48:25.705Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "REVOX Keratin & Ozone Şampuan 360 ml",
+      "url": "https://www.amazon.com.tr/dp/B0C8LPR7MG?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 199.9,
+      "image_url": "https://cdn4.telesco.pe/file/QYxADgywZI_iQ4v7WvK32GwREZ49Km-ld3kR6gLeYeGJyF04yv3wemXFjFVhWhnTsw08lWXKmsf5BcWxY5FkQsj-3ettfgQt9f1jbP635oxi74CwAs7TXH74vYZj9rRMVjL5oXr-JSLbRPin6QKP_9qUBJQgrhSV5LFub5My4ZWahUse8xKSVnCydBar66K1sRpswTsHX7Zrgspa9kza6fa_CVYVXy9BI_uBD-00xNqTBqGMLsHCRsR-seUr7Z4b_WNa1UKWfkTo3IQe1pvTmIZHuxHcDI51G17jUA4H3N9fmdBlTfXZ0Xepu7P5rcWxz7qzsshsNa4I68m_SJIh9g.jpg",
+      "posted_at": "2026-12-23T14:47:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T14:48:22.693Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T14:48:25.701Z",
+          "price": 199.9
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Shark NeverChange5 Compact Pro Hava Temizleyici",
@@ -3502,23 +3519,6 @@
           "price": 4240
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "V-FIT by Voit Origami Compact Koşu Bandı Ev Tipi…",
-      "url": "https://yakaladin.com/firsat.php?id=20261221211219-0f6ee8e2",
-      "price": 4240,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261221211219-0f6ee8e2-k.jpg",
-      "posted_at": "2026-12-21T21:12:19+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T12:15:44.692Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T12:15:55.294Z",
-          "price": 4240
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3728,7 +3728,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:46:32.956Z"
+      "added_at": "2026-12-23T14:48:19.369Z"
     }
   ]
 }
