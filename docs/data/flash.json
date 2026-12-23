@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T07:05:51.124Z",
+  "updated_at": "2026-12-23T07:11:31.610Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Fellas Fıstık Ezmesi Deneme Paketi",
+      "url": "https://app.hb.biz/9sFx0XI0iLxw",
+      "price": 319,
+      "image_url": "https://cdn4.telesco.pe/file/ULvUhTOo1jx76jCnnj50MEfzpN4bmm1PoQ21ZoXaYtDhyxdMNh9Uq0ZYEmU8aqBDvORvbmxgdB368usuEjupNtrTTAPRtE7FLGCNGql4ZNdDKE7-bwQ9ONqIH6sNg3R9gipgQEDaQKLjcg7wDA7KOESiM5LCvezycscvdna1P0xvBIIWQRZCoVIzbweuP_H-wMP7slhT9b7H25Rd05J-c1dBulfen5yclZZ_YvYm687fuHsdbEzR5B-SBqo_Bt4LKYZaRrYWE2JAPPmSk8XKfKoCBuRW0Uu_86B4s9L_uiWNL3vEcC4HWl4b3KwAtRl1Sc4Ca2ZrndFs3BjtAvomOw.jpg",
+      "posted_at": "2026-12-23T07:08:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-23T07:11:28.593Z",
+      "coupon": {
+        "code": "ACIKTIK100",
+        "text": "kullanın Hepsiburada (Satıcı : Fellas)"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T07:11:31.605Z",
+          "price": 319
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası Çok Kavrulmuş Türk Kahvesi Çekirdek 1 Kg.",
@@ -545,7 +565,7 @@
       "title": "Papia Egzotik Tuvalet Kağıdı 32 Rulo",
       "url": "https://app.hb.biz/xyv1vogqcfnb",
       "price": 241,
-      "image_url": "https://cdn4.telesco.pe/file/eQHePja-WP-nSPOO04w9Kj9gm26vaYQMSMO6fRnadtUAeJVtM6vVA10fDM2xJEGh7yk0ggId5SnniERM34wmCRsMkToymcI4Vys9gbE8vY-4634WHlLOSBcj7mMZI4iA4EnvSkJTfeIjU8CHOG6ZHj7-ipfEswQI00FIRKHJa8uRD_pWC8LCQmUuD85rqOeEMr87-DrY4XdHvAOWlcfvBKz1M80SRxxt59qyvTJ-ceO51wEQ0W_j0TSzmmdBv9c9fkCg0PwcBhCw7yrPP_RuDU9NNBxhumdFYPke53Dri8oarpQTkbXCY8Xtyur13pOl2ry7GUmA5zKQsOFjSZgxEQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/H0BdQpiBVVCr0AlPvnBNFwMClNVZQZTis46ir2NvyRlNWGEAw-DNjkQzyLUnRyqwVrNI9yrh7BHVC-XkQXfJvmqq60Cc2wdcdnqOKu464ha33OHeARl4l9rPOode9lWju2V5-favSqc3MGOz-lCvX_9LdcRARjmsRK0lEeH77pywhE_OhgYnGUfMmzLpIE0EybcN8ATJq0q15w5FCUJSw64DCt2y5DVovuacGXbiextCIjVg_iRfm4baVCT_UVE9T4cbwYNhSySFZD7OTgfMvho9i4oKm3RkN-mxB-MnOp-Y3kB0cZx0eBWfenyhePtYwjVW5fp4UrvGNXCgK3U5eA.jpg",
       "posted_at": "2026-12-22T17:01:56+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-22T17:05:43.930Z",
@@ -3479,23 +3499,6 @@
           "price": 14065
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Emsan Biogranit White Stone 7 Parça Tencere ve Tava…",
-      "url": "https://ty.gl/h5zunftldf5x5",
-      "price": 1999,
-      "image_url": "https://cdn4.telesco.pe/file/hMQG2ovwvJjwlJ-jKN8M9BYxjKaFXalmxKZPRAPfhJf2oGhTQv0WusQBj9xBc1MK6zWKSyvAL__Wh35tmyW45REIbK9cg66DllK2gCa0rYQYA6uVRAJKwu_b6E3Ma7i_JyHd5iwwN2i6tNuZjQFHiQnL_yBl4CqHEI8gJ4KNrzGkSUgM6QiLtAsgAj0pk8JCl80ZvnZGUyNzOvP3yTmvX4YVm1eGTOLhhjBACVinakjU1z37U9bfqUr-K3n4ryDfEjWHMKzXXxv2KIavKQnWapGCOBQ9Di6fPY2-6qcHTxYFIzWcSKIlNYlX7NnjmMqJEZqE0Is4tv0wbUsRxUyngw.jpg",
-      "posted_at": "2026-12-22T06:58:44+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T07:01:17.946Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T07:01:20.960Z",
-          "price": 1999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3641,7 +3644,7 @@
       "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:05:44.789Z"
+      "added_at": "2026-12-23T07:11:25.046Z"
     },
     {
       "store": "Amazon",
@@ -3649,7 +3652,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:05:44.789Z"
+      "added_at": "2026-12-23T07:11:25.046Z"
     },
     {
       "store": "AMAZON",
@@ -3681,7 +3684,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T07:05:44.789Z"
+      "added_at": "2026-12-23T07:11:25.046Z"
     },
     {
       "store": "Hepsiburada",
