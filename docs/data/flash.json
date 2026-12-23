@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T15:10:53.454Z",
+  "updated_at": "2026-12-23T15:15:55.170Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Şımart katya Ü Akıllı Robot Süpürge 15000PA Otomatik…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223181533-8182f679",
+      "price": 24399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223181533-8182f679-k.jpg",
+      "posted_at": "2026-12-23T18:15:33+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T15:15:44.580Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T15:15:55.165Z",
+          "price": 24399
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
@@ -3497,23 +3514,6 @@
           "price": 74
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ve-Ge 6'lı Şeffaf Fil Koli Bandı 45 x 40 cm Paketleme…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222155805-c76caeca",
-      "price": 41,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222155805-c76caeca-k.jpg",
-      "posted_at": "2026-12-22T15:58:05+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T13:01:10.099Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T13:01:20.428Z",
-          "price": 41
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3723,7 +3723,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T15:10:46.734Z"
+      "added_at": "2026-12-23T15:15:48.664Z"
     }
   ]
 }
