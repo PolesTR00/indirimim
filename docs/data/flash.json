@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-23T13:55:22.036Z",
+  "updated_at": "2026-12-23T13:56:05.700Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su",
+      "url": "https://yakaladin.com/firsat.php?id=20261223165548-a80dde22",
+      "price": 7,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223165548-a80dde22-k.jpg",
+      "posted_at": "2026-12-23T16:55:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-23T13:55:55.503Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-23T13:56:05.693Z",
+          "price": 7
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "SÜVARİ Siyah Slim Dolum Mont",
@@ -3476,23 +3493,6 @@
           "price": 742
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kristal Natürel Sızma Zeytinyağı Dolgun Güçlü Lezzet 3…",
-      "url": "https://yakaladin.com/firsat.php?id=20261222135457-a2998866",
-      "price": 742,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261222135457-a2998866-k.jpg",
-      "posted_at": "2026-12-22T13:54:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-22T10:55:37.201Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-22T10:55:47.556Z",
-          "price": 742
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3630,7 +3630,7 @@
       "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T13:55:15.704Z"
+      "added_at": "2026-12-23T13:55:59.306Z"
     },
     {
       "store": "AMAZON",
@@ -3662,7 +3662,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T13:55:15.704Z"
+      "added_at": "2026-12-23T13:55:59.306Z"
     },
     {
       "store": "Hepsiburada",
