@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-23T16:27:41.857Z",
+  "updated_at": "2026-12-23T16:31:13.710Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Homend Ironpower 1164H Buharlı Ütü",
+      "url": "https://app.hb.biz/k1abp87cImFz",
+      "price": 724,
+      "image_url": "https://cdn4.telesco.pe/file/GMAZSxd7r08xP01xLJX6gqG9NKLOgRsjiFpDT38mXU3AG_Jtxv_vGTfzLMB5U40C846w_tRtMs_8y8QXTiD24nZk0dWWAf5WuAUQRvRKWH0WwRUpFn6ugJ1uTmToTgQtrNpl_nvd_B9FpsAZwe-yTUUX31oJpAR45wGNmSKuuFk69Ew-0UAHVtDFXeunfLjRGuGMQK8edQNGWYGAFa1xtZOrKEMLCe3fZFMcEkjl665QS-y88VtuStXHjdR2AY1pxikgYDJRYSYZKMD4VwQGmfBy0wrEEEyCA3TuBIL0BkiAHqIDPeazFWnBklDpG20neFeQbgfkZuRfQPBqRchmrQ.jpg",
+      "posted_at": "2026-12-23T16:29:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-23T16:31:07.201Z",
+      "coupon": {
+        "code": "GELDİ75",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-23T16:31:13.705Z",
+          "price": 724
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Robot Vacuum H50 Beyaz Akıllı Robot Süpürge + Paspas",
@@ -3491,26 +3511,6 @@
           "price": 280
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fellas Meyve Bar Karma Kutu",
-      "url": "https://app.hb.biz/dtYpQRdh8QzY",
-      "price": 259,
-      "image_url": "https://cdn4.telesco.pe/file/oiVt7Gm9ZAW9WnZWLNFzpVmlfuxoZbr3x0_-SudDugqoh3eurWxWSEpArkF8lgRqVsd_1T07vrkeqhZ-S22Sr-igmfLPeqrIeId0oQtvjLoihXOnaPcpJ-OEfvAPo9kP-5PHUHOY5m7-K7CdCobNxuYlIPwDCQiaBdtl5HTsIqkF4xRiPOoZG-HrkRxSxsjo5-quTfbQTdx9bnovRPdqmWpjdM7tdX_vfAzbLQIsEw-3y4-o3SakyfvE9_ko38fW7_DyldkdecxT6Uq6NtM8hU-zCLG-tDMVyIZH6sT_DTmfMpPPezK0c0XrFzNOd16SdVtxVByagnWMc5gLbK6n7A.jpg",
-      "posted_at": "2026-12-22T13:55:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T14:01:50.984Z",
-      "coupon": {
-        "code": "YERİM100",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-22T14:01:53.996Z",
-          "price": 259
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3720,7 +3720,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T16:27:35.489Z"
+      "added_at": "2026-12-23T16:31:07.201Z"
     }
   ]
 }
