@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T10:10:55.739Z",
+  "updated_at": "2026-12-24T10:16:19.234Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bref Power Active Okyanus Kokulu 3'lü Klozet Bloğu 3 x…",
+      "url": "https://www.amazon.com.tr/dp/B06W2LNDTN?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 110,
+      "image_url": "https://cdn4.telesco.pe/file/HeA7LpCNSDeR2Nh2KZdtSdpeEwMSWGcxQR7rZNzUyIIsh62maTZpipkAy23G5DDhFaJDPAgNCJjnnwh47uncD9zwdd6f6xlod6_uA3PwfDnvvlrq73R5XQ5CycwYZQFaQyAbRLcrh-Z040jeEfaGtKnsRmcY0r2o8uycIfgrixp7Rzqdgni6sD7dzFRo5VOoVFL_tdRWRprlD6l2Ks3zxe8ZwyoOvXmcmE7DwmGTsna-5yTEZdQRwcGzOPEEf1feVZAwNd8riWSTmf3KQqKJIi300OFPirDaqKn3Jg9-yyMDzzpcShqGr44Dn-q3xMH_3l9TcQi683sf_288jAtpWw.jpg",
+      "posted_at": "2026-12-23T10:58:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T10:16:12.884Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T10:16:19.229Z",
+          "price": 110
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Persil Toz Sık Yıkananlar Çamaşır Deterjanı 9 Kilogram…",
@@ -3457,29 +3474,9 @@
           "price": 49.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Persil Toz Sık Yıkananlar Çamaşır Deterjanı 9 Kilogram…",
-      "url": "https://www.amazon.com.tr/dp/B0F19BVWHP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/Sy4FPSYRKt6I4yDID7cHo0ojwTP7KQaaywy0NXhHSn3EfNhrfhE9VMyBrSv4alvrY7X7nqsESHjJcnwgRu9pgfCDCcgvHFhM5tzZTwYtjQbTyrcPZvR-H6sg9TocTh3CojnMBCq26lUxFq3DOrPHbo0I-2CRhgr9zUg-SK13Hj_-JtBem4MMuEmiRMgz_ogg1HFqnemYY1b3YHYTpi_wyUH5oAC8lxVp26WpU-jnFG1A-ZVWNF5fSb-EVcoA82zjMzDQ8Iw7GUjtAP4tLJe85s41qRrqXU_qmGrInAdQXUOHQcV-4A3mI8nurpzWpcXcyxfESuBdrd91L0lGCfzYjw.jpg",
-      "posted_at": "2026-12-23T10:58:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T11:01:19.834Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "KOS1000",
-      "text": "Amazon Alışverişlerinizde Geçerli 10.000 TL'ye 1.000 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T10:15:52.567Z"
-    },
     {
       "store": "Amazon",
       "code": "PAZAR1000",
@@ -3662,7 +3659,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T10:10:49.405Z"
+      "added_at": "2026-12-24T10:16:12.884Z"
     },
     {
       "store": "Hepsiburada",
@@ -3670,7 +3667,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T10:10:52.719Z"
+      "added_at": "2026-12-24T10:16:16.218Z"
     },
     {
       "store": "Hepsiburada",
@@ -3678,7 +3675,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T10:10:52.719Z"
+      "added_at": "2026-12-24T10:16:16.218Z"
     },
     {
       "store": "AMAZON",
@@ -3686,7 +3683,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T10:10:52.719Z"
+      "added_at": "2026-12-24T10:16:16.218Z"
     }
   ]
 }
