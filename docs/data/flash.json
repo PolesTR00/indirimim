@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-24T12:36:28.376Z",
+  "updated_at": "2026-12-24T12:41:03.673Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Arzum AR1188-0200 Crust Mıx Joy Stand Mikser",
+      "url": "https://publicis.link/tek-4290-8g8zalz",
+      "price": 3999,
+      "image_url": "https://cdn4.telesco.pe/file/CJrBdYeAJFvy_oF7mQQejsgQg-icFU-Ikr5qSRBMHjLixYjkHYIM_KSxAB9X1aFn523zEWZ1pioYQm0F3nwesehSEFxzEem4hbq1kNq20Pg2J0Ionhu9ExdXcJ3JHuDT4eLdcCk40U3YxdhTbtR2gav7jo_cM0NqiX9uAM8lajQLMp8AK3DagGyLBOeN5S5vZlE6pIp9eGvPMrT8hZNAk0gDB0k4l1DunXiRlIQOShDa_qX0wT0mSNpHFPjN-qQwoATfYtJfPcRZ2wQfyp6tF0xVzywSJFLtlLilbBOOmVA8C0BQUp5hJ6VL1Ch6QFsfQ-DSMo597wmuGO00TwY9KQ.jpg",
+      "posted_at": "2026-12-24T12:37:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T12:41:00.655Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:41:03.667Z",
+          "price": 3999
+        }
+      ]
+    },
+    {
+      "store": "Teknosa",
+      "title": "Electrolux E5KM1-4SWB Mutfak Şefi",
+      "url": "https://publicis.link/tek-4290-t55rzn6",
+      "price": 8999,
+      "image_url": "https://cdn4.telesco.pe/file/QYsCicjtKTH5kikeISf7ARSTW65Amwib7fKedxUhizgf0FQ417MeJUqaN7xkB11ErMaCaCsbAxKYS3tCuOxu3eq0yWapqBGNafjko03gCWBhdy2kv3TjyKQzju8XPZHTR6goQ9r8s8dp_yqAIkDn9fp7RzzFG5y10l0SsiInIBp0QLZy3SSGZhBToJneT56XEImM9auie-f7myWGKgvecoHGohMmsHzgZkX4Q0Fvj7LFer9RFYLwv_WK7O4z8tnacWcqwzn94hlAiBiWIzS0kD-s8hNRdLbyrcor4OKIl4-6lejTuekSVD6K0Xh3jUFuyDktJwBxCrCm-kscr3fjrw.jpg",
+      "posted_at": "2026-12-24T12:37:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T12:41:00.655Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:41:03.667Z",
+          "price": 8999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek 0110744-89939",
+      "url": "https://yakaladin.com/firsat.php?id=20261223174930-73da4071",
+      "price": 1049,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223174930-73da4071-k.jpg",
+      "posted_at": "2026-12-23T17:49:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T12:40:53.069Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:41:03.667Z",
+          "price": 1049
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ibanez GRX40-MLB GRX Serisi Elektro Gitar",
@@ -3415,60 +3466,6 @@
           "price": 20899
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame D20 Ultra Robot Süpürge Beyaz",
-      "url": "https://yakaladin.com/firsat.php?id=20261223180621-f608a4fc",
-      "price": 18399,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223180621-f608a4fc-k.jpg",
-      "posted_at": "2026-12-23T18:06:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T15:10:41.947Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T15:10:53.449Z",
-          "price": 18399
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Shark Powerdetect Turbo Başlıklı Şarjlı Dikey Süpürge",
-      "url": "https://app.hb.biz/tSH7Zt7oIZoJ",
-      "price": 20899,
-      "image_url": "https://cdn4.telesco.pe/file/MoSHnMU4C0R_Dmr3EpzDpsOuA2ce_ooKWIPBTU8vogj5udBb2nENTvW_D_OXhJvkVw55ftDvjv7tV_kbcYNvkwlQ_SKMBok8h4qK57QGKbviBAcoEPAGHHqNtyFxXV27oFxEXdsZSlo1TUGcTbiNrZWfEG4zKOIlwwPaVRwlNkcS5ZbcvjusYnM9LmmDluVf-a7VkO0BBOS7NaX8vdNr2bH9rPsqJdfHbbFElFamfmRkJ-a5Iv1FAgaGgMBpnIc1k6QTxjC-2rfGOhsgZpTVQt65-IF46wSDevL7CXmFl-z8Jk9HAKUQYsbLmCcVVA58EaABiuuGsxb0YquTS6C8ZA.jpg",
-      "posted_at": "2026-12-23T15:03:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T15:05:46.056Z",
-      "coupon": {
-        "code": "SHARK1000",
-        "text": "uygulayın ve ödeme aşamasında Visa kart bilgilerinizi girin"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T15:05:49.065Z",
-          "price": 20899
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kazak,Sweatshirt ve Eşofman Ürünlerinde Tüm…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223175827-0527b6e8",
-      "price": 250,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223175827-0527b6e8-k.jpg",
-      "posted_at": "2026-12-23T17:58:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T15:01:15.025Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T15:01:25.216Z",
-          "price": 250
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3630,7 +3627,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:36:22.043Z"
+      "added_at": "2026-12-24T12:40:57.313Z"
     },
     {
       "store": "Hepsiburada",
