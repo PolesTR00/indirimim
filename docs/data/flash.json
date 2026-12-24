@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T09:26:31.320Z",
+  "updated_at": "2026-12-24T09:31:12.115Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Cındy Classic Denim Gri Jean Pantolon 100277-90500",
+      "url": "https://app.hb.biz/qHUmdsnOIJkK",
+      "price": 749,
+      "image_url": "https://cdn4.telesco.pe/file/AdhMWL5J8PXdr9zfnxod5ACI5nbQW_qEdIwkn7ytYAIyPLUEfsAjQONtDaGEf0LzWycmTVY7rZBqtetIsMk4xWJ29IwzW82TXam4hSryp4im3-h_aGgWCxllZxqYIO9zGYU_NDVEVQa9OyViJaxACLc2rWFZ4f0S9y1amEK1_4uIDk-56cBAkykeZZoyMpcYBAhMwWheGrw5r0Ds5-GnuABvoOmXCmgI_Y_sNmCcUkvwYNgl65uytZKvcmUQu5bYNxFb8F0dD2SFoJxZNacA_F1Y1P2tXG3Cm5mUjR3mbqXbO0pSKeQ2YuMi_tAsIg_9m3Ags3tS0jFqMHxKp7GFZw.jpg",
+      "posted_at": "2026-12-24T09:30:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T09:31:09.092Z",
+      "coupon": {
+        "code": "STYLE100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T09:31:12.108Z",
+          "price": 749
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Antebella Antep Fıstık Kreması 200 g",
@@ -3444,26 +3464,6 @@
           "price": 16097.07
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baby Turco Islak Havlu 12x90'lı",
-      "url": "https://app.hb.biz/u1JwSgBppuFW",
-      "price": 298,
-      "image_url": "https://cdn4.telesco.pe/file/cCH64b8jATIMrwr9-d7OG-wWlU_DO8FeAuNlBRnH9USBgf5jv2vMOA-63UW6Q8ZSuBnxNMOgA68ryBiN0MVIDm_Rcv6PW13M8d-nJ1K4WwOkX1gClRY0ZeTzARTtCvVplfJ7L-jcjqMZTJae2jRmnRS--DczMHVQvzspgMc_A04MHelHLbCHgEjFnTOhDgzh92ihHZs3UuXAlsetsW7RZG5dhpTrrn9pNtIs5DlKB3O5I1MLBbv24qTkhyqKl--Y0VKIOzo3oMI1hAAsaa2Rb7-IOE-DED62KiG1A55OT3jKGOFla0MmlLxPI4RyTR1RDUjpsbrfv-N3w9E-yuHD5A.jpg",
-      "posted_at": "2026-12-23T10:14:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T10:15:54.781Z",
-      "coupon": {
-        "code": "CLEAN100",
-        "text": "kullanın Hepsiburada (Satıcı : defnebebek)"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T10:15:57.793Z",
-          "price": 298
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3657,7 +3657,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T09:26:24.931Z"
+      "added_at": "2026-12-24T09:31:05.749Z"
     },
     {
       "store": "Hepsiburada",
@@ -3665,7 +3665,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:26:28.302Z"
+      "added_at": "2026-12-24T09:31:09.092Z"
     },
     {
       "store": "Hepsiburada",
@@ -3673,7 +3673,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:26:28.302Z"
+      "added_at": "2026-12-24T09:31:09.092Z"
     },
     {
       "store": "AMAZON",
@@ -3681,7 +3681,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:26:28.302Z"
+      "added_at": "2026-12-24T09:31:09.092Z"
     }
   ]
 }
