@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T13:15:58.042Z",
+  "updated_at": "2026-12-24T13:20:55.589Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Fine Clean 4'lü Mikrofiber Oto Yıkama Kurulama Araba…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223195814-6e97d28a",
+      "price": 323,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223195814-6e97d28a-k.jpg",
+      "posted_at": "2026-12-23T19:58:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T13:20:45.081Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T13:20:55.582Z",
+          "price": 323
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Chuck Kedi Kumu",
@@ -3436,23 +3453,6 @@
           "price": 95.2
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Men Fresh Sensation Roll on Deodorant 50 ml,72…",
-      "url": "https://www.amazon.com.tr/dp/B0C5XX2NVJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 97.75,
-      "image_url": "https://cdn4.telesco.pe/file/JRylhXTg0zsnRgX0iJ-1u8ydrJAOUZP_DLZD3LMob_yERqSVXkUtmt-Pza8G-yslv6Ow3sGebZ9A4WxaqdR0Ixtx2qTrZj9o3dZReayUbR8ye6qotB5iRyA247mlYbS11IzvmqcNAOto0pqPkxD9HfeFaq9BHl6VJh0Qn-76qBGoQzVtMTi97SFcP0GhGpjOI4Izir5CEOnU1cJLEq7fo3fBodlz7Y_1WbVFHKRv9GMCQfbKYPQzOwJtvVZrks_LlYNnlypyVYtgm4JBziUiyDvu4ocpehNMn3XoGKdz4qYSTJQrWbGVLPjsZBZBs83mhmViNow1IFtlBofBzkay2A.jpg",
-      "posted_at": "2026-12-23T17:08:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T17:10:49.958Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:10:52.964Z",
-          "price": 97.75
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3598,7 +3598,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:15:51.706Z"
+      "added_at": "2026-12-24T13:20:49.208Z"
     },
     {
       "store": "Hepsiburada",
