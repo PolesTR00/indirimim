@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T11:22:49.275Z",
+  "updated_at": "2026-12-24T11:26:24.363Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Defacto Slim Fit Dar Kesim Balıkçı Yaka Basic Düz…",
+      "url": "https://sl.n11.com/n/vEIAvOj",
+      "price": 280,
+      "image_url": "https://cdn4.telesco.pe/file/E63qu1_r6BpMdJ--wsflPzavHwgP1glxiL_ZfvddIuHX_QwZOLQMT0UoVZ3rLu5-g4YA64KY11BY4p0N_S4Ylq77KUVkS-YUmlMTkk0pSNMvdOb9xhk5ji9VF93sFC7I9kn0TP0rnwOt5am2OU6u-SdWQMXd3u-YPbqIv-0I4uYEQ_h-3rE8qE8VAOzz8HzKtAmO3IM-oknjAJd4qoach7aDW2U0i3r7ns0QIdL3GgEBet4D4ZgmQ6r6weGBrCk6BitqGBSVfkKcpK-gxUpATftDOVIG-3sIhjrlnnrx7O8piP2XTPhjppIyg6pYb2bJh_Vd8hH5WJ5eJDIk6dissw.jpg",
+      "posted_at": "2026-12-24T11:24:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T11:26:21.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T11:26:24.357Z",
+          "price": 280
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Whiskas Pouch Balık Favorileri Yetişkin Kedi…",
@@ -3467,23 +3484,6 @@
           "price": 66.32
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KARACA BİOGRANİT LENA 7 PARÇA TENCERE SETİ",
-      "url": "https://www.amazon.com.tr/dp/B0CM6GRFH8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3750,
-      "image_url": "https://cdn4.telesco.pe/file/OFgfuvQ86-ANccdGSvUXWudXWcr9iIx_Ta4sn9wRk9K5IU0S9DdXkwxEu6-LWjfD7qE3zIU0RRB6yE9CA1zOQEHju8OfW-pSV2RZ14sDcY0WurkjMZLLOrx6myCtFzTfHkON8Ehzgn0M_ak4adZyPwOTznIBnUnnPnv5qWklg3aZS7BOJ-iaU3a6rbgPSPorV8Xm0zVe2n4f6JrCHizudR3AyaX9lHLV34pKCUqj1eYPZyiGDPfishdRoc8K5p_0mv4uce8hNBgxyQwWDmDQVFrv0hUlSva8i9ih9Vn3N6dHtmQ4LdfsiJ79qPcNctLYvIfbQvwVtVX3QLbR25c6Ig.jpg",
-      "posted_at": "2026-12-23T11:16:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T11:20:52.342Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T11:20:55.353Z",
-          "price": 3750
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3669,7 +3669,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T11:22:42.968Z"
+      "added_at": "2026-12-24T11:26:18.020Z"
     },
     {
       "store": "Hepsiburada",
@@ -3677,7 +3677,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:22:46.261Z"
+      "added_at": "2026-12-24T11:26:21.345Z"
     },
     {
       "store": "Hepsiburada",
@@ -3685,7 +3685,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:22:46.261Z"
+      "added_at": "2026-12-24T11:26:21.345Z"
     },
     {
       "store": "AMAZON",
@@ -3693,7 +3693,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:22:46.261Z"
+      "added_at": "2026-12-24T11:26:21.345Z"
     }
   ]
 }
