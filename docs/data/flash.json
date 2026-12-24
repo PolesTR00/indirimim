@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-24T13:20:55.589Z",
+  "updated_at": "2026-12-24T13:25:42.914Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Tubitak Çocuk Kitapları",
+      "url": "https://yakaladin.com/firsat.php?id=20261224162342-45f95abc",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224162342-45f95abc-k.jpg",
+      "posted_at": "2026-12-24T16:23:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T13:25:32.977Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Fine Clean 4'lü Mikrofiber Oto Yıkama Kurulama Araba…",
@@ -3436,23 +3448,6 @@
           "price": 96.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nivea Fresh Cherry Kadın Sprey Deodorant",
-      "url": "https://www.amazon.com.tr/dp/B08JDL95DJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 95.2,
-      "image_url": "https://cdn4.telesco.pe/file/uRjV7WMawhNjsxYB3Em5n-qM4Ym2wISI7No0Va3w3rlomJREEG3bKaOS0bGdBJTvwSf3Z-HbvUaHJm4MmyQZvGN4vhnBnCu_5wnByXznyemMzl4w0NxHneLF19P2HwzBvjyOObrzrh5Hm6ZJ5O8bbTQ_hlqzphpcrcGjxYRhF_pbkXGGBmg_Ot1n70D4XEpBnk_XKoWUldA8nSfaQQw5lGrt6ZIzxtaSqQpmF2w5xrqS6kfAnZbHzt-RrnfokyxfPzw3kn69wmBf2odcudfGYz2uD0rK4Y4TwiTldUSpFuVOC_paESzXiq1IMyOhQhRjxUztjaKP0rJtZstTiwyZsQ.jpg",
-      "posted_at": "2026-12-23T17:08:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T17:10:49.958Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:10:52.964Z",
-          "price": 95.2
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3598,7 +3593,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:20:49.208Z"
+      "added_at": "2026-12-24T13:25:36.670Z"
     },
     {
       "store": "Hepsiburada",
