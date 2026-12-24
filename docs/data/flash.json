@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T08:35:46.170Z",
+  "updated_at": "2026-12-24T08:39:18.400Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
+      "url": "https://www.amazon.com.tr/dp/B0CJM4J2ZQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 803,
+      "image_url": "https://cdn4.telesco.pe/file/a8S_FVlsHUoK3jug8Or0lalbDqNXLf8KSBb8hzDpQXKoLpJ_znA4xuT_yYrF0ztFmHcLe53x0VyZmPOl3siMjS8ZJUsBn_rl-Jy-dwd2DSj7n0pIfStKxjFLQzfVlCAB5m4DXjgHz_CQQ782IIVQkdzJKw0mKb9BZDlzD8aZVbdgVGcT1BmDYNIFO-lt0aMg07v3azjo5ndWCVRNh8xdFhFi0DpFXtsWXbMdiz14cyrIFuvKmxY3mFU-Q-X_fRk5WOOlY6wXhLhj1IgbKYvxF4cDqYOYcoN21Nf4PiGOCKTDhYE8alFdG85_WpWX3JXMxw0lgIawnf-kxYqGAz6iKA.jpg",
+      "posted_at": "2026-12-24T08:35:11+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T08:39:12.136Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T08:39:18.393Z",
+          "price": 803
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aptamil Prosyneo 2 Prebiyotikli Devam Sütü 400 Gr x2…",
@@ -3447,23 +3464,6 @@
           "price": 52
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Grundig 65 GQ 800A 65\" 164 Ekran Uydu Alıcılı 4K Ultra…",
-      "url": "https://app.hb.biz/TmpEpOzQMgZZ",
-      "price": 35999.1,
-      "image_url": "https://cdn4.telesco.pe/file/DAEEqgqBkC6Ypj7168zUq2eT49yd_DSP4qvTpONmRwdpa-QULViJ2gvpFvYERyoOU5hRhHGi__tgMEHmxPvpiOsIZXs6-jwuATU9XcfIMYmZwzqEgAo3PdRJTdOPAdXugP4vWvCuPScYR6P9seNRz7ziO25LTueehOGu_4IT33GA67CyykPL0_LxAuijZKwEf1nJRsuAP8g-a_PHVnRoEU_7kEzuW_zrK7r0nE2rVzloNmcqcaemVQkb5bcsceb8vb9TtufHc6Qo98D_DyYRYvmzbc9VEn0wYwITwf7rT4oHMyKlN_l4URcNj0e5HpAgeP18hBBDz4D1H3BKBBU88A.jpg",
-      "posted_at": "2026-12-23T09:35:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T09:40:58.635Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T09:41:01.650Z",
-          "price": 35999.1
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3665,7 +3665,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T08:35:39.903Z"
+      "added_at": "2026-12-24T08:39:12.136Z"
     },
     {
       "store": "Hepsiburada",
@@ -3673,7 +3673,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T08:35:43.156Z"
+      "added_at": "2026-12-24T08:39:15.379Z"
     },
     {
       "store": "Hepsiburada",
@@ -3681,7 +3681,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T08:35:43.156Z"
+      "added_at": "2026-12-24T08:39:15.379Z"
     },
     {
       "store": "AMAZON",
@@ -3689,7 +3689,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T08:35:43.156Z"
+      "added_at": "2026-12-24T08:39:15.379Z"
     }
   ]
 }
