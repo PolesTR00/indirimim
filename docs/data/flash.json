@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-24T07:50:54.652Z",
+  "updated_at": "2026-12-24T07:55:48.149Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca 153.03.08.0205 Agra 6 Kişilik Yemek Takımı",
+      "url": "https://www.amazon.com.tr/dp/B08ZDN6KM4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4499,
+      "image_url": "https://cdn4.telesco.pe/file/bkGMe33tHLON8GInAEFvpyHiB25sPhKa2ytDC9GT0Iu-WwsQqgGQZaEehL6AEDvws2KW62YpK-evU1NAiBcduzXQwHLevdvyBr2MPuCiDaUmLWuYT2ctfdjZole8gBnV6bs8tavPz4Knc8iA19emngIz4_6pyzjSuzLeL7yz5pjSGu3l56z-XaJypwf7oLgyNpl12ChtD8Z0wUMWCIMMRNF8VCbAQ5Ko3oZ7cZKYFcXlpn1Y9aDw2i_G5NHshaEOc6IvYYQc78dD1W8gH2Krnvt70R2v9jcJijZUtSLUpBI39xIcBFC4FvEjWwT157gxrHkfOakvYE2X6ar4x742iw.jpg",
+      "posted_at": "2026-12-24T07:51:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T07:55:45.127Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:55:48.141Z",
+          "price": 4499
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Oral-B iO 9 Şarjlı Diş Fırçası Pembe",
+      "url": "https://www.amazon.com.tr/dp/B0B4SG63CL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 9199,
+      "image_url": "https://cdn4.telesco.pe/file/o8hZqZPKxv5a6v2Ig26xJQoSmCS4HpyJpK2c4p7yUtY9ZVwoqCCgeKGPncKdH9bUFnG3js7-zOJ7L2gWiNOFllY2xNnVOQucH5_yodq9FIuqEIj539u83TePMyxxXlv9YYXGvxjGZhDjm7zjw8BvGp6j-xlsi9dJKtLkNGsyshCoRSkca3CL_1nKstGE84mkG6TUtLPjhxSudNCJ7gTgvOVbgn0Uf5Iy6NVxqfndDyJ9Tb7zzmghtpi33s-we2WhyXHjGyLd7WsJAgfe93fjq0Htb8TOirezJ-V3dOx-zcEtZjhkDgcwfskdJHkA5bZXWbVytCxCTAlY62uKa9_5Sg.jpg",
+      "posted_at": "2026-12-24T07:53:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T07:55:45.127Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:55:48.141Z",
+          "price": 9199
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
+      "url": "https://sl.n11.com/n/vEC8vsR",
+      "price": 167,
+      "image_url": "https://cdn4.telesco.pe/file/joPBJa0dzmljPfNUDf4HSKBF8IMcSkD36KWw5EA6_v3bW709Nsioqd31NHmXA4GFbei8LHmPd_9VcYx6fT-JNp2qSZvw8XtfW3IROC_1s-m7T2nmwTrJveOls6FlW0DhFsG-9AMzTuK7AgiJMpjh7DLizHXSkkMN4z-RcOHgKQlmhCqbW5Asr5BIwW9dwu5POU1krrp0t7aFYwlMosh9aZmDpBkAitzO3p3pKwA1G5bML4hg4VI8amLB1_Sfu8hLEdRTb9zKmpTaU2ECGwat_QF6f_HpNpohfaAp6tl6Uwsjbr5ftQXLFbJp58ZQqTsU98cW15MbnU4JIa5K0VMPhw.jpg",
+      "posted_at": "2026-12-23T19:06:27+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T07:55:41.811Z",
+      "coupon": {
+        "code": "FELLAS500",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T07:55:48.141Z",
+          "price": 167
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple Mac mini Masaüstü Bilgisayar M4 çip",
@@ -3413,60 +3467,6 @@
           "price": 256
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi 2li Fitted Kadın Basic Tişört",
-      "url": "https://yakaladin.com/firsat.php?id=20261223121340-c3dcf15c",
-      "price": 349,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223121340-c3dcf15c-k.jpg",
-      "posted_at": "2026-12-23T12:13:40+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T09:15:49.141Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T09:15:59.897Z",
-          "price": 349
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Fellas Meyve Bar Karma Kutu 12 Adet 4 Çeşit 35 G",
-      "url": "https://sl.n11.com/n/vECbfh1",
-      "price": 193,
-      "image_url": "https://cdn4.telesco.pe/file/YhNQUKmO3fcm6HH45xgCFxWY83xwqBOSjIkNow76dq6XiWG0feDFII3AL_UmLxPUJV3dBSKXSughN7OCa5g0brSF0NIfGRtbvLlmtwnC1LfhnI86zcY7_hc3fA7mlZ7qWEhqqShp-FEJQR_Fud0rIDM2EoAUigK-lguhYAupdzcKRnKjf71Rthlk3sPoGzSmq-YVXWefLfgbFQy9tLPDtfo6LCZfpdfbdA0vUMOavy05m4xJhXOuIWkzQyRxmEgj2Btlo7tT4bm8XUoB-W6KoOtNjs-vDX3Q_zfBObeonQYqaqED3lzVjl3yiddrI7n5jQl6Q3rdA7CSc2s5TfibmA.jpg",
-      "posted_at": "2026-12-23T09:06:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T09:10:51.076Z",
-      "coupon": {
-        "code": null,
-        "text": "- 500 TL KUPONU UYGULA"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T09:10:54.091Z",
-          "price": 193
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Bulaşık Deterjanı Power 1370 Gr",
-      "url": "https://www.amazon.com.tr/dp/B08WQW1C69?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 69.93,
-      "image_url": "https://cdn4.telesco.pe/file/Fdpt-wW_lZ4eGqo3Lf67Hx6x2vlYbyMZzNcc5ZwoJ-ckzXQQ1fGUqJM4AcscFRXaK5bSl_LZDkFLnGHTmrL2GAt5VATXQ3xX6qvJUZKJH9TloAY9NrhJkIbSp0V9PsgZvg8zLKXchkAdM_XUZ2N0CQuU55Q81EvgZbhDxaqCtaQ7I_TT4JQKs9cY_fmvu4LqAnsKc_S5vHHmhRC8e2Fie1K_08PJwiaX630uXmeaXDv-6Sd6yzdiAx8-705P38ni3H4mVMnidu1vgjhukHARLR9mJkjAYtOI7RQYraJAIwGUlmvjgSYTy_SmEnN-Tm_dDtGynAVPO5Lrs7FPl4JhSA.jpg",
-      "posted_at": "2026-12-23T09:07:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T09:10:51.076Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T09:10:54.091Z",
-          "price": 69.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3668,7 +3668,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T07:50:48.306Z"
+      "added_at": "2026-12-24T07:55:41.811Z"
     },
     {
       "store": "Hepsiburada",
@@ -3676,7 +3676,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T07:50:51.634Z"
+      "added_at": "2026-12-24T07:55:45.127Z"
     }
   ]
 }
