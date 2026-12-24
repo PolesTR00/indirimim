@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-24T13:50:53.809Z",
+  "updated_at": "2026-12-24T13:55:51.491Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kadim Türk Kahvesi 3'lü Set Orta Kavrulmuş Yumuşak…",
+      "url": "https://www.amazon.com.tr/dp/B0HQ1D63TR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 199,
+      "image_url": "https://cdn4.telesco.pe/file/tbvSGASdwKJhsPXM6OM5Zf2ZSVxc3FZB6ZfU318dKcihU_ftm6HSvxMLq_p49hxzZw07ftrU5YsDMPKE218pQXgBdqAXzOhFbERTcP0XLGHi1gpo11vTUAf8txviRxBIhAQMq_M3YAO0WTFEkfkW9R8S3IdrVQv5xrB8u-oNsSiPUO1x2IL6u7HRZwZok4GYNW4sPiTG9Nu7mc1DloJGdjSD-GHO1of_BRi0d57XopWjbzoUJaKz2L4f8Re6Hx0K9ADUcMSuDQUML2XIgQaL9cdyXxeTLWB18HxwqcuMrH4WvlaRJgWB-pjOH-b0a52sKtbeSlLFQJk9yYQIpDdECA.jpg",
+      "posted_at": "2026-12-24T13:50:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T13:55:48.469Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T13:55:51.483Z",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "MSI 21.45 PRO MP223 E2",
+      "url": "https://www.amazon.com.tr/dp/B0BT9SFCHM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5013.53,
+      "image_url": "https://cdn4.telesco.pe/file/stoSW76zTzjrsyuzMPV9LVFQjDGzd79Za6o_GPai97chKo4k1fYUNoI-ND6h6JoTJbq_TKOVcP1ThCDGkh05jO57CDFRbdtnX4JuCUR2DcC0QSmRiB5xcd-stbxjXeDN3WcJVIFLkmBX0Zhp5HJ_gp864JvUGpyl57NxFIdT8rR-Zz9_ipPKPczv-bnXeLI4nSoA7cv52cq982S5eOUgcViof8HKUZu3t9YaZaEuLZ-wX8nsw0O3E6yNP3hXOTt2oMUkXFU7vim4mNbzy8fLaxMqoEaOBpTVj1Zv8D6u3glmo5PRSal2iVdA_reofYgNLH8buMZvckjocKf4z7jf-g.jpg",
+      "posted_at": "2026-12-24T13:50:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T13:55:48.469Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T13:55:51.483Z",
+          "price": 5013.53
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE ANAKART INTEL LGA1851 E-ATX Z890 A XTREME AI…",
+      "url": "https://www.amazon.com.tr/dp/B0DNG5L4QQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 65050,
+      "image_url": "https://cdn4.telesco.pe/file/Wfjo-pl6k-VxE9NBL75KYFvu7MggZahsLIiqmrTxNof7x-paavqSe0wfXuZ8V3zrPIp-gZkZarV9iRHgdKvPfG-3ZqLSf9vhy2PZ3fRIhLUwTSfPffBEmKVJ_8-Xd1MHrIKmQtZVkSgykK8VHhsn6e1gyz7JVByAaaGSx4spSCldnceqNEjgEsYC-zspPzcxWiALBn_p30liaZxf4C_f45ccOp21_1XlFEnze9Guk-bgDRpJ2etITsXuhE7KUEmV-pMPxOuuI2u05dlP3xaXCb2L1iUuWQHEn1kUasSQ7IGrRQnl0_9Id81pO7B8ERbid8S7Q-H_vjE9wA3NLyPK_A.jpg",
+      "posted_at": "2026-12-24T13:54:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T13:55:48.469Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T13:55:51.483Z",
+          "price": 65050
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Biscoff Bisküvi Ezmesi 380 g 2 Adet",
@@ -3397,71 +3448,9 @@
           "price": 899
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hammm Keçiboynuzu Özü 300 gr",
-      "url": "https://app.hb.biz/E5gCNfzyEfhT",
-      "price": 64,
-      "image_url": "https://cdn4.telesco.pe/file/RwFqzg52ljUNQFV9RvwwqKcgqqiUX0LbeebD1bwc0TRX8R5O1bEp6v2viVBZGiChdx4Xq-LnARxtEPWsMK8P7sSfMZySERmKn6ih31NfFV80DQYbnLCKGd9eW0n5_PxC9SCkPz_yzt1vnytGCKQzrN7O5cKpV9BVfGXjsp5ABxrZ-fve_tZmv0pU3LFO7vIUkBwmgKKv-EHHNibPv1-_stJuGk9F6g4HGHU0SNjyvPmeuyburDoiNQQmTtmkCMXYEmC6_2mPyMYsypkyuQWz777u4CJ3FNOLkWBC1MElMmMBzfZSXz56Dc3su_Q8OA1xkSJORD1bAPKT_Y8Fg0DWoA.jpg",
-      "posted_at": "2026-12-23T17:50:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T17:50:51.137Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:50:54.153Z",
-          "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nutraxin Vitamin C-D-Zinc 15 Efervesan Tablet Takviye…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223204801-b0dd0a53",
-      "price": 151,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223204801-b0dd0a53-k.jpg",
-      "posted_at": "2026-12-23T20:48:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T17:50:41.532Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:50:54.152Z",
-          "price": 151
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fine Clean 4'lü Mikrofiber Oto Yıkama Kurulama Araba…",
-      "url": "https://app.hb.biz/GVdxN5pP73bz",
-      "price": 323,
-      "image_url": "https://cdn4.telesco.pe/file/P9Tmqw9Ho-tkyzItmDP0AFXEUzORoEqVRnzY2wJW_9sKr2pBf3k0YV0qxord4OBxvDJedyKNwBqVtkEYgrzkXCCrFnpknOGXAfqxvJTGLP8TBYg-73zrzMd_s9A3l4X8Tsn_Fh7SaB3yWt5MR3YWlMMIqc0pMAfbPwXvZIbkM77D1CtiH10cruiOaqCc6mRAU5SI7doH9Jvx__lnh3FemnUCL0iPi90PWDuOMZ66JbmURRVgXqHfYF0y4FYOszbYTwhRGwm5RztHh_QmsiYiV_G9O3j2KbV7jHyUuHKxdtdi60TXZMQC-s-IoV-m_f7CNlujgeDVH6IpLZHhx2sQ8w.jpg",
-      "posted_at": "2026-12-23T17:36:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T17:40:53.116Z",
-      "coupon": {
-        "code": "GELDİ75",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T17:40:56.124Z",
-          "price": 323
-        }
-      ]
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": null,
-      "text": "Amazon mobil uygulamada geçerli 6.000 TL'ye 1000 TL İndirim kodu SEPET1000",
-      "url": "https://publicis.link/amzn-38063-6jbl4u3",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T13:55:40.655Z"
-    },
     {
       "store": "Amazon",
       "code": null,
@@ -3596,7 +3585,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:50:47.436Z"
+      "added_at": "2026-12-24T13:55:45.101Z"
     },
     {
       "store": "Hepsiburada",
