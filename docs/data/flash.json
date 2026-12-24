@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T11:31:08.764Z",
+  "updated_at": "2026-12-24T11:36:10.716Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Papia Platinum Ultra Yumuşak Pratik Mendil 125'LI x 2…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224143319-b884184e",
+      "price": 32,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224143319-b884184e-k.jpg",
+      "posted_at": "2026-12-24T14:33:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T11:36:00.238Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T11:36:10.711Z",
+          "price": 32
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Aula N-69 2 * 3W RGB LED Işıklı Masaüstü Oyuncu Laptop…",
@@ -3467,23 +3484,6 @@
           "price": 692
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Salep 1 Kg",
-      "url": "https://www.amazon.com.tr/dp/B081MBP47L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 335,
-      "image_url": "https://cdn4.telesco.pe/file/LTMMUz3GSloi-6o-9JeXE3Z0BFEG8GU-r0EFVBtTaBtwhFx31FTmB33qgYYd3rcCXKjCHdPExumATmWUTMhz83eRm0bVwYMyq7upyiS3f-jXPUw334_eU5P3nPanHYiuumIf12MOoTWx-h8g0DJ5Z_U9-U1L_JtMUT-zyAviP6NFMSRBEbsxFKDO8beU6Q9KRHM_uoyrUTia1zTwJZgrKmio4bjnDrVjgvdL-yQpCPAWp8KYGALzABXtuMKso8tpaEPLJ906PBFnmwa6DMvtYoHjtgWNOKqfuTw2p8Fr3dt1YQuJqxnhJZnwz9brPFA8BHvOfFw_isbXlONxaIIexg.jpg",
-      "posted_at": "2026-12-23T12:23:31+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T12:25:42.395Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T12:25:48.802Z",
-          "price": 335
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3669,7 +3669,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T11:31:02.489Z"
+      "added_at": "2026-12-24T11:36:04.368Z"
     },
     {
       "store": "Hepsiburada",
@@ -3677,7 +3677,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:31:05.744Z"
+      "added_at": "2026-12-24T11:36:07.699Z"
     },
     {
       "store": "Hepsiburada",
@@ -3685,7 +3685,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:31:05.744Z"
+      "added_at": "2026-12-24T11:36:07.699Z"
     },
     {
       "store": "AMAZON",
@@ -3693,7 +3693,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:31:05.744Z"
+      "added_at": "2026-12-24T11:36:07.699Z"
     }
   ]
 }
