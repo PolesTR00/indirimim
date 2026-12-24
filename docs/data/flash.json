@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T12:05:49.862Z",
+  "updated_at": "2026-12-24T12:07:53.229Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Ultra Tuvalet Kağıdı 48'li",
+      "url": "https://yakaladin.com/firsat.php?id=20261224150607-c9d4d392",
+      "price": 277,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224150607-c9d4d392-k.jpg",
+      "posted_at": "2026-12-24T15:06:07+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T12:07:43.041Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:07:53.222Z",
+          "price": 277
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Teno Ultra Kağıt Havlu 12 Rulo Çift Katlı Yüksek…",
@@ -3470,26 +3487,6 @@
           "price": 799
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Spigen Apple Watch Serileri ile Uyumlu Şarj / Uyku…",
-      "url": "https://app.hb.biz/WoJs9YVnL3E7",
-      "price": 1086,
-      "image_url": "https://cdn4.telesco.pe/file/TngaGvCndkVsM01L24WGi5osswiQ2VC0gKF7PjOujQli9Ws1J7vsZOzhBjCLjihS3jmW7Lfe8DuERo90-Q25_Pgk4bLVCyqbLknNxK9grNXDz2A6_DrNtSOG27ScS3zr_61u3xvts48VOt7iEYYNHsU1hY6yCiBoxp66Dtjf9NzndbpBbPZGIF93DR2pzquXevg0ravHNHfa_ZqzQ5WUW69gyiwUvIBazzV6UPmgilHd-4V_CDzoWcKpkmzewAz630RskV1M_4V4toyqjmixvxVW-CAkaTKo3CXtNDIlGhZoyDaLzcRa6YSJtjcL6UCyh7W-Wle0oq5d_SZCID5CkQ.jpg",
-      "posted_at": "2026-12-23T14:06:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T14:10:57.960Z",
-      "coupon": {
-        "code": "SPIGEN150",
-        "text": "kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T14:11:00.975Z",
-          "price": 1086
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3651,7 +3648,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:05:43.428Z"
+      "added_at": "2026-12-24T12:07:46.932Z"
     },
     {
       "store": "Hepsiburada",
