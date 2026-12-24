@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T16:50:57.102Z",
+  "updated_at": "2026-12-24T16:55:45.848Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Godiva Bol Sütlü Kare Çikolata 60Gr",
+      "url": "https://www.amazon.com.tr/dp/B0827CWT5X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 61,
+      "image_url": "https://cdn4.telesco.pe/file/orBtp6OasPaS9h_EE16W-LLL7JnSz0K7KV5CEkadt4V0BgUr0CDvTYosf50hlok3b3tobegDOC-cU0K6nuBo2gwLbMTXKlcDUyJrgz40MP4dezLK0I0VLFL2BTteBDXvxW9nAEGETmdJKKTeF6HMAxd2tltD4oSedKKLJNSv0lie16enwWP94iMgfkcu_yMtwh0P_t7RXZkBLJ0OBxrxpflPkz-w9GCdIf3bYPUfFEt_aIibby6F5nZENDUGqJjA1SRBRLcpu6Mh_oWFUhgxUhJcbeIPuUx1SLEUNIHHrhU3pY6hhKxLEJB71nY_UO4ySJCIHx4ZibQTdJ3CxhGbig.jpg",
+      "posted_at": "2026-12-24T16:52:43+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T16:55:39.556Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T16:55:45.843Z",
+          "price": 61
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "D1fference Kapüşonlu Jel Elyaf Dolgulu Su & Rüzgar…",
@@ -3437,23 +3454,6 @@
           "price": 1299
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "Bernardo Meyra 6 Parça Çelik Sahan Seti 16-18-20 Cm…",
-      "url": "https://onual.com/urun/bernardo-meyra-6-parca-celik-sahan-seti-16-18-20-cm-siyah-p-2738763",
-      "price": 1299,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/16/42/66/98/IMG-4844499855397637050.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 1299
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3567,7 +3567,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T16:50:50.531Z"
+      "added_at": "2026-12-24T16:55:39.556Z"
     },
     {
       "store": "Hepsiburada",
