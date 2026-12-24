@@ -1,6 +1,47 @@
 {
-  "updated_at": "2026-12-24T13:10:56.942Z",
+  "updated_at": "2026-12-24T13:15:58.042Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Chuck Kedi Kumu",
+      "url": "https://www.amazon.com.tr/dp/B0F1YZGMSK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/aaBOEcN290-07jfhyGobns3ardnN43pnjvSNyO3cBHVzgwRewxYxU2XONS8Sn-hHcXNrREdw4GxSi80YvGOLxLdgblUL2c4rm1IiCfmRhkqQGRp_RM2Ts33CCeOEoPs_OXf5cGgO4N6vGYBq6rgx8KANM9859XOZ6lR48BM5X9jWPPWhviaCHeLRAB-aCc4Q2C8UWyI6rKE79mPYuUND_y-U0PqQaZoxd8lp5DKnANi9ZRNtMyXgjIXg5-kIqR1_VdPHktr7YUAriehd7XWVjOf2k5xqs5FHmSK-Zlm0GvnoAohbpJJQupdK27ShYFBIZWYB_J46qXLlUaoG_nyN-Q.jpg",
+      "posted_at": "2026-12-24T13:12:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T13:15:55.021Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Chuck Kedi Kumu",
+      "url": "https://www.amazon.com.tr/dp/B0F1YZGMSK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/DtyzfaNg_K8BQbubz6yvy3HeD5NJBvfBj95D3FNxYexXTABaKEN2404DWn_GdJ5wZz3qRe40ZNZ3nzGV1YIPW3He-gPSn2Lyz0empMpH1gztU_NqGVnN_T1lrQTCeWI9ti-vxUzw18bMiGwyOXlI92bagCsJF2DE9MfO5GJWNNrkKK2D2Vp74IIvDihNAmogGMM5YTVu2LDOgzMh8f-b9GzYAvKJVlw3u8KPCMxl6JC7V8QSZmSiRZpUSAbQnCzK4xe7IGbn9V871IjUOM7oGBVjVl4DoqEZmybuCpSgt48Jcy55q2Fx9KHOTLbhWs7-XN407fWYjD1KieffYSt73g.jpg",
+      "posted_at": "2026-12-24T13:11:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T13:15:51.706Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Palmolive Moments Lavanta Yağları ve Böğürtlen ile…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223194055-ceb93d3b",
+      "price": 51,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223194055-ceb93d3b-k.jpg",
+      "posted_at": "2026-12-23T19:40:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T13:15:47.385Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T13:15:58.033Z",
+          "price": 51
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Homend Ironpower 1164H Buharlı Ütü",
@@ -3412,60 +3453,6 @@
           "price": 97.75
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nivea Fresh Power Sprey Deodorant Erkek",
-      "url": "https://www.amazon.com.tr/dp/B07JLNR47V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 98.6,
-      "image_url": "https://cdn4.telesco.pe/file/RvIUthQz8y23XgrTKHB0hxZO2N1NkfdvYaMT4sYfHCT_vgBhyTLAPkCYYZCGhe0_tQLcrzvEJd6RXVwMYeq3yqePqmb6Wi97PD4FWrn4D-4RzfpJdxWghIbRE_R6i1PBCWSl9JwgLTVgPIIDomRFtMxmO0JcicmUa9S-HYd4z1bZL0mYsFuPLJ23Re7YHU4AypgCn5Nv7XHKh0b6OCkZqiPjSjTgeyK8446LVVLjoTofSGHCCNJ46D0OH_TDUy0KByLrJPuZ3TL1KgQ63MN_4pE5r2r23x3hio4JfzRfZ6FRDjF2nk8oBvr9oAFbUmEtEeX4hcRWtlmPWtBf6xtVHw.jpg",
-      "posted_at": "2026-12-23T17:09:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T17:10:49.958Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:10:52.964Z",
-          "price": 98.6
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Magly Manyetik Yapı Blokları",
-      "url": "https://app.hb.biz/63vdkrnA0Ej4",
-      "price": 1580,
-      "image_url": "https://cdn4.telesco.pe/file/AywGzxnsEj3Ltc38rLicibIK-Lr4ASkvfA8p2NK0D2ym2ExKt5KRr8t8WCxuOXqbaxDmCl-H7xDcLylLb6bl-Aa7cQ7WJhl77YB-VgtTvlo2YD0r2m8yhb8oRYqZbxreujFK40s8FyRhxYsowMKTmzd3ZjUArOIHivOih8IXFRyQENiNRaHK0wbUXwSK4d8giOtTIrBZ8H8A6QZ8d5AWSljLP_v_FY4TcCshNRI2RpUV03HjAYOEyDBZ2WgFerU66hMlm4MJKz6T670BpdBnw4IQGEKhW5HnB-A7fwDSrOVZvEbz_NxJ6olvUf8zS84fUA5tiBoIKWKH58M9Jg0DzQ.jpg",
-      "posted_at": "2026-12-23T16:56:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T17:01:16.223Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T17:01:19.233Z",
-          "price": 1580
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Fine Clean 4'lü Mikrofiber Oto Yıkama Kurulama Araba…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223195814-6e97d28a",
-      "price": 323,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223195814-6e97d28a-k.jpg",
-      "posted_at": "2026-12-23T19:58:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T17:01:08.749Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:01:19.233Z",
-          "price": 323
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3611,7 +3598,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:10:50.556Z"
+      "added_at": "2026-12-24T13:15:51.706Z"
     },
     {
       "store": "Hepsiburada",
