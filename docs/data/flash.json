@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T22:06:16.448Z",
+  "updated_at": "2026-12-24T22:07:49.163Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Schafer Kitchenhouse Termos Inox 2 L",
+      "url": "https://onual.com/urun/schafer-kitchenhouse-termos-inox-2-l-p-1171815",
+      "price": 506,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/15/74/20/84/IMG-8116032605942216276.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-24T22:07:49.163Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T22:07:49.163Z",
+          "price": 506
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
@@ -1011,23 +1028,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 92
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Waspco Proteinli Kurabiye 40G",
-      "url": "https://onual.com/urun/waspco-proteinli-kurabiye-40g-p-3431804",
-      "price": 18,
-      "image_url": "https://cdn.dsmcdn.com/ty1940/prod/QC_PREP/20260812/17/2d60c932-8434-3d8d-a116-d374aff7dc1a/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 18
         }
       ]
     },
