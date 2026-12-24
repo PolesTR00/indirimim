@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-24T11:50:56.617Z",
+  "updated_at": "2026-12-24T11:55:47.399Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal GV9720 Pro Express Ultimate II 170 gr Sürekli ve…",
+      "url": "https://www.amazon.com.tr/dp/B09VT7NR7Z?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 9863.83,
+      "image_url": "https://cdn4.telesco.pe/file/qzlgURpN591L0-oC1G_BLdDH8AiZKSbxiO2c_ruUXiyWJTQk6v3BXLEiS-FjYROOSBCjZW491QhTRvr2aTXCE_apyH6eiUuxsShjctvtd1v63G6hW5RcftRkBwFpSGeWoBhdGblpv9YjmN1-zZExwVRxfSMwljmwnceHzEb4X27edoxKhGAbsw76Jte_N_se1lvchow6_MzEO2ffqupgr9QxZIwO9ZKMkt34klqw8n6I_Fgx9hkW-Nd9wIP5kxTKmpJj3wuS9QwpVH16QSroQBAvayT95N67CJ6QVjV4uzr53AntKXthMo6AX7vdSqxbF8gPJEUXi45rzl2_ApG9DA.jpg",
+      "posted_at": "2026-12-24T11:52:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T11:55:44.381Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T11:55:47.394Z",
+          "price": 9863.83
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Pure Baby Pure Wipes Islak Havlu 24x50",
+      "url": "https://app.hb.biz/A3DivivKDGTv",
+      "price": 324,
+      "image_url": "https://cdn4.telesco.pe/file/CNFlG-jjBR8SMFqn0M0tQDQvo8cwqSp3vkNik6DdKNixRPSGI-uMIIofzgTzNZdmTiEceZrH_XwiKUxzaM_gKki2LTgTGuDeC9pznk-VTlkAQTAB5foRDK3aUS1dLVEnoKSZMH4NBlDtOdlhPLAK9iXuv_5-QcqvUcoHYKkB3VhEJqUIPBZbg8nIFta1gXT-zqSmTN7GHpVDm37VOPpMF5fX8vjX8hD0GREELLvxX-Ksy8lj4nt_folr03HPONEYmHdYc1biaxovxG9ZhovPymQB4EefsndHe8tWUHe8VcpJTQmVW5mi6AqRDVkVyn1EZUTCLR3C03gaQNrHoZVtjA.jpg",
+      "posted_at": "2026-12-24T11:54:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T11:55:44.381Z",
+      "coupon": {
+        "code": "TUTUMLU100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T11:55:47.394Z",
+          "price": 324
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Pril Elde Yıkama Bulaşık Deterjanı Limon Kokulu 4 kg…",
+      "url": "https://app.hb.biz/p6mx6dgJ9gH2",
+      "price": 149,
+      "image_url": "https://cdn4.telesco.pe/file/ULHrze5aMHfZ7hx1KSlNfrHSvwPvTWnhfk7y9eJfarmSU758QWhkFnk88i-fylNOKFqK-t3Kgfl0Fa0nlG0MJhSpqXvM_4_lFyV1vIK8CLmwOveVqg9ZnMpidC_KykIn42q0MrZwAoj3YFQ0grwMJGXik-9hKBzfTi_gqw-sa5lwVj79aNzON39HwAwO_2AA387yR-psbL48HVwkVnD_Q-dCm_xNWown4wKxUVCC7-IpZjKeOFCL7-mUp2ETiLMY7ecFg6w1s5eZHtPvtBfGublxB-1oNxGMmPhy8uVXMHzKcEvJxiE2nbR1oXZ0FhJI9JQ81aP2HtMZx25WI6r3SQ.jpg",
+      "posted_at": "2026-12-24T11:55:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T11:55:44.381Z",
+      "coupon": {
+        "code": "TUTUMLU100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T11:55:47.394Z",
+          "price": 149
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Hayat Doğal Mineralli Su",
+      "url": "https://www.amazon.com.tr/dp/B09RMX52ZC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7,
+      "image_url": "https://cdn4.telesco.pe/file/eYapN1lkNJIkQG4wOoIEfKdWpsfGV5qfdSVra3nt5d_Bsh2xSIkmoyFZqiJYWxB0fqRJpIsnouFgMAfmVLcujE38D7_Qv68yMpqREOt1p9FAZj52XlxwPMB9Fgu-11uOuoZJmY99X-AQk5Y-n839txi-YbVlnpGEp1RLaQkzI2BWJrGE0nknq00r-Io8ZLT9SwubAlcWPCFgxMiFsPdsOfMg8HLs32RHycVkEPVSWhqRGmqFMyU7D_hD8pagiwLz1HSiEfGO76ctRR3eOqSsrvFHxaHKrvhQ8CqswFyJzaDrinIFmjYWRXeZVI77ZZPSDK4Ejk9DtpH5rCfn5PAehw.jpg",
+      "posted_at": "2026-12-23T13:40:04+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T11:55:41.133Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T11:55:47.394Z",
+          "price": 7
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Perwoll Hızlı Yıkama Renkliler ve Siyahlar Için…",
@@ -3416,77 +3490,6 @@
           "price": 988
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Doğal Mineralli Su",
-      "url": "https://yakaladin.com/firsat.php?id=20261223165548-a80dde22",
-      "price": 7,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223165548-a80dde22-k.jpg",
-      "posted_at": "2026-12-23T16:55:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T13:55:55.503Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T13:56:05.693Z",
-          "price": 7
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "SÜVARİ Siyah Slim Dolum Mont",
-      "url": "https://sl.n11.com/n/vEDlkhs",
-      "price": 1299,
-      "image_url": "https://cdn4.telesco.pe/file/pQ9tyDIlh_LYlRdqPzy_YsLPAawyofITHKDOjMdtj4GOzPRVYt-V-4V9o7yp_y1BTNR9r3dnmH-dFnCNpL9OjwacCNwQJveAi0QBoAahc0LBWOoAp7QirSA-X1VHpqjPpq7ntaIukdgJ1FG-_iuJ-Tj2uPSWNAy3abuaW0VNn6GH1HcGe_PM_YnYtOW3NgXvIYViascVW25wbIUm3y24Oa3ZnxGB5hmaVK-4RaybSnpivzaA8WeIlfpQkpZVOgyc7uEyjh8qZaWqWe5QDK0LRET6Hc76ud5NV0GLAY4qmEqATFFXA7HKkQ_h8lCzGNZH2ZahKM3at1kmaY5HXigYRw.jpg",
-      "posted_at": "2026-12-23T13:52:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T13:55:19.019Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T13:55:22.030Z",
-          "price": 1299
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Süvari Gri Slim Kapitone Mont Gri",
-      "url": "https://sl.n11.com/n/vEDlzkc",
-      "price": 1299,
-      "image_url": "https://cdn4.telesco.pe/file/sJctnLfqoOpYE9yAbYLPdh1i7RX5V0-D1itbef53VlaA5gBfSCme29cS22sNIPkLbBtNbuGkhcst91YX782vlH2LX_-5nXMtTQ4jLpJLrLMG3yeS7bTIkfy15C9da2XHg6ctSydKTH4JcaAyh8UwbpoD7cPrGAQFSj9Vx8ruXJ5jGTHQ0ZWXtcS9dW9WuvxiV3tqvKiPK33oIA-9gHylDFRF5y3f4UWkN8E_HuvqiqL575Usgdvf3oPuPFJj-w74rQVCOgpY67zc2_OcAFk0p-GMvyMBgUIeHKMEvTF17nFKQdiZV4QLYdLv3aaSvY9nJZ_Fa1Bx0QAgTdSODOIlfQ.jpg",
-      "posted_at": "2026-12-23T13:53:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T13:55:19.019Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T13:55:22.030Z",
-          "price": 1299
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Wee Baby Sportif Pipetli Bardak Akıtmaz Bebek Bardağı…",
-      "url": "https://app.hb.biz/MO863Avuzjc4",
-      "price": 224,
-      "image_url": "https://cdn4.telesco.pe/file/ptTI_nc7Xao_o0BRKc4CLXS9XK7I5kLL4ss0b4BCwxDnEt9Iw6EpZLf15Mr-HFZvKBNUQHgznqai3sWN-IgjxnXLuHJUKPwohotSAAp6i3whoJeGufwPz-MRt3DxrT-mpUNy6Qd6RhIaZdcJ3RxXFKk96jCEl9LNVhapUdlmpJwO9pUmUs1A_Qw_wXz3hl7dpmoCEuOX2Fu_-uR3GzKAcDGGn3C2Ljb3QxF_Ww3ENfe7YSRGKHiC9TAQ0iUOfep7xY6Xy17xRV5BHbexhLxzo_R2fHyARQyFDAiIOGWgy9_bZ7Zsbxgch7slviWoh3v4TN3jlvXRJxR2IIcPJnNGAQ.jpg",
-      "posted_at": "2026-12-23T13:48:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T13:50:49.349Z",
-      "coupon": {
-        "code": "BEBİŞİM200",
-        "text": "kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T13:50:52.357Z",
-          "price": 224
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3497,14 +3500,6 @@
       "url": "https://publicis.link/amzn-38063-6jbl4u3",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-21T13:55:40.655Z"
-    },
-    {
-      "store": "AMAZON",
-      "code": "SEPET1000",
-      "text": "6000 TL ve üzeri alışverişe 1000 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T11:50:58.773Z"
     },
     {
       "store": "Amazon",
@@ -3664,7 +3659,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T11:50:50.275Z"
+      "added_at": "2026-12-24T11:55:41.133Z"
     },
     {
       "store": "Hepsiburada",
