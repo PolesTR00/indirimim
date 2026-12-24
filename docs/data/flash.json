@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T14:50:52.095Z",
+  "updated_at": "2026-12-24T14:56:26.764Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Çamaşır Suyu Maksimum Koruma 1 kg",
+      "url": "https://www.amazon.com.tr/dp/B089KSS1ZM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 27.27,
+      "image_url": "https://cdn4.telesco.pe/file/pdZ9QXToJ9_-J7mGa7jbq6XJclnPumgUsCVUAoz2hUVs7YGyjZZrnh9s4qsHwLHzdt1wiOfUQY2MyAGp9Byfah7dx_4_kC4WolGeA2j5Rz03hbDkI_iYbdiQOUuRbLCYu2ZuyPYy7JN9s2r-OnR8DGwia9YO9ZAb_l8hfoyQiUeCQ48qgm7l5-mvBo8LzvWReadPc1MqJ3_4e6G_XQ-2OBLa_22gZtkkVd9lU82vh07qyKOF_j1a4CRLV1yCSw0-8jKA9_aBp6snUwLy3nE9_2dBl9KZBf7wKR06WeCad0Wrvmz2ytmEnjjsMbiRkjFDMraJz8g7hbduAHTeWLGZ3A.jpg",
+      "posted_at": "2026-12-24T14:50:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:56:23.747Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:56:26.758Z",
+          "price": 27.27
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Crunch Tam Tahıl Ve Pirinç Gevreği",
@@ -669,7 +686,7 @@
       "title": "ABC DETERJAN Sıvı Sabun Bal & Süt 3 L",
       "url": "https://www.amazon.com.tr/dp/B0BX6DJ3X4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 70,
-      "image_url": "https://cdn4.telesco.pe/file/W5A_6wcmJ8vgrV-VOfh1uVkaoZBRsfmOC0v_tm5iR-UbihyqF1RCr_W9UnM4rqTv9a9uxcfJvSQlCeAvT3Bdffp3Azi0hgzv8yyhtw71qzWAbt2kGvBO7vkEZ7Ebmzy1UNNgG2GQB1qYCoFVChbjzqrhOCZxf75t1Evxqg1B0k06oS6o6-CIerwewi1-Yoid8x2jUZhss-CivZOwn5q9Ot6qRPJ0eGyO6LH0ETr6jnoZmSxkzZJDXdyFvNhRNrx_s5NfIhUhgUde1nB2zwzuO-aJ3s_3EYvhqL-Z2gGli5aDMTKjO0UP-HYcEQp4aBifromZoBQhsd1c5HZ9ejjxmw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/ERUl7l4LzOin99hOGpX84MVVTGL6KFr_Ukm_NwhGaZHZWeWby440I5N-4CbXe0E9LD73enDn7qQTm8D2B5APDBEiT_mpv5jYMqTJmHLv0_FsKkUaDL9IistpZtMdaRy5lHxGNjiDzOc6qmB4teUJYbs1OngFGj-apboMkJVvqbqufB1gNNAjZTIH3yRaJduTQsd6IDZMaCmVV2lKPCY1GUtHrRpiVlfwqZkmFc18UFjXDYqHPxtVwhSABZidTqMa6uJYjvEPbWSFgGheCyiNxHqKddPzGBNLSrXoQOkL5DtvZnrTDH0lwEOKxZHsXjF6BHZR7V-owFspi2Gp5Tdt1w.jpg",
       "posted_at": "2026-12-23T15:09:18+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-24T12:50:47.162Z",
@@ -3431,34 +3448,9 @@
           "price": 98
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Toshiba Dw-14F7Me Tr 8 Programlı Bulaşık Makinesi",
-      "url": "https://onual.com/urun/toshiba-dw-14f7me-w-tr-8-programli-bulasik-makinesi-p-3692390",
-      "price": 19999,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003311604612.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 19999
-        }
-      ]
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "FIRSAT1000",
-      "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T14:55:43.657Z"
-    },
     {
       "store": "amazonozel",
       "code": "tükendi",
@@ -3569,7 +3561,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T14:50:45.864Z"
+      "added_at": "2026-12-24T14:56:20.391Z"
     },
     {
       "store": "Hepsiburada",
