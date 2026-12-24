@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T07:35:48.837Z",
+  "updated_at": "2026-12-24T07:40:41.391Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Homend Ironpower 1164H Buharlı Ütü",
+      "url": "https://yakaladin.com/firsat.php?id=20261224103954-f655d005",
+      "price": 724,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224103954-f655d005-k.jpg",
+      "posted_at": "2026-12-24T10:39:54+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T07:40:31.222Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:40:41.384Z",
+          "price": 724
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı",
@@ -3453,26 +3470,6 @@
           "price": 167
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Fellas Choco",
-      "url": "https://sl.n11.com/n/vECa0Vq",
-      "price": 256,
-      "image_url": "https://cdn4.telesco.pe/file/dCtOwXSYN__Ka1D6N6bM3kP8p08Ueb1Um5ZvMDv70wpS2iWKQOWOsoeQMsU9UoxlXHUWzTyCDJmqOD6P0JaQP_uKpdILaSSmgtsgVVegyS3kfJtIsHfYFif0JlQMTpc8J47PMjGGhiwdut4S7AVZW9uU_dCIzhvxp1pItj3FXdLYHOcvtvyEleymrnIWKKNjHubcUEhn0I4kTGaWJNNzuxgrP_UphLtePtYXUX-QcC3iaeUZtx2hexBJL3lgTekR01KHpIniayKUWbnkJDG2IVVMqj0VDYx-FRDomX_9IwnPpcxuqnKC5YUynx43gqH3_cyw4bLiFHk0XPYnV59Piw.jpg",
-      "posted_at": "2026-12-23T09:02:08+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T09:05:45.196Z",
-      "coupon": {
-        "code": null,
-        "text": "sayfadaki 500 TL kupon ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T09:05:48.210Z",
-          "price": 256
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3674,7 +3671,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T07:35:42.597Z"
+      "added_at": "2026-12-24T07:40:35.060Z"
     },
     {
       "store": "Hepsiburada",
@@ -3682,7 +3679,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T07:35:45.815Z"
+      "added_at": "2026-12-24T07:40:38.372Z"
     }
   ]
 }
