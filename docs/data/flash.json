@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-24T12:41:03.673Z",
+  "updated_at": "2026-12-24T12:45:57.372Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Patos Critos Peynir Süper Boy",
+      "url": "https://www.amazon.com.tr/dp/B00KOUGGNQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.9,
+      "image_url": "https://cdn4.telesco.pe/file/uhV6eK9weCHGsYCOdftzHl1fXvCLZztxJiASYZQs3dgaVv-Jhv9I1PsrHh7s_ToSE4YHca1tn6-PtcaAPtxkamdg7cqPEk2rFCnZIeLmAKSaw5A6-LjmbWwTWNhA1nk2dmlYFVPFvw-_tZhHEp5WwJNK2TIrDnuT5ip35GwzIDOctV1DPToCNjzAaU-lk-AF7XnRAHt6hFD94YpwRj8fCC5-tn2sgjeWm51RDFHktqGNGyobYXSRv4axDYTC7KFCR9B8N4HxHTxzcKix8uk8JwQE4d-7uDNG7KBdURFc4F1IsEe9T1qs9C2aCaW3mvh7uexODJuU7Oz6_PI9fl560Q.jpg",
+      "posted_at": "2026-12-24T12:42:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T12:45:54.350Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:45:57.364Z",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame D20 Ultra Robot Süpürge Beyaz",
+      "url": "https://yakaladin.com/firsat.php?id=20261223180621-f608a4fc",
+      "price": 18399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223180621-f608a4fc-k.jpg",
+      "posted_at": "2026-12-23T18:06:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T12:45:46.858Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:45:57.364Z",
+          "price": 18399
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kazak,Sweatshirt ve Eşofman Ürünlerinde Tüm…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223175827-0527b6e8",
+      "price": 250,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223175827-0527b6e8-k.jpg",
+      "posted_at": "2026-12-23T17:58:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T12:45:46.858Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:45:57.364Z",
+          "price": 250
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Arzum AR1188-0200 Crust Mıx Joy Stand Mikser",
@@ -3420,52 +3471,6 @@
           "price": 26299
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Sabun Bal & Süt 3 L",
-      "url": "https://www.amazon.com.tr/dp/B0BX6DJ3X4?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 70,
-      "image_url": "https://cdn4.telesco.pe/file/W5A_6wcmJ8vgrV-VOfh1uVkaoZBRsfmOC0v_tm5iR-UbihyqF1RCr_W9UnM4rqTv9a9uxcfJvSQlCeAvT3Bdffp3Azi0hgzv8yyhtw71qzWAbt2kGvBO7vkEZ7Ebmzy1UNNgG2GQB1qYCoFVChbjzqrhOCZxf75t1Evxqg1B0k06oS6o6-CIerwewi1-Yoid8x2jUZhss-CivZOwn5q9Ot6qRPJ0eGyO6LH0ETr6jnoZmSxkzZJDXdyFvNhRNrx_s5NfIhUhgUde1nB2zwzuO-aJ3s_3EYvhqL-Z2gGli5aDMTKjO0UP-HYcEQp4aBifromZoBQhsd1c5HZ9ejjxmw.jpg",
-      "posted_at": "2026-12-23T15:09:18+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T15:10:46.734Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T15:10:53.449Z",
-          "price": 70
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Sabun Bal & Süt 3 L",
-      "url": "https://yakaladin.com/firsat.php?id=20261223181016-00ba9232",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223181016-00ba9232-k.jpg",
-      "posted_at": "2026-12-23T18:10:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T15:10:41.947Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Shark Powerdetect Turbo Başlıklı Şarjlı Dikey Süpürge",
-      "url": "https://yakaladin.com/firsat.php?id=20261223180734-04e3232e",
-      "price": 20899,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223180734-04e3232e-k.jpg",
-      "posted_at": "2026-12-23T18:07:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T15:10:41.947Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T15:10:53.449Z",
-          "price": 20899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3492,14 +3497,6 @@
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-21T14:55:43.657Z"
-    },
-    {
-      "store": "Hepsiburada",
-      "code": "ALGEÇ50",
-      "text": "Hepsiburada'da 300 TL'ye 50 TL indirim kodu",
-      "url": "https://app.hb.biz/itF1FXRGjnog",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T12:45:52.838Z"
     },
     {
       "store": "Amazon",
@@ -3627,7 +3624,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:40:57.313Z"
+      "added_at": "2026-12-24T12:45:51.015Z"
     },
     {
       "store": "Hepsiburada",
