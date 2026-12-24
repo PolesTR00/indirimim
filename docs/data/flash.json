@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-24T15:26:24.751Z",
+  "updated_at": "2026-12-24T15:31:44.168Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Sleepy Easy Clean Gıda Sodası Yüzey Temizlik Havlusu…",
+      "url": "https://app.hb.biz/YMBl0BBqp8qB",
+      "price": 310,
+      "image_url": "https://cdn4.telesco.pe/file/uESskugQKl1pvziinGe1lV0mh7WdHabtXtexhdd20elYndFWPGtde-glbwDRqP0beWsWBnMWv1gQ7Ve2jg5zpbQb37aDmEk_NAwwRqkxTiMAQUqEQ9ZsnUWuIjleEuvhYJ-TtP7wwJx3uxWufEAay7d926QcYqeDxGGgJvIQW7aRKrYyaH0dAfC7oqrwXJ7RlKYyJR87K0b9hBWDBxa2gE9hCAYSmLTgu0iJ8XmA4AAXcIkFlsvISI8k7iQ6HwrbKduvZG5JuH61lnjBRACFguIZsAKzTHj8Aw7ji0-7Aapzs3EfKAo16V2dVWYGHo0bUF94FtMpkSIfZjR9PZqY_w.jpg",
+      "posted_at": "2026-12-24T15:28:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T15:31:41.150Z",
+      "coupon": {
+        "code": null,
+        "text": "ADET EKLE -100SLEEPYGIDASODA koduyla"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T15:31:44.162Z",
+          "price": 310
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Sleepy Easy Clean Gıda Sodası Yüzey Temizlik Havlusu…",
+      "url": "https://app.hb.biz/srPaWY79JMru",
+      "price": 310,
+      "image_url": "https://cdn4.telesco.pe/file/FbbGlLM0hVOwjMJjE1S5YGeFRav0oPP6VLUdsJAdZzpAXfQD04Wy15zsBOxzVn9kPHGA-LGNsfwGDXKYBVqF-2wzOtZPmB-McoTs6N_Hc6QCjm8Pw9ic0V_FUBjpo31xpTwC2JaYrHrpmV_MzexnUoLYH1BUj_9Eb3k9MLt_93VP9hPHIUWhkiks1Q-G45jsnDb1qPRVKARj08kivc3fOSolRGRyRjbi_Yp_07y9krYxOem8eZAFjazxNOWDFuTRR81ZOwa9Prpe0ZQyb4UUelzRQsXYtQafFAwqq3_aKREn8d3bta4GyzTuJGEgo2QAFb7ce0MfPnUEQE5N4aLBZw.jpg",
+      "posted_at": "2026-12-24T15:29:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T15:31:41.150Z",
+      "coupon": {
+        "code": null,
+        "text": "ADET EKLE -100SLEEPYGIDASODA koduyla"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T15:31:44.162Z",
+          "price": 310
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PHILIPS Gc9682/80 Perfectcare Elite Plus Buhar Kazanlı…",
@@ -3414,40 +3454,6 @@
           "price": 90
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Asperox Sparx Diamond Plus Limon Kokusuyla 50'Li…",
-      "url": "https://onual.com/urun/asperox-sparx-diamond-plus-limon-kokusuyla-50-li-bulasik-makinesi-kapsulu-etkili-temizlik-p-2807293",
-      "price": 199,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003468940677.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 199
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Familia Jumbo Kağıt Havlu 1Xxl = 6 Rulo X 2",
-      "url": "https://onual.com/urun/familia-jumbo-kagit-havlu-1xxl-6-rulo-x-2-p-3465542",
-      "price": 149,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001616545795.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 149
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3561,7 +3567,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T15:26:18.156Z"
+      "added_at": "2026-12-24T15:31:37.765Z"
     },
     {
       "store": "Hepsiburada",
