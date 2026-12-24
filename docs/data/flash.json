@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T16:45:58.482Z",
+  "updated_at": "2026-12-24T16:50:57.102Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "D1fference Kapüşonlu Jel Elyaf Dolgulu Su & Rüzgar…",
+      "url": "https://sl.n11.com/n/vEJTMbF",
+      "price": 799,
+      "image_url": "https://cdn4.telesco.pe/file/LBpF2_sbBtCCWvJVRtU7pCgZB9X8vdrHOOwcvzcireR-YZ5JnM8WN-y5uOwHPXHfzR9u27Ee_2mTlPsr3Es-PlZdp27CXJrcwYZ3n6sT6eyD52olEJnLiFUAPPbn8D9pqgBi1Fgam_WnZ-epo0U8DdDJK6-RqN8EBnbL_P-W4boCEaG2EnEEb68BxL8tEDXexNvK8B0bRus7dTrMA1wmMKjElmEEEeidNqpP7dHKyinkUyXaHHl_vEyzMWCk_a5joXF4sT6MqhvZcUoSz8Dezinla9jihoQMYoIEEITAVBrgVbJFwGctPXyRFB_Ap_jc1Uc5eFYJLlzDp1wdgxYfDg.jpg",
+      "posted_at": "2026-12-24T16:47:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T16:50:54.078Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T16:50:57.093Z",
+          "price": 799
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SAPPHIRE ANAKART AMD AM5 ATX NITRO+ X870EA PHANTOMLINK…",
@@ -3437,23 +3454,6 @@
           "price": 1299
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "Yataş Bedding Stain Ranforce Çift Kişilik Nevresim…",
-      "url": "https://onual.com/urun/yatas-bedding-stain-ranforce-cift-kisilik-nevresim-seti-bej-p-2055012",
-      "price": 899,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/02/99/07/36/IMG-233251296065757380.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3567,7 +3567,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T16:45:52.125Z"
+      "added_at": "2026-12-24T16:50:50.531Z"
     },
     {
       "store": "Hepsiburada",
