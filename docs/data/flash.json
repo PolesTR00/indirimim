@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T22:02:54.476Z",
+  "updated_at": "2026-12-24T22:06:16.448Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
+      "url": "https://www.amazon.com.tr/dp/B0CJM4J2ZQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 803,
+      "image_url": "https://cdn4.telesco.pe/file/a8S_FVlsHUoK3jug8Or0lalbDqNXLf8KSBb8hzDpQXKoLpJ_znA4xuT_yYrF0ztFmHcLe53x0VyZmPOl3siMjS8ZJUsBn_rl-Jy-dwd2DSj7n0pIfStKxjFLQzfVlCAB5m4DXjgHz_CQQ782IIVQkdzJKw0mKb9BZDlzD8aZVbdgVGcT1BmDYNIFO-lt0aMg07v3azjo5ndWCVRNh8xdFhFi0DpFXtsWXbMdiz14cyrIFuvKmxY3mFU-Q-X_fRk5WOOlY6wXhLhj1IgbKYvxF4cDqYOYcoN21Nf4PiGOCKTDhYE8alFdG85_WpWX3JXMxw0lgIawnf-kxYqGAz6iKA.jpg",
+      "posted_at": "2026-12-24T08:35:11+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T22:06:10.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T22:06:16.442Z",
+          "price": 803
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
@@ -3410,26 +3427,6 @@
           "price": 49.9
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Cındy Classic Denim Gri Jean Pantolon 100277-90500",
-      "url": "https://app.hb.biz/qHUmdsnOIJkK",
-      "price": 749,
-      "image_url": "https://cdn4.telesco.pe/file/AdhMWL5J8PXdr9zfnxod5ACI5nbQW_qEdIwkn7ytYAIyPLUEfsAjQONtDaGEf0LzWycmTVY7rZBqtetIsMk4xWJ29IwzW82TXam4hSryp4im3-h_aGgWCxllZxqYIO9zGYU_NDVEVQa9OyViJaxACLc2rWFZ4f0S9y1amEK1_4uIDk-56cBAkykeZZoyMpcYBAhMwWheGrw5r0Ds5-GnuABvoOmXCmgI_Y_sNmCcUkvwYNgl65uytZKvcmUQu5bYNxFb8F0dD2SFoJxZNacA_F1Y1P2tXG3Cm5mUjR3mbqXbO0pSKeQ2YuMi_tAsIg_9m3Ags3tS0jFqMHxKp7GFZw.jpg",
-      "posted_at": "2026-12-24T09:30:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:31:09.092Z",
-      "coupon": {
-        "code": "STYLE100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T09:31:12.108Z",
-          "price": 749
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3551,7 +3548,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T22:01:10.306Z"
+      "added_at": "2026-12-24T22:06:13.429Z"
     }
   ]
 }
