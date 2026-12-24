@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-24T14:01:52.378Z",
+  "updated_at": "2026-12-24T14:05:47.009Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "adidas Samba OG FA24 Kadın Spor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261223220755-fdfb29c6",
+      "price": 1869,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223220755-fdfb29c6-k.jpg",
+      "posted_at": "2026-12-23T22:07:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T14:05:36.525Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:05:47.004Z",
+          "price": 1869
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hammm Keçiboynuzu Özü 300 Gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261223205547-aa27e00f",
+      "price": 64,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223205547-aa27e00f-k.jpg",
+      "posted_at": "2026-12-23T20:55:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T14:05:36.525Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:05:47.004Z",
+          "price": 64
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nutraxin Vitamin C-D-Zinc 15 Efervesan Tablet Takviye…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223204801-b0dd0a53",
+      "price": 151,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223204801-b0dd0a53-k.jpg",
+      "posted_at": "2026-12-23T20:48:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T14:05:36.525Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:05:47.004Z",
+          "price": 151
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GIGABYTE B760M E LGA1700 DDR5 7600MHz PCIe 4.0 M.2…",
@@ -3397,57 +3448,6 @@
           "price": 1544
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Anker Soundcore V20İ Açık Kulak Teknolojisi",
-      "url": "https://onual.com/urun/anker-soundcore-v20i-acik-kulak-teknolojisi-ayarlanabilir-kulak-kancasi-ultra-rahat-ip55-led-isikli-p-2291295",
-      "price": 1439,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000854426951.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 1439
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Soft Krem 75 Ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261223223353-cbf046ad",
-      "price": 64,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223223353-cbf046ad-k.jpg",
-      "posted_at": "2026-12-23T22:33:53+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T19:35:39.124Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T19:35:51.011Z",
-          "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Adidas Handball Spezial Kadın Spor Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261223222422-99528d38",
-      "price": 1731,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223222422-99528d38-k.jpg",
-      "posted_at": "2026-12-23T22:24:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T19:30:56.915Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T19:31:08.833Z",
-          "price": 1731
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3585,7 +3585,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T14:01:45.937Z"
+      "added_at": "2026-12-24T14:05:40.574Z"
     },
     {
       "store": "Hepsiburada",
