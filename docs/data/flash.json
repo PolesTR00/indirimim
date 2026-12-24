@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T12:31:20.149Z",
+  "updated_at": "2026-12-24T12:36:28.376Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Ibanez GRX40-MLB GRX Serisi Elektro Gitar",
+      "url": "https://www.amazon.com.tr/dp/B015NQS0XE?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5188,
+      "image_url": "https://cdn4.telesco.pe/file/MLeeawIGT1EtioCStlZELswzAiD5T5OjRKv-kVZ5QbizcjNlCKHzXzHcOPoWlEf3bXkTlf2r_bi8W1C6e7SrtHaU5Cuq2nSd03jHhcyx9z0MPT_v4htSANJI6WeHKCMISUoFgjiQ3q9CVBJuxxT7YnQNdaLWQ-VcA1LkX3glBucd7atPZMXDVPy0_oxrSrT6IIzxX10i0V48pvnrfdOX-DnozCuiBvMYfRdONcm29VI31_KkGbSbXuYrzhCtsA1f0lypd7nTxIkSXsytSBjcAV754c_tpbQCHjvqyJVrae-HiNUbMCj3xr8p-RT2KBX_HXDITfM-KyHXTElxaC2otA.jpg",
+      "posted_at": "2026-12-24T12:35:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T12:36:25.359Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:36:28.371Z",
+          "price": 5188
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket",
@@ -3452,23 +3469,6 @@
           "price": 250
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek 0110744-89939",
-      "url": "https://yakaladin.com/firsat.php?id=20261223174930-73da4071",
-      "price": 1049,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223174930-73da4071-k.jpg",
-      "posted_at": "2026-12-23T17:49:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T14:50:46.192Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T14:50:56.977Z",
-          "price": 1049
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3630,7 +3630,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:31:13.748Z"
+      "added_at": "2026-12-24T12:36:22.043Z"
     },
     {
       "store": "Hepsiburada",
