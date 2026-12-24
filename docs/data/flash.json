@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-24T18:45:56.665Z",
+  "updated_at": "2026-12-24T18:50:53.066Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS PRO H610T-CSM Intel H610 LGA1700 DDR5 5600 DP…",
+      "url": "https://www.amazon.com.tr/dp/B07MP97WNF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 5499,
+      "image_url": "https://cdn4.telesco.pe/file/EQN9ZxNSwIJjOQ0TGWFB5238Ivecbu-v9qREGuIVC3HrffrxVMhJj87Un2-tIfnnitPEre2CKT4Gz50vfYRr_B2ijobMSSTW3lO7ciVsONk7urZlEaNswTzlHxGx_-XI_d9RLD-9ndIGHzHea3SXV3OYO7AFBVR0PcStDm_-6qr1saxA_nEBO88fDkWqLw0DKQC2Un-oI3sI7iRdzuThxhB4y6bTe-Hrjn-ZUaLVFvh0WjPDifWlldHoUg0_hZrUbcocH2qpaJhD3JA_WKwHnHy3tC0ec_aJT23Ewj0vr6a6eBWtG-FJA8o9zb_ngjUWiTbZOuLc5GoV2CewRr1kpg.jpg",
+      "posted_at": "2026-12-24T18:49:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T18:50:50.049Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:50:53.060Z",
+          "price": 5499
+        }
+      ]
+    },
+    {
+      "store": "Teknosa",
+      "title": "Teknosa Satıcılı 5.000 TL ve Üzeri Ürün…",
+      "url": "https://publicis.link/tek-38063-b3zjz6z",
+      "price": 5000,
+      "image_url": "https://cdn4.telesco.pe/file/B5U0qmcII7A9Qiwyqs6AEalvBYmzlSwl-8QyGYYH7ypTPUNXuG6-pUbLJdlsU09NpqxYKIsJiw_R3DlZfrSC2_-em8goAbuIpJF0xz3r7M2NwMturoYatv9_8ScauP9898roRioQ89PZ9dKMLpam7Is2tXmGKipZFyCK3M5eyyhdQJACN85t8s59l0cWk0DD5kWrFnED3SzI-UESCzZ8rqKTrkAKrOPWmF8LXkDoIJS1VInkJeMBwbTDnq8oqY8nb9_J4WRjrwFPB5aj5fItY1h1hAre1j0z88mQh8aU0KZnap5vWwHaQRAgU_yFXHjmeVtiYJqg3BbkNHrReymOxg.jpg",
+      "posted_at": "2026-12-24T18:47:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T18:50:46.709Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:50:53.060Z",
+          "price": 5000
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "TUBİA Kadın Giyimde 2. Ürün 1 TL Kampanyasına Ek…",
@@ -3418,40 +3452,6 @@
           "price": 20899
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Thelifeco %100 Doğal Roll-On Deodorant White Flowers…",
-      "url": "https://onual.com/urun/thelifeco-100-dogal-roll-on-deodorant-white-flowers-60-ml-p-3258290",
-      "price": 114,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000822213669.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 114
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafé Xpress Original Soğuk Kahve 250 Ml",
-      "url": "https://onual.com/urun/nescaf-xpress-original-soguk-kahve-250-ml-p-3478166",
-      "price": 28,
-      "image_url": "https://m.media-amazon.com/images/I/516KDkPt-tL._AC_SL1200_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 28
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3541,7 +3541,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T18:45:50.350Z"
+      "added_at": "2026-12-24T18:50:46.709Z"
     },
     {
       "store": "Hepsiburada",
@@ -3566,6 +3566,14 @@
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
       "added_at": "2026-12-24T11:50:53.601Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "BEBİŞ200",
+      "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
+      "url": "https://app.hb.biz/2H4PvvjQ3lGT",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T18:50:50.049Z"
     }
   ]
 }
