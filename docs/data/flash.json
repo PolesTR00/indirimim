@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-24T06:45:52.790Z",
+  "updated_at": "2026-12-24T06:50:51.283Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Bade 2 li Kesme Tahtası",
+      "url": "https://www.amazon.com.tr/dp/B0BRJDJ1XJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 189.99,
+      "image_url": "https://cdn4.telesco.pe/file/PmuQ4Sz9eHZ3cpgtL4OGQMo0e8HBzreibOVsDx_TuKxBT2RMYHjWxspvBmJTNNTEeNSWmzzgJWImRNXzNhdLHLbEWEhWtAdizM4-cQvlhB4jKaatAdryRCVo02DluL5PxjR0DpuP5O5fxSHFNUaqjYHj6PoSHwZwmMer0-PcXWAjOD6kEkG_-TgbW6Kl6yqf-QpnqnSqA85WxdwJmWuWpa5b7YVU43YTR9bTaf0EgJEceuoVaVXqHIMt_Pknzvh4pUU72gPg5qEWIWNq-yWGcX8qh54jtZ3gMagQ7WOeELzS8zGPijV5-3M1YZPjynC5Ege2RqBqcH1nwyhFEx8akQ.jpg",
+      "posted_at": "2026-12-24T06:49:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T06:50:48.263Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T06:50:51.276Z",
+          "price": 189.99
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Komili Ege Sızması 2 Lt Natürel Sızma Zeytinyağı",
+      "url": "https://www.amazon.com.tr/dp/B08TNNZD7V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 499.95,
+      "image_url": "https://cdn4.telesco.pe/file/jYrCijUv3eomZBjJvlWZwUqkUQC244ilC4tnVPQnKkvW_ABEWDcYi8fPIQUuXmsR2ptfInCDpX_jYEpp6MCndjqAVq-POr6rGnsb89KCtqNQfuGcHM6uECGj_YCe5Tt8HvpLOTqSFD4NvDO37I_0FSmaBFbMvsXhCrz5h-6hIaNUG6Ea9oKN_yYYysQDK74A9nj5joKEdQDIFgKtGWkVm1dmq-1K37HP-MSGtm0TaPnJGiiE4VdVNyuQqPv14ph7scQt33R63GqfInZi2LE05bv3vIZHH4LkVXC8oFCVjAlWaAPR8Q7uW72guaqLLhM6iMCOC-BxqVUHc-27i9no-w.jpg",
+      "posted_at": "2026-12-24T06:49:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T06:50:48.263Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T06:50:51.276Z",
+          "price": 499.95
+        }
+      ]
+    },
     {
       "store": "amazonozel",
       "title": "Çikolata ve Çikolata Kaplamalı Barlarda Aynı Üründe 2…",
@@ -3454,26 +3488,6 @@
           "price": 259
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınmarka ALT211 Sütlü Damla Çikolata 1Kg",
-      "url": "https://app.hb.biz/BhYvfo0iY99U",
-      "price": 329,
-      "image_url": "https://cdn4.telesco.pe/file/rhjFAjpzh6eC6gutnnuXJd9P3yWBKNudUulqLDtmRPmO9LbF5us22s4VH0_fqM7JnYu5ECgl2zE8YsqaZMMXimNA7T9QIoRUC9_ThC_EKAui6YVyctGsrJg3-SyJv_B5azTZkKjBZ2YhXDI0KB1ZS0r-D6aN3xCwol5zRpA6YmcxULnbH7D_Fyf0byasx67CZAGvbgeON_maTEPit98IqpZjeqHRIMLyZR07WuBIlz4doifbg99SdLUyFf49IRqNP5q-NL44DSU8QZ1ixKxxdk7eNTGzigvSNRTQnHRjCcwIusZ5WVqdd7UwykZC9Fo1qsn2QMIaB8p7nOYI0dmZKQ.jpg",
-      "posted_at": "2026-12-23T07:35:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T07:38:25.942Z",
-      "coupon": {
-        "code": "ACIKTIK100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T07:38:28.953Z",
-          "price": 329
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3675,7 +3689,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T06:45:46.481Z"
+      "added_at": "2026-12-24T06:50:44.934Z"
     }
   ]
 }
