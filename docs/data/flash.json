@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T09:32:46.341Z",
+  "updated_at": "2026-12-24T09:35:45.991Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Uni Baby Şampuan Sensitive 200 ml",
+      "url": "https://www.amazon.com.tr/dp/B0HC3T5RYV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 49.9,
+      "image_url": "https://cdn4.telesco.pe/file/F7CUE-qdHCLt9PjWgX0_2HhZ0ACwDkCNhr7w0IBso0uLSKVsPpmEuDwlRJP-hM4ROMHnoL7w_hypAMvWAyrDghdp5HvWmUWaY7J0n0AMidB-QOHPDVWV7GfBX9xZDvPIcbiYiNznvZ4CQJnfKh0C05NsthJWCfowoabkKjSvb8cWRsQm9iojSLWSEiDPVHSAaZ7X6muDGedNFGL_dzjbpIurN9OV-GTPApn3EpkdnLE-poRXRIkZBkungnFv0qhw38ZvVQy2YFPHz0S3x7NurEM-yXIxxq2FUCEY6DMzWdPVGVPZgndZ4pWDyioCTUw42FpizQxM1CEj6D_eamMh8w.jpg",
+      "posted_at": "2026-12-24T09:32:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T09:35:42.975Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T09:35:45.985Z",
+          "price": 49.9
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Cındy Classic Denim Gri Jean Pantolon 100277-90500",
@@ -3447,23 +3464,6 @@
           "price": 139
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HP LaserJet Pro MFP 3103FDW 3G632A Wi-Fi + Tarayıcı +…",
-      "url": "https://www.amazon.com.tr/dp/B0BQLLQTQ4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 16097.07,
-      "image_url": "https://cdn4.telesco.pe/file/Nf1AUDxvQqDuHmVguuLx-x3TbLRdeJh0r0bmRLcQN9UOi42Yq4qtQuA1sfUT59aLfbmMl_72Svq_lzpIuOC1s5sFYjeQdEg7WrYxXR6gmHj1W_9WnMhzsyOoyTIXyUYiKOwGrQL3iGHrS33RmTy0tYU-uY6JYig5gNLBk1nszHAOpfDi5nwGBXHYkHV6q9jTOroA1a0_eOs5rGI3QmecZ9AM_uASBTb0bI29bjgp-rmfCBALnwls4KppIzfT7t1pZ0ju5MQl2yf3OPTPqH8iFiofci1Q67uuAnaZbzO8GBlo7qOkIoPUpHIYtoD0xlwDeKL33N2Tvz5uZT7zoqTv9Q.jpg",
-      "posted_at": "2026-12-23T10:15:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T10:21:28.187Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T10:21:31.198Z",
-          "price": 16097.07
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3657,7 +3657,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T09:32:40.050Z"
+      "added_at": "2026-12-24T09:35:39.595Z"
     },
     {
       "store": "Hepsiburada",
@@ -3665,7 +3665,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:32:43.324Z"
+      "added_at": "2026-12-24T09:35:42.975Z"
     },
     {
       "store": "Hepsiburada",
@@ -3673,7 +3673,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:32:43.324Z"
+      "added_at": "2026-12-24T09:35:42.975Z"
     },
     {
       "store": "AMAZON",
@@ -3681,7 +3681,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:32:43.324Z"
+      "added_at": "2026-12-24T09:35:42.975Z"
     }
   ]
 }
