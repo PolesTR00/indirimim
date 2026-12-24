@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T19:25:47.107Z",
+  "updated_at": "2026-12-24T19:31:07.065Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
+      "url": "https://www.instagram.com/reel/DhV8mkQpcrw/?dmpr=eHdoZzg1azg0dmJs",
+      "price": 1882,
+      "image_url": "https://cdn4.telesco.pe/file/GKYURVzyCEU1I_zfQ9lHrxzlS00F3V0vXYhPoDh15LbU5a70hBkIFtMR2504u5CQDynKv499xOlODJ77tnsTsyRrYVqywQJB4iKZ4pc6OyoomWieOE17HwX3gdlbBD4Dl_-PPOu5pIrriYu9D6D1rlQJPVL5pQeull11dOrbFWmccaJIgvFu7QT-L8hrnIqvvHfVgNH3FMsUWk0Vy1-d5bCsSFTnUDe850e8lIg3mhoudVI2A8LIgnjnxkldnb1aftEmzxFVAr2u9dJovyLqQwg1lHGiihgMAbSnxgsSr8IHgvPDkBEHLVHb8a5BKm2L4MramkdrV1uzPAyc6uafIA.jpg",
+      "posted_at": "2026-12-24T19:01:45+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T19:31:00.395Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T19:31:07.057Z",
+          "price": 1882
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PHILIPS 5000 Serisi Buharlı Ütü",
@@ -3435,23 +3452,6 @@
           "price": 399
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Huawei Watch Air Akıllı Saat",
-      "url": "https://onual.com/urun/huawei-watch-air-akilli-saat-beyaz-ultra-ince-tasarim-guvence-paketi-hediyeli-1-92-inc-amoled-ekran-p-3758278",
-      "price": 21499,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003452177550.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 21499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3573,7 +3573,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T19:25:44.090Z"
+      "added_at": "2026-12-24T19:31:04.041Z"
     }
   ]
 }
