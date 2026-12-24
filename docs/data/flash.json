@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-24T17:26:18.364Z",
+  "updated_at": "2026-12-24T17:31:05.424Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kiko Milano KikoMilano Ruj Smart Fusion Lipstick 410…",
+      "url": "https://app.hb.biz/JuSLa99ibbVB",
+      "price": 249,
+      "image_url": "https://cdn4.telesco.pe/file/ouBDe2kzy9Eh_pOPIlsJYx4z1HijwXLD1EzObYd38QMNxmt9wpKw9vGCRYIDEx2CIGpIBRuxIgsEqaLpngvbnSFQ4moCthhxH1s8S3ER5hSRfzPcEd0PadddvW1WRFPlVuPtcoVtXoCXBuibhsMWvFZ2yacJfoFxXHOPGFiPuK6pKC3N33aHbs-qW29Zj2dTIfrYTt692Cec8z99gPV7XPN8tRuEgHkDkMShjUmfao7Weo1YoKwvrzz9D3T3TamojeF0aHaR6Jle98iAjk8Mt3z58SUCG2sDrDQnscFs-IL6KW9qb0cKtSMvaB4qOMAe8zCACZEmDdfoL4CzfmFTJw.jpg",
+      "posted_at": "2026-12-24T17:27:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T17:31:02.404Z",
+      "coupon": {
+        "code": "ÜMAKYAJIM100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T17:31:05.417Z",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 17 Pro Max 2 TB:ProMotion teknolojisine…",
+      "url": "https://www.amazon.com.tr/dp/B0FQFP4XDG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 138512.12,
+      "image_url": "https://cdn4.telesco.pe/file/D1ErsLI8YVTrpviW_WeHE_o2iDuZXKRgvGj0ocusz3KjEy1-Ao3l3x1x9RGqiD9kD5tL5I3JnQCSNYmTe74Z3iB-QLqAWNXfiRBc-dJfKkroRABMDMR9FPPWwWG22PLgTK5LwKKYUFZUEmcewAU6NMLrFX0QU3qXaSewh7cCQzFbo_1M4TICh3yTqjo6sG7JqFyRW1GYdIr5yb1AeF31T-aFxxGXxtlmJaeXw40dlvV8FRwIO0MU_bwj6wt4AchPZLOufcjWSvjgGVlOACi_9tmn_Eu9H0gdQfBqmq2OINSuFoq_oYfvMAliqiD0Lh_mYp5u0JwDA3REogyKLKj5vQ.jpg",
+      "posted_at": "2026-12-24T17:28:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T17:31:02.404Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T17:31:05.417Z",
+          "price": 138512.12
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone Duo",
+      "url": "https://www.amazon.com.tr/dp/B0HJB15F1R?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 194113.79,
+      "image_url": "https://cdn4.telesco.pe/file/jLMmfSNNfeM5L4MMeTRbpAnhMlswX07erhs-9jsY7EVaapvyOBkIz_9QDYGa9SCJbOUGh1qlEafvvsc1UwUiZAa_W_A7yR7m3ogYoJddrdle2sUTyW0iBc456nbxWcz6XzjEn4XqGiYv5BBEpMYMrbjdvZQY7l9aKFvT0aYC1Iys6LgtCKlk272ndKaEQNwj6GTrDjB3t0SYY--lhIYSxATQZ3woUFX6tMwoiP2wq5zQvGqITTYhx9DTUL1moznW0_yB9QEJuuUG8yhuFSgsnXYTkcvj6DA1DCYyDyjMa7kd2Kd3URym3k4wVLXLqtPmLlIrCNZaskdQCCsKIpn8Dg.jpg",
+      "posted_at": "2026-12-24T17:29:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T17:31:02.404Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T17:31:05.417Z",
+          "price": 194113.79
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Godiva Bol Sütlü Kare Çikolata 60Gr",
@@ -3403,57 +3457,6 @@
           "price": 799
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Luis Bien Organik Aktif Karbonlu Diş Beyazlatıcı Macun…",
-      "url": "https://onual.com/urun/luis-bien-organik-aktif-karbonlu-dis-beyazlatici-macun-75-ml-x-2-adet-p-2903549",
-      "price": 129,
-      "image_url": "https://cdn.dsmcdn.com/ty2034/prod/QC_ENRICHMENT/20261125/13/8a4aaf8c-ff14-36c0-a466-72993f760e0e/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 129
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Doğal Mineralli Su",
-      "url": "https://onual.com/urun/hayat-dogal-mineralli-su-12-x-500-ml-p-236593",
-      "price": 88,
-      "image_url": "https://m.media-amazon.com/images/I/61iu3HOiBjL._AC_SL1000_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 88
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Süvari Siyah Slim Kapitone Mont-34893 Siyah",
-      "url": "https://onual.com/urun/suvari-siyah-slim-kapitone-mont-34893-siyah-p-2431971",
-      "price": 1299,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/15/49/49/28/IMG-1833318838976983990.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 1299
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3559,7 +3562,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T17:26:11.735Z"
+      "added_at": "2026-12-24T17:30:59.061Z"
     },
     {
       "store": "Hepsiburada",
