@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-24T12:21:05.221Z",
+  "updated_at": "2026-12-24T12:25:53.481Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Persil Toz Sık Yıkananlar Çamaşır Deterjanı 3 Kilogram…",
+      "url": "https://www.amazon.com.tr/dp/B0F197RB1W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 131.9,
+      "image_url": "https://cdn4.telesco.pe/file/EWdO5CjghJibZ1X2-wjmwoR2hAEgUHf84EUwojRLjs7_LwM2v8DfRGWiyPth3YgD-yeald3iSiQ0q6RjDdlsCKUomoeXQ2YM0Om-gg1-shLbxXr6FZxQySvYS-M_M93PID_0LuCg6CAlOC5iHjTZmvpInhTcMMAD33eKKjLeU66Wn_KRXDp7mhQZjg2pRmApn0kcUZAUO89pJ8Us9yeceEZVM49RaISeLSDDIiAqpiQjj0yj53W_DiJHItm4fffcNluboHq9lZgSSxw2FHnt9JyxFPMqSwEes6P5PPEiEo9POFLWHOQMiKVNuGJmZ13rmpLomT8M9scwcuJD8cA51w.jpg",
+      "posted_at": "2026-12-24T12:22:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T12:25:50.457Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:25:53.473Z",
+          "price": 131.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Patos Critos Acı Süper Boy",
+      "url": "https://www.amazon.com.tr/dp/B0DJFMK6CW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59.9,
+      "image_url": "https://cdn4.telesco.pe/file/CMnT_6xvvKx_7AVUQdJ7XSPOgHzSKNjEShwRSYIOZDlq9eoOvkyLrb6xilSvY08HFh6bY7irWypycyVQEPbdAriuYpZaaoIgAXNtr3OfyGY6j6ZP11dw_Ayr2EpPudCkq9LUF8j9aAS4gpFVTcb1GT-j7ufct_8a6vQ2WOBSRo169q1bQvH7Zvi2xqVUAX6sbzSwRpdvxsu9SbebZuLWb7k2ALdZxX91wz_EtXHImuoeqIcKxVMjde3CJA6_LSA3wHDbVGA7GX3xHbI_6msXO_4XaUpG3kGvDMNgB1NlvrMUcxRijomenRbZevb4hYibL7mgHkrDAGAWOz9O8IVxIA.jpg",
+      "posted_at": "2026-12-24T12:22:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T12:25:50.457Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T12:25:53.473Z",
+          "price": 59.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nescafe 3ü1 Arada 10'lu paket",
+      "url": "https://www.amazon.com.tr/dp/B07N5HFQTM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 49,
+      "image_url": "https://cdn4.telesco.pe/file/UrFCKjVmzvAhMD5kHVOzhYbTaT8rBA3Mm1_5jshHuV-FTvcbrzp4nOD305Pbm1TpfV5Gbhwq9iQpBSKEd7AmobdWHdY_w6d0J5JhEPJ-zTEemifEr7oIrSSz8Ne91vKgl8ZlU4uQY2A-UQRYBQ6n5aveOnvgx0WyLFpLlbH7aWr6pzejVW4zWECVo-j6_iUH26zOGjSoaPKjPyAmHgxoMHhYOQgd9RAZ_3bfDIdoe1U-gkKBSmenadh4vz4lTfP12-UMiBk02FtoF64c_GZtVQLHx-y-htKIuy5YhFBhSJOk7-GGALKvrL7W1bd6H3F61O_tPsEIcLZoI00dgWWaBg.jpg",
+      "posted_at": "2026-12-23T14:34:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T12:25:47.144Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-24T12:25:53.473Z",
+          "price": 49
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nescafé Gold Filtre Kahve",
@@ -3412,66 +3466,6 @@
           "price": 531
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafé Xpress Original Soğuk Kahve 250 ml",
-      "url": "https://publicis.link/amzn-38063-i0jik25",
-      "price": 28,
-      "image_url": "https://cdn4.telesco.pe/file/NjcT8xqM499n2sIKoQXUhIBoU60K2NsYHqmYjEe7AtBGwu1P5cTRv7tGV106swkGJ2hWuqTpV5xO6aq_GtBxlV-pHZnWz9UTwn_6etMyTZx5kZD-uK_9e-w0pxjE0QFJwpHUHaYtQCRQe7FPHr1Dscn7iBEFVx07OFSV78lrmb_gHIzSqVdiU7caarR5Z3xayAATWjGjmEvTBFKMSEAQYGmrvexJUUSrgeCQfakFJxylsshLUBjsl2yWhrKZNW0StFrHQsZsabqPtSFx40en--49wgDVgF_fc7fTrZAajskjnNH6WjCU5a8JbJPWYmhjEj7SbOA0gY7ClpRwlVy2SQ.jpg",
-      "posted_at": "2026-12-23T14:39:20+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:40:47.719Z",
-      "coupon": {
-        "code": "NESCAFE200",
-        "text": "sepette kullanın. Farklı çeşitlerden ekleyebilirsiniz."
-      },
-      "history": [
-        {
-          "at": "2026-12-23T14:40:54.180Z",
-          "price": 28
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket",
-      "url": "https://www.amazon.com.tr/dp/B00X3I71W6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 68,
-      "image_url": "https://cdn4.telesco.pe/file/sTZbnW6CcZ4OY9DUKaNRpOSs3aTaTcKrSzJ7rO98Zi0_6LQL71ZhqeTS72CDw5BpAFJHhkHTUyYTU93hl7L9l6R4rdEH84yIQ9EnSZLKh5elcfgxqxmQBD2fCqF_7TCTz3vQE1cr0YgABn9jEBg31doJFkNncXZYix4v_o05iyeYcvRDegs7mvrbPxvBe7lAzuaDDQ11-bCX_-dCEC7KCMA9Hs7qmbYHu5jITySSC9xWlRfqx8YIzg752a3dtO4CMIOnpR4b1PXK7a8nIjk8Jxd1-L-7iNIicpVSnvjsnHNeZitEcp8MKLwpmWR9Yr8pjDaEFSuR96nJ0bEeteJTZw.jpg",
-      "posted_at": "2026-12-23T14:32:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:35:40.279Z",
-      "coupon": {
-        "code": "NESCAFE200",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-23T14:35:46.732Z",
-          "price": 68
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafé 3'ü 1 Arada Sütlü Köpüklü Çözünebilir Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B08QWRZ5XG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49,
-      "image_url": "https://cdn4.telesco.pe/file/MPptCq19-5jsZuu9C3l59itNWTT5nPUfS7vFVvO413W5yVgLKr8JsxbDCvBuKrLMLT98u51ShJwnzcD1PehdvxOaswuzMS7MBRfDQRel_H5p7kVOybch7oIuYFpfXnxy_DJgO4YWMUukP4GzQuYmUVv0ce2CTBRmwVR4c4PQOrTN6p6drEwVraQYxkY0Bc5wVPHHIvTDQHiDOpQMtUx4hSALcl-EMPTpgYmVufYRfPElS3Zts1Er9ptblcd_d-RNe5nNP9KUmoqH102FgTQ0IWb-y-NtCk5oZ-1dAODmzZSZZGd8SlekqT9NHC9YrB535ZLWzeZe-QodVzsEwGcJQA.jpg",
-      "posted_at": "2026-12-23T14:34:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:35:40.279Z",
-      "coupon": {
-        "code": "NESCAFE200",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-23T14:35:46.732Z",
-          "price": 49
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3633,7 +3627,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:20:58.888Z"
+      "added_at": "2026-12-24T12:25:47.144Z"
     },
     {
       "store": "Hepsiburada",
