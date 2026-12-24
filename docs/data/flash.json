@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T13:01:16.295Z",
+  "updated_at": "2026-12-24T13:05:51.214Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku Erkek Beyaz Atlet %100 Pamuk 6'lı Paket İç Giyim",
+      "url": "https://app.hb.biz/IZ8vV0mhfP80",
+      "price": 310,
+      "image_url": "https://cdn4.telesco.pe/file/TDma5Tbfr8xNkR_oZAn-3_qRrreKo5_JpkYT080aBTdUO8UdnnWoXerD-lZcdld3oU47S7tmEWy6mKlPeXsr3zct5hohKGGwx_rdMZVUkx103bZZveUkjnsAnG-G47j8D7Y7t4V7cSsL_QXZgrWFYF8fqTfLAzBw1Sk7FbbAe0X98-dxWqIxO9LF9YphBL1sj_KRwpg_xH6fHwDapv8vLgEmYXLh2oukBjZgJD8bDRwqloiTvSJnImdkFaFo_v7NkbeM9nfCio3t1BFhI_gDQBgk2s9MtNEtdflWApO8uAH87xD2eeO6ZC2dKY1dpt_JLdGBtuhJ9dxB4DOXJ1k4-w.jpg",
+      "posted_at": "2026-12-24T13:03:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T13:05:48.196Z",
+      "coupon": {
+        "code": "TUTKU200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T13:05:51.208Z",
+          "price": 310
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "TheLifeCo %100 Doğal Roll-On Deodorant",
@@ -3446,23 +3466,6 @@
           "price": 724
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robot Vacuum H50 Beyaz Akıllı Robot Süpürge + Paspas",
-      "url": "https://yakaladin.com/firsat.php?id=20261223192729-a664a6dd",
-      "price": 18499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223192729-a664a6dd-k.jpg",
-      "posted_at": "2026-12-23T19:27:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T16:27:31.446Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T16:27:41.852Z",
-          "price": 18499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3489,14 +3492,6 @@
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-21T14:55:43.657Z"
-    },
-    {
-      "store": "Amazon",
-      "code": "STIL500",
-      "text": "Amazon'da Moda kategorisinde 2.000 TL'ye 500 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-21T13:05:49.592Z"
     },
     {
       "store": "Amazon",
@@ -3616,7 +3611,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:01:10.044Z"
+      "added_at": "2026-12-24T13:05:44.765Z"
     },
     {
       "store": "Hepsiburada",
