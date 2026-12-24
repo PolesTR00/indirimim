@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T12:15:58.283Z",
+  "updated_at": "2026-12-24T12:21:05.221Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nescafé Gold Filtre Kahve",
+      "url": "https://www.amazon.com.tr/dp/B09Y41MBSD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 124,
+      "image_url": "https://cdn4.telesco.pe/file/GmKQ-OeUoMUlsv5ni-TIA23WeK6kA-ZX1HANUKItVmbnewX58wksJmMh5HqxBU2lRZYzvRTUrKYkXr-RG_IFaUnGf_9dAXe7kFu7dzqYOKp8HcgKHbWMndLBG8fP-tgUqnQ1o3hu6EGcid_LTKzigHFneO9s8W33jzDGWekhK5SwS8OV0O85un5EooK9RGQlWD3APBmyG9D3FZ27zRqgbdp0zW1CY8IRVG3BcW8beTIjpNMYFuf1qg9foeUzfCEh8W0KZSGDpqC_ey3vphYZjyf9_jsU6Xc2OpQF3W_B3h0qzh2XAENZszkPWzurSC8xRj6_mZ6XkgPtiyXTxNEG4g.jpg",
+      "posted_at": "2026-12-23T14:26:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T12:20:58.888Z",
+      "coupon": {
+        "code": "NESCAFE200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-24T12:21:05.213Z",
+          "price": 124
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Tutku Erkek Beyaz Atlet %100 Pamuk 6'lı",
@@ -3452,26 +3472,6 @@
           "price": 49
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafe 3ü1 Arada 10'lu paket",
-      "url": "https://www.amazon.com.tr/dp/B07N5HFQTM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49,
-      "image_url": "https://cdn4.telesco.pe/file/UrFCKjVmzvAhMD5kHVOzhYbTaT8rBA3Mm1_5jshHuV-FTvcbrzp4nOD305Pbm1TpfV5Gbhwq9iQpBSKEd7AmobdWHdY_w6d0J5JhEPJ-zTEemifEr7oIrSSz8Ne91vKgl8ZlU4uQY2A-UQRYBQ6n5aveOnvgx0WyLFpLlbH7aWr6pzejVW4zWECVo-j6_iUH26zOGjSoaPKjPyAmHgxoMHhYOQgd9RAZ_3bfDIdoe1U-gkKBSmenadh4vz4lTfP12-UMiBk02FtoF64c_GZtVQLHx-y-htKIuy5YhFBhSJOk7-GGALKvrL7W1bd6H3F61O_tPsEIcLZoI00dgWWaBg.jpg",
-      "posted_at": "2026-12-23T14:34:17+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:35:40.279Z",
-      "coupon": {
-        "code": "NESCAFE200",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-23T14:35:46.732Z",
-          "price": 49
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3633,7 +3633,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:15:51.969Z"
+      "added_at": "2026-12-24T12:20:58.888Z"
     },
     {
       "store": "Hepsiburada",
