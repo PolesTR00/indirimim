@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-24T07:10:53.139Z",
+  "updated_at": "2026-12-24T07:15:56.837Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça…",
+      "url": "https://sl.n11.com/n/vEHyB6N",
+      "price": 454,
+      "image_url": "https://cdn4.telesco.pe/file/A6OegM2MzxFZDQ3CqRW-P5zzoSSQeOg-b521Z84VLJbcJH0M7lSYt-bQCZCSKbc3DrTe_WNdz0Mdgf1oNh7VAE6ztBNuaYuyF5QJZwTm3tv7kE49Wi-lqtkBtazzcB_J6nchB8u33JqQigMG3Mb1b5Z1ikzaUy49MazfRaJgRJorKona0QYb6oPwPiQoSI-_B0GjfGU3BntnVnyekPZIbDJ9oNth8qqAziqO27wWMcgsiQ6w6Nvd28SN72h_iJ4bL_ix_OaU7nDl2HmFwAaA4VCY3CEeEtNx3mhLVypCwh2girtzZQxPnoT4c3OwLSbmJ82-JkX5TMnT0eCQrAIMrA.jpg",
+      "posted_at": "2026-12-24T07:11:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T07:15:53.820Z",
+      "coupon": {
+        "code": null,
+        "text": "sayfasındaki 550 tl kuponu kullaN"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T07:15:56.831Z",
+          "price": 454
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "CAMPER 17665-011 Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261223113314-98574621",
+      "price": 3773,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223113314-98574621-k.jpg",
+      "posted_at": "2026-12-23T11:33:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T07:15:46.599Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:15:56.831Z",
+          "price": 3773
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Loobex Şarjlı Taşınabilir Mini Mesh Nebulizatör",
@@ -3442,40 +3479,6 @@
           "price": 1599
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı",
-      "url": "https://yakaladin.com/firsat.php?id=20261223114637-f6c0e17a",
-      "price": 559,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223114637-f6c0e17a-k.jpg",
-      "posted_at": "2026-12-23T11:46:37+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T08:50:43.371Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T08:50:53.623Z",
-          "price": 559
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Bernardo Stone 7 Parça Granit Tencere Seti Siyah",
-      "url": "https://yakaladin.com/firsat.php?id=20261223114502-d684fab7",
-      "price": 1599,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223114502-d684fab7-k.jpg",
-      "posted_at": "2026-12-23T11:45:02+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T08:45:45.503Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T08:45:55.982Z",
-          "price": 1599
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3677,7 +3680,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T07:10:46.851Z"
+      "added_at": "2026-12-24T07:15:50.496Z"
     },
     {
       "store": "Hepsiburada",
@@ -3685,7 +3688,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T07:10:50.117Z"
+      "added_at": "2026-12-24T07:15:53.820Z"
     }
   ]
 }
