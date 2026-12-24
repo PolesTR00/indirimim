@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T13:35:46.894Z",
+  "updated_at": "2026-12-24T13:40:55.055Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Akçe Home Bohem Gökkuşağı İskandinav 70 x 20 cm Ahşap…",
+      "url": "https://app.hb.biz/FWWUPRXWZOLb",
+      "price": 283,
+      "image_url": "https://cdn4.telesco.pe/file/hz7St1rGkpu1AFScms6dPSeUTH-3SFncZpsNzzNLOMf6fcnz8UDGZITB3vNMSy-AsQMl4A2WqyakSZV5EswaxSUSVBC_CgT3-wqbGazPiGtcgdR5ygbreRGqlLy5zWB5_1Khylcnn2-uGoi1DPXiFk1LAuENFL0yZrKHtHCzOycL5WyWqsPDByqUW7zhTfwJovS9E1ulCkAb6NXmWK7VPk0mT50uLF9YVB-6BCMQTMy1fhg_umzxFBQbey-YP5RucaOj1L8irptuqcRMYsXi602amIf7B5qDbHwtTxwHGKxH42a4ul4Ssqc6f5x8yrDE9RJTw0oxAHYuqagHGaA5bQ.jpg",
+      "posted_at": "2026-12-24T13:38:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T13:40:52.039Z",
+      "coupon": {
+        "code": "DUZEN100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T13:40:55.049Z",
+          "price": 283
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Tubitak Çocuk Kitapları",
@@ -3431,23 +3451,6 @@
           "price": 5753.31
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA MEN Erkek Sprey Deodorant Fresh Active 150…",
-      "url": "https://www.amazon.com.tr/dp/B07K48CKL6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 96.9,
-      "image_url": "https://cdn4.telesco.pe/file/rQvobLv_UtJG0HqLX109lYwVrzV_MHnbZIg273QNBqMu8HQMRod2d0kY8W0JNGpeiG-jU4bhUR2P19uGyBWqdVrDKeany4My3w7O-4FUVElVPJjoGMnwKg-kB4PDiNu0iZi5ct2Rb-S2ujfdnxw6eXHazyabTFSik-yYvICHkPA-OHZ15AfsNS-qtj-9pPQ6JnTGLZvfb26kTMQQjSFSqP3IDuNUB0G3s-bjLLjRaJ2DjMbTc2AkuvsIZpOIDAzOvD6IwrZNH1f0tce_63_PbQQ6xIA0ePVT60niDyTsYTT08ePvNeL9acULGhUaXVMt0nviJzJ5YJpXgfz5maTXpw.jpg",
-      "posted_at": "2026-12-23T17:07:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T17:10:49.958Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:10:52.964Z",
-          "price": 96.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3593,7 +3596,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:35:40.541Z"
+      "added_at": "2026-12-24T13:40:48.460Z"
     },
     {
       "store": "Hepsiburada",
