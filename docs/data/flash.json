@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T09:15:54.832Z",
+  "updated_at": "2026-12-24T09:21:00.317Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Antebella Antep Fıstık Kreması 200 g",
+      "url": "https://yakaladin.com/firsat.php?id=20261224121747-b984ea35",
+      "price": 154,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224121747-b984ea35-k.jpg",
+      "posted_at": "2026-12-24T12:17:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T09:20:49.621Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T09:21:00.310Z",
+          "price": 154
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mistirik Ürünlerinde Tüm İndirimlere Ek",
@@ -3447,23 +3464,6 @@
           "price": 298
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch AdvancedImpact 18 Baretool Akülü Darbeli Vidalama",
-      "url": "https://www.amazon.com.tr/dp/B07669C9YF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 6384,
-      "image_url": "https://cdn4.telesco.pe/file/e75t4LKMghPPgUCkqLhb3OpxQsoUzLOm0bzIV-P54hv_WfS8PgOW4zRLvYhDCRPRnhbFkZQ8qx4nAB4tDAhv5DfV2v_-4C0X2TS5Qmo7c_Nf42w_O2sWu1jTnw1BPPsBuHDi9GCrbxQktcnT85FjI3_Lwa7PyFAwqKuVUhzIN8kWCojw5tPwqAO46OKuYFXiuBKy5t3kufiBCLlo-SW0JW9rs_HZkKHHTgjkbSqRxZjPxb4kf2SdAOPzTiQT9hsXkeWLdxSlHgIcj2wKnelziPXlNcMlpEg6BodY-Phi_imKeR8Ij3KLJN54sWQuBjeYSB9loSA_guNq8pqUl4Y-EA.jpg",
-      "posted_at": "2026-12-23T09:56:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T10:01:13.522Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T10:01:16.533Z",
-          "price": 6384
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3665,7 +3665,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T09:15:48.469Z"
+      "added_at": "2026-12-24T09:20:53.847Z"
     },
     {
       "store": "Hepsiburada",
@@ -3673,7 +3673,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:15:51.816Z"
+      "added_at": "2026-12-24T09:20:57.297Z"
     },
     {
       "store": "Hepsiburada",
@@ -3681,7 +3681,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:15:51.816Z"
+      "added_at": "2026-12-24T09:20:57.297Z"
     },
     {
       "store": "AMAZON",
@@ -3689,7 +3689,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:15:51.816Z"
+      "added_at": "2026-12-24T09:20:57.297Z"
     }
   ]
 }
