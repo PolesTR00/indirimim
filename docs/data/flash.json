@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T10:56:03.416Z",
+  "updated_at": "2026-12-24T11:01:17.609Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo Edge 2 Pro Akıllı Robot Süpürge 25.000…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224140030-21a8dde5",
+      "price": 32430,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224140030-21a8dde5-k.jpg",
+      "posted_at": "2026-12-24T14:00:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T11:01:07.600Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T11:01:17.602Z",
+          "price": 32430
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bref Power Active Okyanus Kokulu 3'lü Klozet Bloğu 3 x…",
@@ -3457,23 +3474,6 @@
           "price": 59.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tursil Bulaşık Deterjanı Limon 750 ml",
-      "url": "https://www.amazon.com.tr/dp/B0H4NXG122?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49.9,
-      "image_url": "https://cdn4.telesco.pe/file/rAuSAJ_UhJ_BLueZMQflRwfAMD1udwOxi4caLLOv-S2M2saTGK1b8X717jUQIb7JXhPrlt1sMQ8B8MMYVyvX8yjhoQapBgmbKtZFA4_3kCsnr4Cy2jRn1nuyWVTm-9GwwEELYKfq3etRI8QAtJd7dZvpY9CBlcwu-AAuMeWfrxCr7fffqB7zlQAOmmDqoT2A0k6j9kdIQ0fK4lE52bAd-Oo105DExbuaUOogSt5ALLREQrLbR74Cvsl0XSXyCoeiMrss3uCdupAk_M9-PCLKzdkfA_1xvypja3htKunFeHo-cROs7YWoVYxWG4qJO_R9-UMHvmvoL4KOAXrqCIeWhw.jpg",
-      "posted_at": "2026-12-23T10:57:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T11:01:19.834Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T11:01:22.844Z",
-          "price": 49.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3659,7 +3659,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T10:55:56.714Z"
+      "added_at": "2026-12-24T11:01:11.364Z"
     },
     {
       "store": "Hepsiburada",
@@ -3667,7 +3667,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T10:56:00.400Z"
+      "added_at": "2026-12-24T11:01:14.590Z"
     },
     {
       "store": "Hepsiburada",
@@ -3675,7 +3675,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T10:56:00.400Z"
+      "added_at": "2026-12-24T11:01:14.590Z"
     },
     {
       "store": "AMAZON",
@@ -3683,7 +3683,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T10:56:00.400Z"
+      "added_at": "2026-12-24T11:01:14.590Z"
     }
   ]
 }
