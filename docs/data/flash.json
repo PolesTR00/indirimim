@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-24T07:15:56.837Z",
+  "updated_at": "2026-12-24T07:20:55.843Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı",
+      "url": "https://yakaladin.com/firsat.php?id=20261223114637-f6c0e17a",
+      "price": 559,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223114637-f6c0e17a-k.jpg",
+      "posted_at": "2026-12-23T11:46:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T07:20:45.622Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:20:55.833Z",
+          "price": 559
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Bernardo Stone 7 Parça Granit Tencere Seti Siyah",
+      "url": "https://yakaladin.com/firsat.php?id=20261223114502-d684fab7",
+      "price": 1599,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223114502-d684fab7-k.jpg",
+      "posted_at": "2026-12-23T11:45:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T07:20:45.622Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:20:55.833Z",
+          "price": 1599
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça…",
@@ -3439,46 +3473,6 @@
           "price": 256
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
-      "url": "https://sl.n11.com/n/vEC99Jx",
-      "price": 503,
-      "image_url": "https://cdn4.telesco.pe/file/gMasoksHf-G3oc7BmL3X5PSxAZN62v1ovtU0kdYMWIAC08h8ZSE4g7zNUA7XZnxP4f-l1vvQ-zFkXXL3knyDhaLrLjB8FC-hXZzVha0Z4MbksKjPiitzHINkU48pdvgv75Ly-Ai_auOJgrvo0pGVQQNEZ73lZkAI0LpeKrMPEhE_UQkPLTK2xrjtwhFirrINvg7bpeuhGPooG-il-itf1Sb4j9saE03QXRXXdoFT0irKu9wfqs13f5rMYBbkQXQ5KoQiDZRi3dmbrGOHqfMj_LLNomR_F-tJdcQM5da1Z5jsUF6zJStuhL4XHkBK7UniF7PUZh_CrT15c7Mjv6jYGw.jpg",
-      "posted_at": "2026-12-23T08:58:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T09:01:23.703Z",
-      "coupon": {
-        "code": null,
-        "text": "Ürün sayfasındaki 1000/500TL kupon KULLANIMIYLA"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T09:01:26.716Z",
-          "price": 503
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Bernardo Stone 7 Parça Granit Tencere Seti Siyah",
-      "url": "https://sl.n11.com/n/vEC7O3o",
-      "price": 1599,
-      "image_url": "https://cdn4.telesco.pe/file/Hztm-dLokAXJb2yPetmexSDEo6WU2DM8G_vcLrz2t-d1mcuKeV8ZV5bHWlQ2kuhbH7d19sW-qn3b-j3xaKiZKqk40wsb1x3PJJg5kfd_UE9bM3q0-j24GhK-tJiSaHl2DgEo7mXqoMXlgxAmmDX5RHzAWKr_x2zZ4UBfh_sVausk4qg60_w2VsUt9B4z8DZyO0ADxTEAnDBJL9Skor1R9CqKeGaRTQaw44_KTavb1qByxypK-1FedSXujpF0G6435ErrVX4SIhgkjBHTgbv4kkbWwZHu1diAwVxQYxOBDnXBJ0DBSYRFhVovWAwWs6eXyMuTDjBOvLkq6xE5zQcHRg.jpg",
-      "posted_at": "2026-12-23T08:53:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T08:55:45.970Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T08:55:48.985Z",
-          "price": 1599
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3680,7 +3674,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T07:15:50.496Z"
+      "added_at": "2026-12-24T07:20:49.576Z"
     },
     {
       "store": "Hepsiburada",
@@ -3688,7 +3682,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T07:15:53.820Z"
+      "added_at": "2026-12-24T07:20:52.824Z"
     }
   ]
 }
