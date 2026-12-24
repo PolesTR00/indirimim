@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-24T18:57:54.406Z",
+  "updated_at": "2026-12-24T19:01:17.516Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
+      "url": "https://www.amazon.com.tr/dp/B086XYFJ3J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1882,
+      "image_url": "https://cdn4.telesco.pe/file/gwmVP5A1HjwkGgKaBttPZB6O9pBYECLxKURHokWDMnCifTacWFzM7b8edK_eItW91Y01CDmM9BgEeI0bEngq3KNAbExd6m9DgihhtYOv3uftJaUcFEGJlfuj5wiLCbj153cxZnjxk7q6zppfv84rJC3SbDWrs7QLsa048a3vuDwjCjvYIImk3THf3O4MKKSWGlpoLFWiAcmK8YHosQjO8jk1kc23rbbZLG7jTphRBje1V1RRp9K_7Kgdg8ZsBFPp8E5P25hFzW5YyZTUzZLPnbD46DmJsiIuk0JDRR-i-6g8-ur59FmeiVPf0u4oC-Yv48rfrX8hdFvgnEnqu2eeMg.jpg",
+      "posted_at": "2026-12-24T18:57:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T19:01:14.494Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T19:01:17.508Z",
+          "price": 1882
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Bitter Gofret",
+      "url": "https://www.amazon.com.tr/dp/B0BYDM76J2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 166.43,
+      "image_url": "https://cdn4.telesco.pe/file/sDHyVmDNyqIzdq2RKvGvNDt_a3LgiXusCCe64_5vu1LgjiIRbOyxLQw5k07A4knM8wY8AXm4mlK2TMKUE5OcT6utrl8y21x2ltsF2VGqAbZL9RngP20DnYv5m10i4wlBYfu5B0HN35xIrzTSJGWijTEyOFGCL41w5JgQr-nNiwxkKaJVPFIOiOd5AXJLessUHIRhvb9aH2eYPse2lGAzNh-OpOkcGjDwFid9-MV3wHBFbcteOxdzqAU-arSNhBofYL3Aby0UFjDgdUbt7GsE7Bw_awO2mT4T03txVLVDq5Eh_pcNQ-GOTlULetWSlj7MtRGpH05v6lMxC-RQjAQMPw.jpg",
+      "posted_at": "2026-12-24T18:58:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T19:01:14.494Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T19:01:17.508Z",
+          "price": 166.43
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
+      "url": "https://www.amazon.com.tr/dp/B086XYFJ3J?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1882,
+      "image_url": "https://cdn4.telesco.pe/file/LWRR0rcqEF4BVrtWQ6p7QcP01avsxE5b5KGydscWDcIiOaYD29erYFDoxAvci-3NjqP4_j3GV-qDsVaG3C7S3eov4sg7wV0ePDc7PbociJWQYReavoviySyZE49SBZ0JLGRSUHsSmgGJAw6r1YtN1Pjv3rkCUSQUvSWhQ80BUYUu98goo2EX3Zp7yfHmv26vLixPH0aw7U6VCx20RDVUpRcP6mmdOYG6yLZHJlLzBhGnaJgRfk6o6--7FBxRloG4amgqv_iXr19l79RKwdZB6go7pGCEM9KO5OFWgGKOEuO-64rUPd2ObUCCxU6PRQLHn8lqd9ifmdYVPMCTOTUjsQ.jpg",
+      "posted_at": "2026-12-24T18:58:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T19:01:10.815Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T19:01:17.508Z",
+          "price": 1882
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS PRO H610T-CSM Intel H610 LGA1700 DDR5 5600 DP…",
@@ -3401,57 +3452,6 @@
           "price": 92
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Waspco Proteinli Kurabiye 40G",
-      "url": "https://onual.com/urun/waspco-proteinli-kurabiye-40g-p-3431804",
-      "price": 18,
-      "image_url": "https://cdn.dsmcdn.com/ty1940/prod/QC_PREP/20260812/17/2d60c932-8434-3d8d-a116-d374aff7dc1a/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 18
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
-      "url": "https://onual.com/urun/dreame-x40-ultra-robot-supurge-beyaz-12-000pa-emis-gucu-p-2107896",
-      "price": 26299,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001790379051.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 26299
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Shark Powerdetect Turbo Başlıklı Şarjlı Dikey Süpürge",
-      "url": "https://onual.com/urun/shark-powerdetect-turbo-baslikli-sarjli-dikey-supurge-p-3545907",
-      "price": 20899,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001189175274.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 20899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3573,7 +3573,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T18:57:51.376Z"
+      "added_at": "2026-12-24T19:01:14.494Z"
     }
   ]
 }
