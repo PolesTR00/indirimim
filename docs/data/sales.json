@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T14:52:28.383Z",
+ "updated_at": "2026-12-24T15:50:47.155Z",
  "pp_at": null,
  "steam_at": "2026-12-24T13:37:50.954Z",
- "live_at": "2026-12-24T13:37:51.553Z",
+ "live_at": "2026-12-24T15:50:04.796Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -165,12 +165,27 @@
    ]
   },
   {
-   "id": "epic-free-b515df1279a240a493e3841f3e6a0dc3",
+   "id": "epic-free-sea-of-stars-sunset-edition-c9cf97",
+   "store": "Epic Games",
+   "kind": "free",
+   "title": "Ücretsiz: Sea of Stars: Sunset Edition",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
+   "url": "https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97",
+   "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "epic-free-b147a2be906141109b85a94b5a8d54e0",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -184,7 +199,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
