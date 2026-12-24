@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T11:26:24.363Z",
+  "updated_at": "2026-12-24T11:31:08.764Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Aula N-69 2 * 3W RGB LED Işıklı Masaüstü Oyuncu Laptop…",
+      "url": "https://www.amazon.com.tr/dp/B0FX5DQSGN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 358,
+      "image_url": "https://cdn4.telesco.pe/file/ZQ11E6iLKzNjRXd2p7MrUX-GCvrrP97cOCaol_xmPe6ZzkmqWps4R4eN47kwf-CqjPG7EoX9JoKfcm5MU6iLqtm9ExQHJAHuLzTarmqQSiDWslyadQuaIMV7jSl7BPHlmKs4ywPxGm3cFzRwlfysJfQI3jLKRrgRZGpkJGpGzsLphvShxJ8hauIt-ivgiIzWXM9gepM1Vyn0_wKghBfI5yLq7UDIqYKzzuEHZ6Sc0Wlj5w_zJLdzTFc1RflCmgMsa4ZxFMmIXVnkOS7UdB5kFIY-y1XzW7sDkEWjBuEOlwW2Yz98muzvbhKMJlLRutz-EEOlvMhHWzrUqOnb_8NtlQ.jpg",
+      "posted_at": "2026-12-24T11:26:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T11:31:05.744Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T11:31:08.757Z",
+          "price": 358
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Defacto Slim Fit Dar Kesim Balıkçı Yaka Basic Düz…",
@@ -3467,23 +3484,6 @@
           "price": 335
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Duru Yoğun Onarım ve Nemlendirici Saç Kremi",
-      "url": "https://www.amazon.com.tr/dp/B0G5H9VVCS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66.32,
-      "image_url": "https://cdn4.telesco.pe/file/BdD-pHjEawvaxTqdrBTNm88SI7XYbxmJD18LpG2p9OKeOKjfG7ijASwpT_rKLFXBTcBZW7zQN8zljmGoWNQWTEUIQFn_YUxz7pw0HBrYVhcOfdTW356bll8w6iJD24pnTHcSuTwIetgAsCOe0sSwh-WDsQhca8a1HH87OX1VtaqC3DfAm4PQEfw0-h2NV0NRrHU7E2jCmLfC7_A7gdTFG3kH86nzb3QMPva0TmYivtNrL3-La2RZORsi6JlnSCGr0UmfO8NLiLBSNnOIo0OpiMxdjf7K36icRu2xSRoaPhO31TypKTfCbThCIaAOYwLCWR8AP-t4jEwLBAqI2NKnYQ.jpg",
-      "posted_at": "2026-12-23T12:12:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T12:15:52.719Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T12:15:55.732Z",
-          "price": 66.32
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3669,7 +3669,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T11:26:18.020Z"
+      "added_at": "2026-12-24T11:31:02.489Z"
     },
     {
       "store": "Hepsiburada",
@@ -3677,7 +3677,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:26:21.345Z"
+      "added_at": "2026-12-24T11:31:05.744Z"
     },
     {
       "store": "Hepsiburada",
@@ -3685,7 +3685,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:26:21.345Z"
+      "added_at": "2026-12-24T11:31:05.744Z"
     },
     {
       "store": "AMAZON",
@@ -3693,7 +3693,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:26:21.345Z"
+      "added_at": "2026-12-24T11:31:05.744Z"
     }
   ]
 }
