@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T09:40:56.391Z",
+  "updated_at": "2026-12-24T09:45:54.505Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Yashica City 300 Siyah Dijital Fotoğraf Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0GPN9FHRW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13479,
+      "image_url": "https://cdn4.telesco.pe/file/Cq9N9Vb5fUhWgTyr5A6ynDHLd4IMTAdaRRxE_VDRILp67C50S43rdvcLF82k5JkenpPDBQH-o2gJo3SzL83BlSB6lERLsgvRPBhEXd8kBd9kUNrBk9yLoEvoxnxLXgWuxjoud9GYn4ummIQYufqXILmSA8TfMb3wP4C-rPFtDyIboacakMmWUDMHQDe7m148Ngis3OBsVWnwIjZTl8n0QOB_DdNHKjBAzSsVFqSDatpJN8oR5IOcWa_3rC4kEp8WKQUeDpzwoCJFXbkJdlnSifCY4BS2l3ZkC1AWNBO5q8IAZYUFhfo8C18CQ5GIYalIegHhNw217_l2pJbNm8Tq0w.jpg",
+      "posted_at": "2026-12-24T09:42:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T09:45:51.488Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T09:45:54.499Z",
+          "price": 13479
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Uni Baby Şampuan Sensitive 200 ml",
@@ -3444,26 +3461,6 @@
           "price": 268
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Jetjel Renkli & Beyaz 1480 ml",
-      "url": "https://app.hb.biz/7Gro8EVmtDha",
-      "price": 139,
-      "image_url": "https://cdn4.telesco.pe/file/MycM4Lcby-bWGAtoK_Zi9vutiETN08QNDHdozJdTjSe4ShK1a08PRDqEuZ5xNP6EAORomSXlYxz2Tc6sve03IyW7rAqgsG1d0cOFOvPbbTnphVIZIDfReO51pk9WwUHp5oDW6wz95-df5sAgT6A3Rma26kybpU6ySFZKH2usjl7pJlSmdpWjH--QKDc-IxvN8XYap2HDmWOnceCa535tVNH86bAZDq8t6cszQ3Eo-4HW4AC1BpxKC9jEUY-JZXg-lY234OBgoB8ExZqYzwVo9OuyPaYrqcszy-F47Qt_OlwMuvWBO1wvp5NHwe-nplR3b055IDwMqPsJMIK5PrL_8g.jpg",
-      "posted_at": "2026-12-23T10:15:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T10:21:28.187Z",
-      "coupon": {
-        "code": "CLEAN100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T10:21:31.198Z",
-          "price": 139
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3657,7 +3654,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T09:40:50.083Z"
+      "added_at": "2026-12-24T09:45:48.270Z"
     },
     {
       "store": "Hepsiburada",
@@ -3665,7 +3662,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:40:53.369Z"
+      "added_at": "2026-12-24T09:45:51.488Z"
     },
     {
       "store": "Hepsiburada",
@@ -3673,7 +3670,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:40:53.369Z"
+      "added_at": "2026-12-24T09:45:51.488Z"
     },
     {
       "store": "AMAZON",
@@ -3681,7 +3678,7 @@
       "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
       "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T09:40:53.369Z"
+      "added_at": "2026-12-24T09:45:51.488Z"
     }
   ]
 }
