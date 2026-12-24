@@ -1,6 +1,94 @@
 {
-  "updated_at": "2026-12-24T13:55:51.491Z",
+  "updated_at": "2026-12-24T14:01:52.378Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE B760M E LGA1700 DDR5 7600MHz PCIe 4.0 M.2…",
+      "url": "https://www.amazon.com.tr/dp/B0F2NTK1ZH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3565.7,
+      "image_url": "https://cdn4.telesco.pe/file/jZnYhMnLITzrRZpH56Tzlp_u42b-V2gces3JQiU0TjKjhs7WVrL7Ds_7FLOCV9u7xE9rqV9LXwwnTxJlcbzw8Zg0fRDWwVD_Qv3z2Zbw9Hw4Wncz4miKkcKpWOBF1ubzhaovVXUTcZ_Wgrf2KG6kKREGLV5UWSoZlCJsrKrr13maqaY28pMlvgnn93dqpHXtLnQ8VKCaS0V3s89WH6UpAI42y2urHey0vtAZZB-iQsbsrM_zA0CN2gMW-JW1Zav5TyWhwgyW7uIXy-18JZKlwq6SddC79UvWcd53UTRylrdc9qmCpAu0FsrG1vwr7fUCzWu5ddCHkLqa9u6wam9DUg.jpg",
+      "posted_at": "2026-12-24T13:55:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:01:49.360Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:01:52.372Z",
+          "price": 3565.7
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE ANAKART AMD AM5 ATX X870 A STEALTH",
+      "url": "https://www.amazon.com.tr/dp/B0G6121N27?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 17596,
+      "image_url": "https://cdn4.telesco.pe/file/AOcSg_E4AoPWvVaVXj3Nll00E3QJ8KUt5Vs4Tsw-e2U26TLQK-ykm3G0xZfHAP7XoSoYIG37T4CFeA3uCX4XH7jUJIA8KyaBAhzOSRAz7vkk1JGq2VsReMxEA6hekAhUyVPeRLHFhgj-pd2Wyllg0dx2kT8KknwMtRSVo8iBR1k7BUieIAUr77j2DKmIS4QZQHCe4739ND8fDOszkNh0TZpLR88hAa0BZPz-ZFjMGSwDYUVqZFOT1ZeiCwd_5wynPmsgTZna7kQxnal3IKz_fHQQd257lPFqd5L_lSu5pVQBxcUpqIO3vFBttxIZe6su8ttk35ueFz9MrkU0psd0Hg.jpg",
+      "posted_at": "2026-12-24T13:55:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:01:49.360Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:01:52.372Z",
+          "price": 17596
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE ANAKART AMD AM5 ATX X870E A MASTER X ICE",
+      "url": "https://www.amazon.com.tr/dp/B0FRFKJ5LL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 23520,
+      "image_url": "https://cdn4.telesco.pe/file/dU2x3ONstq1qhPVXzH_4DinUD8Sc0krczPFU4bSVN5UwjKy_yGf5rU8GD61RemV5AF1jUt9sfIYiYTk0TqVBpX288XjrRi2ywPTINa82GcKnpYy74qIkRFls9QTUeb1U7fhXeKyO6Fu5NpTl8m9iNc3ExJEr_BfwNOkn0nvQerfCO31I-NOwiV4Tx_E8mXqEDwt6qU9VY99NM6k54o37QSwyXGoHJopfWDn8x-Wl9tXetNsCVmhX0SJZFj2p4JLYJyhsxPjn_uLsy20XQhFuJQWZaCzxcv4DqnXe-4xWQPBlbG32BCf79TFADLHOaeb2IlVLBCQ8JUqlVki5ki9ADA.jpg",
+      "posted_at": "2026-12-24T13:56:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:01:49.360Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:01:52.372Z",
+          "price": 23520
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GIGABYTE ANAKART INTEL LGA1851 E-ATX Z890 A MASTER AI…",
+      "url": "https://www.amazon.com.tr/dp/B0DNG4SPC8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29462.01,
+      "image_url": "https://cdn4.telesco.pe/file/SXJ7r-E98nSvFU5-4_hF3S_bB5X-vqTQZeYFwkKWaDvNi7YIcUZLgeQob8bv7WQocq0gEqrzMgE-gIO1U-ldZkHRatpGwwuD510Eng1mmMkxY4LaOxZE26LS7Tn7nJPdVxmw83GtBKNWTpWg2gQDyaiBrvnZa6lD7UW-m_6i5UqmanVdF2tz6G3bnWe7Z0Q0aYLebgeP2cjCWaU6dfx3e1bXsVeCYg83-IUNY-UgEP27knlhGLWMpAI0xSPwntXf7KanPen_oN78sI_QRFubGdgKDVyQ8mtc4iDFLA6tJJDPkJyizczRYbLFhYiIQbaODH5UcLUyG28mfw4rkSNacw.jpg",
+      "posted_at": "2026-12-24T13:57:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:01:49.360Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:01:52.372Z",
+          "price": 29462.01
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Madame Coco Chapele Çift Kişilik %100 Pamuk Ranforce…",
+      "url": "https://sl.n11.com/n/vEJdn7g",
+      "price": 639,
+      "image_url": "https://cdn4.telesco.pe/file/KN2NiEnq76YHTNaqkU-_A6x6g4IFdaSnjcumSOu6wA6IqP0OC4fliZ8mq0LkG-jCnD96g-j3uuJ91NJoVy-YQYsubM_n-0PkPWbXIIGQ4RQ0xl9251E9MfQ0lYloyovD-M-6MRyB3H4rC4Ksy78uZrYPAFt7nsTHpQb6309IeqfvL6vDhdMpGI4oiOT3wilt3LRVh9jVWBuMy-TSEtFGJg72cBb298rGy_a5i6gHOEc69vF-a2DhX5-Wxh6tjoeCiWn6sb1uK0597YV0FY41q8b9SdNVwu6I4L5vZMdVgzGMKDbCO1VpBU3tyXhBkfYP-mzIZbkJejPPlIPFfNrpMA.jpg",
+      "posted_at": "2026-12-24T13:59:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:01:49.360Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-24T14:01:52.372Z",
+          "price": 639
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kadim Türk Kahvesi 3'lü Set Orta Kavrulmuş Yumuşak…",
@@ -1954,8 +2042,8 @@
       "title": "Oral-B Pro 3D White Advanced Luxe Glamorous White Diş…",
       "url": "https://www.amazon.com.tr/dp/B0D4F6523X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 53.18,
-      "image_url": "https://cdn4.telesco.pe/file/qv2Kq6Fy4xnsbv55wmip20NGCevx-Wh_O8uhs74_uOA9EyRjwMv4CGmnp4hCyJvXQCxjsaSzdpFGAx9jlbraylcbwhfCt-hTCgDobzAntnuKZnYmyFQm33pvt77gBIajblEJLhydMMTldDIJKr9I9-Ltn-nneHuEPN8FJWpHopkRp25GJ0t2sQaTzKYq5sq-enVjAqZ5amtdA82Nw2-3TR2fk46m5f1-Ccvk1uK6UfupyrjPVpNodjx5S_hoFpVIz1PaICsZSYvvToU9QTSv3Q4uHNMrkWIUliYK-ONK4zYszMu9E4OAFee0FKrLOZjwyk5oc6JuF_BpHdG8kCieJQ.jpg",
-      "posted_at": "2026-12-24T06:58:36+00:00",
+      "image_url": "https://cdn4.telesco.pe/file/W8bY_yZT2_QGI_kirrNckMSgQVOYQ7qu75bxv_T0yXJe_OuZXPz8mIbF-opRMXYzNQKnQDdtXWw5DgIC_-d8mw5ImYoVcIr3kO8XMyo4wpZPQtFsFezJCpLV50dIsugquIsGI2n9CJctRdzI6nlAI3XSGRQcALYKiqydPvep-jJaRMN3uX30KsdCJgnmOf6lT7MLED6wiT1hQ05Zkoc-BYIL3MmPUeLgyzRiO5zo5dmXzc0ADcE-9UOVW76tnuk3MfSVor7NdcfcCOfdRlvf1UjSvPcO2fLnZ7RulKTFeHPCzyVDqD5tpytXorqswbmu8-_fLQe5U6R8NTi3fm1kIA.jpg",
+      "posted_at": "2026-12-24T13:56:50+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-24T07:01:18.371Z",
       "coupon": null,
@@ -3360,94 +3448,6 @@
           "price": 1731
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1914,
-      "image_url": "https://cdn4.telesco.pe/file/qTxNUUGiB3kyku5kJ-K-hjVS0kwN6BktP-NIe32bWr8Y4A32wncLXJ8ROL3gpMDCHQPLDm3pfHmd_2utygL5C9KttBlHpJSt3WSNB0hqc1Hv2gu1WI6V6kt8nGarymqu5YqjgpkvzAxiyIAv_J-KsjKu9VDNCTf4dyd__z6HPt_gebVIpt_6FfKJ6LwJiueM7QFJZIHrSw03Di3Z8UFF30OkgXv0MCO7Q59HnshemCRMmjInBW98uPoIZzsLrkIg0Oa0rbv8dbUlbZDYKQ8GSWVcCpGdKrsLSetS0wp1QDUu-0HIRAa8kPYzRWseuSswfQvBEC4S-aJl52tB06XShw.jpg",
-      "posted_at": "2026-12-22T15:13:36+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T19:26:14.143Z",
-      "coupon": {
-        "code": null,
-        "text": "Ürün sayfasındaki kuponu kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T19:26:20.976Z",
-          "price": 1914
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "adidas Samba OG FA24 Kadın Spor Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261223220755-fdfb29c6",
-      "price": 1869,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223220755-fdfb29c6-k.jpg",
-      "posted_at": "2026-12-23T22:07:55+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T19:20:42.768Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T19:20:54.550Z",
-          "price": 1869
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB GDDR7 OC…",
-      "url": "https://www.amazon.com.tr/dp/B0DVH1Y9VN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 92091.51,
-      "image_url": "https://cdn4.telesco.pe/file/EdXEgxzFgqVf8gKEFmZW8jvCNk2NMHvGiNHXRFR1j59zBrwl_FyatD4e6B_khExldDDHVvVhZRjSViza7SFCYRiqlZnga8mduB7YrKFHfFfs70oS24EjWKSbefPvFg37DTZe2m34WU8VEk-1PU5LSd9BR289Z-_3J665xfuxudkvRlyHfiWPwPWm5XPe9NASTIjU4UhIvfNlhk1QDNaqzCdrCtX2nB38lkh8zfRiehs0RaJnua7_DTwcrlzqmz0XrsmZVma2uNZS4cFdfkLCbz8n4tzkxJF_KAFzXGFiwH2I8RArS2flLrS8l5A7gPwOHqQXiQKF-KktbUoOHaTX0Q.jpg",
-      "posted_at": "2026-12-23T17:55:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T18:01:12.648Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T18:01:15.662Z",
-          "price": 92091.51
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hammm Keçiboynuzu Özü 300 Gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261223205547-aa27e00f",
-      "price": 64,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223205547-aa27e00f-k.jpg",
-      "posted_at": "2026-12-23T20:55:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T18:01:05.246Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T18:01:15.662Z",
-          "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg…",
-      "url": "https://www.amazon.com.tr/dp/B0HS4MTQGZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 899,
-      "image_url": "https://cdn4.telesco.pe/file/KSFwBTsv6xaGge6Z1j4QzRGgeGRcGbUEiA71Br6tMlkBF4I-1I4cMSWL1nWFASKMyS8RwIxaS-C0I98rjqYYH6T2BeOMrirrwIsIo5KCzrSnEDnVHqgTY8YdN6AuvJjqrChVcHOHFjd_beL06Wkfh9Yb1r2sv_c_YpiieE0i_rj9ZGyLwHtRQ9nHlvZOtjORG39lKocBVBS8N7b7lDCpYyWKFzWJebUSpclb6-Bt38lT9u8ZdE138Ou5zvCli9EUvqzodYJ3Y7dFqE2q9wCq41G0uHf95xdaQZIk0FxqTbmTJBbySwLwc_nnIANYZtT37YqUJu4QOUY0tku-ayWixg.jpg",
-      "posted_at": "2026-12-21T20:21:22+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T17:55:38.456Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T17:55:45.621Z",
-          "price": 899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3585,7 +3585,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:55:45.101Z"
+      "added_at": "2026-12-24T14:01:45.937Z"
     },
     {
       "store": "Hepsiburada",
