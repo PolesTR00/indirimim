@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T18:10:54.443Z",
+  "updated_at": "2026-12-24T18:15:51.404Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Lavilla Prime Granit 6 Pcs Sahan Tava Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261224211343-2d5277e9",
+      "price": 947,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224211343-2d5277e9-k.jpg",
+      "posted_at": "2026-12-24T21:13:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T18:15:41.274Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:15:51.400Z",
+          "price": 947
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Damak İnci Antep Fıstıklı Beyaz Çikolata",
@@ -3435,34 +3452,9 @@
           "price": 5749
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "U.s. Polo Assn. Erkek Koyu Yeşil Eşofman Altı…",
-      "url": "https://onual.com/urun/u-s-polo-assn-erkek-koyu-yesil-esofman-alti-50293449-vr079-koyu-yesil-koyu-yesil-p-2998053",
-      "price": 531,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/08/75/89/53/IMG-3169262015001158608.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 531
-        }
-      ]
     }
   ],
   "coupons": [
-    {
-      "store": "amazonozel",
-      "code": "tükendi",
-      "text": ".",
-      "url": null,
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-21T18:11:23.806Z"
-    },
     {
       "store": "amazonozel",
       "code": null,
@@ -3557,7 +3549,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T18:10:47.843Z"
+      "added_at": "2026-12-24T18:15:45.160Z"
     },
     {
       "store": "Hepsiburada",
