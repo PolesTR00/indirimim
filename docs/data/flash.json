@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T18:31:07.900Z",
+  "updated_at": "2026-12-24T18:35:48.911Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "TUBİA Kadın Giyimde 2. Ürün 1 TL Kampanyasına Ek…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224213351-f1048f1b",
+      "price": 1,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224213351-f1048f1b-k.jpg",
+      "posted_at": "2026-12-24T21:33:51+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T18:35:38.345Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T18:35:48.903Z",
+          "price": 1
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hascevher Lavilla Prime Granit 6 Pcs Sahan Tava Seti",
@@ -3435,23 +3452,6 @@
           "price": 28
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "Shark Neverchange5 Compact Pro Hava Temizleyici",
-      "url": "https://onual.com/urun/shark-neverchange5-compact-pro-hava-temizleyici-pembe-p-2854877",
-      "price": 5749,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/16/48/20/24/IMG-4136386933282837301.webp",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 5749
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3541,7 +3541,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T18:31:01.651Z"
+      "added_at": "2026-12-24T18:35:42.324Z"
     },
     {
       "store": "Hepsiburada",
