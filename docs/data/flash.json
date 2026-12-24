@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T22:17:50.694Z",
+  "updated_at": "2026-12-24T22:21:19.171Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sprite Limon Aromalı Kutu 6x250 ml",
+      "url": "https://www.amazon.com.tr/dp/B07PKD8WP8?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 131,
+      "image_url": "https://cdn4.telesco.pe/file/rVEm1TE-b3_4ZdtSzds8OwVOr3gxR4PVCcjmdX0xNllM0FIIe7PQytkDMuc7AcD0J3jQ9G7rh4GdZBcQBIUQUUDes2pXRqRv9blmzhxrfPm7wNuW63Ba0ZgL7Dg_aA_gza5n-su17CKEwREl-uHI34heMZmoFwOY98O_lpoNQMNmhvgi0Z7HtX_e9Od-Ly3LuKaEHaqIyGOPSG4vmnzj6n8nB_s86RUo632DPqmaB3RpSRU65nvqt2IS5mqL0-RDXkevff7unpdY5KA1djxuEqOnzighOLs6tk7_x_KqHn4LkkOmBuSOv7it1X5rCW3dNulSrHG5HZCWRHYRXXnDmQ.jpg",
+      "posted_at": "2026-12-24T09:47:44+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T22:21:12.833Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T22:21:19.165Z",
+          "price": 131
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Antebella Antep Fıstık Kreması 200 g",
@@ -3407,23 +3424,6 @@
       "added_at": "2026-12-24T09:55:37.388Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Toz Çamaşır Deterjanı Sık Yıkananlar 9 Kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261223132753-f3fd5747",
-      "price": 268,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223132753-f3fd5747-k.jpg",
-      "posted_at": "2026-12-23T13:27:53+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T09:55:37.388Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T09:55:47.376Z",
-          "price": 268
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3545,7 +3545,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T22:15:50.742Z"
+      "added_at": "2026-12-24T22:21:16.153Z"
     }
   ]
 }
