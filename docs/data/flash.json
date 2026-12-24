@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T19:35:43.088Z",
+  "updated_at": "2026-12-24T19:40:53.585Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Uni Baby Uni Wipes Comfort Zeytinyağlı Islak Mendil…",
+      "url": "https://app.hb.biz/Cu5bYsaqEPfk",
+      "price": 62.93,
+      "image_url": "https://cdn4.telesco.pe/file/L_F7O8vUNyNQhPBEbenHx94UnwXxWf1dr4T5jz5H9I0jjHIebUEc3DFjRaBqtMEaeFb6LACKAl1P33pOgoolVYX-DM6P0Uxmt8B-Xrtt7FvDfpVr7COL_Z4O7gMR5ZoRWgflq2jay-zPl5Wb9CqTMD4Hb7zMUosYlcVIscD04_tyRbOcqzSIB3NHVgQpyrGKvgmChDdG5Zio1A-YMkxAnpR8dtu07fGxEM1aM9IEt56xWZhWmzdglE7VzWXSVHfmn4ag1Zq3Qhs10R0c_sQSnpq5jDiDF9526txaQtgegKw6j-6qKHxelJj-N-5RjyiFWEo2kPLsSyp5mp6CydvwvQ.jpg",
+      "posted_at": "2026-12-24T19:38:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T19:40:50.569Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T19:40:53.579Z",
+          "price": 62.93
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
@@ -3435,23 +3452,6 @@
           "price": 5499
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "Japandi Bohem Doğa Ve Ay Temalı 45 Cm Sessiz Akar…",
-      "url": "https://onual.com/urun/japandi-bohem-doga-ve-ay-temali-45-cm-sessiz-akar-mekanizmali-uv-baskili-dekoratif-duvar-saati-p-3752340",
-      "price": 399,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/14/66/22/10/IMG-1358947858228803133.png",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 399
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3573,7 +3573,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T19:35:40.074Z"
+      "added_at": "2026-12-24T19:40:50.569Z"
     }
   ]
 }
