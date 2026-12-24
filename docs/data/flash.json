@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T15:51:49.126Z",
+  "updated_at": "2026-12-24T15:56:23.858Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch Home & Garden UniversalPump 18V Set",
+      "url": "https://www.amazon.com.tr/dp/B0CLM66WWJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3501.23,
+      "image_url": "https://cdn4.telesco.pe/file/Zp13CTTsnSXNOQNKlaFqC6g4yVyJ6uBGkQamq0NtDFamuDsLQBRTflMoqYR_NRqbJc_2oer-nM8FNqdq3v50T6yDuGXX1bmsZmnxwOf6ImwFXtBCdOVu5sZXhfpEp_k2aoskzwkp8JUH3Jr_mNOQak5xFianViw3CtQG2kwrrULa45c8BS1TpBA1szcQZ9rDjsLKtQ0-1nw7el1U1WlunYR_f4xEyiq0fbdX_7VLxqzmcNYBi2O0tJFlY6jzaqx_D_ARUaXavKfOlNKy_-qzKNoQDFjNdfLRR3s1dOIe5Ymmmfl5pduPDxkLgrAB9AmwMKEtVPsF-V01TrS852eKmg.jpg",
+      "posted_at": "2026-12-24T15:53:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T15:56:20.840Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T15:56:23.853Z",
+          "price": 3501.23
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Sleepy Easy Clean Gıda Sodası Yüzey Temizlik Havlusu…",
@@ -3437,23 +3454,6 @@
           "price": 250
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bref Power Active Okyanus Kokulu 3Lü Klozet Bloğu 3 X…",
-      "url": "https://onual.com/urun/bref-power-active-okyanus-kokulu-3lu-klozet-blogu-3-x-50-g-okyanus-3-p-3478129",
-      "price": 90,
-      "image_url": "https://m.media-amazon.com/images/I/71NTQhLFS6L._AC_SL1183_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 90
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3567,7 +3567,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T15:51:42.828Z"
+      "added_at": "2026-12-24T15:56:16.944Z"
     },
     {
       "store": "Hepsiburada",
