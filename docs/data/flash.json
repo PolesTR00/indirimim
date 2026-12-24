@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T07:05:46.546Z",
+  "updated_at": "2026-12-24T07:10:53.139Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Loobex Şarjlı Taşınabilir Mini Mesh Nebulizatör",
+      "url": "https://yakaladin.com/firsat.php?id=20261224100652-65ac037f",
+      "price": 692,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224100652-65ac037f-k.jpg",
+      "posted_at": "2026-12-24T10:06:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T07:10:43.084Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:10:53.131Z",
+          "price": 692
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Royal Canin Adult Chihuahua Yetişkin Köpek Pouch…",
@@ -3459,23 +3476,6 @@
           "price": 1599
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "CAMPER 17665-011 Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261223113314-98574621",
-      "price": 3773,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223113314-98574621-k.jpg",
-      "posted_at": "2026-12-23T11:33:14+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-23T08:35:20.802Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T08:35:31.210Z",
-          "price": 3773
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3677,7 +3677,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T07:05:40.278Z"
+      "added_at": "2026-12-24T07:10:46.851Z"
     },
     {
       "store": "Hepsiburada",
@@ -3685,7 +3685,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T07:05:43.530Z"
+      "added_at": "2026-12-24T07:10:50.117Z"
     }
   ]
 }
