@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-24T14:45:57.809Z",
+  "updated_at": "2026-12-24T14:50:52.095Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé Crunch Tam Tahıl Ve Pirinç Gevreği",
+      "url": "https://www.amazon.com.tr/dp/B0CNQ114PK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 87.68,
+      "image_url": "https://cdn4.telesco.pe/file/cKC4Sx0Pm5B7aYuaT6bMmRByKFzcbwtItpXETEzyRrOeirsa_nKtsfsTx_wAThDow1OvBMtxCXfUODup2t7nzIFXZmAvn794w7hzaAj_7RaZ6CL8MFewMvRBre43EZEwDhV0lUDUSXybXfBrcPyu9W7a1oNCSiKuGPFrNO5ulFDT_GCY5wl30C5c4fpxfYFMto5XhkytW8RzM76kqX02EVlrDHWZ5gEEyFy35u0jwECy2zgtlCN-OQ_04tKOT4mI9fuuWj2BE0vzT29gVDFvkb6M_DeHXU2jNL0y-LCyacbT27exawEpEQxcndHt_6mSR-c3ssQqg_31Vuw-TN-q6g.jpg",
+      "posted_at": "2026-12-24T14:48:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:50:49.079Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:50:52.090Z",
+          "price": 87.68
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Cam Temizleyici Çiçek Bahçesi 500 Ml",
+      "url": "https://www.amazon.com.tr/dp/B0FH6YWJ85?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 39.93,
+      "image_url": "https://cdn4.telesco.pe/file/VZyawCdYNYKK8ixTYZzV92BuQBeLlAfoHoEWD7mYnKdjB06s_2kt4rqxrr2RnR7wviEV6TBWg16HEEsyyT7I1hSuWe_DVqm2JBBPCSAWzy2NfbSrZnvoK0v6_5WVkha6UUUmYAIlyP5O2GeU4OxbGy_rSkI1C2WpH84uRYfkzvhPbOb4b7QfO7fkA_9KEsOEf-Vgfi0e7cFmdvtG6xXKO_l_VdhK_rJsl-6Rbql_LcH4R8RLPuLzXHXTMM5FWFMbX0lbxIBLB-3H0-JROoK0ygY6RO16hDsXe3Qoaic4rFGM2HAIeBfUc2cdZI9mD88Ac4M-HmFQW6Zdqp26_lq2nQ.jpg",
+      "posted_at": "2026-12-24T14:49:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T14:50:49.079Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T14:50:52.090Z",
+          "price": 39.93
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Yedigün Özel Lezzet Tatlı Portakal Aroması 1.5 Lt",
@@ -3414,40 +3448,6 @@
           "price": 19999
         }
       ]
-    },
-    {
-      "store": "n11",
-      "title": "Fellas Meyve Bar Karma Kutu 12 Adet 4 Çeşit 35 G",
-      "url": "https://onual.com/urun/fellas-meyve-bar-karma-kutu-12-adet-4-cesit-35-g-p-2941858",
-      "price": 193,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/09/09/98/33/IMG-6581376720183032202.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 193
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello Only One Erkek 50 Ml Parfüm Edp",
-      "url": "https://onual.com/urun/bargello-only-one-erkek-50-ml-parfum-edp-p-2573119",
-      "price": 200,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001868906474.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 200
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3569,7 +3569,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T14:45:51.493Z"
+      "added_at": "2026-12-24T14:50:45.864Z"
     },
     {
       "store": "Hepsiburada",
