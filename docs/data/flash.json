@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-24T12:55:47.662Z",
+  "updated_at": "2026-12-24T13:01:16.295Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "TheLifeCo %100 Doğal Roll-On Deodorant",
+      "url": "https://yakaladin.com/firsat.php?id=20261223192443-838c951b",
+      "price": 114,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223192443-838c951b-k.jpg",
+      "posted_at": "2026-12-23T19:24:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T13:01:06.204Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T13:01:16.290Z",
+          "price": 114
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Möller's Omega-3 Doğal Tutti Frutti Aromalı Sıvı Balık…",
+      "url": "https://yakaladin.com/firsat.php?id=20261223191621-377a48cd",
+      "price": 745,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223191621-377a48cd-k.jpg",
+      "posted_at": "2026-12-23T19:16:21+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T13:01:06.204Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T13:01:16.290Z",
+          "price": 745
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Tutku Paket 6'lı 0114 Likralı Erkek Boxer Abani Classic",
@@ -3429,43 +3463,6 @@
           "price": 18499
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Revox Men Şampuan",
-      "url": "https://www.amazon.com.tr/dp/B07HS1B96P?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 229.89,
-      "image_url": "https://cdn4.telesco.pe/file/BnP45dwmhfEvzMH1JTcvhWpsDnTVhyCpwKgADaN5XElm4A9TVHBB_U4IHgAKAA7aObFz7P7CaFV93jSEaHGrIkX3snVwXSclzptwMXg5y_jeob7sPkataB-ghjFPIrqDnEIOudCLpCSRfpX4WszJP9PoIW0C9SXGnZaMFohYTOyDzKQU6xJLRGYsS_prEw9W0n3wZrd0zp3SNJwJAKKZrlL_paKhRpkP3o69b_xz-96WEw4Smn71ZH6SIIatEBFKTII1PA9y3QO_FJT_Xx2HfkjDdZaSyC9VF326QaKu0o1MSEUlAaD4NtHOUFMMZns6KV5RBT_3-Be5pI3RetwbqQ.jpg",
-      "posted_at": "2026-12-23T16:21:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T16:25:45.089Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T16:25:48.102Z",
-          "price": 229.89
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
-      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1799,
-      "image_url": "https://cdn4.telesco.pe/file/lQ1kC2YwLsu17re7I-i9Y5S6ITHh2UtPqnljT27DP3ZNpqeDk6tQKhwAjTc1mG4OIXQkiOjOmYxIKLGgvE7xGezRUs7yC95iPWyrDPhxyrCDVv_7_GR65Fn3ha5RRUh5cwclVIsOGHEOu3igrE1qTATN02LWzuLWyG7wxXwX9T-IzQKlPiPM2Zf2_oLEVuuByWGXwMWs-yvMBUQgwsBAWZotfAqE6-eoWMLld5Y6GDq0ga1mSEu3zdOoc-H4ngkFmgSX5gKmQyNDOdCdvFcM8mhyeoBVOD9iv2vtWWM5i8DGXHPHht7bqKd8zadEbOLHZbz-YgpCpi5uQx5VZnsQzA.jpg",
-      "posted_at": "2026-12-21T19:01:32+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T16:25:41.599Z",
-      "coupon": {
-        "code": "FINAL500",
-        "text": "ödeme adımında kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-23T16:25:48.102Z",
-          "price": 1799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3619,7 +3616,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:55:41.412Z"
+      "added_at": "2026-12-24T13:01:10.044Z"
     },
     {
       "store": "Hepsiburada",
