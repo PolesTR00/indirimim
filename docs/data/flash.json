@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-24T16:20:54.728Z",
+  "updated_at": "2026-12-24T16:25:45.772Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SAPPHIRE ANAKART AMD AM5 ATX NITRO+ X870EA PHANTOMLINK…",
+      "url": "https://www.amazon.com.tr/dp/B0H638SM56?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 27000,
+      "image_url": "https://cdn4.telesco.pe/file/X-Qt2wlsRZMhRwvxrimq_pjFwWIc3vb7ZVnCTRFFX1gOeX3zGtacUIw-ATL9NDg2yOaMyi36zUf9zGUg2TdEDYCEsS8_ZwTQaQTTN3fIVxd2T1C5W6EjGxArL0_qSK2DF3o1bzMRaAcodKXKxfnkfsN9x9-77ACV6FPCv8PfZAdp_QDrf0jxgglDcnN1DJ4Lf-0r00dCBTET34cIUQfe7kZF8YWVjONYa_qDxjjZR--S8m6fNrmRsJsM0RHSAIuAeDf5R11pIdX9Ejkf-VxWqfF6ebkKkg-Jm_vyg0RYIKQkTDulBzBYp0wdjfYZ4I3192dSkXni_QdPZ1VTs1Jgiw.jpg",
+      "posted_at": "2026-12-24T16:21:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T16:25:42.753Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T16:25:45.766Z",
+          "price": 27000
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Nehir Sahra Sade 5 Parça Paslanmaz Çelik Servis Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261224192125-2bee7f0a",
+      "price": 799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224192125-2bee7f0a-k.jpg",
+      "posted_at": "2026-12-24T19:21:26+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T16:25:35.323Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T16:25:45.766Z",
+          "price": 799
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nivea Men Cool Kick Fresh Sprey Deodorant 150 ml 1…",
@@ -3420,40 +3454,6 @@
           "price": 899
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Loobex Şarjlı Taşınabilir Mini Mesh Nebulizatör",
-      "url": "https://onual.com/urun/loobex-sarjli-tasinabilir-mini-mesh-nebulizator-sessiz-type-c-girisli-yetiskin-ve-cocuk-icin-ys31-p-2769989",
-      "price": 692,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001392655003.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 692
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Loobex Led Temassız Ateş Ölçer Termometre Vücut Nesne",
-      "url": "https://onual.com/urun/loobex-led-temassiz-ates-olcer-termometre-vucut-nesne-fda-onayli-p-2220877",
-      "price": 862,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000794484874.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 862
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3567,7 +3567,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T16:20:48.289Z"
+      "added_at": "2026-12-24T16:25:39.435Z"
     },
     {
       "store": "Hepsiburada",
