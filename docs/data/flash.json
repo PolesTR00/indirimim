@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T16:05:49.725Z",
+  "updated_at": "2026-12-24T16:10:55.819Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nivea Men Cool Kick Fresh Sprey Deodorant 150 ml 1…",
+      "url": "https://www.amazon.com.tr/dp/B095XNHGN4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 93.5,
+      "image_url": "https://cdn4.telesco.pe/file/dE3XdteQeA9iwi_2LEzKW4xJdlqo1Juhzu1iYZBTls6EeA35MPEsil90B6aa4ktCnQGt2eCjgEa1nNS_gx5VzMByUQC6ZMF1rgnNaiKG5kDR3SGfzqvZIb41YQV4kBZgSSHLb2Wbfm8KsfmUmUlD601a71cnkAoXmKR8jCuN8SUfUGh6Ba6mrWHpWVIjZi-h4XwI1Nsl-MVUJPXa-Ith3mfkMRXPQ9pXypTBPvFbmX8Ei0WP16WelbZ5zbxiWu38b9GkLQ3dtGcaxPMp__Qdlb4MNoJ_Xbabmuuj2UK9tJg1rKnuibvHmV2inP6KwdR0dZOgisQ0GWVFVAw06WosQA.jpg",
+      "posted_at": "2026-12-24T16:07:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T16:10:52.806Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T16:10:55.814Z",
+          "price": 93.5
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "BRITA Aluna Cool 1x Maxtra Pro All-In-1 2,4 lt Beyaz…",
@@ -3437,23 +3454,6 @@
           "price": 862
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Persil Jel Sık Yıkananlar Çamaşır Deterjanı 2,47 Litre…",
-      "url": "https://onual.com/urun/persil-jel-sik-yikananlar-camasir-deterjani-2-47-litre-38-yikama-sik-yikananlar-38-yikama-p-2410453",
-      "price": 143,
-      "image_url": "https://m.media-amazon.com/images/I/615PqOOpvxL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 143
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3567,7 +3567,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T16:05:43.443Z"
+      "added_at": "2026-12-24T16:10:49.518Z"
     },
     {
       "store": "Hepsiburada",
