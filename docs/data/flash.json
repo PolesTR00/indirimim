@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T19:05:44.989Z",
+  "updated_at": "2026-12-24T19:10:54.700Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "PHILIPS 5000 Serisi Buharlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B008VQ1BSA?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1475,
+      "image_url": "https://cdn4.telesco.pe/file/bBkbhI-4vmPrRPYfN3rsvo6sD-R9N1jZ6LWSWivRcMVeHR9fGJ7Ajg-gvrZLpO7qtgRTlRjuMceXweVJwO2H9OnGzYYnmucL55r6nMgbVne-dRj_1-uR1Ugi27kIIC2LqRgMFbYoDUhGxWUxNzlOwgeOW2uZNSIiDPcfQByae384E5k2glSvCpXwn7nS7BGTKREfkqYIS1MEVSDzH3o10iMciNP4cagf-FiYZozzDHO4_no8mTpQ_NNFsYnF27p5TspfRXoVKiGlbjE7zHcxUVaHooaIB_gHKsTcCaviar0O584JKL_zqlYct6Psh8vHwMJqEO4Whg8wac4zKcdiMQ.jpg",
+      "posted_at": "2026-12-24T19:07:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T19:10:51.681Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T19:10:54.695Z",
+          "price": 1475
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple M5 çipli 15 inç MacBook Air Laptop: 15.3 inç…",
@@ -3435,23 +3452,6 @@
           "price": 21499
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Viata Kış Ritüeli Set Mandalina Macunu",
-      "url": "https://onual.com/urun/viata-kis-ritueli-set-mandalina-macunu-kozalak-macun-kis-bitki-cayi-p-3504526",
-      "price": 199,
-      "image_url": "https://cdn.dsmcdn.com/ty1956/prod/QC_PREP/20260915/15/bc232e7d-3d3c-35fd-8330-2cdfb887493b/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 199
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3573,7 +3573,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T19:05:41.968Z"
+      "added_at": "2026-12-24T19:10:51.681Z"
     }
   ]
 }
