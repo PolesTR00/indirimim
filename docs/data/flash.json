@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T08:01:52.721Z",
+  "updated_at": "2026-12-24T08:05:51.060Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi 2li Fitted Kadın Basic Tişört",
+      "url": "https://yakaladin.com/firsat.php?id=20261223121340-c3dcf15c",
+      "price": 349,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223121340-c3dcf15c-k.jpg",
+      "posted_at": "2026-12-23T12:13:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T08:05:40.963Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T08:05:51.052Z",
+          "price": 349
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca 153.03.08.0205 Agra 6 Kişilik Yemek Takımı",
@@ -3447,26 +3464,6 @@
           "price": 19999
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Choco Çikolata Kaplı Meyve Bar 35 G",
-      "url": "https://sl.n11.com/n/vEC9Eb9",
-      "price": 256,
-      "image_url": "https://cdn4.telesco.pe/file/VrQR2mqCcTEU7PPXmOjyK_1VJfYaKFmJrdlKq9357kiQz0MwaMFJzwE5hgXnfj6LdM4CNBpv5CKKWqo_QYCXuzjG5AItAmxlrtJBmSJL8vXlbU9Oen2nl34YwUevgfpTftiZVkujhxzbalmiQ5dbdpswyOM2lVzze408a_6UR2_t_k2FJCBMamVVZoZRWcj4ksjsKddT1l7MqiIX4DLuMl7-BIhhI0_xo8Rumos74Nwuch9yIHDYE3Ed6-YlPPNF9PwRLELtw_luYVDXbH7Qj7DsEg6B8km5CkscqOhcH1WPuaTqjZCkklk7aAhzoMuuoZ7CEGPQBk7W8ahscVZ2xQ.jpg",
-      "posted_at": "2026-12-23T09:11:54+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:15:53.406Z",
-      "coupon": {
-        "code": null,
-        "text": "sayfasındaki 500 TL Kuponu kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-23T09:15:59.898Z",
-          "price": 256
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3668,7 +3665,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T08:01:46.300Z"
+      "added_at": "2026-12-24T08:05:44.776Z"
     },
     {
       "store": "Hepsiburada",
@@ -3676,7 +3673,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T08:01:49.703Z"
+      "added_at": "2026-12-24T08:05:48.038Z"
     },
     {
       "store": "Hepsiburada",
@@ -3684,7 +3681,7 @@
       "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/88oyOl7b0WN4",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T08:01:49.703Z"
+      "added_at": "2026-12-24T08:05:48.038Z"
     }
   ]
 }
