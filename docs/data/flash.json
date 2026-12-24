@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-24T07:46:02.016Z",
+  "updated_at": "2026-12-24T07:50:54.652Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple Mac mini Masaüstü Bilgisayar M4 çip",
+      "url": "https://www.amazon.com.tr/dp/B0DLCJ7VKJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 37412.4,
+      "image_url": "https://cdn4.telesco.pe/file/nOlZNyLXjJ7t2VznsaZNxGDyokWChninwCmdT9IPt5xYsrIpk0Jj4GFMXWJ7Mfd8z_WoBp-abn7vm5DO08NT1vMJQrnORMpHRBC8lvzXROHgw_xP4S-KoTfsM63PtliHOY7ODNr7Yn301kUS804nvU9Tz0OP5FojxrxoEbQvwwoGchWrCaf4F4t-bkJ5_pg5gmHLbb4tdtjv5g7Xjz1em4K98VWljQ1dg1ra8ycozvhCbhesHZINGyPBB-TIIQrmZwLh9AOuBiE7B_vvCwxx1oFEScu1YkhTXFEf3NWGRtd_HkDIjH7ZKZA-7e3VK9KX4Y_WMpNble2tra_XHV4Etg.jpg",
+      "posted_at": "2026-12-24T07:45:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-24T07:50:51.634Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:50:54.646Z",
+          "price": 37412.4
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224105008-93d8c6e8",
+      "price": 454,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224105008-93d8c6e8-k.jpg",
+      "posted_at": "2026-12-24T10:50:08+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-24T07:50:44.188Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T07:50:54.646Z",
+          "price": 454
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Homend Ironpower 1164H Buharlı Ütü",
@@ -3433,43 +3467,6 @@
           "price": 69.93
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "FIRSATA GİT!",
-      "url": "https://www.n11.com/arama?influencerAdIds=267359&utm_source=affiliate&utm_medium=influencer_tool",
-      "price": 1000,
-      "image_url": null,
-      "posted_at": "2026-12-23T09:08:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-23T09:10:51.076Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T09:10:54.091Z",
-          "price": 1000
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
-      "url": "https://sl.n11.com/n/vEC8vsR",
-      "price": 167,
-      "image_url": "https://cdn4.telesco.pe/file/joPBJa0dzmljPfNUDf4HSKBF8IMcSkD36KWw5EA6_v3bW709Nsioqd31NHmXA4GFbei8LHmPd_9VcYx6fT-JNp2qSZvw8XtfW3IROC_1s-m7T2nmwTrJveOls6FlW0DhFsG-9AMzTuK7AgiJMpjh7DLizHXSkkMN4z-RcOHgKQlmhCqbW5Asr5BIwW9dwu5POU1krrp0t7aFYwlMosh9aZmDpBkAitzO3p3pKwA1G5bML4hg4VI8amLB1_Sfu8hLEdRTb9zKmpTaU2ECGwat_QF6f_HpNpohfaAp6tl6Uwsjbr5ftQXLFbJp58ZQqTsU98cW15MbnU4JIa5K0VMPhw.jpg",
-      "posted_at": "2026-12-23T19:06:27+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:10:47.607Z",
-      "coupon": {
-        "code": "FELLAS500",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-23T09:10:54.091Z",
-          "price": 167
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3671,7 +3668,7 @@
       "text": "NESCAFE200 Kodu 400 TL'ye 200 TL İndirim sağlar. Nescafe markalı ürünleri görmek için linke tıklayın.",
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T07:45:55.599Z"
+      "added_at": "2026-12-24T07:50:48.306Z"
     },
     {
       "store": "Hepsiburada",
@@ -3679,7 +3676,7 @@
       "text": "Hepsiburada'da 400 TL'ye 75 TL indirim kodu",
       "url": "https://app.hb.biz/3pjbpmi4ieMr",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T07:45:58.995Z"
+      "added_at": "2026-12-24T07:50:51.634Z"
     }
   ]
 }
