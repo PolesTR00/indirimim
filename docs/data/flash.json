@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-24T21:01:13.683Z",
+  "updated_at": "2026-12-24T21:05:45.108Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Urban Care Pink Grapefruit & Pamelo Canlandırıcı ve…",
+      "url": "https://www.amazon.com.tr/dp/B0CVBF85WX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66,
+      "image_url": "https://cdn4.telesco.pe/file/as-fiCMhjGTsdhUaoDr6L8FNn474SkproNjIhvOdf9ZQDpOF-Ny01IiqIFqf7Ue_JHm7nt0sMzSD97zAvM9o4AzmdkCaIADp7OCTwRSUshp3g-tnAecKZ_YQYdOXib4rDbW-1r882sQPorTKoDMOXCSeJZSGlexH_ZKMgirTVFg_L_QcR19BnOT6EQyuLRAEWfmJy5ztpMzkLDdwFcB8DnYtZHwgQQi7x-ZSCy6Tq7SZfX5ztP8P4Sygi7LrbDBkOZiqDvFCYNAjEmayX1-HnV2eoBPfdQhK2RZCvwScfJECApAPhLl1s7OrG2SelB48Q7GzQpbncGR4lvfjDDlhJQ.jpg",
+      "posted_at": "2026-12-24T21:04:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-24T21:05:38.842Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-24T21:05:45.101Z",
+          "price": 66
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mango Ürünlerinde %50'ye Varan Kış İndirimleri Başladı",
@@ -3430,23 +3447,6 @@
           "price": 176
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hammm Keçiboynuzu Özü 300 Gr",
-      "url": "https://onual.com/urun/hammm-keciboynuzu-ozu-300-gr-p-3778307",
-      "price": 64,
-      "image_url": "https://productimages.hepsiburada.net/s/22/424-600/9961753804850.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-23T20:00:37.669Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-23T20:00:37.669Z",
-          "price": 64
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3568,7 +3568,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-24T21:01:10.669Z"
+      "added_at": "2026-12-24T21:05:42.086Z"
     }
   ]
 }
