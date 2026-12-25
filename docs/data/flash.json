@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T22:37:52.086Z",
+  "updated_at": "2026-12-25T22:40:59.833Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Juo 66W USB-A to USB Type-C Silikon Hızlı Şarj ve Data…",
+      "url": "https://www.amazon.com.tr/dp/B0DQQBPFRT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 115,
+      "image_url": "https://cdn4.telesco.pe/file/bUEZRdW9HdGd1xwdQccDdsL6aRE4CSXPwjgQDSyHvW25-q8njTU1GpYXhJY1PNLQCDKjH5DufQSuJRtls1Z43vOxFmBpiCywSr4jnsTcsbDm4Cz0uIKw4u0TNTDmFvG0ewjYJUqfgXZOLfk7_tEtqgHq5-j6GSu-M3Kbxvo8tvOnECO767cVxNOww7uBXZQo0R69eoR6iRvOLCkBjwhul50KvjTEAXuZSvTNGI7GgiyN3t4h8jKsklUTJZHryRYXCuHinjULz_goezbh3aVrmVx0YEqv7HuxQ4Oh9jVySM4_IORaAi9BEI5gBjc1Tx27952vZgv7hYl-mewhV_sPcQ.jpg",
+      "posted_at": "2026-12-25T22:36:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T22:40:53.489Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T22:40:59.825Z",
+          "price": 115
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Alberto Taccini PASSION Kadın Parfümü -100 ml",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-25T12:40:55.827Z",
           "price": 197.92
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Milka Spread Fındıklı Sürülebilir Çikolata Kreması 350…",
-      "url": "https://www.amazon.com.tr/dp/B0DFMK28TV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 169.95,
-      "image_url": "https://cdn4.telesco.pe/file/nlT7WivvYtNpDhwl8xCuA4c2m72xSJ8ObbMk5fWnGlPf8T6vmcQs9_5uQrFV-whmV8OfN_2FtCjg1m7j196cjFb-V9hDdJOnkDRwuyCuQtRvE2VXdZ1nrBkBsVFBfjUXFJ5hawsm4TjtHyaU7m2HMQKJs1aInGnXpiWD7w2Lkl2HPHEeLUTg6HRLWi3b9T04ivyNkUy8DxyIJrtJISLJ5pudM8CmwidiEpeif7We7T8hBaTD_qacuvcvZIMc2wZ0jgyD-6Em_fjGKSN6Ikn1DIl69J6vyj7MO4_kxYasZGoc-E61nSOeeHh2CZpMJm5TQgXzejvwWoxIcyWYHp_Y7g.jpg",
-      "posted_at": "2026-12-25T12:33:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T12:35:41.828Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T12:35:44.840Z",
-          "price": 169.95
         }
       ]
     }
