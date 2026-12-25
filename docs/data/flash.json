@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-25T17:36:04.126Z",
+  "updated_at": "2026-12-25T17:40:56.819Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Çikolatalı Gofret Mini",
+      "url": "https://www.amazon.com.tr/dp/B082RP3H8V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 39,
+      "image_url": "https://cdn4.telesco.pe/file/msEKaSQRirkZmwGHXqVKLlqrylNDvvAAbsBbDIDaA3XdYoEMRC5ZpQo2SlEov7hqu8ilG7YQhYmyqvSQZnvwvpN6snQoOl5xjrPakD0ftJgdukpCClbe7KFwizYFaU0GCSdLNc4_qus-MM8pVa--JruirebnLx5VNcTvgEeQHbVf0XCetbVoQPFVG2rjvhYEGtLf8W2r-0oe_BU25-K11ryj5UI_JN1y6iWvuoUBIZx-sskR7M05IgbGAXpR_q_MRYoqbk5DTLMzb9h6bFXTU0cO_g-dXup4HngBPSQWa2vodxUcqK4cKWdEN1ygZ3wyPxGhmoc2xHpWs1MEiFaYIQ.jpg",
+      "posted_at": "2026-12-25T17:35:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T17:40:50.479Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T17:40:56.812Z",
+          "price": 39
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Çikolatalı Gofret",
+      "url": "https://www.amazon.com.tr/dp/B0827D5F47?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 11,
+      "image_url": "https://cdn4.telesco.pe/file/TOeusZ43zxFif57SAtvo-u6dV2OVbGRWtsg2DFsebonNv4s3FYinzbfmEwvY1UiM-a79MSRwVAE8h78y3r7fSVziiU1Bh3C9chZAVPDstpWLr_Cmssz4grlTjdOFSyFR18sa_cgNsyuMWlVhxCsCx2LYGY6Fsgj_5i8twHbD8MEEssR6dmKFUvXya3dTeY2aFo1YtQbbjecoyXVDCnoAoGWrF0bym65CphpEbzozTaj_Qgff5OY6560u6_uuRSxJ-J6jMz2iwmcAtXvyp8SHPJOTHlEIPRNx6DUNHM4LouZpXPt2uCR7DgzxjgWNOiAfGVS3X7b5a93jCC7Le01YoQ.jpg",
+      "posted_at": "2026-12-25T17:36:59+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T17:40:50.479Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T17:40:56.812Z",
+          "price": 11
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Haylayf Sade Spesyal Bisküvi",
+      "url": "https://www.amazon.com.tr/dp/B08278Q8HJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 38,
+      "image_url": "https://cdn4.telesco.pe/file/RBwaVq9gXtwTzYN866X7Cx32Cw63P9s9-GpPMOq8NpmazHe7d-vG3f7E4BO7c84gqt2oHEBzQH-5LBEXXVG5NUshrrMraVk6BdajTgn1mrOeSGs446leO9yKUIDknRCPJzpgfumfLNMaj0VzWDJE7859Tb8ZWw77EHIlqjEJUjr1q_UHqtiP8gb5e-HN0a3DtyQbA-cpPWwu0IXIml6FJaqDotyIDyAOqVSfd1cY95CO_psdS072uT2U13LIRnSbYRnNlMmw_7ctTHO0sbempQdM2JE93OgCzBaXdvrrjsdtC79J4VnOthYlfY2V1W_8WLa0_m07mNzCr7kH6GY03w.jpg",
+      "posted_at": "2026-12-25T17:39:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T17:40:50.479Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T17:40:56.812Z",
+          "price": 38
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
@@ -3341,57 +3392,6 @@
       "added_at": "2026-12-24T21:52:56.574Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Trendyol",
-      "title": "Secret Of Love Bellisima Bambu Çubuklu Oda Kokusu 50 Ml",
-      "url": "https://onual.com/urun/secret-of-love-bellisima-bambu-cubuklu-oda-kokusu-50-ml-premium-cam-sisede-sik-ciceksi-ve-misafir-p-3173291",
-      "price": 57,
-      "image_url": "https://cdn.dsmcdn.com/ty1770/prod/QC_PREP/20251012/15/ba897946-da40-3f51-987e-f607747458d8/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 57
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Secret Of Love Premium Mango Oto/Araç Kokusu",
-      "url": "https://onual.com/urun/secret-of-love-premium-mango-oto-arac-kokusu-uzun-sure-ferahlik-8-ml-p-2554966",
-      "price": 23,
-      "image_url": "https://cdn.dsmcdn.com/ty1677/prod/QC/20250514/18/7261e7f2-72aa-3384-80ce-7447adb5bd1d/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 23
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Frapella Antep Fıstık Kaplı Antep Fıstık Kreması…",
-      "url": "https://onual.com/urun/frapella-antep-fistik-kapli-antep-fistik-kremasi-dolgulu-meyve-topu-40-gr-p-3693676",
-      "price": 25,
-      "image_url": "https://m.media-amazon.com/images/I/81obgGTdJyL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 25
-        }
-      ]
     }
   ],
   "coupons": [
