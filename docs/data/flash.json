@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T09:55:59.281Z",
+  "updated_at": "2026-12-25T10:01:16.963Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Familia Plus Natural Çek Al Mendil 150li",
+      "url": "https://yakaladin.com/firsat.php?id=20261225125904-20519de7",
+      "price": 342,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225125904-20519de7-k.jpg",
+      "posted_at": "2026-12-25T12:59:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T10:01:06.701Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T10:01:16.955Z",
+          "price": 342
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Melwiss Chocolate Tatlı Sosu 330 Gr- Waffle Krep…",
@@ -3373,26 +3390,6 @@
         {
           "at": "2026-12-24T13:01:16.290Z",
           "price": 745
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku Paket 6'lı 0114 Likralı Erkek Boxer Abani Classic",
-      "url": "https://app.hb.biz/9jepYfI5p8Co",
-      "price": 394,
-      "image_url": "https://cdn4.telesco.pe/file/VdZpIu96xM24HUutWUARwQL-RMts5YphZM85N6ZPft2GZgYt17bEWtWpUvAMCqo_IQZOK7e6v0hSsfP2bzarD0U8OBRB6AEotJgdGyjjARBWXUSKwDHW0zz06MXgVEp77zN8vojPYYsf6BLhuGXcgJoHCa5C2E4RMM0xiXuOJFmdaiQvjrHedyFTs8wkyIfxT_Fx5k5YjpZeAG7SEVNNQTVn7L2CYyd7SRsj-gZgx4_3_sYDQCOkIE-3oi-Xao5EN5Q_Bp8SxUcvjxYRlUWuEXRtq0Nu5LbjMGxpp3uJYc0rqsqqG1B6vDgqsQOcC2FTChSrFZ1N88YqwzsCzknHRw.jpg",
-      "posted_at": "2026-12-24T12:53:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T12:55:44.645Z",
-      "coupon": {
-        "code": "TUTKU200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T12:55:47.656Z",
-          "price": 394
         }
       ]
     }
