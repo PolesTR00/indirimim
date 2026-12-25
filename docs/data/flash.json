@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T09:31:08.853Z",
+  "updated_at": "2026-12-25T09:35:46.355Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Melwiss Chocolate Tatlı Sosu 330 Gr- Waffle Krep…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225123431-34a84699",
+      "price": 141,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225123431-34a84699-k.jpg",
+      "posted_at": "2026-12-25T12:34:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T09:35:36.268Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:35:46.348Z",
+          "price": 141
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "NetworkAvm Bambu Boncuk Elyaf Dolgulu Yastık",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-24T12:55:47.656Z",
           "price": 394
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Shark Neverchange5 Clean Sense Iq Hava Temizleyicisi…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223181626-50c3bfae",
-      "price": 11399,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223181626-50c3bfae-k.jpg",
-      "posted_at": "2026-12-23T18:16:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:55:37.622Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:55:47.656Z",
-          "price": 11399
         }
       ]
     }
