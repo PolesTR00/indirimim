@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T21:10:55.271Z",
+  "updated_at": "2026-12-25T21:15:52.970Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Komili Ayçiçek Yağı 5 LT 2 adet alımda 425 TL",
+      "url": "https://www.yukarikaydir.com/migros/CjvijzFiH",
+      "price": 425,
+      "image_url": "https://cdn4.telesco.pe/file/BERA8FMGbFz1AnhHh-HgnmTL1qQa6Fv1ohx_bk4LTab5JHsUZ_PfdrFAKyEuB98ipsOViUH6KplhVP4GLy3rEL08VYjZ7wfxmWIjCOMGSynCQfDwYWjWVNGiQKDGbEzc7itTtzag0QZvPNRp3Z2E4eC5NRTOG-fYQFseh5hAzOCeGmLGpVBuc2xZgT6V4UY-BNFjOBJmdMX7LD9bNjunnEk6ZBpEKf47FvPdm7SmM02DTl342V3ier9ZPzFpA8Bbd2D9wBWdVohLg0AO6oq2wtPaMLaRwMnPPCoZjFF7IuCJ5zor3wptb3Hw2ZWUyp3Nus3o9HuTC6A0tbQekENZkw.jpg",
+      "posted_at": "2026-12-25T21:14:36+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T21:15:46.679Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T21:15:52.962Z",
+          "price": 425
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Delly 12 Adet Çikolata Kaplı",
@@ -3392,23 +3409,6 @@
         {
           "at": "2026-12-25T03:05:44.511Z",
           "price": 23.44
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Felix Lezzetli Dilimler Tonlu 80 Gr Tekli Paket",
-      "url": "https://www.amazon.com.tr/dp/B084DQV2LS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 21,
-      "image_url": "https://cdn4.telesco.pe/file/H2QOmQmvKgFB_tRcsESEg-hDHJVUeLJiirZ02pa8NAnmWksvecStX3SskHqDoxke3h8KLLu62IVTjFaNfsOlS_G3vUDptIbhzq6aMHq9ayI3SSCUDXPJc1yxJ0kakaEJFLY9k5wEaouKOpxtrM4F7hj2g2M13Lv1g-NTOvvKQWKnLL2KTKXOEqBOpeJs0Q2LJvk9tCe8Eadqx4IFJsDcj4fgsvHbdu7RtT4EiSl0vh9L4xq4AKITOkQx2d37XkBsGIR46rOoW2258lmOieePHHk-5nuz4Xr-n6Cx2pRvum6GSgAjdR2VobDP9VKGzjz6mrlgQiMC0_E4lL4ncqJYaA.jpg",
-      "posted_at": "2026-12-25T03:01:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T03:05:41.498Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T03:05:44.511Z",
-          "price": 21
         }
       ]
     }
