@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-25T16:34:21.190Z",
+  "updated_at": "2026-12-25T16:35:45.764Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Çaykur Rize Turist Çay 1000 gr",
+      "url": "https://app.hb.biz/B0B5NcxiNN5j",
+      "price": 330,
+      "image_url": "https://cdn4.telesco.pe/file/vMnM_rmiPnYVR5sj1Q2e1FtbK_uj85wpd492D0hguyqL_f5lJWVNMPos5ZdMTcQ5sB9GFIF9M0ApdOURYuwq5WwfkP6_TDv2zUUjoBYaiajCi6qR-8_xva5bCyjzitxV4xM-iocQZag03TvBd24wvErtbI4CL-8uOhklxHhwY2LNJq24lq8DDu7CKTB9DYnJv1OP298nKJFEot39qT-NFiAWQpGtqh2Bdo1w6I86G5Hjo2YLsm4nIcCUxJ4g7ok_OhKMI60MW5U9XR504Vc6Co47YuEVkeYBHM_WXxlKyJDuojSzJmKzhTbmC-_dBUKKCH9xJNmPO7ocE7lNEFRBxQ.jpg",
+      "posted_at": "2026-12-25T16:33:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T16:35:42.747Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T16:35:45.759Z",
+          "price": 330
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bosch Home & Garden UniversalPump 18V Set",
+      "url": "https://www.amazon.com.tr/dp/B0CLM66WWJ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3501.23,
+      "image_url": "https://cdn4.telesco.pe/file/CybvIR1tBrk2uVVonSfbWt98PSqlf1SWUFDYx75pLnZs4KCMsw4j7u3dy6uWX9A0TBcAERi2p6yoTNw15oaMRupEwhzvkKHWOUXgMmPd15jhdFwhwPazglclkvTlZsggbdZ4I32T9dhVAU1KisBHzovZxwR-IMsE1m8U6lt-CnVbSFe16-t-j44MDUZEkBdFgXnJTwmyeC7rGIoaug0mhgKpaM-6r3RwL4SOSPIxF4UOE7MBPnAFfgmRYNb6PXJGOFoGCT7QfqpZIIU8c_O24RrRu0_V2Enc9AR2VfXj8DU4kggesre9ylah_csoG4A0wxy8H9F1EU2GpnrCa5VYbw.jpg",
+      "posted_at": "2026-12-25T16:34:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T16:35:42.747Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T16:35:45.759Z",
+          "price": 3501.23
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
+      "url": "https://www.amazon.com.tr/dp/B086XYFJ3J?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1882,
+      "image_url": "https://cdn4.telesco.pe/file/LWRR0rcqEF4BVrtWQ6p7QcP01avsxE5b5KGydscWDcIiOaYD29erYFDoxAvci-3NjqP4_j3GV-qDsVaG3C7S3eov4sg7wV0ePDc7PbociJWQYReavoviySyZE49SBZ0JLGRSUHsSmgGJAw6r1YtN1Pjv3rkCUSQUvSWhQ80BUYUu98goo2EX3Zp7yfHmv26vLixPH0aw7U6VCx20RDVUpRcP6mmdOYG6yLZHJlLzBhGnaJgRfk6o6--7FBxRloG4amgqv_iXr19l79RKwdZB6go7pGCEM9KO5OFWgGKOEuO-64rUPd2ObUCCxU6PRQLHn8lqd9ifmdYVPMCTOTUjsQ.jpg",
+      "posted_at": "2026-12-24T18:58:40+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T16:35:39.417Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T16:35:45.759Z",
+          "price": 1882
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Teknosa Satıcılı 5.000 TL ve Üzeri Ürün…",
@@ -3321,57 +3375,6 @@
         {
           "at": "2026-12-24T19:40:53.579Z",
           "price": 62.93
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
-      "url": "https://www.instagram.com/reel/DhV8mkQpcrw/?dmpr=eHdoZzg1azg0dmJs",
-      "price": 1882,
-      "image_url": "https://cdn4.telesco.pe/file/GKYURVzyCEU1I_zfQ9lHrxzlS00F3V0vXYhPoDh15LbU5a70hBkIFtMR2504u5CQDynKv499xOlODJ77tnsTsyRrYVqywQJB4iKZ4pc6OyoomWieOE17HwX3gdlbBD4Dl_-PPOu5pIrriYu9D6D1rlQJPVL5pQeull11dOrbFWmccaJIgvFu7QT-L8hrnIqvvHfVgNH3FMsUWk0Vy1-d5bCsSFTnUDe850e8lIg3mhoudVI2A8LIgnjnxkldnb1aftEmzxFVAr2u9dJovyLqQwg1lHGiihgMAbSnxgsSr8IHgvPDkBEHLVHb8a5BKm2L4MramkdrV1uzPAyc6uafIA.jpg",
-      "posted_at": "2026-12-24T19:01:45+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T19:31:00.395Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T19:31:07.057Z",
-          "price": 1882
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PHILIPS 5000 Serisi Buharlı Ütü",
-      "url": "https://www.amazon.com.tr/dp/B008VQ1BSA?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1475,
-      "image_url": "https://cdn4.telesco.pe/file/bBkbhI-4vmPrRPYfN3rsvo6sD-R9N1jZ6LWSWivRcMVeHR9fGJ7Ajg-gvrZLpO7qtgRTlRjuMceXweVJwO2H9OnGzYYnmucL55r6nMgbVne-dRj_1-uR1Ugi27kIIC2LqRgMFbYoDUhGxWUxNzlOwgeOW2uZNSIiDPcfQByae384E5k2glSvCpXwn7nS7BGTKREfkqYIS1MEVSDzH3o10iMciNP4cagf-FiYZozzDHO4_no8mTpQ_NNFsYnF27p5TspfRXoVKiGlbjE7zHcxUVaHooaIB_gHKsTcCaviar0O584JKL_zqlYct6Psh8vHwMJqEO4Whg8wac4zKcdiMQ.jpg",
-      "posted_at": "2026-12-24T19:07:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T19:10:51.681Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T19:10:54.695Z",
-          "price": 1475
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple M5 çipli 15 inç MacBook Air Laptop: 15.3 inç…",
-      "url": "https://www.amazon.com.tr/dp/B0GR1RHC4D?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 53284.96,
-      "image_url": "https://cdn4.telesco.pe/file/tWunyTMNEwa6W3D1NGuDqCArTzswNbotyNec_txuHoiIFf0XFM7XHbHMAe8Mm9WEnzJL3V_Hy1fCOyBji2w07r1SdkFDWF2m9Y9DiAdxf96O6GFN6ORuVD6-kzaXDble3wgjfkZ5vKrGbFaiX_Aoe6HJ2fdi2LdS5SLfiHi2HrFhYjHV05WikkdFWjvm1n_aUW6XjcjDRXetbuQAlyNFu859L98vKWavciGLR4Am9XXVHnlVZtJJwCtpJA4T6BdsDWbgGHfoo-JHtxpSvwDXpJcVpRqqKm8tSeqMLO3Yc5hxem3vxxvHVNTMTTwqIboVDVEzPlrefjlxJKX9LlabgQ.jpg",
-      "posted_at": "2026-12-24T19:03:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T19:05:41.968Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T19:05:44.982Z",
-          "price": 53284.96
         }
       ]
     }
