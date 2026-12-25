@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-25T20:40:50.761Z",
+  "updated_at": "2026-12-25T20:45:51.611Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Faber-Castell Young Sırt Çantası Lacivert",
+      "url": "https://www.amazon.com.tr/dp/B0D8W95974?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 403.18,
+      "image_url": "https://cdn4.telesco.pe/file/AWtoob6bjkeWVRD49Jh7SiABGjai54jJcUvOt7vzDgzrr7X5CPowZIwmxfzWailvpY_jDE7h5r7a1HbsFyfU5ji1cTE3wtBUrxOfuz6-zRSvSVanBe6f5pG1jYPua5JhM7cnCXuJ1lYyg300JAZ7zt3KvQS38SY7iv18teKvBx7-ZuikXzfhzLPpRT3WjBbBGy8-lV6qtzpXxu3hx-9Sm_KnaSqSMkuMbpDuI71ELzl5S9vIRLlHXasWBpQesDsv2kePKXLie-rey_GIR2ErBfcJ03QuQlSJsip663hQD_ZOvV9TLpIQ-cYZ0FtMwowFDT9g2pmmngxDVq3YHdhQZA.jpg",
+      "posted_at": "2026-12-25T20:42:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:45:48.589Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:45:51.603Z",
+          "price": 403.18
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "GERONI MARS PLUS",
+      "url": "https://www.amazon.com.tr/dp/B0DM6DJJS6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 6073.18,
+      "image_url": "https://cdn4.telesco.pe/file/j-rpClBu4he1ZowNqlq28TkgXkqjP_5hOTTI45vJBiaKghkMVYDowoyRc7mrMyjgwsgbMGJIErwMbExnN6mCfbczlVphr69ufXKLHQ1oce8_MKWDGkLb1waFODkeVRPeePCY6bo7unpT9MYVElVLLQSWPR8yDk2yBvPE8dWEt3nkrHopRWIKCGrFhflYgOuWz2OvUjR1h1kvTbOqTYLTBKojZOFxeu1lrRlgRKzJPMDswstV4zobrBUQE-SNnzNXJiBUB9kkjZTTUIX_Qw1zdAcFOLrEeUvZnBsud1lN_6DpIrpaTPIcHe_1DD9OwAF_zqDeie23moTh3RmhenREFw.jpg",
+      "posted_at": "2026-12-25T20:42:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:45:48.589Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:45:51.603Z",
+          "price": 6073.18
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "adidas Originals IY6496 Synthetic Hooded Jacket",
+      "url": "https://app.hb.biz/fg3IGXauq5iW",
+      "price": 3899,
+      "image_url": "https://cdn4.telesco.pe/file/B4HmqsVJ5tGPoD1H_OaCIC59OiwssMka8zwYQaDrPMlO3-Tc5OOC4VrXbcA4YF3kmp2voUO-aCYcZTKf86iRvjsHQoB_G0ggbMBDJ2H7WvF8VJn5fOOiGVYIpZ-4VNC_ecMSWcSeeSItpsWOmNVoCGFlLqQv8As1j43AvCL-7aBRggp_9GEkWhMhPwqvhq81HPqd65IyqtMKr0B4YpTtrFxZBmzLvfveds-SLj4vU469MgbJD92tXQN5DCXNTcgL3FLd4TpHWoFh8Oq7vpnWodm9LbSX0VLaQOMjVYd_xXZFl_OCUpGRaqgEqLITDQosF85oGfKYEW5_muiIBCFukQ.jpg",
+      "posted_at": "2026-12-25T20:43:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:45:48.589Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T20:45:51.603Z",
+          "price": 3899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hummel Gale Sırt Çantası",
@@ -3352,60 +3406,6 @@
         {
           "at": "2026-12-24T22:07:49.163Z",
           "price": 506
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SoundPEATS Clear ENC TWS Bluetooth 5.3 Kulak içi…",
-      "url": "https://www.amazon.com.tr/dp/B0CJM4J2ZQ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 803,
-      "image_url": "https://cdn4.telesco.pe/file/TkiKjAqHx96PgyRT7OpB2VVuMDM1kbl9V_BBn187NQELEWPY7SBQ20_PoJGL__d--48qXsFkE5qh8eg5MuhVfXtzIzRN1gGyqSsHhRWt_rPwAQbLiPE9AOqItrdCIZWnRH7EaYCprO9Cpi0ub8Myo-u98hPyFCLVnUtzWJOQdvQT598_UeLczKEiQMbuUKyg7s-8XZmhuXLHEfJcNMyUfVvmK7WQcxNbaNtmwyF91qtaNmwyA1pGu6dqRDsXn9JKb9ax7E-eULwEa6ptB8_UnlhEOruBJN2ulmWLQ2JmjxvesaZ4wR-8uaujPWYviudysa-Y92XcMRM4Woef3yMrBg.jpg",
-      "posted_at": "2026-12-24T08:35:11+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T22:06:10.080Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T22:06:16.442Z",
-          "price": 803
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Kakaolu Fındık Kreması 315 G X 3 Adet",
-      "url": "https://sl.n11.com/n/vEC8vsR",
-      "price": 167,
-      "image_url": "https://cdn4.telesco.pe/file/ta6pgKJuMmJdWzPRWzohM6x1uGREcTE9Y4PRP0tsrEVGGOAINRQAnBOBaKJvUD-611LCa_zUt82DROENbTjI8WuN2ITVjgd-HtUaZmPOI5D2GpDhGYk-FIEsuw1FKz11vbs85A8rLyS52OtBWUZpUEBlnis238tYK9c4pKAsD99-Ro0p5nj05hwQer8DqN08L-cYLIXoAEJkkQjo2p876G-o1qs-luw6F-E2kmIYVHpYasVy_-V9OLMF3PDInmANRlXIHyE7JvRHDqkTFsICbjfPgFCsg2yD4N54H1FQInAOnbHxQ7W2TrsICgWNm8iAWwmwg54DiJLa_h9-d6DfGQ.jpg",
-      "posted_at": "2026-12-23T19:06:27+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T22:01:07.077Z",
-      "coupon": {
-        "code": "FELLAS500",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T22:01:13.321Z",
-          "price": 167
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Bitter Dolgulu Çikolata 300gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261224110611-279e8c62",
-      "price": 161,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224110611-279e8c62-k.jpg",
-      "posted_at": "2026-12-24T11:06:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T22:01:03.394Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T22:01:13.321Z",
-          "price": 161
         }
       ]
     }
