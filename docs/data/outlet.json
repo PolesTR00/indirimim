@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:44:55.009Z",
+  "updated_at": "2026-12-25T20:54:48.823Z",
   "products": [
     {
       "store": "troy",
@@ -140,8 +140,8 @@
       "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-kilifi-girdap-mavisi_216342",
       "price": 1799,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfe4lla-magsafe-ozellikli-beats-iphone-16-kilifi-girdap-mavisi-638621701491887471.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
