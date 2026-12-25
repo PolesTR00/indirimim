@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T17:45:50.375Z",
+  "updated_at": "2026-12-25T17:50:54.764Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 2200 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B07MMSHC4R?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 8399.3,
+      "image_url": "https://cdn4.telesco.pe/file/VGh5xXD5WSL0HCXRzjZ7JoRrXyIxend4u5ku42SSaC0PdxV8cxdbnRjw7XiH6tdP2Dju6jixoSSy4kLNQHWGTgthgGmX93OgX7e2s_1EiRj5cVnoejBBn9v4I_z3YxvDn3EEzuDYo4fC3fgvBEFPZTf7os8Ysh0HWZl9XuUqAPVen8mEUXYx79YKejWLVch7lbq8sVmVcePWwS_F7QoyhtJY1o9vU8GV6TZq6sMjF5TuzsHCODi_7b2bFkSWtWvVVJoEx-j7F0-K8ZOSuPHhtu9kmjC3n0Z47Ber6yOJddFfaF3_SeFvq-zLuBk_oViiUY4n7Nd4exELpiqDPdW7wQ.jpg",
+      "posted_at": "2026-12-25T17:46:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T17:50:51.751Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T17:50:54.759Z",
+          "price": 8399.3
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çikolatalı Gofret Mini",
@@ -3380,18 +3397,6 @@
           "price": 139
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Chuck Kedi Kumu",
-      "url": "https://onual.com/urun/chuck-kedi-kumu-5-lt-ince-kokusuz-p-3781142",
-      "price": null,
-      "image_url": "https://m.media-amazon.com/images/I/61xn3MnycrL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
