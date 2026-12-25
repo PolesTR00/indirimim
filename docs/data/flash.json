@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T18:01:16.352Z",
+  "updated_at": "2026-12-25T18:05:43.264Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Niyazibey Çiftliği Yarım Yağlı Taze Kaşar Peynir 1 kg…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225210405-f2feef3b",
+      "price": 319,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225210405-f2feef3b-k.jpg",
+      "posted_at": "2026-12-25T21:04:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T18:05:32.861Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:05:43.259Z",
+          "price": 319
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 2200 Serisi Tam Otomatik Espresso Makinesi",
@@ -3378,23 +3395,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 283
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Sensodyne Diş Eti Bakımı Yumuşak Diş Fırçası 2'Li",
-      "url": "https://onual.com/urun/sensodyne-dis-eti-bakimi-yumusak-dis-fircasi-2-li-p-1388155",
-      "price": 139,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/14/52/99/50/IMG-1064789327180296268.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 139
         }
       ]
     }
