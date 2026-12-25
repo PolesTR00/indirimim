@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T11:55:47.671Z",
+  "updated_at": "2026-12-25T12:01:13.415Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Doritos Biftek ve Soğan Aromalı Mısır Cipsi Süper Boy…",
+      "url": "https://www.amazon.com.tr/dp/B0HCVK6JNX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 36,
+      "image_url": "https://cdn4.telesco.pe/file/F0RQw_Hv1EmYHr_V0j1YpTccA8SlPGVKR6RJ4-bweknckokzu3y3cvCw-WCmuNFRkzCpHX0qxdbVCjOlj_3HYwYx2JJ2Ba6hkprNkG-K8AXgCccucGRHMEiez34ghya8XAWVH21CZhAbix5GUN4qhqSLeDZs4MLdocqgNr2Y0zEc4jKPkBHiflZPbd_vu9VEYGFXpBmcnMPTeEgRiSujjJyBfAHaUxh2HqpXVNmfGTaDHqa2SUKey81fBOGWMx_hGFTLbfdScerHs2RIOgCa9kkNbinhOhWF4j-UbnSH1wiGR8JrXkSKhJkKkU4IOV6atYe7VgTA29FXjCuGSVCGeQ.jpg",
+      "posted_at": "2026-12-25T12:00:18+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T12:01:07.082Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T12:01:13.409Z",
+          "price": 36
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uni Baby Uni Wipes Comfort Zeytinyağlı Islak Mendil…",
@@ -3375,23 +3392,6 @@
           "price": 310
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "TheLifeCo %100 Doğal Roll-On Deodorant",
-      "url": "https://yakaladin.com/firsat.php?id=20261223192443-838c951b",
-      "price": 114,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223192443-838c951b-k.jpg",
-      "posted_at": "2026-12-23T19:24:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T13:01:06.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T13:01:16.290Z",
-          "price": 114
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3489,7 +3489,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T11:55:44.649Z"
+      "added_at": "2026-12-25T12:01:10.402Z"
     }
   ]
 }
