@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T13:15:51.849Z",
+  "updated_at": "2026-12-25T13:20:55.000Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Emsan Cemre 6 Parça Sahan Set",
+      "url": "https://www.amazon.com.tr/dp/B07BP5LCKJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1499,
+      "image_url": "https://cdn4.telesco.pe/file/FG4hHRYuhwlKfSJlSgLj40LwhSgjYZf8c9KAlNvzWBiB1rwsN-td8UCO2kwPTse3l9gS_dsOQnysxFG2MoW3Omd-S0whw5IneWU_4cNnpo5QUbAUkl4mXXzdPSXtZfDxOwXi8yafQUSeEfcY-CwqtBX0WAiiYl82XLCd5AEXN0WxNgbhP2bsYPNQNInZi9tyoVzxnXmWR73VP9xaOjXEbVqOeIUhlwZg96PXZEdn5whg8auZS6IylIoNSFCnZATb_hQIqMm7iTUn3dxLeXBlGwTVocrwXJ3EbSHC6AXRTOHkAfBWbriQjEfc91dwuuDMV5zEZiTa27v89andUMCq7w.jpg",
+      "posted_at": "2026-12-25T13:15:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T13:20:51.984Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T13:20:54.994Z",
+          "price": 1499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bestway Coolmount 68086 2 Kişilik Çadır",
@@ -3371,23 +3388,6 @@
           "price": 23520
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE ANAKART INTEL LGA1851 E-ATX Z890 A MASTER AI…",
-      "url": "https://www.amazon.com.tr/dp/B0DNG4SPC8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29462.01,
-      "image_url": "https://cdn4.telesco.pe/file/SXJ7r-E98nSvFU5-4_hF3S_bB5X-vqTQZeYFwkKWaDvNi7YIcUZLgeQob8bv7WQocq0gEqrzMgE-gIO1U-ldZkHRatpGwwuD510Eng1mmMkxY4LaOxZE26LS7Tn7nJPdVxmw83GtBKNWTpWg2gQDyaiBrvnZa6lD7UW-m_6i5UqmanVdF2tz6G3bnWe7Z0Q0aYLebgeP2cjCWaU6dfx3e1bXsVeCYg83-IUNY-UgEP27knlhGLWMpAI0xSPwntXf7KanPen_oN78sI_QRFubGdgKDVyQ8mtc4iDFLA6tJJDPkJyizczRYbLFhYiIQbaODH5UcLUyG28mfw4rkSNacw.jpg",
-      "posted_at": "2026-12-24T13:57:46+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T14:01:49.360Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T14:01:52.372Z",
-          "price": 29462.01
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3485,7 +3485,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T13:15:48.831Z"
+      "added_at": "2026-12-25T13:20:51.984Z"
     }
   ]
 }
