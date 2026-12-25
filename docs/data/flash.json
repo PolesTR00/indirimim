@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T08:40:51.122Z",
+  "updated_at": "2026-12-25T08:45:55.864Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "D'S Damat Ds Damat Relaxed Fit Lacivert Armürlü Kumaş…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225114343-89bc523c",
+      "price": 499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225114343-89bc523c-k.jpg",
+      "posted_at": "2026-12-25T11:43:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T08:45:45.281Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:45:55.856Z",
+          "price": 499
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Çerezza Sinema Peynir & Soğan Mısır Çerezi Süper Boy…",
@@ -3362,23 +3379,6 @@
         {
           "at": "2026-12-24T12:41:03.667Z",
           "price": 8999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek 0110744-89939",
-      "url": "https://yakaladin.com/firsat.php?id=20261223174930-73da4071",
-      "price": 1049,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223174930-73da4071-k.jpg",
-      "posted_at": "2026-12-23T17:49:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:40:53.069Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:41:03.667Z",
-          "price": 1049
         }
       ]
     }
