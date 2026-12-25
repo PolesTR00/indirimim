@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-25T08:55:44.258Z",
+  "updated_at": "2026-12-25T09:01:23.300Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Molfix Fırsat Paketi Yenidoğan 1 Beden Bebek Bezi",
+      "url": "https://www.amazon.com.tr/dp/B07DQK1GRB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 186.94,
+      "image_url": "https://cdn4.telesco.pe/file/dqgdPuiqtv-F7cm0lUZLFnl7oxikv3EZVJeyDOp_vbhOkvSBCCkAKam_s4bAmB93JlRZIPdlhLgsuSbw26oNJSViT7yC3aYeYEHq-6kbTW9g0BwRxAJgFlpLV9JGEJewB23B0yR-sPfVpYSnRX22H4WmMAYUyaWzTihltrvBGqAE4B0RyYkqHYNYEWXrIuI9KFXFBY-lhVO4adFiKAunBJ2PurdQIRHJ-ccQQDTzp8hK-PVATgd-qSfG0Y2BA-zLhVYpQ_TJZUU5sEQv4OkntegOsvPhCqndvWo7Pss4Sz7J6ki7Xw4FATJWaIP7Ypjq6Eve9e5Ucj9B4tOgOzlezw.jpg",
+      "posted_at": "2026-12-25T08:59:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T09:01:20.283Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:01:23.294Z",
+          "price": 186.94
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi MVJNS Baskılı Gri Eşofman Altı 0010645-80196",
+      "url": "https://app.hb.biz/o7GBBI57hLmM",
+      "price": 509,
+      "image_url": "https://cdn4.telesco.pe/file/jJHYYDeQ4ch3sanPZwKGM3L3G8nBei6TpdukKKsZ98nEDu1uHDSt5Y0weNN7N0qSGWFGnUqUVXdXxzAyPo02Wx1c4YHLyanqeZmB4RXkuhVOUY5WjOtW-Pm8VwOhQ1901kHNI3rrKZKH2hLQm7yeGvjeo9IM8cZ1K1DPRDhAz760TCrVqWNkdM0iG7zhN1etFWpG9zMaiAwKL4kz3O7LEvlhVlBEJEyw6aYUPUW8cRGsB2zlTB1tpdH8AGSnLzYklScQT8mu3Euow83YPTvzLHlCiVx6qG14BlexulKJaqnmN9JWvEBywVZZi79H6WOHv-EVlKMwLaXs4WvONpWFcQ.jpg",
+      "posted_at": "2026-12-25T08:59:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T09:01:20.283Z",
+      "coupon": {
+        "code": "CUMATARZI150",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T09:01:23.294Z",
+          "price": 509
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı 0010645-70490",
+      "url": "https://app.hb.biz/qQ2mWr3Rlead",
+      "price": 509,
+      "image_url": "https://cdn4.telesco.pe/file/LhYGnZUBGyyssJCC0Rwkap_plvNCrlAU9jDk8BhGdnqdYPjW0XpeDxH6muXqhQeNtVSPVchOr6FnJHhyp4QcHeMXL_Wt0cXNnXzd3qw2a6ruOFJVSdbSo4kEO5a_VN_hoDELo91ZSUrESuNQqXswwSH4VGkFa_c5sCQIKtewsmm5RfXzKIzFC49o1TSxWFOi4NgVyXK4zqzjGNemEzzqbm8hU5ndWhl9t9GeljVe0pf0lRP02FqMHHetacNQ4DpL3qTdkoMsz5olcodN4qgndwetQDjyog88-z0fTX5gX9IHTuDdpQ9giG4Cg_qRPTT5vPDG8jBkFdq_DvUkCNbZZQ.jpg",
+      "posted_at": "2026-12-25T08:59:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T09:01:20.283Z",
+      "coupon": {
+        "code": "CUMATARZI150",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T09:01:23.294Z",
+          "price": 509
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Alberto Taccini PASSION Kadın Parfümü -100 ml",
+      "url": "https://www.amazon.com.tr/dp/B0F14JGWJN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 249.75,
+      "image_url": "https://cdn4.telesco.pe/file/PE6A7-_h-Ki6x7JUClnQSFGmA76NZLhKQrK90QwR5ln68D8obkus8FRWz2SBkKOnHnFr8AGMwWxaW2qFOgb8Ablb1XV8KAsRcju7UrwDqidG5J9foph8lVeHczFDJatAcwBoS088pZXHurUYt3j2lADuBWvn4fZG8z8iNryyLqWJemaH7tLtZduynQIoLE6fjelnFmbZB9RySfHdkZaGfUxe-7qXzErVgYd5gdAdKdkltAgKG8iai2jJHPTELxbrAGZ7uOcTSrMqEXow-zhaoJwDLWQOrXI8xL2MqVza6k-ahrSbk7ujd64FyiTGFBgayh2tkTxL2FTaOL62PbrCmg.jpg",
+      "posted_at": "2026-12-25T09:00:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T09:01:20.283Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:01:23.294Z",
+          "price": 249.75
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Mahmood Coffee Hazır Türk Kahvesi Sade",
+      "url": "https://www.amazon.com.tr/dp/B09DDF9W2W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 112.99,
+      "image_url": "https://cdn4.telesco.pe/file/FPZEyIJUKmxoK8MCJY0VZwNKEvGKCdJidQD6EOFSOCrGUp29RmCMK0uZ6yfd3by60OxpB5tuzIIuAf-nOKZlbbdM-PQu9tf9h_WcQF2nxPdV8nUGwD4MWFX9vmnn9Ufim5d8xnFk7BgrhEo0ZctYL2DdkbW6p3Za5U6VwlSvTVE7MeCIq-WFMOunLYujxDPaGMQDCwqNAcz8vrrGzF41Izk05KmVjXFVlT7fxMgX9IHeH8NYDGbVjHSk8URQZNJdyurjvuzIaK0aKNFy50QBN-dxguIiWZLIdD7UfWZ2BL6BOrKMTgfDUqLE9rteCMKgOgJb41q6V_7TLMMLzSCClA.jpg",
+      "posted_at": "2026-12-25T09:00:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T09:01:20.283Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:01:23.294Z",
+          "price": 112.99
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Meyveli Kek 40 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B08YJTBB55?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 175,
+      "image_url": "https://cdn4.telesco.pe/file/Ilz86inos1NBj01gYOi5hcAAixDqxc2RD_Se65RlatbUe1J3eTl2UG-m8Jq6yEeQfWGCRGufHvkZg2KfH5m83fpZrDU09Lbyj9v5qmroDm71ocDb6Ozt436XQv1mtOfyeD2mzmLfuYQz2hTPMvMar6_AAklHrGxPsv3hux9Josr2lP3LsXZLrprhdySjY2bjSD_5WiTlps_-czU3WBX2DPE1IA8wE2nRzAkVw9X0hfpaftP2e6iruNV4DshtOgDwVcjthnQt_SlQhkEyyp0pmOVIWJoIe1ipM3y1Bs-5pWzLis6UEes2kJADgOJ4OuNMKCMOW7-iJbRhI5Ubs7YV3g.jpg",
+      "posted_at": "2026-12-25T09:00:32+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T09:01:16.883Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:01:23.294Z",
+          "price": 175
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi MVJNS Baskılı Lacivert Eşofman Altı",
@@ -3282,103 +3390,6 @@
         {
           "at": "2026-12-24T12:50:53.512Z",
           "price": 65
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Sabun Bal & Süt 3 L",
-      "url": "https://yakaladin.com/firsat.php?id=20261223181016-00ba9232",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223181016-00ba9232-k.jpg",
-      "posted_at": "2026-12-23T18:10:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:50:43.344Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Shark Powerdetect Turbo Başlıklı Şarjlı Dikey Süpürge",
-      "url": "https://yakaladin.com/firsat.php?id=20261223180734-04e3232e",
-      "price": 20899,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223180734-04e3232e-k.jpg",
-      "posted_at": "2026-12-23T18:07:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:50:43.344Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:50:53.512Z",
-          "price": 20899
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Patos Critos Peynir Süper Boy",
-      "url": "https://www.amazon.com.tr/dp/B00KOUGGNQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 59.9,
-      "image_url": "https://cdn4.telesco.pe/file/uhV6eK9weCHGsYCOdftzHl1fXvCLZztxJiASYZQs3dgaVv-Jhv9I1PsrHh7s_ToSE4YHca1tn6-PtcaAPtxkamdg7cqPEk2rFCnZIeLmAKSaw5A6-LjmbWwTWNhA1nk2dmlYFVPFvw-_tZhHEp5WwJNK2TIrDnuT5ip35GwzIDOctV1DPToCNjzAaU-lk-AF7XnRAHt6hFD94YpwRj8fCC5-tn2sgjeWm51RDFHktqGNGyobYXSRv4axDYTC7KFCR9B8N4HxHTxzcKix8uk8JwQE4d-7uDNG7KBdURFc4F1IsEe9T1qs9C2aCaW3mvh7uexODJuU7Oz6_PI9fl560Q.jpg",
-      "posted_at": "2026-12-24T12:42:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T12:45:54.350Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:45:57.364Z",
-          "price": 59.9
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame D20 Ultra Robot Süpürge Beyaz",
-      "url": "https://yakaladin.com/firsat.php?id=20261223180621-f608a4fc",
-      "price": 18399,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223180621-f608a4fc-k.jpg",
-      "posted_at": "2026-12-23T18:06:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:45:46.858Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:45:57.364Z",
-          "price": 18399
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kazak,Sweatshirt ve Eşofman Ürünlerinde Tüm…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223175827-0527b6e8",
-      "price": 250,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223175827-0527b6e8-k.jpg",
-      "posted_at": "2026-12-23T17:58:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:45:46.858Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:45:57.364Z",
-          "price": 250
-        }
-      ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Arzum AR1188-0200 Crust Mıx Joy Stand Mikser",
-      "url": "https://publicis.link/tek-4290-8g8zalz",
-      "price": 3999,
-      "image_url": "https://cdn4.telesco.pe/file/CJrBdYeAJFvy_oF7mQQejsgQg-icFU-Ikr5qSRBMHjLixYjkHYIM_KSxAB9X1aFn523zEWZ1pioYQm0F3nwesehSEFxzEem4hbq1kNq20Pg2J0Ionhu9ExdXcJ3JHuDT4eLdcCk40U3YxdhTbtR2gav7jo_cM0NqiX9uAM8lajQLMp8AK3DagGyLBOeN5S5vZlE6pIp9eGvPMrT8hZNAk0gDB0k4l1DunXiRlIQOShDa_qX0wT0mSNpHFPjN-qQwoATfYtJfPcRZ2wQfyp6tF0xVzywSJFLtlLilbBOOmVA8C0BQUp5hJ6VL1Ch6QFsfQ-DSMo597wmuGO00TwY9KQ.jpg",
-      "posted_at": "2026-12-24T12:37:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T12:41:00.655Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:41:03.667Z",
-          "price": 3999
         }
       ]
     }
