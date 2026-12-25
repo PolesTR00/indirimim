@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T15:07:26.666Z",
+  "updated_at": "2026-12-25T15:10:54.378Z",
   "deals": [
+    {
+      "store": "MediaMarkt",
+      "title": "LG OLEDG45 65 inç 165 Ekran 4K Smart AI Sihirli…",
+      "url": "https://publicis.link/med-4290-tx0f2xp",
+      "price": 71999,
+      "image_url": "https://cdn4.telesco.pe/file/IoFZBMTskO_bLqK1-yocgr4ruI1NFqwZuypXnV9NW552argethdmVmKtiHx_RKbNhQYGPBq0d1r7Qsrxwj5X3wbEFyZ4zzwKV7SiaEhbruzyzO1Cr2W3LNSIH2jM4WPJZb5FdVq72jq1PwhmWN0isx-Q152-niJfAQ-ajGbxk0MHFaO8VucQMvtwzljWrK-521FHCmusv7IGb1h5smt3SEOIuGgwRhLbtk0PIzdn4TUjhpS2S-idnxX-NWNHiy0xfOJCP7o1dyzXVIpYIueBfnUYXhuju8DX-XjRwn8iUWJYEutm9bqWgrK_xVWwVd9v5eSkKoSZsPmUB6jYQP5RYg.jpg",
+      "posted_at": "2026-12-25T15:10:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T15:10:51.356Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:10:54.370Z",
+          "price": 71999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "BRITA Aluna Cool 1x Maxtra Pro All-In-1 2,4 lt Beyaz…",
@@ -3360,23 +3377,6 @@
           "price": 27000
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Nehir Sahra Sade 5 Parça Paslanmaz Çelik Servis Takımı",
-      "url": "https://yakaladin.com/firsat.php?id=20261224192125-2bee7f0a",
-      "price": 799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224192125-2bee7f0a-k.jpg",
-      "posted_at": "2026-12-24T19:21:26+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T16:25:35.323Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T16:25:45.766Z",
-          "price": 799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3474,7 +3474,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:07:23.645Z"
+      "added_at": "2026-12-25T15:10:51.356Z"
     }
   ]
 }
