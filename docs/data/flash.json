@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T12:56:01.434Z",
+  "updated_at": "2026-12-25T13:01:17.262Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bestway Coolmount 68086 2 Kişilik Çadır",
+      "url": "https://yakaladin.com/firsat.php?id=20261225155809-9d3adc48",
+      "price": 1099,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225155809-9d3adc48-k.jpg",
+      "posted_at": "2026-12-25T15:58:09+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T13:01:07.086Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T13:01:17.255Z",
+          "price": 1099
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nesquik Nestlé Kitkat Duo Bar",
@@ -60,7 +77,7 @@
       "title": "Chuck Kedi Kumu",
       "url": "https://www.amazon.com.tr/dp/B0F1YZGMSK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/DtyzfaNg_K8BQbubz6yvy3HeD5NJBvfBj95D3FNxYexXTABaKEN2404DWn_GdJ5wZz3qRe40ZNZ3nzGV1YIPW3He-gPSn2Lyz0empMpH1gztU_NqGVnN_T1lrQTCeWI9ti-vxUzw18bMiGwyOXlI92bagCsJF2DE9MfO5GJWNNrkKK2D2Vp74IIvDihNAmogGMM5YTVu2LDOgzMh8f-b9GzYAvKJVlw3u8KPCMxl6JC7V8QSZmSiRZpUSAbQnCzK4xe7IGbn9V871IjUOM7oGBVjVl4DoqEZmybuCpSgt48Jcy55q2Fx9KHOTLbhWs7-XN407fWYjD1KieffYSt73g.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/D9cKut4XKWWtunmrLre6T43Cw2yq5LmvuVezgdIEUvcd3uvAOj1fzWGH2LgpQAJr-FHayctmCGIA253-3siEf1bjhhXtlzU76YrGyxSUfLCSNBFO-HspuSBYpuMpYcXU3HY1VYZKDP21ATvOQ55q_ZMTo2x09kBm2LeeyyK42nWOy9KYAptKX3LZerNmaoIwi0BMyV4qgo2sGc9_UMj7oxN1JbV4oWp-sQek-qXbr9PQvKjuO0bslE-CTul9RljXWbs2ZCTXZJuyMu0oIV7TXPLp56v0kn7SUf4gAnLsgtlhMcniB8d96oQdUKrofzFSwRb52UphGJ3jK4yCjQ0G8g.jpg",
       "posted_at": "2026-12-24T13:11:10+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-25T12:26:26.223Z",
@@ -3371,26 +3388,6 @@
           "price": 29462.01
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Madame Coco Chapele Çift Kişilik %100 Pamuk Ranforce…",
-      "url": "https://sl.n11.com/n/vEJdn7g",
-      "price": 639,
-      "image_url": "https://cdn4.telesco.pe/file/KN2NiEnq76YHTNaqkU-_A6x6g4IFdaSnjcumSOu6wA6IqP0OC4fliZ8mq0LkG-jCnD96g-j3uuJ91NJoVy-YQYsubM_n-0PkPWbXIIGQ4RQ0xl9251E9MfQ0lYloyovD-M-6MRyB3H4rC4Ksy78uZrYPAFt7nsTHpQb6309IeqfvL6vDhdMpGI4oiOT3wilt3LRVh9jVWBuMy-TSEtFGJg72cBb298rGy_a5i6gHOEc69vF-a2DhX5-Wxh6tjoeCiWn6sb1uK0597YV0FY41q8b9SdNVwu6I4L5vZMdVgzGMKDbCO1VpBU3tyXhBkfYP-mzIZbkJejPPlIPFfNrpMA.jpg",
-      "posted_at": "2026-12-24T13:59:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T14:01:49.360Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T14:01:52.372Z",
-          "price": 639
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3488,7 +3485,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T12:55:58.417Z"
+      "added_at": "2026-12-25T13:01:14.240Z"
     }
   ]
 }
