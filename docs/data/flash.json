@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T10:10:50.867Z",
+  "updated_at": "2026-12-25T10:15:54.616Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Uni Baby Uni Wipes Comfort Zeytinyağlı Islak Mendil…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225131258-37026fb0",
+      "price": 294,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225131258-37026fb0-k.jpg",
+      "posted_at": "2026-12-25T13:12:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T10:15:44.032Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T10:15:54.611Z",
+          "price": 294
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Familia Plus Natural Çek Al Mendil 150li",
@@ -3373,23 +3390,6 @@
         {
           "at": "2026-12-24T13:01:16.290Z",
           "price": 114
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Möller's Omega-3 Doğal Tutti Frutti Aromalı Sıvı Balık…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223191621-377a48cd",
-      "price": 745,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223191621-377a48cd-k.jpg",
-      "posted_at": "2026-12-23T19:16:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T13:01:06.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T13:01:16.290Z",
-          "price": 745
         }
       ]
     }
