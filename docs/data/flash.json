@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-25T15:10:54.378Z",
+  "updated_at": "2026-12-25T15:15:56.544Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Jack & Jones JJEWARNER JACKET NOOS Siyah Erkek Ceket",
+      "url": "https://yakaladin.com/firsat.php?id=20261225181049-c0730f9d",
+      "price": 1704,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225181049-c0730f9d-k.jpg",
+      "posted_at": "2026-12-25T18:10:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T15:15:45.907Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:15:56.538Z",
+          "price": 1704
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Nehir Sahra Sade 5 Parça Paslanmaz Çelik Servis Takımı",
+      "url": "https://yakaladin.com/firsat.php?id=20261224192125-2bee7f0a",
+      "price": 799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224192125-2bee7f0a-k.jpg",
+      "posted_at": "2026-12-24T19:21:26+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T15:15:45.907Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:15:56.538Z",
+          "price": 799
+        }
+      ]
+    },
     {
       "store": "MediaMarkt",
       "title": "LG OLEDG45 65 inç 165 Ekran 4K Smart AI Sihirli…",
@@ -3343,40 +3377,6 @@
           "price": 61
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "D1fference Kapüşonlu Jel Elyaf Dolgulu Su & Rüzgar…",
-      "url": "https://sl.n11.com/n/vEJTMbF",
-      "price": 799,
-      "image_url": "https://cdn4.telesco.pe/file/LBpF2_sbBtCCWvJVRtU7pCgZB9X8vdrHOOwcvzcireR-YZ5JnM8WN-y5uOwHPXHfzR9u27Ee_2mTlPsr3Es-PlZdp27CXJrcwYZ3n6sT6eyD52olEJnLiFUAPPbn8D9pqgBi1Fgam_WnZ-epo0U8DdDJK6-RqN8EBnbL_P-W4boCEaG2EnEEb68BxL8tEDXexNvK8B0bRus7dTrMA1wmMKjElmEEEeidNqpP7dHKyinkUyXaHHl_vEyzMWCk_a5joXF4sT6MqhvZcUoSz8Dezinla9jihoQMYoIEEITAVBrgVbJFwGctPXyRFB_Ap_jc1Uc5eFYJLlzDp1wdgxYfDg.jpg",
-      "posted_at": "2026-12-24T16:47:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T16:50:54.078Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T16:50:57.093Z",
-          "price": 799
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SAPPHIRE ANAKART AMD AM5 ATX NITRO+ X870EA PHANTOMLINK…",
-      "url": "https://www.amazon.com.tr/dp/B0H638SM56?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 27000,
-      "image_url": "https://cdn4.telesco.pe/file/X-Qt2wlsRZMhRwvxrimq_pjFwWIc3vb7ZVnCTRFFX1gOeX3zGtacUIw-ATL9NDg2yOaMyi36zUf9zGUg2TdEDYCEsS8_ZwTQaQTTN3fIVxd2T1C5W6EjGxArL0_qSK2DF3o1bzMRaAcodKXKxfnkfsN9x9-77ACV6FPCv8PfZAdp_QDrf0jxgglDcnN1DJ4Lf-0r00dCBTET34cIUQfe7kZF8YWVjONYa_qDxjjZR--S8m6fNrmRsJsM0RHSAIuAeDf5R11pIdX9Ejkf-VxWqfF6ebkKkg-Jm_vyg0RYIKQkTDulBzBYp0wdjfYZ4I3192dSkXni_QdPZ1VTs1Jgiw.jpg",
-      "posted_at": "2026-12-24T16:21:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T16:25:42.753Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T16:25:45.766Z",
-          "price": 27000
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3403,30 +3403,6 @@
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-23T14:35:40.279Z"
-    },
-    {
-      "store": "AMAZON",
-      "code": "KOZMO150",
-      "text": "600 TL Y 150 TL INDIRIM - KOZMETİKTE VE KİŞİSEL BAKIM ÜRÜNLERİNDE GEÇERLİDİR",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T15:11:32.382Z"
-    },
-    {
-      "store": "Hepsiburada",
-      "code": "YUMMY150",
-      "text": "Hepsiburada'da Gıda & İçecek için 500 TL'ye 150 TL indirim kodu",
-      "url": "https://app.hb.biz/0la7Ojzq0hft",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T15:11:32.382Z"
-    },
-    {
-      "store": "AMAZON",
-      "code": "BAKIM2000",
-      "text": "15.000 TL VE ÜZERİ ALIŞVERİŞLERDE 2000 TLL INDIRIM",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-22T15:15:55.936Z"
     },
     {
       "store": "Amazon",
@@ -3474,7 +3450,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:10:51.356Z"
+      "added_at": "2026-12-25T15:15:53.527Z"
     }
   ]
 }
