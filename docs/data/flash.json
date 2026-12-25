@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-25T08:25:44.583Z",
+  "updated_at": "2026-12-25T08:31:06.047Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Cheetos Fırından Fıstıklı Mısır Çerezi Aile Plus Boy…",
+      "url": "https://www.amazon.com.tr/dp/B091GXCVR4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 23.33,
+      "image_url": "https://cdn4.telesco.pe/file/MCwUll_PDy8LwRKzKhwQ_-ufGV8LqP5aROKY8MJQpd5FsX07fMKi85Govtba7dyDsdnfbyT1_lZuMq5NToJQkBDmpHZk4jNl_PAFnxQGePZjoHU4k0fCkvaWItv7Yn9hCoIB8JcCQgPuZsxwQy3QfvMSrPy0jx3JyPSxvVPBqkn6WLgjmepRln8mlV_x0Phl9nwemf236bW3FiE5teO_SCy5vAn8e6V8EU9Swa_5pQLlLbJRKiS2vNOcZVd2ejo6MV6buN7G9xdWJPdAoi5jZCCcjfftac0LOK0kPJxwMWAcbULrZ0Y0V1BohmJs06Jj0LBk20HKzoQVteIFUwSGgQ.jpg",
+      "posted_at": "2026-12-25T08:26:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T08:31:03.023Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:31:06.040Z",
+          "price": 23.33
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Doritos Hot Corn Acı Biberli Mısır Cipsi Parti Boy 180…",
+      "url": "https://www.amazon.com.tr/dp/B0DWFP1Y7J?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 53,
+      "image_url": "https://cdn4.telesco.pe/file/jNweODmfDhS8fp9fbuBITRhhNIEuxX_LfpISMNeSC0rOpWqVLJfjKiV8hhq26HduFIfL2HyZpHoZKLmJc9nrVma07e5LDfaZFoiwF8V91teCVKCVs_OVm564i2IJ8LTcCfi3zm-eWC7-5Mo7oS4XRx0ZPidaDSY0sPZ6pfWZL12_J-PNRwYD4gCdu-nV2tobiTpwJk3cS-E4HGsbhdnCq9UIUIhB5W8e25wcRzOJkMyU0zBSycGiKZ9DdzI_cXvtIkMFsx2Fd96IDm6GV1cQXqhCR8ngy5NA0eR6eZ2cnMNDMfZj8ChEZojYczjeCjtibFH8dBGiysCUwQYT7Wl6uA.jpg",
+      "posted_at": "2026-12-25T08:28:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T08:30:59.803Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:31:06.040Z",
+          "price": 53
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku Erkek Beyaz Atlet %100 Pamuk 6'lı",
+      "url": "https://yakaladin.com/firsat.php?id=20261224151315-480d9033",
+      "price": 51,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224151315-480d9033-k.jpg",
+      "posted_at": "2026-12-24T15:13:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T08:30:56.112Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:31:06.040Z",
+          "price": 51
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku ve Seher Yıldızı Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261224151229-ffb48890",
+      "price": 300,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224151229-ffb48890-k.jpg",
+      "posted_at": "2026-12-24T15:12:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T08:30:56.112Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:31:06.040Z",
+          "price": 300
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Los Ojos X Ece Kahverengi Modal Kumaşlı Uzun Kollu…",
@@ -3311,83 +3379,6 @@
         {
           "at": "2026-12-24T12:36:28.371Z",
           "price": 5188
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafé Nescafe Classic Çözünebilir Kahve Ekopaket",
-      "url": "https://www.amazon.com.tr/dp/B00X3I71W6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 68,
-      "image_url": "https://cdn4.telesco.pe/file/TiokqT8ypJBtb_b4PbllkYSiLDBBrIX9FtddMwxibqoX8ocJQoDGjto18w2d5yi3whDTAc-pOl8Kgc690DbJFJzgFP5gd28JEm_dNFHyc2uU8DM_4vC84S815FVdR3BiVjT1o2T33rRMwdhLlDXrcMwuxnGjR_ydCVZJNLP5sjQaUkHTep-xtFx7soeU4dL19i59NdE0qx9iBi0ZTxPll0wkTPAggJnuEYH4XpO9gHu3GRcbou7imvoAcDbFXFOFSVbe7gBNax042OdxTzLRXiCmIvbJkmwr7zsYGFDH2T-SiMssLOQqhGNYHuxmVjCF-2tcHmQuorrtWi0Fm3J9tA.jpg",
-      "posted_at": "2026-12-23T14:32:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:31:13.748Z",
-      "coupon": {
-        "code": "NESCAFE200",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-24T12:31:20.141Z",
-          "price": 68
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafé 3'ü 1 Arada Sütlü Köpüklü Çözünebilir Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B08QWRZ5XG?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49,
-      "image_url": "https://cdn4.telesco.pe/file/mlNdbJ2zfYndtL32iaDIiH07pkjH5hA0rFfiz-1b6aYYFTnF1JHvY46jGPisl6DFQl-3e4tG8h8hVGkL5VHKDA4hb8Df_a8KzZqrOJEhWewgEXOWArdhrnJBTQ9ByUAP9mHojomLcEBP24DFA-BSdlSeYFHYLHhn5C8GhRP674QeBwpBw0cQgy400p6-RioI964wnKAof565B8ojcqpn5r8FzDZEEQcGuUe11oRNz7XGlbOLfvjNKbYU6Vu2kJTU84fnP8eElQ28KL543mEe4X7mukDhAly1BgtQeRTUTNNkWvx3Dk1Q3yNbu0eK4F-tZ5E2axyJsusMvl4gxQMbww.jpg",
-      "posted_at": "2026-12-23T14:34:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:31:13.748Z",
-      "coupon": {
-        "code": "NESCAFE200",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-24T12:31:20.141Z",
-          "price": 49
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nescafé Xpress Original Soğuk Kahve 250 ml",
-      "url": "https://publicis.link/amzn-38063-i0jik25",
-      "price": 28,
-      "image_url": "https://cdn4.telesco.pe/file/NjcT8xqM499n2sIKoQXUhIBoU60K2NsYHqmYjEe7AtBGwu1P5cTRv7tGV106swkGJ2hWuqTpV5xO6aq_GtBxlV-pHZnWz9UTwn_6etMyTZx5kZD-uK_9e-w0pxjE0QFJwpHUHaYtQCRQe7FPHr1Dscn7iBEFVx07OFSV78lrmb_gHIzSqVdiU7caarR5Z3xayAATWjGjmEvTBFKMSEAQYGmrvexJUUSrgeCQfakFJxylsshLUBjsl2yWhrKZNW0StFrHQsZsabqPtSFx40en--49wgDVgF_fc7fTrZAajskjnNH6WjCU5a8JbJPWYmhjEj7SbOA0gY7ClpRwlVy2SQ.jpg",
-      "posted_at": "2026-12-23T14:39:20+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:31:13.748Z",
-      "coupon": {
-        "code": "NESCAFE200",
-        "text": "sepette kullanın. Farklı çeşitlerden ekleyebilirsiniz."
-      },
-      "history": [
-        {
-          "at": "2026-12-24T12:31:20.142Z",
-          "price": 28
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Persil Toz Sık Yıkananlar Çamaşır Deterjanı 3 Kilogram…",
-      "url": "https://www.amazon.com.tr/dp/B0F197RB1W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 131.9,
-      "image_url": "https://cdn4.telesco.pe/file/EWdO5CjghJibZ1X2-wjmwoR2hAEgUHf84EUwojRLjs7_LwM2v8DfRGWiyPth3YgD-yeald3iSiQ0q6RjDdlsCKUomoeXQ2YM0Om-gg1-shLbxXr6FZxQySvYS-M_M93PID_0LuCg6CAlOC5iHjTZmvpInhTcMMAD33eKKjLeU66Wn_KRXDp7mhQZjg2pRmApn0kcUZAUO89pJ8Us9yeceEZVM49RaISeLSDDIiAqpiQjj0yj53W_DiJHItm4fffcNluboHq9lZgSSxw2FHnt9JyxFPMqSwEes6P5PPEiEo9POFLWHOQMiKVNuGJmZ13rmpLomT8M9scwcuJD8cA51w.jpg",
-      "posted_at": "2026-12-24T12:22:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T12:25:50.457Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:25:53.473Z",
-          "price": 131.9
         }
       ]
     }
