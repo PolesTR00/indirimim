@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T17:16:32.453Z",
+  "updated_at": "2026-12-25T17:19:07.260Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hot Wheels 1806 Sinerjim 5'li Araba Seti +3 Yaş İçin…",
+      "url": "https://app.hb.biz/poM1dePOZL8m",
+      "price": 461,
+      "image_url": "https://cdn4.telesco.pe/file/b4kGLgawdRa94Dk2FzYXXrRcoJHd4QECprZajcQBfbes1KZSpDDSnhiDjty497ZKj9hhz4ApSZWDaiBN3C04NvwxQTEG7XAiBl3gV0ScDER7AU7T704fDZvUvXfEfydmvM8_dCEZokC8qvb8S8zxG78yVGHF7mAmUh_mGiwH09tEujjbmfGn9-27SDnyj3GEmTmN1nnTmVLZLR1L3E3fGQN90ROOWyiL5ACBzBaWePGz4oPeKo-hEJO1PhPr2T95c8vh6mX9O37uvwoh3xT1GvKXlvIhlJURm66IsTyHK5xq_OSOFMJ6QMt1RZ7cks9PNKTz12ysAtV07BwhXgxBzQ.jpg",
+      "posted_at": "2026-12-25T17:18:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T17:19:04.247Z",
+      "coupon": {
+        "code": "TOYS100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T17:19:07.255Z",
+          "price": 461
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Baby Toys Çocuk Bisikleti 12 Ay Üzeri Mavi 20 kg…",
@@ -3370,23 +3390,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 803
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça…",
-      "url": "https://onual.com/urun/magly-manyetik-yapi-bloklari-new-year-edition-58-parca-yilbasi-ozel-seti-p-3706983",
-      "price": 454,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/15/91/78/22/IMG-6401468722686127508.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 454
         }
       ]
     }
