@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T18:11:31.092Z",
+  "updated_at": "2026-12-25T18:15:53.854Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi LatteGo Pro Café Aromis Kahve…",
+      "url": "https://www.amazon.com.tr/dp/B0FV3G645G?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 26.33,
+      "image_url": "https://cdn4.telesco.pe/file/l0F8xjjVEqXh5qECRoWRHWZQMIBfFAP1muDnUYVgQd--jqCu2W81gTx3yNItcrMlBmxrwVlxzGniep2aYpstOSksQdkoDqIL8BQaIauDfpcPABM2kJfBjhVhVq7jDUjzWvT8TfdAZ4rnkYRZ90FES70QS5cgKhr8IGrnvndZlZdtjlMio3mD6L5Acf3oJKJJqMvLWCJJnl8IZjpuWiM7xpKKBhIBrIGZ0pRFOJZnW9l2tO0boUO0wiSgqqO2oFbqDh9XDTCdqgQ2C94_dMYbqG2fYsPyAoQp2-F6akOKBw5oL7wwVc8gufdbo6BQOT3R9emtKzaYnp61SUqXJLy1wg.jpg",
+      "posted_at": "2026-12-25T18:14:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:15:50.840Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:15:53.849Z",
+          "price": 26.33
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Niyazibey Çiftliği Yarım Yağlı Taze Kaşar Peynir 1 kg…",
@@ -3381,23 +3398,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 639
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Close Up Diş Macunu Menthol Fresh Ağız Bakım Suyu…",
-      "url": "https://onual.com/urun/close-up-dis-macunu-menthol-fresh-agiz-bakim-suyu-etkili-4-x-50-ml-p-2691103",
-      "price": 149,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/05/36/08/61/IMG-3615871514691884831.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 149
         }
       ]
     }
