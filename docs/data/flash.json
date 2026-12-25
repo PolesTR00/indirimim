@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T18:55:50.327Z",
+  "updated_at": "2026-12-25T19:01:11.558Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261225215744-badef147",
+      "price": 399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225215744-badef147-k.jpg",
+      "posted_at": "2026-12-25T21:57:44+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T19:01:01.447Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T19:01:11.553Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
@@ -3385,23 +3402,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 148
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Elis Venice Konsantre Yumuşatıcı 4 X 1440 Ml",
-      "url": "https://onual.com/urun/elis-venice-konsantre-yumusatici-4-x-1440-ml-200-yikama-p-3781145",
-      "price": 98,
-      "image_url": "https://cdn.dsmcdn.com/ty2063/prod/QC_PREP/20261213/01/53a10a2d-0454-3d0b-acf4-b21d18633120/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 98
         }
       ]
     }
