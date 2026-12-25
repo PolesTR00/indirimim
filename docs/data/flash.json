@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T12:35:44.846Z",
+  "updated_at": "2026-12-25T12:40:55.834Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nesquik Nestlé Kitkat Duo Bar",
+      "url": "https://www.amazon.com.tr/dp/B0BYK3FVLR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 197.92,
+      "image_url": "https://cdn4.telesco.pe/file/bgFC21Rc6SEPz28Z5PmO_Sr_two5UGYImlhFOO4LkDbFRfiAjrV8sbk_lOqGMRk9XVYLxD1gku16Cpg_UWWWGuDx9dZie9O6nw1OGtlI_p9yE0cX3rUBOx9N6ovXGbhaLH520UYSCW_5cEuW-LmMKDTLGH1fsQeA95OJeZ-iaHFxp_9_cNXSdZ3iQgkWSFX3mjEsHDDalvXdVokoaF6DDOl5qT_F7_-QMVzq6_9xhvZLIRl-_JII-qIOtE2nia2itSdIV_0ZIaLd5nGUYaWzntc7NKZRcnazDGkkJJLu7yo5LtK67etgUAYRGX2RbgqJxg6OwMWV5enNJSgIrQzAAw.jpg",
+      "posted_at": "2026-12-25T12:39:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T12:40:52.814Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T12:40:55.827Z",
+          "price": 197.92
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Milka Spread Fındıklı Sürülebilir Çikolata Kreması 350…",
@@ -3374,23 +3391,6 @@
           "price": 639
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kadim Türk Kahvesi 3'lü Set Orta Kavrulmuş Yumuşak…",
-      "url": "https://www.amazon.com.tr/dp/B0HQ1D63TR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/tbvSGASdwKJhsPXM6OM5Zf2ZSVxc3FZB6ZfU318dKcihU_ftm6HSvxMLq_p49hxzZw07ftrU5YsDMPKE218pQXgBdqAXzOhFbERTcP0XLGHi1gpo11vTUAf8txviRxBIhAQMq_M3YAO0WTFEkfkW9R8S3IdrVQv5xrB8u-oNsSiPUO1x2IL6u7HRZwZok4GYNW4sPiTG9Nu7mc1DloJGdjSD-GHO1of_BRi0d57XopWjbzoUJaKz2L4f8Re6Hx0K9ADUcMSuDQUML2XIgQaL9cdyXxeTLWB18HxwqcuMrH4WvlaRJgWB-pjOH-b0a52sKtbeSlLFQJk9yYQIpDdECA.jpg",
-      "posted_at": "2026-12-24T13:50:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T13:55:48.469Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T13:55:51.483Z",
-          "price": 199
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3488,7 +3488,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T12:35:41.828Z"
+      "added_at": "2026-12-25T12:40:52.814Z"
     }
   ]
 }
