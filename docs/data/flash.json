@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-25T14:25:42.243Z",
+  "updated_at": "2026-12-25T14:31:09.180Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Ürünlerinde YILDIZ300 Kodu 900 TL ve Üzeri…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225172758-ea18b691",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225172758-ea18b691-k.jpg",
+      "posted_at": "2026-12-25T17:27:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T14:30:59.199Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Madame Coco Eze 2'li Banyo Paspası",
+      "url": "https://yakaladin.com/firsat.php?id=20261225172539-abb8a304",
+      "price": 258,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225172539-abb8a304-k.jpg",
+      "posted_at": "2026-12-25T17:25:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T14:30:59.199Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:31:09.175Z",
+          "price": 258
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Çaykur Tomurcuk Çay 200 Gr 9'lu Set",
@@ -3354,40 +3383,6 @@
           "price": 178.5
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Alpro Şekersiz bitki bazlı laktızsuz Yulaf İçecek 1000…",
-      "url": "https://www.amazon.com.tr/dp/B07NS8G596?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 95.18,
-      "image_url": "https://cdn4.telesco.pe/file/bsZYJjV57DbNK3dmB--LeS-pWt99QBWjkb-bBe7fPHsylRlgVT7ROoLlezFearTFFpac-JpS8zDRYvJ54Y3tUd8ZyeqXz_LZPYBwtoE7IbtzCCC_q43JPgLQxX-IKrlFh1mdC5379cBUYbUD0bp53m0IItfbvy42c0g-yKrVWPNGXR5RdqqEuVg65UDx3ssXT5U-sYKCmtP1VVWrew4UEQtQoajrnDxmxOU_TmmPUtHZyVw7CDmkxWwAV1MGLs2lPyka85qw3v76d2bq0DiJlq51DuxChwQUukdFOUmBAsTWUd7GuOMVBaelux63oK2stsKyVwKWP1okNQ_tMigiTg.jpg",
-      "posted_at": "2026-12-24T15:08:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T15:10:51.154Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T15:10:54.165Z",
-          "price": 95.18
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Çamaşır Suyu Maksimum Koruma 1 kg",
-      "url": "https://www.amazon.com.tr/dp/B089KSS1ZM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 27.27,
-      "image_url": "https://cdn4.telesco.pe/file/pdZ9QXToJ9_-J7mGa7jbq6XJclnPumgUsCVUAoz2hUVs7YGyjZZrnh9s4qsHwLHzdt1wiOfUQY2MyAGp9Byfah7dx_4_kC4WolGeA2j5Rz03hbDkI_iYbdiQOUuRbLCYu2ZuyPYy7JN9s2r-OnR8DGwia9YO9ZAb_l8hfoyQiUeCQ48qgm7l5-mvBo8LzvWReadPc1MqJ3_4e6G_XQ-2OBLa_22gZtkkVd9lU82vh07qyKOF_j1a4CRLV1yCSw0-8jKA9_aBp6snUwLy3nE9_2dBl9KZBf7wKR06WeCad0Wrvmz2ytmEnjjsMbiRkjFDMraJz8g7hbduAHTeWLGZ3A.jpg",
-      "posted_at": "2026-12-24T14:50:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T14:56:23.747Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T14:56:26.758Z",
-          "price": 27.27
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3485,7 +3480,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T14:25:39.225Z"
+      "added_at": "2026-12-25T14:31:06.164Z"
     }
   ]
 }
