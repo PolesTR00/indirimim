@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-25T12:10:50.211Z",
+  "updated_at": "2026-12-25T12:15:51.645Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Ice Tea Limon Pet 1 L",
+      "url": "https://www.amazon.com.tr/dp/B08Q995G3T?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 39.97,
+      "image_url": "https://cdn4.telesco.pe/file/G8vCcConIDZzi2CU22fg0WXNHoW3YZQQJB-TaWRKHG1_tB8FD9n9QfPJD1B3994rVy6LZJAoLfxNRhusmQjr4GylpK2E9gmoSgBu-DURt5zoaiTzNJLW3P_UpYFLZVU5OmZYOILoGRbQ_qPljG_vL9OhoAUvTZPapYCytPPsw0udFwmKG7tTGehSE5ve4nmOHfXKcDFgCVQlBGyNopjqtfqZ69NdM3JaF5KEsfcIFnYZCKEslO9PkjbJ_AqCVNfHC882Il6yzUnrB-fcvbcj_yvJHTXiZrAXIi-YVmHqjVvMMqGrzuZSwF-0WwZvWACT8483vFAAX8FxYwbNNXgekA.jpg",
+      "posted_at": "2026-12-25T12:12:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T12:15:48.627Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T12:15:51.639Z",
+          "price": 39.97
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 5400 Serisi LatteGo Tam Otomatik Espresso…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225151142-fd88c9a9",
+      "price": 16199,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225151142-fd88c9a9-k.jpg",
+      "posted_at": "2026-12-25T15:11:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T12:15:41.548Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T12:15:51.639Z",
+          "price": 16199
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Askıcı Ahşap Görünümlü Plastik Kıyafet ve Elbise…",
@@ -3352,43 +3386,6 @@
           "price": 51
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Homend Ironpower 1164H Buharlı Ütü",
-      "url": "https://app.hb.biz/k1abp87cImFz",
-      "price": 724,
-      "image_url": "https://cdn4.telesco.pe/file/ffRFXuWdV-JX2SgAdC14X-EiX_EcLCiM0A8UxXJ2XU8gppwXzDAZJ9VYjV0zhqsnmm-dJPHFuJ_2pPyZSTPnlwqTPc7VkquMpQRwN_8wHAJBZ8vHewO2AjsCPWmv6pXYc2-w_Ebsx1xS4VBpk8RdwIwtQc5VRj9iMT2pQwwR7xDKnsVYjSprskp-7VQ76Lwil2D4Jw1YHWkWYO29T2Yf__D_CRUufABD9p8MFa2jicA4sbM2gnEgU-Sfi2eoxCI_-PN-NGywGGsunZOhuBjrxbO5lEyi3UxyumI84kG0EsQKxjOxfiUuougzpk2sbrh5ze7rtYN9A2EKjttabwnnlQ.jpg",
-      "posted_at": "2026-12-23T16:29:08+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T13:10:50.556Z",
-      "coupon": {
-        "code": "GELDİ75",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T13:10:56.934Z",
-          "price": 724
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robot Vacuum H50 Beyaz Akıllı Robot Süpürge + Paspas",
-      "url": "https://yakaladin.com/firsat.php?id=20261223192729-a664a6dd",
-      "price": 18499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223192729-a664a6dd-k.jpg",
-      "posted_at": "2026-12-23T19:27:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T13:08:45.804Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T13:08:55.956Z",
-          "price": 18499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3486,7 +3483,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T12:10:47.195Z"
+      "added_at": "2026-12-25T12:15:48.627Z"
     }
   ]
 }
