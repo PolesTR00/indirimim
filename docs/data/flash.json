@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T18:25:46.749Z",
+  "updated_at": "2026-12-25T18:31:08.644Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MSI MAG CoreLiquid A13 360 Siyah Sıvı CPU Soğutucu",
+      "url": "https://www.amazon.com.tr/dp/B0BSLK8VYH?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 3989.05,
+      "image_url": "https://cdn4.telesco.pe/file/C0fp0Y0wY_Cxcknta-MQ2N1WtpK7mt10CJeXW9jTY6J782M8finPTn9MJJh08-d-gxWcCkESpjSzFud38oGu6NFIN7CD-xUkhFlr5XLApw4FvbDP-gSIhohLH3JQDJ9-Pgy3fXSqs6cDfwQAnOj_7Hr7Ba50rJo1O8-X_UPLlKGp0YLrMIQ4cK87Ud6E1ovmqNRISTmB-gNC_mQkrIf7U-gEb6hBZmXuQCTWTrMJ8zxxhPQ-KJYRQZWXX6Wv5yLnyjNwOIZy3XEIJBIJLOCz8yWTp0wo6C0_MZVe7DvsZLop1sXHGUtInTAiFXMjZLsNug66DJK4UY4o4E29MDFDEw.jpg",
+      "posted_at": "2026-12-25T18:29:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:31:05.626Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:31:08.638Z",
+          "price": 3989.05
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "BISSELL Little Green Mini",
@@ -3379,23 +3396,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 129
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Viata Çocuklara Özel 3Lü Set",
-      "url": "https://onual.com/urun/viata-cocuklara-ozel-3lu-set-ari-sutu-bal-polen-macunu-kids-macun-omega-3-gummies-p-3687517",
-      "price": 193,
-      "image_url": "https://cdn.dsmcdn.com/ty1972/prod/QC_PREP/20261007/16/dc43697b-94d8-31dd-af42-e9a4b4468494/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 193
         }
       ]
     }
