@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-25T19:15:55.732Z",
+  "updated_at": "2026-12-25T19:20:53.092Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Tomson 26 Erkek Siyah Koşu Ayakkabısı",
+      "url": "https://app.hb.biz/8tSVAqXl3F2b",
+      "price": 502,
+      "image_url": "https://cdn4.telesco.pe/file/COdRkS4AfGkj4nwi4LBooeZSrFCu4u8nk7QfBE40JkXUZzR59qRC3GSNIZFHOeIw8n2Fi193OsXvYLHnUFxcwb52QCDhBa4dWspCAHZ71QbclAMdllJLxhUphW3BxeGZtY-MHkNFOPhzSOPUO8W7NfkTYukeR1QwdG-JIAWXLJiMufWtFuWqutOZnn6wAOv1NGB3WoMAeIWxmF53-swnOjuxm2NmkDbSLLN3fNWKuxnmFdZfHmt2DE0I17ECvhKOH_uEO8GT4i49CT7cXOGoJSA_n687i-ACYajs2cGeWctNlcXm4tj5_bSgVpq_bRuW8ptgAvCse-hUnMpnmXU-dg.jpg",
+      "posted_at": "2026-12-25T19:17:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T19:20:46.789Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-25T19:20:53.087Z",
+          "price": 502
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Satıcılı Ayakkabılarda 2 Al 1 Öde Kampanyası +…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225221704-cea0c7d4",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225221704-cea0c7d4-k.jpg",
+      "posted_at": "2026-12-25T22:17:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T19:20:42.793Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Züber Ice Tea Limon 250ml x 24 Adet",
@@ -3379,35 +3411,6 @@
         {
           "at": "2026-12-24T21:56:18.105Z",
           "price": 29
-        }
-      ]
-    },
-    {
-      "store": "amazonozel",
-      "title": "Çikolata ve Çikolata Kaplamalı Barlarda Aynı Üründe 2…",
-      "url": "https://www.yukarikaydir.com/migros/C5-2UiCRI",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/PFeqoL-OsK5boy7JbOiXJKdBqxKt-WDpq68fK5Q7JNOTOR5OFvfK4wgH23WSUpms8PJvesSq1Ge0fn7FU0R96mps2BvW5miy2Y8gViNO8YKFt_XiQtDqgmK3cd0q0Jc8cj-0BpRpAJ1T7s0JfFVZkOoCZFmfkKKem9zGrDlGZrKnayZAHb5mCqkL-nMRHlvGXEvXzkaw5vNyUOSdVhEDZU2Jt4CgDr7zQDGCYFQqBMT_WWA1qfBdoWDbYyS5x0b0OLHQhnLR_gBCzdw8l8dA99MppKCl57FvHQ_gtCosPs_PF_O7T4Jk2m-PX8xTQapZmkxLTlg4onS11tPAXMv89g.jpg",
-      "posted_at": "2026-12-23T21:45:42+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T21:56:11.724Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Clear Men Şampuan 350 Ml Legend By Cr7 Ronaldo",
-      "url": "https://onual.com/urun/clear-men-sampuan-350-ml-legend-by-cr7-ronaldo-p-49503",
-      "price": 84,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001512938841.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 84
         }
       ]
     }
