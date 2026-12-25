@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T08:31:06.047Z",
+  "updated_at": "2026-12-25T08:35:45.181Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Çerezza Sinema Peynir & Soğan Mısır Çerezi Süper Boy…",
+      "url": "https://www.amazon.com.tr/dp/B08Q99ZJTX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 26,
+      "image_url": "https://cdn4.telesco.pe/file/sGdZaw3IUxTyywq-va3TPi4mLp5jNKg0KP9Es9Sr4Af1Wdw1cBAeKhLuhdj8UGkEHU60Nr2PDYDV2RtcoMjD4LjvYdkBR-yzHo2qrLG7TIPR4OBhmcz3Q_D8wWMGkvOJ5732LoXyTXxj6E-Tt9MwLjfe2AqI_mKDRZWtbmmIy2KoeFkbQD_FNmFaDD_FYxeQ9pWiIO2fzDhryD5gYqbHsBX9eHuuJAkmUdUsjzUwTLo2Jtlk0j9GROjpbiVeBdIuQK19bamEPbi83NNCmiNEYbvZDa_dphUbh1OCafuEn7yWJrCI9qOFSvtLHqWyuS6wGWtVBMxv-2F8hT4VoXxBHw.jpg",
+      "posted_at": "2026-12-25T08:33:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T08:35:38.898Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:35:45.176Z",
+          "price": 26
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Cheetos Fırından Fıstıklı Mısır Çerezi Aile Plus Boy…",
@@ -3362,23 +3379,6 @@
         {
           "at": "2026-12-24T12:41:03.667Z",
           "price": 1049
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ibanez GRX40-MLB GRX Serisi Elektro Gitar",
-      "url": "https://www.amazon.com.tr/dp/B015NQS0XE?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 5188,
-      "image_url": "https://cdn4.telesco.pe/file/MLeeawIGT1EtioCStlZELswzAiD5T5OjRKv-kVZ5QbizcjNlCKHzXzHcOPoWlEf3bXkTlf2r_bi8W1C6e7SrtHaU5Cuq2nSd03jHhcyx9z0MPT_v4htSANJI6WeHKCMISUoFgjiQ3q9CVBJuxxT7YnQNdaLWQ-VcA1LkX3glBucd7atPZMXDVPy0_oxrSrT6IIzxX10i0V48pvnrfdOX-DnozCuiBvMYfRdONcm29VI31_KkGbSbXuYrzhCtsA1f0lypd7nTxIkSXsytSBjcAV754c_tpbQCHjvqyJVrae-HiNUbMCj3xr8p-RT2KBX_HXDITfM-KyHXTElxaC2otA.jpg",
-      "posted_at": "2026-12-24T12:35:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T12:36:25.359Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:36:28.371Z",
-          "price": 5188
         }
       ]
     }
