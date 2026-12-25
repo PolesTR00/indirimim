@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-25T16:17:02.881Z",
+ "updated_at": "2026-12-25T17:15:56.050Z",
  "pp_at": null,
  "steam_at": "2026-12-25T14:22:29.406Z",
- "live_at": "2026-12-25T14:22:29.831Z",
+ "live_at": "2026-12-25T17:15:47.679Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -150,27 +150,27 @@
    ]
   },
   {
-   "id": "epic-free-sea-of-stars-sunset-edition-c9cf97",
+   "id": "epic-free-deathloop",
    "store": "Epic Games",
    "kind": "free",
-   "title": "Ücretsiz: Sea of Stars: Sunset Edition",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
+   "title": "Ücretsiz: DEATHLOOP",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
    "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/sea-of-stars-sunset-edition-c9cf97",
-   "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+   "url": "https://store.epicgames.com/tr/p/deathloop",
+   "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
    "src": "live",
    "regions": [
     "ALL"
    ]
   },
   {
-   "id": "epic-free-b147a2be906141109b85a94b5a8d54e0",
+   "id": "epic-free-a8e2ea044b3940f5ac72d4a6b287f3b4",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-25",
-   "end": "2026-12-26",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -184,7 +184,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-25",
+   "start": "2026-12-26",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
