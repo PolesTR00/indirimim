@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T15:06:08.973Z",
+  "updated_at": "2026-12-25T15:07:26.666Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "BRITA Aluna Cool 1x Maxtra Pro All-In-1 2,4 lt Beyaz…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224185204-3c1ee8b9",
+      "price": 602,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224185204-3c1ee8b9-k.jpg",
+      "posted_at": "2026-12-24T18:52:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T15:07:16.467Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:07:26.658Z",
+          "price": 602
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Jacobs Vanilya Aromalı Filtre Kahve 4 X 250 Gr",
@@ -3360,23 +3377,6 @@
           "price": 799
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nivea Men Cool Kick Fresh Sprey Deodorant 150 ml 1…",
-      "url": "https://www.amazon.com.tr/dp/B095XNHGN4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 93.5,
-      "image_url": "https://cdn4.telesco.pe/file/dE3XdteQeA9iwi_2LEzKW4xJdlqo1Juhzu1iYZBTls6EeA35MPEsil90B6aa4ktCnQGt2eCjgEa1nNS_gx5VzMByUQC6ZMF1rgnNaiKG5kDR3SGfzqvZIb41YQV4kBZgSSHLb2Wbfm8KsfmUmUlD601a71cnkAoXmKR8jCuN8SUfUGh6Ba6mrWHpWVIjZi-h4XwI1Nsl-MVUJPXa-Ith3mfkMRXPQ9pXypTBPvFbmX8Ei0WP16WelbZ5zbxiWu38b9GkLQ3dtGcaxPMp__Qdlb4MNoJ_Xbabmuuj2UK9tJg1rKnuibvHmV2inP6KwdR0dZOgisQ0GWVFVAw06WosQA.jpg",
-      "posted_at": "2026-12-24T16:07:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T16:10:52.806Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T16:10:55.814Z",
-          "price": 93.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3474,7 +3474,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:06:05.957Z"
+      "added_at": "2026-12-25T15:07:23.645Z"
     }
   ]
 }
