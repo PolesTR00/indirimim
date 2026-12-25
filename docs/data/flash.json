@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-25T18:05:43.264Z",
+  "updated_at": "2026-12-25T18:11:31.092Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Niyazibey Çiftliği Yarım Yağlı Taze Kaşar Peynir 1 kg…",
+      "url": "https://app.hb.biz/YCPbyOxsN8qf",
+      "price": 319,
+      "image_url": "https://cdn4.telesco.pe/file/JR1wIRE3nrpr1-h3V4GBmbmWhhge0eAkG9r-D-cGGw3VCOcVJKa8x2TyW7EIVslKNYiFzzulneyrVadpx350noo0z4doPdCpI5bFVxZJx1cEHKPp7ls5DbFTzGILajPBO84jvsw_c4zL3eJvjmIpVw5Vzo0JAwVXhlRziotmIzoI9OVXQ9qkvsD9tBC3L78GM8kKO9KU_ZFuRlU_UD1aKzc3nyBeav6YX-0gNhTF9YcwecQ8TN9jWBnqp96FgtGGtd3tAYn-LRrR9K-mwaUBTFD1mp0r9G-yne0LgWcheAq1dJZs8eICEhvNEOdCd7Ru_mZP-tJ53M7B_J5HOnQolw.jpg",
+      "posted_at": "2026-12-25T18:07:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:11:28.075Z",
+      "coupon": {
+        "code": "KARADENİZ200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T18:11:31.087Z",
+          "price": 319
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips PowerPro City Toz Torbasız Elektrikli Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0764KRMY3?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 3387,
+      "image_url": "https://cdn4.telesco.pe/file/UC34vXSO4OA7Tf_PxRhUbHRxaHZyrYUKtHjZPy37bVjgWJLJkZ6T7oSrMZyJg155or6HLdNzWRBBLRfsZltjWM-H2J2efLS8beEa4-gYbJ-3OBeGh-CNMF5xL4E4x3zzMa8CCI7gkHnLrQFREH_Twy4j3rocr2iWdgAMyZoMua15BcWHGgmpVSXTzhX_yhqUnNY6Q2i3i2TjhPbvpIrHDId6Q68Gfy7Z0lzrrOkwXmueW2dLASEr0FKNL0kx6Lzx5e8vHLRnVVGwA_K36fvp0cq1y2Ml94betr4y9ikU3dnQsPAwXzlUzSJn0avGutwH4vYWPwqi_e_StcRXV69S0A.jpg",
+      "posted_at": "2026-12-25T18:09:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:11:28.075Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:11:31.087Z",
+          "price": 3387
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Niyazibey Çiftliği Yarım Yağlı Taze Kaşar Peynir 1 kg…",
@@ -3361,40 +3398,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 149
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kadim Türk Kahvesi 3Lü Set Orta Kavrulmuş Yumuşak…",
-      "url": "https://onual.com/urun/kadim-turk-kahvesi-3lu-set-orta-kavrulmus-yumusak-icimli-bol-kopuklu-100-gr-p-3704845",
-      "price": 199,
-      "image_url": "https://m.media-amazon.com/images/I/71P1bvzD1XL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 199
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Akçe Home Bohem Gökkuşağı İskandinav 70 X 20 Cm Ahşap…",
-      "url": "https://onual.com/urun/akce-home-bohem-gokkusagi-iskandinav-70-x-20-cm-ahsap-duvar-rafi-mdf-dekoratif-kitaplik-ciceklik-p-3781143",
-      "price": 283,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000996362566.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 283
         }
       ]
     }
