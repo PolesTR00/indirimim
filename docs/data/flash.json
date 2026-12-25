@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T04:25:45.133Z",
+  "updated_at": "2026-12-25T04:30:58.418Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Freşa İnişdibi Maden Suyu 24'lü Paket",
+      "url": "https://www.amazon.com.tr/dp/B08TWW3SBY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 316.58,
+      "image_url": "https://cdn4.telesco.pe/file/DsRiC7C9-gkriQmk7akDmC4Kbsj-GyVeUbiIvg8aE0sRBjtsJur3bjZtFZaSv1V0JPfmSkeo78n4r9ckusfta6Rb7dpDUezdmrh-9y9c9TVL6-dsz-VdDQJIoFde8NUnOirVUTmJJfubTUvxKI09NjYgYr6-_w7mcDd49kRTrNmU9bCNxHaNAzetmSCXHC51YR-jMPDTuRh6HXhrODXw92WMntgOpzl1MM-r_dHF0umdaMijEtX2VCDht9xQa7C62GLWLDctBZu6VlJgC6A4SEBMsVLuQP3BW8vunLsEIVzilbqcwJAwiPB_MrWIpJOOAQX_kXtiuYmoBVbXjzYf4w.jpg",
+      "posted_at": "2026-12-25T04:27:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T04:30:55.400Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T04:30:58.412Z",
+          "price": 316.58
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Ac&Co / Altinyıldız Classics Erkek Boxer 7'li Paket",
@@ -3409,26 +3426,6 @@
           "price": 143
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Ac&Co / Altınyıldız Classics Erkek Boxer 7'li Paket",
-      "url": "https://sl.n11.com/n/vEIgdMI",
-      "price": 744,
-      "image_url": "https://cdn4.telesco.pe/file/jy4Azpf3yYhv4Q-3te-WrPp9q_6D-Kli38i1Cr6aExyzjec7afhhmtHekwMK6_TZWGojajB3g5tpn0tpVclK1W89eGZltNWijHK7NjG5TOMFMccQ6hQNgnXVI8J5MTl9Oy0ypfFH4LcppH4cJ2gIrpU57WOVP-0mZdV2pLo2jMdvEehZedHT4SC6IHOKiU-kPj9yX_vZXbnLGZUW8hNnY9k_Ki_lVTZ7kXa6Ue5wn41A4vU1L3ogYrDe37Eli6_5kCuAs_UcrJc_ziXpDF92llmKKi2e0emNoMaKvPYThQWfKctqYu8Iv1EA-uVIEiAtTDHv8UziuynMVcf8vfz6aQ.jpg",
-      "posted_at": "2026-12-24T10:04:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T10:05:50.510Z",
-      "coupon": {
-        "code": null,
-        "text": "ÖDEMEDE 200 TL KUPON KULLANIMIYLA"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T10:05:53.523Z",
-          "price": 744
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3550,7 +3547,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T04:25:42.110Z"
+      "added_at": "2026-12-25T04:30:55.400Z"
     }
   ]
 }
