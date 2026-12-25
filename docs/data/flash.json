@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-25T14:50:49.127Z",
+  "updated_at": "2026-12-25T14:55:53.344Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Delly Çikolata Kaplı Muz Aromalı Yüksek Proteinli Bar…",
+      "url": "https://www.amazon.com.tr/dp/B0HQDJ82Y1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/Z3BMGHNtDcWZ4_s3kA5PmElyVfdljtcTa4aNs7ZmWmKhUIM_34TKsVd_-FVksLiSNKv97R1qMB1yj3I6CL3VG9-lE7m8wVIHQM6OvJPnUr4o_lTj02bPt5wHuGU6fK3gpMRBt2T3fuWtG9OjssFMjvD36wSWJdE0WQ0MV4vHDIZ1rpJvcUsbxiZyydhu5OCM9tH4HYUCladWpdvhslKQm7ddOxahL4u7qaiCQKrJY7ODSIPULgihEBXExhIK3VNZ9_1pVws9mH66us68rhyuLZ_VtXbA3b1of-_1acDxvGTEE_9vuvkH2bxPSKGAJuCQuzA_T74ZiWz2Nd_NpxKdrw.jpg",
+      "posted_at": "2026-12-25T14:54:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T14:55:50.321Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:55:53.337Z",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ABC DETERJAN Sıvı Çamaşır Deterjanı Narinler 3 L",
+      "url": "https://www.amazon.com.tr/dp/B07KCWQGCR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 123.27,
+      "image_url": "https://cdn4.telesco.pe/file/FcVjU4iOMKEXkHstaLM-0XJkCzmx1i7nC_-p73-SW8RdUZl7QuUVAffXWRqf1D6PU3lTKMZq9Y_pK8oS9R1iwMf0pJeckJYFsH76gP2bmFUbTsRE_BTDskHYuvvX59l9eCwRJiEXuj-htifAjZMTyS5x6klLvAzX1eOemja6ztlz9LtaNdIu7991JUbsXUvJ2pM76zKw60Jcu27e1mL3cZQGm236DxtZWVRD6fmZdYkdTNah2lsDDySuQFfw_J3yvdEU1lwdlgmXowCXatcn72wivWdfBmhh2aEpyLQ5CcybQkez6z3NN-086SFfPIa5tkn1vdB4K2UwWLcuoeXHdg.jpg",
+      "posted_at": "2026-12-25T14:55:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T14:55:50.321Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:55:53.337Z",
+          "price": 123.27
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Bioblas Saç Dökülmesi + Kepek Karşıtı Şampuan",
@@ -3343,46 +3377,6 @@
           "price": 3501.23
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Sleepy Easy Clean Gıda Sodası Yüzey Temizlik Havlusu…",
-      "url": "https://app.hb.biz/YMBl0BBqp8qB",
-      "price": 310,
-      "image_url": "https://cdn4.telesco.pe/file/uESskugQKl1pvziinGe1lV0mh7WdHabtXtexhdd20elYndFWPGtde-glbwDRqP0beWsWBnMWv1gQ7Ve2jg5zpbQb37aDmEk_NAwwRqkxTiMAQUqEQ9ZsnUWuIjleEuvhYJ-TtP7wwJx3uxWufEAay7d926QcYqeDxGGgJvIQW7aRKrYyaH0dAfC7oqrwXJ7RlKYyJR87K0b9hBWDBxa2gE9hCAYSmLTgu0iJ8XmA4AAXcIkFlsvISI8k7iQ6HwrbKduvZG5JuH61lnjBRACFguIZsAKzTHj8Aw7ji0-7Aapzs3EfKAo16V2dVWYGHo0bUF94FtMpkSIfZjR9PZqY_w.jpg",
-      "posted_at": "2026-12-24T15:28:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T15:31:41.150Z",
-      "coupon": {
-        "code": null,
-        "text": "ADET EKLE -100SLEEPYGIDASODA koduyla"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T15:31:44.162Z",
-          "price": 310
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Sleepy Easy Clean Gıda Sodası Yüzey Temizlik Havlusu…",
-      "url": "https://app.hb.biz/srPaWY79JMru",
-      "price": 310,
-      "image_url": "https://cdn4.telesco.pe/file/FbbGlLM0hVOwjMJjE1S5YGeFRav0oPP6VLUdsJAdZzpAXfQD04Wy15zsBOxzVn9kPHGA-LGNsfwGDXKYBVqF-2wzOtZPmB-McoTs6N_Hc6QCjm8Pw9ic0V_FUBjpo31xpTwC2JaYrHrpmV_MzexnUoLYH1BUj_9Eb3k9MLt_93VP9hPHIUWhkiks1Q-G45jsnDb1qPRVKARj08kivc3fOSolRGRyRjbi_Yp_07y9krYxOem8eZAFjazxNOWDFuTRR81ZOwa9Prpe0ZQyb4UUelzRQsXYtQafFAwqq3_aKREn8d3bta4GyzTuJGEgo2QAFb7ce0MfPnUEQE5N4aLBZw.jpg",
-      "posted_at": "2026-12-24T15:29:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T15:31:41.150Z",
-      "coupon": {
-        "code": null,
-        "text": "ADET EKLE -100SLEEPYGIDASODA koduyla"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T15:31:44.162Z",
-          "price": 310
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3480,7 +3474,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T14:50:46.114Z"
+      "added_at": "2026-12-25T14:55:50.321Z"
     }
   ]
 }
