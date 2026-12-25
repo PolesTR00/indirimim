@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-25T08:01:15.126Z",
+  "updated_at": "2026-12-25T08:05:46.182Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple 13 inç MacBook Neo Laptop: A18 Pro çip",
+      "url": "https://www.amazon.com.tr/dp/B0GR6CL75K?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 34104,
+      "image_url": "https://cdn4.telesco.pe/file/nM8DX6uhzflbJeA1UOh6ZnW9JemKWI4M1z86s4uJrtelQmlqjV1xGpvs3XHk-JNYl10sOlQIBr2mqdWj_75oDyMbwKnJdnRCkMIgKZ-fccSwjGKgGm1RdHgOGWALinp3T7BBqk8uQw82X_NJoYfei1TWxd0CX1B-sNSpW5FOVWKxHU2srOgDPmPId4Z32fHUgjYtu1CZ5lYzIsW6lnKTniNCuOIBl1qbd8E1Bn59IBxx1ec5CMRCMR0BrF_uCRahl4y7MtlrwP3nzyT38JEoLYahnIdpewm58WXeLBZCm8cqyHRSaO0VTzFRAMIujZa9Ysy4tB5RIVGq0xK-4qrYVA.jpg",
+      "posted_at": "2026-12-25T08:02:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T08:05:43.159Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:05:46.174Z",
+          "price": 34104
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "KIOXIA EXCERIA PRO G2 1TB NVMe SSD",
+      "url": "https://www.amazon.com.tr/dp/B0GD694BJP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 11213.64,
+      "image_url": "https://cdn4.telesco.pe/file/hNN8Tyt2Lsy_Oq2JA1SxYxXESb7NZGy7XDNBnkAoXG9bevnuJjDizcd6W1ok1XKV9493Sk9D-l5LF_z6Wa_h-MTwRqXHkEgGGE4ynXSsY4k5pJrgd1EY3ZEflv8fqK8T9nZPl9iohz38OJlZIiDeph0cLtLSRcoYNLh_U7lx6lBPbNTCyBCSzjQVjV9sP3486ict9Z7oxbOed6C3rssywVMazgjCWdut1sae0Od2G1vDKy29erWRzn_6J5VSShP975brllm6O7YgZ_2wJuiHXsoU4W4NSBFOmy5GxK1yrq_TRn8z8FaVNKagM4B13luBIIsBVK62R5k1aSuXI-IM4A.jpg",
+      "posted_at": "2026-12-25T08:03:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T08:05:43.159Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T08:05:46.174Z",
+          "price": 11213.64
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Lipton Doğu Karadeniz 1000 gr x 4 Bergamot Aromalı…",
+      "url": "https://app.hb.biz/xolQn4UGdO3q",
+      "price": 267,
+      "image_url": "https://cdn4.telesco.pe/file/u92BELlDeUd5dJ5wx1peNu9cZlgWt3WtvqCUtOu7Tnsi7IUiCKp6qnUKHDRnUYFewogwtQXFm92GW_pijNj28hR-vEFWTbVBH6lvcujXBMQYDSHbEBb0U8o25fSPXYla0HoZwmSIj1C6p9SlHgJDB6ZCuAcJ3mwqUhyfrvumDlVyA5NnSshjyg2yleyFRSaDESnWWGAiKbcZXgvd4VQfZd1QyL7Is3NSQPVT9fy9FtYNvqFHImsBET9eOpDR_537Jr-hs0jJcXdAjdTq42sdGPUt0vV_R3XHgOwwBvrV6CH11yRqmpvy2QD2MPc5Ec7bTsar7bmrc1pegbMWokWTrA.jpg",
+      "posted_at": "2026-12-25T08:04:22+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T08:05:39.848Z",
+      "coupon": {
+        "code": "LEZZETLİ150",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T08:05:46.174Z",
+          "price": 267
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
@@ -3337,63 +3391,6 @@
         {
           "at": "2026-12-24T11:55:47.394Z",
           "price": 9863.83
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Pure Baby Pure Wipes Islak Havlu 24x50",
-      "url": "https://app.hb.biz/A3DivivKDGTv",
-      "price": 324,
-      "image_url": "https://cdn4.telesco.pe/file/CNFlG-jjBR8SMFqn0M0tQDQvo8cwqSp3vkNik6DdKNixRPSGI-uMIIofzgTzNZdmTiEceZrH_XwiKUxzaM_gKki2LTgTGuDeC9pznk-VTlkAQTAB5foRDK3aUS1dLVEnoKSZMH4NBlDtOdlhPLAK9iXuv_5-QcqvUcoHYKkB3VhEJqUIPBZbg8nIFta1gXT-zqSmTN7GHpVDm37VOPpMF5fX8vjX8hD0GREELLvxX-Ksy8lj4nt_folr03HPONEYmHdYc1biaxovxG9ZhovPymQB4EefsndHe8tWUHe8VcpJTQmVW5mi6AqRDVkVyn1EZUTCLR3C03gaQNrHoZVtjA.jpg",
-      "posted_at": "2026-12-24T11:54:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:55:44.381Z",
-      "coupon": {
-        "code": "TUTUMLU100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T11:55:47.394Z",
-          "price": 324
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Pril Elde Yıkama Bulaşık Deterjanı Limon Kokulu 4 kg…",
-      "url": "https://app.hb.biz/p6mx6dgJ9gH2",
-      "price": 149,
-      "image_url": "https://cdn4.telesco.pe/file/ULHrze5aMHfZ7hx1KSlNfrHSvwPvTWnhfk7y9eJfarmSU758QWhkFnk88i-fylNOKFqK-t3Kgfl0Fa0nlG0MJhSpqXvM_4_lFyV1vIK8CLmwOveVqg9ZnMpidC_KykIn42q0MrZwAoj3YFQ0grwMJGXik-9hKBzfTi_gqw-sa5lwVj79aNzON39HwAwO_2AA387yR-psbL48HVwkVnD_Q-dCm_xNWown4wKxUVCC7-IpZjKeOFCL7-mUp2ETiLMY7ecFg6w1s5eZHtPvtBfGublxB-1oNxGMmPhy8uVXMHzKcEvJxiE2nbR1oXZ0FhJI9JQ81aP2HtMZx25WI6r3SQ.jpg",
-      "posted_at": "2026-12-24T11:55:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:55:44.381Z",
-      "coupon": {
-        "code": "TUTUMLU100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T11:55:47.394Z",
-          "price": 149
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Hayat Doğal Mineralli Su",
-      "url": "https://www.amazon.com.tr/dp/B09RMX52ZC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7,
-      "image_url": "https://cdn4.telesco.pe/file/eYapN1lkNJIkQG4wOoIEfKdWpsfGV5qfdSVra3nt5d_Bsh2xSIkmoyFZqiJYWxB0fqRJpIsnouFgMAfmVLcujE38D7_Qv68yMpqREOt1p9FAZj52XlxwPMB9Fgu-11uOuoZJmY99X-AQk5Y-n839txi-YbVlnpGEp1RLaQkzI2BWJrGE0nknq00r-Io8ZLT9SwubAlcWPCFgxMiFsPdsOfMg8HLs32RHycVkEPVSWhqRGmqFMyU7D_hD8pagiwLz1HSiEfGO76ctRR3eOqSsrvFHxaHKrvhQ8CqswFyJzaDrinIFmjYWRXeZVI77ZZPSDK4Ejk9DtpH5rCfn5PAehw.jpg",
-      "posted_at": "2026-12-23T13:40:04+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T11:55:41.133Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T11:55:47.394Z",
-          "price": 7
         }
       ]
     }
