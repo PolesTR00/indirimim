@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T04:16:31.530Z",
+  "updated_at": "2026-12-25T04:20:58.892Z",
   "deals": [
+    {
+      "store": "VATAN",
+      "title": "Logitech M196 Bluetooth Kablosuz Mouse ve Nero…",
+      "url": "https://app.hb.biz/Ird6BwSkLdYW",
+      "price": 599,
+      "image_url": "https://cdn4.telesco.pe/file/dcJhvIDYsJxhQpjFEJnvRucfyli039qoHfvHsPxYlOarnAKTTQDMCWV2QRUULpQHh5rZZDRqYD9XqpLdnimGIJSDKZd1IgHpq0oLe_JL6XBYEYnjUgxPQCUxdUIiYUBVugx-0ttPwjoPTy-eDo-Q_ck-ICbpqtBlK4VU6olO1tLWXJ8GdP2qXaVamcbY1wnCBuNGaaL5qeGKhLwMG6g7qkBMwdAvX9VTO9zEIVF4QsLDfvshle2xBeU6gZrbk3HAxgeVUXijUwRl2hRrB_2EyId-7mJDiOAOsh4JasupbJXVBlM8vP9UVObX3ExKDCDWzUt3XZ__SccADMA3_ge2MA.jpg",
+      "posted_at": "2026-12-25T04:18:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T04:20:55.874Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T04:20:58.887Z",
+          "price": 599
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Felix Sensations Tavuk Havuç Jel Pouch Kedi Konservesi…",
@@ -3412,23 +3429,6 @@
           "price": 199
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Ac&Co / Altinyıldız Classics Erkek Boxer 7'li Paket",
-      "url": "https://yakaladin.com/firsat.php?id=20261224125641-1433ac74",
-      "price": 744,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224125641-1433ac74-k.jpg",
-      "posted_at": "2026-12-24T12:56:41+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T10:01:10.421Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T10:01:20.823Z",
-          "price": 744
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3550,7 +3550,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T04:16:28.513Z"
+      "added_at": "2026-12-25T04:20:55.874Z"
     }
   ]
 }
