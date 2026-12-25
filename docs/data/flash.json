@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-25T13:55:48.680Z",
+  "updated_at": "2026-12-25T14:01:21.927Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altinyıldız Classics Unisex 2' li Paket Standart Fit…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225165923-47b6d32e",
+      "price": 677,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225165923-47b6d32e-k.jpg",
+      "posted_at": "2026-12-25T16:59:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T14:01:11.742Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:01:21.923Z",
+          "price": 677
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Reebok Speed Reflect 3.2 Kadın Günlük Spor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261225165715-3fb3b788",
+      "price": 1040,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225165715-3fb3b788-k.jpg",
+      "posted_at": "2026-12-25T16:57:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T14:01:11.742Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:01:21.923Z",
+          "price": 1040
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JPSTMARCO SUNNY CHINO SN Pantolon Erkek",
@@ -3354,40 +3388,6 @@
           "price": 64
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nutraxin Vitamin C-D-Zinc 15 Efervesan Tablet Takviye…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223204801-b0dd0a53",
-      "price": 151,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223204801-b0dd0a53-k.jpg",
-      "posted_at": "2026-12-23T20:48:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T14:05:36.525Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T14:05:47.004Z",
-          "price": 151
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE B760M E LGA1700 DDR5 7600MHz PCIe 4.0 M.2…",
-      "url": "https://www.amazon.com.tr/dp/B0F2NTK1ZH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 3565.7,
-      "image_url": "https://cdn4.telesco.pe/file/jZnYhMnLITzrRZpH56Tzlp_u42b-V2gces3JQiU0TjKjhs7WVrL7Ds_7FLOCV9u7xE9rqV9LXwwnTxJlcbzw8Zg0fRDWwVD_Qv3z2Zbw9Hw4Wncz4miKkcKpWOBF1ubzhaovVXUTcZ_Wgrf2KG6kKREGLV5UWSoZlCJsrKrr13maqaY28pMlvgnn93dqpHXtLnQ8VKCaS0V3s89WH6UpAI42y2urHey0vtAZZB-iQsbsrM_zA0CN2gMW-JW1Zav5TyWhwgyW7uIXy-18JZKlwq6SddC79UvWcd53UTRylrdc9qmCpAu0FsrG1vwr7fUCzWu5ddCHkLqa9u6wam9DUg.jpg",
-      "posted_at": "2026-12-24T13:55:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T14:01:49.360Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T14:01:52.372Z",
-          "price": 3565.7
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3485,7 +3485,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T13:55:45.657Z"
+      "added_at": "2026-12-25T14:01:18.914Z"
     }
   ]
 }
