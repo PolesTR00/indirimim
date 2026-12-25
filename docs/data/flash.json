@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T05:45:57.004Z",
+  "updated_at": "2026-12-25T05:51:24.306Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0DKFNVVB5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1798.29,
+      "image_url": "https://cdn4.telesco.pe/file/OpElCO19O7l4NHR4IrDTIBulYRu66tbgf-2KAEa93sNOjT3mUrkLewyyriJCGoyCeh81Wn0CgqyIyumSVKL9my9zi8KvAxdrUcnJCB6bFLobH0tJmGoh6_MNvbp6oC6DZbpdqsquzhZbUJZFR_1987oXf09NOiN9v2XHd2ozVWWK5Y7H4i7A8YGAd0_zZwK3n_Nqq2NprJZdJf4KJUVyl54Gu7_lG08Yxvc6fDCvr8nh3IZcD_ElwmpTJUb82vPHEa0aSeXtH8wCwlEBIY5LIgiYcspU1nBh1QX9kUKGc6JlcPXBvrNGbnikhNnBrKFVj8sbSnB5TNn1DT9i60uavw.jpg",
+      "posted_at": "2026-12-25T05:45:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T05:51:21.289Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T05:51:24.301Z",
+          "price": 1798.29
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Marco Ferry Unisex Çocuk Şardonlu Bisiklet Yaka…",
@@ -3409,23 +3426,6 @@
           "price": 110
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Persil Toz Sık Yıkananlar Çamaşır Deterjanı 9 Kilogram…",
-      "url": "https://www.amazon.com.tr/dp/B0F19BVWHP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 250,
-      "image_url": "https://cdn4.telesco.pe/file/PlaD_3ypO1-RoZ6Fv-XQ1y1TLonByGo0zLKi6s5I_NABAqNS1GDuiHPmDp0UvsvOhlgxbrjJrTz04WnUELDjMBrc_sZGdz3s-So0NHjYqbO8StXiD4K29XzuNW0o22M0QtBmcgIl3ODPJBS3bEhniI2yjDtylytvEezhzy-4fpofkBGjn-y_F91oydyxzzUKVSf1A855J3YVvqt2c6Yx0MwHMG-pUXXkl6QO_izPnvmUrTBYXjd4Y9qqj2kpSp0G10j2mC8H9OhneFiyFHCChuGxTWHdzOiTt52OFz8ihHH62OSxHkDMtCyHXxmfUsgishD-w8_kw2d1S_Ha5HvyCA.jpg",
-      "posted_at": "2026-12-23T10:58:59+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T10:10:49.405Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T10:10:55.733Z",
-          "price": 250
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3539,7 +3539,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T05:45:53.982Z"
+      "added_at": "2026-12-25T05:51:21.289Z"
     }
   ]
 }
