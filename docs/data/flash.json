@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-25T17:06:17.532Z",
+  "updated_at": "2026-12-25T17:10:51.331Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA Men Fresh Sensation Roll on Deodorant 50 ml,72…",
+      "url": "https://www.amazon.com.tr/dp/B0C5XX2NVJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 97.75,
+      "image_url": "https://cdn4.telesco.pe/file/ZbTrxWC5rTEp8LNnhUTQ4m7fFBiAO5AwGjWJ2lWXNDbKv3GFyInJWii3JIBXQ1pvfHVmYdpJR-l59Z3YW7uTTC7ILWJEl3rPkNznnuRZDAM9THblRU7Cqu1Tu9D7PkGwjudPo4rsED-Hqk2UW-27rAT85PiQ6oxQesPe5Bb43-Hq4m4k9oloVnUz7DBIa5GoyshjuJzJDbfuaIz4ZxAol9myGFYeTJDQkr6OqQXJFvi8UtDU_5dSuJpPkD-G1IhzxHL0q8q4AhPa7-6Sq36xpsfQ0njRUiRUqQBzsXQo4uvQjwFSBQC5-BCGCQZRBpS2zb8tVKAvaGYiMcz3pLW7nA.jpg",
+      "posted_at": "2026-12-25T17:09:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T17:10:48.308Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T17:10:51.323Z",
+          "price": 97.75
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nivea Fresh Power Sprey Deodorant Erkek",
+      "url": "https://www.amazon.com.tr/dp/B07JLNR47V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 98.6,
+      "image_url": "https://cdn4.telesco.pe/file/NFKBGZWuTSjhvt9l61JmCqXN0kNKfKoqVKZE9Wzb5omrrnlfN27Hf4oO18B9S_v5gIdDbLQvk5BtgOf8blhvPtI3uxwkMlbXp1qURJmjmW1bGdwEiKBoSfdcRIQvb4eLYLstBAw6pH4BcJTEKZjY_PwautBeBuSgXklVnED8tZ0ZV34M__t-6FiXTyckmQeh15tszzfUB88dZ8TNKfVXBcUBiCAXbBa0jF34bZzqWMHXBKjXf2ALexObX23AAm_gcYLCWnA1HdRExnrf9WrdrxdVuMQ_CfF7Q8QKaIx5c9He3nDE7_W--BNsOfH2v5I_I9LLPaH_4OeTX0Uv_Su0mA.jpg",
+      "posted_at": "2026-12-25T17:09:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T17:10:48.308Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T17:10:51.323Z",
+          "price": 98.6
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dede Li̇nda'nın Doktor Set Sırt Çantası",
+      "url": "https://app.hb.biz/jAyYJiGcomtF",
+      "price": 386,
+      "image_url": "https://cdn4.telesco.pe/file/DGzL0DYDt_DbdR5UNJip3WZpf8usbHhklInbwhFNfzmXA3O2L0Hflf5V_wKVJnd9l9eNsQJm1RLJAZ289Y0iHc5qNpGx9OStHZRjdDYC67AmVBTvQla9YlwV663LZoYiba6SwVLvwxgQF7zjXML_GTC_Ls7SQIsRs97vd3vxbgx8zKYuABNYtphAijMZN8WnC0R8q7HnhiMRx-JA36_CryBmMDu2erb_N8cXlXuWB3WIGmaYR7RIojTPu7DlN__awxdZxSxyt9O_j7ycdnUrR9U9SGEPHI_vXUQ80drbJoFyZME_Dt7vnEMEeTnwU2UiRNCEQ2kL8_ddjw2Jh1K7aA.jpg",
+      "posted_at": "2026-12-25T17:10:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T17:10:48.308Z",
+      "coupon": {
+        "code": "TOYS100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T17:10:51.323Z",
+          "price": 386
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA Kadın Roll On Deodorant Black & White Invisible…",
@@ -3330,57 +3384,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 29
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Koroplast Pişirme Kağıdı 8 Mt",
-      "url": "https://onual.com/urun/koroplast-pisirme-kagidi-8-mt-helal-sertifikali-ve-bpa-icermez-37cm-x-8mt-firinda-tavuk-et-tatli-p-940567",
-      "price": 54,
-      "image_url": "https://m.media-amazon.com/images/I/71b-U1t1-HL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 54
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hammm Keçiboynuzu Özü 300 Gr",
-      "url": "https://onual.com/urun/hammm-keciboynuzu-ozu-300-gr-p-3778307",
-      "price": 64,
-      "image_url": "https://productimages.hepsiburada.net/s/22/424-600/9961753804850.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 64
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3000 Serisi Leke Ve Döşeme Temizleyici",
-      "url": "https://onual.com/urun/philips-3000-serisi-leke-ve-doseme-temizleyici-lekeleri-ve-kirleri-giderir-genis-yuzeyler-icin-p-3599686",
-      "price": 5499,
-      "image_url": "https://m.media-amazon.com/images/I/61EdeueRHpL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 5499
         }
       ]
     }
