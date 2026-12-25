@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T14:45:55.701Z",
+  "updated_at": "2026-12-25T14:50:49.127Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Bioblas Saç Dökülmesi + Kepek Karşıtı Şampuan",
+      "url": "https://yakaladin.com/firsat.php?id=20261225174940-05486e2a",
+      "price": 104,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225174940-05486e2a-k.jpg",
+      "posted_at": "2026-12-25T17:49:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T14:50:38.866Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:50:49.123Z",
+          "price": 104
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Kapüşonlu Antrasit Şişme Yelek",
@@ -3366,23 +3383,6 @@
           "price": 310
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PHILIPS Gc9682/80 Perfectcare Elite Plus Buhar Kazanlı…",
-      "url": "https://www.amazon.com.tr/dp/B074M9LB4X?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 12695.28,
-      "image_url": "https://cdn4.telesco.pe/file/ruT8l7VON6uqdx5JwcThMSdu1D_aplLERGO8sYk9S124wkjQIki9b2FZbJ77tXe9aeVbP2052HOPhXXzI6LxB6Lg1-d-aCjZGr4i2sp2Qlcv_0bSzvSLcyk_QsLzM-ejLg9ckr1GokyMxqIg6nel-3VxjyXCjit4bptI_9K7y8HeXI1lbsYonXudG4X956OCkGmHc-nD_GZtH-6eb_r4v1o0_ccnEFlydKwvhHvxOXQQukTuAurHG8RWL_Vuymn-xETe9gpsxC8MGNqruNg-o6o-yEzGXwThC5czHeuoCJLryuy4mambUDif5mu2eM9RGDrssKa3e50gwFFHGpLIug.jpg",
-      "posted_at": "2026-12-24T15:07:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T15:10:51.154Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T15:10:54.165Z",
-          "price": 12695.28
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3480,7 +3480,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T14:45:52.679Z"
+      "added_at": "2026-12-25T14:50:46.114Z"
     }
   ]
 }
