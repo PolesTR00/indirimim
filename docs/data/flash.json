@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T16:55:42.990Z",
+  "updated_at": "2026-12-25T17:01:12.422Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "NIVEA Kadın Roll On Deodorant Black & White Invisible…",
+      "url": "https://www.amazon.com.tr/dp/B07MJC7XTD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 84,
+      "image_url": "https://cdn4.telesco.pe/file/YmQBaWE4arJbJ0QkXtQNguHa2yZzEjMbW5togvTHP_GBVJGBwxMGjy7TyNQxAK4Tsvy16kTFOHJNtZTcmhld1URdZjnqvWketgzQonFalTs5nBcUIyj8NYfAQUd_oHMieeXPWkfFA6zbTuzgFzcgvxMp4zEQUny6bAImLm0CLdUrQ_5CFmEhNTUsP1Qsh23QrSGPbzggvh-t3yjBuDQjzj8CfvLLmM1PTdhQE0syPZFDKye54reFKaiIK9sobiRKtsT43_YV4qe5HJu53ADkY9x3Y_BLeI6cAHRSatO_XrrAfn9xx78vo6MyFtKG5UK1SQzMhZxdHoI41NWtMCb7hA.jpg",
+      "posted_at": "2026-12-25T16:58:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T17:01:09.407Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T17:01:12.417Z",
+          "price": 84
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Urban Care Pink Grapefruit & Pamelo Canlandırıcı ve…",
@@ -3364,23 +3381,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 5499
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Japandi Bohem Doğa Ve Ay Temalı 45 Cm Sessiz Akar…",
-      "url": "https://onual.com/urun/japandi-bohem-doga-ve-ay-temali-45-cm-sessiz-akar-mekanizmali-uv-baskili-dekoratif-duvar-saati-p-3752340",
-      "price": 399,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/14/66/22/10/IMG-1358947858228803133.png",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 399
         }
       ]
     }
