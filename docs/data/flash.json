@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-25T19:11:08.109Z",
+  "updated_at": "2026-12-25T19:15:55.732Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Züber Ice Tea Limon 250ml x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0FH2VR6BF?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 711,
+      "image_url": "https://cdn4.telesco.pe/file/e9OLWOrAr2rdL9bs3iAeo_FYIw5f_FTBuBjv5yXq162u-Q5nS98raclbM7ltvZa8FpkDq13Zuzkw_OZWctiFy---fl91UvC6527iC1FLMBhz1nPQ6DqoTbcUQCrmsG0D11P59pe8LD2ANpzY9v1phT5jmbNIAnrkKmbbbkHcq12-zYe17z5n8T11X-QT4hMHytLyja69hw9C324qTTy2IVSpWXGjgEcd9B_u_3jOQqfEvN16PVuj6aKa6JC_r9IZT05yKXD7WA-t-55PZWYMpQSHS8TfYTzPnnzTwd-OEx6Qs-4UFMdixg2ILzZoOtqrZG5_Po8G3jWZ0vnr5Pw5_A.jpg",
+      "posted_at": "2026-12-25T19:11:05+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T19:15:49.384Z",
+      "coupon": {
+        "code": "ZUBER200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-25T19:15:55.725Z",
+          "price": 711
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Brıca Unısex Siyah Suya Dayanıklı Spor Ayakkabı…",
+      "url": "https://app.hb.biz/fLa99Frlg2VC",
+      "price": 774,
+      "image_url": "https://cdn4.telesco.pe/file/gAQzdrrwbplsBJKIVSycN7DhBhZ9HgJ0loLrquZYEgj4Y4gfd-p-aFUB0VMngeXgPYTMsJHHC2jXhy5J3jWwXtDTv7ZMiJjUOM49E4mWcFZifrcXLcYiP53FsNzARwmphWGhBoCvtSfZ38PsPVOJBaXjwu2DUbb-JdPlzhmKdvuopTR_aFlGMkn0A4ptoXBDj_LowYobE-iOBAVvlodYd6I_4OJxFRgT6MXu1hqhHttG76cimPdecbuGdalDY1cL7VEmIm0orc8EaF1AN4rTxnqPUILV2Im-i8tTw4RfMfxBwsGHBP_Ndtf45xLSrx1OxwQakAOcH5D9FpYKWhSa-w.jpg",
+      "posted_at": "2026-12-25T19:14:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T19:15:49.384Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-25T19:15:55.725Z",
+          "price": 774
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
@@ -3368,40 +3408,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Boyner",
-      "title": "Lacoste Gri Erkek Kol Saati",
-      "url": "https://onual.com/urun/lacoste-gri-erkek-kol-saati-p-2864682",
-      "price": 3684,
-      "image_url": "https://statics-mp.boyner.com.tr/mnresize/505/704/Boynerimages/7613272400732_2004207151_20250827093511505.jpeg?v=1785242731",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 3684
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Mrs. Ümrantoo Karahindiba Kahve 30 Saşe",
-      "url": "https://onual.com/urun/mrs-umrantoo-karahindiba-kahve-30-sase-p-2450890",
-      "price": 148,
-      "image_url": "https://cdn.dsmcdn.com/ty1692/prod/QC_ENRICHMENT/20250611/22/f31b8fa2-f921-3f1a-87a9-e4a63f47f228/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 148
         }
       ]
     }
