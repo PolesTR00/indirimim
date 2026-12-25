@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-25T16:45:54.708Z",
+  "updated_at": "2026-12-25T16:50:53.407Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Urban Care Pink Grapefruit & Pamelo Canlandırıcı ve…",
+      "url": "https://www.amazon.com.tr/dp/B0CVBF85WX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66,
+      "image_url": "https://cdn4.telesco.pe/file/as-fiCMhjGTsdhUaoDr6L8FNn474SkproNjIhvOdf9ZQDpOF-Ny01IiqIFqf7Ue_JHm7nt0sMzSD97zAvM9o4AzmdkCaIADp7OCTwRSUshp3g-tnAecKZ_YQYdOXib4rDbW-1r882sQPorTKoDMOXCSeJZSGlexH_ZKMgirTVFg_L_QcR19BnOT6EQyuLRAEWfmJy5ztpMzkLDdwFcB8DnYtZHwgQQi7x-ZSCy6Tq7SZfX5ztP8P4Sygi7LrbDBkOZiqDvFCYNAjEmayX1-HnV2eoBPfdQhK2RZCvwScfJECApAPhLl1s7OrG2SelB48Q7GzQpbncGR4lvfjDDlhJQ.jpg",
+      "posted_at": "2026-12-24T21:04:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T16:50:47.148Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T16:50:53.399Z",
+          "price": 66
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mango Ürünlerinde %50'ye Varan Kış İndirimleri Başladı",
+      "url": "https://yakaladin.com/firsat.php?id=20261224230438-ccf93d34",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224230438-ccf93d34-k.jpg",
+      "posted_at": "2026-12-24T23:04:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T16:50:43.456Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Powertec TR-701 Profesyonel Saç Kurutma ve Fön Makinesi",
@@ -3352,40 +3381,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 399
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Huawei Watch Air Akıllı Saat",
-      "url": "https://onual.com/urun/huawei-watch-air-akilli-saat-beyaz-ultra-ince-tasarim-guvence-paketi-hediyeli-1-92-inc-amoled-ekran-p-3758278",
-      "price": 21499,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003452177550.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 21499
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Viata Kış Ritüeli Set Mandalina Macunu",
-      "url": "https://onual.com/urun/viata-kis-ritueli-set-mandalina-macunu-kozalak-macun-kis-bitki-cayi-p-3504526",
-      "price": 199,
-      "image_url": "https://cdn.dsmcdn.com/ty1956/prod/QC_PREP/20260915/15/bc232e7d-3d3c-35fd-8330-2cdfb887493b/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 199
         }
       ]
     }
