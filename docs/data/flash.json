@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T04:20:58.892Z",
+  "updated_at": "2026-12-25T04:25:45.133Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Ac&Co / Altinyıldız Classics Erkek Boxer 7'li Paket",
+      "url": "https://yakaladin.com/firsat.php?id=20261224125641-1433ac74",
+      "price": 744,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224125641-1433ac74-k.jpg",
+      "posted_at": "2026-12-24T12:56:41+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T04:25:35.165Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T04:25:45.124Z",
+          "price": 744
+        }
+      ]
+    },
     {
       "store": "VATAN",
       "title": "Logitech M196 Bluetooth Kablosuz Mouse ve Nero…",
@@ -3412,23 +3429,6 @@
           "price": 744
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Asperox Sparx Diamond Plus Limon Kokusuyla 50'Li…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223133358-847bb887",
-      "price": 199,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223133358-847bb887-k.jpg",
-      "posted_at": "2026-12-23T13:33:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T10:05:42.944Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T10:05:53.523Z",
-          "price": 199
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3550,7 +3550,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T04:20:55.874Z"
+      "added_at": "2026-12-25T04:25:42.110Z"
     }
   ]
 }
