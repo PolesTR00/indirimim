@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T09:10:51.814Z",
+  "updated_at": "2026-12-25T09:15:55.656Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "NetworkAvm Bambu Boncuk Elyaf Dolgulu Yastık",
+      "url": "https://yakaladin.com/firsat.php?id=20261225121142-ed3da831",
+      "price": 309,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225121142-ed3da831-k.jpg",
+      "posted_at": "2026-12-25T12:11:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T09:15:45.527Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:15:55.648Z",
+          "price": 309
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Frapella Antep Fıstık Kaplı Antep Fıstık Kreması…",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-24T12:55:47.656Z",
           "price": 11399
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Şımart katya Ü Akıllı Robot Süpürge 15000PA Otomatik…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223181533-8182f679",
-      "price": 24399,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223181533-8182f679-k.jpg",
-      "posted_at": "2026-12-23T18:15:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:55:37.622Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:55:47.656Z",
-          "price": 24399
         }
       ]
     }
