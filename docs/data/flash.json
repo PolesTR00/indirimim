@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-25T15:31:41.603Z",
+  "updated_at": "2026-12-25T15:35:43.541Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0CNTW8B7M?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1193.65,
+      "image_url": "https://cdn4.telesco.pe/file/NEAzdNpyzVzG7OAz5-WsMWQ-mzwPUsbrmQ5gcMZ1PzyHdn0hcFlKC_TmayNjbBSYpwkxGW9QlwvN3PNtLC59hwE1Iu5wQwJZCYMW7qh4n--iHNlNltom39e9TvO0dCUYDqOMMOo7JLtDuSl2v3mxJpHh2_PMU9Bexoopw4EUxaDUsKWZnj1sq3kJWkapuxwZ5fiO9jO88eoThB1NbzV50m35_3KFs1gxYMwwuT4RmNFvVNeqH7dd9q2bDMEuXRqWsutFL38WGACBhy5540kOgYikZxYUbLpyw7R-KAAx-cKIkwasCY3TV4LEIUTv1eQhsr74kDPjaf98stdtBlxSxw.jpg",
+      "posted_at": "2026-12-25T15:30:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T15:35:40.528Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:35:43.536Z",
+          "price": 1193.65
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Godiva Bol Sütlü Kare Çikolata 60Gr",
+      "url": "https://www.amazon.com.tr/dp/B0827CWT5X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 61,
+      "image_url": "https://cdn4.telesco.pe/file/orBtp6OasPaS9h_EE16W-LLL7JnSz0K7KV5CEkadt4V0BgUr0CDvTYosf50hlok3b3tobegDOC-cU0K6nuBo2gwLbMTXKlcDUyJrgz40MP4dezLK0I0VLFL2BTteBDXvxW9nAEGETmdJKKTeF6HMAxd2tltD4oSedKKLJNSv0lie16enwWP94iMgfkcu_yMtwh0P_t7RXZkBLJ0OBxrxpflPkz-w9GCdIf3bYPUfFEt_aIibby6F5nZENDUGqJjA1SRBRLcpu6Mh_oWFUhgxUhJcbeIPuUx1SLEUNIHHrhU3pY6hhKxLEJB71nY_UO4ySJCIHx4ZibQTdJ3CxhGbig.jpg",
+      "posted_at": "2026-12-24T16:52:43+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T15:35:37.249Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:35:43.536Z",
+          "price": 61
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
@@ -3343,40 +3377,6 @@
           "price": 249
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone 17 Pro Max 2 TB:ProMotion teknolojisine…",
-      "url": "https://www.amazon.com.tr/dp/B0FQFP4XDG?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 138512.12,
-      "image_url": "https://cdn4.telesco.pe/file/D1ErsLI8YVTrpviW_WeHE_o2iDuZXKRgvGj0ocusz3KjEy1-Ao3l3x1x9RGqiD9kD5tL5I3JnQCSNYmTe74Z3iB-QLqAWNXfiRBc-dJfKkroRABMDMR9FPPWwWG22PLgTK5LwKKYUFZUEmcewAU6NMLrFX0QU3qXaSewh7cCQzFbo_1M4TICh3yTqjo6sG7JqFyRW1GYdIr5yb1AeF31T-aFxxGXxtlmJaeXw40dlvV8FRwIO0MU_bwj6wt4AchPZLOufcjWSvjgGVlOACi_9tmn_Eu9H0gdQfBqmq2OINSuFoq_oYfvMAliqiD0Lh_mYp5u0JwDA3REogyKLKj5vQ.jpg",
-      "posted_at": "2026-12-24T17:28:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T17:31:02.404Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T17:31:05.417Z",
-          "price": 138512.12
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone Duo",
-      "url": "https://www.amazon.com.tr/dp/B0HJB15F1R?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 194113.79,
-      "image_url": "https://cdn4.telesco.pe/file/jLMmfSNNfeM5L4MMeTRbpAnhMlswX07erhs-9jsY7EVaapvyOBkIz_9QDYGa9SCJbOUGh1qlEafvvsc1UwUiZAa_W_A7yR7m3ogYoJddrdle2sUTyW0iBc456nbxWcz6XzjEn4XqGiYv5BBEpMYMrbjdvZQY7l9aKFvT0aYC1Iys6LgtCKlk272ndKaEQNwj6GTrDjB3t0SYY--lhIYSxATQZ3woUFX6tMwoiP2wq5zQvGqITTYhx9DTUL1moznW0_yB9QEJuuUG8yhuFSgsnXYTkcvj6DA1DCYyDyjMa7kd2Kd3URym3k4wVLXLqtPmLlIrCNZaskdQCCsKIpn8Dg.jpg",
-      "posted_at": "2026-12-24T17:29:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T17:31:02.404Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T17:31:05.417Z",
-          "price": 194113.79
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3450,7 +3450,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:31:38.586Z"
+      "added_at": "2026-12-25T15:35:40.528Z"
     }
   ]
 }
