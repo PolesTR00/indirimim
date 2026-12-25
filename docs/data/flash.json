@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-25T20:25:46.563Z",
+  "updated_at": "2026-12-25T20:31:06.941Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Gale Sırt Çantası",
+      "url": "https://app.hb.biz/NAKWvAwBcGvq",
+      "price": 524,
+      "image_url": "https://cdn4.telesco.pe/file/C5ZHtAJp-eIBcs5KEWkJMZVJr3rpOe8OzijiopI-uFA3dm_PJXrKVr8VkvTzruvuyCO4hSdvg-ZBv7CB0V6yEn_ODzFBY0WBJ9imGvDHOZVnA4LVe1nMMkK6tmlv8qZynFG49NUqvli5Jy4WpGJM9iykSw-jy1L76Z0o81Ouo_v0ZvcDu-7FQhWNVkyLaBxIQIolMbbFlV44qiZe6WZzXZLurHRbW6dHMtpzAQhfE0mJ0mIuWKWhgRBNDJ5KPwN0aK-C0iV3OnPSTJWxfIc_NUMQFYr5Jnc5yxDzVW1Ppvqlg56lRF6sfU6v_40ZDNRJL_ssl9Oi9n3PbPu0eX31gg.jpg",
+      "posted_at": "2026-12-25T20:27:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:31:03.920Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:31:06.934Z",
+          "price": 524
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Tomson 26 Ayakkabı",
+      "url": "https://app.hb.biz/tHGK1eOeHPxK",
+      "price": 604,
+      "image_url": "https://cdn4.telesco.pe/file/AVyCtCjuODsG4I0QzUvDeoA84l2qaviUclDR0Xat3tAPBkBHsKP4Bjyv9WBlLOkCMS9ntnS7qDWVFb4qZi9tmzZgl-_-IFz_Kz5CoWWyUIqjfmg9-p0s531CCewzKivXR8CpXjuXbwb_BH_8lvZuTg6j1sMAXhK7rrWoJA4V9il7qrWty0xNrW5k61e5ooxZjk9yXqOAfyU_NIqaucWpKjmJLqqb28LoZ_Q2TYbgFPndNQ8PM5AEFlyh3RFbl1byTBcpeEKBy3Sz9UtP3C0_eYiyuS4hnra4I5oMlzVwWQ4M0gE7kuiCcYkmFV4OEDxh_WW-tMo6A6XTK0h1_r-U-g.jpg",
+      "posted_at": "2026-12-25T20:28:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:31:03.920Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:31:06.934Z",
+          "price": 604
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Wrangler W12S Texas 360 Pantolon Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0CPCS7V82?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 724.76,
+      "image_url": "https://cdn4.telesco.pe/file/Lyrx0iWkNwObg0db6o5taTm2jL0B8raFdCuDQIwo0009aNje2UFwk8pKR4mN8MUlJE3orJLON6W2cO5UWMAsf-mZYmKfvXjSCMU19Q56wTUFc4a27-RC9O1UUCOmdCZjw2t13_MbT3e6wDr2dDjvRv9-wEyoJREzF21dDasNQT1U8xuX4zlX4h35V5lxAhlbRmfQxWzBY3u9muLtYuBGkbL8yQiSUF7xXCcWv3iObZI79vLVva4n-OtaeTG7BecEdEqw3KynnRpfZmWMN-PYJZEVHSxbItsOf8sF4uOCtxPg5amTZXISGh7hSvyXIKoG0zLJCJiqTkzDA-m3x7uN5A.jpg",
+      "posted_at": "2026-12-25T20:29:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:31:03.920Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:31:06.934Z",
+          "price": 724.76
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Şişme Mont Dik Yaka Fermuarlı Parlak Dokulu",
+      "url": "https://www.amazon.com.tr/dp/B0CC6CMCTJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 452.93,
+      "image_url": "https://cdn4.telesco.pe/file/cFwjwSvBRjLgtwHMttqu1T6oTut1pBeoJccbFqexRyxvN9cauSvstVVPsrwJQ7sro8-Qgvdb1oY7BwlhDZzh0_Qqbf3tUOEJ6UhSra8wqfUB3aXSbRjpcSq_O-9Fhultdel8JEfw8r_g9Tsl24HyQOYOgbqFkVYKPqTeULS770wN92DFiCHeLa1bxDxfIrYKosdHhevFq8djqZdI9T_rvcXQat43npz9yElXOWeRJhucx9lgIBDkkYiyLhNvA2NNLSSIP2Zh_UHfoItdGqcnC6UwhnEtDNWY3H2d1Gw6UPJon_eB1b4Sy_LXf1z4_f4G24LSkcwenVBoBKW82CKHaQ.jpg",
+      "posted_at": "2026-12-25T20:29:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:31:03.920Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:31:06.934Z",
+          "price": 452.93
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ONLY ONLMAIA MW PULL-UP PANT CC TLR Pantolon Kadın",
+      "url": "https://www.amazon.com.tr/dp/B0CFR8J89M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 269.61,
+      "image_url": "https://cdn4.telesco.pe/file/ElKD3X6TtnIh8jaJH5OccNv68eArMswl91ZReKe8-ycbBJWc0Cg9M6vtYZoL4PylV4E4XKAhznftFzuuphgc4-vVmhWmYSdRxtJW_FOm6LnNLPqtnp0FYWn9jAZ9N3osisyN_xXVtMhIBp6uzAqCYRLCgPn-X2GfMGNBGUGsw8O2puCs_bl9ARPlQSee24ECFPdP-Pwe1WuplPS5i2HsiKRLtliDdXq952pZsmZOWmglYqfEweNHJ2Rnymv_YpMFR6YIt7KmG8xsEZMKtuf1VXc2Oz5vbXEjnlDfJCIc-L7K8CfEALa9liZW6Iw6x_CkH2OuCTUIztMVLOaF1EI_aA.jpg",
+      "posted_at": "2026-12-25T20:29:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:31:03.920Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:31:06.934Z",
+          "price": 269.61
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Dockers High Waist Weekend Chino Straight Fit Pantolon…",
+      "url": "https://www.amazon.com.tr/dp/B09MJ2K3RD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 534.96,
+      "image_url": "https://cdn4.telesco.pe/file/CQcAuFw7oRWYnasDeDDf_cVriGJHRFptBvGhdTnp3L50-eICTObyqKkxPu3eNDJEwAfnSJSUYXPEk7VI5UIXPmLV7-tstyShJvKXWSt8H3WYCa2tR2qJj9s5ctgGVqUBFQVonWK4VRKFkVCtHnHhO7E2Yk3t5c4gkHkW2xlR1ThT7zDh20xrEpOF4Fs0bSQx2bYRyOvTqyofgZGvMhyiXp5gipWXNhqACJZFvlreVKzwZsxkaqE8kvtPa2rkXAgAw9OG8pJAu5Nr0TCYwOvXJBavi8B5XqGaAi274rseU87z96X84zC6O6tfumkTWuk6LAbdpbpIhYUiLb_4v0eQtA.jpg",
+      "posted_at": "2026-12-25T20:29:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:31:03.920Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:31:06.934Z",
+          "price": 534.96
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel T-Te Elemental Logo Tee Kısa Kollu Tişört",
+      "url": "https://yakaladin.com/firsat.php?id=20261225232618-5cc9e0f2",
+      "price": 219,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225232618-5cc9e0f2-k.jpg",
+      "posted_at": "2026-12-25T23:26:18+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T20:30:56.698Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:31:06.934Z",
+          "price": 219
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ritter Sport Sütlü Çikolata Kaplı Ve Süt&Kakao Kremalı…",
@@ -3287,125 +3406,6 @@
         {
           "at": "2026-12-24T22:01:13.321Z",
           "price": 161
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Magly Manyetik Yapı Blokları New Year Edition 58 Parça…",
-      "url": "https://yakaladin.com/firsat.php?id=20261224105008-93d8c6e8",
-      "price": 454,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224105008-93d8c6e8-k.jpg",
-      "posted_at": "2026-12-24T10:50:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T22:01:03.394Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T22:01:13.321Z",
-          "price": 454
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Homend Ironpower 1164H Buharlı Ütü",
-      "url": "https://yakaladin.com/firsat.php?id=20261224103954-f655d005",
-      "price": 724,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224103954-f655d005-k.jpg",
-      "posted_at": "2026-12-24T10:39:54+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T22:01:03.394Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T22:01:13.321Z",
-          "price": 724
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Loobex Şarjlı Taşınabilir Mini Mesh Nebulizatör",
-      "url": "https://yakaladin.com/firsat.php?id=20261224100652-65ac037f",
-      "price": 692,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224100652-65ac037f-k.jpg",
-      "posted_at": "2026-12-24T10:06:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T22:01:03.394Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T22:01:13.321Z",
-          "price": 692
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Akademi Çocuk Funny Mat",
-      "url": "https://yakaladin.com/firsat.php?id=20261223232916-b4f5f663",
-      "price": 69,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223232916-b4f5f663-k.jpg",
-      "posted_at": "2026-12-23T23:29:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T22:01:03.394Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T22:01:13.321Z",
-          "price": 69
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Smoke 24 Parça 6 Kişilik Çatal Kaşık Bıçak…",
-      "url": "https://yakaladin.com/firsat.php?id=20261223230625-c12a16a7",
-      "price": 614,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261223230625-c12a16a7-k.jpg",
-      "posted_at": "2026-12-23T23:06:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T22:01:03.394Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T22:01:13.321Z",
-          "price": 614
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Silvano Jewelry 925 Ayar Gümüş Işıklı Kutuda Beyaz…",
-      "url": "https://onual.com/urun/silvano-jewelry-925-ayar-gumus-isikli-kutuda-beyaz-lotus-cicegi-kolye-p-3252400",
-      "price": 648,
-      "image_url": "https://cdn.dsmcdn.com/ty1815/prod/QC_ENRICHMENT/20260128/23/9d2f831d-9e1e-32e7-b0d7-a0c7fc6e61e4/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:57:53.361Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:57:53.361Z",
-          "price": 648
-        }
-      ]
-    },
-    {
-      "store": "Migros",
-      "title": "Eti Çikolata Bol Sütlü 60 G",
-      "url": "https://onual.com/urun/eti-cikolata-bol-sutlu-60-g-p-3320696",
-      "price": 33,
-      "image_url": "https://images.migrosone.com/sanalmarket/product/07031374/07031374_1-01ab45.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:57:53.361Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:57:53.361Z",
-          "price": 33
         }
       ]
     }
