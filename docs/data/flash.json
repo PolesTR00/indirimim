@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-25T18:31:08.644Z",
+  "updated_at": "2026-12-25T18:35:42.446Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "AgfaPhoto Realishot DC9200 Silver",
+      "url": "https://www.amazon.com.tr/dp/B0CNH9MR58?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 6637.73,
+      "image_url": "https://cdn4.telesco.pe/file/th-9zqX27guSJkf38lhFKpDppikCxwd66auP7uDXDkMqQI8L68ymALOaOcDbZnIwMHfEhG2ZbtCI-9_cKAYjRC8N_S0GWaEw_bHTyoJUtX0q0UJ42ohD536CgJji6rH0CBgTrCkAUdmUTuJHzHEObE0mEEH5ElsFNXPKc25eCrdpciL_CB14VE_Uacnt18isLbIDyxsf7bH-jo2bxmYvu4NzmqWXxtEhbFNN2tLdZXfazYTgkYrCtgUWBztVM44ugykihHzX_SGGmMXbzAaCwaU-ORknuniGuOjzvWywoHjSwZ9H-S4YnKOVyciYCcJZhWfyzncIqM2BkffXyZf8xw.jpg",
+      "posted_at": "2026-12-25T18:32:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:35:39.431Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:35:42.440Z",
+          "price": 6637.73
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
+      "url": "https://www.amazon.com.tr/dp/B07MBTHRQM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 399,
+      "image_url": "https://cdn4.telesco.pe/file/fggInvgWMm23GBx9pA49PxWIiiOPanBnIPIo8kkh_zddVtHwDQlN-HB0tYzcExAigAyo7OVwVMIb7GQ-sQjufhb7_4baZDaboKRx6oxtzrXUeNsloYWdJgLk278mjIo_jyCu2gJyrBQO4i7gEcCLL5DrEl9OPXQudUEaurr9pd4_-VVoRObYz6bfd3i6zCp_iyeSCtmbS2hCAK8b-ln-7VaO75dxzE_shiOw8yG5W4zFzUeljnO5bdlVBXQwXtmgJQHzhGJ2hc4mnj9JZZ0Zzb8FXnEjW05IJ5XOwdSPJcWJEm-2Bq5HJ2i9C8VYCR8gRVQ0Zf3V7j76jS3ggVclNw.jpg",
+      "posted_at": "2026-12-25T18:34:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:35:39.431Z",
+      "coupon": {
+        "code": "BAL200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T18:35:42.440Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MSI MAG CoreLiquid A13 360 Siyah Sıvı CPU Soğutucu",
@@ -734,7 +771,7 @@
       "title": "Teknosa Satıcılı 5.000 TL ve Üzeri Ürün…",
       "url": "https://publicis.link/tek-38063-b3zjz6z",
       "price": 5000,
-      "image_url": "https://cdn4.telesco.pe/file/B5U0qmcII7A9Qiwyqs6AEalvBYmzlSwl-8QyGYYH7ypTPUNXuG6-pUbLJdlsU09NpqxYKIsJiw_R3DlZfrSC2_-em8goAbuIpJF0xz3r7M2NwMturoYatv9_8ScauP9898roRioQ89PZ9dKMLpam7Is2tXmGKipZFyCK3M5eyyhdQJACN85t8s59l0cWk0DD5kWrFnED3SzI-UESCzZ8rqKTrkAKrOPWmF8LXkDoIJS1VInkJeMBwbTDnq8oqY8nb9_J4WRjrwFPB5aj5fItY1h1hAre1j0z88mQh8aU0KZnap5vWwHaQRAgU_yFXHjmeVtiYJqg3BbkNHrReymOxg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/MZO4jg9-jGYKAr1exETXODp3BEZkYiDH1GJ_bKwjwPEOAfoBSVYQK3epto632-Z2yxQE0RKCazM0jZrwuRPUQuZUv_6DKKglHmpbIJOcuuCKfQQORf9bB0BVcbaksOQLb8pAvyQf7KY9aWZUOkG1uv-WLi_qEjiDv8-XAPf2aSKhoyZ5WVA1FpVwLOp0QbqajYDgZURoI9GAm0u3IYEK5sxTJXUPXWl1Lcfiyp0omnI86ZyX1jRurotvfeT0kl_Rceo1XLtkjNRbWPwqFgGhY0h6_XyifAza55OtpeLc6oeT5xDkRYs50lQmSn9-HTn45dgKSqXcIzLUY0DE7GqALw.jpg",
       "posted_at": "2026-12-24T18:47:53+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-25T16:34:14.837Z",
@@ -3362,40 +3399,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 55
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
-      "url": "https://onual.com/urun/bosch-home-and-garden-yuksek-basincli-yikama-easyaquatak-120-yesil-premium-kit-1500w-ev-ve-arac-p-4281",
-      "price": 1882,
-      "image_url": "https://m.media-amazon.com/images/I/71zBK2Tr40L._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 1882
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tubia Kadın Ekru Renk Baskılı Kapüşonlu Oversize…",
-      "url": "https://onual.com/urun/tubia-kadin-ekru-renk-baskili-kapusonlu-oversize-sweatshirt-p-3762452",
-      "price": 129,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000858109102.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 129
         }
       ]
     }
