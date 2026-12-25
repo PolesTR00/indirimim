@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-25T18:15:53.854Z",
+  "updated_at": "2026-12-25T18:20:51.172Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "BISSELL Little Green Mini",
+      "url": "https://www.amazon.com.tr/dp/B0GK9FV3ZM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3499,
+      "image_url": "https://cdn4.telesco.pe/file/et6JndaZ_kHnCvHyAmfFl-OeN7V-6g-Epp4HIKllrwpqJH5lZezJm3Yv1m6J__iG7h0Yo4ilHHuNSI018JzocfvPUnMB2rad6HGzC3fyp5HgbcT6FlCOmxamgCzo25-K_zi3vVxsBSPcrW00Qk0qQlzgt1scYKda6Fk0cp2CF9f2h6iN5ZyqbbDs0uNsz-sJOp9P80kcbLFO8aN6t7ujR4ghsx1L2WfCIOW9argUVKtwsr67KgLsbGyLTnCOsfPq-unefD-gnM4uuTjCFUb3pH6xq8TncKuYNYmx68E6-3Z6RQWvcB-RITYhwV3uaoaAXlZT7YG1TPXF1yDV4AdHag.jpg",
+      "posted_at": "2026-12-25T18:15:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:20:48.153Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:20:51.166Z",
+          "price": 3499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Niyazibey Çiftliği 3 kg Tuzlu Salamura Beyaz Peynir Az…",
+      "url": "https://app.hb.biz/L8wrzLMYQS1D",
+      "price": 598,
+      "image_url": "https://cdn4.telesco.pe/file/HiSh-KVifYe74Z_ziLk7Wc9Be8Bvfm_fFveY3e8PbpEmVISv9Rg0sKRbgCN4yo7peJESQDsPrW7aJgWYBBhKxAfCkU2huxRb-dSZ8qmIPSxIZurHaa4xgwHSeDC_DGcQ20c9OUVh7zxJMqU8G9MYcYC9Mo4INyGaQQSEGubEx2DNyBKb8sP2gdpw4Q0bey73P37ysC8A2X_X7dfkClnDpytocbufpvVieILhBgkSqST_c6ileuubULLI8ct7GaNp8gvsczAy3ksBP2SSlP39aDGQt9rwVIpQY3IIr14QxOORaNuafH6Mq6ANjfHOGZlhqmuGoYYQFxtb7AnuTDLliQ.jpg",
+      "posted_at": "2026-12-25T18:17:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:20:48.153Z",
+      "coupon": {
+        "code": "KARADENİZ200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T18:20:51.166Z",
+          "price": 598
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips HomeRun 5000 Serisi Robot Elektrikli Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0FVYG4X3B?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 10813,
+      "image_url": "https://cdn4.telesco.pe/file/IEQDm-RB5UH-85BFXrrLQ-S2cliPlL4hBaTTtuPJr7Y9R4Ptl-bUwHSA4p4yG1cv-mdR-yf-nn7MlzhK1fl5crqWp2pk-q0oqPGv5-Qnvm4Qr_MPM5LOCaDs5aezTTWQRG27Zcf9d_3YZHLEHH8qe2VdexPrRsqp0bbWWJTUZVpwWzuJSz9ppgqAM0fUgTS9jvJX6rLGlzWxFuAAY3PA8LU3-yC9Z4YvvMsQAbVwEFP7Au9H23RsKYrBE1kaHjnGMINS152GeaYwyPBcqD5i9jyyzWu53_FNhHlXnPPIPXIWx5q2QfuU2Mzk-3WK5EkTknkkuCInS8BMdmxM7fQMKQ.jpg",
+      "posted_at": "2026-12-25T18:18:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:20:48.153Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:20:51.166Z",
+          "price": 10813
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips Marathon Daily Torbasiz Elektrikli Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0C7RHJMF6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 9161.14,
+      "image_url": "https://cdn4.telesco.pe/file/mEVKt7xycdvicZtpBtIc-5mOxjcf4vmLq52t0Ub205nvVkeoOgQ-lF1xlEiMCSPhcoD4OG2xk3lyzA-w0YxqlORBT3jL8kCHrZ7k0bI9o-Tyxrl1GN5DmjrxI0KYx6A48xiQ0A9p9VmByLXO_5tcpV0qktTAj_c4-Koc6DL5ekX2QFsEU1zNphUPIe7IMAkVj61Klz7R6FQ1aW61vRjSa4FnoaV9rdWBN5F_H2yvu2-Mnid8CbcFaAh1ehPU24Ua-gtRNm18G1WHVVXuOnza967O4Me5AnG9xZi7CMF6DBecI5DJbjzf_SfyEMXv5UcH5V4LYhIuwENo10fbMIbBJw.jpg",
+      "posted_at": "2026-12-25T18:18:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:20:48.153Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:20:51.166Z",
+          "price": 9161.14
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Karcher WD 1 Classic 1.628-411.0",
+      "url": "https://www.amazon.com.tr/dp/B0FT8RFJ4V?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1889.51,
+      "image_url": "https://cdn4.telesco.pe/file/B6Q2U61AB2OLZlwij56LrxlAq6Bb4KfPNQsiw1j1i-WR7_vCh1F0xOrMp0fhWxeochFcfGYUkx9NKdBEvbQVE5K7_niDZPrLxORqBK5sovlrE-2pO0_-KPyESJiq2e5JFFbhLnJghmxUEUY-1wtRbx24wUI1xwJD_24mJ-pArIq-lo8L44SPA4G5ppC7p1aH3AX7OIX_MbOBPwmA7bW7rbdsU60XIngqC1JiUUyu7XW9kTOHe_DrefszlLsGtbZFPDKCXQJddd7l685QZDbLbdhB2qCDNul55_My_zPx5pWYsdZKi8nu9YZ-6kZHWIq12wAleFAd-Xz_03UkKpJvbg.jpg",
+      "posted_at": "2026-12-25T18:19:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:20:48.153Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:20:51.166Z",
+          "price": 1889.51
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Patiswiss Ürünlerinde 4 Al 2 Öde Kampanyası Başladı +…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225212008-370ece16",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225212008-370ece16-k.jpg",
+      "posted_at": "2026-12-25T21:20:08+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T18:20:40.551Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Philips 8000 Serisi LatteGo Pro Café Aromis Kahve…",
@@ -3296,108 +3396,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 193
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Schafer Micro Mini Derin Çelik Tencere 14 Cm 2 Parça",
-      "url": "https://onual.com/urun/schafer-micro-mini-derin-celik-tencere-14-cm-2-parca-p-2386251",
-      "price": 423,
-      "image_url": "https://cdn.dsmcdn.com/ty2017/prod/QC_ENRICHMENT/20261113/15/0dcbeadb-351d-3946-91e5-8d8a66914580/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 423
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dede Lola'nın Düşler Evi",
-      "url": "https://onual.com/urun/dede-lola-nin-dusler-evi-p-108037",
-      "price": 619,
-      "image_url": "https://productimages.hepsiburada.net/s/184/424-600/110000148728395.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 619
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "D1Fference Kapüşonlu Jel Elyaf Dolgulu Su & Rüzgar…",
-      "url": "https://onual.com/urun/d1fference-kapusonlu-jel-elyaf-dolgulu-su-ruzgar-gecirmez-ici-astarli-cepli-erkek-kislik-mont-siyah-p-3781144",
-      "price": 799,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/09/18/63/80/IMG-5297922380671402425.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 799
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "My Rabbit Çok Amaçlı Oksijenli Toz Leke Çıkarıcı 800…",
-      "url": "https://onual.com/urun/my-rabbit-cok-amacli-oksijenli-toz-leke-cikarici-800-gr-hipoalerjenik-ve-klor-icermeyen-guclu-formul-p-3479445",
-      "price": 172,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002140383716.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 172
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Silvano Jewelry 925 Ayar Gümüş Zirkon Taşlı Akışlı…",
-      "url": "https://onual.com/urun/silvano-jewelry-925-ayar-gumus-zirkon-tasli-akisli-yildiz-kolye-p-3440142",
-      "price": 914,
-      "image_url": "https://cdn.dsmcdn.com/ty1586/prod/QC/20241015/16/1443df0c-d35e-34d4-bc3d-e3f1620fc9fb/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 914
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Madame Coco Chapele Çift Kişilik %100 Pamuk Ranforce…",
-      "url": "https://onual.com/urun/madame-coco-chapele-cift-kisilik-100-pamuk-ranforce-baskili-nevresim-seti-mavi-8684427360804-cok-p-3716857",
-      "price": 639,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/15/81/91/04/IMG-2426891107131089166.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 639
         }
       ]
     }
