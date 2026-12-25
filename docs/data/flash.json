@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T15:25:49.590Z",
+  "updated_at": "2026-12-25T15:31:41.603Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 14526,
+      "image_url": "https://cdn4.telesco.pe/file/ZFjA19FCMLZGnx1kOTzM7cmf_cHi5MUHf0A6bolH7rB2uRbhRLeGyR2VaoCpEO8ekd01oJyAn72MGy3KW7KAsKM_MLIIZWOYeK7cjcncxftz9i17UTi1zdN2y1OvCUC2L6rbCOQ5V3xtSgvvZGBVclWGxpP903VciFAclz3VSEkiNkTr9HcvnAiZQWijQxgJoJDFmjBS1c62ozlKh47so5k6m43ANS6mxlOHsa7i4ou3NnhNa7HTcOM-43yez0MmwbeBFrKKENp3EHjhYrqpYY9G-k8EbpiLInhESt12pN6LoxBgszQ0EOF9IEofiOCaWGCSt3QA8yCY89zFK4Wu3g.jpg",
+      "posted_at": "2026-12-25T15:30:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T15:31:38.586Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:31:41.598Z",
+          "price": 14526
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Jack & Jones JJEWARNER JACKET NOOS Siyah Erkek Ceket",
@@ -3360,23 +3377,6 @@
           "price": 194113.79
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Godiva Bol Sütlü Kare Çikolata 60Gr",
-      "url": "https://www.amazon.com.tr/dp/B0827CWT5X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 61,
-      "image_url": "https://cdn4.telesco.pe/file/orBtp6OasPaS9h_EE16W-LLL7JnSz0K7KV5CEkadt4V0BgUr0CDvTYosf50hlok3b3tobegDOC-cU0K6nuBo2gwLbMTXKlcDUyJrgz40MP4dezLK0I0VLFL2BTteBDXvxW9nAEGETmdJKKTeF6HMAxd2tltD4oSedKKLJNSv0lie16enwWP94iMgfkcu_yMtwh0P_t7RXZkBLJ0OBxrxpflPkz-w9GCdIf3bYPUfFEt_aIibby6F5nZENDUGqJjA1SRBRLcpu6Mh_oWFUhgxUhJcbeIPuUx1SLEUNIHHrhU3pY6hhKxLEJB71nY_UO4ySJCIHx4ZibQTdJ3CxhGbig.jpg",
-      "posted_at": "2026-12-24T16:52:43+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T16:55:39.556Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T16:55:45.843Z",
-          "price": 61
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3450,7 +3450,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:25:46.564Z"
+      "added_at": "2026-12-25T15:31:38.586Z"
     }
   ]
 }
