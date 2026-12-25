@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T21:05:54.008Z",
+  "updated_at": "2026-12-25T21:10:55.271Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Delly 12 Adet Çikolata Kaplı",
+      "url": "https://ty.gl/4d0xsbft7l7ad",
+      "price": 103,
+      "image_url": "https://cdn4.telesco.pe/file/kG4vQy3jKnSs4yJ3w-8qwZVnEVRdcUia3J9K-PoYipfaRxcZe0I6gRg9chNk4fxGyUXdrmcCeiKzuV2qggXYrieZejKfHsmV5EmH5-Yb78g4WtaXx6WO2Dxb2oAYU_39OUYaH16W7IPcHSm_SpGjkZ9bH2g0ersOIuRN2EwxcwQAPnUq31bTd94Wowab8goBdDzI-neOqgRi389w3TUWfNjUjSFNGvieQPaA-qh_EV2nakf92GRMcR8K5_MUeDxtrxpyLqbdIncPsL6WrMzpU4QLvS_WRlxAfd0DRx75fyIk1lm-9F6S_1-Uw7tABE8FnC4EUPh-REteqBrwAWDnrA.jpg",
+      "posted_at": "2026-12-25T21:08:49+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T21:10:48.959Z",
+      "coupon": {
+        "code": "DELLY300",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-25T21:10:55.260Z",
+          "price": 103
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA Nemlendirici Bakım Kremi 30 ml,Hızlı…",
@@ -3389,23 +3409,6 @@
         {
           "at": "2026-12-25T03:05:44.511Z",
           "price": 21
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Orkid Ultra Hijyenik Ped Normal 8 Adet Ped",
-      "url": "https://www.amazon.com.tr/dp/B086DTJ69Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 41.56,
-      "image_url": "https://cdn4.telesco.pe/file/HhP9teCVaddEvHczqGEQbnYR5yFmlRa-aFVxOhXvcabbSCLf9VoOYTUFXVeVldoGS4jDDTX8hqdJhh5tZFCMb4H5zK2rf4ZZ0kR6NM8bVrYqdR44T5KN7KipzcqrdTbxGai7KVmJuhvi1aZBxUh--3XZE7fcQT75xANci-eYIGPE8iBhKpQ1BqH-6js-7T57Q0OyluEXBeFxoR1bW2Y5eR_S389ForeccfOeTPQLBEPUJEoy5OHrzIYKpTtNWr77cLIfeCs6xU5loOAhIXOJdfVkfYDlZ72zLvcXtRlPKL38-yPzPjLFNyFyn0ZrAjL28Cz7XkmtbirKSZ6lWeEIWA.jpg",
-      "posted_at": "2026-12-25T03:03:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T03:05:41.498Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T03:05:44.511Z",
-          "price": 41.56
         }
       ]
     }
