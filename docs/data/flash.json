@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-25T20:15:53.541Z",
+  "updated_at": "2026-12-25T20:20:56.768Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "High Peak Tembo Vario Uyku Tulumu",
+      "url": "https://www.amazon.com.tr/dp/B08G22W56L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 775.39,
+      "image_url": "https://cdn4.telesco.pe/file/GZ3f8pRsgsGvE-oBFX-BO6TQtUoRcEWG93bANkKQVfYI2KcDMudHORWFdVG-CvwZhb2A43XidnsF-E-lxkf28s-GD3O9zYAnvP9b-N6577Psb1SffIsdI9V0XjS310iDrecg_4_bcJ47EgLLfy2qeT6ByZIo7X88uq52SaKreTPwA2MtLrL21JEngTf5dCA7FXl_HAhQKVhsUJ4s6H031voCIauyWa_zkuzlf9KENXq1ebKdGd29285Dw7zghA2xxJ80zZXnhhuoLNZqxDkxjcjqhg093BFblm0dMiAtWsK2E2vG-4csN0Dqb4m42dPhB9Dt3wQ8Hgy1sziwXAv16Q.jpg",
+      "posted_at": "2026-12-25T20:17:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:20:53.746Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:20:56.761Z",
+          "price": 775.39
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Asus ROG Ryujin II 240 ARGB V2 240mm İşlemci Sıvı…",
+      "url": "https://www.amazon.com.tr/dp/B0BNYV3C8J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 7528.86,
+      "image_url": "https://cdn4.telesco.pe/file/hxuEebLkXkBu0zGCsEhWKMjYaW3be5u0d6bFZEhL-3n_LlKid-fXhIdTfDU_31l7gVGwzJsTCJ0iXEjoUVXA3OZA7TlMy9jMkTAMC7Wt6f9s2DA781w2YGKt2kZZe3AQdb7jBAHuLIJsX1NoZ7uhT3pDXAMbrMjETUQji0juDDq-7aaIhrHBM1zF9lAOpbV97TfvUccKc3z6pl4fDnZCWz8vl-ZRkychgvPlxF3zIHEkAztj7yncyBISGhzXwZOqxs4p6tujJEZoh9SltyiKofEhHmaPRQdmF3Z4RAE580MW46IidzrfsYiX2jDcVVkTc1iodizbVhlqazBEjblnug.jpg",
+      "posted_at": "2026-12-25T20:17:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:20:53.746Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:20:56.761Z",
+          "price": 7528.86
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Korkmaz Mondea 7 Parça Tencere Seti",
+      "url": "https://www.amazon.com.tr/dp/B082W13Y9R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4939.58,
+      "image_url": "https://cdn4.telesco.pe/file/wBiAz6GkRk_E7ngj7qCMbBPNwP9H_eg428EYkXkRG8cqQqsDJTwQMKEU3iD0kSTqswwvAL-UZkBL2Oq1hc6-o6a7I7IIVBBHWzQamifQ8WHeIYQyb6EvL1LlFAGdazq29pbLXglA1ZiTnwPEr0tU_aPhNVH3lYUq-koch9mH-VnLMP5yDIwEAkTh5zBJeN0OrwlUClJ_BXeYC8ba1QMbUFp2WyC7z82EMyMjkY0bbq0BuaLUJ-a7A_4_maUEBqqW8IHSSIPT2lyQAUks2TFUdy2UXb-Nt70h1pNWFbo_omyLALk8WON9LsBCqhS-U3NX5IPUKd-QPy44DOcxDTR6mw.jpg",
+      "posted_at": "2026-12-25T20:18:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T20:20:53.746Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T20:20:56.761Z",
+          "price": 4939.58
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hummel Tomson 26 Erkek Siyah Koşu Ayakkabısı",
@@ -3360,57 +3411,6 @@
         {
           "at": "2026-12-24T21:57:53.361Z",
           "price": 503
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mert Helva Bayram Mert Şeker Ilavesiz Sade Helva",
-      "url": "https://onual.com/urun/mert-helva-bayram-mert-seker-ilavesiz-sade-helva-350-gr-p-2730381",
-      "price": 176,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003597754375.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:57:53.361Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:57:53.361Z",
-          "price": 176
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Classic Legendary Vakumlu Çelik Termos",
-      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1678.75,
-      "image_url": "https://cdn4.telesco.pe/file/MldgrBLSxnjcRe5OyFWWv8zaYQklof-LOf7kIqSxZYOKi5IDC7OXiLXpEUwMmOT8uUXBRqgkcD15VpntnQg0hg08Tsaxn99wZDmRU6pE24Zlac-Jc_c_9Sie9oZxm0C7bskWJyROIEUsUZhVY32edPoadDI8anzp6kIQkflvO7fdDvyjPGlN11oG4Ovauoque8oRzX8ItjBkOl6Grh6AgkhUofdsj990QE6ByHCzFgiFdXEeZfyk8Ro3ZvBSckIc6vNhiyPekebP-brIJnl5YYghw6q841oaSBImB8U4_dxMkrDxw6ajXErQsFgzxynqhwtkAkLPZE99jrH1Na8ItA.jpg",
-      "posted_at": "2026-12-24T15:43:09+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T21:56:15.095Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:56:18.105Z",
-          "price": 1678.75
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Chuck Kedi Kumu",
-      "url": "https://www.amazon.com.tr/dp/B091D58HF5?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29,
-      "image_url": "https://cdn4.telesco.pe/file/Ngcb_rTTvrjLP8PPE-rdAUSS5v_e-SAKQ3wnkNKo9bzTDsKVA6JNdFifKpvY_-7u4k2ah-SeAiI0gA6T_syvBCaReJUeTiU-Il-f5wb5USDLODciyNhHx_lpF7BdNrIfIHOWIS9InOA60YUVNujAg2aO0UsElLYqv8eetgjHGAEs99kNx-9mRJt4ZHDbDaLXkTpnLtUF3ZYCiL1PR9szlrMrMYj09yqFiriaDTVq2Vunva7JYTEAXvZr--c__zoWf2970etKlg9Ks3Ai7TvX8SgpOaYj3MxWibKbHP35WB8CL1SY8BDmp-KWaScrKj-0qJuy9R1ml3_nD3Xdf7rTwg.jpg",
-      "posted_at": "2026-12-23T21:02:47+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T21:56:11.724Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:56:18.105Z",
-          "price": 29
         }
       ]
     }
