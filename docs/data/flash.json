@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-25T18:35:42.446Z",
+  "updated_at": "2026-12-25T18:40:57.043Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 9799.3,
+      "image_url": "https://cdn4.telesco.pe/file/TsuBm-s0PzLhY9Thg3dz1_Wpuplo0ThjnzJpasuDnFD1VmPWO1RpbPA67SwHkpcjbGMW8DKRUkQFGCeDF8h773THhANFyZQweWRBxPwXQgytGfe6xaaRLp34of0hFACkRugDmQYdBQJFFAqZ_vUDDAxi2uphVmbsAdQdp-rLfScuDSytfIlgfudhwNBXJ6nCfSTCm1_IESTDNkHiPrDXDMalFsUIk1TE8CtKSFibe3GpfDvk3KwbORVCCXe37zY7nbR2C_o2mrfVtwcFuHIq0GK86SW6Sa59NM3HQcFkrqzLnko40PAIMP1FdUxCWdAyNnNdcxe0jdKSGDn80WT_bw.jpg",
+      "posted_at": "2026-12-25T18:38:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T18:40:54.018Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T18:40:57.036Z",
+          "price": 9799.3
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
+      "url": "https://www.amazon.com.tr/dp/B07MBTHRQM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 399,
+      "image_url": "https://cdn4.telesco.pe/file/WZuFDGdXYJqAH9rcIkoCJ4I67vip_qMjHMJYqurfiv2kKiHvw-t5uDkVsIFcqHoMNY3OCApVf7klvtHAf3UEZnBIGVn8qTftlaCzYFcKDDGLdjbgNzANCUI8Ldd2NprZfCwjM2DTLLExgEEpXgkx4EoGkXhp8cXDfR3S5CGdr6K8-0GEOjOv_k7YyjhUkENs4Euk5l8kfCwGOdHIn0lecisAv822dLAEL18qcqoxRiK0v7IT6srGzNgc0jR8q8Igk0JTVJvWOIRUlvL-UV-95nufy9NSQgbPAWvnhMoABnTeQQDvI_X_0uj5VY0YaTnVfIV-_Lr009ekuHQBF9Cqpg.jpg",
+      "posted_at": "2026-12-25T18:35:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T18:40:50.524Z",
+      "coupon": {
+        "code": "BAL200",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T18:40:57.036Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "AgfaPhoto Realishot DC9200 Silver",
@@ -3365,40 +3402,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 98
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak İnci Antep Fıstıklı Beyaz Çikolata",
-      "url": "https://onual.com/urun/nestl-damak-inci-antep-fistikli-beyaz-cikolata-60-g-p-3490893",
-      "price": 50,
-      "image_url": "https://m.media-amazon.com/images/I/61VkY-NkpiL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 50
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Uni Baby Soft Care Organik Hindistan Cevizi Yağlı…",
-      "url": "https://onual.com/urun/uni-baby-soft-care-organik-hindistan-cevizi-yagli-islak-mendil-3x50-150-yaprak-p-3595068",
-      "price": 55,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002051596392.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 55
         }
       ]
     }
