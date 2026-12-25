@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T15:40:51.888Z",
+  "updated_at": "2026-12-25T15:45:52.826Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224204253-49dd6b77",
+      "price": 70,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224204253-49dd6b77-k.jpg",
+      "posted_at": "2026-12-24T20:42:53+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T15:45:42.508Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T15:45:52.821Z",
+          "price": 70
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PHILIPS Gc9682/80 Perfectcare Elite Plus Buhar Kazanlı…",
@@ -3357,23 +3374,6 @@
       "added_at": "2026-12-24T18:06:01.377Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku 6'lı Klasik Askılı Erkek Atlet %100 Pamuk",
-      "url": "https://yakaladin.com/firsat.php?id=20261224204359-d2026eb2",
-      "price": 62,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224204359-d2026eb2-k.jpg",
-      "posted_at": "2026-12-24T20:43:59+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T17:45:42.912Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T17:45:53.377Z",
-          "price": 62
-        }
-      ]
     }
   ],
   "coupons": [
