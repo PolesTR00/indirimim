@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T14:10:51.295Z",
+  "updated_at": "2026-12-25T14:15:53.842Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Anker Rave Neo 2 80W Kablosuz Bluetooth Hoparlör",
+      "url": "https://yakaladin.com/firsat.php?id=20261225171500-75ab182b",
+      "price": 3721,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225171500-75ab182b-k.jpg",
+      "posted_at": "2026-12-25T17:15:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T14:15:43.529Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:15:53.837Z",
+          "price": 3721
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Vanish Multipower Toz Pembe 480 gr",
@@ -3371,23 +3388,6 @@
           "price": 279
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Akçe Home Bohem Gökkuşağı İskandinav 70 x 20 cm Ahşap…",
-      "url": "https://yakaladin.com/firsat.php?id=20261224171033-8d8d916d",
-      "price": 283,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224171033-8d8d916d-k.jpg",
-      "posted_at": "2026-12-24T17:10:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T14:10:45.483Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T14:10:56.038Z",
-          "price": 283
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3485,7 +3485,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T14:10:48.275Z"
+      "added_at": "2026-12-25T14:15:50.828Z"
     }
   ]
 }
