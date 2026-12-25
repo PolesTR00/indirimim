@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T08:10:51.060Z",
+  "updated_at": "2026-12-25T08:16:35.252Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pril Elde Yıkama Bulaşık Deterjanı Limon Kokulu 4 kg…",
+      "url": "https://app.hb.biz/Ag12ZkCI8g6i",
+      "price": 148,
+      "image_url": "https://cdn4.telesco.pe/file/ZVG3Dpmpu-8xLdHFYFVsqQjxSBCFLPEoE8KXhdX6hvIpVCloTBjEk9j7qw5XYCUax13KY87_IV2Kp7JRlk6azRB9CWhWo7d5ryP9W3bd8DDTf4cVXFpzhmJAk6twTSt9V9KMCmTDyNB6e3HJ5-I_chOoXB8Y_uQoKiNyNBbG5gnn5fpFxUcBdbVIjKqI5KB5u3ZVhA_kvMZkDFwu2Hg21iC5s-kDdgq_CTsEyoBXhMQEUrCN6u3tWOSWzxXiRPXqcqQa3pl-LSm-8WOiVBqGR-0YL_wilbJnCxVuZh4TFiragzQan71j_2vSio-THBT7L3Xa9K-Lqe00oPotYBervw.jpg",
+      "posted_at": "2026-12-24T11:55:32+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T08:16:28.919Z",
+      "coupon": {
+        "code": "TUTUMLU100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T08:16:35.246Z",
+          "price": 148
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Simple Nutritions Benfotiamine Plus 60 Kapsül I 25 mg…",
@@ -3371,23 +3391,6 @@
         {
           "at": "2026-12-24T12:10:52.033Z",
           "price": 282
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Solo Ultra Tuvalet Kağıdı 48'li",
-      "url": "https://yakaladin.com/firsat.php?id=20261224150607-c9d4d392",
-      "price": 277,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224150607-c9d4d392-k.jpg",
-      "posted_at": "2026-12-24T15:06:07+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:07:43.041Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:07:53.222Z",
-          "price": 277
         }
       ]
     }
