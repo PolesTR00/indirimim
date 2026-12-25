@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T12:01:13.415Z",
+  "updated_at": "2026-12-25T12:05:47.559Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Askıcı Ahşap Görünümlü Plastik Kıyafet ve Elbise…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225150405-77cda457",
+      "price": 173,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225150405-77cda457-k.jpg",
+      "posted_at": "2026-12-25T15:04:05+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T12:05:37.315Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T12:05:47.551Z",
+          "price": 173
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Doritos Biftek ve Soğan Aromalı Mısır Cipsi Süper Boy…",
@@ -3372,26 +3389,6 @@
           "price": 18499
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku Erkek Beyaz Atlet %100 Pamuk 6'lı Paket İç Giyim",
-      "url": "https://app.hb.biz/IZ8vV0mhfP80",
-      "price": 310,
-      "image_url": "https://cdn4.telesco.pe/file/TDma5Tbfr8xNkR_oZAn-3_qRrreKo5_JpkYT080aBTdUO8UdnnWoXerD-lZcdld3oU47S7tmEWy6mKlPeXsr3zct5hohKGGwx_rdMZVUkx103bZZveUkjnsAnG-G47j8D7Y7t4V7cSsL_QXZgrWFYF8fqTfLAzBw1Sk7FbbAe0X98-dxWqIxO9LF9YphBL1sj_KRwpg_xH6fHwDapv8vLgEmYXLh2oukBjZgJD8bDRwqloiTvSJnImdkFaFo_v7NkbeM9nfCio3t1BFhI_gDQBgk2s9MtNEtdflWApO8uAH87xD2eeO6ZC2dKY1dpt_JLdGBtuhJ9dxB4DOXJ1k4-w.jpg",
-      "posted_at": "2026-12-24T13:03:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T13:05:48.196Z",
-      "coupon": {
-        "code": "TUTKU200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T13:05:51.208Z",
-          "price": 310
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3489,7 +3486,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T12:01:10.402Z"
+      "added_at": "2026-12-25T12:05:44.536Z"
     }
   ]
 }
