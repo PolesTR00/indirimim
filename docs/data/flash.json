@@ -1,6 +1,91 @@
 {
-  "updated_at": "2026-12-25T07:35:52.822Z",
+  "updated_at": "2026-12-25T07:40:51.108Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple M5 çipli 13 inç MacBook Air Laptop: 13.6 inç…",
+      "url": "https://www.amazon.com.tr/dp/B0GR1F572S?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 58931,
+      "image_url": "https://cdn4.telesco.pe/file/Lq_Z_bTMd-UXZN1TJZhPZAOCsCKmdZXNCBwHWne1b8xgK2IKgzHv0Vkuq33_88LdYJnktbalk4szxqiyoA0bzQACJ9GmAc8BXZK7M9gMcbxJQswkxg_grmy5APE5tap1aKuL3O4lG8MYu9ypXzktp65_7cmpgwa4MZrnA8X--RAPZ4MX9dNtM4wqlxLtoYGXFrDS4me7S92X0mvqmpXPso2FAp7wACYU9ddMcYyplA8FQeggvyVwj5biqWj9cvj9z00R_MLujnuJj_jPdIpGJNIyhoc-gEnt1BYLxByLXWRTRmRKauTB_zxRNo9nGtOPuFnyE_CeDPGpOyHWcE3caA.jpg",
+      "posted_at": "2026-12-25T07:37:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T07:40:48.091Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T07:40:51.102Z",
+          "price": 58931
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Coffex Kahveli Şeker 1 Kg Silindir",
+      "url": "https://www.amazon.com.tr/dp/B08RT7X3XJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 146,
+      "image_url": "https://cdn4.telesco.pe/file/l2iHJX8fy7FiejpdfrKGyahVNAFbpkQRUAar1aAnEMVebL12GMr65TvGdjDd52qYokqbKoaR4BIprww0ZwP7-6o1rQgv-YaXXkO5G05O2CxJpxG2k_IT4fDvQz7jdKZe8r0Ba3mAAAL2m5IjhwZt9s9IbShgfxupsyAy5mYY0otr-nYF4bPPmeSC81l5TmN--CqFcRaePcE2HhPmeLfcA-rZb1JX4tMV8LVQQjy2V1flSuRJAjmM4aw0dazCHMmlT1yfOiqKl5_h-s9v4yXaS-ziiQsesp-z6Prde70kzwlUFHiHuyYTjRDXzIjiBBj-C3TC8LuWfz4k-1GriP412A.jpg",
+      "posted_at": "2026-12-25T07:36:27+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T07:40:44.825Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T07:40:51.102Z",
+          "price": 146
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Schafer Kitchenhouse Termos Inox 2L",
+      "url": "https://yakaladin.com/firsat.php?id=20261225104029-46d0b32b",
+      "price": 526,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104029-46d0b32b-k.jpg",
+      "posted_at": "2026-12-25T10:40:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T07:40:40.866Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T07:40:51.102Z",
+          "price": 526
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Özkan Underwear Özkan 0702 10'lu Paket Erkek Çocuk…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225103921-ddf7801a",
+      "price": 56,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225103921-ddf7801a-k.jpg",
+      "posted_at": "2026-12-25T10:39:21+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T07:40:40.866Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T07:40:51.102Z",
+          "price": 56
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Roborock Qrevo Edge 2 Pro Akıllı Robot Süpürge 25.000…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224140030-21a8dde5",
+      "price": 32430,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224140030-21a8dde5-k.jpg",
+      "posted_at": "2026-12-24T14:00:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T07:40:40.866Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T07:40:51.102Z",
+          "price": 32430
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ernet Süper Likit Banyo Temizleyici 750 ml Sprey'li",
@@ -3341,91 +3426,6 @@
           "price": 335
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello 50 Ml Edp Parfüm",
-      "url": "https://yakaladin.com/firsat.php?id=20261224143620-147c2b84",
-      "price": 200,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224143620-147c2b84-k.jpg",
-      "posted_at": "2026-12-24T14:36:20+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T11:40:49.688Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T11:40:59.772Z",
-          "price": 200
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Papia Platinum Ultra Yumuşak Pratik Mendil 125'LI x 2…",
-      "url": "https://yakaladin.com/firsat.php?id=20261224143319-b884184e",
-      "price": 32,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224143319-b884184e-k.jpg",
-      "posted_at": "2026-12-24T14:33:19+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T11:36:00.238Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T11:36:10.711Z",
-          "price": 32
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Aula N-69 2 * 3W RGB LED Işıklı Masaüstü Oyuncu Laptop…",
-      "url": "https://www.amazon.com.tr/dp/B0FX5DQSGN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 358,
-      "image_url": "https://cdn4.telesco.pe/file/ZQ11E6iLKzNjRXd2p7MrUX-GCvrrP97cOCaol_xmPe6ZzkmqWps4R4eN47kwf-CqjPG7EoX9JoKfcm5MU6iLqtm9ExQHJAHuLzTarmqQSiDWslyadQuaIMV7jSl7BPHlmKs4ywPxGm3cFzRwlfysJfQI3jLKRrgRZGpkJGpGzsLphvShxJ8hauIt-ivgiIzWXM9gepM1Vyn0_wKghBfI5yLq7UDIqYKzzuEHZ6Sc0Wlj5w_zJLdzTFc1RflCmgMsa4ZxFMmIXVnkOS7UdB5kFIY-y1XzW7sDkEWjBuEOlwW2Yz98muzvbhKMJlLRutz-EEOlvMhHWzrUqOnb_8NtlQ.jpg",
-      "posted_at": "2026-12-24T11:26:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:31:05.744Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T11:31:08.757Z",
-          "price": 358
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Defacto Slim Fit Dar Kesim Balıkçı Yaka Basic Düz…",
-      "url": "https://sl.n11.com/n/vEIAvOj",
-      "price": 280,
-      "image_url": "https://cdn4.telesco.pe/file/E63qu1_r6BpMdJ--wsflPzavHwgP1glxiL_ZfvddIuHX_QwZOLQMT0UoVZ3rLu5-g4YA64KY11BY4p0N_S4Ylq77KUVkS-YUmlMTkk0pSNMvdOb9xhk5ji9VF93sFC7I9kn0TP0rnwOt5am2OU6u-SdWQMXd3u-YPbqIv-0I4uYEQ_h-3rE8qE8VAOzz8HzKtAmO3IM-oknjAJd4qoach7aDW2U0i3r7ns0QIdL3GgEBet4D4ZgmQ6r6weGBrCk6BitqGBSVfkKcpK-gxUpATftDOVIG-3sIhjrlnnrx7O8piP2XTPhjppIyg6pYb2bJh_Vd8hH5WJ5eJDIk6dissw.jpg",
-      "posted_at": "2026-12-24T11:24:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:26:21.345Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T11:26:24.357Z",
-          "price": 280
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Whiskas Pouch Balık Favorileri Yetişkin Kedi…",
-      "url": "https://www.amazon.com.tr/dp/B0BZLDKP3K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 77,
-      "image_url": "https://cdn4.telesco.pe/file/O0iFNQ9fxaBRhezjg96NcJSDIwkAWrPrHoYDYbT4htqY8lmDcQrPH3FcDOdvgvEltEnznDfhBuGukFZWJxlayRuMv4Auwj5XuENZeXNLypA3Fk-GzNRO6nHHO-GpT6uCFLE3Cks5mtf0YX8NngXriqPLJpnCbhwL3ML9xfHI2ituI6P5HmTwPvP3aWQZKDYiL8A5VBeDcuywGwOL1k133QDr5GQP7Ju6XFzOabLyr-opwpNQaueDxM6t03jIiIuSJWw03X87XohbG06vguz2fsZlVeGjePlcgpJXso_MIBUyy-bFpQ86ZQI5errztlkHWhXHkysrC7_j3O4wwGhGVw.jpg",
-      "posted_at": "2026-12-24T11:12:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:16:36.954Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T11:16:39.965Z",
-          "price": 77
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3515,7 +3515,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T07:35:49.807Z"
+      "added_at": "2026-12-25T07:40:48.091Z"
     }
   ]
 }
