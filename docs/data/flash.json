@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-25T14:41:06.117Z",
+  "updated_at": "2026-12-25T14:45:55.701Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek",
+      "url": "https://yakaladin.com/firsat.php?id=20261225174236-7d452444",
+      "price": 999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225174236-7d452444-k.jpg",
+      "posted_at": "2026-12-25T17:42:36+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T14:45:45.074Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T14:45:55.694Z",
+          "price": 999
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Ürünlerinde YILDIZ300 Kodu 900 TL ve Üzeri…",
@@ -3366,23 +3383,6 @@
           "price": 12695.28
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fanta Portakal Aromalı Pet 4x1 L",
-      "url": "https://www.amazon.com.tr/dp/B0767JCNY5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 178.5,
-      "image_url": "https://cdn4.telesco.pe/file/fuCIGYXyf_O1LzE4uRxJOyBXXuPzXsTp8OCps7HxuL_5vDAESD3oEJGa_o3P_KOGDsTOylFdxUsIVs5N3bq4nPyrdLNE4rJxURByHa9-GSPxaVfIhjgFCUbWaoQgYMtJCqqP9h1EAQ6i-lDpzYv0No5U7WVJpfnJKv3CbCHjKKLCWzpUAwBCev2dQsdvw3pY2X9idlbvgY4t8COwGhGyEIlmxk4IO-TEVjQ5wD7SJJ7t5Cez-ILjoTCOpycJGCxZLknka_5PuQpEsoiq3qp6Cm1zv4m6PIahX-Eg3cbLse_Bs82zv4tHTJax2HEViXzJzhNCgpBYrIx9WRjyE34yiA.jpg",
-      "posted_at": "2026-12-24T15:07:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T15:10:51.154Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T15:10:54.165Z",
-          "price": 178.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3480,7 +3480,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T14:41:03.100Z"
+      "added_at": "2026-12-25T14:45:52.679Z"
     }
   ]
 }
