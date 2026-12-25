@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-25T09:01:23.300Z",
+  "updated_at": "2026-12-25T09:05:48.646Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Topkek Meyveli Kek 40 g x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B08YJTBB55?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 175.22,
+      "image_url": "https://cdn4.telesco.pe/file/bgeFlxx2DAQ6SCLTJDKMU9xXehh4A614zXs1PWWF7opXOdwHG4EvlWSnGd5nS0Qom2viaihFfFereuutIkZyBUsvwr4Mn1v2NIrn5_kiX3JTaIeB1T-PUL2vpHzvqlv0HMIyZVSHNFxV9qfWNMh51J-ZjfNBirPTSxTZsmM9I8msFxBmYKROJW8b4qUt3J_we24LqYvJgGbXntlcn_QRBb7rtHM-Fd_jO1mJXjfnXjhcnToWAQ398Zt115PAElt5spswBIsC5wDARkcxYnrh7Mcg_jBS5xMrB9WC6JnIUPZ2KPwsRyy3EYOLLCXO8XLrRGHA9OOJGDHHgBn-bpmRnA.jpg",
+      "posted_at": "2026-12-25T09:00:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T09:05:45.626Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T09:05:48.640Z",
+          "price": 175.22
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "NetworkAvm Bambu Boncuk Elyaf Dolgulu Yastık 1000 Gram…",
+      "url": "https://app.hb.biz/3gP8rCjzgWWQ",
+      "price": 309,
+      "image_url": "https://cdn4.telesco.pe/file/nFNuX88UXIjz1tyV6ZgOmukRpQpx5WXu7jBDii0AJnyCdMLOVwAcvU4D9-Kc2tmcYxUiFPxZdDQvQxHDbI8xO_d4I22ILjIzYbzfvVypLdyKnOoAYQUlK3Fsp6RS3mprj8dLLgX3-ADkQynbcHcUpZDXJeOBg9LFl_FgPkt6RVIl_DdCRQu41PzdSKFsN6EgLMFUaWeLbGPretB8DTR-5Eh-DhHdReFtnYnb0cmWdvEKoUq6guHs2UlCCyFtBulTe7ojFBhjg21OLCGyv4Cv6N_K9op6Gh6e4PR82ASKznSRORXMJdxy2-T6P5UOqxMwVfWkRaJyXQUvxLGzfDo8Pw.jpg",
+      "posted_at": "2026-12-25T09:01:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T09:05:45.626Z",
+      "coupon": {
+        "code": "KONFOR100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T09:05:48.640Z",
+          "price": 309
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Molfix Fırsat Paketi Yenidoğan 1 Beden Bebek Bezi",
@@ -3356,40 +3393,6 @@
         {
           "at": "2026-12-24T12:50:53.512Z",
           "price": 70
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Frapella Antep Fıstık Kaplı Antep Fıstık Kreması…",
-      "url": "https://www.amazon.com.tr/dp/B0B18SF6ZR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 25,
-      "image_url": "https://cdn4.telesco.pe/file/L2winKJNYSfb36qDAI9XOdV9am-S5hvtHHQKNvTDpUCnZp_H7AbFQnYAGn5t8Zd67rUJX8CeA4YuoXl26oEu5RHa55CF9yqDGCGOy5xj4OY1PpmWUWNrvW9vKqSu0FzlDruEQBdb-rstYvxYujWYwP3wgpf_tF5PuO68rboXSdjLheBESmNX1BTKRY1NuSHUeDblypArBwffFjlHcIuJKKfa8QiZvCyCiYIBheLCIWpBJYrM0Bue8rUFGGjMgXaj3DwS8yEKWx2V9DuutsJyvsESDCrjmnsdubjKIVCK2bsxIxqySTHyMdnbd2nS06CczaDFJ_5eEOMCjogjqubCgw.jpg",
-      "posted_at": "2026-12-24T12:45:52+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T12:50:47.162Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:50:53.512Z",
-          "price": 25
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku Paket 6'lı Likralı Erkek Boxer",
-      "url": "https://yakaladin.com/firsat.php?id=20261224154912-505960aa",
-      "price": 65,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224154912-505960aa-k.jpg",
-      "posted_at": "2026-12-24T15:49:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-24T12:50:43.344Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T12:50:53.512Z",
-          "price": 65
         }
       ]
     }
