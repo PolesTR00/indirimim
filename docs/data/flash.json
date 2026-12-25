@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-25T07:43:43.709Z",
+  "updated_at": "2026-12-25T07:45:54.181Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nazar Şekersiz Çilek Aromalı Sakız Damlaları 5 x 20…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225104442-0eca6dca",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104442-0eca6dca-k.jpg",
+      "posted_at": "2026-12-25T10:44:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T07:45:43.843Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Xo Deo Sensitive&Protectt Men Erkek 150Ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261225104349-79e1ceb4",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104349-79e1ceb4-k.jpg",
+      "posted_at": "2026-12-25T10:43:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T07:45:43.843Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Coffex Kahveli Şeker 1 Kg Silindir",
@@ -3378,43 +3402,6 @@
           "price": 277
         }
       ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Nespresso D 140 Citiz Platinum Paslanmaz Çelik",
-      "url": "https://publicis.link/tek-4290-qifz5c9",
-      "price": 7999,
-      "image_url": "https://cdn4.telesco.pe/file/BgLG8UrjLv2RwIE4CskyIqL44_y8AZc8LYGhLwcW06xTyDypmPV-AMl_ZWOdj6RodswUlQqmO-XeOYPmK9lLXYg6UMDDakFmraCWP3KYON4pWo_Pe344Qc2-gcEve9Oi4NVuZooUwYibQhntZK5T1YqZPbd4G5UZDZIp5QdFPAhPBs6Rq6RIm5nE1hcWkX7p2GLy-T33O9Me410fMXzGfjXMeBREnYxGq8lO7J9I0ZR1vUzQt8kzVNcizja4dKJ0Igz0ER45On_-kR-bo7vTEhnjh1xQDUiclrmcEko95vB1FbKZ5buSjqpyq_D0sCg0BkMn9Gmda7OMUCmter858w.jpg",
-      "posted_at": "2026-12-24T11:41:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:46:30.284Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T11:46:33.295Z",
-          "price": 7999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Papia Platinum Ultra Yumuşak Pratik Mendil 125'LI x 2…",
-      "url": "https://app.hb.biz/qiC2mxUzG0vf",
-      "price": 64,
-      "image_url": "https://cdn4.telesco.pe/file/gtgacY74jgoDW5g565YKuXAIDQSz0vvgftfbMqUlH5HfSjqgtbJLA3GAeJsSYLNBgtAS8lATukB__1rQh_ewxFLB4VqDcnT1stIK7uk3RyYF0jyFcNW08T1fVIBskXF8tVXffnUyRqzf_euBrrI6ckjOoMcqr-_ENOWxRpMT6BEn7AfxpmI2uj9Lcdyg5oUylL6u6r0AchdhwYdvZqhzXAhL0kmeGpyLuqmi0JIjQai9rVbpHaRBG7THusclq8CwNOTh44DL_wL5rRLjL8Qt6hEql9RkXHU7LxcwZK7bisG5qNPeWRYKFgScSAmkluhxbbg1ru0T9ZF5_sBXkQl7UA.jpg",
-      "posted_at": "2026-12-24T11:35:44+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:40:56.759Z",
-      "coupon": {
-        "code": "TUTUMLU100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-24T11:40:59.772Z",
-          "price": 64
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3504,7 +3491,7 @@
       "text": "Hepsiburada'da Anne & Bebek & Çocuk kategorisinde 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/2H4PvvjQ3lGT",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T07:43:40.687Z"
+      "added_at": "2026-12-25T07:45:51.158Z"
     }
   ]
 }
