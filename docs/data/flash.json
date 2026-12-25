@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-25T17:10:51.331Z",
+  "updated_at": "2026-12-25T17:16:32.453Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Baby Toys Çocuk Bisikleti 12 Ay Üzeri Mavi 20 kg…",
+      "url": "https://app.hb.biz/DhLqJBE7tuBd",
+      "price": 386,
+      "image_url": "https://cdn4.telesco.pe/file/aAwGuNaLB4EQ0sYFfsJEx5ELklFbcItJKr5R61p6Cy3oqdR5DIugYMZWpnS3SXd3G4WPcRm4b461CCr6kZX5DYJNQdqrtaHj3UwfcgwhPSIgWRoDLI-5quHXa_D5yc0X6cLA4wwVYwibpR6E4tnrP7TUL69rkgBJhXhiprbMgN6YsjJiUlYhLNUn9eCepdq7s8txaHOkAIL9RzhBb1QfKXZFwdAG78gn12Liq_yiVlr1k_0zuEWNvFEBTU9iSLqQc49OY8h6YJjWk0fBEINJfZEBhqXgdAIeYi8tPJH4FI772Cimkc1s4V6nmXlmjPUxsD49n6f4T6-MTDedU5ATgg.jpg",
+      "posted_at": "2026-12-25T17:14:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-25T17:16:29.435Z",
+      "coupon": {
+        "code": "TOYS100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-25T17:16:32.448Z",
+          "price": 386
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "NIVEA Men Fresh Sensation Roll on Deodorant 50 ml,72…",
@@ -3367,23 +3387,6 @@
         {
           "at": "2026-12-24T21:52:56.574Z",
           "price": 454
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ülker Hanımeller Frambuaz Soslu Kurabiye",
-      "url": "https://onual.com/urun/ulker-hanimeller-frambuaz-soslu-kurabiye-150-gr-p-2340219",
-      "price": 29,
-      "image_url": "https://m.media-amazon.com/images/I/31NiG5s81aL._AC_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-24T21:52:56.574Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T21:52:56.574Z",
-          "price": 29
         }
       ]
     }
