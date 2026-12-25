@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-25T12:25:46.675Z",
+  "updated_at": "2026-12-25T12:26:32.514Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Chuck Kedi Kumu",
+      "url": "https://www.amazon.com.tr/dp/B0F1YZGMSK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/DtyzfaNg_K8BQbubz6yvy3HeD5NJBvfBj95D3FNxYexXTABaKEN2404DWn_GdJ5wZz3qRe40ZNZ3nzGV1YIPW3He-gPSn2Lyz0empMpH1gztU_NqGVnN_T1lrQTCeWI9ti-vxUzw18bMiGwyOXlI92bagCsJF2DE9MfO5GJWNNrkKK2D2Vp74IIvDihNAmogGMM5YTVu2LDOgzMh8f-b9GzYAvKJVlw3u8KPCMxl6JC7V8QSZmSiRZpUSAbQnCzK4xe7IGbn9V871IjUOM7oGBVjVl4DoqEZmybuCpSgt48Jcy55q2Fx9KHOTLbhWs7-XN407fWYjD1KieffYSt73g.jpg",
+      "posted_at": "2026-12-24T13:11:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T12:26:26.223Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "N11",
+      "title": "Tubitak Çocuk Kitapları",
+      "url": "https://yakaladin.com/firsat.php?id=20261224162342-45f95abc",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224162342-45f95abc-k.jpg",
+      "posted_at": "2026-12-24T16:23:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T12:26:22.252Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "ABC Parfumia Tutkulu Dahlia 60 Yıkama Çamaşır…",
@@ -3364,40 +3388,6 @@
           "price": 65050
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Biscoff Bisküvi Ezmesi 380 g 2 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0HK7ZFNN2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/H2Qv8S7noZSM0_mHeEGPQB9uIRk1WiLcEVOJU1M-jKuet8ctMuAD6zT1usnkcdDjKsYFMJWLBzzR87c34Zd6I0QfZscNQ-WydvZAYm93MZOw-5hx89PVo3f_e-f8snBwFerbmFymHSe3OEGE1kB4ry1e7qx6kftHSzjDZgGi3vcP96Ft9p0NRqxnE1Zt66AMT3qjlK5-4NpBB2P6a_mteqpEjZ-xRcTps8nX3HgbiLjusmRT0yS9D-cZQhM64B1XL-VdT4xHH9R_URgz6TloEzJ-o26zf4NhkQeDhrwdSBqV6nzOqJA_f0P7LCa45rezp3OaTc8V29XuSGbdf_D4EA.jpg",
-      "posted_at": "2026-12-24T13:45:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T13:50:50.788Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T13:50:53.802Z",
-          "price": 499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bissell Proheat 2X Revolution",
-      "url": "https://www.amazon.com.tr/dp/B073WY1XVL?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 11523.94,
-      "image_url": "https://cdn4.telesco.pe/file/IN8dHI95O-urn7lU0n_8Ic2xXgL5v7DIomE76XSXO1DPqTRJsVuxDPQ5-VNoKHmkqyrCGAS5HnOdslyyjsQZP0JWaSmg0mE-JBZnnSvsys1K5vyQEL7kF96gDBj-z1XXEQfVeEay8uQgEqB4Nigio3MRHZK770L3bE_qU0xpHNoBJVLURU1s7s-OkZYghoXNP50YWeP0cF5IO9eAA2DrEXIJjYcwt8OHPyb-VPVELgSx_6i-Q3o9TjYE4Yz6cAL2z8ie8TycvKTUWCg1FVjW8hQ01PUhcnbS4nMiVwG8zr57wGluDoHP2TzpRk2ya6_ZMfDtHkUWPyTszm-x0SrqmA.jpg",
-      "posted_at": "2026-12-24T13:45:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T13:50:50.788Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T13:50:53.802Z",
-          "price": 11523.94
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3495,7 +3485,7 @@
       "text": "Anne / Çocuk / Bebek için 600 TL'ye 150 TL indirim kodu",
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-25T12:25:43.654Z"
+      "added_at": "2026-12-25T12:26:29.497Z"
     }
   ]
 }
