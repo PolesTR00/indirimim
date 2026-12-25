@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-25T16:31:06.497Z",
+  "updated_at": "2026-12-25T16:34:21.190Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Teknosa Satıcılı 5.000 TL ve Üzeri Ürün…",
+      "url": "https://publicis.link/tek-38063-b3zjz6z",
+      "price": 5000,
+      "image_url": "https://cdn4.telesco.pe/file/B5U0qmcII7A9Qiwyqs6AEalvBYmzlSwl-8QyGYYH7ypTPUNXuG6-pUbLJdlsU09NpqxYKIsJiw_R3DlZfrSC2_-em8goAbuIpJF0xz3r7M2NwMturoYatv9_8ScauP9898roRioQ89PZ9dKMLpam7Is2tXmGKipZFyCK3M5eyyhdQJACN85t8s59l0cWk0DD5kWrFnED3SzI-UESCzZ8rqKTrkAKrOPWmF8LXkDoIJS1VInkJeMBwbTDnq8oqY8nb9_J4WRjrwFPB5aj5fItY1h1hAre1j0z88mQh8aU0KZnap5vWwHaQRAgU_yFXHjmeVtiYJqg3BbkNHrReymOxg.jpg",
+      "posted_at": "2026-12-24T18:47:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-25T16:34:14.837Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T16:34:21.185Z",
+          "price": 5000
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "TUBİA Kadın Giyimde 2. Ürün 1 TL Kampanyasına Ek…",
+      "url": "https://yakaladin.com/firsat.php?id=20261224213351-f1048f1b",
+      "price": 1,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224213351-f1048f1b-k.jpg",
+      "posted_at": "2026-12-24T21:33:51+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T16:34:10.856Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T16:34:21.185Z",
+          "price": 1
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Lavilla Prime Granit 6 Pcs Sahan Tava Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261224211343-2d5277e9",
+      "price": 947,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224211343-2d5277e9-k.jpg",
+      "posted_at": "2026-12-24T21:13:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-25T16:34:10.856Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-25T16:34:21.185Z",
+          "price": 947
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "İlbay's 9 Adet Mikrofiber Temizlik Bezi 40x60 CM",
@@ -3321,57 +3372,6 @@
         {
           "at": "2026-12-24T19:05:44.982Z",
           "price": 53284.96
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
-      "url": "https://www.amazon.com.tr/dp/B086XYFJ3J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1882,
-      "image_url": "https://cdn4.telesco.pe/file/gwmVP5A1HjwkGgKaBttPZB6O9pBYECLxKURHokWDMnCifTacWFzM7b8edK_eItW91Y01CDmM9BgEeI0bEngq3KNAbExd6m9DgihhtYOv3uftJaUcFEGJlfuj5wiLCbj153cxZnjxk7q6zppfv84rJC3SbDWrs7QLsa048a3vuDwjCjvYIImk3THf3O4MKKSWGlpoLFWiAcmK8YHosQjO8jk1kc23rbbZLG7jTphRBje1V1RRp9K_7Kgdg8ZsBFPp8E5P25hFzW5YyZTUzZLPnbD46DmJsiIuk0JDRR-i-6g8-ur59FmeiVPf0u4oC-Yv48rfrX8hdFvgnEnqu2eeMg.jpg",
-      "posted_at": "2026-12-24T18:57:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T19:01:14.494Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T19:01:17.508Z",
-          "price": 1882
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé 1927 Bitter Gofret",
-      "url": "https://www.amazon.com.tr/dp/B0BYDM76J2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 166.43,
-      "image_url": "https://cdn4.telesco.pe/file/sDHyVmDNyqIzdq2RKvGvNDt_a3LgiXusCCe64_5vu1LgjiIRbOyxLQw5k07A4knM8wY8AXm4mlK2TMKUE5OcT6utrl8y21x2ltsF2VGqAbZL9RngP20DnYv5m10i4wlBYfu5B0HN35xIrzTSJGWijTEyOFGCL41w5JgQr-nNiwxkKaJVPFIOiOd5AXJLessUHIRhvb9aH2eYPse2lGAzNh-OpOkcGjDwFid9-MV3wHBFbcteOxdzqAU-arSNhBofYL3Aby0UFjDgdUbt7GsE7Bw_awO2mT4T03txVLVDq5Eh_pcNQ-GOTlULetWSlj7MtRGpH05v6lMxC-RQjAQMPw.jpg",
-      "posted_at": "2026-12-24T18:58:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T19:01:14.494Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T19:01:17.508Z",
-          "price": 166.43
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
-      "url": "https://www.amazon.com.tr/dp/B086XYFJ3J?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1882,
-      "image_url": "https://cdn4.telesco.pe/file/LWRR0rcqEF4BVrtWQ6p7QcP01avsxE5b5KGydscWDcIiOaYD29erYFDoxAvci-3NjqP4_j3GV-qDsVaG3C7S3eov4sg7wV0ePDc7PbociJWQYReavoviySyZE49SBZ0JLGRSUHsSmgGJAw6r1YtN1Pjv3rkCUSQUvSWhQ80BUYUu98goo2EX3Zp7yfHmv26vLixPH0aw7U6VCx20RDVUpRcP6mmdOYG6yLZHJlLzBhGnaJgRfk6o6--7FBxRloG4amgqv_iXr19l79RKwdZB6go7pGCEM9KO5OFWgGKOEuO-64rUPd2ObUCCxU6PRQLHn8lqd9ifmdYVPMCTOTUjsQ.jpg",
-      "posted_at": "2026-12-24T18:58:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-24T19:01:10.815Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-24T19:01:17.508Z",
-          "price": 1882
         }
       ]
     }
