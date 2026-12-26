@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T10:16:26.816Z",
+  "updated_at": "2026-12-26T10:20:50.478Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Arnica GH21480 Diamond Blender Set",
+      "url": "https://yakaladin.com/firsat.php?id=20261226131609-d950118d",
+      "price": 1699,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226131609-d950118d-k.jpg",
+      "posted_at": "2026-12-26T13:16:09+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T10:20:40.075Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T10:20:50.473Z",
+          "price": 1699
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Karcher Af 30 Hava Temizleme Makinesi HEPA 13 Filtre…",
@@ -3372,26 +3389,6 @@
       "added_at": "2026-12-25T16:50:43.456Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Powertec TR-701 Profesyonel Saç Kurutma ve Fön Makinesi",
-      "url": "https://app.hb.biz/IUfk6pwDcwVN",
-      "price": 898,
-      "image_url": "https://cdn4.telesco.pe/file/cvmrCyyod67UYSwvcMju-RhZgPxSJNqcwvTFyyjZsrU05wFjBiMTOQL_M_FV-bT9QqdWWD6Sz-expxdCLkGy1P2pd2gxv1LWn7I8jWdVlHUYAqWhYOQ6PWKjfZJcNMMjbUqdaFMGXZ8QjkTFEr5Kza92ShS6PDHKP6iS9faxXljHcchTJI1lBblJ0Oio2JBqv7E1V_sJeqm3oKTvKP0Vc3qcP4sKZlQg5kOAumbRBjd1yEF4YiHyzKfv_Qd8r8yJI_yErKwgIHULCLlxChBRuhDxdONCUHx0YPTxZqDAyuM5Y3LFeBH9hZfJLUJAm2HCOZMM0rLIn_yYuP-JS50LMQ.jpg",
-      "posted_at": "2026-12-25T16:42:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T16:45:51.692Z",
-      "coupon": {
-        "code": "HEPSİ200",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-25T16:45:54.702Z",
-          "price": 898
-        }
-      ]
     }
   ],
   "coupons": [
