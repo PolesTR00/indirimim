@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-26T16:40:53.286Z",
+  "updated_at": "2026-12-26T16:45:51.987Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung Galaxy Tab S11 Yapay Zeka Tablet",
+      "url": "https://www.amazon.com.tr/dp/B0FP5HRM1D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 42999,
+      "image_url": "https://cdn4.telesco.pe/file/sGxqa5vC9ISAvHRUgh42zZxF_oATkdjnSPVEcMkD8QCNuEibHgPEHc46JKpVC8TO6KrNyuqmv26Sq6E55FjzgPJN6vfYrojkklE6ZYiaraqGWiEYcx2WUHaJUF8uXIYC1P9UlJCalYjY7hW_KL5E8TOt_4zo_pvczYrfRixjcNkMwZYMawc5rDWCsSv1SSZpjOcv4qAam-uySrkQWgBT9nWAKPUbbjGTuMdNmN7wcr5El7evJoaAxEJj92Fh4hcWVc0kzN0Xt2of8VRfjAMWnNlmVEWUTi2yPhcziiFVLQ1r_5n3sCRTJoYmEwze_WzcIyA3_RDNpjCbcCLxjQ9Oqw.jpg",
+      "posted_at": "2026-12-26T16:40:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T16:45:48.968Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T16:45:51.981Z",
+          "price": 42999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
+      "url": "https://yakaladin.com/firsat.php?id=20261226194434-bc6f00f0",
+      "price": 27799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226194434-bc6f00f0-k.jpg",
+      "posted_at": "2026-12-26T19:44:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T16:45:42.012Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T16:45:51.980Z",
+          "price": 27799
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Çaykur Altınbaş 500 gr x 3'lü Siyah Çay Türkiye…",
+      "url": "https://yakaladin.com/firsat.php?id=20261226194230-72be6840",
+      "price": 664,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226194230-72be6840-k.jpg",
+      "posted_at": "2026-12-26T19:42:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T16:45:42.012Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T16:45:51.980Z",
+          "price": 664
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Grande Spor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261226194110-d7daeae1",
+      "price": 799,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226194110-d7daeae1-k.jpg",
+      "posted_at": "2026-12-26T19:41:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T16:45:42.012Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T16:45:51.980Z",
+          "price": 799
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung Odyssey G5 G50F 32'' QHD",
@@ -3303,77 +3371,6 @@
         {
           "at": "2026-12-25T19:15:55.725Z",
           "price": 774
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261225215744-badef147",
-      "price": 399,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225215744-badef147-k.jpg",
-      "posted_at": "2026-12-25T21:57:44+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T19:01:01.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T19:01:11.553Z",
-          "price": 399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
-      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 9799.3,
-      "image_url": "https://cdn4.telesco.pe/file/TsuBm-s0PzLhY9Thg3dz1_Wpuplo0ThjnzJpasuDnFD1VmPWO1RpbPA67SwHkpcjbGMW8DKRUkQFGCeDF8h773THhANFyZQweWRBxPwXQgytGfe6xaaRLp34of0hFACkRugDmQYdBQJFFAqZ_vUDDAxi2uphVmbsAdQdp-rLfScuDSytfIlgfudhwNBXJ6nCfSTCm1_IESTDNkHiPrDXDMalFsUIk1TE8CtKSFibe3GpfDvk3KwbORVCCXe37zY7nbR2C_o2mrfVtwcFuHIq0GK86SW6Sa59NM3HQcFkrqzLnko40PAIMP1FdUxCWdAyNnNdcxe0jdKSGDn80WT_bw.jpg",
-      "posted_at": "2026-12-25T18:38:05+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T18:40:54.018Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T18:40:57.036Z",
-          "price": 9799.3
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
-      "url": "https://www.amazon.com.tr/dp/B07MBTHRQM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 399,
-      "image_url": "https://cdn4.telesco.pe/file/WZuFDGdXYJqAH9rcIkoCJ4I67vip_qMjHMJYqurfiv2kKiHvw-t5uDkVsIFcqHoMNY3OCApVf7klvtHAf3UEZnBIGVn8qTftlaCzYFcKDDGLdjbgNzANCUI8Ldd2NprZfCwjM2DTLLExgEEpXgkx4EoGkXhp8cXDfR3S5CGdr6K8-0GEOjOv_k7YyjhUkENs4Euk5l8kfCwGOdHIn0lecisAv822dLAEL18qcqoxRiK0v7IT6srGzNgc0jR8q8Igk0JTVJvWOIRUlvL-UV-95nufy9NSQgbPAWvnhMoABnTeQQDvI_X_0uj5VY0YaTnVfIV-_Lr009ekuHQBF9Cqpg.jpg",
-      "posted_at": "2026-12-25T18:35:33+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T18:40:50.524Z",
-      "coupon": {
-        "code": "BAL200",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-25T18:40:57.036Z",
-          "price": 399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "AgfaPhoto Realishot DC9200 Silver",
-      "url": "https://www.amazon.com.tr/dp/B0CNH9MR58?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 6637.73,
-      "image_url": "https://cdn4.telesco.pe/file/th-9zqX27guSJkf38lhFKpDppikCxwd66auP7uDXDkMqQI8L68ymALOaOcDbZnIwMHfEhG2ZbtCI-9_cKAYjRC8N_S0GWaEw_bHTyoJUtX0q0UJ42ohD536CgJji6rH0CBgTrCkAUdmUTuJHzHEObE0mEEH5ElsFNXPKc25eCrdpciL_CB14VE_Uacnt18isLbIDyxsf7bH-jo2bxmYvu4NzmqWXxtEhbFNN2tLdZXfazYTgkYrCtgUWBztVM44ugykihHzX_SGGmMXbzAaCwaU-ORknuniGuOjzvWywoHjSwZ9H-S4YnKOVyciYCcJZhWfyzncIqM2BkffXyZf8xw.jpg",
-      "posted_at": "2026-12-25T18:32:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T18:35:39.431Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T18:35:42.440Z",
-          "price": 6637.73
         }
       ]
     }
