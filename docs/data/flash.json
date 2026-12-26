@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:25:48.167Z",
+  "updated_at": "2026-12-26T14:31:04.998Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3388,14 +3388,6 @@
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "GECE1000",
-      "text": "Amazon Ev - Yaşam Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:26:03.316Z"
-    },
     {
       "store": "Amazon",
       "code": "FINAL500",
