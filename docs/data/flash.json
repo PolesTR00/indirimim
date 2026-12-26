@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-26T08:45:58.126Z",
+  "updated_at": "2026-12-26T08:51:07.761Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Jacobs Vanilya Aromalı Filtre Kahve 4 X 250 Gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261225180104-31f46bc7",
+      "price": 499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225180104-31f46bc7-k.jpg",
+      "posted_at": "2026-12-25T18:01:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T08:50:57.311Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:51:07.756Z",
+          "price": 499
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Yayla Yemek Hazır Tereyağlı Kuru Fasulye 250 Gr x5",
+      "url": "https://yakaladin.com/firsat.php?id=20261225180036-e2178fb1",
+      "price": 45,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225180036-e2178fb1-k.jpg",
+      "posted_at": "2026-12-25T18:00:36+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T08:50:57.311Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:51:07.756Z",
+          "price": 45
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips 7000 Serisi Aqua 25.2 V Kablosuz Dik Süpürge",
@@ -3367,40 +3401,6 @@
         {
           "at": "2026-12-25T15:15:56.538Z",
           "price": 799
-        }
-      ]
-    },
-    {
-      "store": "MediaMarkt",
-      "title": "LG OLEDG45 65 inç 165 Ekran 4K Smart AI Sihirli…",
-      "url": "https://publicis.link/med-4290-tx0f2xp",
-      "price": 71999,
-      "image_url": "https://cdn4.telesco.pe/file/IoFZBMTskO_bLqK1-yocgr4ruI1NFqwZuypXnV9NW552argethdmVmKtiHx_RKbNhQYGPBq0d1r7Qsrxwj5X3wbEFyZ4zzwKV7SiaEhbruzyzO1Cr2W3LNSIH2jM4WPJZb5FdVq72jq1PwhmWN0isx-Q152-niJfAQ-ajGbxk0MHFaO8VucQMvtwzljWrK-521FHCmusv7IGb1h5smt3SEOIuGgwRhLbtk0PIzdn4TUjhpS2S-idnxX-NWNHiy0xfOJCP7o1dyzXVIpYIueBfnUYXhuju8DX-XjRwn8iUWJYEutm9bqWgrK_xVWwVd9v5eSkKoSZsPmUB6jYQP5RYg.jpg",
-      "posted_at": "2026-12-25T15:10:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:10:51.356Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T15:10:54.370Z",
-          "price": 71999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "BRITA Aluna Cool 1x Maxtra Pro All-In-1 2,4 lt Beyaz…",
-      "url": "https://yakaladin.com/firsat.php?id=20261224185204-3c1ee8b9",
-      "price": 602,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224185204-3c1ee8b9-k.jpg",
-      "posted_at": "2026-12-24T18:52:04+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T15:07:16.467Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T15:07:26.658Z",
-          "price": 602
         }
       ]
     }
