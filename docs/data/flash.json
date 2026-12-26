@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-26T16:50:50.922Z",
+  "updated_at": "2026-12-26T16:55:50.081Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung 43 İnç Crystal UHD U8000 Televizyon",
+      "url": "https://www.amazon.com.tr/dp/B0H2FD8MJL?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 15540.39,
+      "image_url": "https://cdn4.telesco.pe/file/ZSU9eRRO1qLByFfFgX8YY3cJ-b51wczRW-dVp4a0Zfzz9tXXtI77a3yGfMHD6BrNlZqqraMCLM8jigpbgpf4MFbomQT-2wcWO9RLtjObrn17gQesRl6WueFZ5XLnwOqsJ2FSvLLxEJSDXPWm46nvQBoOyIwtyoaVcitBSkywoJXs2MSlTLgWJZRp9CuCzqqvwhwRJY3y8rmCNwiVHo8jVaFSivGmXSH5lk0G1Bn8IxW9bhn62jQVcK2dCV26uUGyOeGn1G3yuvnLdkoVBqBE28DbSzIHl70_14MPnx7O5idjDLp-hyaxJMD6wfaqFmHHuaCpSpu8JMoXdgXK4b5_AQ.jpg",
+      "posted_at": "2026-12-26T16:51:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T16:55:47.062Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T16:55:50.074Z",
+          "price": 15540.39
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson HushJet Kompakt Hava Temizleyici",
+      "url": "https://app.hb.biz/FqMJJhUhrnZ8",
+      "price": 13449,
+      "image_url": "https://cdn4.telesco.pe/file/P0U_1Q0Ih2X-j2LORo9hcj77SWdPu0YWMihNZzdkDVWaCzC6YAKnMt4HBwlTIiRsXJsZOh8l_bAnpfJ3DRWbQVQRTET83CrldvhczWX0rF0wOECOvGMO7ejHKffLhLFRVJyNTuSxT7n9_JJKJkXun73czRwBejD_r-oO7p1NR-PzLZxTdqxXg3oDwBoWFA4_IkNRQpybZ-JOtbcGxv0p-irq-L7UcsU_5yex8J8pmDnRtgIrWiULythzNSHykoAgovJw-FlLJ47DCwbH7bDYHUwyBUFEm7nM9kivmnqvZ0Nf-R0nte2dxnZA_Xsn3s_I-qio1xzm-LCVkmja1ssDGQ.jpg",
+      "posted_at": "2026-12-26T16:53:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T16:55:47.062Z",
+      "coupon": {
+        "code": "DYSON1500",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-26T16:55:50.074Z",
+          "price": 13449
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Züber Ice Tea Limon 250ml x 24 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0FH2VR6BF?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 711,
+      "image_url": "https://cdn4.telesco.pe/file/e9OLWOrAr2rdL9bs3iAeo_FYIw5f_FTBuBjv5yXq162u-Q5nS98raclbM7ltvZa8FpkDq13Zuzkw_OZWctiFy---fl91UvC6527iC1FLMBhz1nPQ6DqoTbcUQCrmsG0D11P59pe8LD2ANpzY9v1phT5jmbNIAnrkKmbbbkHcq12-zYe17z5n8T11X-QT4hMHytLyja69hw9C324qTTy2IVSpWXGjgEcd9B_u_3jOQqfEvN16PVuj6aKa6JC_r9IZT05yKXD7WA-t-55PZWYMpQSHS8TfYTzPnnzTwd-OEx6Qs-4UFMdixg2ILzZoOtqrZG5_Po8G3jWZ0vnr5Pw5_A.jpg",
+      "posted_at": "2026-12-25T19:11:05+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T16:55:43.670Z",
+      "coupon": {
+        "code": "ZUBER200",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-26T16:55:50.074Z",
+          "price": 711
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Brıca Unısex Siyah Suya Dayanıklı Spor Ayakkabı…",
+      "url": "https://app.hb.biz/fLa99Frlg2VC",
+      "price": 774,
+      "image_url": "https://cdn4.telesco.pe/file/gAQzdrrwbplsBJKIVSycN7DhBhZ9HgJ0loLrquZYEgj4Y4gfd-p-aFUB0VMngeXgPYTMsJHHC2jXhy5J3jWwXtDTv7ZMiJjUOM49E4mWcFZifrcXLcYiP53FsNzARwmphWGhBoCvtSfZ38PsPVOJBaXjwu2DUbb-JdPlzhmKdvuopTR_aFlGMkn0A4ptoXBDj_LowYobE-iOBAVvlodYd6I_4OJxFRgT6MXu1hqhHttG76cimPdecbuGdalDY1cL7VEmIm0orc8EaF1AN4rTxnqPUILV2Im-i8tTw4RfMfxBwsGHBP_Ndtf45xLSrx1OxwQakAOcH5D9FpYKWhSa-w.jpg",
+      "posted_at": "2026-12-25T19:14:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T16:55:43.670Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-26T16:55:50.074Z",
+          "price": 774
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Tomson 26 Erkek Siyah Koşu Ayakkabısı",
+      "url": "https://app.hb.biz/8tSVAqXl3F2b",
+      "price": 502,
+      "image_url": "https://cdn4.telesco.pe/file/COdRkS4AfGkj4nwi4LBooeZSrFCu4u8nk7QfBE40JkXUZzR59qRC3GSNIZFHOeIw8n2Fi193OsXvYLHnUFxcwb52QCDhBa4dWspCAHZ71QbclAMdllJLxhUphW3BxeGZtY-MHkNFOPhzSOPUO8W7NfkTYukeR1QwdG-JIAWXLJiMufWtFuWqutOZnn6wAOv1NGB3WoMAeIWxmF53-swnOjuxm2NmkDbSLLN3fNWKuxnmFdZfHmt2DE0I17ECvhKOH_uEO8GT4i49CT7cXOGoJSA_n687i-ACYajs2cGeWctNlcXm4tj5_bSgVpq_bRuW8ptgAvCse-hUnMpnmXU-dg.jpg",
+      "posted_at": "2026-12-25T19:17:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T16:55:43.670Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-26T16:55:50.074Z",
+          "price": 502
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Satıcılı Ayakkabılarda 2 Al 1 Öde Kampanyası +…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225221704-cea0c7d4",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225221704-cea0c7d4-k.jpg",
+      "posted_at": "2026-12-25T22:17:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T16:55:39.950Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "N11",
       "title": "LTB Beli İpli Düz Paça Gri Eşofman",
@@ -3276,103 +3385,6 @@
         {
           "at": "2026-12-25T20:31:06.934Z",
           "price": 534.96
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel T-Te Elemental Logo Tee Kısa Kollu Tişört",
-      "url": "https://yakaladin.com/firsat.php?id=20261225232618-5cc9e0f2",
-      "price": 219,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225232618-5cc9e0f2-k.jpg",
-      "posted_at": "2026-12-25T23:26:18+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T20:30:56.698Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:31:06.934Z",
-          "price": 219
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Ritter Sport Sütlü Çikolata Kaplı Ve Süt&Kakao Kremalı…",
-      "url": "https://www.amazon.com.tr/dp/B00NU8HY7Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 253.61,
-      "image_url": "https://cdn4.telesco.pe/file/tmV0A45czFk9fax12YKDyDbmtCbspBMa_J4Mpo_rvXXE9Ed0W7tvVZeFx3PXm4T4ayRo3ekPa9qjHqz5wGSfopEUvHrmxdlk_np_Da-7JcQBBRXQcBPOj7kTXOyLfgxYoAI5nxPqM04wqFXXx0QwGz6uXsYJe-pDk1FdxWq7-t5YNA6uUzxEdudSfHtAqmT_YTz7JkMtMKIKT8-TAOL6D4bNFydo7L42MjYP47qU6f63fZG-XL7XjQwEELl7eHBt7Nz-2WlnmQ0dCIsR05-jodHrIStcReqF-FmvxHT-VQFTlghNodybS5jX2P2Kq_l_EVpWhWBDJqxfcXP2YEusWQ.jpg",
-      "posted_at": "2026-12-25T20:22:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:25:43.543Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:25:46.556Z",
-          "price": 253.61
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel T-Ic Icona Kadın Eşofman Altı",
-      "url": "https://yakaladin.com/firsat.php?id=20261225232531-ed7fbd1c",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225232531-ed7fbd1c-k.jpg",
-      "posted_at": "2026-12-25T23:25:31+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T20:25:36.422Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "High Peak Tembo Vario Uyku Tulumu",
-      "url": "https://www.amazon.com.tr/dp/B08G22W56L?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 775.39,
-      "image_url": "https://cdn4.telesco.pe/file/GZ3f8pRsgsGvE-oBFX-BO6TQtUoRcEWG93bANkKQVfYI2KcDMudHORWFdVG-CvwZhb2A43XidnsF-E-lxkf28s-GD3O9zYAnvP9b-N6577Psb1SffIsdI9V0XjS310iDrecg_4_bcJ47EgLLfy2qeT6ByZIo7X88uq52SaKreTPwA2MtLrL21JEngTf5dCA7FXl_HAhQKVhsUJ4s6H031voCIauyWa_zkuzlf9KENXq1ebKdGd29285Dw7zghA2xxJ80zZXnhhuoLNZqxDkxjcjqhg093BFblm0dMiAtWsK2E2vG-4csN0Dqb4m42dPhB9Dt3wQ8Hgy1sziwXAv16Q.jpg",
-      "posted_at": "2026-12-25T20:17:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:20:53.746Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:20:56.761Z",
-          "price": 775.39
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Asus ROG Ryujin II 240 ARGB V2 240mm İşlemci Sıvı…",
-      "url": "https://www.amazon.com.tr/dp/B0BNYV3C8J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 7528.86,
-      "image_url": "https://cdn4.telesco.pe/file/hxuEebLkXkBu0zGCsEhWKMjYaW3be5u0d6bFZEhL-3n_LlKid-fXhIdTfDU_31l7gVGwzJsTCJ0iXEjoUVXA3OZA7TlMy9jMkTAMC7Wt6f9s2DA781w2YGKt2kZZe3AQdb7jBAHuLIJsX1NoZ7uhT3pDXAMbrMjETUQji0juDDq-7aaIhrHBM1zF9lAOpbV97TfvUccKc3z6pl4fDnZCWz8vl-ZRkychgvPlxF3zIHEkAztj7yncyBISGhzXwZOqxs4p6tujJEZoh9SltyiKofEhHmaPRQdmF3Z4RAE580MW46IidzrfsYiX2jDcVVkTc1iodizbVhlqazBEjblnug.jpg",
-      "posted_at": "2026-12-25T20:17:39+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:20:53.746Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:20:56.761Z",
-          "price": 7528.86
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Korkmaz Mondea 7 Parça Tencere Seti",
-      "url": "https://www.amazon.com.tr/dp/B082W13Y9R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4939.58,
-      "image_url": "https://cdn4.telesco.pe/file/wBiAz6GkRk_E7ngj7qCMbBPNwP9H_eg428EYkXkRG8cqQqsDJTwQMKEU3iD0kSTqswwvAL-UZkBL2Oq1hc6-o6a7I7IIVBBHWzQamifQ8WHeIYQyb6EvL1LlFAGdazq29pbLXglA1ZiTnwPEr0tU_aPhNVH3lYUq-koch9mH-VnLMP5yDIwEAkTh5zBJeN0OrwlUClJ_BXeYC8ba1QMbUFp2WyC7z82EMyMjkY0bbq0BuaLUJ-a7A_4_maUEBqqW8IHSSIPT2lyQAUks2TFUdy2UXb-Nt70h1pNWFbo_omyLALk8WON9LsBCqhS-U3NX5IPUKd-QPy44DOcxDTR6mw.jpg",
-      "posted_at": "2026-12-25T20:18:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:20:53.746Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:20:56.761Z",
-          "price": 4939.58
         }
       ]
     }
