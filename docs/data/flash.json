@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T00:25:43.170Z",
+  "updated_at": "2026-12-26T00:31:03.328Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Carrera GO Nascar Talladega Müsabakası",
+      "url": "https://www.amazon.com.tr/dp/B0CVRSPX3R?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2781,
+      "image_url": "https://cdn4.telesco.pe/file/t4ND42ENwsSnfhYmyQ4RmcwMrM082pKdxWPryIBgE0fGfDAJ4RaQvGSHUPYbwBdUK4OeiCH_oeYhyGJegGPavzoie4Bfbh-R6aR7npy6Apmieg8wNuqO0zC-Oyks3rns5-o2oXaGrFLhlZEAwSbIX2fSNA0uYAoBichobvRd0ys2uRFGJObtVpIsSpVEuzXOscchGUjWzuD29pws1whoCHxH6U1c-7kF-AlewvENyjH8RyNc11MiYVQi_jlh-bdGsy1r2ZyRVlvJED9xaFutM3ogBru3GFlBfAYb2o-gMWn99B5ceElYTcTd8OprQJ1kI6awEJz-JpwLCvNDmNGMqg.jpg",
+      "posted_at": "2026-12-26T00:24:55+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T00:30:57.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T00:31:03.323Z",
+          "price": 2781
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Juo 66W USB-A to USB Type-C Silikon Hızlı Şarj ve Data…",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-25T13:01:17.255Z",
           "price": 1099
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nesquik Nestlé Kitkat Duo Bar",
-      "url": "https://www.amazon.com.tr/dp/B0BYK3FVLR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 197.92,
-      "image_url": "https://cdn4.telesco.pe/file/bgFC21Rc6SEPz28Z5PmO_Sr_two5UGYImlhFOO4LkDbFRfiAjrV8sbk_lOqGMRk9XVYLxD1gku16Cpg_UWWWGuDx9dZie9O6nw1OGtlI_p9yE0cX3rUBOx9N6ovXGbhaLH520UYSCW_5cEuW-LmMKDTLGH1fsQeA95OJeZ-iaHFxp_9_cNXSdZ3iQgkWSFX3mjEsHDDalvXdVokoaF6DDOl5qT_F7_-QMVzq6_9xhvZLIRl-_JII-qIOtE2nia2itSdIV_0ZIaLd5nGUYaWzntc7NKZRcnazDGkkJJLu7yo5LtK67etgUAYRGX2RbgqJxg6OwMWV5enNJSgIrQzAAw.jpg",
-      "posted_at": "2026-12-25T12:39:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T12:40:52.814Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T12:40:55.827Z",
-          "price": 197.92
         }
       ]
     }
