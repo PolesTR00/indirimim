@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-26T09:01:16.736Z",
+  "updated_at": "2026-12-26T09:05:46.726Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Columbıa Css18-102 Erkek Kol Saati Gri",
+      "url": "https://yakaladin.com/firsat.php?id=20261226120442-14991593",
+      "price": 1999,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226120442-14991593-k.jpg",
+      "posted_at": "2026-12-26T12:04:42+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T09:05:36.638Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T09:05:46.720Z",
+          "price": 1999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Jack & Jones JJEWARNER JACKET NOOS Siyah Erkek Ceket",
+      "url": "https://yakaladin.com/firsat.php?id=20261225181049-c0730f9d",
+      "price": 1704,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225181049-c0730f9d-k.jpg",
+      "posted_at": "2026-12-25T18:10:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T09:05:36.638Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T09:05:46.720Z",
+          "price": 1704
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Ritnice Kadın Straight Likralı Pantolon",
@@ -3364,51 +3398,9 @@
           "price": 1193.65
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Godiva Bol Sütlü Kare Çikolata 60Gr",
-      "url": "https://www.amazon.com.tr/dp/B0827CWT5X?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 61,
-      "image_url": "https://cdn4.telesco.pe/file/cAye3GT5ZZ0t0AbbECuyoYwIuDfCxQYCq8adShnq2R5uh73gLoOLAJqUDRxDSWSh0ycKHlCyok21BiiKaMnL5u701QcC0GFSt3pPzQAneImhkQIT4zVBfHpj0GxaVj8nehdCIw5GEZOzi_GvUcds6XApvijbofKVZBuKUzgLV1QOL12gdNkmgm6IHafYNpi85fFRms39NVcKfmOgX1ToWJWSRSH-XRKjDH-M0TezebhvdEbhC3LbmKAM1ZSb3LW0W5BRKgHhhMNQRDpvs3NQITfd-fTungB785M3q67TzFSrJfDKz3Np_ljCBXDd375p0_KBZZtiNBD_bQ_Ot-1EIg.jpg",
-      "posted_at": "2026-12-24T16:52:43+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T15:35:37.249Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T15:35:43.536Z",
-          "price": 61
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 14526,
-      "image_url": "https://cdn4.telesco.pe/file/ZFjA19FCMLZGnx1kOTzM7cmf_cHi5MUHf0A6bolH7rB2uRbhRLeGyR2VaoCpEO8ekd01oJyAn72MGy3KW7KAsKM_MLIIZWOYeK7cjcncxftz9i17UTi1zdN2y1OvCUC2L6rbCOQ5V3xtSgvvZGBVclWGxpP903VciFAclz3VSEkiNkTr9HcvnAiZQWijQxgJoJDFmjBS1c62ozlKh47so5k6m43ANS6mxlOHsa7i4ou3NnhNa7HTcOM-43yez0MmwbeBFrKKENp3EHjhYrqpYY9G-k8EbpiLInhESt12pN6LoxBgszQ0EOF9IEofiOCaWGCSt3QA8yCY89zFK4Wu3g.jpg",
-      "posted_at": "2026-12-25T15:30:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:31:38.586Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T15:31:41.598Z",
-          "price": 14526
-        }
-      ]
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "YILDIZ1000",
-      "text": "Amazon Elektronik Alışverişlerinizde Geçerli 5.000 TL'ye 1.000 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T09:05:41.900Z"
-    },
     {
       "store": "Amazon",
       "code": "GECE1000",
