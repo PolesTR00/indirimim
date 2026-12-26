@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T06:40:51.976Z",
+  "updated_at": "2026-12-26T06:42:15.398Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Reebok Speed Reflect 3.2 Kadın Günlük Spor Ayakkabı",
+      "url": "https://yakaladin.com/firsat.php?id=20261225165715-3fb3b788",
+      "price": 1040,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225165715-3fb3b788-k.jpg",
+      "posted_at": "2026-12-25T16:57:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T06:42:04.935Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T06:42:15.393Z",
+          "price": 1040
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Coverzone Aquatech 60W Çok Fonksiyonlu Veri Kablo Seti",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-25T14:05:54.883Z",
           "price": 329
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altinyıldız Classics Unisex 2' li Paket Standart Fit…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225165923-47b6d32e",
-      "price": 677,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225165923-47b6d32e-k.jpg",
-      "posted_at": "2026-12-25T16:59:23+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:01:11.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:01:21.923Z",
-          "price": 677
         }
       ]
     }
