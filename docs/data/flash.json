@@ -1,6 +1,80 @@
 {
-  "updated_at": "2026-12-26T16:45:51.987Z",
+  "updated_at": "2026-12-26T16:50:50.922Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "LTB Beli İpli Düz Paça Gri Eşofman",
+      "url": "https://sl.n11.com/n/vEVBmJW",
+      "price": 659,
+      "image_url": "https://cdn4.telesco.pe/file/NLbz_2kCr8nHo0lf4yWEohjpaPEQv8zV_hcliJqESGs8jsF7X30KeUvorL4hj6ee0Lt-pGvtnydr1PHoY_WUzqPykY0DXJLIXkOGNcrXT1_pruP6dTt40TIwQkOZHDofFxJ8p1hcC_Qu6m0ysuwPOPWoNkxiGAk5xgJ2I0tiqmCco8p9cOFHZj85yQfceJaQuY_Hi8zYh4SmaF5BVFUirn3Ts4itInvLbvaO-Vn8DGMygjknwmKgDgnU1JncP8UwrA9dPKyqqsJqIM1_RwmoSe-ddbEwLQwqXJE1Eg-i22yppIk_1XYAjxRsXhJZ2g_c-dPjr7wEmdcodp3S9dB9gg.jpg",
+      "posted_at": "2026-12-26T16:49:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T16:50:47.905Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-26T16:50:50.917Z",
+          "price": 659
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "TCL 50 inç Akıllı TV 50Q6C 4K QD-Mini LED Renkli…",
+      "url": "https://www.amazon.com.tr/dp/B08GPQ24XK?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 27899.1,
+      "image_url": "https://cdn4.telesco.pe/file/XaPyctTVBE2eDOZNrGPFlD07bNce2ZPFcXslrigMhHn1bAW2CUaxkfR0qCHya-RMMwWyPyjgBUaihjZ6XwGdJihWVVfU5HNI1rUNhyKcHU5bqsY-d8tboOxxt4zzgLJo9wGbXn-V2o0S3-_EZgzb7irECPAJClJUp1OnQYjqYbwlMeNlmKoV96WtGHt9iv2GZIveTdtAoDU7I1fTTtHThbaMs0XFnDY8a3srFCW-vLjhnEidEtkYUbSz__TLxq2CWf80q87auzC8GxldP19iCe8L0s0q-dmNLix0GhTrZp400Qi7z4CFP_F44SUnXsW5j77VVMZAHSwZp2ovsu0deg.jpg",
+      "posted_at": "2026-12-26T16:50:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T16:50:47.905Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T16:50:50.917Z",
+          "price": 27899.1
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
+      "url": "https://www.amazon.com.tr/dp/B07MBTHRQM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 399,
+      "image_url": "https://cdn4.telesco.pe/file/WZuFDGdXYJqAH9rcIkoCJ4I67vip_qMjHMJYqurfiv2kKiHvw-t5uDkVsIFcqHoMNY3OCApVf7klvtHAf3UEZnBIGVn8qTftlaCzYFcKDDGLdjbgNzANCUI8Ldd2NprZfCwjM2DTLLExgEEpXgkx4EoGkXhp8cXDfR3S5CGdr6K8-0GEOjOv_k7YyjhUkENs4Euk5l8kfCwGOdHIn0lecisAv822dLAEL18qcqoxRiK0v7IT6srGzNgc0jR8q8Igk0JTVJvWOIRUlvL-UV-95nufy9NSQgbPAWvnhMoABnTeQQDvI_X_0uj5VY0YaTnVfIV-_Lr009ekuHQBF9Cqpg.jpg",
+      "posted_at": "2026-12-25T18:35:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T16:50:44.643Z",
+      "coupon": {
+        "code": "BAL200",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-26T16:50:50.917Z",
+          "price": 399
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261225215744-badef147",
+      "price": 399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225215744-badef147-k.jpg",
+      "posted_at": "2026-12-25T21:57:44+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T16:50:40.922Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T16:50:50.917Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung Galaxy Tab S11 Yapay Zeka Tablet",
@@ -3299,78 +3373,6 @@
         {
           "at": "2026-12-25T20:20:56.761Z",
           "price": 4939.58
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Tomson 26 Erkek Siyah Koşu Ayakkabısı",
-      "url": "https://app.hb.biz/8tSVAqXl3F2b",
-      "price": 502,
-      "image_url": "https://cdn4.telesco.pe/file/COdRkS4AfGkj4nwi4LBooeZSrFCu4u8nk7QfBE40JkXUZzR59qRC3GSNIZFHOeIw8n2Fi193OsXvYLHnUFxcwb52QCDhBa4dWspCAHZ71QbclAMdllJLxhUphW3BxeGZtY-MHkNFOPhzSOPUO8W7NfkTYukeR1QwdG-JIAWXLJiMufWtFuWqutOZnn6wAOv1NGB3WoMAeIWxmF53-swnOjuxm2NmkDbSLLN3fNWKuxnmFdZfHmt2DE0I17ECvhKOH_uEO8GT4i49CT7cXOGoJSA_n687i-ACYajs2cGeWctNlcXm4tj5_bSgVpq_bRuW8ptgAvCse-hUnMpnmXU-dg.jpg",
-      "posted_at": "2026-12-25T19:17:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T19:20:46.789Z",
-      "coupon": {
-        "code": "ENERJİ150",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-25T19:20:53.087Z",
-          "price": 502
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Satıcılı Ayakkabılarda 2 Al 1 Öde Kampanyası +…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225221704-cea0c7d4",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225221704-cea0c7d4-k.jpg",
-      "posted_at": "2026-12-25T22:17:04+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T19:20:42.793Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Züber Ice Tea Limon 250ml x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0FH2VR6BF?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 711,
-      "image_url": "https://cdn4.telesco.pe/file/e9OLWOrAr2rdL9bs3iAeo_FYIw5f_FTBuBjv5yXq162u-Q5nS98raclbM7ltvZa8FpkDq13Zuzkw_OZWctiFy---fl91UvC6527iC1FLMBhz1nPQ6DqoTbcUQCrmsG0D11P59pe8LD2ANpzY9v1phT5jmbNIAnrkKmbbbkHcq12-zYe17z5n8T11X-QT4hMHytLyja69hw9C324qTTy2IVSpWXGjgEcd9B_u_3jOQqfEvN16PVuj6aKa6JC_r9IZT05yKXD7WA-t-55PZWYMpQSHS8TfYTzPnnzTwd-OEx6Qs-4UFMdixg2ILzZoOtqrZG5_Po8G3jWZ0vnr5Pw5_A.jpg",
-      "posted_at": "2026-12-25T19:11:05+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T19:15:49.384Z",
-      "coupon": {
-        "code": "ZUBER200",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-25T19:15:55.725Z",
-          "price": 711
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Brıca Unısex Siyah Suya Dayanıklı Spor Ayakkabı…",
-      "url": "https://app.hb.biz/fLa99Frlg2VC",
-      "price": 774,
-      "image_url": "https://cdn4.telesco.pe/file/gAQzdrrwbplsBJKIVSycN7DhBhZ9HgJ0loLrquZYEgj4Y4gfd-p-aFUB0VMngeXgPYTMsJHHC2jXhy5J3jWwXtDTv7ZMiJjUOM49E4mWcFZifrcXLcYiP53FsNzARwmphWGhBoCvtSfZ38PsPVOJBaXjwu2DUbb-JdPlzhmKdvuopTR_aFlGMkn0A4ptoXBDj_LowYobE-iOBAVvlodYd6I_4OJxFRgT6MXu1hqhHttG76cimPdecbuGdalDY1cL7VEmIm0orc8EaF1AN4rTxnqPUILV2Im-i8tTw4RfMfxBwsGHBP_Ndtf45xLSrx1OxwQakAOcH5D9FpYKWhSa-w.jpg",
-      "posted_at": "2026-12-25T19:14:50+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T19:15:49.384Z",
-      "coupon": {
-        "code": "ENERJİ150",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-25T19:15:55.725Z",
-          "price": 774
         }
       ]
     }
