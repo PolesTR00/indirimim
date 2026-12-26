@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T13:40:56.144Z",
+  "updated_at": "2026-12-26T13:45:53.423Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Papia Inova Kağıt Havlu 8 Rulo",
+      "url": "https://yakaladin.com/firsat.php?id=20261226164207-1239b64c",
+      "price": 87,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226164207-1239b64c-k.jpg",
+      "posted_at": "2026-12-26T16:42:07+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T13:45:43.204Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T13:45:53.417Z",
+          "price": 87
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lipton Yellow Label Dökme Çay 1000 gr 4'lü",
@@ -3366,23 +3383,6 @@
         {
           "at": "2026-12-25T17:36:04.121Z",
           "price": 28.22
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çizi Kraker",
-      "url": "https://www.amazon.com.tr/dp/B08T7RQJ6W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 50,
-      "image_url": "https://cdn4.telesco.pe/file/deHEYJW4pXttlkjRt5fS3_RYK0RagO3-0ZZVq9hlOzoyFbgK2FLufe2peQFgVTdy3GWIvvuaYiHEkhdrA-bw8OgmAl8C3h4a0m1kzqxq1VNEoC0qt4JNsWrAbO0InjHvxFFj2KucpYL9MXJ2ZKLQI738yZah12-evM4aQoJJB1yzxP6ntNkn7h886sThqGD3rPIqTmwvlZg0GrrtS7dlLErw6yX5lMeeqkPLD_zZ6tuNCRN9QJqGWdsPbv48tMmAFOvRgPayai2fotxIjzmSZy793MCx-hR-mNRB24wia5yl-ulHBL2rMEo-qLRk_9ZxiwDn_m0guc-_Kd_aaoeNTg.jpg",
-      "posted_at": "2026-12-25T17:34:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T17:36:01.111Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T17:36:04.121Z",
-          "price": 50
         }
       ]
     }
