@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-26T08:35:54.534Z",
+  "updated_at": "2026-12-26T08:40:50.159Z",
   "deals": [
+    {
+      "store": "firsatz",
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
+      "url": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 249.95,
+      "image_url": "https://cdn4.telesco.pe/file/eR3YKXMjFm91NNATmclAkSqG-EVpzVH7xv1l5XWWhEs0mHsgvPSSGj86sQPxHXOtBcBUFlKzUWCSyxlQY5WCnrcpx_kC1Pwn64Lt2a3jPfY4aZ2qjFop4Pj0rQz1NbILzoGVK3b6Q_rhYqxGkObJmrwbhV0JE_iyiCVbdZiM1yq3JZ0WYGvSM2Y7ONIjy1dUrXYbhhgB4W20PdV5_pHWcuq-jOM7VnoFV8vMcVtYlTEntmGI53H79xIpRqDr-Xd3-fksC5jPN-9VVmiWFxtXPcYQSyAB3npYbhh68FbwRuHy9pRt8JXZE3qcKPRYq_9TquMGy2zkehmNz48Wy5xS9g.jpg",
+      "posted_at": "2026-12-26T08:40:18+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T08:40:47.144Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:40:50.153Z",
+          "price": 249.95
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Ürünlerinde YILDIZ300 Kodu 900 TL ve Üzeri…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225172758-ea18b691",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225172758-ea18b691-k.jpg",
+      "posted_at": "2026-12-25T17:27:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T08:40:40.140Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Madame Coco Eze 2'li Banyo Paspası",
+      "url": "https://yakaladin.com/firsat.php?id=20261225172539-abb8a304",
+      "price": 258,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225172539-abb8a304-k.jpg",
+      "posted_at": "2026-12-25T17:25:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T08:40:40.140Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:40:50.153Z",
+          "price": 258
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
@@ -3355,57 +3401,6 @@
         {
           "at": "2026-12-25T14:55:53.337Z",
           "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ABC DETERJAN Sıvı Çamaşır Deterjanı Narinler 3 L",
-      "url": "https://www.amazon.com.tr/dp/B07KCWQGCR?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 123.27,
-      "image_url": "https://cdn4.telesco.pe/file/FcVjU4iOMKEXkHstaLM-0XJkCzmx1i7nC_-p73-SW8RdUZl7QuUVAffXWRqf1D6PU3lTKMZq9Y_pK8oS9R1iwMf0pJeckJYFsH76gP2bmFUbTsRE_BTDskHYuvvX59l9eCwRJiEXuj-htifAjZMTyS5x6klLvAzX1eOemja6ztlz9LtaNdIu7991JUbsXUvJ2pM76zKw60Jcu27e1mL3cZQGm236DxtZWVRD6fmZdYkdTNah2lsDDySuQFfw_J3yvdEU1lwdlgmXowCXatcn72wivWdfBmhh2aEpyLQ5CcybQkez6z3NN-086SFfPIa5tkn1vdB4K2UwWLcuoeXHdg.jpg",
-      "posted_at": "2026-12-25T14:55:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T14:55:50.321Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:55:53.337Z",
-          "price": 123.27
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Bioblas Saç Dökülmesi + Kepek Karşıtı Şampuan",
-      "url": "https://yakaladin.com/firsat.php?id=20261225174940-05486e2a",
-      "price": 104,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225174940-05486e2a-k.jpg",
-      "posted_at": "2026-12-25T17:49:40+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:50:38.866Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:50:49.123Z",
-          "price": 104
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek",
-      "url": "https://yakaladin.com/firsat.php?id=20261225174236-7d452444",
-      "price": 999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225174236-7d452444-k.jpg",
-      "posted_at": "2026-12-25T17:42:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:45:45.074Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:45:55.694Z",
-          "price": 999
         }
       ]
     }
