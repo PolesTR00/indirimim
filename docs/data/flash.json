@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:33:03.482Z",
+  "updated_at": "2026-12-26T14:35:47.033Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3388,14 +3388,6 @@
     }
   ],
   "coupons": [
-    {
-      "store": "Amazon",
-      "code": "FINAL500",
-      "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-23T14:35:40.279Z"
-    },
     {
       "store": "Amazon",
       "code": "NESCAFE200",
