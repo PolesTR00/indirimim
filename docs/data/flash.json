@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T13:50:52.979Z",
+  "updated_at": "2026-12-26T13:55:48.862Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "LEGO Creator 3’ü 1 Arada Vahşi Hayvanlar: Şaşırtıcı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261226165322-2cdaaa86",
+      "price": 409,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226165322-2cdaaa86-k.jpg",
+      "posted_at": "2026-12-26T16:53:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T13:55:38.460Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T13:55:48.854Z",
+          "price": 409
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Papia Inova Kağıt Havlu 8 Rulo",
@@ -3366,23 +3383,6 @@
         {
           "at": "2026-12-25T17:36:04.121Z",
           "price": 66.63
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Albeni Tane Tane Çikolata Bar",
-      "url": "https://www.amazon.com.tr/dp/B0827CSYR4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 28.22,
-      "image_url": "https://cdn4.telesco.pe/file/QvPd-jN1sSYifR7LcnW788RimVJMGXUcbZblVFulvgr3W8G44Xaq9tiDVVD_q1b9EAbybI0GmPlQ-pKrWkYO9j08JMr6UC88bDBHv5MEcSwDTCmTsKE-pbvZOV87RMVRMV6twMtW38qfkrDRMIV7GrMPpx5c31j9Lrx2rwZmjo8z5m0XMV09q9Pc5kXgbZrcvPWZ0PRk6owTtPyXNeJ9IRTIV5ac4BfZuAZ8LSCuBpoJ0ju0bJGELdjql1ari0zBjqseGQwzOIRDC8OLiyB6tNilctg69eTB4a8N2OddVsK9wEHKl9PshASknYrbzUFQAgHXlqZ3_NC2YqdEw6X7LQ.jpg",
-      "posted_at": "2026-12-25T17:33:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T17:36:01.111Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T17:36:04.121Z",
-          "price": 28.22
         }
       ]
     }
