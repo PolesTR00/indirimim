@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T06:42:15.398Z",
+  "updated_at": "2026-12-26T06:45:52.626Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altinyıldız Classics Unisex 2' li Paket Standart Fit…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225165923-47b6d32e",
+      "price": 677,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225165923-47b6d32e-k.jpg",
+      "posted_at": "2026-12-25T16:59:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T06:45:42.401Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T06:45:52.619Z",
+          "price": 677
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Reebok Speed Reflect 3.2 Kadın Günlük Spor Ayakkabı",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-25T14:10:51.287Z",
           "price": 487
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Madame Coco Sheep Banyo Paspasi",
-      "url": "https://yakaladin.com/firsat.php?id=20261225170143-a9f7a077",
-      "price": 329,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225170143-a9f7a077-k.jpg",
-      "posted_at": "2026-12-25T17:01:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:05:44.694Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:05:54.883Z",
-          "price": 329
         }
       ]
     }
