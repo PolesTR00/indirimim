@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-26T10:01:12.243Z",
+  "updated_at": "2026-12-26T10:06:22.078Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Columbıa Css18-102 Erkek Kol Saati Gri",
+      "url": "https://sl.n11.com/n/vETWpnU",
+      "price": 1999,
+      "image_url": "https://cdn4.telesco.pe/file/hRKt_hQ64GzkiiRsrM_wxCvM0frWf1WM13IVOdtVN4F9K6zgDx1EnvQ2trumNRbIzOfPKBe03lMdL0q52ZHiGE6p8cpaGbJ7smS2TpKVWBqPrsJioDEWKVvqnM5k4lsMU5OJWkN3gh5dJGXjO8dHRVaC1zGkSO0bCFNVDJQB8uArZiAG7DiLDtOMoJ_f6EEBnCKGmXZEQxKMJ9tr8Fi2f-9pQwOk5Wcnm95ZJ-hMjOpfQJpeuIyXIX_1ve2kf2Dbal7W0ndNlzCuBmwOEM0rwQlGBeA9v_Bxipt-1aS0LJaoT7kvo7QJtHEwdK6hqbpTGWZD3I6i3HKC4He3w9CjvA.jpg",
+      "posted_at": "2026-12-26T10:00:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T10:06:19.061Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T10:06:22.072Z",
+          "price": 1999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Arnica GH21480 Diamond Blender Set",
+      "url": "https://app.hb.biz/MOeRLAcv3ikk",
+      "price": 1699,
+      "image_url": "https://cdn4.telesco.pe/file/KH9GBLYwfLe92ohH2U0j93pMamJ9F3gcRM6zX3umYNhz9cDcSq5aoRp_whugjAlvtPJL28PwM2MFp49gZgR7CUwqCuWV7hBptHrS9JuFpNVpLtNwb1wsPGqvMM4gumAmA96nsUaacqZQDLs0u9Gu05MN9wLlZluIQw6r9LGpcYf-cALIoeDts40W_P7l-xODrQD34qc4F1W9x8izD1O62EiwVWQmH895VScfOT-YBMjHU-M1CsQMCynsfY03Xuo-xiwwUpypX0zoKxve2s5jCTELWDTZuKICYWUNUaebYTUxfWsleWowW1Ub5XQeh6fj4QlWavwtRwoUAslsHPIZlA.jpg",
+      "posted_at": "2026-12-26T10:02:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T10:06:19.061Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-26T10:06:22.072Z",
+          "price": 1699
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Perwoll Hassas Siyahlar Ve Renkliler İçin Hızlı Yıkama…",
+      "url": "https://www.amazon.com.tr/dp/B0GPDGTDPY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 84,
+      "image_url": "https://cdn4.telesco.pe/file/i9d7TZcQYZmbhVQSijFvuO79JJi3-beVXKHgsfrcSzPWaWxYRVDqwHYXKl3rAy5zYJJ3xV3XpiS5V2jxYWEQ5rtb-oREPKh4Ad976ZiPeRfgdqmj5N02gpE-DhAeYcERoIEHCbdXXEKrujzBBNmD-fBWURSsJlYn-s2sMzpdezX0LpzxIcJsBJvEWwRG09a0-FYiyuZBerKscr25padLFYBeV-ZnfB1tCHVHGeOsDwDGW2SWle3ULD8_HQ1kXDJ2ZzkUBdGOur3Nj7UiNt2zuE9qDy3ZPkK6zwOIAKtBN0K2NazDTF-jomeO4HWewYKpWGG5H940cP5qlAaJeDegrA.jpg",
+      "posted_at": "2026-12-26T10:04:13+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T10:06:15.847Z",
+      "coupon": {
+        "code": "EV150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-26T10:06:22.072Z",
+          "price": 84
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
@@ -3336,60 +3393,6 @@
         {
           "at": "2026-12-25T16:45:54.702Z",
           "price": 352
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karcher Af 30 Hava Temizleme Makinesi HEPA 13 Filtre…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225194310-0536a6e8",
-      "price": 8579,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225194310-0536a6e8-k.jpg",
-      "posted_at": "2026-12-25T19:43:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T16:45:44.222Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T16:45:54.702Z",
-          "price": 8579
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
-      "url": "https://www.instagram.com/reel/DhV8mkQpcrw/?dmpr=eHdoZzg1azg0dmJs",
-      "price": 1882,
-      "image_url": "https://cdn4.telesco.pe/file/o7sR9gji1Xz09WdejTcIAvBfEj4AHu9VvHnAaEVsxPCzSsrVUz155vYL_q70vjR2Qtz4fgzdLD5-8pZW7O8I7ewTQbDzHKlMMc1dn35-AZGVR6mijC8t8_KlpPPz3aAgJOB7jx3QjXRczYULr_Q4UhOnwt167zbSgxJ2MiMxGN944zRt3DOLrQTigvNOieg5yJB8_6B6lF3kI5A-ZuXsvgzKqOKrsK5UFhFeY4AS7OSqB3BrOPXqLesejwywxQ7xeXzpcLjMcO5cXugE6vcCS01ALia2WM78o3R323sIzOXNiD07Y35P8DHTmLfOYAhg4VluW_VGarIIPLlUQXQZMg.jpg",
-      "posted_at": "2026-12-24T19:01:45+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T16:40:48.053Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T16:40:54.311Z",
-          "price": 1882
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Çaykur Rize Turist Çay 1000 gr",
-      "url": "https://app.hb.biz/B0B5NcxiNN5j",
-      "price": 330,
-      "image_url": "https://cdn4.telesco.pe/file/vMnM_rmiPnYVR5sj1Q2e1FtbK_uj85wpd492D0hguyqL_f5lJWVNMPos5ZdMTcQ5sB9GFIF9M0ApdOURYuwq5WwfkP6_TDv2zUUjoBYaiajCi6qR-8_xva5bCyjzitxV4xM-iocQZag03TvBd24wvErtbI4CL-8uOhklxHhwY2LNJq24lq8DDu7CKTB9DYnJv1OP298nKJFEot39qT-NFiAWQpGtqh2Bdo1w6I86G5Hjo2YLsm4nIcCUxJ4g7ok_OhKMI60MW5U9XR504Vc6Co47YuEVkeYBHM_WXxlKyJDuojSzJmKzhTbmC-_dBUKKCH9xJNmPO7ocE7lNEFRBxQ.jpg",
-      "posted_at": "2026-12-25T16:33:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T16:35:42.747Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-25T16:35:45.759Z",
-          "price": 330
         }
       ]
     }
