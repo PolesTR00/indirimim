@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T17:01:53.631Z",
+  "updated_at": "2026-12-26T17:05:48.019Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Newish Polo Erkek Deri Portföy Clutch Traş Kozmetik…",
+      "url": "https://yakaladin.com/firsat.php?id=20261226200122-76d0d382",
+      "price": 215,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226200122-76d0d382-k.jpg",
+      "posted_at": "2026-12-26T20:01:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T17:05:37.629Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T17:05:48.014Z",
+          "price": 215
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hummel T-Te Elemental Logo Tee Kısa Kollu Tişört",
@@ -3363,23 +3380,6 @@
         {
           "at": "2026-12-25T20:31:06.934Z",
           "price": 724.76
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Şişme Mont Dik Yaka Fermuarlı Parlak Dokulu",
-      "url": "https://www.amazon.com.tr/dp/B0CC6CMCTJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 452.93,
-      "image_url": "https://cdn4.telesco.pe/file/vyZ8qCEpkHIyBcpfhO4MzI-mv1E-ECoaShFlnyeP_1mJ1nqlq-riATv06lJpZFI3Rk1s8P3bDlgRTVjHb2GD8HrgEwsvq9XUHs3khR84TOkutz0BLwwqn4puTpZ7DjK6xZgO6onRWQ6UzaQf14fd53pxcUYlcaCMOXwJ7YkkoAR5FwvibEVGwGVA8b98K2UKQCMKq_KQmg4OGLg25kQqzcpEOZ2UJhwdJqj07Aj0Y6a9YuHTXeQzZLx3MeRb6EA0ks8GZ9O1TVS9OiEfJW9ys968MPD8_lkK8rYDIDwiajOZG4vERK70_MHf23ooj9q_u1aipmynNkEN7XelW2FTHA.jpg",
-      "posted_at": "2026-12-25T20:29:47+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:31:03.920Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:31:06.934Z",
-          "price": 452.93
         }
       ]
     }
