@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-26T15:50:54.740Z",
+  "updated_at": "2026-12-26T15:55:44.727Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Patiswiss Ürünlerinde 4 Al 2 Öde Kampanyası Başladı +…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225212008-370ece16",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225212008-370ece16-k.jpg",
+      "posted_at": "2026-12-25T21:20:08+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T15:55:34.643Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
@@ -3368,23 +3380,6 @@
         {
           "at": "2026-12-25T18:20:51.166Z",
           "price": 9161.14
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karcher WD 1 Classic 1.628-411.0",
-      "url": "https://www.amazon.com.tr/dp/B0FT8RFJ4V?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1889.51,
-      "image_url": "https://cdn4.telesco.pe/file/B6Q2U61AB2OLZlwij56LrxlAq6Bb4KfPNQsiw1j1i-WR7_vCh1F0xOrMp0fhWxeochFcfGYUkx9NKdBEvbQVE5K7_niDZPrLxORqBK5sovlrE-2pO0_-KPyESJiq2e5JFFbhLnJghmxUEUY-1wtRbx24wUI1xwJD_24mJ-pArIq-lo8L44SPA4G5ppC7p1aH3AX7OIX_MbOBPwmA7bW7rbdsU60XIngqC1JiUUyu7XW9kTOHe_DrefszlLsGtbZFPDKCXQJddd7l685QZDbLbdhB2qCDNul55_My_zPx5pWYsdZKi8nu9YZ-6kZHWIq12wAleFAd-Xz_03UkKpJvbg.jpg",
-      "posted_at": "2026-12-25T18:19:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T18:20:48.153Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T18:20:51.166Z",
-          "price": 1889.51
         }
       ]
     }
