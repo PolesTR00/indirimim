@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T18:15:56.128Z",
+  "updated_at": "2026-12-26T18:20:55.555Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca Parma French Press Siyah 600 ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261226211650-8e8b2ebf",
+      "price": 381,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226211650-8e8b2ebf-k.jpg",
+      "posted_at": "2026-12-26T21:16:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T18:20:45.137Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T18:20:55.549Z",
+          "price": 381
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bella Ürünlerinde Tüm İndirimlere Ek",
@@ -266,7 +283,7 @@
       "title": "Balparmak Yayla ve Ova Çiçek Balı 850 Gr",
       "url": "https://www.amazon.com.tr/dp/B07MBTHRQM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 399,
-      "image_url": "https://cdn4.telesco.pe/file/WZuFDGdXYJqAH9rcIkoCJ4I67vip_qMjHMJYqurfiv2kKiHvw-t5uDkVsIFcqHoMNY3OCApVf7klvtHAf3UEZnBIGVn8qTftlaCzYFcKDDGLdjbgNzANCUI8Ldd2NprZfCwjM2DTLLExgEEpXgkx4EoGkXhp8cXDfR3S5CGdr6K8-0GEOjOv_k7YyjhUkENs4Euk5l8kfCwGOdHIn0lecisAv822dLAEL18qcqoxRiK0v7IT6srGzNgc0jR8q8Igk0JTVJvWOIRUlvL-UV-95nufy9NSQgbPAWvnhMoABnTeQQDvI_X_0uj5VY0YaTnVfIV-_Lr009ekuHQBF9Cqpg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/NA8EyOuWYuQ8Sew0sN4TyWJ_9W06rbT2fwgVMbpvRtYzw5BHo5HFX0lNNzSneBz_V3jlrj2IZKSEcn_sKmL4z4rhJJkiigUvol5coRogO4JBKHP23I8DQ3COfigCzmF4JDHfYy2_psXRqzQpmDsENcjHyYUqWYDo1rgrJnKUnLVGvr0Q2smphJXmpj_Db9rhbbEPFFrqv9O2fTgzuFItLuMPXSA4PoNixa3Ncmpfat7I3NUKrNb5X74fqnW4YJHO0QsZmn7W99BXF6vamUfixkZG3cNeLBf7-wYbKERzh3nDKISuv8MFR_c3WkcxM6hh44E1-LjjC_ImZYETI04rAA.jpg",
       "posted_at": "2026-12-25T18:35:33+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-26T16:50:44.643Z",
@@ -3360,23 +3377,6 @@
         {
           "at": "2026-12-25T20:45:51.603Z",
           "price": 403.18
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GERONI MARS PLUS",
-      "url": "https://www.amazon.com.tr/dp/B0DM6DJJS6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 6073.18,
-      "image_url": "https://cdn4.telesco.pe/file/j-rpClBu4he1ZowNqlq28TkgXkqjP_5hOTTI45vJBiaKghkMVYDowoyRc7mrMyjgwsgbMGJIErwMbExnN6mCfbczlVphr69ufXKLHQ1oce8_MKWDGkLb1waFODkeVRPeePCY6bo7unpT9MYVElVLLQSWPR8yDk2yBvPE8dWEt3nkrHopRWIKCGrFhflYgOuWz2OvUjR1h1kvTbOqTYLTBKojZOFxeu1lrRlgRKzJPMDswstV4zobrBUQE-SNnzNXJiBUB9kkjZTTUIX_Qw1zdAcFOLrEeUvZnBsud1lN_6DpIrpaTPIcHe_1DD9OwAF_zqDeie23moTh3RmhenREFw.jpg",
-      "posted_at": "2026-12-25T20:42:44+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:45:48.589Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:45:51.603Z",
-          "price": 6073.18
         }
       ]
     }
