@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-26T06:35:42.436Z",
+  "updated_at": "2026-12-26T06:40:51.976Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Coverzone Aquatech 60W Çok Fonksiyonlu Veri Kablo Seti",
+      "url": "https://www.amazon.com.tr/dp/B0H9RX29ZR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 135,
+      "image_url": "https://cdn4.telesco.pe/file/qeQwj9LdGz8MS9KY-FPvgTG0fS38c0IzDT8U6jdJTslNdWlnM5QKeR2XNMjPTrD5jO1_GXhMRqVbmpxa7jdiZXMiJUh5AEW2oK2JnD_o6YAYQ2gCi7a31t6dOu0IUhn7erBLi9SqhbqP2P__KXADhKCBmlHmyiE_s98KCiXa56JaYGoQhCrE70sj5qeD8Q9VNl_rJBxS0H1IUohNBIiPFQTNuFbqbM411sdBKgT6ghTdIHftvia6ByjEZP-T4QqIKgNKI1i1mJJERgqwDfSe0aa0FIlOm51C0-O4itfYpkp-oczbwbqC4ljY7gogB0v9OYu3js94wVD5-0AY8Mi1-Q.jpg",
+      "posted_at": "2026-12-25T13:25:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T06:40:45.678Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T06:40:51.971Z",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bestway Coolmount 68086 2 Kişilik Çadır",
+      "url": "https://yakaladin.com/firsat.php?id=20261225155809-9d3adc48",
+      "price": 1099,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225155809-9d3adc48-k.jpg",
+      "posted_at": "2026-12-25T15:58:09+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T06:40:41.781Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T06:40:51.971Z",
+          "price": 1099
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Classic Legendary Vakumlu Çelik Termos",
@@ -3367,40 +3401,6 @@
         {
           "at": "2026-12-25T14:01:21.923Z",
           "price": 677
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Reebok Speed Reflect 3.2 Kadın Günlük Spor Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261225165715-3fb3b788",
-      "price": 1040,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225165715-3fb3b788-k.jpg",
-      "posted_at": "2026-12-25T16:57:15+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:01:11.742Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:01:21.923Z",
-          "price": 1040
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JPSTMARCO SUNNY CHINO SN Pantolon Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CBSQMZ4R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1079.2,
-      "image_url": "https://cdn4.telesco.pe/file/m_boPPuF8QlDsfTyLGtkxD2KsOt1L_q5rsv3moaX6l4LRa1T1hkaJ6ra3HilbhvHa9xRY1qdMbiTv7uGA--SYz96qpujglgjziINPdQP8nSQk52iLMxCBg2INqkn0fw144_23doxQVzt_TTrGMb5IFjg-sWSDRakTj9fHyduNOqy6rBDnI3pWyDa-YBp3LF3Z2HAPvfC0s376K9pW5VQb5YO8E8AjmJV2hoYNNblF3m4vxEzJPxaYcqZKtlIQqYbkQXWGsl9HasaDShhuGH5xqjPxXdAJZP-7RxAplywKBPBmWng_tuFyQMfKb1ggKVaF9t7vcbVDdRw61cTErPWXQ.jpg",
-      "posted_at": "2026-12-25T13:39:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T13:40:47.350Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T13:40:50.358Z",
-          "price": 1079.2
         }
       ]
     }
