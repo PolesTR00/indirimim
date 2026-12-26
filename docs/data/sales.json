@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-26T16:06:29.881Z",
+ "updated_at": "2026-12-26T16:41:53.541Z",
  "pp_at": null,
  "steam_at": "2026-12-26T15:11:30.314Z",
- "live_at": "2026-12-26T14:36:38.236Z",
+ "live_at": "2026-12-26T16:41:49.415Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -150,27 +150,27 @@
    ]
   },
   {
-   "id": "epic-free-deathloop",
+   "id": "epic-free-unbeatable-e0ea49",
    "store": "Epic Games",
    "kind": "free",
-   "title": "Ücretsiz: DEATHLOOP",
-   "start": "2026-12-25",
-   "end": "2026-12-26",
+   "title": "Ücretsiz: UNBEATABLE",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
    "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/deathloop",
-   "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+   "url": "https://store.epicgames.com/tr/p/unbeatable-e0ea49",
+   "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
    "src": "live",
    "regions": [
     "ALL"
    ]
   },
   {
-   "id": "epic-free-a8e2ea044b3940f5ac72d4a6b287f3b4",
+   "id": "epic-free-c44e9c5a41fd409baca8acb28887ecd8",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "start": "2026-12-27",
+   "end": "2026-12-28",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -184,7 +184,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
