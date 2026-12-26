@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T08:25:46.624Z",
+  "updated_at": "2026-12-26T08:26:57.349Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
+      "url": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 249,
+      "image_url": "https://cdn4.telesco.pe/file/FeqDy2d5dwha9hR_RsHK8VP6Xayh9ieaAQGLHmyH6-RUGawBzd43Mg1iapdDBVSDQ865AjBEl4G0gfJPQQ3R6OAfl82Lo9sIdM2_aXqvdk9KNbszaJLaqzVLFTD6I2ajTkQyC5R5byGKU_tTcn3wq6LGoeyl6DE_CGqMhmE8tZMxNJliac896DY1Hfv9g4daC8wodmwbMHUAzNNgafNW1eYYuqfdSwuMVnRRgtAbpi18hxi8yh7MNlUjT_zHbJCckvpK0F2d9wYlMnU7wBZ1tM5bRZKZ35GDLdp-hwxOhdwbzNOj-0luU5l9uDKiyYIyukfg1mXbuQpwPGHDegHRuw.jpg",
+      "posted_at": "2026-12-26T08:26:02+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T08:26:51.056Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:26:57.344Z",
+          "price": 249
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Tefal FV9844 Ultimate Pure 60 Gr Sürekli ve 250 Gr Şok…",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-25T14:31:09.175Z",
           "price": 258
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Çaykur Tomurcuk Çay 200 Gr 9'lu Set",
-      "url": "https://yakaladin.com/firsat.php?id=20261224174304-f994559c",
-      "price": 850,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224174304-f994559c-k.jpg",
-      "posted_at": "2026-12-24T17:43:04+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:21:15.211Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:21:25.329Z",
-          "price": 850
         }
       ]
     }
