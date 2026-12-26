@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-26T08:31:12.020Z",
+  "updated_at": "2026-12-26T08:35:54.534Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261226113255-a797ccc2",
+      "price": 249,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226113255-a797ccc2-k.jpg",
+      "posted_at": "2026-12-26T11:32:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T08:35:44.492Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:35:54.527Z",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Robeve 450ML Bebek Mama Saklama Termosu",
+      "url": "https://yakaladin.com/firsat.php?id=20261226113117-d6a6b172",
+      "price": 590,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226113117-d6a6b172-k.jpg",
+      "posted_at": "2026-12-26T11:31:17+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T08:35:44.492Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:35:54.527Z",
+          "price": 590
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
@@ -1938,7 +1972,7 @@
       "title": "Şişme Mont Dik Yaka Fermuarlı Parlak Dokulu",
       "url": "https://www.amazon.com.tr/dp/B0CC6CMCTJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 452.93,
-      "image_url": "https://cdn4.telesco.pe/file/cFwjwSvBRjLgtwHMttqu1T6oTut1pBeoJccbFqexRyxvN9cauSvstVVPsrwJQ7sro8-Qgvdb1oY7BwlhDZzh0_Qqbf3tUOEJ6UhSra8wqfUB3aXSbRjpcSq_O-9Fhultdel8JEfw8r_g9Tsl24HyQOYOgbqFkVYKPqTeULS770wN92DFiCHeLa1bxDxfIrYKosdHhevFq8djqZdI9T_rvcXQat43npz9yElXOWeRJhucx9lgIBDkkYiyLhNvA2NNLSSIP2Zh_UHfoItdGqcnC6UwhnEtDNWY3H2d1Gw6UPJon_eB1b4Sy_LXf1z4_f4G24LSkcwenVBoBKW82CKHaQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/vyZ8qCEpkHIyBcpfhO4MzI-mv1E-ECoaShFlnyeP_1mJ1nqlq-riATv06lJpZFI3Rk1s8P3bDlgRTVjHb2GD8HrgEwsvq9XUHs3khR84TOkutz0BLwwqn4puTpZ7DjK6xZgO6onRWQ6UzaQf14fd53pxcUYlcaCMOXwJ7YkkoAR5FwvibEVGwGVA8b98K2UKQCMKq_KQmg4OGLg25kQqzcpEOZ2UJhwdJqj07Aj0Y6a9YuHTXeQzZLx3MeRb6EA0ks8GZ9O1TVS9OiEfJW9ys968MPD8_lkK8rYDIDwiajOZG4vERK70_MHf23ooj9q_u1aipmynNkEN7XelW2FTHA.jpg",
       "posted_at": "2026-12-25T20:29:47+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-25T20:31:03.920Z",
@@ -3372,35 +3406,6 @@
         {
           "at": "2026-12-25T14:45:55.694Z",
           "price": 999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Ürünlerinde YILDIZ300 Kodu 900 TL ve Üzeri…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225172758-ea18b691",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225172758-ea18b691-k.jpg",
-      "posted_at": "2026-12-25T17:27:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:30:59.199Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Madame Coco Eze 2'li Banyo Paspası",
-      "url": "https://yakaladin.com/firsat.php?id=20261225172539-abb8a304",
-      "price": 258,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225172539-abb8a304-k.jpg",
-      "posted_at": "2026-12-25T17:25:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:30:59.199Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:31:09.175Z",
-          "price": 258
         }
       ]
     }
