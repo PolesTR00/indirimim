@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-26T09:40:57.930Z",
+  "updated_at": "2026-12-26T09:45:51.233Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Mini Gofrik Sütlü * Antep Fıstıklı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261226124203-90dcdf3c",
+      "price": 122,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226124203-90dcdf3c-k.jpg",
+      "posted_at": "2026-12-26T12:42:03+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T09:45:41.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T09:45:51.227Z",
+          "price": 122
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Lavi Bitter Çilek Dolgulu Çikolata 300G",
+      "url": "https://yakaladin.com/firsat.php?id=20261226124110-df644756",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226124110-df644756-k.jpg",
+      "posted_at": "2026-12-26T12:41:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T09:45:41.071Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Çaykur Rize Turist Çay 1000 gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261225192139-bc97d59f",
+      "price": 330,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225192139-bc97d59f-k.jpg",
+      "posted_at": "2026-12-25T19:21:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T09:45:41.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T09:45:51.227Z",
+          "price": 330
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası Mini Gofrik Sütlü 12,5g * 10 adet Antep…",
@@ -3343,52 +3389,6 @@
         {
           "at": "2026-12-25T16:34:21.185Z",
           "price": 947
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "İlbay's 9 Adet Mikrofiber Temizlik Bezi 40x60 CM",
-      "url": "https://yakaladin.com/firsat.php?id=20261225193053-afb43a44",
-      "price": 346,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225193053-afb43a44-k.jpg",
-      "posted_at": "2026-12-25T19:30:53+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T16:30:56.499Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T16:31:06.490Z",
-          "price": 346
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Sleepy Bezlerde 2 Al 1 Öde Kampanyasına Ek Ürünlerin…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225192456-e9a29d98",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225192456-e9a29d98-k.jpg",
-      "posted_at": "2026-12-25T19:24:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T16:30:56.499Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ant Home Asimetrik Ayna",
-      "url": "https://yakaladin.com/firsat.php?id=20261225192250-35f05c60",
-      "price": 199,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225192250-35f05c60-k.jpg",
-      "posted_at": "2026-12-25T19:22:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T16:30:56.499Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T16:31:06.490Z",
-          "price": 199
         }
       ]
     }
