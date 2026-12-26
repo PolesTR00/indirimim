@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-26T09:53:41.899Z",
+  "updated_at": "2026-12-26T09:55:46.175Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
+      "url": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 899,
+      "image_url": "https://cdn4.telesco.pe/file/S0quYm9iSZR2d4y9KZIDkFMNxAg_XTcAhREpr7FDnDdQ3WsJYN9q9ZIgG8kRtpPYgHdjzvdmHCiGz0PsQpyNse3z8Uim5L-L_X_iOcmmaeIQvG1HoFuax3j4k229cLsJzPhiOBzqIz0LmIRuNXPb5iI9uJw7LRgxDTlKEyYt300PK60uw3HDRcQq-OSIAZEDPBx101tn6N0r-vSAmLzlZWBzP4kZ1QKFosS2IdHbruM83B78gqXxGb9B66UQjIwRUx7zga2jf10Nuk0122BjmGVV04srMf6n9A60uC1DPFMdjrtFWrI3Geub_l64tuqFSYmnV7BtC1LoGvTpqeVwrA.jpg",
+      "posted_at": "2026-12-26T09:53:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T09:55:39.926Z",
+      "coupon": {
+        "code": "KAHVE200",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-26T09:55:46.166Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "İlbay's 9 Adet Mikrofiber Temizlik Bezi 40x60 CM",
@@ -3367,23 +3387,6 @@
         {
           "at": "2026-12-25T16:35:45.759Z",
           "price": 3501.23
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Home And Garden Yüksek Basınçlı Yıkama…",
-      "url": "https://www.amazon.com.tr/dp/B086XYFJ3J?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1882,
-      "image_url": "https://cdn4.telesco.pe/file/AGlkKLtr2FRhdvIqfjH5yJEYEed3Ia9rRC4SctlQeB61scTP9OEDGjdVcFn4dt645WvD4H7CGQ-VwBKuHENYf5fAPigREjy5ONoWhkTc0UrwL4GiP1gmAXq-R29jWPNAeIvKYpdh4C9wIteOAXQH6t9wrNXffrHpCblzaC_1_cjDZ06QzZJiRtpovRTfDX5hn9cKoqW3I5ybqae4mU18Q4VzDSer9TMSebRAnsoj_9uuJ4VTdelnY-C7dZG3mwgP5iwkJSOoRIn6zO0XJfx2akgDDg5yMwXRfD_vkOLHHcb1ROkxvCJetIVcbuk5zw0H4lJzWuJSVrGAT0--Y26xFQ.jpg",
-      "posted_at": "2026-12-24T18:58:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T16:35:39.417Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T16:35:45.759Z",
-          "price": 1882
         }
       ]
     }
