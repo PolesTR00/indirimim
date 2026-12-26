@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T21:12:53.118Z",
+  "updated_at": "2026-12-26T21:15:51.542Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Okyanus Home Yapışkanlı Safir Beyaz 5'li Banyo Seti",
+      "url": "https://ty.gl/hxqydw0hbry54",
+      "price": 99,
+      "image_url": "https://cdn4.telesco.pe/file/Ksts6v47H35ZMv9QRnB8stFieujcblD22RZZFOMLTDBMC1oyE7MMUtqYSMzvCbEFGFIr1IvpzbCJOyhSS4GqtTUtpMVADtfdUmQuHA3Cr5nZaHGnfHsjoFbK7PleDv55dAevSq7kv8rVc4WyTt3st1-HydW2nZg1pMUwXyH2_BznH999pNQOTXYYOgzokw-cu7ZIboFp4Dm5PQjQe9J5e1vzbvLxPg-FtiBw_MqACOMIasmgdK5R9WkVHOvnP3BRzEImTBWxyeNjO-RI8SyzoJSElsjN_GJSGUmtvgZy-3ikTRDbuRBHkh6M9gEaLslkv4xRlozxYNrUlHcDNjr5Eg.jpg",
+      "posted_at": "2026-12-26T21:12:48+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T21:15:45.284Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T21:15:51.536Z",
+          "price": 99
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bosch Lokma Takımı 14 Parça",
@@ -3360,23 +3377,6 @@
         {
           "at": "2026-12-25T21:05:54.000Z",
           "price": 2503.58
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Kutu Mendil Beyaz 50'li",
-      "url": "https://www.amazon.com.tr/dp/B00H4YV63A?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 101.95,
-      "image_url": "https://cdn4.telesco.pe/file/gF1-kjnHzR6F7Qt46rCzax6MVj_jkwfPmSVk0hbuST6lMAXOK8e3HlHzWvnBU8RImHdV8aOB4ieFAr3wUUNb71pGW0p-E-g0ESJuwEqE41bvgeg0jfvnfVVq5YJ2gOse1AnN8_ci2_9JxxHIRGrorL03Qq74V1zWFljEhorUlinvNKGEX7m0EYF7KZuNawlmvXxZWqOW7J2rw7K_srtkTzj1hf-L3oSgla73QwuuMe6yWI6aW-obzamFbVtE5I2u2oK_5GjAiFl00SB5IkKQZx_kw78jhPmJcwuO6PVDZeznmR-lOSCTQElwxc8KYuin_nYN6ETPxyRdKAr0X5Yvpg.jpg",
-      "posted_at": "2026-12-25T21:03:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T21:05:50.987Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:05:54.000Z",
-          "price": 101.95
         }
       ]
     }
