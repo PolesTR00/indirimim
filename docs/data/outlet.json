@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:14:48.296Z",
+  "updated_at": "2026-12-26T17:25:00.021Z",
   "products": [
     {
       "store": "troy",
@@ -118,8 +118,8 @@
       "url": "https://www.troyestore.com/magsafe-ozellikli-beats-iphone-16-pro-kilifi-zirve-tasi_216349",
       "price": 1799,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mcfm4lla-magsafe-ozellikli-beats-iphone-16-pro-kilifi-zirve-tasi-638621739901725090.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
