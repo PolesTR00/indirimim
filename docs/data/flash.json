@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T19:31:13.543Z",
+  "updated_at": "2026-12-26T19:35:51.497Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bosch Lokma Takımı 14 Parça",
+      "url": "https://yakaladin.com/firsat.php?id=20261226223507-a114b2f3",
+      "price": 795,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226223507-a114b2f3-k.jpg",
+      "posted_at": "2026-12-26T22:35:07+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T19:35:41.044Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T19:35:51.489Z",
+          "price": 795
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Komili Natürel Sızma Zeytinyağı 3 It Yumuşak",
@@ -3360,23 +3377,6 @@
         {
           "at": "2026-12-25T21:05:54.000Z",
           "price": 101.95
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Sammy Erkek Gri Eşofman Altı",
-      "url": "https://app.hb.biz/B11kMestQqrB",
-      "price": 629,
-      "image_url": "https://cdn4.telesco.pe/file/KQR-qqG8khKTnGUuewhGPU_3LmcGyBGGLrJV_sWTBocQK62vvOTpQIHdafNmZg5eQkaQuIpxhLzdCbJD2MsR9AYWeokPZyZa2tDAP_-H6B_o-04ceBryNXDjq-NaSr0HCbDKlf-qGEzazPt8Tkqxw9NmER91W2KafFGpenBe-pobgito0PRTYsz8JxHQ0gdDo_kDY0Qqb2Kn9zZDJObyugEaPD80brHntIdtADo9M_UdrrySkzmf6x86WyeXdC8sSizYgghPv7XuJsTVB--komwlaguyGtstSrFd-PXydNb62127toeNp-jlpUw78VLQ-mXIrjQqBoLTmJwvr0saZQ.jpg",
-      "posted_at": "2026-12-25T20:56:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T21:01:13.812Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:01:16.826Z",
-          "price": 629
         }
       ]
     }
