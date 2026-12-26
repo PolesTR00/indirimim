@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T23:45:51.163Z",
+  "updated_at": "2026-12-26T23:47:48.591Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
+      "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
+      "price": 80,
+      "image_url": "https://m.media-amazon.com/images/I/610hNIvZynL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-26T23:47:48.591Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T23:47:48.591Z",
+          "price": 80
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "M&A Özaltın Yumuşak Esnek Ayarlanabilir Vücut Çorabı",
@@ -3289,23 +3306,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 598
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Secret Of Love Winter Collection 4'Lü Çubuklu Oda…",
-      "url": "https://onual.com/urun/secret-of-love-winter-collection-4-lu-cubuklu-oda-kokusu-seti-4-x-100-ml-kis-seti-yilbasi-ozel-seri-p-3783219",
-      "price": 284,
-      "image_url": "https://cdn.dsmcdn.com/ty2047/prod/QC_ENRICHMENT/20261205/13/52ec6b26-325b-3e2a-bf73-70cac06e5a85/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 284
         }
       ]
     },
