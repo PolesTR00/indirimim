@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T09:05:46.726Z",
+  "updated_at": "2026-12-26T09:11:04.147Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Einhell Professional Akülü Darbeli Somun Sıkma IMPAXXO…",
+      "url": "https://yakaladin.com/firsat.php?id=20261226120831-a524e5fb",
+      "price": 3599,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226120831-a524e5fb-k.jpg",
+      "posted_at": "2026-12-26T12:08:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T09:10:53.628Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T09:11:04.140Z",
+          "price": 3599
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Columbıa Css18-102 Erkek Kol Saati Gri",
@@ -3379,23 +3396,6 @@
         {
           "at": "2026-12-25T15:40:51.880Z",
           "price": 1800
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0CNTW8B7M?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1193.65,
-      "image_url": "https://cdn4.telesco.pe/file/NEAzdNpyzVzG7OAz5-WsMWQ-mzwPUsbrmQ5gcMZ1PzyHdn0hcFlKC_TmayNjbBSYpwkxGW9QlwvN3PNtLC59hwE1Iu5wQwJZCYMW7qh4n--iHNlNltom39e9TvO0dCUYDqOMMOo7JLtDuSl2v3mxJpHh2_PMU9Bexoopw4EUxaDUsKWZnj1sq3kJWkapuxwZ5fiO9jO88eoThB1NbzV50m35_3KFs1gxYMwwuT4RmNFvVNeqH7dd9q2bDMEuXRqWsutFL38WGACBhy5540kOgYikZxYUbLpyw7R-KAAx-cKIkwasCY3TV4LEIUTv1eQhsr74kDPjaf98stdtBlxSxw.jpg",
-      "posted_at": "2026-12-25T15:30:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T15:35:40.528Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T15:35:43.536Z",
-          "price": 1193.65
         }
       ]
     }
