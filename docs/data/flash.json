@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T10:35:54.147Z",
+  "updated_at": "2026-12-26T10:40:51.430Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Arnica Tostit Maxi İnox Granit Izgaralı Tost Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B07BNT9BF6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2840,
+      "image_url": "https://cdn4.telesco.pe/file/hSz29JQXHkgY4aqOAi5VHrjCv1QxG9LQ6HirZKKOZgCOeoeHL3Rej9XHK_pUr479MibladNKU8Cr_3jpaVbv29RHFiGdabBqZh6dd0rJtjMhCPjwp0aks9PaQWWsGvdmTurzwB3R2iBK2s_U2J_fkA6xiGpTNdofkLjCIf4BjWg1uslfxF08yyvqBW7l0Z6ot3EA14cPGQ8HxJIwD4u_PwbrifkRQui3BtO4bltsTPM4DOL2oMtpspAHyJzwF26Ge6VDi9MoW1WpiG87yagMFMD4HG-WljuJZjZJo_MKYyICYGGo19162lo0ZNlRi0mnsX568vHAMeZCL3DGmd5jHQ.jpg",
+      "posted_at": "2026-12-26T10:35:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T10:40:48.408Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T10:40:51.423Z",
+          "price": 2840
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Arnica GH21480 Diamond Blender Set",
@@ -3377,18 +3394,6 @@
           "price": 66
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mango Ürünlerinde %50'ye Varan Kış İndirimleri Başladı",
-      "url": "https://yakaladin.com/firsat.php?id=20261224230438-ccf93d34",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224230438-ccf93d34-k.jpg",
-      "posted_at": "2026-12-24T23:04:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T16:50:43.456Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
