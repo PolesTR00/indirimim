@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T06:45:52.626Z",
+  "updated_at": "2026-12-26T06:50:56.625Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Madame Coco Sheep Banyo Paspasi",
+      "url": "https://yakaladin.com/firsat.php?id=20261225170143-a9f7a077",
+      "price": 329,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225170143-a9f7a077-k.jpg",
+      "posted_at": "2026-12-25T17:01:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T06:50:46.512Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T06:50:56.617Z",
+          "price": 329
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altinyıldız Classics Unisex 2' li Paket Standart Fit…",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-25T14:10:51.287Z",
           "price": 3374
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robeve 3.3 Litre Ultrasonik Buhar Makinesi Beyaz Hava…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225170705-f17a84e2",
-      "price": 487,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225170705-f17a84e2-k.jpg",
-      "posted_at": "2026-12-25T17:07:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:10:40.997Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:10:51.287Z",
-          "price": 487
         }
       ]
     }
