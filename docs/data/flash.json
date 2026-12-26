@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T08:20:52.822Z",
+  "updated_at": "2026-12-26T08:25:46.624Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal FV9844 Ultimate Pure 60 Gr Sürekli ve 250 Gr Şok…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225171816-d3ad5c82",
+      "price": 2776,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225171816-d3ad5c82-k.jpg",
+      "posted_at": "2026-12-25T17:18:16+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T08:25:36.135Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T08:25:46.619Z",
+          "price": 2776
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kazak Ürünlerinde Tüm İndirimlere Ek",
@@ -3384,23 +3401,6 @@
         {
           "at": "2026-12-25T14:21:25.329Z",
           "price": 850
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Komili Ayçiçek Yağı Pet Şişe 1 Lt",
-      "url": "https://yakaladin.com/firsat.php?id=20261224173922-819eed5a",
-      "price": 114,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224173922-819eed5a-k.jpg",
-      "posted_at": "2026-12-24T17:39:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T14:21:15.211Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T14:21:25.329Z",
-          "price": 114
         }
       ]
     }
