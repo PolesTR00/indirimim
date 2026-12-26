@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T09:31:11.451Z",
+  "updated_at": "2026-12-26T09:35:43.958Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Suwen Elegant Sprinkle Spacer Dantelli Balkonet Sütyen",
+      "url": "https://app.hb.biz/LRSyFKcM6yH6",
+      "price": 199,
+      "image_url": "https://cdn4.telesco.pe/file/uIz_KoSppIQ9kucGT12t8OkkkkZ_RwvcXUxUwNMX4OXeRP9WZizDz6E53V1hU6Xyj7XETtmQadBiVbeIWNYAkMoWBmzsZiMwNL8cR6MIFQA1ThwsGJlB5D9tICcXwN7a94eOzwP8uNMgcQUAD3xo9h1FOd94I6dBzQySQrgnP6jiipUIwikvgtMj76Jek1SIzuZ4JLjecmlcl-68ONEhSzlk6m4IlH183GyCR61Y1Xsh1ayj6oJrIujw8f2OTxI9Ql0Ni3OvC6K02pskm1Y1OXjzHf7hfDhuETOc7VGGMfhc7om0jHIAocofNkvofzwVG7DKcSntxR5ni1Q1KLZXpA.jpg",
+      "posted_at": "2026-12-26T09:33:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T09:35:40.939Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T09:35:43.951Z",
+          "price": 199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO VIDIYO Punk Pirate BeatBox 43103 Yapım Seti",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-25T16:31:06.490Z",
           "price": 330
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tutku 6'lı Klasik Askılı Erkek Atlet %100 Pamuk",
-      "url": "https://yakaladin.com/firsat.php?id=20261224204359-d2026eb2",
-      "price": 62,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261224204359-d2026eb2-k.jpg",
-      "posted_at": "2026-12-24T20:43:59+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T15:50:41.012Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T15:50:51.018Z",
-          "price": 62
         }
       ]
     }
