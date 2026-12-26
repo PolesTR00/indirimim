@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T10:55:42.157Z",
+  "updated_at": "2026-12-26T11:01:24.748Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Coca-Cola Orijinal Tat Kutu 6x250 ml",
+      "url": "https://www.amazon.com.tr/dp/B08YBP79H3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29,
+      "image_url": "https://cdn4.telesco.pe/file/teC8c_WMsb-rmfL1vt0EpabBQGfa__WmvuCfB1wZrU8vO-LSc2m6YP7GR3R8OcvO2qaWbAiriJ3SNOzjFZPZCjl5Ep39jmMfqsipIFMi01Qzgnuc22Xm04WEy5HXizF0V07SOoNsXDDmHE_bo1tx4uTEfrVQV3alLAJkkyXI6RlYcu1uGG4b0hZD_G4yDrIGRd51lDG8uRtXnAZdUCiT6LMrHXpHm4F5OrTE5JCq4c9BmA4wtplPQ-zCXkI4BhJ_iYfLFl68vfuaCKF7zNvtB9G_xApwUkSox4KG6cxyytYuQwRxHfmLHBBuVnA_YUgLHErxD5NtxKZ5bppcaozcWw.jpg",
+      "posted_at": "2026-12-26T10:55:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T11:01:18.380Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T11:01:24.743Z",
+          "price": 29
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Badem Ezmeli Hi Protein Bar 45gr X 12 Adet",
@@ -3372,23 +3389,6 @@
         {
           "at": "2026-12-25T17:10:51.323Z",
           "price": 97.75
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nivea Fresh Power Sprey Deodorant Erkek",
-      "url": "https://www.amazon.com.tr/dp/B07JLNR47V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 98.6,
-      "image_url": "https://cdn4.telesco.pe/file/NFKBGZWuTSjhvt9l61JmCqXN0kNKfKoqVKZE9Wzb5omrrnlfN27Hf4oO18B9S_v5gIdDbLQvk5BtgOf8blhvPtI3uxwkMlbXp1qURJmjmW1bGdwEiKBoSfdcRIQvb4eLYLstBAw6pH4BcJTEKZjY_PwautBeBuSgXklVnED8tZ0ZV34M__t-6FiXTyckmQeh15tszzfUB88dZ8TNKfVXBcUBiCAXbBa0jF34bZzqWMHXBKjXf2ALexObX23AAm_gcYLCWnA1HdRExnrf9WrdrxdVuMQ_CfF7Q8QKaIx5c9He3nDE7_W--BNsOfH2v5I_I9LLPaH_4OeTX0Uv_Su0mA.jpg",
-      "posted_at": "2026-12-25T17:09:22+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T17:10:48.308Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T17:10:51.323Z",
-          "price": 98.6
         }
       ]
     }
