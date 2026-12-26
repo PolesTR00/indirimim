@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-26T17:40:52.516Z",
+  "updated_at": "2026-12-26T17:45:53.623Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Petito Bol Sütlü Kremalı Sade Kakaolu Gofret 26 g…",
+      "url": "https://www.amazon.com.tr/dp/B093L7B341?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 200,
+      "image_url": "https://cdn4.telesco.pe/file/O_O4oAI4UJUiL8t6FJSIP4bK6IjYcZsO8sLztOxzvRdpM3n7l-QDI9Bya7ymS9sY-3wtkwJqiK5qgM3cRqYVVx4U7lM-vb1300O1PoKENnx1jaRVcROTu48p1Dqssgfbh8vh5Kku2sMA8IkdH7KjZEWGngI9R83Jiozb5IBf11xdMOQPKr-ZiwHH8nH03ifXpLV7NK7FJAtsDW2wnP30x1R0FTzHh3W6R24zDymX1F8Wmw_hNW9371cnssH0mA68R-LgmkPQKx9W7pcDCbRbKdeaTAkTMi2m4z1yxsA_itZuKs91y1HTQaWvqInIIfxYxBj6UZxw18HvjgyMxRBkhA.jpg",
+      "posted_at": "2026-12-26T17:43:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T17:45:47.259Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T17:45:53.617Z",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Papia Inova Kağıt Havlu 8 Rulo",
+      "url": "https://yakaladin.com/firsat.php?id=20261226204449-a1d07698",
+      "price": 95,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226204449-a1d07698-k.jpg",
+      "posted_at": "2026-12-26T20:44:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T17:45:43.478Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T17:45:53.617Z",
+          "price": 95
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame Airstyle Pro Saç Şekillendirme Seti Gold",
+      "url": "https://yakaladin.com/firsat.php?id=20261226204246-2afa25ce",
+      "price": 11379,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226204246-2afa25ce-k.jpg",
+      "posted_at": "2026-12-26T20:42:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T17:45:43.478Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T17:45:53.617Z",
+          "price": 11379
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Newish Polo Erkek Deri Portföy Clutch Traş Kozmetik…",
@@ -3329,57 +3380,6 @@
         {
           "at": "2026-12-25T20:45:51.603Z",
           "price": 3899
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Gale Sırt Çantası",
-      "url": "https://app.hb.biz/NAKWvAwBcGvq",
-      "price": 524,
-      "image_url": "https://cdn4.telesco.pe/file/C5ZHtAJp-eIBcs5KEWkJMZVJr3rpOe8OzijiopI-uFA3dm_PJXrKVr8VkvTzruvuyCO4hSdvg-ZBv7CB0V6yEn_ODzFBY0WBJ9imGvDHOZVnA4LVe1nMMkK6tmlv8qZynFG49NUqvli5Jy4WpGJM9iykSw-jy1L76Z0o81Ouo_v0ZvcDu-7FQhWNVkyLaBxIQIolMbbFlV44qiZe6WZzXZLurHRbW6dHMtpzAQhfE0mJ0mIuWKWhgRBNDJ5KPwN0aK-C0iV3OnPSTJWxfIc_NUMQFYr5Jnc5yxDzVW1Ppvqlg56lRF6sfU6v_40ZDNRJL_ssl9Oi9n3PbPu0eX31gg.jpg",
-      "posted_at": "2026-12-25T20:27:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:31:03.920Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:31:06.934Z",
-          "price": 524
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Tomson 26 Ayakkabı",
-      "url": "https://app.hb.biz/tHGK1eOeHPxK",
-      "price": 604,
-      "image_url": "https://cdn4.telesco.pe/file/AVyCtCjuODsG4I0QzUvDeoA84l2qaviUclDR0Xat3tAPBkBHsKP4Bjyv9WBlLOkCMS9ntnS7qDWVFb4qZi9tmzZgl-_-IFz_Kz5CoWWyUIqjfmg9-p0s531CCewzKivXR8CpXjuXbwb_BH_8lvZuTg6j1sMAXhK7rrWoJA4V9il7qrWty0xNrW5k61e5ooxZjk9yXqOAfyU_NIqaucWpKjmJLqqb28LoZ_Q2TYbgFPndNQ8PM5AEFlyh3RFbl1byTBcpeEKBy3Sz9UtP3C0_eYiyuS4hnra4I5oMlzVwWQ4M0gE7kuiCcYkmFV4OEDxh_WW-tMo6A6XTK0h1_r-U-g.jpg",
-      "posted_at": "2026-12-25T20:28:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:31:03.920Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:31:06.934Z",
-          "price": 604
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Wrangler W12S Texas 360 Pantolon Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CPCS7V82?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 724.76,
-      "image_url": "https://cdn4.telesco.pe/file/Lyrx0iWkNwObg0db6o5taTm2jL0B8raFdCuDQIwo0009aNje2UFwk8pKR4mN8MUlJE3orJLON6W2cO5UWMAsf-mZYmKfvXjSCMU19Q56wTUFc4a27-RC9O1UUCOmdCZjw2t13_MbT3e6wDr2dDjvRv9-wEyoJREzF21dDasNQT1U8xuX4zlX4h35V5lxAhlbRmfQxWzBY3u9muLtYuBGkbL8yQiSUF7xXCcWv3iObZI79vLVva4n-OtaeTG7BecEdEqw3KynnRpfZmWMN-PYJZEVHSxbItsOf8sF4uOCtxPg5amTZXISGh7hSvyXIKoG0zLJCJiqTkzDA-m3x7uN5A.jpg",
-      "posted_at": "2026-12-25T20:29:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T20:31:03.920Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T20:31:06.934Z",
-          "price": 724.76
         }
       ]
     }
