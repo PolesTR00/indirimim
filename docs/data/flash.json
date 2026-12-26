@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T11:35:45.103Z",
+  "updated_at": "2026-12-26T11:39:00.138Z",
   "deals": [
+    {
+      "store": "firsatz",
+      "title": "Coca-Cola Orijinal Tat Kutu 6x250 ml",
+      "url": "https://www.amazon.com.tr/dp/B08YBP79H3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 175,
+      "image_url": "https://cdn4.telesco.pe/file/UD0nTtMeqUhvIWOi6l1pnFf2DUA-PHFh5pV6nUD7Jzge2H6Avwy8Fej8Sfkk9RBCc1ww3hz2OSJ8jwe3ocwjKw0mHrqogJzmNsi955EPwKLoHSiMRDnjyDoMQka49lqyznf2w0stxufGSWrrFBcV1DobNKQU1dq_elyhpP1xABha4KTnFhTaeVbjumHKQiwS4FKIqgsrYZgiE1hMDxi5dCtwfIHRKfH-x_G8YJ8uNbSRc1lV57MmRQmueqzHjO7AbXvpYxILwvzve_aSlqP9ch9Sy0YmtPLo3-IvxY3VKjJCVCMF6ZJ-KdicuMokU-c7KBbE6lQu70YjvIYBr5Dw2w.jpg",
+      "posted_at": "2026-12-26T11:37:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T11:38:57.126Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T11:39:00.134Z",
+          "price": 175
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour UA W Charged Bandit TR 3 SneakerKadın",
@@ -3366,26 +3383,6 @@
         {
           "at": "2026-12-25T17:31:11.053Z",
           "price": 386
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hot Wheels 1806 Sinerjim 5'li Araba Seti +3 Yaş İçin…",
-      "url": "https://app.hb.biz/poM1dePOZL8m",
-      "price": 461,
-      "image_url": "https://cdn4.telesco.pe/file/b4kGLgawdRa94Dk2FzYXXrRcoJHd4QECprZajcQBfbes1KZSpDDSnhiDjty497ZKj9hhz4ApSZWDaiBN3C04NvwxQTEG7XAiBl3gV0ScDER7AU7T704fDZvUvXfEfydmvM8_dCEZokC8qvb8S8zxG78yVGHF7mAmUh_mGiwH09tEujjbmfGn9-27SDnyj3GEmTmN1nnTmVLZLR1L3E3fGQN90ROOWyiL5ACBzBaWePGz4oPeKo-hEJO1PhPr2T95c8vh6mX9O37uvwoh3xT1GvKXlvIhlJURm66IsTyHK5xq_OSOFMJ6QMt1RZ7cks9PNKTz12ysAtV07BwhXgxBzQ.jpg",
-      "posted_at": "2026-12-25T17:18:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T17:19:04.247Z",
-      "coupon": {
-        "code": "TOYS100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-25T17:19:07.255Z",
-          "price": 461
         }
       ]
     }
