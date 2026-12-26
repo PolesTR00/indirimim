@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T15:46:31.929Z",
+  "updated_at": "2026-12-26T15:50:54.740Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
+      "url": "https://www.amazon.com.tr/dp/B0827CFQK4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 190,
+      "image_url": "https://cdn4.telesco.pe/file/C5Jo0Kc8AINhFMHJSppJwKyQR3NjgemhSyU-1zlPsNoP3RXbUsf6xQzMZZXyXMhA86i0fhmaULCswn08Kd1WwuPoeS2-NEs212CCWZ3VQFzL0YYp6473jxgDz0OIS1Jc1wt-7m4gXv_xhREzD97AP5_HokJAXnz8YxWxl5uLsuZHj3K7C6U_iHsqEfksTcdNTGUNata8aesAMT5emw7YArYNAMdWt3TFtVXjKTss6AaEGyggyy_S4_Hlxw-Rj3VY5USlR9Fg1nPrzsJwVn2DyhOcVCwFJUYXHto5D7PDM3GitMYIkZCSbRpCpfSVbnv35KAN7MAqBJhBUXNbYmJPTQ.jpg",
+      "posted_at": "2026-12-26T15:47:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-26T15:50:51.717Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T15:50:54.732Z",
+          "price": 190
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Niyazibey Çiftliği Yarım Yağlı Taze Kaşar Peynir 1 kg…",
@@ -3370,18 +3387,6 @@
           "price": 1889.51
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Patiswiss Ürünlerinde 4 Al 2 Öde Kampanyası Başladı +…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225212008-370ece16",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225212008-370ece16-k.jpg",
-      "posted_at": "2026-12-25T21:20:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T18:20:40.551Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
