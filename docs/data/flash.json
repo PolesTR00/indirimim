@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-26T14:16:00.286Z",
+  "updated_at": "2026-12-26T14:20:53.844Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Marcus Koyu Antrasit Jean Pantolon",
+      "url": "https://yakaladin.com/firsat.php?id=20261226171722-ed542824",
+      "price": 600,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226171722-ed542824-k.jpg",
+      "posted_at": "2026-12-26T17:17:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T14:20:43.692Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T14:20:53.837Z",
+          "price": 600
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek",
+      "url": "https://yakaladin.com/firsat.php?id=20261226171641-a758f8b8",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226171641-a758f8b8-k.jpg",
+      "posted_at": "2026-12-26T17:16:41+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T14:20:43.692Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T14:20:53.837Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Marcus Koyu Antrasit Jean Pantolon",
@@ -3349,40 +3383,6 @@
         {
           "at": "2026-12-25T17:40:56.812Z",
           "price": 38
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
-      "url": "https://www.amazon.com.tr/dp/B09M7PQ82X?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 3835,
-      "image_url": "https://cdn4.telesco.pe/file/IblR2oXmcVKjUtyPHxtTca-30IO6O4MCzvHYiZ6T_BKqDo5ZwhVIUkBQIAwKkt9Xwk-pCQLnQmmvaS9XaFgWygtSm7a0UBDHRnTIK7QWu3XYngXccX1cA4btj4a_2zKB4CkBNiessLesgcP1PvfdO6JCOZ8bAdCvbBNZiapBPbUkRDuv-BGBihbTLdpyqV4Pi0HWxiSYTBj-m472ExD-v-OFhw_-YgaK5nHuokbf8eyBcshFHxeGokfLLM9KEctC61skYe1nGIOw5AQLrzVLaXI2xwqBCn_2ItTrJzXeYKZVqJ1A46AKv_nwwEpvNMp8JNpDR1-EtzIhYqn_Tn6ltQ.jpg",
-      "posted_at": "2026-12-25T17:30:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T17:36:01.111Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T17:36:04.121Z",
-          "price": 3835
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çikolatalı Gofret Mini",
-      "url": "https://www.amazon.com.tr/dp/B082RP3H8V?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39.93,
-      "image_url": "https://cdn4.telesco.pe/file/NtbSbRayejc9AsyQ099rm234TFJ4Jjqa6VmfPMgSNDKjvtSazIyXPDj5mqY46KfsyjDzE4XfmNERzqhd5Z2LK-cJOrLtJD4MY9aEKHUgKrqbLbMBdYX0JhF20t2Ot1SkIHDMIBgaemniBTLLK8Bzwv6N7yUwpg-N3N4e4VNwhzFxyIkLEGmEkQC3Yqe7LNFtsNcNNuXd4SzMEedHMJJ7iA_O0FXEWxmyngMHtNEUH1PCc76dGfaju_-zh3G5ivskGDhmS2Aio-C9DNPRuvXf22At6uyjZzQSr-RvRCVSLzMeE0E1HjS-21WO2Gi82_jFf7QAkbGtKmTNjmSyu-eeLw.jpg",
-      "posted_at": "2026-12-25T17:32:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T17:36:01.111Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T17:36:04.121Z",
-          "price": 39.93
         }
       ]
     }
