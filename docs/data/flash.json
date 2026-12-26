@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T10:06:22.078Z",
+  "updated_at": "2026-12-26T10:10:55.497Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Karcher Af 30 Hava Temizleme Makinesi HEPA 13 Filtre…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225194310-0536a6e8",
+      "price": 8579,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225194310-0536a6e8-k.jpg",
+      "posted_at": "2026-12-25T19:43:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T10:10:45.295Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T10:10:55.490Z",
+          "price": 8579
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Columbıa Css18-102 Erkek Kol Saati Gri",
@@ -3373,26 +3390,6 @@
         {
           "at": "2026-12-25T16:45:54.702Z",
           "price": 898
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Addis Ababa Coffee",
-      "url": "https://app.hb.biz/TnjE5Ar1W0EK",
-      "price": 352,
-      "image_url": "https://cdn4.telesco.pe/file/CKT7IX5Ib35t2-uioKQg0aQvk51DSvEWcAeZnxzZN97Ku1n151dg3Pxzn2Ap7JlcGJAZPEInhl4ZBu94ir7XyWfRX3q0NaNbXUi56t3GIfP5lV9PCZfKFV2ahY-pR13sMPeDSwIW3WwN_kJ9pnydx5oZ3fKziD_vwu4Qly2Db1lcGyeHNlZ_qcwhuGyzParmfpdZBDQtvgS9SuAS1puy53u40pOzRRmOZKBmYBnv-DbCTO3ZcEk8VdIbgbBqkM_F2-YE0NVxUzmz9od1Iog6Hv3qE47oBpq5d32QInSzL2SEBXPBFH8goBzsNsZN8aOh5a-M7xOjMmscU9DwBYAglA.jpg",
-      "posted_at": "2026-12-25T16:43:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T16:45:51.692Z",
-      "coupon": {
-        "code": "MARKETİM100",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-25T16:45:54.702Z",
-          "price": 352
         }
       ]
     }
