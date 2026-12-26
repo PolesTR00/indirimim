@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T15:45:51.312Z",
+  "updated_at": "2026-12-26T15:46:31.929Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Niyazibey Çiftliği Yarım Yağlı Taze Kaşar Peynir 1 kg…",
+      "url": "https://yakaladin.com/firsat.php?id=20261225210405-f2feef3b",
+      "price": 319,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225210405-f2feef3b-k.jpg",
+      "posted_at": "2026-12-25T21:04:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-26T15:46:21.750Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T15:46:31.923Z",
+          "price": 319
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Alpro Şekersiz bitki bazlı laktızsuz Yulaf İçecek 1000…",
@@ -3365,23 +3382,6 @@
       "added_at": "2026-12-25T18:20:40.551Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 8000 Serisi LatteGo Pro Café Aromis Kahve…",
-      "url": "https://www.amazon.com.tr/dp/B0FV3G645G?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 26.33,
-      "image_url": "https://cdn4.telesco.pe/file/l0F8xjjVEqXh5qECRoWRHWZQMIBfFAP1muDnUYVgQd--jqCu2W81gTx3yNItcrMlBmxrwVlxzGniep2aYpstOSksQdkoDqIL8BQaIauDfpcPABM2kJfBjhVhVq7jDUjzWvT8TfdAZ4rnkYRZ90FES70QS5cgKhr8IGrnvndZlZdtjlMio3mD6L5Acf3oJKJJqMvLWCJJnl8IZjpuWiM7xpKKBhIBrIGZ0pRFOJZnW9l2tO0boUO0wiSgqqO2oFbqDh9XDTCdqgQ2C94_dMYbqG2fYsPyAoQp2-F6akOKBw5oL7wwVc8gufdbo6BQOT3R9emtKzaYnp61SUqXJLy1wg.jpg",
-      "posted_at": "2026-12-25T18:14:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T18:15:50.840Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T18:15:53.849Z",
-          "price": 26.33
-        }
-      ]
     }
   ],
   "coupons": [
