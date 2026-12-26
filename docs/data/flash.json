@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-26T10:40:51.430Z",
+  "updated_at": "2026-12-26T10:45:57.218Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Badem Ezmeli Hi Protein Bar 45gr X 12 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0BR6472JC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 259,
+      "image_url": "https://cdn4.telesco.pe/file/HTVAnKrIX-YBQz87QMVFg86CKRuscCpJisb_6D6HpZoAjSRqx803iMFtr0YAqA87CoTyVOaGOArV5HzyuvYs5mxc6cSWXRkVhTxA7JHRL-STUcgjZG2RctBzWZx3qXAiu_cC_80xsKBWxqba1uFN-TKdVpiFBq8aUZ4Dm3bIbeio8FOwPQt51QVcCBxPlFCuDjjYn6BTCO70Gf-U6518YyaFu6bmPOLZDG81ZaaguAR6N6ah5BpDgbLOlQhwFaUTnhDW1q1dd0VmIjnIzXV4zVSfyJ_8jB2Xnzg51nGKLe-t9GAJLFfPPbO8Yau5ItVYtgBbPOwlLcYy59VP84PmEw.jpg",
+      "posted_at": "2026-12-26T10:40:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-26T10:45:50.954Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-26T10:45:57.213Z",
+          "price": 259
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Arnica Tostit Maxi İnox Granit Izgaralı Tost Makinesi",
@@ -3375,23 +3392,6 @@
         {
           "at": "2026-12-25T17:01:12.417Z",
           "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Urban Care Pink Grapefruit & Pamelo Canlandırıcı ve…",
-      "url": "https://www.amazon.com.tr/dp/B0CVBF85WX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 66,
-      "image_url": "https://cdn4.telesco.pe/file/l50S38I0BPZ0vi2n4IuZhCQVVnmpDHDmvJ65h5IExC59U52lMA2WafYNHz4Vqw0rWkPk50U20SfJvz7JBN7WWhSqYp1okw0V-3SlsjYaSR0fP7awIK06Qmx_uSHlzAIkeE63Uer687kO-9WWwG5muXMBcNV3wO5Ssym5jtodoYcZz_BntatW0iRpPPi-HnRGewL1JjkLcyssTIXyAvwouALzcWCC0_XfY6-3cb2B4Y3Xn6MmB2yXQ90lAfhN0afMZrYipyv6be1YrQMnmeHpzogKfgHWkeMTYgoMX8Sk7moKakL8rfenHe7-KK99xXXM9AhdytNsI2djiY9cYPIzYg.jpg",
-      "posted_at": "2026-12-24T21:04:14+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T16:50:47.148Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T16:50:53.399Z",
-          "price": 66
         }
       ]
     }
