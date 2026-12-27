@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T08:16:31.424Z",
+  "updated_at": "2026-12-27T08:17:48.636Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
+      "url": "https://onual.com/urun/altinyildiz-classics-erkek-premium-pamuklu-bordo-lacivert-3lu-esnek-boxer-paketi-damat-bohcasi-p-1755703",
+      "price": 256,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001741857732.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T08:17:48.636Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T08:17:48.636Z",
+          "price": 256
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Qulat Erkek Termal Tayt",
+      "url": "https://onual.com/urun/qulat-erkek-termal-tayt-p-3785891",
+      "price": 135,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002342405818.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T08:17:48.636Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T08:17:48.636Z",
+          "price": 135
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
@@ -236,40 +270,6 @@
         {
           "at": "2026-12-27T05:03:01.560Z",
           "price": 384
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Hmlt-İc İcona Regular Kadın Beyaz T-Shirt…",
-      "url": "https://onual.com/urun/hummel-hmlt-ic-icona-regular-kadin-beyaz-t-shirt-911867-9003-p-2088056",
-      "price": 184,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001086297908.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T04:57:49.300Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T04:57:49.300Z",
-          "price": 184
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Züber Ice Tea Limon 250Ml X 24 Adet",
-      "url": "https://onual.com/urun/zuber-ice-tea-limon-250ml-x-24-adet-p-2596801",
-      "price": 711,
-      "image_url": "https://m.media-amazon.com/images/I/81jldWPgGmL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T04:57:49.300Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T04:57:49.300Z",
-          "price": 711
         }
       ]
     },
