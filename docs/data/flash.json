@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T11:17:49.001Z",
+  "updated_at": "2026-12-27T11:20:52.576Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
+      "url": "https://www.amazon.com.tr/dp/B0FQPS56QK?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1177.4,
+      "image_url": "https://cdn4.telesco.pe/file/jtoCyBMYFFY9kpm0CWY1dr_KfsApFNXe2lHHW58kH9UnFl-yHtHUJsdR3Y9XlFqavE_InBLPBLgyxK30FcdQKLIOOdUJdz36hOxTT3FR6z8keg-ZnizqmG1zrDRq4wXYEAEcVQ1o9GnbB2Wmqe_Upt0Kj5jBZHYDFk5muBsh9rBEU-VzaFuHMmedIELkJIKEVJMssU0k3n4F9EqO-Kq_l8IPRjXYYh409ne3l0OIRhzYG2rfCtOSngKi3RkqHnqx81o58WpBXWOJaf4GFojRU-QbXGhRDBCCnk7Mk_ZME-Pp_bn1qwY8pyVEPodc-pbSR-oR8ef3TfM8InHbWaBoZQ.jpg",
+      "posted_at": "2026-12-27T11:16:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T11:20:49.559Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:20:52.571Z",
+          "price": 1177.4
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Calvin Klein SS 30S MICRO MONOLOGO GRAPHIC TE T-shirt…",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-26T08:20:52.818Z",
           "price": 3721
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 7000 Serisi Aqua 25.2 V Kablosuz Dik Süpürge",
-      "url": "https://yakaladin.com/firsat.php?id=20261226111428-489b72b9",
-      "price": 12999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226111428-489b72b9-k.jpg",
-      "posted_at": "2026-12-26T11:14:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:15:44.557Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:15:54.840Z",
-          "price": 12999
         }
       ]
     }
