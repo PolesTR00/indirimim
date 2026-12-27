@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T12:46:02.172Z",
+  "updated_at": "2026-12-27T12:47:49.213Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "U.s. Polo Assn. Erkek Gri Melanj Hırka Triko…",
+      "url": "https://onual.com/urun/u-s-polo-assn-erkek-gri-melanj-hirka-triko-50313702-vr086-gri-melanj-p-2968045",
+      "price": 607,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/08/30/45/60/IMG-4745042787126463194.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T12:47:49.213Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T12:47:49.213Z",
+          "price": 607
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
@@ -1069,23 +1086,6 @@
         {
           "at": "2026-12-27T05:17:49.257Z",
           "price": 1029
-        }
-      ]
-    },
-    {
-      "store": "Migros",
-      "title": "Komili Ayçiçek Yağı 5 L",
-      "url": "https://onual.com/urun/komili-aycicek-yagi-5-l-p-1244079",
-      "price": 425,
-      "image_url": "https://images.migrosone.com/sanalmarket/product/04110062/4110062_1-5f2b02.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:12:49.388Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:12:49.388Z",
-          "price": 425
         }
       ]
     },
