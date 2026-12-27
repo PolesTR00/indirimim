@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T07:05:57.065Z",
+  "updated_at": "2026-12-27T07:07:48.238Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Newish Polo Erkek El Omuz Çantası Siyah",
+      "url": "https://onual.com/urun/newish-polo-erkek-el-omuz-cantasi-siyah-p-2236446",
+      "price": 305,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/08/95/85/82/IMG-587395768421472331.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T07:07:48.238Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T07:07:48.238Z",
+          "price": 305
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Poloair Çift Klips Takvimli Kare Kasa Erkek Kol Saati…",
@@ -202,23 +219,6 @@
         {
           "at": "2026-12-27T04:55:49.230Z",
           "price": 425
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mad Parfüm L101 200 Ml Kadın Perfume Mist",
-      "url": "https://onual.com/urun/mad-parfum-l101-200-ml-kadin-perfume-mist-body-mist-p-3783221",
-      "price": 149,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001984920159.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T04:52:49.531Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T04:52:49.531Z",
-          "price": 149
         }
       ]
     },
