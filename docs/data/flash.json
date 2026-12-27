@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-27T19:57:49.140Z",
+  "updated_at": "2026-12-27T20:01:09.891Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Linkteki Penti Ürünlerinde Net %50 İndirim Kampanyası…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227225839-c361125b",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227225839-c361125b-k.jpg",
+      "posted_at": "2026-12-27T22:58:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T20:00:59.679Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Aksüt İncir Kuru Incir Lerida Dizim 2500G",
@@ -3405,23 +3417,6 @@
           "price": 199
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Mini Gofrik Sütlü * Antep Fıstıklı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261226124203-90dcdf3c",
-      "price": 122,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226124203-90dcdf3c-k.jpg",
-      "posted_at": "2026-12-26T12:42:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:45:41.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T09:45:51.227Z",
-          "price": 122
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3442,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T19:55:42.030Z"
+      "added_at": "2026-12-27T20:01:06.877Z"
     }
   ]
 }
