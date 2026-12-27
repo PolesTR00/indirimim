@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T05:10:53.614Z",
+  "updated_at": "2026-12-27T05:12:49.388Z",
   "deals": [
+    {
+      "store": "Migros",
+      "title": "Komili Ayçiçek Yağı 5 L",
+      "url": "https://onual.com/urun/komili-aycicek-yagi-5-l-p-1244079",
+      "price": 425,
+      "image_url": "https://images.migrosone.com/sanalmarket/product/04110062/4110062_1-5f2b02.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T05:12:49.388Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T05:12:49.388Z",
+          "price": 425
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Delly 12 Adet Çikolata Kaplı",
+      "url": "https://onual.com/urun/delly-12-adet-cikolata-kapli-bademli-cilekli-meyveli-bar-35g-p-1273498",
+      "price": 113,
+      "image_url": "https://cdn.dsmcdn.com/ty1943/prod/QC_ENRICHMENT/20260604/16/bd2f8e97-d384-313c-963c-f3a7b1ab211e/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T05:12:49.388Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T05:12:49.388Z",
+          "price": 113
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Delly Çikolata Kaplı Bademli & Muzlı Meyveli Bar 12…",
@@ -3343,40 +3377,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 612
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Tudors Relax Fit Rahat Kesim %100 Pamuk Çift Cepli…",
-      "url": "https://onual.com/urun/tudors-relax-fit-rahat-kesim-100-pamuk-cift-cepli-fermuarli-bej-mont-erkek-gomlek-p-3750183",
-      "price": 500,
-      "image_url": "https://cdn.dsmcdn.com/ty1000037/product/media/images/prod/PIM/20251204/10/61f844a2-b272-45e3-a4b6-559b96a6432e/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 500
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Betonia Blok Masaüstü Şömine-Betfire Şömine Yakıtı",
-      "url": "https://onual.com/urun/betonia-blok-masaustu-somine-betfire-somine-yakiti-p-3765777",
-      "price": 1029,
-      "image_url": "https://cdn.dsmcdn.com/ty1922/prod/QC_PREP/20260718/14/741fded8-0ad1-3a3d-9c4d-6aae6c9c6b51/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 1029
         }
       ]
     }
