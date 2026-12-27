@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-27T21:17:49.627Z",
+  "updated_at": "2026-12-27T21:20:51.345Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Perwoll Hassas Siyahlar Ve Renkliler İçin Hızlı Yıkama…",
+      "url": "https://www.amazon.com.tr/dp/B0GPDGTDPY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 84,
+      "image_url": "https://cdn4.telesco.pe/file/C1A_fxo3bAhP1yHrySktq4OeoqyVQa690gMvg4FX5-UROtGj50PNWm9Q3wIKz9MniAQvmDUPsKIRYUkckcVkZG1owLjokss8qeN9vcieBbdSndLze_xAhNxW1kFnO13vOQXN7p2bimyypTrnimIORb_KXsFVe8uix1N5HQgq2rsEFieL-uqAfvvC6JlyZHXLirsI9xI6hVFL8lgavhKCI8oWL2H40f99YA4SehB4GPduZlsSAIOsu5trZHr1horK5wK_q3SJXLPSwv29wQB-oPFH-QF3AwBm4Mfb43Rb3eMLigXYB58Qou8AGfSgCH1luEo8mgsswmm4jtVcrlyOCQ.jpg",
+      "posted_at": "2026-12-26T10:04:13+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T21:20:45.065Z",
+      "coupon": {
+        "code": "EV150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-27T21:20:51.337Z",
+          "price": 84
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
@@ -1781,23 +1801,6 @@
     },
     {
       "store": "Amazon",
-      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
-      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
-      "price": 1399,
-      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T00:17:48.870Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T00:17:48.870Z",
-          "price": 1399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
       "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
       "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
       "price": 80,
@@ -3441,7 +3444,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T21:15:55.099Z"
+      "added_at": "2026-12-27T21:20:48.322Z"
     }
   ]
 }
