@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T09:07:48.571Z",
+  "updated_at": "2026-12-27T09:10:51.907Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bella Notte Pijama Takımı Toz Pembe Fiyonklu Düz…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227121007-e255adf3",
+      "price": 211,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227121007-e255adf3-k.jpg",
+      "posted_at": "2026-12-27T12:10:07+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T09:10:41.563Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T09:10:51.902Z",
+          "price": 211
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo LOQ 15IRX10 Notebook",
@@ -3376,23 +3393,6 @@
         {
           "at": "2026-12-25T21:55:44.851Z",
           "price": 175
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Doritos Biftek ve Soğan Aromalı Mısır Cipsi Süper Boy…",
-      "url": "https://www.amazon.com.tr/dp/B0HCVK6JNX?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 36,
-      "image_url": "https://cdn4.telesco.pe/file/F0RQw_Hv1EmYHr_V0j1YpTccA8SlPGVKR6RJ4-bweknckokzu3y3cvCw-WCmuNFRkzCpHX0qxdbVCjOlj_3HYwYx2JJ2Ba6hkprNkG-K8AXgCccucGRHMEiez34ghya8XAWVH21CZhAbix5GUN4qhqSLeDZs4MLdocqgNr2Y0zEc4jKPkBHiflZPbd_vu9VEYGFXpBmcnMPTeEgRiSujjJyBfAHaUxh2HqpXVNmfGTaDHqa2SUKey81fBOGWMx_hGFTLbfdScerHs2RIOgCa9kkNbinhOhWF4j-UbnSH1wiGR8JrXkSKhJkKkU4IOV6atYe7VgTA29FXjCuGSVCGeQ.jpg",
-      "posted_at": "2026-12-25T12:00:18+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T21:55:38.568Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:55:44.851Z",
-          "price": 36
         }
       ]
     }
