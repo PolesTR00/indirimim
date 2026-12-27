@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T14:20:56.951Z",
+  "updated_at": "2026-12-27T14:22:48.308Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Vardem Penguen Dön Dolaş Oyunu",
+      "url": "https://onual.com/urun/vardem-penguen-don-dolas-oyunu-p-3785898",
+      "price": 325,
+      "image_url": "https://productimages.hepsiburada.net/s/27/424-600/10212692230194.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T14:22:48.308Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T14:22:48.308Z",
+          "price": 325
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
@@ -1160,23 +1177,6 @@
         {
           "at": "2026-12-27T07:07:48.238Z",
           "price": 305
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Poloair Çift Klips Takvimli Kare Kasa Erkek Kol Saati…",
-      "url": "https://onual.com/urun/poloair-cift-klips-takvimli-kare-kasa-erkek-kol-saati-gumus-lacivert-renk-pl-0960e2x-p-3783502",
-      "price": 612,
-      "image_url": "https://cdn.dsmcdn.com/ty1832/prod/QC_ENRICHMENT/20260225/13/93ebd08d-b687-347e-a3d2-8d0669c2d502/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:22:49.290Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:22:49.290Z",
-          "price": 612
         }
       ]
     },
