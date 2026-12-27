@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T14:35:45.829Z",
+  "updated_at": "2026-12-27T14:37:48.435Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 5000 Serisi Buharlı Ütü",
+      "url": "https://onual.com/urun/philips-5000-serisi-buharli-utu-2400w-160-g-sok-buhar-steamglide-plus-taban-dst5010-10-p-46253",
+      "price": 1317,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000976030761.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T14:37:48.435Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T14:37:48.435Z",
+          "price": 1317
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
@@ -1979,23 +1996,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 538
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Nanopro Araç Park Numaratör Numaratik Parktel…",
-      "url": "https://onual.com/urun/nanopro-arac-park-numarator-numaratik-parktel-numaralik-park-tel-fosforlu-p-2632025",
-      "price": 24,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001758106741.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 24
         }
       ]
     },
