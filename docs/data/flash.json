@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T04:42:49.313Z",
+  "updated_at": "2026-12-27T04:45:54.998Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Anker Soundcore Liberty 4 NC Bluetooth 5.3 Kulaklık",
+      "url": "https://www.amazon.com.tr/dp/B0BZV8HLX3?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 2474.1,
+      "image_url": "https://cdn4.telesco.pe/file/RCGOCLm0OO8S26QWy8kk7D-dfsNCuf3_RMdLl0KTPPSISlbYESLPUBa23qqwSbb0bseJFx-_NKBMYI2HcEBT2roY08K1THYZMIi6iLJy6tY7v93mN6gjCYv_n35AcWG6Ui-uw9VLezrm1XVM4x0BcckTVJQdPPqzkCA-dD90TAio6ms5JgTBwbUwypK-3_524-kwA9q5xek7_-ppn1CPRUpegr1U_2qDJOiVP45KnyhmSiYcN0NXaBdVWizX1eqvHbuYtuU-7U4a2CZ3_7HwG7GA2dsjDSh1-nFChFesUn3RV1zMj7VUxVQZPCFlQItL86Yq3iumyJBCjZnJJG_F6g.jpg",
+      "posted_at": "2026-12-27T04:42:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T04:45:51.973Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:45:54.990Z",
+          "price": 2474.1
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Freşa İnişdibi Maden Suyu 24'lü Paket",
+      "url": "https://www.amazon.com.tr/dp/B08TWW3SBY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 316.58,
+      "image_url": "https://cdn4.telesco.pe/file/JXw1Zo11K28EPfRaxC4N1c6ASxuDgatNLhU46Kwpq7hfVmyixgyxlT-DuD5nar4z_yoY8XNlaowL0kywVQ8YSsIpurxWxisP9_UGUQPcP5NEoPGHgR9swbVrt4p7hIToISlapnLc49jDYopapNrO8YriZ94lqiD-EyqvBk7vAnNOAOT8HCjB_mjw0DX_cp4bJ6mnjT4QxbgIghixRvQWXjbs4xC35bOKVizQL5U9EzPVL44lfswwxpvVpcfsY48Fw7nvi7ej7e5cPcp1O0GppKbeQZ6bRHkHr6zav1UvY-0hCUzSYb2_nr4rkSxXIvcaX3SYJZOpeG7YpeUkvhxg2w.jpg",
+      "posted_at": "2026-12-27T04:44:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T04:45:51.973Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:45:54.990Z",
+          "price": 316.58
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 2200 Serisi Tam Otomatik Espresso Makinesi",
@@ -3340,43 +3374,6 @@
         {
           "at": "2026-12-25T21:15:52.962Z",
           "price": 425
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Delly 12 Adet Çikolata Kaplı",
-      "url": "https://ty.gl/4d0xsbft7l7ad",
-      "price": 103,
-      "image_url": "https://cdn4.telesco.pe/file/jt6nPQiBwAG2srucaphcbsv2FKJVADKweug2KxkqGYB5NrImZ_wxBnZAWx7kegai1wFuLaVuHBxETk-WS_Xmt6F5ttCwHRYIj5OjcX5SLXJ0g4saxo-M2_1nl_NQRPKpRnhQoG_4k3L0FMxkwxHP_Rqv4XtQkJXyMq7qfseEUgsrbceKvjor0LjEaMj03GUv1YvLPWcj2ANKtJC42MKbyvhWV-mppfGGhcKxlcN3q5mU3T43FYD_bXJ2c4Lo6DXEMg_x05Xg4tUXrinsLNBNeFzdR4j3yGpnhiz_KuMJcMuUxn2cIptvPAWmgZnWJdbVOHBWP_mohz3tMOhoxpjNkQ.jpg",
-      "posted_at": "2026-12-25T21:08:49+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T21:10:48.959Z",
-      "coupon": {
-        "code": "DELLY300",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-25T21:10:55.260Z",
-          "price": 103
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "NIVEA Nemlendirici Bakım Kremi 30 ml,Hızlı…",
-      "url": "https://www.amazon.com.tr/dp/B07MJC9F6G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 43.12,
-      "image_url": "https://cdn4.telesco.pe/file/SGbPGhdQO28javqcCVxL0s9eSbpbLA258XQZMF7w8OrnfeLtmVh41jjml97r-3QSxE4CQfI8mjWx0gHApUrmUfqA2QaicWD-wIrMk4OIFwECxmxfJgU8eqR392Lk5PTGbytWKDGJAIHr24VSEFJwIf8Su96dHFpnlwGX4Y0lHkV7RsdwNA-7lski5tJOtV1nUnhYwPepPtsBe_bgvuwWW2Ei1bAIfokDmeSN4d5Sh6S2T4sl5TGRVSmNSY7AtdflYzG_F7S0M-3ZgtVbszoQMC2Jdmcj-vroHZkmIbhFyZDKd-mMtcIcZ42stNO4kODi1jzVJGCC99RQXn7RyHeL6A.jpg",
-      "posted_at": "2026-12-25T21:01:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T21:05:50.987Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:05:54.000Z",
-          "price": 43.12
         }
       ]
     }
