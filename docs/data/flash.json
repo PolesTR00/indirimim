@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T16:35:45.894Z",
+  "updated_at": "2026-12-27T16:37:48.724Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Çocuk Akademi 5 Yaş Dikkat Seti",
+      "url": "https://onual.com/urun/cocuk-akademi-5-yas-dikkat-seti-p-647715",
+      "price": 171,
+      "image_url": "https://cdn.dsmcdn.com/ty1402/product/media/images/prod/QC/20240705/11/20f4aaa6-bbca-3721-a3e9-42e2bd5696f2/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T16:37:48.724Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T16:37:48.724Z",
+          "price": 171
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Vestel Mix & Go Blender",
@@ -2013,23 +2030,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 122
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Perwoll Hassas Siyahlar Ve Renkliler İçin Hızlı Yıkama…",
-      "url": "https://onual.com/urun/perwoll-hassas-siyahlar-ve-renkliler-icin-hizli-yikama-sivi-camasir-deterjani-2-l-p-3475999",
-      "price": 84,
-      "image_url": "https://m.media-amazon.com/images/I/517tpOypojL._AC_SL1280_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 84
         }
       ]
     },
