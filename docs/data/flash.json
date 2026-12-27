@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T20:25:47.418Z",
+  "updated_at": "2026-12-27T20:27:19.022Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 24oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0F5X3QH1H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1399,
+      "image_url": "https://cdn4.telesco.pe/file/AK9fA_R2SRp3CuBkrRg4rz2s3Geucb7Ei48uB6nLFwAIarBBsyhBDBbLD5o2fGR46td10KqyH9H6rdbiezG_xvD4aZf5wPJDeoAW_aF9jPHa_6PLPIevzgHbi9L0qXx6uQ9ol8AA8CC6c6SuXVXm59naugyDHJNX3tRh4C5bUJtgO4QFFIghD_I17CrxxSYHctr0SD8gW7YAG8vwCNA6DKoLf8hVBoJH4z0BJSMt0X-NROKroQZDnlKhCVMOmgENfT_SP1BEWHdc_184NSCGdtVVZGGMMO3vltefZh7L_cBJrrOl99i3HJtPfTnCkGP29FbAfRIUuVcJTbLQLMPuCA.jpg",
+      "posted_at": "2026-12-27T20:25:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T20:27:16.002Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T20:27:19.016Z",
+          "price": 1399
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Logitech 910-005823 G102 LightSync Black 8000DPI 6 Tuş…",
@@ -3405,18 +3422,6 @@
           "price": 346
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Sleepy Bezlerde 2 Al 1 Öde Kampanyasına Ek Ürünlerin…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225192456-e9a29d98",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225192456-e9a29d98-k.jpg",
-      "posted_at": "2026-12-25T19:24:56+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:50:41.162Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3442,7 +3447,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T20:25:44.392Z"
+      "added_at": "2026-12-27T20:27:16.002Z"
     }
   ]
 }
