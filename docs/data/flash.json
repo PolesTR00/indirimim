@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T04:55:49.239Z",
+  "updated_at": "2026-12-27T04:57:49.300Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Hmlt-İc İcona Regular Kadın Beyaz T-Shirt…",
+      "url": "https://onual.com/urun/hummel-hmlt-ic-icona-regular-kadin-beyaz-t-shirt-911867-9003-p-2088056",
+      "price": 184,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001086297908.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T04:57:49.300Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:57:49.300Z",
+          "price": 184
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Züber Ice Tea Limon 250Ml X 24 Adet",
+      "url": "https://onual.com/urun/zuber-ice-tea-limon-250ml-x-24-adet-p-2596801",
+      "price": 711,
+      "image_url": "https://m.media-amazon.com/images/I/81jldWPgGmL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T04:57:49.300Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:57:49.300Z",
+          "price": 711
+        }
+      ]
+    },
     {
       "store": "amazonozel",
       "title": "Komili Ayçiçek Yağı 5 LT 2 adet alımda 425 TL",
@@ -3343,40 +3377,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 59
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Professional Recycled V Katlama Peçete X 18…",
-      "url": "https://onual.com/urun/selpak-professional-recycled-v-katlama-pecete-x-18-paket-p-2337407",
-      "price": 104,
-      "image_url": "https://m.media-amazon.com/images/I/61ahXY6A1yL._AC_SL1126_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 104
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Yaşes Siyah Sırt Çantası",
-      "url": "https://onual.com/urun/hummel-yases-siyah-sirt-cantasi-p-3563048",
-      "price": 384,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000924466733.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 384
         }
       ]
     }
