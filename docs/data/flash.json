@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T14:10:51.812Z",
+  "updated_at": "2026-12-27T14:12:48.310Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "English Home Softy Ultrasonic 2'Li Yastık 50 X 70 Cm…",
+      "url": "https://onual.com/urun/english-home-softy-ultrasonic-2-li-yastik-50-x-70-cm-beyaz-p-2638917",
+      "price": 277,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001135213472.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T14:12:48.310Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T14:12:48.310Z",
+          "price": 277
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 17 Pro 512 GB: 120 Hz’e kadar ProMotion…",
@@ -1140,23 +1157,6 @@
         {
           "at": "2026-12-27T05:22:49.290Z",
           "price": 612
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Tudors Relax Fit Rahat Kesim %100 Pamuk Çift Cepli…",
-      "url": "https://onual.com/urun/tudors-relax-fit-rahat-kesim-100-pamuk-cift-cepli-fermuarli-bej-mont-erkek-gomlek-p-3750183",
-      "price": 500,
-      "image_url": "https://cdn.dsmcdn.com/ty1000037/product/media/images/prod/PIM/20251204/10/61f844a2-b272-45e3-a4b6-559b96a6432e/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:17:49.257Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:17:49.257Z",
-          "price": 500
         }
       ]
     },
