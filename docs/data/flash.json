@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T18:50:53.190Z",
+  "updated_at": "2026-12-27T18:52:48.934Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aksüt İncir Kuru Incir Lerida Dizim 2500G",
+      "url": "https://onual.com/urun/aksut-incir-kuru-incir-lerida-dizim-2500g-p-3785903",
+      "price": 581,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003412436367.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T18:52:48.934Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T18:52:48.934Z",
+          "price": 581
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Perwoll Hızlı Yıkama Renkliler ve Siyahlar Için…",
@@ -2081,23 +2098,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 157
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Gourmet Çelebi Şekersiz Sürülebilir Antep Fıstık…",
-      "url": "https://onual.com/urun/gourmet-celebi-sekersiz-surulebilir-antep-fistik-ezmesi-200-gr-gercek-antep-fistigi-ezmesi-p-3675209",
-      "price": 291,
-      "image_url": "https://cdn.dsmcdn.com/ty1945/prod/QC_ENRICHMENT/20260820/05/909905c7-7719-3c45-b96d-a4f1442cee18/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 291
         }
       ]
     },
