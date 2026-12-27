@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T11:27:49.024Z",
+  "updated_at": "2026-12-27T11:31:12.356Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "MANGO WALLET CAPULETO",
+      "url": "https://yakaladin.com/firsat.php?id=20261227142832-a1245d8e",
+      "price": 349,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227142832-a1245d8e-k.jpg",
+      "posted_at": "2026-12-27T14:28:32+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T11:31:01.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:31:12.348Z",
+          "price": 349
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-26T08:20:52.818Z",
           "price": 2849
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Anker Rave Neo 2 80W Kablosuz Bluetooth Hoparlör",
-      "url": "https://yakaladin.com/firsat.php?id=20261225171500-75ab182b",
-      "price": 3721,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225171500-75ab182b-k.jpg",
-      "posted_at": "2026-12-25T17:15:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:20:42.165Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:20:52.818Z",
-          "price": 3721
         }
       ]
     }
