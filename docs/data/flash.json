@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T00:15:55.080Z",
+  "updated_at": "2026-12-27T00:17:48.870Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
+      "price": 1399,
+      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T00:17:48.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:17:48.870Z",
+          "price": 1399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
@@ -3289,23 +3306,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 399
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Niyazibey Çiftliği 3 Kg Tuzlu Salamura Beyaz Peynir Az…",
-      "url": "https://onual.com/urun/niyazibey-ciftligi-3-kg-tuzlu-salamura-beyaz-peynir-az-yagli-turkiye-menseli-dogal-lezzet-p-968145",
-      "price": 598,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001238660032.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 598
         }
       ]
     },
