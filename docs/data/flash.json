@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T11:12:48.956Z",
+  "updated_at": "2026-12-27T11:16:01.007Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Calvin Klein SS 30S MICRO MONOLOGO GRAPHIC TE T-shirt…",
+      "url": "https://www.amazon.com.tr/dp/B0FBT1BLF1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 627.43,
+      "image_url": "https://cdn4.telesco.pe/file/fQD9ZVT8cPLv_bW7-CLWJV5wf1ccvHuDO9-Qilz-aSQk3WlgxkZPr7n7ncin2YocA7wWEUnSVVgjS3bCsQ-FOB71DK1In8JLsWdZme589ZymZv4pY2YbUDQ_mVUMd9ZugzUj18TML31iAq9LFQDtRDpUFnGBEtf0_1PUXTB_wdeKi8-pUonFdTjOP1JuVXMjGrL4Bzd4o_mylL71w4e2sMXzr974NnYCbkMF3Z6w05FRZ5R3oLDMRCQrQqy5-3MeV_3VbKYfaKL0JsLzqUiRQrMBcJBAHzTbDx60QVdUU-K4aEE69rFmUZPkR9S1THFiYf8t_kcerJv7I82y8cQIhA.jpg",
+      "posted_at": "2026-12-27T11:14:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T11:15:57.984Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:16:01.000Z",
+          "price": 627.43
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Shark Detect Clean&Empty Auto-Empty Sistemli Turbo…",
@@ -2593,7 +2610,7 @@
       "title": "Under Armour UA W Charged Bandit TR 3 SneakerKadın",
       "url": "https://www.amazon.com.tr/dp/B0DH57S5B3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 1490,
-      "image_url": "https://cdn4.telesco.pe/file/QZXy6fwVTdfFIzHsn903Vb9F8jN6c5KqoIOseDHNrPKqYYY8cfjFX9zSLD7UXVk7vIeHhWWNNfXKxq6sHzV0ykTAtGOTbrszjdX6NqjUCNYmbiuJO_pZ5eodoQWJ_97G7UbDLatk1gDJjspfrBL01fT7QvXOVKS2Jlfwqyw47O5H1xAxpafvlxuGbXq9YTSbCreBJ1ez0MnuFPfopgS0CJdJo3oidR2KL-5HkMTOYS1ZIRTI8xKBl1XKRwuPZ9d5Hz0O8MA5_owH6920VU0-dYgZ4h7lh0mzEU9WJ3oOWMXzXIBZbklh_0YvoCPRyVNEYur28ulPbP5uOBQu6SjvPw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/I1_fnAhWLwdCu_JcEZZStqpmzkKbdLzrzd0q4EOI2a4ZqaX2WGtwZbUuzPeyDp-DMstpxLS_nkiDC4tMiTzZN8ouglx8MITBRBqjR5jNIjXJcbKV0KTvY3ynuq-Qdy7YrauGBppeDzgZzarnTOXf6Ho7rPJ6sh5lWgB5nMKuuBWI_qU5E9-tRAM3PaTxfOXLSPDq-ELACqGdYclUiJKgt5qkS0HVxyHwgeiRngb_nAFJ_PWWr63bAP51XCn-JTQN0UOQwZA8EWuXLgxHabzRQsdWgCypabyMyuGplhwPxE4qvowlN21xUaF9u1c11Jc_fueCPUn-94E8-o3oXEoW4w.jpg",
       "posted_at": "2026-12-26T11:29:23+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-26T11:31:05.085Z",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-26T08:15:54.840Z",
           "price": 12999
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "72 Parça Manyetik Yapı Blokları Eğitici Mıknatıslı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261226111127-0994ef18",
-      "price": 1149,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226111127-0994ef18-k.jpg",
-      "posted_at": "2026-12-26T11:11:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:15:44.557Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:15:54.840Z",
-          "price": 1149
         }
       ]
     }
