@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T07:12:48.356Z",
+  "updated_at": "2026-12-27T07:16:24.559Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "HiPP Organik Sütlaç 125 gr",
+      "url": "https://www.amazon.com.tr/dp/B07HK6CY95?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 57.77,
+      "image_url": "https://cdn4.telesco.pe/file/EcH5wX8ayYEwnCAgaPEM-uapDXf_PHrQWulnM9Aymuk2vrBbyyVQLurbqh8-IbMBWbcgLDjUT9VygjtRPUZyLGEoxop7mZiBuSDaq50uzP3QA6o8lKegQCA2cayjb5-0i_UrVworwkbNzjOF5cMoYVBYozsaoVOf_BGkFbsd4pT9rWoMx9qJbgWGDufwNWxX3mVY3r-dxhkfEATqqXlVu0WKYd2YNATvpkc5oG-qFy8zYPjyFttaI43j_wMY_ALK831XZKKxPCBe7oSYZlOHJWGDc-yFfQqqOOXudVWTUaJkwwGCNC0BlVRdIwht2YZue9eL_nkJaItAveLcWvxUeQ.jpg",
+      "posted_at": "2026-12-27T07:11:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T07:16:21.542Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T07:16:24.554Z",
+          "price": 57.77
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Newish Polo Erkek El Omuz Çantası Siyah",
@@ -3363,18 +3380,6 @@
       "price": null,
       "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104349-79e1ceb4-k.jpg",
       "posted_at": "2026-12-25T10:43:49+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "NAZAR Şekersiz Sakız 100'lü Kutu Nane",
-      "url": "https://yakaladin.com/firsat.php?id=20261225104308-4cfecd08",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104308-4cfecd08-k.jpg",
-      "posted_at": "2026-12-25T10:43:08+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-25T21:50:52.487Z",
       "coupon": null,
