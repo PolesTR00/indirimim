@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T20:22:49.101Z",
+  "updated_at": "2026-12-27T20:25:47.418Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Logitech 910-005823 G102 LightSync Black 8000DPI 6 Tuş…",
+      "url": "https://app.hb.biz/HpjkiAVliatt",
+      "price": 499,
+      "image_url": "https://cdn4.telesco.pe/file/P2dmZmOoDcR4ixbuu8fQ_OxASKwwzIyiQRT24jkP7Z_YJOZuwkhdfWVk1-lLsdZ1sY1w2_ks-PlpBZZfgngsuXK5oPJZcGhQ6-JrhhD5q0XuFt-swvkX7bADhPx6mE4C9VVWfH5jWySbSON8NZFhoixfJl6V1oEJ7g2_RHlYkJLq1JWqYMXSVCMYcklhpJwBTY-QnyTlxg_GkkVpt6UGHQOG5XrOe6T6dYzMbeCl603O6_yCHfLJXZwK79NSDdt8564iHaIuy2Zf3uE32ZsZy6DmMzY2rvCe2aKFm9nrioAA7WDpf-fMV-XSyVKVLpTZ_yRzpdVFtVVJWYY3NaIuDA.jpg",
+      "posted_at": "2026-12-27T20:20:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T20:25:44.392Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T20:25:47.411Z",
+          "price": 499
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Linkteki Penti Ürünlerinde Net %50 İndirim Kampanyası…",
@@ -3400,23 +3417,6 @@
       "added_at": "2026-12-26T09:50:41.162Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ant Home Asimetrik Ayna",
-      "url": "https://yakaladin.com/firsat.php?id=20261225192250-35f05c60",
-      "price": 199,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225192250-35f05c60-k.jpg",
-      "posted_at": "2026-12-25T19:22:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:50:41.162Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T09:50:51.089Z",
-          "price": 199
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3442,7 +3442,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T20:20:55.397Z"
+      "added_at": "2026-12-27T20:25:44.392Z"
     }
   ]
 }
