@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T09:45:49.683Z",
+  "updated_at": "2026-12-27T09:47:49.064Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Acar Bera 3 Lü Saklama Kabı Seti",
+      "url": "https://onual.com/urun/acar-bera-3-lu-saklama-kabi-seti-p-3724453",
+      "price": 148,
+      "image_url": "https://cdn.dsmcdn.com/ty1940/prod/QC_PREP/20260611/13/37f43718-0f6b-3222-8612-386146ef6935/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T09:47:49.064Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T09:47:49.064Z",
+          "price": 148
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası 5 li Sütlü Gofrik",
@@ -621,23 +638,6 @@
         {
           "at": "2026-12-27T05:07:49.171Z",
           "price": 59
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Selpak Professional Recycled V Katlama Peçete X 18…",
-      "url": "https://onual.com/urun/selpak-professional-recycled-v-katlama-pecete-x-18-paket-p-2337407",
-      "price": 104,
-      "image_url": "https://m.media-amazon.com/images/I/61ahXY6A1yL._AC_SL1126_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:03:01.560Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:03:01.560Z",
-          "price": 104
         }
       ]
     },
