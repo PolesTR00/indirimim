@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T18:17:49.401Z",
+  "updated_at": "2026-12-27T18:20:49.616Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227212021-1129eecf",
+      "price": 79,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227212021-1129eecf-k.jpg",
+      "posted_at": "2026-12-27T21:20:21+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T18:20:39.280Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T18:20:49.610Z",
+          "price": 79
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Dekoratif Asılabilir Kağıt Havlu",
+      "url": "https://yakaladin.com/firsat.php?id=20261227211932-9bc35bd8",
+      "price": 86,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227211932-9bc35bd8-k.jpg",
+      "posted_at": "2026-12-27T21:19:32+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T18:20:39.280Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T18:20:49.610Z",
+          "price": 86
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Paşabahçe Frezya 3'Lü Dikdörtgen Cam Kase 14X8,5 Cm",
@@ -3383,35 +3417,6 @@
           "price": 199
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LEGO VIDIYO Punk Pirate BeatBox 43103 Yapım Seti",
-      "url": "https://www.amazon.com.tr/dp/B08G485PF5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 449.9,
-      "image_url": "https://cdn4.telesco.pe/file/apTk8Idnr7Jqj0o1Ed59ReRUUS30htaJVJ4d_4xazufOXcuEzZAYFYfkEKnn0toPw8AUFHmKohpcJJSMHcei1_H7zMjUe8-ovlm-FjL0urV-HgJkoVMX7NsvUHjTqeQe2sI_BZnIOLlrGpl71MXvJOoKlKEtioZnqtQ1aJ64bwDS4YigJMgstK00JKoLINcE4BWiHQXLWmKcmp59m5QTXaqdRaB32YNngTe7xGDOoA6Y2UVTQExSjBk7qUnPxBL2rSXHB_I9lIgX9Jx-JspFMa8b_i7uEDHMNeyDFOfujrzZ5VSj4Pt0Kvu0AnZHyNvTIGaU4j2fKXiyOi2vIJK58g.jpg",
-      "posted_at": "2026-12-26T09:23:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T09:26:22.126Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T09:26:25.136Z",
-          "price": 449.9
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Glint Çok Amaçlı Yüzey Temizleyici 1 Litre Sprey Genel…",
-      "url": "https://yakaladin.com/firsat.php?id=20261226121929-45943273",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226121929-45943273-k.jpg",
-      "posted_at": "2026-12-26T12:19:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:20:39.837Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3445,7 +3450,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T18:15:54.331Z"
+      "added_at": "2026-12-27T18:20:46.597Z"
     }
   ]
 }
