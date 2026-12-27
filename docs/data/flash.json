@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-27T14:17:54.447Z",
+  "updated_at": "2026-12-27T14:20:56.951Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
+      "url": "https://www.amazon.com.tr/dp/B0DT9VRHPT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 188,
+      "image_url": "https://cdn4.telesco.pe/file/suckrnQ15tvEcCbQSBB8jsLVinrLPbyHevM2F_D9YimAfXl-GAazHdF5vsXsXYhDWjCHbrUQcvpqfwIHE6jxUle3-kIOhdRzAmqQKhFOCdqO-g9o2pJ_CoUPy37ze_QH_Lh9qDEnnqWWiz2KEGZDroxPO6KWp2DjIXBfTJYia4becvGkhb4dJiPmiAtejqCQaRbF2DSETdu1Ik0HNaeA7CMIaDOkuASE7XH5dz-FfyV1oT8yDn_-9nvfg9eIxbSwiG5e5ajt9gq_u3Jp_S72-RotOq_HFepwevdfCoD1vlIWVoP5UCBggicKR9JRfG6OJSzkSeWzJ2-FFi8wRKC4Vw.jpg",
+      "posted_at": "2026-12-27T14:18:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T14:20:50.363Z",
+      "coupon": {
+        "code": "FRESH200",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-27T14:20:56.943Z",
+          "price": 188
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "English Home Softy Ultrasonic 2'Li Yastık 50 X 70 Cm…",
@@ -3382,23 +3402,6 @@
           "price": 458
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Jacobs Vanilya Aromalı Filtre Kahve 4 X 250 Gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261225180104-31f46bc7",
-      "price": 499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225180104-31f46bc7-k.jpg",
-      "posted_at": "2026-12-25T18:01:04+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:50:57.311Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:51:07.756Z",
-          "price": 499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3432,7 +3435,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T14:17:21.711Z"
+      "added_at": "2026-12-27T14:20:53.925Z"
     }
   ]
 }
