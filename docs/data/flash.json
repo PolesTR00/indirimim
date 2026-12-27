@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-27T12:12:49.547Z",
+  "updated_at": "2026-12-27T12:15:54.323Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
+      "url": "https://www.amazon.com.tr/dp/B0DT9VRHPT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 188,
+      "image_url": "https://cdn4.telesco.pe/file/nfzHBRNXS9czGWA62v204Tv7Px2cHdlEKdeqCKEl44QfmlLa7LnUr6IjxLk8bDI2-_MvYq5OnPGlxkx2NG025HyDoRAcvOogzTNoLUJARHtUW2Ls4jR9QJHaA-sd7n2CHW93QrXLjRYxsL4ELFiHtXgxHKNxyN5ccJU8IetYoFlsRu8cB_8gdn1VBnSrHlYJn4O65nmVq55isTn915IWDEqrsAD1I4q335VabpUz4Wr7t3uq6r7fJrT0R25_We87pONw7qz1Re_eXeQMjM1E-Jytd21yemCPiXE2yqPz3VScp6Xn9JzJSxmh7NU-E9qPWx4XjvTetnJCi3Aa-3KIig.jpg",
+      "posted_at": "2026-12-27T12:12:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T12:15:51.306Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-27T12:15:54.318Z",
+          "price": 188
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
@@ -3371,23 +3391,6 @@
           "price": 258
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261226113255-a797ccc2",
-      "price": 249,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226113255-a797ccc2-k.jpg",
-      "posted_at": "2026-12-26T11:32:55+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:35:44.492Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:35:54.527Z",
-          "price": 249
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3414,6 +3417,14 @@
       "url": "https://app.hb.biz/vN9jkCPor4Si",
       "source": "telegram:firsatz",
       "added_at": "2026-12-25T15:35:40.528Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "FRESH200",
+      "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T12:15:51.306Z"
     }
   ]
 }
