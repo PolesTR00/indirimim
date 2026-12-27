@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T20:37:49.015Z",
+  "updated_at": "2026-12-27T20:40:57.573Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Selin Limon Kolonyası 1 Lt Sprey 80° Alkol İçeriği ile…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227233750-15930d6c",
+      "price": 130,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227233750-15930d6c-k.jpg",
+      "posted_at": "2026-12-27T23:37:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T20:40:47.147Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T20:40:57.565Z",
+          "price": 130
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 24oz Pipetli…",
@@ -1608,7 +1625,7 @@
       "title": "Delly 12 Adet Çikolata Kaplı",
       "url": "https://ty.gl/4d0xsbft7l7ad",
       "price": 103,
-      "image_url": "https://cdn4.telesco.pe/file/jt6nPQiBwAG2srucaphcbsv2FKJVADKweug2KxkqGYB5NrImZ_wxBnZAWx7kegai1wFuLaVuHBxETk-WS_Xmt6F5ttCwHRYIj5OjcX5SLXJ0g4saxo-M2_1nl_NQRPKpRnhQoG_4k3L0FMxkwxHP_Rqv4XtQkJXyMq7qfseEUgsrbceKvjor0LjEaMj03GUv1YvLPWcj2ANKtJC42MKbyvhWV-mppfGGhcKxlcN3q5mU3T43FYD_bXJ2c4Lo6DXEMg_x05Xg4tUXrinsLNBNeFzdR4j3yGpnhiz_KuMJcMuUxn2cIptvPAWmgZnWJdbVOHBWP_mohz3tMOhoxpjNkQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/tImcbxw-RdsqLVY9Ijmf_3N702qndgnDhmYeURrxQnHq-raSwRqb-xg4vKXFSAweljRwqkFwaQkPcXC3cZ3k5UlxykFGL_oE1gKlXtlTH0GlgVJeJsx_XShpL2AKNzxvMfjaDKM0RB6PLa8TPPtFcGO6N4icUm5LbDXLj40qwouIVdtk77cVuvXMO39L6D3dkG6bnJonHZVmZYrhXBFjXw18nUm_ntb4CFJy1Y8_qQX6TVNd4zqgUgXfFQSCrylheS8Y9cOwRIqtD5Gd0ZCkxbUIPyb-6MFwY2-TjrxLgJ2lV2xADMRobxbTJ0HBRjcFCtHOLjPVyfwSTdY8DHpnzg.jpg",
       "posted_at": "2026-12-25T21:08:49+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-27T04:50:45.331Z",
@@ -3405,23 +3422,6 @@
           "price": 899
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "İlbay's 9 Adet Mikrofiber Temizlik Bezi 40x60 CM",
-      "url": "https://yakaladin.com/firsat.php?id=20261225193053-afb43a44",
-      "price": 346,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225193053-afb43a44-k.jpg",
-      "posted_at": "2026-12-25T19:30:53+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:50:41.162Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T09:50:51.089Z",
-          "price": 346
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3447,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T20:36:13.521Z"
+      "added_at": "2026-12-27T20:40:54.547Z"
     }
   ]
 }
