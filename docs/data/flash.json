@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T00:31:26.509Z",
+  "updated_at": "2026-12-27T00:32:50.268Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Penti Super Fit 3Lü Sneaker Çorabı Siyah",
+      "url": "https://onual.com/urun/penti-super-fit-3lu-sneaker-corabi-siyah-p-3785518",
+      "price": 94,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/16/82/46/94/IMG-4792470235666962112.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T00:32:50.268Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:32:50.268Z",
+          "price": 94
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
@@ -3289,23 +3306,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 149
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Balparmak Yayla Ve Ova Çiçek Balı 850 Gr",
-      "url": "https://onual.com/urun/balparmak-yayla-ve-ova-cicek-bali-850-gr-p-30433",
-      "price": 399,
-      "image_url": "https://m.media-amazon.com/images/I/81dYTpnsUAL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 399
         }
       ]
     },
