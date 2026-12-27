@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-27T09:42:48.633Z",
+  "updated_at": "2026-12-27T09:45:49.683Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası 5 li Sütlü Gofrik",
+      "url": "https://yakaladin.com/firsat.php?id=20261227124050-6898998a",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227124050-6898998a-k.jpg",
+      "posted_at": "2026-12-27T12:40:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T09:45:39.306Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Kahve Dünyası Selection Kapsül Kahve 10'lu Kutu",
@@ -3371,23 +3383,6 @@
         {
           "at": "2026-12-25T22:40:59.825Z",
           "price": 115
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Alberto Taccini PASSION Kadın Parfümü -100 ml",
-      "url": "https://www.amazon.com.tr/dp/B0F14JGWJN?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 249.75,
-      "image_url": "https://cdn4.telesco.pe/file/Al4WRGA1tprzh29NWy0WyTWBODsBVJ6aRKtclcpnaqlPkzkxfLMHg9UpgWWg4qkBnPR8TVJU_2Rqxdpb8wLD7FmYlSkKzfsY-uTUv54IRuFXP3iQhXIvCgc3UoWs3GcaTin9dmV9225uH-Dr6M6A_qljii2PhnjfZgnHbDEriIl8GtGvdEHDhFq2kDsjf5CJs3oCoCvQSLi2LbKfRdLNY5EhDGlIYY4ODpc9HFNz-U-CGU6zIysl3SmXF3lraRLLOt427t_TrCuyHTLsuAJ_K5d5dOKAO_pL6hTkn8FlbOeCHz9hERvdbfZ3tSWrjn6CLNBNpFz8QhHABP2e4gnJhQ.jpg",
-      "posted_at": "2026-12-25T20:48:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T21:55:41.837Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:55:44.851Z",
-          "price": 249.75
         }
       ]
     }
