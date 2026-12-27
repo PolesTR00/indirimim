@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T04:52:49.531Z",
+  "updated_at": "2026-12-27T04:55:49.239Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Komili Ayçiçek Yağı 5 LT 2 adet alımda 425 TL",
+      "url": "https://www.yukarikaydir.com/migros/CjvijzFiH",
+      "price": 425,
+      "image_url": "https://cdn4.telesco.pe/file/J8WbBn_GHO-OgHy4EN2EkhIcjIPOPqCw4d27_RHw3bmMTiuBvbViSuJlSKd7F_pMvoGL6oWjEr5MnFdrY0yv-x4ZZNVeWI8gJy55mmr2NeHJoWXZCAH--sWcyXDRkqv6eSFn_L0nMXj0mxLvK_J_pbJTJzory8ZUFfjH5iWmFhflNv3X7ZzNHLSBI8AG_JbummNMx1SjuCyPQj9G7wl1WC4E7ChtY_neOLSy9xR7GL-eD6t6zasr2kmfHpgYRv_9NpxHwSLddj5GrbJZ5Nt5H35EsJZDpWZwwTyvrRi7HInUu24qz_KXu3SAMVx0qmzMk01Cnwz6mlwAVJUqUjTlQA.jpg",
+      "posted_at": "2026-12-25T21:14:36+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T04:55:42.885Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:55:49.230Z",
+          "price": 425
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mad Parfüm L101 200 Ml Kadın Perfume Mist",
@@ -3360,23 +3377,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 384
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Hmlt-İc İcona Regular Kadın Beyaz T-Shirt…",
-      "url": "https://onual.com/urun/hummel-hmlt-ic-icona-regular-kadin-beyaz-t-shirt-911867-9003-p-2088056",
-      "price": 184,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001086297908.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 184
         }
       ]
     }
