@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T08:27:48.551Z",
+  "updated_at": "2026-12-27T08:31:04.975Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Pepsi Kola Pet 4 x 1 L",
+      "url": "https://www.amazon.com.tr/dp/B07MY6SYTZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 178.67,
+      "image_url": "https://cdn4.telesco.pe/file/R1CIRmF7YufCrWKCBEh--WzMuUNW_I963trg1tvmsSsDhkol--LBB5pYruDHItTb4Zz66W7ThtG6hLVJrOj6ScOiVqER1xGG4baZLTIP1GLreK56pELnEIA1af4fDzLGUiEUIjr3MjsVJrZgrK41Td4x5OlggEM4PIli6psZREZtUfyZEoesG67bZoQVHmW9WVEE026Q3Gt1WeTeaggKOc5HL9chlfiZmN13soKKj3wxYXIm6MXxWOW2jX7lw9dmWL-zEUUPzMLSIYYlaMSDoLxmdMC5hdQqrvE3QPHKTbh96TsUfNxGJOIlN4rZxmazOsCXloztZwk_WdaYVkKugA.jpg",
+      "posted_at": "2026-12-27T08:25:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T08:31:01.950Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T08:31:04.967Z",
+          "price": 178.67
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Adidas Originals Samba Og Kadın Spor Ayakkabı Bordo",
+      "url": "https://yakaladin.com/firsat.php?id=20261227113048-05fe04f7",
+      "price": 2719,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227113048-05fe04f7-k.jpg",
+      "posted_at": "2026-12-27T11:30:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T08:30:54.757Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T08:31:04.967Z",
+          "price": 2719
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Qulat Erkek Termal Tayt",
@@ -3364,40 +3398,6 @@
         {
           "at": "2026-12-25T21:51:02.935Z",
           "price": 284
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Jacobs Selection Filtre Kahve 4'lü 250 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261225111901-7d62c659",
-      "price": 694,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225111901-7d62c659-k.jpg",
-      "posted_at": "2026-12-25T11:19:01+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:51:02.935Z",
-          "price": 694
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kahve Dünyası Lavi Sütlü ve Bitter Dolgulu Çikolata",
-      "url": "https://yakaladin.com/firsat.php?id=20261225111752-33dc1f59",
-      "price": 548,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225111752-33dc1f59-k.jpg",
-      "posted_at": "2026-12-25T11:17:52+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:51:02.935Z",
-          "price": 548
         }
       ]
     }
