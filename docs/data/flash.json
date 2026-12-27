@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T13:22:49.251Z",
+  "updated_at": "2026-12-27T13:26:12.551Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Logitech BRIO 100 Full HD Web Kamerası",
+      "url": "https://www.amazon.com.tr/dp/B0CDGGFCM8?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1821.72,
+      "image_url": "https://cdn4.telesco.pe/file/VAoId_2Cx_S6EJq9XBvNWOskZehe3ianxx8HOGZNTEGZ19wM4Am4Deahf8lQr4iADqj232hu2BvgdvlAk9_njT-uB3fR1EO8EYtoMPmOXUls9aHqUAVuwJdoxMzMVhOVvHTYhZhSwPVGGfI21Kur-JRbds_lA9Y15yuOTxTZApli64bD6r5KwC7vRIu_EaXNPla_-m1-S42LVvuRChoVlAbMPlYkUSsyLCPnUEPuX61j2YPLrjK6eWUieCIP4d_2Aj8Gw241kOuTSWS09tQDKKoDlvL8p1MNSzmMcHj2di_VnTIhNIpeb5Wa9-i7Yd0naYxxd8hvjbkgYReOWbMvrQ.jpg",
+      "posted_at": "2026-12-27T13:22:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T13:26:09.532Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T13:26:12.546Z",
+          "price": 1821.72
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Poloair Mercek Takvimli Döner Kasa Silikon Erkek Kol…",
@@ -3382,23 +3399,6 @@
           "price": 45
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 7000 Serisi Aqua 25.2 V Kablosuz Dik Süpürge",
-      "url": "https://yakaladin.com/firsat.php?id=20261226114234-80256edd",
-      "price": 12999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226114234-80256edd-k.jpg",
-      "posted_at": "2026-12-26T11:42:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:45:46.961Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:45:58.120Z",
-          "price": 12999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3432,7 +3432,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T13:20:48.963Z"
+      "added_at": "2026-12-27T13:26:09.532Z"
     }
   ]
 }
