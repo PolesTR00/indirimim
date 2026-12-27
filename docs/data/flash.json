@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T10:22:48.745Z",
+  "updated_at": "2026-12-27T10:25:45.687Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 5000 Serisi Buharlı Ütü",
+      "url": "https://yakaladin.com/firsat.php?id=20261227132321-7a23c8be",
+      "price": 1561,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227132321-7a23c8be-k.jpg",
+      "posted_at": "2026-12-27T13:23:21+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T10:25:35.553Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T10:25:45.679Z",
+          "price": 1561
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-26T06:42:15.393Z",
           "price": 1040
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Coverzone Aquatech 60W Çok Fonksiyonlu Veri Kablo Seti",
-      "url": "https://www.amazon.com.tr/dp/B0H9RX29ZR?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 135,
-      "image_url": "https://cdn4.telesco.pe/file/BMOM2-5TKmNJQgoKh7IR6cZnphRQWJHl98AW_KZgTSw_-qekwDG4k6P3VFDwXrnGR3hfDDcMhqqPadqLaYNhH9HtEQmpoKrac6uw1H-49SDxQt7ggjdmoYkhs8yElc3sKPdNOMzFcxBq5fiSiMyDpT7Or3a29QBEYDLGd9KUMvfzgR4cA_jTC2zFFXRMrEz0l01WNM5g0qNfi-EkGhYfRg22g1ZcSzuMGLmBY7ESChpfZphbedEm7OpiMBhJgQFPIQZ2P6LQBHZEMSi-HFTlAW6y5NELVdlwsi3UXC091SzkDgIBfQfIw2jP8AlxXMVBBgDq3fqvAxU8KgoIAjS2xw.jpg",
-      "posted_at": "2026-12-25T13:25:08+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T06:40:45.678Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T06:40:51.971Z",
-          "price": 135
         }
       ]
     }
