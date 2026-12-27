@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T17:45:52.888Z",
+  "updated_at": "2026-12-27T17:47:49.096Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dream Espresso Çekirdek Kahve",
+      "url": "https://onual.com/urun/dream-espresso-cekirdek-kahve-english-blend-1-kg-gunluk-kavurma-p-3785900",
+      "price": 486,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001536217238.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T17:47:49.096Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T17:47:49.096Z",
+          "price": 486
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Çocuk Akademi 5 Yaş Dikkat Seti",
@@ -2013,23 +2030,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 209
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Mini Gofrik Sütlü 12,5G * 10 Adet Antep…",
-      "url": "https://onual.com/urun/kahve-dunyasi-mini-gofrik-sutlu-12-5g-10-adet-antep-fistikli-lezzetli-cikolata-p-2533209",
-      "price": 122,
-      "image_url": "https://productimages.hepsiburada.net/s/367/424-600/110000383427862.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 122
         }
       ]
     },
