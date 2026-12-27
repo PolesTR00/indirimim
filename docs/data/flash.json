@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T05:15:49.374Z",
+  "updated_at": "2026-12-27T05:17:49.257Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Tudors Relax Fit Rahat Kesim %100 Pamuk Çift Cepli…",
+      "url": "https://onual.com/urun/tudors-relax-fit-rahat-kesim-100-pamuk-cift-cepli-fermuarli-bej-mont-erkek-gomlek-p-3750183",
+      "price": 500,
+      "image_url": "https://cdn.dsmcdn.com/ty1000037/product/media/images/prod/PIM/20251204/10/61f844a2-b272-45e3-a4b6-559b96a6432e/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T05:17:49.257Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T05:17:49.257Z",
+          "price": 500
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Betonia Blok Masaüstü Şömine-Betfire Şömine Yakıtı",
+      "url": "https://onual.com/urun/betonia-blok-masaustu-somine-betfire-somine-yakiti-p-3765777",
+      "price": 1029,
+      "image_url": "https://cdn.dsmcdn.com/ty1922/prod/QC_PREP/20260718/14/741fded8-0ad1-3a3d-9c4d-6aae6c9c6b51/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T05:17:49.257Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T05:17:49.257Z",
+          "price": 1029
+        }
+      ]
+    },
     {
       "store": "Migros",
       "title": "Komili Ayçiçek Yağı 5 L",
@@ -3343,40 +3377,6 @@
         {
           "at": "2026-12-25T21:51:02.935Z",
           "price": 526
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Özkan Underwear Özkan 0702 10'lu Paket Erkek Çocuk…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225103921-ddf7801a",
-      "price": 56,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225103921-ddf7801a-k.jpg",
-      "posted_at": "2026-12-25T10:39:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:51:02.935Z",
-          "price": 56
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Poloair Çift Klips Takvimli Kare Kasa Erkek Kol Saati…",
-      "url": "https://onual.com/urun/poloair-cift-klips-takvimli-kare-kasa-erkek-kol-saati-gumus-lacivert-renk-pl-0960e2x-p-3783502",
-      "price": 612,
-      "image_url": "https://cdn.dsmcdn.com/ty1832/prod/QC_ENRICHMENT/20260225/13/93ebd08d-b687-347e-a3d2-8d0669c2d502/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 612
         }
       ]
     }
