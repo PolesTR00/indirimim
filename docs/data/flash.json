@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T07:32:48.497Z",
+  "updated_at": "2026-12-27T07:35:51.039Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Revox Saç Kremi",
+      "url": "https://www.amazon.com.tr/dp/B07HRYXG66?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 125.55,
+      "image_url": "https://cdn4.telesco.pe/file/iigXn6NK2vydsOsRndqcOq_EuTINDOOA4YONV4cdZJbyHVt9sSWkRYIUMxmxzc4NocD4mH9b0OGPcT9tBbjwfTIBHDBNXdDvvHTqv7VC6v6p1lyzbSrvWffH2d537tE5fkKf5Jd_EBPuODco3hRCXKgSm8JoZkvckzk2HE8-hP2OWFu28lwNS5_LnK2i2_6DapzTi15DsihV8QlkpTrGpVPrp74zHPw0r9sA9CBdFm1UYZb1hlW0TDSAWNsIC-GVK9EzlOpjmedQ1PQw6vdgfGRrJXDRiFgl2ZqRiZzoVl-3Juxtcpr3vllT_JL2dYZKl3cISMrHJzewXSA0BOFXJA.jpg",
+      "posted_at": "2026-12-27T07:31:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T07:35:48.020Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T07:35:51.032Z",
+          "price": 125.55
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HiPP Organik Sütlaç 125 gr",
@@ -3368,18 +3385,6 @@
       "price": null,
       "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104442-0eca6dca-k.jpg",
       "posted_at": "2026-12-25T10:44:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Xo Deo Sensitive&Protectt Men Erkek 150Ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261225104349-79e1ceb4",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104349-79e1ceb4-k.jpg",
-      "posted_at": "2026-12-25T10:43:49+03:00",
       "source": "yakaladin",
       "added_at": "2026-12-25T21:50:52.487Z",
       "coupon": null,
