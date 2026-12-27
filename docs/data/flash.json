@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:31:05.945Z",
+  "updated_at": "2026-12-27T21:32:49.391Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -1818,6 +1818,23 @@
     },
     {
       "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
+      "price": 1399,
+      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T00:17:48.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:17:48.870Z",
+          "price": 1399
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
       "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
       "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
       "price": 80,
@@ -3397,23 +3414,6 @@
         {
           "at": "2026-12-26T10:10:55.490Z",
           "price": 8579
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Columbıa Css18-102 Erkek Kol Saati Gri",
-      "url": "https://sl.n11.com/n/vETWpnU",
-      "price": 1999,
-      "image_url": "https://cdn4.telesco.pe/file/hRKt_hQ64GzkiiRsrM_wxCvM0frWf1WM13IVOdtVN4F9K6zgDx1EnvQ2trumNRbIzOfPKBe03lMdL0q52ZHiGE6p8cpaGbJ7smS2TpKVWBqPrsJioDEWKVvqnM5k4lsMU5OJWkN3gh5dJGXjO8dHRVaC1zGkSO0bCFNVDJQB8uArZiAG7DiLDtOMoJ_f6EEBnCKGmXZEQxKMJ9tr8Fi2f-9pQwOk5Wcnm95ZJ-hMjOpfQJpeuIyXIX_1ve2kf2Dbal7W0ndNlzCuBmwOEM0rwQlGBeA9v_Bxipt-1aS0LJaoT7kvo7QJtHEwdK6hqbpTGWZD3I6i3HKC4He3w9CjvA.jpg",
-      "posted_at": "2026-12-26T10:00:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T10:06:19.061Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:06:22.072Z",
-          "price": 1999
         }
       ]
     }
