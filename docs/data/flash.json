@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T07:42:48.482Z",
+  "updated_at": "2026-12-27T07:45:54.938Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "HP OmniBook 7 Aero Laptop Next Gen AI",
+      "url": "https://www.amazon.com.tr/dp/B0GLR3F34N?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 51124.17,
+      "image_url": "https://cdn4.telesco.pe/file/ZB6np-GrZBeHXSlz5YI15Thx8B0SsYH8n_zJJHH9L5qMAhlMHMU9bhJmmkc9DO6UA0JD2ZkQZYq5Qe5kowgof7Ry44Zdc5mVLItgn9aMU2oqKprjOaRynr-lLSxri91UkKcNO3DHGryH5LmUKjaUk3A2neqic1Ce1NFoLvYz1-LETkzrUoLW-N6vU_BJgJPuivRh6FTRNh7BPHT8qaVrLsSRUeD6HWFaMrqsf-lmOPr890ooVPAbDYWb2rn7n_ivHrGvpRXQltyGYQl_pDiAsq9ENZt-bRadu1vswaTj9f9nrHFnGQ1txvlJCs19Z9K-PpkJmgHUMuBbJBskViTvrA.jpg",
+      "posted_at": "2026-12-27T07:41:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T07:45:51.917Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T07:45:54.932Z",
+          "price": 51124.17
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Revox Saç Kremi",
@@ -3377,18 +3394,6 @@
           "price": 126
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nazar Şekersiz Çilek Aromalı Sakız Damlaları 5 x 20…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225104442-0eca6dca",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104442-0eca6dca-k.jpg",
-      "posted_at": "2026-12-25T10:44:42+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
