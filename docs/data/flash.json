@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T18:05:48.164Z",
+  "updated_at": "2026-12-27T18:07:49.073Z",
   "deals": [
+    {
+      "store": "n11",
+      "title": "Paşabahçe Frezya 3'Lü Dikdörtgen Cam Kase 14X8,5 Cm",
+      "url": "https://onual.com/urun/pasabahce-frezya-3-lu-dikdortgen-cam-kase-14x8-5-cm-p-3747965",
+      "price": 169,
+      "image_url": "https://n11scdn3.akamaized.net/a1/org/07/68/78/02/IMG-7772504569656779667.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T18:07:49.073Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T18:07:49.073Z",
+          "price": 169
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dream Espresso Çekirdek Kahve",
@@ -2013,23 +2030,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 899
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Hascevher 14 Cm Gelincik Kulplu Sütlük Tencere Kapaksız",
-      "url": "https://onual.com/urun/hascevher-14-cm-gelincik-kulplu-sutluk-tencere-kapaksiz-p-3104620",
-      "price": 209,
-      "image_url": "https://cdn.dsmcdn.com/ty2004/prod/QC_ENRICHMENT/20261103/17/630c1336-9749-383e-89b4-f4f6d82fc868/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 209
         }
       ]
     },
