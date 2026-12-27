@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T11:52:48.963Z",
+  "updated_at": "2026-12-27T11:55:51.991Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "CORSAIR VENGEANCE DDR5 RAM 48GB 5600MHz CL40 Intel XMP…",
+      "url": "https://www.amazon.com.tr/dp/B0BVN1YZKV?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 36575,
+      "image_url": "https://cdn4.telesco.pe/file/D34cxf23126T23H3pwkWjbvTyn_50f4WzVDj5llCDaYA0j_fuVSBPdEONty34EQdwVofH5-IKBaDzAJcuWf-R37wXPxaRvzo-9KGmjpw7lZhaZQEPcAKceY0BUPB0LoLo2H-w0_oKj-REnAWXfWWlVk9zW0CDNImcl7Ns5vf-FaLKin2zmY6HTsDHtUTnEnhOTOi7PCRDjg4VGkE3dV4rXTGtWOad_RddWHybIqrS8VSReG4Zq2mvErI-VO6TeC1pG9Y0t9bl1fR99d4asWPMIC-lhvt4SUzqbtmxX4WF9LeFoQRJHLLFNboGx-wYgwpia91aYZMCq5Ccz_dJBcOJQ.jpg",
+      "posted_at": "2026-12-27T11:50:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T11:55:48.962Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:55:51.982Z",
+          "price": 36575
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Kumda Türk Kahve Makinesi Siyah 5 Fincan…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227145110-7ee9fde3",
+      "price": 1048,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227145110-7ee9fde3-k.jpg",
+      "posted_at": "2026-12-27T14:51:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T11:55:41.645Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:55:51.982Z",
+          "price": 1048
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Classic Legendary Vakumlu Çelik Termos",
@@ -3352,40 +3386,6 @@
         {
           "at": "2026-12-26T08:26:57.344Z",
           "price": 249
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal FV9844 Ultimate Pure 60 Gr Sürekli ve 250 Gr Şok…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225171816-d3ad5c82",
-      "price": 2776,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225171816-d3ad5c82-k.jpg",
-      "posted_at": "2026-12-25T17:18:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:25:36.135Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:25:46.619Z",
-          "price": 2776
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kazak Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261226112035-5474d599",
-      "price": 250,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226112035-5474d599-k.jpg",
-      "posted_at": "2026-12-26T11:20:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:20:42.165Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:20:52.818Z",
-          "price": 250
         }
       ]
     }
