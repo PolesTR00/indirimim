@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T04:37:49.107Z",
+  "updated_at": "2026-12-27T04:41:26.325Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 2200 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B07MMSHC4R?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 8399.3,
+      "image_url": "https://cdn4.telesco.pe/file/ZaDiihDgqiwnzayyoDVBX8-55cy4P9sCPhA7-IwQ0fL9t3UqRgH5qa5_H5B5ctLORZ84ZXlkXxdS_vqIQzFt_B7ncm49KHEoDVPx9UfqGXCVNIR1GCjeJCHIUTkmuALo5UKo5ejhff7UZlfGkNTZ4YPKrMyvqHaCvO-KNCo1AHbbYZyn_FWyLRtwOze2O7Nhdd50PWawvPOwEpMX7mCB-YXnVsj7HOkx6C3ncBBTYtTX2KI5QwHpAj99U5xGfN414_146pUN-XJCSoaJQKp2sE-Vo3IJbSIgRXfW38ti3tr5Zezin3QBO7dwIil07-9DxrJa5L9MIeLvBoCxSS9YdA.jpg",
+      "posted_at": "2026-12-27T04:36:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T04:41:23.307Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:41:26.320Z",
+          "price": 8399.3
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "Penti Super Fit 3Lü Sneaker Çorabı Siyah",
@@ -3360,23 +3377,6 @@
         {
           "at": "2026-12-25T21:05:54.000Z",
           "price": 43.12
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Antifriz Kırmızı 16KG -56 NTX Cwr 1655",
-      "url": "https://www.amazon.com.tr/dp/B0FTXJ2ZR2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2503.58,
-      "image_url": "https://cdn4.telesco.pe/file/owRersl9u92yFwMU9b1MMUALIXLgfPsrMCz4SstcbnZzH9nTfNPMx-nu9oj2X-kMtNi_YtnVP7ng0nWYitXNN4uE1DMTlFtsrOUqn23V87RDq-WoI2Bwv3BeL433hERbF5oxnBTpMrTJPeJdORgKVzxN0mTZ0oO3kOvtsmTZq9vC9bCzDidvtT1frBDihRaWaTVCz2vAJ86xjqo34WqCq2SJNGYWERI9NcJtLlePH1Ttc6cBvlAnucJwk3CnrtB6m4msDL6Nah2_6Vh2e7D_LJqdLfOkaCJjdgSAEgDIVkFM_4kDjGMF11DgmmoKxeQOu0NIpJilDHUXOVKDNlQByA.jpg",
-      "posted_at": "2026-12-25T21:02:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-25T21:05:50.987Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:05:54.000Z",
-          "price": 2503.58
         }
       ]
     }
