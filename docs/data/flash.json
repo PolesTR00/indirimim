@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T11:57:48.971Z",
+  "updated_at": "2026-12-27T11:59:30.637Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips myLiving Pongee Tavan/Duvar 3'lü Beyaz Spot…",
+      "url": "https://www.amazon.com.tr/dp/B073JNSTD3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2959.99,
+      "image_url": "https://cdn4.telesco.pe/file/AJooLR84RJnD02PEHOjSE-wXkB-OgK5nEEEuSYtnDch_KV7AizbjKlTdCQLKvG-teNDj4ZnqaQjuxJNNWp4vDNggpHkcJRdNrUbiy7T_QIapDwcYAMfkSiOhQ0iUT7nGMSMrHZzrJFxe_fSDJ3ro6k1mIbArIQQoIQgWqOPUtFkl59Ylh1upu3mjA2oebOO1CYFyhstTksL8CyPgJ0zx04skXKiQGA_eRAuhAoMYPXW2Z9vpW1FWvHuXNW3b3TL35Uujf3pexgKqZq0Jm1cChA-T4P6sFApG3gVJkLcl3EkcXXometUcJEQOVby9HF94Ys8t5JN2OXysG_kHbXbsyw.jpg",
+      "posted_at": "2026-12-27T11:57:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T11:59:27.616Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:59:30.631Z",
+          "price": 2959.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "CORSAIR VENGEANCE DDR5 RAM 48GB 5600MHz CL40 Intel XMP…",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-26T08:35:54.527Z",
           "price": 590
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
-      "url": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 249,
-      "image_url": "https://cdn4.telesco.pe/file/pWwR_ComY9EHX0o-fAYrVY_nhL0mYSsAu5cDX1XNq-7G-m9pV2y8MZEnQ6yLDGtxSbULpg_5J2wQdoyqSUeL82ldckzwBW2p-C_-hui0sbytCteogbp4m_CmAlSYHozIsefLjSMYjqFlf67SLZvCUrxY_7RSAYt0w5igpuJ6EMA0jC6R8UwHokR1lnoyygz7OzMJsxkWOp51CW90Lu4AWnmF19J3kLMxtUhlHoExHA6L777-bdtjrAYHhPhCWaFK7nhaGl8nnHboCoYYnYlCZSglhV7bi2TYviDNDTNs8kLJREA4BGl1YrDyhjvmhUBXR3qUh9XB0FXkCFjg04ObGw.jpg",
-      "posted_at": "2026-12-26T08:26:02+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T08:26:51.056Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:26:57.344Z",
-          "price": 249
         }
       ]
     }
