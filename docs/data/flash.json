@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T04:50:51.572Z",
+  "updated_at": "2026-12-27T04:52:49.531Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mad Parfüm L101 200 Ml Kadın Perfume Mist",
+      "url": "https://onual.com/urun/mad-parfum-l101-200-ml-kadin-perfume-mist-body-mist-p-3783221",
+      "price": 149,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001984920159.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T04:52:49.531Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:52:49.531Z",
+          "price": 149
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -3360,23 +3377,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 184
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Züber Ice Tea Limon 250Ml X 24 Adet",
-      "url": "https://onual.com/urun/zuber-ice-tea-limon-250ml-x-24-adet-p-2596801",
-      "price": 711,
-      "image_url": "https://m.media-amazon.com/images/I/81jldWPgGmL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 711
         }
       ]
     }
