@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T13:27:49.107Z",
+  "updated_at": "2026-12-27T13:31:21.912Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 17 Pro 512 GB: 120 Hz’e kadar ProMotion…",
+      "url": "https://www.amazon.com.tr/dp/B0FQG1CTVT?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 107914.32,
+      "image_url": "https://cdn4.telesco.pe/file/WRjZ8GI34tyCdIXw5tLnoPJ0IHsul05NLjuHpH1CJXnavvNrJVtYGIv4NkBwLViMVIFoBcnJuQjCo6KuPMksWAg3O05Zvnp20GhWmh6mYFr-bCHPP_KF_BBo7jmbY9GP-zQUlO0OTRma2AeqM4WP1S3D7XKEQooDEKDauBFwt_QHNr733H7NBqNF3bXRVb6a9-WXuzh3UyZnydf8Th4o9CgqGBc2xcwZSQqmsw7KGsd8pM5eM6DUrKEpfD4l5AxCg6q5o564xV8Iz9vZAAnS2l5tTUV7J8JKETlaoArDDykC8Rn1KSwn0lMmEZ3hClKwKPVjI9CASyY1zrhodEe65g.jpg",
+      "posted_at": "2026-12-27T13:26:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T13:31:18.893Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T13:31:21.907Z",
+          "price": 107914.32
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Logitech BRIO 100 Full HD Web Kamerası",
@@ -3382,23 +3399,6 @@
           "price": 499
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Yayla Yemek Hazır Tereyağlı Kuru Fasulye 250 Gr x5",
-      "url": "https://yakaladin.com/firsat.php?id=20261225180036-e2178fb1",
-      "price": 45,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225180036-e2178fb1-k.jpg",
-      "posted_at": "2026-12-25T18:00:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:50:57.311Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:51:07.756Z",
-          "price": 45
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3432,7 +3432,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T13:26:09.532Z"
+      "added_at": "2026-12-27T13:31:18.893Z"
     }
   ]
 }
