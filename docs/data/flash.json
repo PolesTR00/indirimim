@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T11:31:12.356Z",
+  "updated_at": "2026-12-27T11:32:48.827Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Blisson Dokunmatik Masa Lambası Şarjlı Gold 3 Renk…",
+      "url": "https://onual.com/urun/blisson-dokunmatik-masa-lambasi-sarjli-gold-3-renk-ayarlanabilir-isik-siddetdi-mantar-lamba-calisma-p-3785893",
+      "price": 249,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003138717881.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T11:32:48.827Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:32:48.827Z",
+          "price": 249
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "MANGO WALLET CAPULETO",
@@ -896,23 +913,6 @@
         {
           "at": "2026-12-27T05:12:49.388Z",
           "price": 425
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Delly 12 Adet Çikolata Kaplı",
-      "url": "https://onual.com/urun/delly-12-adet-cikolata-kapli-bademli-cilekli-meyveli-bar-35g-p-1273498",
-      "price": 113,
-      "image_url": "https://cdn.dsmcdn.com/ty1943/prod/QC_ENRICHMENT/20260604/16/bd2f8e97-d384-313c-963c-f3a7b1ab211e/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:12:49.388Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:12:49.388Z",
-          "price": 113
         }
       ]
     },
