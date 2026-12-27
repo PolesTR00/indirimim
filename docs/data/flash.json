@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T11:59:30.637Z",
+  "updated_at": "2026-12-27T12:01:18.649Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
+      "url": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 249,
+      "image_url": "https://cdn4.telesco.pe/file/pWwR_ComY9EHX0o-fAYrVY_nhL0mYSsAu5cDX1XNq-7G-m9pV2y8MZEnQ6yLDGtxSbULpg_5J2wQdoyqSUeL82ldckzwBW2p-C_-hui0sbytCteogbp4m_CmAlSYHozIsefLjSMYjqFlf67SLZvCUrxY_7RSAYt0w5igpuJ6EMA0jC6R8UwHokR1lnoyygz7OzMJsxkWOp51CW90Lu4AWnmF19J3kLMxtUhlHoExHA6L777-bdtjrAYHhPhCWaFK7nhaGl8nnHboCoYYnYlCZSglhV7bi2TYviDNDTNs8kLJREA4BGl1YrDyhjvmhUBXR3qUh9XB0FXkCFjg04ObGw.jpg",
+      "posted_at": "2026-12-26T08:26:02+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T12:01:12.385Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T12:01:18.644Z",
+          "price": 249
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips myLiving Pongee Tavan/Duvar 3'lü Beyaz Spot…",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-26T08:35:54.527Z",
           "price": 249
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robeve 450ML Bebek Mama Saklama Termosu",
-      "url": "https://yakaladin.com/firsat.php?id=20261226113117-d6a6b172",
-      "price": 590,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226113117-d6a6b172-k.jpg",
-      "posted_at": "2026-12-26T11:31:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:35:44.492Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:35:54.527Z",
-          "price": 590
         }
       ]
     }
