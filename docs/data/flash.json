@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T14:47:48.464Z",
+  "updated_at": "2026-12-27T14:50:49.617Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hascevher Profex Plus 28 cm Tava Kapaksız İndüksiyonlu",
+      "url": "https://yakaladin.com/firsat.php?id=20261227174657-456358f8",
+      "price": 586,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227174657-456358f8-k.jpg",
+      "posted_at": "2026-12-27T17:46:57+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T14:50:39.426Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T14:50:49.612Z",
+          "price": 586
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
@@ -3390,23 +3407,6 @@
       "added_at": "2026-12-26T09:20:39.837Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "N11",
-      "title": "Einhell Professional Akülü Darbeli Somun Sıkma IMPAXXO…",
-      "url": "https://yakaladin.com/firsat.php?id=20261226120831-a524e5fb",
-      "price": 3599,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226120831-a524e5fb-k.jpg",
-      "posted_at": "2026-12-26T12:08:31+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:10:53.628Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T09:11:04.140Z",
-          "price": 3599
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3440,7 +3440,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T14:45:54.174Z"
+      "added_at": "2026-12-27T14:50:46.599Z"
     }
   ]
 }
