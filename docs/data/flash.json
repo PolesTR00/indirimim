@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T08:41:31.495Z",
+  "updated_at": "2026-12-27T08:42:48.479Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Robolog Ağız Duşu Şarj Edilebilir 4 Başlıklı…",
+      "url": "https://onual.com/urun/robolog-agiz-dusu-sarj-edilebilir-4-baslikli-tasinabilir-dis-protez-agiz-bakim-temizleme-6886-yesil-p-3785892",
+      "price": 487,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001709335248.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T08:42:48.479Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T08:42:48.479Z",
+          "price": 487
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bella Notte Bebe Mavi Pamuklu Aplike Detaylı Uzun…",
@@ -378,23 +395,6 @@
         {
           "at": "2026-12-27T05:03:01.560Z",
           "price": 104
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Yaşes Siyah Sırt Çantası",
-      "url": "https://onual.com/urun/hummel-yases-siyah-sirt-cantasi-p-3563048",
-      "price": 384,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000924466733.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:03:01.560Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:03:01.560Z",
-          "price": 384
         }
       ]
     },
