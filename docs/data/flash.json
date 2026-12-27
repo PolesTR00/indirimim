@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T15:17:48.357Z",
+  "updated_at": "2026-12-27T15:20:52.113Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Vestel Mix & Go Blender",
+      "url": "https://yakaladin.com/firsat.php?id=20261227181826-42774a58",
+      "price": 1249,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227181826-42774a58-k.jpg",
+      "posted_at": "2026-12-27T18:18:26+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T15:20:41.429Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T15:20:52.107Z",
+          "price": 1249
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Elart Rainbow Havlu Seti Pamuklu 4 Adet Mavi",
@@ -3395,18 +3412,6 @@
       "added_at": "2026-12-26T09:20:39.837Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Air Wick Elektrikli Oda Kokusu Yedek Şişe",
-      "url": "https://yakaladin.com/firsat.php?id=20261226121543-b4dd2d9a",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226121543-b4dd2d9a-k.jpg",
-      "posted_at": "2026-12-26T12:15:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:20:39.837Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3440,7 +3445,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T15:15:48.279Z"
+      "added_at": "2026-12-27T15:20:49.092Z"
     }
   ]
 }
