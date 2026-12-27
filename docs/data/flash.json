@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:01:36.143Z",
+  "updated_at": "2026-12-27T21:02:53.720Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -1727,6 +1727,23 @@
     },
     {
       "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
+      "price": 1399,
+      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T00:17:48.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:17:48.870Z",
+          "price": 1399
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
       "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
       "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
       "price": 80,
@@ -2181,23 +2198,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 339
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Coca-Cola Orijinal Tat Kutu 6X250 Ml",
-      "url": "https://onual.com/urun/coca-cola-orijinal-tat-kutu-6x250-ml-p-1014541",
-      "price": 157,
-      "image_url": "https://m.media-amazon.com/images/I/71b+nE0P0AL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 157
         }
       ]
     },
