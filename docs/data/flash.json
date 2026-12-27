@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:11:10.661Z",
+  "updated_at": "2026-12-27T23:12:51.669Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -1796,6 +1796,23 @@
         {
           "at": "2026-12-27T00:32:50.268Z",
           "price": 94
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
+      "price": 1399,
+      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T00:17:48.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:17:48.870Z",
+          "price": 1399
         }
       ]
     },
