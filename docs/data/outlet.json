@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:14:43.764Z",
+  "updated_at": "2026-12-27T15:21:08.144Z",
   "products": [
     {
       "store": "troy",
@@ -217,8 +217,8 @@
       "url": "https://www.troyestore.com/apple-smart-folio-for-ipad-10th-generation-lem_212070",
       "price": 1299,
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqdr3zma-ipad-10-nesil-icin-smart-folio-limonata-mqdr3zma-638036766282892326.jpeg",
-      "availability": "IN_STOCK",
-      "cart_active": true,
+      "availability": "SOLD_OUT",
+      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
