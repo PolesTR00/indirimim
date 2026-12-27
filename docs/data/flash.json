@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T18:20:49.616Z",
+  "updated_at": "2026-12-27T18:22:51.088Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Sba Socks 5Li Unisex Yılbaşı Kısa Patik Bilek Çorap",
+      "url": "https://onual.com/urun/sba-socks-5li-unisex-yilbasi-kisa-patik-bilek-corap-p-3785902",
+      "price": 148,
+      "image_url": "https://cdn.dsmcdn.com/ty2013/prod/QC_PREP/20261108/02/c45bc1e2-6f98-3c86-8491-829361079e5d/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T18:22:51.088Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T18:22:51.088Z",
+          "price": 148
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Kapsül Pro Max Bulaşık Makinesi Deterjanı…",
@@ -2047,23 +2064,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 291
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
-      "url": "https://onual.com/urun/julius-meinl-trend-collection-coffee-crema-intenso-cekirdek-kahve-1-kg-p-1355073",
-      "price": 899,
-      "image_url": "https://m.media-amazon.com/images/I/71BmiDYanbL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 899
         }
       ]
     },
