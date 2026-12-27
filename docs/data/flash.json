@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T08:07:48.771Z",
+  "updated_at": "2026-12-27T08:10:50.997Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227110723-e3dcc99e",
+      "price": 256,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227110723-e3dcc99e-k.jpg",
+      "posted_at": "2026-12-27T11:07:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T08:10:40.748Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T08:10:50.990Z",
+          "price": 256
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HP OmniBook 7 Aero Laptop Next Gen AI",
@@ -3375,23 +3392,6 @@
         {
           "at": "2026-12-25T21:51:02.935Z",
           "price": 65570
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Head & Shoulders Klasik Bakım 2'si 1 Arada Kepeğe…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225104605-a454755d",
-      "price": 126,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225104605-a454755d-k.jpg",
-      "posted_at": "2026-12-25T10:46:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:51:02.935Z",
-          "price": 126
         }
       ]
     }
