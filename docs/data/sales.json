@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T15:12:41.207Z",
+ "updated_at": "2026-12-27T16:07:43.534Z",
  "pp_at": null,
- "steam_at": "2026-12-27T03:51:08.605Z",
- "live_at": "2026-12-27T13:47:36.557Z",
+ "steam_at": "2026-12-27T16:07:40.803Z",
+ "live_at": "2026-12-27T16:07:41.450Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -150,27 +150,27 @@
    ]
   },
   {
-   "id": "epic-free-unbeatable-e0ea49",
+   "id": "epic-free-monument-valley-3-e8f642",
    "store": "Epic Games",
    "kind": "free",
-   "title": "Ücretsiz: UNBEATABLE",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "title": "Ücretsiz: Monument Valley 3",
+   "start": "2026-12-27",
+   "end": "2026-12-28",
    "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/unbeatable-e0ea49",
-   "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+   "url": "https://store.epicgames.com/tr/p/monument-valley-3-e8f642",
+   "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
    "src": "live",
    "regions": [
     "ALL"
    ]
   },
   {
-   "id": "epic-free-c44e9c5a41fd409baca8acb28887ecd8",
+   "id": "epic-free-a531d855e14041518358f2d1f743adde",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-27",
-   "end": "2026-12-28",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -184,7 +184,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-27",
+   "start": "2026-12-28",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
