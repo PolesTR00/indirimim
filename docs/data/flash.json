@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T10:15:52.720Z",
+  "updated_at": "2026-12-27T10:17:49.050Z",
   "deals": [
+    {
+      "store": "Trendyol",
+      "title": "Elvan Tanışma Paketi",
+      "url": "https://onual.com/urun/elvan-tanisma-paketi-p-2103906",
+      "price": 236,
+      "image_url": "https://cdn.dsmcdn.com/ty1000517/product/media/images/prod/PIM/20261209/11/1619c43a-ceb5-440a-9167-ee27be236b10/1_org_zoom.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T10:17:49.050Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T10:17:49.050Z",
+          "price": 236
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Juo 66W USB-A to USB Type-C Silikon Hızlı Şarj ve Data…",
@@ -689,23 +706,6 @@
         {
           "at": "2026-12-27T05:07:49.171Z",
           "price": 130
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Pugalo 82 Cm Krem Iki Katlı Kedi Tırmalama Tahtası…",
-      "url": "https://onual.com/urun/pugalo-82-cm-krem-iki-katli-kedi-tirmalama-tahtasi-catnipli-tirmalama-tahtasi-minder-yuzey-minder-p-1249612",
-      "price": 59,
-      "image_url": "https://cdn.dsmcdn.com/ty1498/product/media/images/prod/QC/20240823/19/18f711bb-e721-3141-b426-ea280b0c7b33/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:07:49.171Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:07:49.171Z",
-          "price": 59
         }
       ]
     },
