@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T12:27:49.065Z",
+  "updated_at": "2026-12-27T12:31:01.436Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227152846-7ff94490",
+      "price": 188,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227152846-7ff94490-k.jpg",
+      "posted_at": "2026-12-27T15:28:46+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T12:30:51.163Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T12:31:01.431Z",
+          "price": 188
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 5400 Serisi LatteGo Tam Otomatik Espresso…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227152739-b35846f2",
+      "price": 16199,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227152739-b35846f2-k.jpg",
+      "posted_at": "2026-12-27T15:27:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T12:30:51.163Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T12:31:01.431Z",
+          "price": 16199
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple Watch SE 3 GPS 40 mm Yıldız Işığı Alüminyum Kasa…",
@@ -3362,35 +3396,6 @@
           "price": 999
         }
       ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
-      "url": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 249.95,
-      "image_url": "https://cdn4.telesco.pe/file/eR3YKXMjFm91NNATmclAkSqG-EVpzVH7xv1l5XWWhEs0mHsgvPSSGj86sQPxHXOtBcBUFlKzUWCSyxlQY5WCnrcpx_kC1Pwn64Lt2a3jPfY4aZ2qjFop4Pj0rQz1NbILzoGVK3b6Q_rhYqxGkObJmrwbhV0JE_iyiCVbdZiM1yq3JZ0WYGvSM2Y7ONIjy1dUrXYbhhgB4W20PdV5_pHWcuq-jOM7VnoFV8vMcVtYlTEntmGI53H79xIpRqDr-Xd3-fksC5jPN-9VVmiWFxtXPcYQSyAB3npYbhh68FbwRuHy9pRt8JXZE3qcKPRYq_9TquMGy2zkehmNz48Wy5xS9g.jpg",
-      "posted_at": "2026-12-26T08:40:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T08:40:47.144Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:40:50.153Z",
-          "price": 249.95
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Ürünlerinde YILDIZ300 Kodu 900 TL ve Üzeri…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225172758-ea18b691",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225172758-ea18b691-k.jpg",
-      "posted_at": "2026-12-25T17:27:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:40:40.140Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3424,7 +3429,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T12:25:41.810Z"
+      "added_at": "2026-12-27T12:30:58.420Z"
     }
   ]
 }
