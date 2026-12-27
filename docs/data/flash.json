@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T10:47:48.822Z",
+  "updated_at": "2026-12-27T10:50:53.303Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Blisson Dokunmatik Masa Lambası Şarjlı Gold 3 Renk…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227134853-21b543cb",
+      "price": 249,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227134853-21b543cb-k.jpg",
+      "posted_at": "2026-12-27T13:48:53+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T10:50:42.752Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T10:50:53.297Z",
+          "price": 249
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 36oz Pipetli…",
@@ -3369,23 +3386,6 @@
         {
           "at": "2026-12-26T06:55:44.075Z",
           "price": 487
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Madame Coco Sheep Banyo Paspasi",
-      "url": "https://yakaladin.com/firsat.php?id=20261225170143-a9f7a077",
-      "price": 329,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225170143-a9f7a077-k.jpg",
-      "posted_at": "2026-12-25T17:01:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T06:50:46.512Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T06:50:56.617Z",
-          "price": 329
         }
       ]
     }
