@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T14:40:53.571Z",
+  "updated_at": "2026-12-27T14:42:48.763Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
+      "url": "https://onual.com/urun/amboss-prime-6-parca-paslanmaz-celik-saklama-kabi-seti-p-2497412",
+      "price": 537,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000837231520.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T14:42:48.763Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T14:42:48.763Z",
+          "price": 537
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips 5000 Serisi Buharlı Ütü",
@@ -1979,23 +1996,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 249
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Tudors Erkek Regular Fit Klasik Kesim Pamuklu 2 İplik…",
-      "url": "https://onual.com/urun/tudors-erkek-regular-fit-klasik-kesim-pamuklu-2-iplik-yumusak-dokulu-bisiklet-yaka-gri-esofman-p-3784929",
-      "price": 538,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002990274550.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 538
         }
       ]
     },
