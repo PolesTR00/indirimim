@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-27T19:12:49.187Z",
+  "updated_at": "2026-12-27T19:15:51.009Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aksüt İncir Kuru Incir Lerida Dizim 2500G",
+      "url": "https://app.hb.biz/r5kVIQng2Bot",
+      "price": 100,
+      "image_url": "https://cdn4.telesco.pe/file/eXADZ0JAL7nwR9whIt7E_CIdw8Aeih-D25SivG-fvtkGcjBVtZTwl7pdaY9Eey9AFNX12ARfmrKPL2sBowGIkgRtayMpfQUHRG20PPxDSFDPz6yLhejI38KZjgt7WgBrdLu7opoy43d6ogio-Vk-FcLCfI396syet27MIT4BQOGeFlhQrZ44ftveQyWWzRf4wdMnTBdhk5bnQ-Yf6mHyj4rgA-51khOj1xI8Z_r-dJtDPCF7SFf8oW21mqaM6X9OHud-yyArvulhQPgYyg6JR_qt-KJb6laJL0ZDsWenfsmV2wEwgYv1IpZ2uETOdvPfW99L6GveKNI0KPHG53GVvQ.jpg",
+      "posted_at": "2026-12-27T19:13:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T19:15:43.843Z",
+      "coupon": {
+        "code": null,
+        "text": "581 TL 100AKSUT Kodunu sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-27T19:15:51.002Z",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Aksüt İncir Kuru Incir Lerida Dizim 2500G",
+      "url": "https://yakaladin.com/firsat.php?id=20261227220622-5453e253",
+      "price": 232,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227220622-5453e253-k.jpg",
+      "posted_at": "2026-12-27T22:06:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T19:15:39.947Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T19:15:51.002Z",
+          "price": 232
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Aksüt İncir Kuru Incir Lerida Dizim 2500G",
@@ -3385,35 +3422,6 @@
           "price": 122
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Lavi Bitter Çilek Dolgulu Çikolata 300G",
-      "url": "https://yakaladin.com/firsat.php?id=20261226124110-df644756",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226124110-df644756-k.jpg",
-      "posted_at": "2026-12-26T12:41:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:45:41.071Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Çaykur Rize Turist Çay 1000 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261225192139-bc97d59f",
-      "price": 330,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225192139-bc97d59f-k.jpg",
-      "posted_at": "2026-12-25T19:21:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T09:45:41.071Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T09:45:51.227Z",
-          "price": 330
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3439,7 +3447,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T19:11:30.686Z"
+      "added_at": "2026-12-27T19:15:47.985Z"
     }
   ]
 }
