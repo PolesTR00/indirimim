@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T05:01:21.521Z",
+  "updated_at": "2026-12-27T05:03:01.560Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Selpak Professional Recycled V Katlama Peçete X 18…",
+      "url": "https://onual.com/urun/selpak-professional-recycled-v-katlama-pecete-x-18-paket-p-2337407",
+      "price": 104,
+      "image_url": "https://m.media-amazon.com/images/I/61ahXY6A1yL._AC_SL1126_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T05:03:01.560Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T05:03:01.560Z",
+          "price": 104
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Yaşes Siyah Sırt Çantası",
+      "url": "https://onual.com/urun/hummel-yases-siyah-sirt-cantasi-p-3563048",
+      "price": 384,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000924466733.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T05:03:01.560Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T05:03:01.560Z",
+          "price": 384
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hummel Hmlt-İc İcona Regular Kadın Beyaz T-Shirt…",
@@ -3343,40 +3377,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 113
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Delly Çikolata Kaplı Bademli & Muzlı Meyveli Bar 12…",
-      "url": "https://onual.com/urun/delly-cikolata-kapli-bademli-muzli-meyveli-bar-12-adet-x-35g-p-2591118",
-      "price": 130,
-      "image_url": "https://cdn.dsmcdn.com/ty1926/prod/QC_ENRICHMENT/20260604/16/23737ed9-f83c-37a9-b69f-947d5f10e5bf/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 130
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Pugalo 82 Cm Krem Iki Katlı Kedi Tırmalama Tahtası…",
-      "url": "https://onual.com/urun/pugalo-82-cm-krem-iki-katli-kedi-tirmalama-tahtasi-catnipli-tirmalama-tahtasi-minder-yuzey-minder-p-1249612",
-      "price": 59,
-      "image_url": "https://cdn.dsmcdn.com/ty1498/product/media/images/prod/QC/20240823/19/18f711bb-e721-3141-b426-ea280b0c7b33/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 59
         }
       ]
     }
