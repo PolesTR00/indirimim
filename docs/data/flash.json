@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T12:57:49.358Z",
+  "updated_at": "2026-12-27T13:01:15.008Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Emsan Közde Türk Kahve Makinesi Shiny Black",
+      "url": "https://www.amazon.com.tr/dp/B0GNN6JYSC?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 899.63,
+      "image_url": "https://cdn4.telesco.pe/file/RgA82KiZXxme9LuipGGlk68pLyv_UOvSUKwfDWnWXh2JM2d_XR-UbB6ObkcoqoG6AYTkYMKbQBEnBVJMQGhfiUg2buP6NVaJaKJYbDwARq03FvIvuYnyXQAOptLe7CvLfrwTwNsXYOF0j8KmjcW6mulMBsi7qo7T4-f9ytzt9ekUfmXvr-1Q5moBr_pCFW6y9vbjg68sD8VrA0l8At3qTzVDAigbrOsxWjjM5FdCAuks-DFxle1zz2M4ZdVp8xdMQdx3HuZqEbFjg_U0yslH_-tVwBGT9_bDUSqBWnSptugPDRvSil676jkzsXgYKONn_oqtk3Y08cUnyBwq-XKazA.jpg",
+      "posted_at": "2026-12-27T12:59:38+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T13:01:11.982Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T13:01:15.000Z",
+          "price": 899.63
+        }
+      ]
+    },
     {
       "store": "n11",
       "title": "U.s. Polo Assn. Erkek Gri Melanj Hırka Triko…",
@@ -3379,23 +3396,6 @@
           "price": 104
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Kapüşonlu Antrasit Şişme Yelek",
-      "url": "https://yakaladin.com/firsat.php?id=20261225174236-7d452444",
-      "price": 999,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225174236-7d452444-k.jpg",
-      "posted_at": "2026-12-25T17:42:36+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:45:46.961Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:45:58.120Z",
-          "price": 999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3429,7 +3429,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T12:55:39.556Z"
+      "added_at": "2026-12-27T13:01:11.982Z"
     }
   ]
 }
