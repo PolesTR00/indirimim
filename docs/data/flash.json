@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-27T04:47:49.256Z",
+  "updated_at": "2026-12-27T04:50:51.572Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://www.amazon.com.tr/dp/B0CNTT6QNP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1079,
+      "image_url": "https://cdn4.telesco.pe/file/HFJzfG7HNpXNj5YAvk6UjK02vAq34URbq2N7f1h8FSErkbnyWibH48TsI3m3zQYAE_M27jK60uleHTV8HdlD0aSBA4On0LfUjEfyOYZIL36BIWodQRFYACxLDkUmwyZ77YP8daacmYLtog1qO6wmqdF8872vBn0J8nxpw9YZ9e2Nee8lrFQmbc1SM5bfvcNcFaI_G1WcMkYvH8-RWN950_vYTosdUxcndGQjUId6pbtUQu9lW6UylCVO0OFYvpa-K1QZ0KUeKHj5OVoXbC5O0tbOyLP5_2xnwkv7QClYXKR-FFtBWzF07UiRdVWIXZBZzb-SRFMGyvqwVeMJGi4D9A.jpg",
+      "posted_at": "2026-12-27T04:45:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T04:50:48.548Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T04:50:51.565Z",
+          "price": 1079
+        }
+      ]
+    },
+    {
+      "store": "Trendyol",
+      "title": "Delly 12 Adet Çikolata Kaplı",
+      "url": "https://ty.gl/4d0xsbft7l7ad",
+      "price": 103,
+      "image_url": "https://cdn4.telesco.pe/file/jt6nPQiBwAG2srucaphcbsv2FKJVADKweug2KxkqGYB5NrImZ_wxBnZAWx7kegai1wFuLaVuHBxETk-WS_Xmt6F5ttCwHRYIj5OjcX5SLXJ0g4saxo-M2_1nl_NQRPKpRnhQoG_4k3L0FMxkwxHP_Rqv4XtQkJXyMq7qfseEUgsrbceKvjor0LjEaMj03GUv1YvLPWcj2ANKtJC42MKbyvhWV-mppfGGhcKxlcN3q5mU3T43FYD_bXJ2c4Lo6DXEMg_x05Xg4tUXrinsLNBNeFzdR4j3yGpnhiz_KuMJcMuUxn2cIptvPAWmgZnWJdbVOHBWP_mohz3tMOhoxpjNkQ.jpg",
+      "posted_at": "2026-12-25T21:08:49+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T04:50:45.331Z",
+      "coupon": {
+        "code": "DELLY300",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-27T04:50:51.565Z",
+          "price": 103
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Anker Soundcore Liberty 4 NC Bluetooth 5.3 Kulaklık",
@@ -3340,40 +3377,6 @@
         {
           "at": "2026-12-25T21:47:48.602Z",
           "price": 711
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mad Parfüm L101 200 Ml Kadın Perfume Mist",
-      "url": "https://onual.com/urun/mad-parfum-l101-200-ml-kadin-perfume-mist-body-mist-p-3783221",
-      "price": 149,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001984920159.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-25T21:47:48.602Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:47:48.602Z",
-          "price": 149
-        }
-      ]
-    },
-    {
-      "store": "amazonozel",
-      "title": "Komili Ayçiçek Yağı 5 LT 2 adet alımda 425 TL",
-      "url": "https://www.yukarikaydir.com/migros/CjvijzFiH",
-      "price": 425,
-      "image_url": "https://cdn4.telesco.pe/file/J8WbBn_GHO-OgHy4EN2EkhIcjIPOPqCw4d27_RHw3bmMTiuBvbViSuJlSKd7F_pMvoGL6oWjEr5MnFdrY0yv-x4ZZNVeWI8gJy55mmr2NeHJoWXZCAH--sWcyXDRkqv6eSFn_L0nMXj0mxLvK_J_pbJTJzory8ZUFfjH5iWmFhflNv3X7ZzNHLSBI8AG_JbummNMx1SjuCyPQj9G7wl1WC4E7ChtY_neOLSy9xR7GL-eD6t6zasr2kmfHpgYRv_9NpxHwSLddj5GrbJZ5Nt5H35EsJZDpWZwwTyvrRi7HInUu24qz_KXu3SAMVx0qmzMk01Cnwz6mlwAVJUqUjTlQA.jpg",
-      "posted_at": "2026-12-25T21:14:36+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T21:15:46.679Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:15:52.962Z",
-          "price": 425
         }
       ]
     }
