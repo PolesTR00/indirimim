@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T10:21:02.181Z",
+  "updated_at": "2026-12-27T10:22:48.745Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
+      "url": "https://onual.com/urun/bingo-akilli-yuzey-temizleme-havlusu-beyaz-sabun-lavanta-48-adetx2-96-adet-p-3585452",
+      "price": 133,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003597820815.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T10:22:48.745Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T10:22:48.745Z",
+          "price": 133
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
@@ -726,23 +743,6 @@
         {
           "at": "2026-12-27T05:12:49.388Z",
           "price": 113
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Delly Çikolata Kaplı Bademli & Muzlı Meyveli Bar 12…",
-      "url": "https://onual.com/urun/delly-cikolata-kapli-bademli-muzli-meyveli-bar-12-adet-x-35g-p-2591118",
-      "price": 130,
-      "image_url": "https://cdn.dsmcdn.com/ty1926/prod/QC_ENRICHMENT/20260604/16/23737ed9-f83c-37a9-b69f-947d5f10e5bf/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T05:07:49.171Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T05:07:49.171Z",
-          "price": 130
         }
       ]
     },
