@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:20:51.345Z",
+  "updated_at": "2026-12-27T21:22:49.236Z",
   "deals": [
     {
       "store": "Amazon",
@@ -1801,6 +1801,23 @@
     },
     {
       "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
+      "price": 1399,
+      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T00:17:48.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:17:48.870Z",
+          "price": 1399
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
       "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
       "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
       "price": 80,
@@ -3397,26 +3414,6 @@
         {
           "at": "2026-12-26T10:06:22.072Z",
           "price": 1999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Arnica GH21480 Diamond Blender Set",
-      "url": "https://app.hb.biz/MOeRLAcv3ikk",
-      "price": 1699,
-      "image_url": "https://cdn4.telesco.pe/file/KH9GBLYwfLe92ohH2U0j93pMamJ9F3gcRM6zX3umYNhz9cDcSq5aoRp_whugjAlvtPJL28PwM2MFp49gZgR7CUwqCuWV7hBptHrS9JuFpNVpLtNwb1wsPGqvMM4gumAmA96nsUaacqZQDLs0u9Gu05MN9wLlZluIQw6r9LGpcYf-cALIoeDts40W_P7l-xODrQD34qc4F1W9x8izD1O62EiwVWQmH895VScfOT-YBMjHU-M1CsQMCynsfY03Xuo-xiwwUpypX0zoKxve2s5jCTELWDTZuKICYWUNUaebYTUxfWsleWowW1Ub5XQeh6fj4QlWavwtRwoUAslsHPIZlA.jpg",
-      "posted_at": "2026-12-26T10:02:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T10:06:19.061Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-26T10:06:22.072Z",
-          "price": 1699
         }
       ]
     }
