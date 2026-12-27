@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T11:47:48.989Z",
+  "updated_at": "2026-12-27T11:50:53.734Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Classic Legendary Vakumlu Çelik Termos",
+      "url": "https://www.amazon.com.tr/dp/B07PBN67YJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1637,
+      "image_url": "https://cdn4.telesco.pe/file/Z8r4yL2UowwWwCWaQeXDG93G2r9Evuw6mGQICncn-Dgi6UrR1Cc7O8pkkFLf0MJjL_fuq2YqPelmci9xZdmF12KukNU_tyHSmRO5VcJ5bSW9kEg5KjFX-mjlniMcBqSzY0JqxtDTNUXW5zw1MXNykP0sPpy9ZzklrRNEIlIsuMUfSrveD1vv-whURjEg8g3mxhHUAKnUYk94wzhIiL-RCQXwm9BKTt_l8XhFmqxLPiDklE_tKgQLPOzhONSkMqYjMgrWVnXMlpE7k1eINOXKZLwscmqryoAiQCAh0_DiLeW_zUzxb92gZsDWq3H13EUtDtH2ajUd54MNfErkw_1nJw.jpg",
+      "posted_at": "2026-12-27T11:46:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T11:50:50.708Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T11:50:53.725Z",
+          "price": 1637
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple M5 çipli 15 inç MacBook Air Laptop: 15.3 inç…",
@@ -3371,23 +3388,6 @@
           "price": 250
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame D20 Ultra Çöp İstasyonlu Akıllı Robot Süpürge",
-      "url": "https://yakaladin.com/firsat.php?id=20261226111622-1bfc4427",
-      "price": 19899,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226111622-1bfc4427-k.jpg",
-      "posted_at": "2026-12-26T11:16:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T08:20:42.165Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T08:20:52.818Z",
-          "price": 19899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3398,22 +3398,6 @@
       "url": "https://publicis.link/amzn-38063-s2mrmpu",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-24T18:57:48.116Z"
-    },
-    {
-      "store": "Hepsiburada",
-      "code": "KOŞGIDA100",
-      "text": "Gıda & İçecek için 350 TL'ye 100 TL indirim kodu",
-      "url": "https://app.hb.biz/88oyOl7b0WN4",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:46:30.284Z"
-    },
-    {
-      "store": "AMAZON",
-      "code": "KITAP750",
-      "text": "Kitap kategorisinde 1.000 TL'ye 750 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/promotion/psp/A3A5TZN9PGGCH0?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-24T11:50:53.601Z"
     },
     {
       "store": "Hepsiburada",
