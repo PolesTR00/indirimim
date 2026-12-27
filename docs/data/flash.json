@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-27T15:15:51.303Z",
+  "updated_at": "2026-12-27T15:17:48.357Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Elart Rainbow Havlu Seti Pamuklu 4 Adet Mavi",
+      "url": "https://onual.com/urun/elart-rainbow-havlu-seti-pamuklu-4-adet-50x90-cm-mavi-p-2863868",
+      "price": 229,
+      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002920035763.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T15:17:48.357Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T15:17:48.357Z",
+          "price": 229
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hascevher Profex Plus 28 cm Tava Kapaksız İndüksiyonlu",
@@ -1996,23 +2013,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 84
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
-      "url": "https://onual.com/urun/nutella-kakaolu-findik-kremasi-750-gr-p-107232",
-      "price": 249,
-      "image_url": "https://m.media-amazon.com/images/I/61m8suScIQL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 249
         }
       ]
     },
