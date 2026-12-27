@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:10:54.337Z",
+  "updated_at": "2026-12-27T21:12:49.540Z",
   "deals": [
     {
       "store": "Amazon",
@@ -1744,6 +1744,23 @@
     },
     {
       "store": "Amazon",
+      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
+      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
+      "price": 1399,
+      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
+      "posted_at": null,
+      "source": "onual",
+      "added_at": "2026-12-27T00:17:48.870Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T00:17:48.870Z",
+          "price": 1399
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
       "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
       "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
       "price": 80,
@@ -3399,26 +3416,6 @@
       "history": [
         {
           "at": "2026-12-26T10:01:12.237Z",
-          "price": 899
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
-      "url": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 899,
-      "image_url": "https://cdn4.telesco.pe/file/YCU2Xhju7sGiSXEGIgImnYm0Bz358vgfZuXZ4Jr2qUJmibpqJaNa2PbR0pKyBpYfGDg2nUju3r91QCg3Mb-4RivXzmMkmVK2NoNyYt71sHXdWidUlVbKiLfA4GWrL9RkUJb_U6nbYZjUMIfKxMRWGkJg0O81A56crkWOmJsFAwULeyzKxALe6eQnGya8tk_5fckU7rJP1fvKkao6_pLe8wXzKOGabBUT4NAXYvi_aFWNhVWjgpodxRjFeUxdtFlHz7pVdef47hZgqWj5ErcyNvCOrrUZke4YUOCTzeUxou6tKiT-F79xT7jVKwrWCAmFug98i13qnFIXIToeWpA91w.jpg",
-      "posted_at": "2026-12-26T09:53:35+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T09:55:39.926Z",
-      "coupon": {
-        "code": "KAHVE200",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-26T09:55:46.166Z",
           "price": 899
         }
       ]
