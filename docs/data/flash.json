@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-27T09:22:51.175Z",
+  "updated_at": "2026-12-27T09:25:43.203Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Selection Kapsül Kahve 10'lu Kutu",
+      "url": "https://yakaladin.com/firsat.php?id=20261227122128-bd3f4e7b",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227122128-bd3f4e7b-k.jpg",
+      "posted_at": "2026-12-27T12:21:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T09:25:32.775Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Bella Notte Pijama Takımı Toz Pembe Fiyonklu Düz…",
@@ -3376,23 +3388,6 @@
         {
           "at": "2026-12-25T21:55:44.851Z",
           "price": 249.75
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Topkek Meyveli Kek 40 g x 24 Adet",
-      "url": "https://www.amazon.com.tr/dp/B08YJTBB55?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 175,
-      "image_url": "https://cdn4.telesco.pe/file/Kcf0KUtqqC7he9hFf45sPiXErl6Mnvs4wqPZZil58EU0xgNxEmZwfnjqS9zj3ZkbzcdN5BRrVP0tZP2SB5AnZKi3eNt3NHiPS4suV57K4CDTHAnCkateNlBFpjTEFRA7hfCqnOw1kM5VCSNYQAcygaLDgsUo3C1s7XmrmMs96qEs33YC3l1eeT7Kqq8YDA_Uh4EcVaiCFNqjVFnmBXDNRTSJ5-QdvWURxdVGZ7BJOpvHyONF6ZOt5CGV3BuEDcpq0D3MkIlAPuRMQ5EqAVZeT4fBMfVcAO1-ozHax4Gl1oUDWZzdv2xoKpuhL6J71a76914CU1ZRp7ea63-Vw0Qgpw.jpg",
-      "posted_at": "2026-12-25T09:00:32+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-25T21:55:38.568Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:55:44.851Z",
-          "price": 175
         }
       ]
     }
