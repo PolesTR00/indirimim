@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-27T10:17:49.050Z",
+  "updated_at": "2026-12-27T10:21:02.181Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
+      "url": "https://app.hb.biz/su8K7E00m2li",
+      "price": 133,
+      "image_url": "https://cdn4.telesco.pe/file/ZdYBHDML_YPjtjziJkTTx9MNO3TqI6zgltZBiAPZXr5DRwXZT2N7brrRXJpX6ToAtnT2nFR8EDT_sOz-AEVklCXZ55kzx_nrSzDrDvFh7zCE4JCODWSFOCS79iPPOvlA3BOCQywpwC1jXmg3AQ63eYHPSRh404bL63GQ6a-FefHnrwvI-lIF2yshs1zbg5NiZ1tJSfFLkpgDN-_73t8qwBBkElH7dmghgcBeRydIVW2neNle4qDbZKjMibsSorrNbUHgXlw0y15zUuSP91knDhacOAKOnh_lxGhaVuhaeiGYAJfE0xbXAVs05EVpzw6gbveMRSaNWkGSgT_sHdhisg.jpg",
+      "posted_at": "2026-12-27T10:19:07+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T10:20:55.694Z",
+      "coupon": {
+        "code": "SUPER75",
+        "text": "ile 66 TL/adet"
+      },
+      "history": [
+        {
+          "at": "2026-12-27T10:21:02.173Z",
+          "price": 133
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227132041-8541646d",
+      "price": 133,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227132041-8541646d-k.jpg",
+      "posted_at": "2026-12-27T13:20:41+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T10:20:51.440Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T10:21:02.173Z",
+          "price": 133
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Elvan Tanışma Paketi",
@@ -3349,40 +3386,6 @@
         {
           "at": "2026-12-26T06:40:51.971Z",
           "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bestway Coolmount 68086 2 Kişilik Çadır",
-      "url": "https://yakaladin.com/firsat.php?id=20261225155809-9d3adc48",
-      "price": 1099,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225155809-9d3adc48-k.jpg",
-      "posted_at": "2026-12-25T15:58:09+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T06:40:41.781Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T06:40:51.971Z",
-          "price": 1099
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Classic Legendary Vakumlu Çelik Termos",
-      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1700,
-      "image_url": "https://cdn4.telesco.pe/file/RV3ym7qlPFM0CKDEBE9mYuBQ7cm7mgTa1SyKo7mYr-CF0CIii5gkDFnWt_qHZNE21lGQkrsUWggGwkhsh0Wn6txOtx8DFH0j1fWNqo6WgFDCWW8la64KQKluLf3xEXXPoslKlSP2Byt6dXWXeR0NOe4ZEr-WW1j2FHYVYbobaDSOgrakEME2hSXTNfJz4UC5FpA6n7W01UUKziN_p38XshqkB8cTgQvkm1b9wOSngHj12JKnzaHxMQ7Du5S7Dp_g4FX_YIiWr22ba5xbB99cEfPBEYoqcu5rLYIY9vj2Zrf4UaE5asLFMKCl0ToHWVwkQmHikcY112f8bVBtzhWI8Q.jpg",
-      "posted_at": "2026-12-26T06:31:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T06:35:39.423Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T06:35:42.431Z",
-          "price": 1700
         }
       ]
     }
