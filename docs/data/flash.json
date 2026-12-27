@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-27T18:22:51.088Z",
+  "updated_at": "2026-12-27T18:25:42.216Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Perwoll Hızlı Yıkama Renkliler ve Siyahlar Için…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227212202-240c4595",
+      "price": 135,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227212202-240c4595-k.jpg",
+      "posted_at": "2026-12-27T21:22:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T18:25:32.081Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T18:25:42.210Z",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Home 100'lü Esnek Lastikli Yemek Koruma Bonesi Gıda…",
+      "url": "https://yakaladin.com/firsat.php?id=20261227212124-ce4761cb",
+      "price": 29,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227212124-ce4761cb-k.jpg",
+      "posted_at": "2026-12-27T21:21:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T18:25:32.081Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T18:25:42.210Z",
+          "price": 29
+        }
+      ]
+    },
     {
       "store": "Trendyol",
       "title": "Sba Socks 5Li Unisex Yılbaşı Kısa Patik Bilek Çorap",
@@ -3380,43 +3414,6 @@
           "price": 330
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Mini Gofrik Sütlü 12,5g * 10 adet Antep…",
-      "url": "https://app.hb.biz/oAdEFqNt5FyB",
-      "price": 122,
-      "image_url": "https://cdn4.telesco.pe/file/Iv1uOMr22Eg2aWLy5w-FhRKagJPwRv6qYlekoVnoFpqp6hWyg1hheWHsyGm128t6vOkYRIrydAGowjRtDLxaqMq4gcYfL3aIWjljfur5S54exyiRXFLMvhpYiGdMiBUrpYwJtG7MEjbA-Zi-zpqpA9pJYwSTeLeR0B1O2KBkWOkQK4Oq81HnCzPjo1hJycX0k9rav49P5lWpz96D5eYEyUsCWgV_5Z4Le2QdkuaSA1uVZCDUYsGtFxb1dIkvQQUh3qaj9LcKC6pC9DysHLfM_1bOli7rgCR8M878q2NddkrCkYy2QBPM0pS2xn6e4J1N2JJ1-1YzOCuKd0dfWU61mg.jpg",
-      "posted_at": "2026-12-26T09:38:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T09:40:54.909Z",
-      "coupon": {
-        "code": "YESCHEF100",
-        "text": "400 TL'ye 100 TL indirim"
-      },
-      "history": [
-        {
-          "at": "2026-12-26T09:40:57.922Z",
-          "price": 122
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Suwen Elegant Sprinkle Spacer Dantelli Balkonet Sütyen",
-      "url": "https://app.hb.biz/LRSyFKcM6yH6",
-      "price": 199,
-      "image_url": "https://cdn4.telesco.pe/file/uIz_KoSppIQ9kucGT12t8OkkkkZ_RwvcXUxUwNMX4OXeRP9WZizDz6E53V1hU6Xyj7XETtmQadBiVbeIWNYAkMoWBmzsZiMwNL8cR6MIFQA1ThwsGJlB5D9tICcXwN7a94eOzwP8uNMgcQUAD3xo9h1FOd94I6dBzQySQrgnP6jiipUIwikvgtMj76Jek1SIzuZ4JLjecmlcl-68ONEhSzlk6m4IlH183GyCR61Y1Xsh1ayj6oJrIujw8f2OTxI9Ql0Ni3OvC6K02pskm1Y1OXjzHf7hfDhuETOc7VGGMfhc7om0jHIAocofNkvofzwVG7DKcSntxR5ni1Q1KLZXpA.jpg",
-      "posted_at": "2026-12-26T09:33:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T09:35:40.939Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T09:35:43.951Z",
-          "price": 199
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3450,7 +3447,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T18:20:46.597Z"
+      "added_at": "2026-12-27T18:25:39.197Z"
     }
   ]
 }
