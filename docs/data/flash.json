@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-27T21:12:49.540Z",
+  "updated_at": "2026-12-27T21:15:58.122Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
+      "url": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 899,
+      "image_url": "https://cdn4.telesco.pe/file/YCU2Xhju7sGiSXEGIgImnYm0Bz358vgfZuXZ4Jr2qUJmibpqJaNa2PbR0pKyBpYfGDg2nUju3r91QCg3Mb-4RivXzmMkmVK2NoNyYt71sHXdWidUlVbKiLfA4GWrL9RkUJb_U6nbYZjUMIfKxMRWGkJg0O81A56crkWOmJsFAwULeyzKxALe6eQnGya8tk_5fckU7rJP1fvKkao6_pLe8wXzKOGabBUT4NAXYvi_aFWNhVWjgpodxRjFeUxdtFlHz7pVdef47hZgqWj5ErcyNvCOrrUZke4YUOCTzeUxou6tKiT-F79xT7jVKwrWCAmFug98i13qnFIXIToeWpA91w.jpg",
+      "posted_at": "2026-12-26T09:53:35+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-27T21:15:51.763Z",
+      "coupon": {
+        "code": "KAHVE200",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-27T21:15:58.115Z",
+          "price": 899
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228001529-c778973d",
+      "price": 1399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228001529-c778973d-k.jpg",
+      "posted_at": "2026-12-28T00:15:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-27T21:15:47.445Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-27T21:15:58.115Z",
+          "price": 1399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -1744,23 +1781,6 @@
     },
     {
       "store": "Amazon",
-      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
-      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
-      "price": 1399,
-      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T00:17:48.870Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T00:17:48.870Z",
-          "price": 1399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
       "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
       "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
       "price": 80,
@@ -3399,26 +3419,6 @@
           "price": 84
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
-      "url": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 899,
-      "image_url": "https://cdn4.telesco.pe/file/JV1hnMTJzsKeVP98BDbfbQOtkO_UnaJClvV7AN8DAkrJvWc-tMhCmGkCx9ry6ZAnyldIg4ZH8lYtfvoRCX9qbcpApQO64BICt1nMiyOePseWgoZq48wbLVsbuXw9sBfvbUV_wZrW9l_3anbdKTkFZu69Eas3j5PBTPOakO2Dm1DWY8zGnPCScM45BRsUu8wNVC0MFoLJjVyG5LSmisNgJfF4ckLXSx6KuAxjeJm0-k0mqZVCtS7SNg0gCgeZ4eAobEsKMg5ICTutaIk_BUHgWcApgc_ANj3Bz1SM5gZtaucTiOxMspT95n5PEJGe2Z6Z4umfFh3vSWqYXQlMmS_wzQ.jpg",
-      "posted_at": "2026-12-26T10:00:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T10:01:09.228Z",
-      "coupon": {
-        "code": null,
-        "text": "GİT!"
-      },
-      "history": [
-        {
-          "at": "2026-12-26T10:01:12.237Z",
-          "price": 899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3444,7 +3444,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-27T21:10:51.313Z"
+      "added_at": "2026-12-27T21:15:55.099Z"
     }
   ]
 }
