@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-27T08:17:48.636Z",
+  "updated_at": "2026-12-27T08:20:53.891Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Qulat Erkek Termal Tayt",
+      "url": "https://app.hb.biz/2hS87fUYLoGa",
+      "price": 135,
+      "image_url": "https://cdn4.telesco.pe/file/bFm4Gj5p9qnQxjY3aLsDvtMdLOVtFSN6de_JgJRFowH-LT2NR_3d94HLb3zcIR-dRwT9jYKPB2rRL0GMW3FP4X8KRT7FYl8LuepuH3jX32hq6yehTZyAW0jM2m0q2GSLGFKG_vNkDWQYNL8UWS49LlggSCpb6GwIWLFYsv6-PoZol07pp5PIePWefuO2g-HHvq0XpcHHzNYVUFbKN8ibK6PYTws1dLaKU8jvaDjoN8wbpJmURCWbz8GtiOgmM5Z6VJhRqD69mHv2CHvjlSeVq1PAv2KLdNs4vwFJWaJMVBVlqyBC0e4pTf-Vvs3uEfW1iaEz0ozlP9kDK2QXjDHWNA.jpg",
+      "posted_at": "2026-12-27T08:17:07+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T08:20:50.872Z",
+      "coupon": {
+        "code": "YAKISTI100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-27T08:20:53.885Z",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
+      "url": "https://app.hb.biz/i6S5fJbn0c92",
+      "price": 256,
+      "image_url": "https://cdn4.telesco.pe/file/uJ4vceVkzYNAWf6k956UfIrWwKyCN7DYEOS-9ajORp3la7ITj3thEBAmosqfWltNDIFUhdvm8FKHtbkm7fWW08mxQr-jcsCANd7gUupQ0swXeho108UulsoQXQJUwgmPvBgnAIb8ztx6xWa-ClNrZUA0tFMd0tafME_FihpOFkP-6AXAzx0ZDeynpKOh2ysdwYf51jpU6cLIBlcdQSHss_x4_2tn3vE4b_89HwKhQeiaRvE3cPqgzi5XYfeRhRE2JWUxoHL8vM5C5lxFnO7OH0bx8ZPCEZHXPa-fn7nW95fD5ApkyJG4RM58eBZo7IgJPZdOoxwO2DZdCVUA8jk8yg.jpg",
+      "posted_at": "2026-12-27T08:17:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-27T08:20:50.872Z",
+      "coupon": {
+        "code": "YAKIŞTI100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-27T08:20:53.885Z",
+          "price": 256
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
@@ -3358,40 +3398,6 @@
         {
           "at": "2026-12-25T21:51:02.935Z",
           "price": 548
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lipton Doğu Karadeniz 1000 gr x 4 Bergamot Aromalı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225111031-85658c6c",
-      "price": 267,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225111031-85658c6c-k.jpg",
-      "posted_at": "2026-12-25T11:10:31+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:51:02.935Z",
-          "price": 267
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Roborock Saros 20 Sonic Akıllı Robot Süpürge Beyaz",
-      "url": "https://yakaladin.com/firsat.php?id=20261225110906-ef4f6936",
-      "price": 65570,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225110906-ef4f6936-k.jpg",
-      "posted_at": "2026-12-25T11:09:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-25T21:50:52.487Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-25T21:51:02.935Z",
-          "price": 65570
         }
       ]
     }
