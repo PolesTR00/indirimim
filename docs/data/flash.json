@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-28T09:16:29.362Z",
+  "updated_at": "2026-12-28T09:20:53.274Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pril Elde Yıkama Bulaşık Deterjanı Limon Kokulu 4 kg…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228121346-dd301262",
+      "price": 169,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228121346-dd301262-k.jpg",
+      "posted_at": "2026-12-28T12:13:46+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T09:20:43.265Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T09:20:53.266Z",
+          "price": 169
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Bomber Yaka Regular Fit %100…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228121155-85a925f8",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228121155-85a925f8-k.jpg",
+      "posted_at": "2026-12-28T12:11:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T09:20:43.265Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Kadın Koyu Mavi Skinny Fit Jean…",
@@ -3403,40 +3432,6 @@
       "added_at": "2026-12-26T15:55:34.643Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
-      "url": "https://www.amazon.com.tr/dp/B0827CFQK4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 190,
-      "image_url": "https://cdn4.telesco.pe/file/C5Jo0Kc8AINhFMHJSppJwKyQR3NjgemhSyU-1zlPsNoP3RXbUsf6xQzMZZXyXMhA86i0fhmaULCswn08Kd1WwuPoeS2-NEs212CCWZ3VQFzL0YYp6473jxgDz0OIS1Jc1wt-7m4gXv_xhREzD97AP5_HokJAXnz8YxWxl5uLsuZHj3K7C6U_iHsqEfksTcdNTGUNata8aesAMT5emw7YArYNAMdWt3TFtVXjKTss6AaEGyggyy_S4_Hlxw-Rj3VY5USlR9Fg1nPrzsJwVn2DyhOcVCwFJUYXHto5D7PDM3GitMYIkZCSbRpCpfSVbnv35KAN7MAqBJhBUXNbYmJPTQ.jpg",
-      "posted_at": "2026-12-26T15:47:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T15:50:51.717Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:50:54.732Z",
-          "price": 190
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Niyazibey Çiftliği Yarım Yağlı Taze Kaşar Peynir 1 kg…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225210405-f2feef3b",
-      "price": 319,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225210405-f2feef3b-k.jpg",
-      "posted_at": "2026-12-25T21:04:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T15:46:21.750Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:46:31.923Z",
-          "price": 319
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3457,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T09:16:26.344Z"
+      "added_at": "2026-12-28T09:20:50.250Z"
     }
   ]
 }
