@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T14:31:16.365Z",
+  "updated_at": "2026-12-28T14:35:44.797Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Dimes Cool Ekşi Yeşil Elma 0.31L",
+      "url": "https://www.amazon.com.tr/dp/B0H517JNJQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 37.5,
+      "image_url": "https://cdn4.telesco.pe/file/WEjB5HJGsfpfgAki-8ZBvWGZ220P9tKgktdPJOYz_-_744rlCso36trdegZh77KGQFjMi5-h3faFMhrq5pZA4ZWfS1QJ1hfUQAT2GPKF02QVwD8U_nebPijkPcKNbsv5odqvJ6D3B41WuDzKVuSriPsiYhStdQl3gnMaAfDFIh2Qo4FOD_LlbKHaAUF94OppPL0jBjqVEntid_hcHP8JKiMhbyQF4CrbLhZ1-AcCvK4OlQJHmqHrful6l3Tf12S6kEr_d8noVNswkzSOk8OiRSY-yuul6Gi2Fe2KRqTqi-290HXeqFp_KT_XH77yd0yxvX3SHrTJiSfFyaJ4A4Q32w.jpg",
+      "posted_at": "2026-12-28T14:35:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T14:35:41.781Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T14:35:44.792Z",
+          "price": 37.5
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Juo 12W 2.4A USB-A to Lightning iPhone iPad ile Uyumlu…",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 659
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Gourmet Çelebi Menengiç Kahvesi 100 Gr",
-      "url": "https://onual.com/urun/gourmet-celebi-menengic-kahvesi-100-gr-p-2533350",
-      "price": 60,
-      "image_url": "https://cdn.dsmcdn.com/ty2061/prod/QC_ENRICHMENT/20261212/09/338590dd-d4ec-3416-8656-5ebbf364b5e5/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 60
         }
       ]
     }
