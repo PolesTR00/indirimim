@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T20:40:51.610Z",
+  "updated_at": "2026-12-28T20:45:57.900Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lion Monroe Saf Bambu 4 Mevsim 6'lı Çorap Premium",
+      "url": "https://yakaladin.com/firsat.php?id=20261228234304-bc90be81",
+      "price": 369,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228234304-bc90be81-k.jpg",
+      "posted_at": "2026-12-28T23:43:04+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T20:45:47.792Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T20:45:57.892Z",
+          "price": 369
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "TNT Beslenme Peynir Altı Suyu Protein Tozu 910 Gr…",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-27T10:03:30.043Z",
           "price": 200
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Acar Bera 3 Lü Saklama Kabı Seti",
-      "url": "https://onual.com/urun/acar-bera-3-lu-saklama-kabi-seti-p-3724453",
-      "price": 148,
-      "image_url": "https://cdn.dsmcdn.com/ty1940/prod/QC_PREP/20260611/13/37f43718-0f6b-3222-8612-386146ef6935/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T09:47:49.064Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T09:47:49.064Z",
-          "price": 148
         }
       ]
     }
