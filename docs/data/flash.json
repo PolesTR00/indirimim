@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-28T08:31:13.559Z",
+  "updated_at": "2026-12-28T08:36:24.761Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pierre Cardin Erkek Lacivert Slim Fit Çizgili Takım…",
+      "url": "https://app.hb.biz/zLd6e2hVpJb1",
+      "price": 2899,
+      "image_url": "https://cdn4.telesco.pe/file/M0IEroXr0xXG3RVGxC1kAov9KvkLLC0XqLRwMPIpHWzDSnVSJ9r9iZ1GFz6MvCyrdTbaeO0MhJLf4PhB8EnroSdASqT-uauDaE-53EbmfARBn6N6MLWDiXhhr1ct-cMM1NzHDRLXdvMJinv6J0VjmMvkr6bmXrTiXSN9KmGe9LoEwE7rxLsruwIyTsLKyF7FVF1NU25kboVoZkBfVpZX44Gfo3wMogd020q7bRDtY0BJgkk39kSSwKnLH-VxqXTKl3yfmX6ru2Iw4raBohm7EO5UGjug602qgn7VmCwklFmcQYRp9wwkbDoXIDsjCmTMexM0M7NRGKbYUI1Cd_Zanw.jpg",
+      "posted_at": "2026-12-28T08:34:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T08:36:21.743Z",
+      "coupon": {
+        "code": null,
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T08:36:24.755Z",
+          "price": 2899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bozkırlı Çavuşoğlu Tahin 930G x 2",
@@ -3402,23 +3422,6 @@
           "price": 999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "LEGO Creator 3’ü 1 Arada Vahşi Hayvanlar: Şaşırtıcı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261226165322-2cdaaa86",
-      "price": 409,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226165322-2cdaaa86-k.jpg",
-      "posted_at": "2026-12-26T16:53:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T13:55:38.460Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T13:55:48.854Z",
-          "price": 409
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3436,7 +3439,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T08:31:10.541Z"
+      "added_at": "2026-12-28T08:36:21.743Z"
     }
   ]
 }
