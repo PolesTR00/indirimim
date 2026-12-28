@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T07:05:47.579Z",
+  "updated_at": "2026-12-28T07:10:54.226Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming F16 FX607VJB-RL279 Gaming Dizüstü…",
+      "url": "https://www.amazon.com.tr/dp/B09BNV5LX8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 45363.53,
+      "image_url": "https://cdn4.telesco.pe/file/N7aTjx2rEw8N0rOeBLYVZBW5LbQcTz97Mru0sq-jY4fNoHCcwvc_VBfno2EvNarhx7J0dv0bsDCryRJ7QBCXQtkGX0ND9nCtQH9RnfHD9BW4y1xvabc_MwJ0u0ccq3NFUq1O1-MclDPkg7okRE9P3XqAdO-8nWcS7eFjllwlxOrfPdm0OVAjAGviAwPRGg869Muq_7jB1cAdKFkOmpbJ07q2Mo074EjtEqElBGHwTzimIlTsMMZ8flMpkv9bA6Iqf7Di3BwJU_Si0kZ0AjfUqbqCFeK6wx_j0LwBjKtEjBxvVt-IYy9HsSAE7yelIs23dHgG1xFXLsXKbfM1lwyPew.jpg",
+      "posted_at": "2026-12-28T07:09:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T07:10:51.207Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T07:10:54.220Z",
+          "price": 45363.53
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Toshiba GR-RT624WE-PMT Gri Çift Kapılı No Frost…",
@@ -3399,23 +3416,6 @@
           "price": 696
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Coca-Cola Orijinal Tat Kutu 6x250 ml",
-      "url": "https://www.amazon.com.tr/dp/B08YBP79H3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 29,
-      "image_url": "https://cdn4.telesco.pe/file/GgPfItfJo2pvh9wbeQgceOpQ08P1G25yO-sdrDNEbxs1ZALHLu1M6MT9uvSFDMPD6fpt6M8uYKS3w9xXGY7PWrOAUikO8rU6p62dlRV-RtOm9N4ERntH-rwTFDl_n0GwcMEj4R3UB3ylxvz_bjCFmBx1seTcZLBmBX8cQBFz-noY_wVLMaPnEH1SmROW63xWhZ1HZl9b1AwV35DybALosOIgJRE7dyYIGHQejFXikcPIrC-eDydAdBxV-B76Z6Yy6BGZdGs7iXRW9xdX0sGcAy1H7yllEMGJzg7ha8tb2ntyGctsrD8CKF9x8pldT4IllEpQLWtn9qgFUf31SyjRMg.jpg",
-      "posted_at": "2026-12-26T10:55:58+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T11:01:18.380Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T11:01:24.743Z",
-          "price": 29
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T07:05:44.561Z"
+      "added_at": "2026-12-28T07:10:51.207Z"
     }
   ]
 }
