@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-28T09:10:58.206Z",
+  "updated_at": "2026-12-28T09:16:29.362Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Kadın Koyu Mavi Skinny Fit Jean…",
+      "url": "https://app.hb.biz/X6aLR1Zjyl4w",
+      "price": 399,
+      "image_url": "https://cdn4.telesco.pe/file/HE-DxI7HeqYJf8hYHBz7goY4kIdpv5z9z2xZiHsrBdD0RyVi6A0-5vaPffhSd1qHKJCZc6sTEyxIXSyrkq4E9eJ6EAHxlHqgjiQ1EDe8e1TrRyIMl5t4eXBXAft_dCW4JT3mUtZUF6Vhbdvj7PBPtX88V8cu1DFrWECuFY6BadDVLjgskbj6sXTrQHD-NujD38M8jWG0URWzxnc1ZSQhI14s7DhFPu-A9y9i1qJ5YNaXeFx1MKayC-9NgeSlvfNguzTCS6Cr8syuA365XFDQ3AJ-uFiAuqVkY5mqFBa8whYwSL9zEqU_2vQ4h3ROdCuFgMJQfoMXi9daMEerMLRtDA.jpg",
+      "posted_at": "2026-12-28T09:11:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T09:16:26.344Z",
+      "coupon": {
+        "code": "USPA400",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T09:16:29.356Z",
+          "price": 399
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Kadın Koyu Mavi Mom High Waist Fit…",
+      "url": "https://app.hb.biz/rLSnzZQAd9GO",
+      "price": 619,
+      "image_url": "https://cdn4.telesco.pe/file/MvpNf_N8iDOhWkhfTtzkj2XF4Ajddlle4xF9nlpr14thNtGgrh3P8s8m6VEnGtyzRKiU8ZpmdmbEeSKtN3Wid9YBLRxEldJ32iAUooNCiHRooxw2OL_5Hm6X_Xn3n3dWGF1NkuYkD5gP5FpSRf2VSN8AnwmmFxNIr7rOnjF0RewUAeOjVGt4jdPVf2qI3mheywbmq1AO6ps7XJdDJZCo1cRDcDqssKjhutMblpLmKI0iWY0GLW18PXYiCR1ly-PlZwyQT6YO7VwAVkja498Iwq6T16ih97KFcec0jDCxzwoBMnifO0cxdjXLekO9D5apVXwLFkraYlbAL77yD8qbWQ.jpg",
+      "posted_at": "2026-12-28T09:13:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T09:16:26.344Z",
+      "coupon": {
+        "code": "USPA400",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T09:16:29.356Z",
+          "price": 619
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Erkek Turuncu Bisiklet Yaka Regular…",
@@ -3397,40 +3437,6 @@
           "price": 319
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Alpro Şekersiz bitki bazlı laktızsuz Yulaf İçecek 1000…",
-      "url": "https://www.amazon.com.tr/dp/B07NS8G596?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 95.18,
-      "image_url": "https://cdn4.telesco.pe/file/jMzPpUFyWUucgT4WrR4ReOX0sT5uPOtWolg4a0Lm0DUKxiW2BJ6uuFGpynrCD5Gfn4kn771Z4iYWn87oW7a95A07vNE33LFXXTj3_MK8SQPA_R4x0F0cvcS4fHqoaHqJqKn-cr0oLdgrkbBaUcSTU9AIG8gtDQr-aTLCAjOzPVraYgNOrbSGI1pwdyrQdQIpK2YoygSgL7_HhRC-MdkoXM0rnyk7lX6ChO-nnSuunpLskl2Sfva-59NYvzq2-V1-pr9nkJKyRghKBlPHv_0PC4Ycp1JcVnP5gCIdSNswA9_HiE_BhQNysjEota36kIOgQEEnfZw6FzIy3L1GRo6FHQ.jpg",
-      "posted_at": "2026-12-26T15:41:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T15:45:48.294Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:45:51.306Z",
-          "price": 95.18
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çikolatalı Gofret Mini",
-      "url": "https://www.amazon.com.tr/dp/B082RP3H8V?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39,
-      "image_url": "https://cdn4.telesco.pe/file/k_4ZqI9HCAE5XKQWJgjD771VX_qYqwAMNKT4wDA4jXJ-m5qlutyjvhuqQzWQs6-8QnQCMOLGPrSZelqoLs4i4vBRZ1sZyPG43RyCk0XQpZyf1yf_5EiK5GMzwPzTRzc7otGSiZPOKdtpynmq3MvkI0exXUYQNO7qLAXnxbRdqdNjqnJLDKv7CYV0PVIic5jVxvNa-0CR0iO_fxWg4N3bBIMb5ghMf3ACf_RmJdh6VjFHdGtZ1Wh2b2NakPs3N06_4dMfJYoFcX61iahJ9PoDPs-wGZkl1UVyBliQje-Y7LpC1qRedU5_PfZSwBdqCDmKuGIh8lL74CYXI2jQjEmkiA.jpg",
-      "posted_at": "2026-12-25T17:35:40+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T15:45:45.057Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:45:51.306Z",
-          "price": 39
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3456,7 +3462,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T09:10:55.190Z"
+      "added_at": "2026-12-28T09:16:26.344Z"
     }
   ]
 }
