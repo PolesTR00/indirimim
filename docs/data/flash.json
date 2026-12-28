@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T08:01:18.519Z",
+  "updated_at": "2026-12-28T08:05:44.934Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kahve Dünyası Nello Fındıklı Çikolata 250 gr",
+      "url": "https://yakaladin.com/firsat.php?id=20261228110429-c820f683",
+      "price": 173,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228110429-c820f683-k.jpg",
+      "posted_at": "2026-12-28T11:04:30+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T08:05:34.702Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T08:05:44.926Z",
+          "price": 173
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour UA W Charged Bandit TR 3 SneakerKadın",
@@ -3402,23 +3419,6 @@
           "price": 213
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Züber Ballı Yer Fıstığı Ezmesi 315G X 3 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261226154148-9eb7253b",
-      "price": 492,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226154148-9eb7253b-k.jpg",
-      "posted_at": "2026-12-26T15:41:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T12:45:44.229Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T12:45:54.433Z",
-          "price": 492
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3436,7 +3436,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T08:01:15.502Z"
+      "added_at": "2026-12-28T08:05:41.910Z"
     }
   ]
 }
