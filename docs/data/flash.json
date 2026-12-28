@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-28T18:25:48.714Z",
+  "updated_at": "2026-12-28T18:31:11.071Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Gurme Serisi Sütlü Çikolata Sos Kremsi Dokusu ile…",
+      "url": "https://app.hb.biz/mr3oFT99OfQ2",
+      "price": 103,
+      "image_url": "https://cdn4.telesco.pe/file/A637nw3MiPQBGE3HRg5aLuHkVuyHkea_TAAwjxKudajuALV_05fdQMf_0uFEqR-H21FsdrqhfNIhSgNNlxA128o6s4_rTH6J_qAssgaPlYm02eaMZ_u-etrOoZfuroWobSEwvKCuKXIFWEGGGmywcLUhHFjPj5zKJWlutffZu74ku3r_ONtS30XerrHJZSDQFTh6MXQS3z5gVl_Rfn-eTJnRIzyk9Hvs2efrlg1fX17TZfJeyRHEYAv1-bYjKVOKGCREIJeLJRXHwPexJdGux7V7LzoqGn_4-B_R457KHXjnM5qdIi79pAJRWvnFDGm-i2OZFxN51LG7jwbvjyOE9w.jpg",
+      "posted_at": "2026-12-28T18:29:33+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T18:31:04.690Z",
+      "coupon": {
+        "code": "SOS200",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T18:31:11.066Z",
+          "price": 103
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Erkek Beyaz %100 Pamuk Bisiklet…",
@@ -3402,23 +3422,6 @@
         {
           "at": "2026-12-27T08:45:49.014Z",
           "price": 487
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MSI CYBORG 15 A13VE-2269XTRNN Dizüstü Bilgisayar",
-      "url": "https://www.amazon.com.tr/dp/B0GHR4L88D?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 47571.84,
-      "image_url": "https://cdn4.telesco.pe/file/VUAJd2Ck4a5Rj6tKfGZ8E-YkCFkrcnW0rNKeLdTWy-O5Z0CU9JvGODN_jMBM1cbR7mh2kKqGGcSVFNmnEIJhz_Vul-LSYL5FlKicLNOMUz_cKkeNfHKYyMuF0_e_vTUXVHmxuc1HEf-fuZv8NgyMxZTFdZFb0xIPAXSNxeF-czDzH7y9_l7vH2PpZCeeUhX-kXE0z00BrHVWug9AaC2MsleMqd-gKXnlXZ_9LbsPG-g_UC7QkGgPbD1-DZBJJ4Q1OoPcwN26zZ3G-Nh6hNz59W05X4WCdLlm-tvtfdWzOZRRrVQhfYsPFuC0t6ookTbk55ehMUwtRKYN3apu26GBSw.jpg",
-      "posted_at": "2026-12-28T12:00:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T08:45:46.000Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T08:45:49.014Z",
-          "price": 47571.84
         }
       ]
     }
