@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T12:55:45.089Z",
+  "updated_at": "2026-12-28T13:01:19.379Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Eti Petito Bol Sütlü Kremalı Sade Kakaolu Gofret 26 g…",
+      "url": "https://www.amazon.com.tr/dp/B093L7B341?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 200,
+      "image_url": "https://cdn4.telesco.pe/file/aoxAv4dcyQtEZ0UcavVknZAU4ZFZOzorK78Jd92nUwlCb3OdAGyTLjshgQ2j-ypz_mGhnCEenHfeI8hqUmLakO0O0gf_DIEtXjTUe6FtBqg62bac5_7B2xlN-uh-o6WxsRNF_SLiN0fhPurpULkHCrAx2k9oAJ6Z3hfafd2YFQKjlBnh5u3wO0TusBc6O5atQxF1YQsivO8QA19f_blG3YspAx2LJgRHe090pAQhWRD17uDGykrjQJa2TjrbvdKxaW6JbhPIBaxHqJJM_8W1zFQHZxjOJL56egdoe1hcTyPmb3TY00usA2v6NI9VBYDEEjEAsJo5IS0pFjlUCfANQA.jpg",
+      "posted_at": "2026-12-26T17:43:09+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T13:01:12.924Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T13:01:19.371Z",
+          "price": 200
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Viko Anahtarlı Siyah 5 m Kablolu 3'lü Priz Çocuk…",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T18:20:55.549Z",
           "price": 381
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bella Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261226211505-50057ffe",
-      "price": 300,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226211505-50057ffe-k.jpg",
-      "posted_at": "2026-12-26T21:15:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T18:15:45.775Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T18:15:56.121Z",
-          "price": 300
         }
       ]
     }
