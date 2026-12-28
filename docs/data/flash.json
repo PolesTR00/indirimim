@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-28T08:10:53.219Z",
+  "updated_at": "2026-12-28T08:15:52.483Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fellas Çikolata Kaplı HighPro+ Protein Bar",
+      "url": "https://www.amazon.com.tr/dp/B0HJ6XQTBB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 753.66,
+      "image_url": "https://cdn4.telesco.pe/file/p7OPjkL0A99E81QsIQeXuArmnklPojYY_tSCCc4tL1Iiiob1k9d4tBf6h9rwh4eyIFNyemqBsqStMyxMCTScDojSsTzN3ryIUoYHeKDppoaLq19wPJGfiJldLYngtJvhSQuJS_tWhBVRCsGYTVDZ_c-YIseXG73evIXyt3jsrygnpua1O8y1_hctfkW55Ssztcng0wXzV3jSjQBtOoWbU2mmM22QdxVM30L-PawjgCAIOdM6ywGupSGHNW9EpHlSK_Cm-sN_C5GhGdYLBd5EYQxXwvv1XvEOvCPkjvjADhvg9Dxfp81nU1MX6NLR4U1CMl-_d0lNQuH1W8qKcookOQ.jpg",
+      "posted_at": "2026-12-28T08:13:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T08:15:49.468Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T08:15:52.478Z",
+          "price": 753.66
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Fellas Çikolata Kaplı Meyve Bar Duble Kakaolu x 12 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0GLRL87YK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 349.95,
+      "image_url": "https://cdn4.telesco.pe/file/nS8bFwDdxKSEa-t7g1ErfJiLvUeqKJNCLaf1GV8ePQvC0xkkZpsZFZWrTZtW9yXD1TZxEvvKg-qsPSim4WehMGy-YU41ve1hdqXv5IwYp-F0Rg-ITJCOH9b8IKUzFaHSBnKuUtUkeeqyirUaJmXRsxhO75rNwPnAnko0pVwNgwRI7tonXxIUYYFHY1n4tQMdWn0mXStrcqo8h2eMj0Jay-ihGssWV3pHdGT8YrzRQIFmcnuPhSrGXzMNQwodhCEic3gw3ijNipeUiunVZJyGkkTbJuzXZn5V-bTabNSdNV2YhYU-YyOYlmFL9RvaiRYw5w27YN4YvXjTV5mQqiYGFg.jpg",
+      "posted_at": "2026-12-28T08:14:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T08:15:49.468Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T08:15:52.478Z",
+          "price": 349.95
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Prima Ürünlerinde Tüm İndirimlere Ek",
@@ -3385,40 +3419,6 @@
           "price": 386
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Jacobs Selection Filtre Kahve 250 gr x 4 adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261226154530-521621a3",
-      "price": 694,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226154530-521621a3-k.jpg",
-      "posted_at": "2026-12-26T15:45:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T12:45:44.229Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T12:45:54.433Z",
-          "price": 694
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Ofçay Tiryakisine Dökme Çay 1 kg x 2",
-      "url": "https://yakaladin.com/firsat.php?id=20261226154423-efcf7639",
-      "price": 569,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226154423-efcf7639-k.jpg",
-      "posted_at": "2026-12-26T15:44:23+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T12:45:44.229Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T12:45:54.433Z",
-          "price": 569
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3436,7 +3436,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T08:10:50.199Z"
+      "added_at": "2026-12-28T08:15:49.468Z"
     }
   ]
 }
