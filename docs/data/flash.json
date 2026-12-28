@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-28T11:11:25.940Z",
+  "updated_at": "2026-12-28T11:16:00.704Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Gül Mayası Tonik",
+      "url": "https://www.amazon.com.tr/dp/B0FHB9LK4Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/OaGCl2jlPy_iCx2YlzwATJL1mbcziwsc26hbDBFwtHsfaC1KxxGwXjopeBKG8kh4H1F3bYy3G00YYIo4_o9h1N6hiNoFm5AtHBQ3b2UPFtC9jdArXVKuirXmr53Jv-Wzd32TtLnXw3khRnle8-Z6pWlbv1ny8GnQq4hGOzNV0ldMfz_v6O38rSoYpaHv2L_vfg0vvElQvHAw-ryoYKpC2NbZzCEIQNKmiqLIzWsJZzKK5rAOWOnorytHZ74b4ZpGj10eULij5hYTLfkLlvnR0iqi3TgaRjh9qTZ19eSic03P601Hrk7SN1A6NYVthFwhxBasPPLFnrGlkLYlyrHXnQ.jpg",
+      "posted_at": "2026-12-28T11:11:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T11:15:57.680Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Fellas Granola Bar Kakaolu",
@@ -3415,23 +3427,6 @@
           "price": 7321.33
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "BenQ MA270U 27'' 4K UHD IPS 2XHDMI USB C HDR 400…",
-      "url": "https://www.amazon.com.tr/dp/B0DFB26FD8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 21850,
-      "image_url": "https://cdn4.telesco.pe/file/FdlRhtTd5Nwwp6hmeY51sxjT367RzuBm0tUmlH6fDSmjLBFWHmXy-1JOWagobHwx6T63nrs6bcfXivvaH-ozzu9inVfvqhuPlP1KWD4sJ_sIzmahdpKxuIwxcWu1EgyAcrkyqkhpqg4Yb9cC445D_6tSebN0rH3AjorrLH2v-P9Gtn90Pf4ZnUatWwT0IRQNOspzA_DmzPbLGWDGYRuMCidv-HpeQKNAfBzQj9YGsFISjfv1_ZLT1z2xNXaef8ZueLNCqfVBXNA6DJ5Im2Xz41MV2etp0DZILDNUKUYnKT6CIFdy94_GD3lc32uF--1imH8FWkEwN7J-GZj7ZIs61Q.jpg",
-      "posted_at": "2026-12-26T16:34:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T16:35:41.499Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:35:44.513Z",
-          "price": 21850
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3457,7 +3452,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T11:11:22.924Z"
+      "added_at": "2026-12-28T11:15:57.680Z"
     }
   ]
 }
