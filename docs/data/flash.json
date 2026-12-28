@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T04:56:10.443Z",
+  "updated_at": "2026-12-28T05:01:20.081Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Cecotec Robot Süpürge Conga 7490 Ultimate Home X-Treme",
+      "url": "https://www.amazon.com.tr/dp/B0BPZ6CKN8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 13665.95,
+      "image_url": "https://cdn4.telesco.pe/file/AvmxKslbu4SdYgx-Unftyf5Z0hBpJmbMBm3N49_OLSakFktGuy1FZTgaCvf4c_b0utG2axu6tCriDI60de5icdYN1xb1Qxi3Rjagd47g_YBOsGn3k4GE6SSItuS3ZCHPWg9tkbDWhRKXr9AAHQhmqDMkwXgNxfiq3oUZDmiyQV5grXuTcB5B1H_PgmxSoNR-IywL2WAvYprGN769pz11GG-DyS6PHzhQeIoWyGLYHmWyVf4xeDIwLQThvK3lbzyjhdYR4jfBtj8SL30YxnJgFMe7g0uyLC3vsudfFGZqOQJqgtwleHSKflkyG_fScDF-k-l8dufs2dsKVDWgiUWaTw.jpg",
+      "posted_at": "2026-12-28T04:56:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T05:01:17.058Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T05:01:20.075Z",
+          "price": 13665.95
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch Rotak 18V2-38 Solo Çim Biçme Makinesi",
@@ -3399,23 +3416,6 @@
           "price": 1699
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karcher Af 30 Hava Temizleme Makinesi HEPA 13 Filtre…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225194310-0536a6e8",
-      "price": 8579,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225194310-0536a6e8-k.jpg",
-      "posted_at": "2026-12-25T19:43:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T10:10:45.295Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:10:55.490Z",
-          "price": 8579
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T04:56:07.425Z"
+      "added_at": "2026-12-28T05:01:17.058Z"
     }
   ]
 }
