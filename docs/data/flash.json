@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T13:01:19.379Z",
+  "updated_at": "2026-12-28T13:05:51.918Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Teno Avantaj Paketi Tuvalet Kağıdı 32 Rulo",
+      "url": "https://www.amazon.com.tr/dp/B07RP9YX5W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 191.18,
+      "image_url": "https://cdn4.telesco.pe/file/L5cL-bT5uKjOHrSrbfikxMZ3-PQ7OQaxi5okNOLHZh9D3k_XZyKzlXxodiD_sBYxJTPDxsrBAQdVKbpYtX_lezBhtKRNFjMNVbGWWDbOKjBEF5ZN40w4fGg53q7aZ327dpdMscq9rEUu3REWyIBWl_NRnhRG2uoh0atgh7Reetrtdx6hHUNkYlpy3Yf2kTq3vZBKKv5BrNb77OYlAy5blWk-ur2J86q5CdgULYHJt5xzvBJEGu5LLwhuf-FRXct5MhsZqUtt-ZPlEr-uw3k6WeNUxrZEpD-8XZH59KfWAdZ7BzUZbzU3aLHRUCkYpzRdAA-EZetaGOwHmAXIjovPzg.jpg",
+      "posted_at": "2026-12-28T13:03:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T13:05:48.894Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T13:05:51.909Z",
+          "price": 191.18
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Eti Petito Bol Sütlü Kremalı Sade Kakaolu Gofret 26 g…",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T18:25:49.240Z",
           "price": 32499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Parma French Press Siyah 600 ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261226211650-8e8b2ebf",
-      "price": 381,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226211650-8e8b2ebf-k.jpg",
-      "posted_at": "2026-12-26T21:16:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T18:20:45.137Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T18:20:55.549Z",
-          "price": 381
         }
       ]
     }
