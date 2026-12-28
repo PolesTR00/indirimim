@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-28T15:01:30.441Z",
+  "updated_at": "2026-12-28T15:05:48.144Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Adventure Stacking Pint Vakumlu Soğuk İçecek…",
+      "url": "https://www.amazon.com.tr/dp/B0HDTD4QMQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 839.51,
+      "image_url": "https://cdn4.telesco.pe/file/oNBucDrOBpEaaZkmE216lOJc5qc20sI3nVCuEpSFL0egnjSOPQjpSNHLNSr2lVJHB64CqNcxchYgj9VTo-gxdxmkc3ICAkgAk18fZTvlVMlnuuTkq_TIbcIG0-1eErmnJ0c0naAnctYY7CqSVR-h1hHJzfiRiOmc7gmTep7VV0Yu8WS9f92KTTa3-KHNXouest7ZUdQIdTMSVIMShvDC3Nz2o8LIm4pphXJfZgakGOSppghUPJTQkhz35fiBTgIq9IYlyVzKQ8bJANhUcoj7R4HZb_asctMY1ihfnZuVJqm3kEEnFbk5CXV9j-lvoVsiOpMKqrqqaziVriqq5oL-YQ.jpg",
+      "posted_at": "2026-12-28T15:04:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T15:05:45.122Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:05:48.137Z",
+          "price": 839.51
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hepsiburada Güncel İndirim Kodu",
+      "url": "https://yakaladin.com/firsat.php?id=20261228180518-e4b3d2bb",
+      "price": 300,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228180518-e4b3d2bb-k.jpg",
+      "posted_at": "2026-12-28T18:05:18+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T15:05:37.783Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:05:48.137Z",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Küçük Ev Aletleri Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20261228180410-03cb7640",
+      "price": 250,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228180410-03cb7640-k.jpg",
+      "posted_at": "2026-12-28T18:04:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T15:05:37.783Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:05:48.137Z",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kaşmir Halı 7/24 Buena Lima 80x150 cm Salon Mutfak…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228180231-c5b6bf46",
+      "price": 429,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228180231-c5b6bf46-k.jpg",
+      "posted_at": "2026-12-28T18:02:31+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T15:05:37.783Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:05:48.137Z",
+          "price": 429
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Homend Profashion 3082H 1200W Standlı Hamur Yoğurma…",
@@ -3357,74 +3425,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 157
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Penta 18 Parça 6 Kişilik Tatlı Çatal Kaşık Bıçak…",
-      "url": "https://onual.com/urun/emsan-penta-18-parca-6-kisilik-tatli-catal-kasik-bicak-seti-p-1539733",
-      "price": 817,
-      "image_url": "https://productimages.hepsiburada.net/s/468/424-600/110000506220607.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 817
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Poloair Mercek Takvimli Erkek Kol Saati Gold Gümüş…",
-      "url": "https://onual.com/urun/poloair-mercek-takvimli-erkek-kol-saati-gold-gumus-yesil-renk-pl-7074e8x-p-3784935",
-      "price": 670,
-      "image_url": "https://cdn.dsmcdn.com/ty1830/prod/QC_PREP/20260226/12/2801cec7-a7f1-3828-ac5c-8694750a4b0b/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 670
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Petito Bol Sütlü Kremalı Sade Kakaolu Gofret 26 G…",
-      "url": "https://onual.com/urun/eti-petito-bol-sutlu-kremali-sade-kakaolu-gofret-26-g-x-24-adet-p-1267916",
-      "price": 200,
-      "image_url": "https://m.media-amazon.com/images/I/71Bv2dReakL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 200
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Newish Polo Erkek Deri Portföy Clutch Traş Kozmetik…",
-      "url": "https://onual.com/urun/newish-polo-erkek-deri-portfoy-clutch-tras-kozmetik-bakim-ve-gunluk-el-cantasi-new174-siyah-antrasit-p-3714064",
-      "price": 215,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/01/59/03/64/IMG-4989295619388082079.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 215
         }
       ]
     }
