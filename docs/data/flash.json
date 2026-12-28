@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:15:57.663Z",
+  "updated_at": "2026-12-28T12:20:55.694Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2677,9 +2677,9 @@
       "store": "Amazon",
       "title": "Freşa İnişdibi Maden Suyu 24'lü Paket",
       "url": "https://www.amazon.com.tr/dp/B08TWW3SBY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 316.58,
-      "image_url": "https://cdn4.telesco.pe/file/JXw1Zo11K28EPfRaxC4N1c6ASxuDgatNLhU46Kwpq7hfVmyixgyxlT-DuD5nar4z_yoY8XNlaowL0kywVQ8YSsIpurxWxisP9_UGUQPcP5NEoPGHgR9swbVrt4p7hIToISlapnLc49jDYopapNrO8YriZ94lqiD-EyqvBk7vAnNOAOT8HCjB_mjw0DX_cp4bJ6mnjT4QxbgIghixRvQWXjbs4xC35bOKVizQL5U9EzPVL44lfswwxpvVpcfsY48Fw7nvi7ej7e5cPcp1O0GppKbeQZ6bRHkHr6zav1UvY-0hCUzSYb2_nr4rkSxXIvcaX3SYJZOpeG7YpeUkvhxg2w.jpg",
-      "posted_at": "2026-12-27T04:44:28+00:00",
+      "price": 281.4,
+      "image_url": "https://cdn4.telesco.pe/file/dsaBHt7B1VtXJxIpXaQhyxnHPEML3D0khBPg0RFc801KhhXmLDkQXC20S1BzF2s2eCRRdQRNGkT9HUSenqxxj567rEpX0SJNWawq-qitbriKtRJvr0_Knw5NQJIEcIe7_YGl-Nchx3xxBoR3aGC0PT1QsXlUDhV-v_8mh1t9Sm2Te-h47vUPv2do0fUhBB__5gowNtP2tDPjCmhYbjONIgvG1f3x_V4fVklwSfX1KTGkUV3SJAe82_PVXCcpKsmacnGx8nugosSNn7xxLomx0TjSUE5WuSfEsXOwnK7CrQS_W8Tw9corQgnXO8abDa-9v7rxViNnwim3lZ2-UQO7mQ.jpg",
+      "posted_at": "2026-12-28T12:19:17+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-27T04:45:51.973Z",
       "coupon": null,
@@ -2687,6 +2687,10 @@
         {
           "at": "2026-12-27T04:45:54.990Z",
           "price": 316.58
+        },
+        {
+          "at": "2026-12-28T12:20:55.686Z",
+          "price": 281.4
         }
       ]
     },
