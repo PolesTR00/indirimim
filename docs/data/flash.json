@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T06:50:50.917Z",
+  "updated_at": "2026-12-28T06:55:46.650Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Toshiba GR-RT624WE-PMT Gri Çift Kapılı No Frost…",
+      "url": "https://app.hb.biz/B6e1E1KNQhuE",
+      "price": 32999,
+      "image_url": "https://cdn4.telesco.pe/file/rqDBImvjwFpjC2ZVxuybZ-dgsmOaHsXpN-aDF9L_lmLSBy48eQA82xrZ9xHNsnuSpHChx3ObIgMJqRLxMaT793TLqDPI9oyqh78A3KRFpu-b-nqaS7ttyzwqhYl5jAL1g0uTMvTuPs8s0EgYffpmp54yrmHcBrCIeAiAw-HklTLwPCp4nBaQFmTQXa9_QC7qIxygRfaTH_v3XQnPzCTOqZJ_CUz48ZHlsxZuECWWdVr7wRnDCwQ2LreeFKQb8y5znl2W4wJsBadbJomqU7vVVmP4l14XtBm0nwhuHdr4tdcb-P-gCSPeUFRQmFb4S-iXOg_Qvl4arrdCkSifZ4rk5A.jpg",
+      "posted_at": "2026-12-28T06:52:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T06:55:43.627Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:55:46.642Z",
+          "price": 32999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Badem Ezmeli Hi Protein Bar 45gr X 12 Adet",
@@ -3399,23 +3416,6 @@
           "price": 29
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Badem Ezmeli Hi Protein Bar 45gr X 12 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0BR6472JC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 259,
-      "image_url": "https://cdn4.telesco.pe/file/BOlII9h_sD3IdWd8D4ICs1yswtZuiKC8QS2GmsEAdA_FFi6AiyFRFqrfetI4uj3xCdCCrIVxP8VXYP400YJNt8VthedRM_gD3HHA1Kf1-F4xgiGrheDjgouPKV5LpEjkPTbKvz7ynMvUY1lzvNjtvfqrvFZY-_1vIqA2nUw4CMxIWu0itICLorvdr8_vf070uYi8d2QVOGMk09gLvfSzw3WiPPe_y1wy2RV0K5ZUVgdRWMDkTykR064FstXpdxegKuq-Da44zglPuZAluRddK9wiqDnoW3mmv1gfzdFhahtoIR8K0a0UqHXLs3axaFCn8kO8CAHJsHae-i8-WZGyTQ.jpg",
-      "posted_at": "2026-12-26T10:46:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T10:50:50.771Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:50:53.782Z",
-          "price": 259
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T06:50:47.898Z"
+      "added_at": "2026-12-28T06:55:43.627Z"
     }
   ]
 }
