@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T10:35:50.133Z",
+  "updated_at": "2026-12-28T10:40:54.847Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261228133858-f729c141",
+      "price": 537,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228133858-f729c141-k.jpg",
+      "posted_at": "2026-12-28T13:38:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T10:40:44.572Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T10:40:54.839Z",
+          "price": 537
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "TCL 55 inç Akıllı TV 55Q7C 4K QD-Mini LED Renkli…",
@@ -3420,23 +3437,6 @@
           "price": 415.05
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "GIGABYTE M27UP 27\" SS IPS Dual-Mode Gaming Monitor",
-      "url": "https://www.amazon.com.tr/dp/B0FMYPLXZ3?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 14954,
-      "image_url": "https://cdn4.telesco.pe/file/XDZEUB95568OLWaXsihh1iszvj9TFDdbpsKg3J13SptJfUGZT93AtYcU5jy3CTCaN4BhEa4fjPh44hCQAcRJvctbjEXNV3SQUkNhLK9_pnnAa0n5eeROH173fBlTPJ59CW9wS4oA2D5U00r8ve57BbG2i4Y-z935AOZcQaCoWNPimIi33-1EhNTJbjcKmPhe6gn_wdoJxE72O5Sywc-Ai2BCEOHV_2XUrssuNhvg3CMQrCcllXQi_Ibun8jUCmVSD7IQbD74eTFqxIHSQwMNdkrOd_F7zlvwBrE68VeDN33aSAifFQgblNavRjFqqdR4WdCKLEE3uQLi3i9122i7Hg.jpg",
-      "posted_at": "2026-12-26T16:30:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T16:31:02.249Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:31:05.265Z",
-          "price": 14954
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T10:35:47.096Z"
+      "added_at": "2026-12-28T10:40:51.823Z"
     }
   ]
 }
