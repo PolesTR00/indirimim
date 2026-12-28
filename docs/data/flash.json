@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-28T18:55:43.632Z",
+  "updated_at": "2026-12-28T19:02:02.559Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
+      "url": "https://app.hb.biz/xEJOb8wf8I2d",
+      "price": 214,
+      "image_url": "https://cdn4.telesco.pe/file/RmSvE3ur2RFZsAz3Ae4K8xblFc9Khujw_L6fJ4f6xCmL7b7M3Fy-RjipBOe5RBg2lH_LBrAnQQgt21YgTQxzdyoLw5-xd6eF9pwRmmjsEdjTO_wzUBVOHbF-JHX68UXWrQ5XK5fzkj_Po5LQ0N53Sa-sjAPngsDpMcpX0ACVERiZDsvqwVp3xJUzIzeUYoAfpwYhpI-WgZGvl4a5uCLlUUV_bVSfv9JuoUW07-S5-wVupHR2_eWlSnBpbHfCk-SzpxrL-QAId3e2NHVfaA7C4L3ZaYYanFR5Uw1bjQ6nRHsYhwRFyPz68T4nA4Wjmj42rs_omOVsyOTTXnuSWVJKSQ.jpg",
+      "posted_at": "2026-12-28T18:55:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T19:01:59.543Z",
+      "coupon": {
+        "code": null,
+        "text": "EKLE - ÖDEMEDE KUPON KULLANIMIYLA"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T19:02:02.553Z",
+          "price": 214
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
@@ -2253,7 +2273,7 @@
       "title": "Aksüt İncir Kuru Incir Lerida Dizim 2500G",
       "url": "https://app.hb.biz/r5kVIQng2Bot",
       "price": 100,
-      "image_url": "https://cdn4.telesco.pe/file/eXADZ0JAL7nwR9whIt7E_CIdw8Aeih-D25SivG-fvtkGcjBVtZTwl7pdaY9Eey9AFNX12ARfmrKPL2sBowGIkgRtayMpfQUHRG20PPxDSFDPz6yLhejI38KZjgt7WgBrdLu7opoy43d6ogio-Vk-FcLCfI396syet27MIT4BQOGeFlhQrZ44ftveQyWWzRf4wdMnTBdhk5bnQ-Yf6mHyj4rgA-51khOj1xI8Z_r-dJtDPCF7SFf8oW21mqaM6X9OHud-yyArvulhQPgYyg6JR_qt-KJb6laJL0ZDsWenfsmV2wEwgYv1IpZ2uETOdvPfW99L6GveKNI0KPHG53GVvQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/lyWyux7sX4xXNagqUJQHh4Layw5gJoqAFKT0UrbFHuFlWWluLdU2ebu0noiBtO5hhuSUnos398q2jUEpIiFjHhtmoWZjRRRXfymMA0_sIznbDARFQtc2MpE7KHN0pIlc1iCV4wHsf-6viqhqMKXvofko1QJ4bP9E4rgnmI1NdKELlGcmNsrmhUUakR_eobVGktd7p4KNwmxW6ex9h1n2PFKWSD4o4ZcgDTCelEAzujAwK3blhrdr1qYd8ANq7OLJx_GgTRnzZsXt1dQ2mAdCYdI1WkN02TR6zL3Ku_FrK_HxgsqlGwAm5DLPy_jvutAqR1DGe9uGWnqJ_trn4Ktlzg.jpg",
       "posted_at": "2026-12-27T19:13:08+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-27T19:15:43.843Z",
@@ -3405,23 +3425,6 @@
         {
           "at": "2026-12-27T09:01:10.902Z",
           "price": 18890.47
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robolog Ağız Duşu Şarj Edilebilir 4 Başlıklı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227115610-4075ca38",
-      "price": 487,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227115610-4075ca38-k.jpg",
-      "posted_at": "2026-12-27T11:56:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T09:01:00.760Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T09:01:10.902Z",
-          "price": 487
         }
       ]
     }
