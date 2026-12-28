@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T06:46:10.120Z",
+  "updated_at": "2026-12-28T06:50:50.917Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Badem Ezmeli Hi Protein Bar 45gr X 12 Adet",
+      "url": "https://www.amazon.com.tr/dp/B0BR6472JC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 259,
+      "image_url": "https://cdn4.telesco.pe/file/bPLD8ZrsHv8J5OZj7By2yq_LhPQ3muK97Iq7h-ffqvYnv18ICtQduU1YgomaWGCweF2l6nI2YRXUikQsSoNY1brj30dKy-eWdfadfo1jZz2L5gDktrTDyOqPXuCpGW3qfElXcz-iR7oGeGShhomeXpc2-1uwjOcbh91hfjMQaCNX3Ef7YI8E1digvA2JA1ZCapfeGaDMNiCHj5GokDV_0ZCcs4yhQlcgZI7aZzZzOxGqNMtWEUQWm2khCV4q3dH160t3aeee7Q7A79IGkkpic_bouhAI5gqFtC7vhGOYokbyWjaqN3mfqXtq7iCqtAkiJV1lN927qvNXREBuV4D9oA.jpg",
+      "posted_at": "2026-12-26T10:40:57+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T06:50:44.560Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:50:50.911Z",
+          "price": 259
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Puma Vicco Smash 3.0 Bfly V Inf Kız Bebek Spor Ayakkabı",
@@ -3399,23 +3416,6 @@
           "price": 259
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Cigit Concept Çocuk Giyim Ürünlerinde %50 İndirime Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261226134751-c830658d",
-      "price": 300,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226134751-c830658d-k.jpg",
-      "posted_at": "2026-12-26T13:47:51+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T10:50:43.802Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:50:53.782Z",
-          "price": 300
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T06:46:07.098Z"
+      "added_at": "2026-12-28T06:50:47.898Z"
     }
   ]
 }
