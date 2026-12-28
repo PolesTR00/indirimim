@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T12:35:45.389Z",
+  "updated_at": "2026-12-28T12:40:59.347Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Protex Nemlendirici Sıvı Sabun 300 Ml",
+      "url": "https://www.amazon.com.tr/dp/B0CRBFK2C4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 65.45,
+      "image_url": "https://cdn4.telesco.pe/file/EOdAQB7iV9SMrvDcOpW0YLQvU3ytYDlq29L1fLcmogu4-JZrhZCSh6kVE-HNEJ9u10DxpxMQF5z5bFyiI_axYWHX89vZxOTMAirBUEhxqHWii2EfqlG1E6H5J2pdpoZEQTPHTgjSXflnSkF71DH3yADU5x0d38PBmGe2HSg7IYSWllw9QTa4F5T2pnwKruPD356ZLdjzmli75fyFn_bBbXIFnggDgg7kg29qSqZMWBrwOXTtzGOywfcR2RkTS3bNc0yZpQiRSavdXShBkG3KpIgQGj2gzSGDRSffAI3y4jrL1bBU2CWwlTBlOkK0BZ9WW0WQRMvHORFKLdvC1blYQg.jpg",
+      "posted_at": "2026-12-28T12:35:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T12:40:56.328Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T12:40:59.342Z",
+          "price": 65.45
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Palmolive Moments Lavanta Yağları ve Böğürtlen ile…",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T17:45:53.617Z",
           "price": 95
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame Airstyle Pro Saç Şekillendirme Seti Gold",
-      "url": "https://yakaladin.com/firsat.php?id=20261226204246-2afa25ce",
-      "price": 11379,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226204246-2afa25ce-k.jpg",
-      "posted_at": "2026-12-26T20:42:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T17:45:43.478Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T17:45:53.617Z",
-          "price": 11379
         }
       ]
     }
