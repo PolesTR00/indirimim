@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:14:47.164Z",
+  "updated_at": "2026-12-28T12:24:59.086Z",
   "products": [
     {
       "store": "troy",
@@ -208,17 +208,6 @@
       "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/myy73zma-iphone-16-silicone-case-with-magsafe-star-fruit-638618421581579431.jpeg",
       "availability": "IN_STOCK",
       "cart_active": true,
-      "added_at": "2026-12-02T02:58:10.873Z"
-    },
-    {
-      "store": "troy",
-      "store_name": "Troy eStore",
-      "title": "iPad 10. nesil için Smart Folio",
-      "url": "https://www.troyestore.com/apple-smart-folio-for-ipad-10th-generation-lem_212070",
-      "price": 1299,
-      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqdr3zma-ipad-10-nesil-icin-smart-folio-limonata-mqdr3zma-638036766282892326.jpeg",
-      "availability": "SOLD_OUT",
-      "cart_active": false,
       "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
@@ -517,6 +506,17 @@
       "availability": "IN_STOCK",
       "cart_active": true,
       "added_at": "2026-12-02T02:58:14.072Z"
+    },
+    {
+      "store": "troy",
+      "store_name": "Troy eStore",
+      "title": "iPad 10. nesil için Smart Folio",
+      "url": "https://www.troyestore.com/apple-smart-folio-for-ipad-10th-generation-lem_212070",
+      "price": 1299,
+      "image_url": "https://st-troy.mncdn.com/mnresize/370/370/Content/media/ProductImg/original/mqdr3zma-ipad-10-nesil-icin-smart-folio-limonata-mqdr3zma-638036766282892326.jpeg",
+      "availability": "SOLD_OUT",
+      "cart_active": false,
+      "added_at": "2026-12-02T02:58:10.873Z"
     },
     {
       "store": "evofone",
