@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T07:20:58.655Z",
+  "updated_at": "2026-12-28T07:25:48.258Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Under Armour UA W Charged Bandit TR 3 SneakerKadın",
+      "url": "https://www.amazon.com.tr/dp/B0DH57S5B3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1490,
+      "image_url": "https://cdn4.telesco.pe/file/I1_fnAhWLwdCu_JcEZZStqpmzkKbdLzrzd0q4EOI2a4ZqaX2WGtwZbUuzPeyDp-DMstpxLS_nkiDC4tMiTzZN8ouglx8MITBRBqjR5jNIjXJcbKV0KTvY3ynuq-Qdy7YrauGBppeDzgZzarnTOXf6Ho7rPJ6sh5lWgB5nMKuuBWI_qU5E9-tRAM3PaTxfOXLSPDq-ELACqGdYclUiJKgt5qkS0HVxyHwgeiRngb_nAFJ_PWWr63bAP51XCn-JTQN0UOQwZA8EWuXLgxHabzRQsdWgCypabyMyuGplhwPxE4qvowlN21xUaF9u1c11Jc_fueCPUn-94E8-o3oXEoW4w.jpg",
+      "posted_at": "2026-12-26T11:29:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T07:25:41.984Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T07:25:48.253Z",
+          "price": 1490
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kütahya Porselen Moderna 14 Parça 6 Kişilik Kahvaltı…",
@@ -3402,23 +3419,6 @@
           "price": 492
         }
       ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Coca-Cola Orijinal Tat Kutu 6x250 ml",
-      "url": "https://www.amazon.com.tr/dp/B08YBP79H3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 175,
-      "image_url": "https://cdn4.telesco.pe/file/UD0nTtMeqUhvIWOi6l1pnFf2DUA-PHFh5pV6nUD7Jzge2H6Avwy8Fej8Sfkk9RBCc1ww3hz2OSJ8jwe3ocwjKw0mHrqogJzmNsi955EPwKLoHSiMRDnjyDoMQka49lqyznf2w0stxufGSWrrFBcV1DobNKQU1dq_elyhpP1xABha4KTnFhTaeVbjumHKQiwS4FKIqgsrYZgiE1hMDxi5dCtwfIHRKfH-x_G8YJ8uNbSRc1lV57MmRQmueqzHjO7AbXvpYxILwvzve_aSlqP9ch9Sy0YmtPLo3-IvxY3VKjJCVCMF6ZJ-KdicuMokU-c7KBbE6lQu70YjvIYBr5Dw2w.jpg",
-      "posted_at": "2026-12-26T11:37:26+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T11:38:57.126Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T11:39:00.134Z",
-          "price": 175
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3444,7 +3444,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T07:20:55.638Z"
+      "added_at": "2026-12-28T07:25:45.243Z"
     }
   ]
 }
