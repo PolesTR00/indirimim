@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T12:45:52.336Z",
+  "updated_at": "2026-12-28T12:50:56.427Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Acefast J3 Seyahat Tipi Çok Fonksiyonlu Şarj ve Data…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228155038-f6697c39",
+      "price": 399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228155038-f6697c39-k.jpg",
+      "posted_at": "2026-12-28T15:50:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T12:50:45.910Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T12:50:56.419Z",
+          "price": 399
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Protex Nemlendirici Sıvı Sabun 300 Ml",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T17:45:53.617Z",
           "price": 200
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Papia Inova Kağıt Havlu 8 Rulo",
-      "url": "https://yakaladin.com/firsat.php?id=20261226204449-a1d07698",
-      "price": 95,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226204449-a1d07698-k.jpg",
-      "posted_at": "2026-12-26T20:44:49+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T17:45:43.478Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T17:45:53.617Z",
-          "price": 95
         }
       ]
     }
