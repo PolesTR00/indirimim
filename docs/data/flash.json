@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-28T08:25:45.258Z",
+  "updated_at": "2026-12-28T08:31:13.559Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bozkırlı Çavuşoğlu Tahin 930G x 2",
+      "url": "https://yakaladin.com/firsat.php?id=20261228113007-d6787698",
+      "price": 342,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228113007-d6787698-k.jpg",
+      "posted_at": "2026-12-28T11:30:07+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T08:31:03.243Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T08:31:13.553Z",
+          "price": 342
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Gri Anti-pilling Tüylenme…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228112810-63e79bef",
+      "price": 331,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228112810-63e79bef-k.jpg",
+      "posted_at": "2026-12-28T11:28:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T08:31:03.243Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T08:31:13.553Z",
+          "price": 331
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Çaykur Çay 1000 gr",
@@ -3385,40 +3419,6 @@
           "price": 409
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Papia Inova Kağıt Havlu 8 Rulo",
-      "url": "https://yakaladin.com/firsat.php?id=20261226164207-1239b64c",
-      "price": 87,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226164207-1239b64c-k.jpg",
-      "posted_at": "2026-12-26T16:42:07+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T13:45:43.204Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T13:45:53.417Z",
-          "price": 87
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Lipton Yellow Label Dökme Çay 1000 gr 4'lü",
-      "url": "https://yakaladin.com/firsat.php?id=20261226154647-6dfe039e",
-      "price": 284,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226154647-6dfe039e-k.jpg",
-      "posted_at": "2026-12-26T15:46:47+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T12:50:40.601Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T12:50:50.646Z",
-          "price": 284
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3436,7 +3436,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T08:25:42.242Z"
+      "added_at": "2026-12-28T08:31:10.541Z"
     }
   ]
 }
