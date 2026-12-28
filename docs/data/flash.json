@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T20:01:19.155Z",
+  "updated_at": "2026-12-28T20:05:51.600Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "TNT Beslenme Peynir Altı Suyu Protein Tozu 910 Gr…",
+      "url": "https://www.amazon.com.tr/dp/B0GGVF8QRZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1558.22,
+      "image_url": "https://cdn4.telesco.pe/file/NfV92DlWmfdcqn7xQxNajAZ6aHBvqJtmloMLOocyNi1_EZdiIc4068ocOe7qkP2MrquydeEOdyqpERJGhYIUGJwz0LEjwUiZLNo5jnnqN6uYmTjl-5-3yS3tzoLQmOf7Zmq2EEK8vl02hV77pbwZbEm-G8oORTo4iEfCZwXmG2ezIeGmIWZ2ZaLMZU2HulumRaLSs7PSEKMsSPP9x_77G-Gz-PEdHMH715YA46GPqL9M9BCv5A6rt2tm3KPG0CvYHyYtKW2Apc2n4ieA1jn2uv82pZJyDHfDPUE8AHlqZLRIy7zW7CQTkY1iyq4mhHf4BDiwI0kBh45Rx1Vmw7zFfQ.jpg",
+      "posted_at": "2026-12-28T20:03:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T20:05:48.577Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T20:05:51.593Z",
+          "price": 1558.22
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Selin Limon Kolonyası 1 Lt Sprey 80° Alkol İçeriği ile…",
@@ -3420,18 +3437,6 @@
           "price": 148
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası 5 li Sütlü Gofrik",
-      "url": "https://yakaladin.com/firsat.php?id=20261227124050-6898998a",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227124050-6898998a-k.jpg",
-      "posted_at": "2026-12-27T12:40:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T09:45:39.306Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
