@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-28T16:25:18.788Z",
+ "updated_at": "2026-12-28T17:24:09.415Z",
  "pp_at": null,
- "steam_at": "2026-12-28T04:41:21.663Z",
- "live_at": "2026-12-28T15:21:29.482Z",
+ "steam_at": "2026-12-28T17:24:02.145Z",
+ "live_at": "2026-12-28T17:24:02.978Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -145,21 +145,6 @@
    "url": null,
    "news_url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
    "src": "blog",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "epic-free-monument-valley-3-e8f642",
-   "store": "Epic Games",
-   "kind": "free",
-   "title": "Ücretsiz: Monument Valley 3",
-   "start": "2026-12-27",
-   "end": "2026-12-28",
-   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/monument-valley-3-e8f642",
-   "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-   "src": "live",
    "regions": [
     "ALL"
    ]
