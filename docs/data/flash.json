@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-28T09:01:17.807Z",
+  "updated_at": "2026-12-28T09:05:49.154Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Turuncu Bisiklet Yaka Regular…",
+      "url": "https://app.hb.biz/Z2OV5qcR3jeZ",
+      "price": 450,
+      "image_url": "https://cdn4.telesco.pe/file/CUYQzo6aU0jtquuyx-cQPKC7wvRrJI-KOXaKWq5BPqv0N_Ak7yHWmVvK1m-lMxu4kvruR0DiL7LqxE-VZrlqgpZnV-Dxz2qm0g80MPdmfdn6SdFMWYcvYOB9QstCS7jbtJ1Hyb8igGsIOjN1je2-WyNyFRMTtbvnb8Vktu3Dt6frKT66OijoLTf-_j8hJhi3WfYLS0-RGKmc0NTrmN-GIfI_5Vpid5tBHFyvAbOzvgg_3hIFh7gTQI36qxUyjmjGXuo5ib7oXkANZdhBWkuPVyL3yvdQtRMfQPAqil8sOwQW8QiHN0LEwB5QbnX2QoBQKyuB6Tslza8Dxj1ywE7jWA.jpg",
+      "posted_at": "2026-12-28T09:02:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T09:05:46.136Z",
+      "coupon": {
+        "code": "USPA400",
+        "text": "ile 1.000 TL'ye 400 TL indirim"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T09:05:49.148Z",
+          "price": 450
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Gri Melanj Bomber Yaka Regular…",
+      "url": "https://app.hb.biz/HCKyQCcxbEaO",
+      "price": 687,
+      "image_url": "https://cdn4.telesco.pe/file/TF4ju6AKmZKWG7shBlBt3Pe0vMk4PMazKiOIyGoYZMb6iiiOSX4a6K5w9fPN1PUzoPQF7hI73GbJYpveVhfdtUGJ70sbsTDCoeTmxzwRzelilgByUPFx1pWdX_SBnI6E8VFe_Rif_NpZYr3DhccsOuy8ZhvZB1nYmQKJYy2aiiHM4PHdDZxejeYeeodUdd-7Pv2ThFPesFi0CDOMhw759Na8iu4zCjAVu8DQJtd0f6W-CKZfA5lmfNkIT_gPFBWj6dmKwgo_NFajGogSwG9fnOVRjdSlw94JvbxzhdbekeHCdlmJqonUo_nswBvyd8m0aqFBnV_7jDvhHcqwcRCdbA.jpg",
+      "posted_at": "2026-12-28T09:04:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T09:05:46.136Z",
+      "coupon": {
+        "code": "USPA400",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T09:05:49.148Z",
+          "price": 687
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Bosch Tornavida Güdük Seti 4 Parça",
+      "url": "https://www.amazon.com.tr/dp/B0DGGBN4BK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 242,
+      "image_url": "https://cdn4.telesco.pe/file/K4YryTQhh23GWv0HF3hRHIPmfSDww7CjTZsu_6ass0CH_AraGJ5DipnqCqY0nyLvfItalNSEgVhfsFYnLm365jkymYXlvJLhT25swd4QdcaOoI5uzx371yAbtFdSwaYFyn8SgxzajYP1ltO3iDbFIxyrNu3zpnTU7TkqJZOOjubi9tmcUNx3DkjV8GOW4GKrwiSWTnrsNeNNN_ov79A_iXBv4DW19xFCnYW7NqXwMXnTzxeTkXo9HMJgq-upfnkPIQY7r5iO5JBvqMlKAhtVJqkiKy9kfEKdhaUC5y5orYvjbXwJf4ufVlMYJiWSIzxKMxioTI0kmXnPrY3rzl1Oog.jpg",
+      "posted_at": "2026-12-28T09:00:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T09:05:42.795Z",
+      "coupon": {
+        "code": null,
+        "text": "Yüksek Tork; Renk Kodlu"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T09:05:49.148Z",
+          "price": 242
+        }
+      ]
+    },
     {
       "store": "VATAN",
       "title": "Thrustmaster Eswap x R Pro Controller Forza Horızon 5…",
@@ -3371,57 +3431,6 @@
           "price": 39
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Çikolatalı Gofret",
-      "url": "https://www.amazon.com.tr/dp/B0827D5F47?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 11,
-      "image_url": "https://cdn4.telesco.pe/file/QoNpDWWMB6kc4Idboafr8GEo6CbJ_sQsd6lZXW5AFOXPKC9BSJW4zAOxdhz50WR1j18LaO9QeezQEvYURBoEEdMaYBwreEsctcOuM7F6vmL1E2e8d0eCie9l9xzMQDHAdVfoXbNBU-HNN2s71t1Zzkkn70RYsqKQ5HaTIYnxFd5QwfDbQLj2M58SAVFfFl_Ksr_1FPPlcjgxUUPgeGt9_n2WxlUkeEyXLEpLszbATu9T33UWIJ-pEMRGYbvt9Ys6g0WuhukF7rZCTbIUYSMZsKUpV1NU-9eOav7nGczlNq_FUHhxMgcTAe1qckF5vanLIaYFsryeMQm4QDvr62LeuA.jpg",
-      "posted_at": "2026-12-25T17:36:59+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T15:45:45.057Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:45:51.306Z",
-          "price": 11
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Haylayf Sade Spesyal Bisküvi",
-      "url": "https://www.amazon.com.tr/dp/B08278Q8HJ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 38,
-      "image_url": "https://cdn4.telesco.pe/file/FXILchvfhKH2xE7MvT6RzvM_YO3okYWg_TNEIrNd4NsyzLwy3qMpbrtxL1iMACeFgSuiRjtmmyPWLiUev-fzaH04tUyxA68u8rCo1GiNHPpp8oh2MmwNlG0Sc0DS3dU2vMTGREO7qoDHQyaWgYu-c8khxiUSaVKD7Ku2jeO-Q_gsAkhEy0YLBm6TdOU5QdAuQdZeMFv5BV-JBhR8y0WUynfK8Oxw7Dy31_SCO1HmvvLoI6yKX5FMmFW2q-_wqlkUtTiMDX6wcuP8zyROAow7F5n7Gkh41Qkg0nK4BquC_gtg-rqGMuSqhKI9Rm4-dT-UicLziO1Uv7Umqn3ojKh7FA.jpg",
-      "posted_at": "2026-12-25T17:39:14+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T15:45:45.057Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:45:51.306Z",
-          "price": 38
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS ROG Strix XG27ACMS 27 İnç 1440p 320Hz USB-C…",
-      "url": "https://www.amazon.com.tr/dp/B0FBXDH6WM?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 14657,
-      "image_url": "https://cdn4.telesco.pe/file/utYVHhzHMTTNOzZ9YIWI5BC5OVoXhkf40b55axbCEBGRHvEcud3qqWEEDr4jZyTD0PnntdHkztZYnWVWopcKmldYjeJXGmljE8VqaEs7D-D_O5C36TzQjSONM0BzoyP3aMaqY0cKi92POrAVr1dtkdvsLe6SojB2X-LxfzLoN12nyxdaMJrZ5rk_h57U82euPKnKecgKzvwmun6_E2sVMHAXrpnwTa95FfuPgIqNQl8V8pVUhgymB1myOySlC9ma0SMKocjL4iVh1-xEDN24f1-jMmx8lApL59L6o5qVROSYOd9igy23KyvwfQ2bBEgcNtjmVCSuVLkR_J0u2AwHHw.jpg",
-      "posted_at": "2026-12-26T15:38:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T15:40:55.197Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:40:58.208Z",
-          "price": 14657
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3440,6 +3449,14 @@
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
       "added_at": "2026-12-28T08:41:20.579Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "BESTMARKET100",
+      "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
+      "url": "https://app.hb.biz/JP0l87bx665A",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T09:05:46.136Z"
     }
   ]
 }
