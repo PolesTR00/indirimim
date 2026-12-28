@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T14:50:54.408Z",
+  "updated_at": "2026-12-28T14:56:22.193Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Flask Cep Matarası 0.23 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0FQPJKDTD?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 898.58,
+      "image_url": "https://cdn4.telesco.pe/file/bK1QZOkVNR4kyzfPKimjUjQCI5Ks81Z4sMGhjJ8OcONtMHij_ENHY4duMz1UhL7QsTSyCtzPhTI5Hv5yct1NX3YnjUdQ2nn-jHA410hQVtb5i6eStaWAAwQyphj0rTZ3l4xJzxPzghZLxs15y1TPN1FfGSr-Y_EBxfVdIN3a5lXvWDAtoKT6FlOxF-ZoF4pT3_9RjjizS9lHz7E6-E_HC6HfGyBxmWOnkbK6oUApiCqMnjU6drgOHeDD345-I9CFrFQTiMp7zYnGqmAdNnq_rmCPvxHZTKFacKnh6iZ239y05M5P3Fmgv6E1gkwPnnS_SbVdRmp2xpRfJ--ZdoeUPg.jpg",
+      "posted_at": "2026-12-28T14:50:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T14:56:19.177Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T14:56:22.188Z",
+          "price": 898.58
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Dimes Cool Ekşi Yeşil Elma 0.31L",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 216
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Ltb Beli İpli Düz Paça Gri Eşofman",
-      "url": "https://onual.com/urun/ltb-beli-ipli-duz-paca-gri-esofman-p-3524846",
-      "price": 659,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/11/14/72/38/IMG-1679240491998986172.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 659
         }
       ]
     }
