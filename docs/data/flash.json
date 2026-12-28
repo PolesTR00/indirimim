@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-28T12:20:55.694Z",
+  "updated_at": "2026-12-28T12:25:48.023Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame D20 Ultra Robot Süpürge Beyaz",
+      "url": "https://app.hb.biz/CQxuW6FXAdSF",
+      "price": 19899,
+      "image_url": "https://cdn4.telesco.pe/file/nvs9evi5oncz4KEEWnZPEGtL0zQFoRnbl3fkrHKeoIdyZ819MEAtnzQXfjV1nx4V-PWwvWX4KEJ5cCg8xHmL59PAdrFrxBn0JzfNQdjm8QQagy5cPr299nUGlKxTmgDo0gIP2aKnj260O5hCuBO4d49vXXAlPWd0Ot49905InB_X1twPjabghmPiVI5mZnHT2DeVeej9WJCAqbG86e7O1CO6d9dDlYsHc1Ay2qLIF2qqiLAO2GFNoLptwoQqSCG3ZiXwYjqvY6raUhkHXZk-5OYFPy2Jsg6LBXCKlW2r6MRh6jTK8R6ABGXsnc6ZPDQi9-cPZR49fQyeAoj9SA5aIg.jpg",
+      "posted_at": "2026-12-28T12:23:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T12:25:45.004Z",
+      "coupon": {
+        "code": "DREAME2000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T12:25:48.017Z",
+          "price": 19899
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nish Filtre Kahve Burundi 2x250 Gr",
@@ -3405,23 +3425,6 @@
         {
           "at": "2026-12-26T17:05:48.014Z",
           "price": 215
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel T-Te Elemental Logo Tee Kısa Kollu Tişört",
-      "url": "https://yakaladin.com/firsat.php?id=20261225232618-5cc9e0f2",
-      "price": 219,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225232618-5cc9e0f2-k.jpg",
-      "posted_at": "2026-12-25T23:26:18+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T16:57:25.533Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:57:35.593Z",
-          "price": 219
         }
       ]
     }
