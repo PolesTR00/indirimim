@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T09:40:55.822Z",
+  "updated_at": "2026-12-28T09:45:53.423Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "TCL 55 inç Akıllı TV 55Q7C 4K QD-Mini LED Renkli…",
+      "url": "https://www.amazon.com.tr/dp/B0FBW87SYX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 52399,
+      "image_url": "https://cdn4.telesco.pe/file/XjDw3mbqwenxca48w3JzcSEChG7o48e_9UaSEMFAMvd7GcVdN4Wv70irHSZ0i9MIp4vEzTjrsJ0KYObmyRHe5y-U9p9XCmvzIjjuwoMZdDvkAMXsQYCkte5hVWekcAQGD2VJWz7GA-3Rx4JQGFYSr-4VRViPAc-512dh8nHHPyMiTVi33rHp0aIQPH6urkBr_WnqFp63DkIAvHBOLcmFfIYEB1tqb7uWSc0Dklc2sZYirMRkd86DILaGjWPf53z6gcFT-pXgcrfk8Kj6y60ap9EpbNN2l5Ruj__EDX2nJiHsAhUSLV0s-9yoz8oJiVO0d0kIvW_aN383vC632-VNdw.jpg",
+      "posted_at": "2026-12-28T09:41:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T09:45:50.408Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T09:45:53.419Z",
+          "price": 52399
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pril Elde Yıkama Bulaşık Deterjanı Limon Kokulu 4 kg…",
@@ -3420,18 +3437,6 @@
           "price": 14954
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Patiswiss Ürünlerinde 4 Al 2 Öde Kampanyası Başladı +…",
-      "url": "https://yakaladin.com/firsat.php?id=20261225212008-370ece16",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225212008-370ece16-k.jpg",
-      "posted_at": "2026-12-25T21:20:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T15:55:34.643Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3457,7 +3462,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T09:40:52.804Z"
+      "added_at": "2026-12-28T09:45:50.408Z"
     }
   ]
 }
