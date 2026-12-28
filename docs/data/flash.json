@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T19:51:12.386Z",
+  "updated_at": "2026-12-28T19:56:29.642Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Homend Vitamillion 2603H Pro Elektrikli Çelik…",
+      "url": "https://www.amazon.com.tr/dp/B09QTGZJ26?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3907.32,
+      "image_url": "https://cdn4.telesco.pe/file/j5JvPY3EUjmj9jXffJ4pZobwIejMPfU5HAywgwBXYgnblNqNVc_MCIO2wItNp-ERcMKzlfd6PbOx8G2HzF3p27UfOptOjqpqTTftoE7CbtlmaD1pTYGoQmIk3NPdy5hIRxXkc5pOOx4LwneDdQ8-zIsmG9JxKZrDlpqW7iqhldv8h4z9VZkaUqVbsXyxxs4YcOuwaKSsWgNe-qVyj2Po_5h9zrk8wYmD6FFLoLEhjN-aLJMNCWTE3T8Dg5ay1v0dGQ9vfQd7nHvGm-DV7bQ8mC3Y7rHpMmayVtSarN0B6gDPQPL-SS8Y3EFkMUzOkpxhhD9s8zkh-IEM2YdbQ1AnLQ.jpg",
+      "posted_at": "2026-12-28T19:51:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T19:56:26.624Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T19:56:29.636Z",
+          "price": 3907.32
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Familia Natural Tuvalet Kağıdı 32 Rulo",
@@ -3410,23 +3427,6 @@
       "added_at": "2026-12-27T09:25:32.775Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bella Notte Pijama Takımı Toz Pembe Fiyonklu Düz…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227121007-e255adf3",
-      "price": 211,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227121007-e255adf3-k.jpg",
-      "posted_at": "2026-12-27T12:10:07+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T09:10:41.563Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T09:10:51.902Z",
-          "price": 211
-        }
-      ]
     }
   ],
   "coupons": [
