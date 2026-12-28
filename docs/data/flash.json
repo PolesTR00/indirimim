@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-28T11:40:53.982Z",
+  "updated_at": "2026-12-28T11:45:50.915Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "SAPPHIRE NITRO+ AMD Radeon RX 9070 XT OC PhantomLink…",
+      "url": "https://www.amazon.com.tr/dp/B0H3R79D27?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 71249.05,
+      "image_url": "https://cdn4.telesco.pe/file/GmDH9WHLxA7Po0XY6GqXGJBUgzO8gdHI3IaCOQF7Qz1-dyro0VsVpvDIEh8Bk1fcoer9YAboqJY_rJjlzCtTa7acMtKol8Eui50uwnxf-dhWBI3Yih6C85Xp367lppa2zBMooXc7MT5TfOV9I5GXLeJy9Am20HyQ-xcgD8IM92E98tjzZK4u4liQOYxs7Df2d5sVY1_p_x3DMR_qoQbdkF3wLmUoFrUnwJ8C7FjdzADWIj3EG3ulFk3PfDTWtU05reseeH6stGb69JX29SIaZiYjMjsL2kYyvEBpEpNmkxfti32ppNWgB40hoffGqKVuGY6HrFUvJmzCuPMwklTMrQ.jpg",
+      "posted_at": "2026-12-28T11:43:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T11:45:47.901Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T11:45:50.911Z",
+          "price": 71249.05
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Delonghi Magnifica Plus ECAM322.70.SB Tam Otomatik…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228144211-096de1ef",
+      "price": 29990,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228144211-096de1ef-k.jpg",
+      "posted_at": "2026-12-28T14:42:11+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T11:45:40.772Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T11:45:50.911Z",
+          "price": 29990
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Gül Mayası Tonik",
@@ -3393,40 +3427,6 @@
           "price": 664
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Grande Spor Ayakkabı",
-      "url": "https://yakaladin.com/firsat.php?id=20261226194110-d7daeae1",
-      "price": 799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226194110-d7daeae1-k.jpg",
-      "posted_at": "2026-12-26T19:41:11+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T16:45:42.012Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:45:51.980Z",
-          "price": 799
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung Odyssey G5 G50F 32'' QHD",
-      "url": "https://www.amazon.com.tr/dp/B0G1TCYMW2?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 7321.33,
-      "image_url": "https://cdn4.telesco.pe/file/rtw22zrufNUwhzzqfXQLL0--fIohKf-jW2YIQMYKmYyBYSR8VuM8GVz6MsoQ4oCBdcsySazNNSp1jeLtpVgl-o7XkPv-2ijGhlv1sH1bKzMN1svZWq4pvjinFolSX3qrtWmWHd9GMM4UAWI5BNLnY9zZAfTMsNa7NODIkmF2aQgUiMxVg_Ni4bYT_GOO_524D9BcMBF6wkGOCw8mlK34LlRf2DgWz3m4g6nSLp3Tj8vT6p9aqX9eobUwvL-kQCw7xSvQq78deZT1j883qeuiRLfkgTK_5pwrjRUWML6rK6I7a5f8Q6Jc2owTiAPKhD3wJqy8tio8sj0Wb3ayitZu0A.jpg",
-      "posted_at": "2026-12-26T16:33:52+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T16:35:41.499Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:35:44.513Z",
-          "price": 7321.33
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3452,7 +3452,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T11:40:50.960Z"
+      "added_at": "2026-12-28T11:45:47.901Z"
     }
   ]
 }
