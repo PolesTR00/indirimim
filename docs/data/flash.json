@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-28T19:02:02.559Z",
+  "updated_at": "2026-12-28T19:05:48.204Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kitaplarda İkinciye Sepette %70 İndirim",
+      "url": "https://www.amazon.com.tr/promotion/psp/A1OMHKYYH9WKC0?tag=ozelfirsat-38063-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/no8S016PPyf1U5Abn78YJ93FTGnxinYPciqhjhxKJg_kDwO-CD-HiBciD7rJYJSwW9tqCH6vkp1uod-SKHWQikRnQntZbitOcq4z8Wa7Fq_JI72dWPqZPlj6hP31QHZ2PC9g_K_MXJUox2WJr23XUPq8ALXeL9fML2yL4QPFpN2iSYPj8NRQM6QPbkLUA9WXT0nFQ82mdtMaaE2bgvHOt-bsxWx-S7_tgNidL0GrD_3jxB8hMwCfXOGIQNjzhoSEUd6CbfPuVPCx35ZlgBZZkvANaqFAt1G1gyGGA4J7S-dXKRYNR1uvRh8QwuK72v1yIU0ncQw5vgHfzlfAdciclQ.jpg",
+      "posted_at": "2026-12-28T19:01:41+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T19:05:41.839Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
@@ -3408,23 +3420,6 @@
         {
           "at": "2026-12-27T09:01:10.902Z",
           "price": 6746.49
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Asus Zenbeam Latte L2 Smart 960 LED Lumen 1080P Harman…",
-      "url": "https://www.amazon.com.tr/dp/B0CDMDQ3G6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 18890.47,
-      "image_url": "https://cdn4.telesco.pe/file/WiJ2Nvz_FNalG8hV9dVXzyPZ_gcHuUtQiwG4j1waWQ5ifBSXGx0b-daunTrQYUxE10des1_5GMz-eS-iKowgivpCRkZk3t2knefrFoIIqeJ1WpyIxPOczHMWzgP32Ayda-mat2qPzIm0tJgNNBmtq5tf4I42sC7g-1QdajJKqqiOSq52eOJvj3cPgktLI77_lqMegEkyn_TOFrufpoNxTzQeCWeS0GwqEO0C3S5E3hDlMJk6T-XSBpn_cOuBbOp2xat4M6pHgXNYdv2N4gxdak8_O6zkRJHKskMQ6eTWe6FAy6svvt7_YZvx5CfXgkUNJBk8ccrsd0mlFaIX1J6mbQ.jpg",
-      "posted_at": "2026-12-27T08:56:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T09:01:07.889Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T09:01:10.902Z",
-          "price": 18890.47
         }
       ]
     }
