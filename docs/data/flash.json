@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T10:51:04.226Z",
+  "updated_at": "2026-12-28T10:55:45.514Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca Markus Satırlı",
+      "url": "https://yakaladin.com/firsat.php?id=20261228135335-0c611525",
+      "price": 459,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228135335-0c611525-k.jpg",
+      "posted_at": "2026-12-28T13:53:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T10:55:35.457Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T10:55:45.506Z",
+          "price": 459
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Hummel Ayakkabılarda 2 Al 1 Öde Kampanyası Tekrar Aktif",
@@ -3415,23 +3432,6 @@
           "price": 1347.41
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Under Armour UA Charged Surge 4 Koşu AyakkabısıErkek",
-      "url": "https://www.amazon.com.tr/dp/B0BZXJD79Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2046.55,
-      "image_url": "https://cdn4.telesco.pe/file/LKp2obYVThyvXSdJQ45uOuObBdBUlULhY-2ZI-7xjnNZbArie6nSwmpaLjlc3EMwYhIv64f78Obca9CklcagIvOfhbNU7P0lrvPjtAfVBFSJGwRXJNN5ajmzpEx6DjaVDVXg07cR0_qe_pmFjqZpXEuAk4lgrcjkoDX8octdzFAakWntCdNWwcza3gcc_KgIxIRpdwiFd1xBV7ExIAKzE2KgCwjFDXeVsdNN83K2wQ0bt7GVwZG509ia9dUYVOamTgK1CT-LCbuzMmNuJbM4w5pQBKmGU6W0WPLE5eqof4xTXlWbCD7Toh657DOLEdVzNmnmQUbCUDQBo5rPFX6x1w.jpg",
-      "posted_at": "2026-12-26T16:26:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T16:31:02.249Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:31:05.265Z",
-          "price": 2046.55
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3457,7 +3457,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T10:51:01.209Z"
+      "added_at": "2026-12-28T10:55:42.490Z"
     }
   ]
 }
