@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T12:34:45.695Z",
+  "updated_at": "2026-12-28T12:35:45.389Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Palmolive Moments Lavanta Yağları ve Böğürtlen ile…",
+      "url": "https://www.amazon.com.tr/dp/B0C4Q9DXF9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 277,
+      "image_url": "https://cdn4.telesco.pe/file/PxMsb7ho9PckcFUpMCQDMDvHy9XM7EeDZMna3k4pRGllkuvBBOl3OJEnRFwDzZjgqL0LLnYJR41WR9xL8DLIONhjbn1z2_Q9SAdOBbfQZoqn2JUC2fzEbSwFWCq7ux1GooS8_ScTL2rYjPQ5kUere6lALNq63RP_U_LJOUOlp0hVk2sMFK06tfeE2IzSmkzvFijGdw6qGJETy5Tvq_lz_E1CO48YU2RkXu3Nk3ewngCJAhDBIVGs_suUFLyF_yWjl53X4ozwH-zCKUYHqC8mwxg6MDsN4UvNEBHn69nPL6v7QYgmhsdUwLYXboXLcwPOM2LeEJlCtPaKEIs_QQ05nw.jpg",
+      "posted_at": "2026-12-28T12:34:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T12:35:42.370Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T12:35:45.383Z",
+          "price": 277
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dreame D20 Ultra Robot Süpürge Beyaz",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T17:45:53.617Z",
           "price": 11379
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Newish Polo Erkek Deri Portföy Clutch Traş Kozmetik…",
-      "url": "https://yakaladin.com/firsat.php?id=20261226200122-76d0d382",
-      "price": 215,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226200122-76d0d382-k.jpg",
-      "posted_at": "2026-12-26T20:01:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T17:05:37.629Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T17:05:48.014Z",
-          "price": 215
         }
       ]
     }
