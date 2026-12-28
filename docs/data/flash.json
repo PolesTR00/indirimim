@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T05:46:08.719Z",
+  "updated_at": "2026-12-28T05:50:56.534Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0FZVLMCHJ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 5237.13,
+      "image_url": "https://cdn4.telesco.pe/file/e81IpG6Lk71fDXxiPhjMd2qe9mlxJcpK6vixEFJXH5wETV3e9YdeihieKTP1Z0wO6MXmKaYroP7vmg-Z7tWJoJpplgdN7oEA67AhPwc4_jkLgUFfwx3B1GFNSpuK2Et3W8aRg_CdzXgbenvqXlXvbyE8Jsa097UFKcdV8DROOUU30igHajmpYez3lQ8kOe68TaB3Maz0nmavgyT0UVo2FePkgBgqJXNJm7wOPjzhuenGS6SldwVGG2zCvRQ7V1-JgG6-wlwl_wTP9i7kMcNOgth3Y4SMo4hPWIuquLTYg3o4xPdMLQsUhzvIcYYZdgt50KCi0ZaN6AeNjXeRwKQwUQ.jpg",
+      "posted_at": "2026-12-28T05:48:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T05:50:53.513Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T05:50:56.527Z",
+          "price": 5237.13
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Cecotec Robot Süpürge Conga 7490 Ultimate Home X-Treme",
@@ -3399,23 +3416,6 @@
           "price": 2840
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Arnica GH21480 Diamond Blender Set",
-      "url": "https://yakaladin.com/firsat.php?id=20261226131609-d950118d",
-      "price": 1699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226131609-d950118d-k.jpg",
-      "posted_at": "2026-12-26T13:16:09+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T10:20:40.075Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:20:50.473Z",
-          "price": 1699
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T05:46:05.701Z"
+      "added_at": "2026-12-28T05:50:53.513Z"
     }
   ]
 }
