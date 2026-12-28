@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-28T11:50:53.172Z",
+  "updated_at": "2026-12-28T11:55:44.952Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo Idea Tab Pro Gen 2 8GB 256GB 13\" 3.5K JBL…",
+      "url": "https://www.amazon.com.tr/dp/B0HKT19KWK?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/fk_Tc5HeNx__UaT-COd1tIsfbB1PwlD0r97daYCIFXLkFApO9pdYM22KvO4VIEQJ_U7Z7NnsBrDdRgF0HnS4m0woxIY1AWvJ_R3QdirhPfJ7NMQKe9xx71_2h0SRba_3xSUipj_lKuUj2pQrojL6xJl7JCwTXBkzDX3tX0ulEgdfaotM5OPaKDFXAf-yRomfqhIHTxWIS92ibXSVv8X_gxoRXKFDbptAi0iOci5MstBVcYu5ebnkR-_L9-YHg_wu89UjP-iAjO_S0wpIpxuj3zLM-fnPdeMlKVnIoj9Gbev9kfPKPxDCEFp8F1_-tS4kzp7QLRG7-PnX2-u_kHqtAg.jpg",
+      "posted_at": "2026-12-28T11:52:36+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T11:55:41.930Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Apple M5 çipli 13 inç MacBook Air Laptop: 13.6 inç…",
+      "url": "https://www.amazon.com.tr/dp/B0GR14PNCY?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 56786.48,
+      "image_url": "https://cdn4.telesco.pe/file/CUxX4BSlHJHeJaaE84irWELWZ8ryNVUGxbS2uPCLNiEH9KbHMc471g8fz_Q3-MX2-vThvJ_L_QfRXa8pNPpnDhUxkgSrksWRi5kZwifu17LirGTUMQ3gtdh2tPKYNaJXwOG1kI9aVPAUKDRADkSXIxNozcYamw2bcJN3i6mTBQSls_s7jxRdq1tjNiSoU1Qpccfy-fAbk-1b-Js1-DWKoZBmyxFdgxDY2Tg5HvIWpWVzrTxXwdb-OzDVDcd_oc2neWIh8A4MKQcPTr3uCdv0WUGDyLpy_LLxMvU6YyYiBdj6nKyDQU9CvmVIOwUO4D1tjWG2vDjWkjzwiAWGWU4NmA.jpg",
+      "posted_at": "2026-12-28T11:55:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T11:55:41.930Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T11:55:44.945Z",
+          "price": 56786.48
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "SAPPHIRE NITRO+ AMD Radeon RX 9070 XT OC PhantomLink…",
@@ -3393,40 +3422,6 @@
           "price": 42999
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dreame X40 Ultra Robot Süpürge Beyaz",
-      "url": "https://yakaladin.com/firsat.php?id=20261226194434-bc6f00f0",
-      "price": 27799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226194434-bc6f00f0-k.jpg",
-      "posted_at": "2026-12-26T19:44:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T16:45:42.012Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:45:51.980Z",
-          "price": 27799
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Çaykur Altınbaş 500 gr x 3'lü Siyah Çay Türkiye…",
-      "url": "https://yakaladin.com/firsat.php?id=20261226194230-72be6840",
-      "price": 664,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261226194230-72be6840-k.jpg",
-      "posted_at": "2026-12-26T19:42:31+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T16:45:42.012Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:45:51.980Z",
-          "price": 664
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3452,7 +3447,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T11:50:50.157Z"
+      "added_at": "2026-12-28T11:55:41.930Z"
     }
   ]
 }
