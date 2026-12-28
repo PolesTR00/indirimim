@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T16:05:49.108Z",
+  "updated_at": "2026-12-28T16:10:56.101Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kınık Doğal Maden Suyu 6 x 200 ml",
+      "url": "https://www.amazon.com.tr/dp/B0G25T2H3C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 38,
+      "image_url": "https://cdn4.telesco.pe/file/C64EvRvmp_aQvhnPoCMHNbYI_SxvyWE72x0ZgeNVVrTDo3KzmcH39KgrveJcVJwM1e1eqLC6KNwxbm6Js7ZKpRXwBQLTwzY694j3GIawbKy5CJbYmXbfgRyQSELVDIQMPZGQbpKuAiEOK_7br05g8wq6ajwuy9PSv9N6tpc6mmgALwb8x6VVfnhBDppKwzOyw-785lPo4nDNIcXTp_DNW_BElC7uDQ6sjQ_0D-cXQFr-r01yHTGP53lj_yHVhm5CgyU31mJpkStuV5d7_HsItIcgfNih2mEG1sKhvMfy_VXfDYafZLwrtD05aURUIuUR-Gf46xbad6U8b8-Z6ilYJA.jpg",
+      "posted_at": "2026-12-28T16:06:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T16:10:53.079Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T16:10:56.093Z",
+          "price": 38
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kınık Doğal Maden Suyu 6 x 200 ml",
@@ -3413,23 +3430,6 @@
         {
           "at": "2026-12-27T08:17:48.636Z",
           "price": 256
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Qulat Erkek Termal Tayt",
-      "url": "https://onual.com/urun/qulat-erkek-termal-tayt-p-3785891",
-      "price": 135,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002342405818.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T08:17:48.636Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T08:17:48.636Z",
-          "price": 135
         }
       ]
     }
