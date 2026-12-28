@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-28T06:40:52.230Z",
+  "updated_at": "2026-12-28T06:46:10.120Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Puma Vicco Smash 3.0 Bfly V Inf Kız Bebek Spor Ayakkabı",
+      "url": "https://app.hb.biz/2tuW2C4M1N84",
+      "price": 1200,
+      "image_url": "https://cdn4.telesco.pe/file/BMJFzLoKkxvdIxkTKM2EP7CccPkxrTXyDCdyac2xgZaIjwzCwc1La88cBLrE3pJPPy0n0s9nFbfehSfXJR_gZS01oyBoOMnvMqzfE7FadI9ioh-lUWI60jqPCDdMXi428VCcRJcR2OdEgGV9RiidSTLGBNxpBv-Hs0h6xtcTJIuanj2OfzIePa4GNUONuIl5m_lSBqz3r66bmaCeYoKT6quTfN0DcuPsrhlJ-8dVeASGVa4MTX3UphzbcJrrEmFA5XfzPewIhXlGr4QruBEzi46BRRKP790G4HjWS8vuv5X61RcyGeN2O6f0kGCrhRjDpJbrT7ydQMvsArbifukg2g.jpg",
+      "posted_at": "2026-12-28T06:42:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T06:46:07.098Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:46:10.113Z",
+          "price": 1200
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF-BE6500 WiFi7 Dual-band Router",
+      "url": "https://www.amazon.com.tr/dp/B09TJGD3RS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 3906.33,
+      "image_url": "https://cdn4.telesco.pe/file/UfzqG3s4XQJIvSWlxT-zrTJ0K3VfO1fd1jmV6o2Z4JyRnqV0WmKWO-UwrlHistQsoJQcT1ojcPiv16AY-BS2fP-YRf-BBSLKV1axHXTZGgbUIcABSnnghfeJsHXtDLh0cRW13bAHs-Zq1o5PpaOmteNvMW-q7S1DfmoAVVIAPujVdDbsSwhFVMr1ebrug0y1aCXABs08fvTS17Nud6DjAwhgAbghqix5OKtNzx69eh9IS-yG6cAqZwoLgjhQWgt8ppuwwGqTtuSdKNjFiAEtB3E2Yl4NLHtUerEVOMNqZiW1SOZlZGE-sUY59wIn1aMxxKyxlBTZLoMOCzSGcaUpsw.jpg",
+      "posted_at": "2026-12-28T06:42:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T06:46:07.098Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T06:46:10.113Z",
+          "price": 3906.33
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
@@ -3382,40 +3416,6 @@
           "price": 300
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Badem Ezmeli Hi Protein Bar 45gr X 12 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0BR6472JC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 259,
-      "image_url": "https://cdn4.telesco.pe/file/bPLD8ZrsHv8J5OZj7By2yq_LhPQ3muK97Iq7h-ffqvYnv18ICtQduU1YgomaWGCweF2l6nI2YRXUikQsSoNY1brj30dKy-eWdfadfo1jZz2L5gDktrTDyOqPXuCpGW3qfElXcz-iR7oGeGShhomeXpc2-1uwjOcbh91hfjMQaCNX3Ef7YI8E1digvA2JA1ZCapfeGaDMNiCHj5GokDV_0ZCcs4yhQlcgZI7aZzZzOxGqNMtWEUQWm2khCV4q3dH160t3aeee7Q7A79IGkkpic_bouhAI5gqFtC7vhGOYokbyWjaqN3mfqXtq7iCqtAkiJV1lN927qvNXREBuV4D9oA.jpg",
-      "posted_at": "2026-12-26T10:40:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-26T10:45:50.954Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:45:57.213Z",
-          "price": 259
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Arnica Tostit Maxi İnox Granit Izgaralı Tost Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B07BNT9BF6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2840,
-      "image_url": "https://cdn4.telesco.pe/file/hSz29JQXHkgY4aqOAi5VHrjCv1QxG9LQ6HirZKKOZgCOeoeHL3Rej9XHK_pUr479MibladNKU8Cr_3jpaVbv29RHFiGdabBqZh6dd0rJtjMhCPjwp0aks9PaQWWsGvdmTurzwB3R2iBK2s_U2J_fkA6xiGpTNdofkLjCIf4BjWg1uslfxF08yyvqBW7l0Z6ot3EA14cPGQ8HxJIwD4u_PwbrifkRQui3BtO4bltsTPM4DOL2oMtpspAHyJzwF26Ge6VDi9MoW1WpiG87yagMFMD4HG-WljuJZjZJo_MKYyICYGGo19162lo0ZNlRi0mnsX568vHAMeZCL3DGmd5jHQ.jpg",
-      "posted_at": "2026-12-26T10:35:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T10:40:48.408Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T10:40:51.423Z",
-          "price": 2840
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3441,7 +3441,7 @@
       "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T06:40:49.214Z"
+      "added_at": "2026-12-28T06:46:07.098Z"
     }
   ]
 }
