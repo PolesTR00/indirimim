@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T15:16:01.992Z",
+  "updated_at": "2026-12-28T15:20:52.900Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kinetix Hendrıx 4pr Siyah Erkek Outdoor",
+      "url": "https://yakaladin.com/firsat.php?id=20261228181850-f474ca62",
+      "price": 649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228181850-f474ca62-k.jpg",
+      "posted_at": "2026-12-28T18:18:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T15:20:42.746Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:20:52.896Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Puma GSK Home Jersey Replica w Kırmızı Unisex Forma",
@@ -3415,23 +3432,6 @@
         {
           "at": "2026-12-27T00:17:48.870Z",
           "price": 1399
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Sensodyne Beyazlatıcı Diş Macunu 75 Ml",
-      "url": "https://onual.com/urun/sensodyne-beyazlatici-dis-macunu-75-ml-p-6490",
-      "price": 80,
-      "image_url": "https://m.media-amazon.com/images/I/610hNIvZynL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T23:47:48.591Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T23:47:48.591Z",
-          "price": 80
         }
       ]
     }
