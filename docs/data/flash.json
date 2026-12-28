@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026-12-28T12:05:50.402Z",
+  "updated_at": "2026-12-28T12:11:29.986Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nish Filtre Kahve Burundi 2x250 Gr",
+      "url": "https://www.amazon.com.tr/dp/B0868LBB6H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 748.61,
+      "image_url": "https://cdn4.telesco.pe/file/CAzZCq0WfdEORopyWvlK1q3p9SuudWml_e5-k8sHjDzAy4uVJh4vZ_BcOOmiUzUdGzsETBo9x3G377q7KQl7Xry8aqy4CTAa9dN6_gGIzN7xsN0J_r9IEamgv_6HX-vMFev-PTW7sBgWZuBAXuKmeceJk9cCbsFFZ355bPFIhosiDx12bBiyPtkJocq7F4lZLnsTHweMlB0SNVYAmc6iWHrKpvw3QmZmg9fDgwXZCQpfAFGpYhUWu4rCRaJD5QiB4K9ltCIgT0VbIv6UVnHaYAzHrRI4lBDz0jimGJLxc80ofQ0FoQJBkpxODQbxpYedl5ji3wZ10uMG7aeCfx4BEg.jpg",
+      "posted_at": "2026-12-28T12:10:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T12:11:26.970Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T12:11:29.981Z",
+          "price": 748.61
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Brıca Unısex Siyah Suya Dayanıklı Spor Ayakkabı…",
+      "url": "https://app.hb.biz/fLa99Frlg2VC",
+      "price": 774,
+      "image_url": "https://cdn4.telesco.pe/file/ewT3CTpc09SuXWNvSprh7FXq2MNttkdJMNqyJ3yIDJRMduM-Tu9RsHuh6ebpaRgTGdd61z0YZLWGtRppS97qiK5_c-I2st_src9xWEmDrzv0PNzjPvEAJ0es4wMtppqPiarLj4HUQfZFJ1khXOaHrkkyD1SGf_xB8H5TGwTr3vei4b7gpyJSG2R9f2PHs1hixTDhZZ1jeubIrMe86kRX6lkUmAdGgEs1P7VHOTkOtPhoWH7yml_mFJZr3v9nKgIg_q4Tx1F4hl_CiOYOpFWh4QVi3PtaKwFvErumf-YIHcmXRcpG1Euu3iDNx609e5oapoZZ2MbaW80WcXMzlQJq_Q.jpg",
+      "posted_at": "2026-12-25T19:14:50+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T12:11:23.418Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-28T12:11:29.981Z",
+          "price": 774
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Tomson 26 Erkek Siyah Koşu Ayakkabısı",
+      "url": "https://app.hb.biz/8tSVAqXl3F2b",
+      "price": 502,
+      "image_url": "https://cdn4.telesco.pe/file/FvNnlKL9EXUNqQ6xLrF1dKMZ-Dg19AxFUwHriOQpTLzjTIw-8kPXuM0vV7J1zx4Amf6Ar31HNMTpxK3qaHbMailTUKdluZXPmUCiPc-Ge44qk_Ekdjdc-5-EjJKajshsbTpjxPWaIrSxedPPP9fzZbXPzLZjbjiWWjDyzxI88AJafp1ar2x0eknOXRihbp97jsWr3VUtCX_KDRI8-hIcMCLIr7dbdtkMDzW6Xm88QCsm9Z49Ae-j-8SbOaUBtnatZ1IvEdiEjelQEGQ7ulB7gUNhsBDzz8Ial8h0ezQFn9nP0iXEaC9AK0xcfH6L7JbS-QDpiuUw_zCHEp989z292Q.jpg",
+      "posted_at": "2026-12-25T19:17:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T12:11:23.418Z",
+      "coupon": {
+        "code": "ENERJİ150",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2026-12-28T12:11:29.981Z",
+          "price": 502
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HUAWEI Pura 80 Ultra Akıllı Telefon 16GB+512GB",
@@ -3361,55 +3418,6 @@
         {
           "at": "2026-12-26T16:57:35.593Z",
           "price": 219
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel T-Ic Icona Kadın Eşofman Altı",
-      "url": "https://yakaladin.com/firsat.php?id=20261225232531-ed7fbd1c",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261225232531-ed7fbd1c-k.jpg",
-      "posted_at": "2026-12-25T23:25:31+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-26T16:57:25.533Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 43 İnç Crystal UHD U8000 Televizyon",
-      "url": "https://www.amazon.com.tr/dp/B0H2FD8MJL?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 15540.39,
-      "image_url": "https://cdn4.telesco.pe/file/ZSU9eRRO1qLByFfFgX8YY3cJ-b51wczRW-dVp4a0Zfzz9tXXtI77a3yGfMHD6BrNlZqqraMCLM8jigpbgpf4MFbomQT-2wcWO9RLtjObrn17gQesRl6WueFZ5XLnwOqsJ2FSvLLxEJSDXPWm46nvQBoOyIwtyoaVcitBSkywoJXs2MSlTLgWJZRp9CuCzqqvwhwRJY3y8rmCNwiVHo8jVaFSivGmXSH5lk0G1Bn8IxW9bhn62jQVcK2dCV26uUGyOeGn1G3yuvnLdkoVBqBE28DbSzIHl70_14MPnx7O5idjDLp-hyaxJMD6wfaqFmHHuaCpSpu8JMoXdgXK4b5_AQ.jpg",
-      "posted_at": "2026-12-26T16:51:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T16:55:47.062Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:55:50.074Z",
-          "price": 15540.39
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson HushJet Kompakt Hava Temizleyici",
-      "url": "https://app.hb.biz/FqMJJhUhrnZ8",
-      "price": 13449,
-      "image_url": "https://cdn4.telesco.pe/file/P0U_1Q0Ih2X-j2LORo9hcj77SWdPu0YWMihNZzdkDVWaCzC6YAKnMt4HBwlTIiRsXJsZOh8l_bAnpfJ3DRWbQVQRTET83CrldvhczWX0rF0wOECOvGMO7ejHKffLhLFRVJyNTuSxT7n9_JJKJkXun73czRwBejD_r-oO7p1NR-PzLZxTdqxXg3oDwBoWFA4_IkNRQpybZ-JOtbcGxv0p-irq-L7UcsU_5yex8J8pmDnRtgIrWiULythzNSHykoAgovJw-FlLJ47DCwbH7bDYHUwyBUFEm7nM9kivmnqvZ0Nf-R0nte2dxnZA_Xsn3s_I-qio1xzm-LCVkmja1ssDGQ.jpg",
-      "posted_at": "2026-12-26T16:53:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T16:55:47.062Z",
-      "coupon": {
-        "code": "DYSON1500",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-26T16:55:50.074Z",
-          "price": 13449
         }
       ]
     }
