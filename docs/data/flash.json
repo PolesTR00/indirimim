@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-28T16:51:35.806Z",
+  "updated_at": "2026-12-28T16:55:44.964Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Streamline Blow 26 Prç Kahvaltı Seti Rnd",
+      "url": "https://www.amazon.com.tr/dp/B0CCMKQCP6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1593.51,
+      "image_url": "https://cdn4.telesco.pe/file/rDiNsCZUq_P92uBSFHE3rjhhhvYD4EL7NIpgJJKy9k-eb5_rsyBVMseE6N1cduSS1LB_oHygEbfM8v8xsS6htvG6AIBEujqz0yWZuz7yD3e1nP1BcY61RWVLlYDRWLHkbQ_WLR_NCV35hJnr0S98mk1YCzfY4biLV7mdphdkCfmoIttRHxBr2ScTZvU57p-EXbtQ6f4c1GrpeM-zhZFZKPHq39Nb41OSNN6l7ej8GUjdXt0qZiSgEEvsk6C-LrdiClJZQ6UIZSRyS45gnA5vzqYpydDnXMYdGkNjsbYPaMgDZN2GuzHaS9WQ0WjpNrQj4m16NbXa6926UyYhViMleQ.jpg",
+      "posted_at": "2026-12-28T16:52:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T16:55:41.947Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T16:55:44.959Z",
+          "price": 1593.51
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Adidas BARREDA Erkek Spor Ayakkabı Düşük Bilekli…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228195412-73c7db86",
+      "price": 1833,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228195412-73c7db86-k.jpg",
+      "posted_at": "2026-12-28T19:54:12+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T16:55:34.492Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T16:55:44.959Z",
+          "price": 1833
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Anti-Pilling Tüylenme Yapmayan…",
@@ -3390,43 +3424,6 @@
         {
           "at": "2026-12-27T08:31:04.967Z",
           "price": 178.67
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Adidas Originals Samba Og Kadın Spor Ayakkabı Bordo",
-      "url": "https://yakaladin.com/firsat.php?id=20261227113048-05fe04f7",
-      "price": 2719,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227113048-05fe04f7-k.jpg",
-      "posted_at": "2026-12-27T11:30:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T08:30:54.757Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T08:31:04.967Z",
-          "price": 2719
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Qulat Erkek Termal Tayt",
-      "url": "https://app.hb.biz/2hS87fUYLoGa",
-      "price": 135,
-      "image_url": "https://cdn4.telesco.pe/file/bFm4Gj5p9qnQxjY3aLsDvtMdLOVtFSN6de_JgJRFowH-LT2NR_3d94HLb3zcIR-dRwT9jYKPB2rRL0GMW3FP4X8KRT7FYl8LuepuH3jX32hq6yehTZyAW0jM2m0q2GSLGFKG_vNkDWQYNL8UWS49LlggSCpb6GwIWLFYsv6-PoZol07pp5PIePWefuO2g-HHvq0XpcHHzNYVUFbKN8ibK6PYTws1dLaKU8jvaDjoN8wbpJmURCWbz8GtiOgmM5Z6VJhRqD69mHv2CHvjlSeVq1PAv2KLdNs4vwFJWaJMVBVlqyBC0e4pTf-Vvs3uEfW1iaEz0ozlP9kDK2QXjDHWNA.jpg",
-      "posted_at": "2026-12-27T08:17:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T08:20:50.872Z",
-      "coupon": {
-        "code": "YAKISTI100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-27T08:20:53.885Z",
-          "price": 135
         }
       ]
     }
