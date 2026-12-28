@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-28T15:20:52.900Z",
+  "updated_at": "2026-12-28T15:25:45.607Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Slazenger Pıero I Erkek Siyah / Beyaz Günlük Spor…",
+      "url": "https://yakaladin.com/firsat.php?id=20261228182434-88e34bcf",
+      "price": 617,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228182434-88e34bcf-k.jpg",
+      "posted_at": "2026-12-28T18:24:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T15:25:35.489Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:25:45.602Z",
+          "price": 617
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "adidas Galaxy 7 Koşu Ayakkabısı",
+      "url": "https://yakaladin.com/firsat.php?id=20261228182321-a63a1b8b",
+      "price": 1954,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228182321-a63a1b8b-k.jpg",
+      "posted_at": "2026-12-28T18:23:22+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T15:25:35.489Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:25:45.602Z",
+          "price": 1954
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kinetix Hendrıx 4pr Haki Erkek Outdoor",
+      "url": "https://yakaladin.com/firsat.php?id=20261228182057-2eb023e8",
+      "price": 649,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228182057-2eb023e8-k.jpg",
+      "posted_at": "2026-12-28T18:20:57+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T15:25:35.489Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:25:45.602Z",
+          "price": 649
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kinetix Hendrıx 4pr Siyah Erkek Outdoor",
@@ -3381,57 +3432,6 @@
         {
           "at": "2026-12-28T12:20:55.686Z",
           "price": 281.4
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 2200 Serisi Tam Otomatik Espresso Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B07MMSHC4R?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 8399.3,
-      "image_url": "https://cdn4.telesco.pe/file/ZaDiihDgqiwnzayyoDVBX8-55cy4P9sCPhA7-IwQ0fL9t3UqRgH5qa5_H5B5ctLORZ84ZXlkXxdS_vqIQzFt_B7ncm49KHEoDVPx9UfqGXCVNIR1GCjeJCHIUTkmuALo5UKo5ejhff7UZlfGkNTZ4YPKrMyvqHaCvO-KNCo1AHbbYZyn_FWyLRtwOze2O7Nhdd50PWawvPOwEpMX7mCB-YXnVsj7HOkx6C3ncBBTYtTX2KI5QwHpAj99U5xGfN414_146pUN-XJCSoaJQKp2sE-Vo3IJbSIgRXfW38ti3tr5Zezin3QBO7dwIil07-9DxrJa5L9MIeLvBoCxSS9YdA.jpg",
-      "posted_at": "2026-12-27T04:36:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T04:41:23.307Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T04:41:26.320Z",
-          "price": 8399.3
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "Penti Super Fit 3Lü Sneaker Çorabı Siyah",
-      "url": "https://onual.com/urun/penti-super-fit-3lu-sneaker-corabi-siyah-p-3785518",
-      "price": 94,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/16/82/46/94/IMG-4792470235666962112.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T00:32:50.268Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T00:32:50.268Z",
-          "price": 94
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Stanley Quencher H2.0 Flowstate Tumbler 40Oz Pipetli…",
-      "url": "https://onual.com/urun/stanley-quencher-h2-0-flowstate-tumbler-40oz-pipetli-termos-bardak-1-18-litre-pembe-kuvars-rose-p-2114219",
-      "price": 1399,
-      "image_url": "https://m.media-amazon.com/images/I/51gVEkWeDxL._AC_SL1500_.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T00:17:48.870Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T00:17:48.870Z",
-          "price": 1399
         }
       ]
     }
