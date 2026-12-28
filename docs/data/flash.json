@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-28T14:20:53.559Z",
+  "updated_at": "2026-12-28T14:25:51.771Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Juo 60W USB Type-C to Type-C Silikon Hızlı Şarj ve…",
+      "url": "https://www.amazon.com.tr/dp/B0DQQ9S4S5?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 98,
+      "image_url": "https://cdn4.telesco.pe/file/fiqtiWi35x7MjW8D6vu8e0YG1tm3RphjBSenZlChxWo1hHa4x1K-X8JpzJF2Q5pXss8Sgcc6Td27Z_HO504ud9g6kL70qxH5GOTYbs1T4hQtgLyDDdm5ILV6Wxeg3N9IojGccOm5fLLcxqkL7l2tG7xmumPErRn_Dug6PxVg6gwDLH5VuQxR6WU1BMs0r9lLllMnhoXGCEiJWl0dHm1kr3fghMM3CeVupkoOTuFqOIEVkRdcgnpWYM2TWaWVcceOzJ9zR0lCTskF37We9Vmd_h_xPFzp7JhULcY3t27tlVEg3UJ4QbGZXYhdN0t9YbGNMOD__rZ_z3pu50VPy9sKhg.jpg",
+      "posted_at": "2026-12-28T14:24:03+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T14:25:45.427Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T14:25:51.763Z",
+          "price": 98
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Hanımeller Büyük Boy Asorti Kurabiye",
+      "url": "https://www.amazon.com.tr/dp/B0927PXJSD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 25,
+      "image_url": "https://cdn4.telesco.pe/file/gyu8x20pH5E3NwnBWNSdf5Ys1eXehBaGuXQnPwXCcFaVCSsmejZYfn0wNKXmlgPMoYr9VPBS4Ux1KwfxCyIQPGhLr1gmZcuVRdFFjxuxyzTw4HzpOpqhz3qshoWcgQGBezr0iDvqAx1-ukHFl0E6OXpwT-UhRqcCpgx-biuJSsMa9c6szTgTgUnG-qOSn-UcS3TpRe52yiogPtTz72Dyi6wG9oooi_XYoUr536Oy--wBhUzl4gicKiwA6APtJM_v5DGMGyqblWx4Mc1CiBB53HM49R80jnFR0snr1Jqqh-H7mG5dz9kR57ponmie4NaBUEAdVLsJ7Z1WEgAxksIcCA.jpg",
+      "posted_at": "2026-12-28T14:25:15+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-28T14:25:45.427Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T14:25:51.763Z",
+          "price": 25
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Royal Canin Instinctive 7+ Kedi Yaş Mama",
@@ -3391,40 +3425,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 213
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kırlangıç Sızma Zeytinyağı 1 Lt Kk",
-      "url": "https://onual.com/urun/kirlangic-sizma-zeytinyagi-1-lt-kk-p-3555860",
-      "price": 224,
-      "image_url": "https://productimages.hepsiburada.net/s/140/424-600/110000093002345.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 224
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Keramika Mat Siyah Gold File Hitit Yemek Tabağı 18 Cm…",
-      "url": "https://onual.com/urun/keramika-mat-siyah-gold-file-hitit-yemek-tabagi-18-cm-6-adet-p-3761646",
-      "price": 339,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001144657635.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 339
         }
       ]
     }
