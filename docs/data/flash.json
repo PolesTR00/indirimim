@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-28T18:40:51.252Z",
+  "updated_at": "2026-12-28T18:46:36.581Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
+      "url": "https://app.hb.biz/jCjizzvzSPyQ",
+      "price": 240,
+      "image_url": "https://cdn4.telesco.pe/file/eDDgrqNj96OB5s2XAmhGMwz97jWx3xeiFRFZqvqhOz0vAm4OBZuR2Z2DRMRizsaYHh3hx_HZS47GRURe34o3mHu1nNP1IyzyY-1tQ337vnP5tYFeN5lQgheuW0tKMlwdMY1Fq8H8IqnQlZYjMkGd1sn5OQbMV1Cv0qpteg0pjV8ZQEUIIJgb7NIIOYYRtAFG4aj1b-tdGUTR3pnwcl_oJAIMd1MDI9xbSWaKLNOPfSsL9Allm_f3dMfGwy3P8v3dRH8lYVk8SKN-lSROH0hM-6fp0hjpZdMnnGS0urE6wrfEQNz-Pjhb-HAjrg_OXqZ4DoBChrtWdCwbq4vChY0TRQ.jpg",
+      "posted_at": "2026-12-28T18:41:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T18:46:33.565Z",
+      "coupon": {
+        "code": null,
+        "text": "TL'ye 350 TL kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-28T18:46:36.576Z",
+          "price": 240
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Gurme Serisi Sütlü Çikolata Sos Kremsi Dokusu ile…",
@@ -3401,26 +3421,6 @@
       "history": [
         {
           "at": "2026-12-27T09:01:10.902Z",
-          "price": 487
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robolog Ağız Duşu Şarj Edilebilir 4 Başlıklı…",
-      "url": "https://app.hb.biz/mxeFcWgZPSoJ",
-      "price": 487,
-      "image_url": "https://cdn4.telesco.pe/file/Gn7B772SQ_rXHams68MkDQ3WmsiZKzWeSQBaktrL4sXAA452QG01ZfQ3TIb78ncaLy0PbhEDYoUO-_iNtp27UrfNeS7KeygRVNTURFSuxjFQnhXjX_BerNRc0vLQcrY5B0JWGCmBxJwOfXPnLS3c9-riHX-qlfvg199Gunkaq7RLf-Ruhzc3M0wxwwtaUZkMYY7D7JXel1L2LOh21pcOeHNnnnW6E87znsRCdS1SFvCi0FmlOZkx_wIPUjbAY3n7EZG9u6-z6JreEZkf1Q1Mj_MEB7u4CLeCEfviSNQTrKMjSq2_1akgqEH5HZxXF71s8C4TN1v50KIC33Cp4z-KxA.jpg",
-      "posted_at": "2026-12-27T08:42:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T08:45:46.000Z",
-      "coupon": {
-        "code": "SAĞLIK100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-27T08:45:49.014Z",
           "price": 487
         }
       ]
