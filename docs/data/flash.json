@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T14:56:22.193Z",
+  "updated_at": "2026-12-28T15:01:30.441Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Homend Profashion 3082H 1200W Standlı Hamur Yoğurma…",
+      "url": "https://app.hb.biz/wNWxld38EEiU",
+      "price": 3999,
+      "image_url": "https://cdn4.telesco.pe/file/CAwItVJdqBOWA33Mx99qZHKrDHGyn8TZPNb9ikJrQK5bYH3yWtNybNbxt-GRvEO3etzQ_NUwo4W-a7JhjxV5QUa2AUGPk9OrnKEDqn34v2crrXR0ajoeY75EI4qMa2yEG90DQOOaZdzrEpEmRMRHQGcrhWihHdzJSx7Sm76PPDR1a8Sn7Ynm-DikBa-bT2WnjUvXRTWwVVj8Wg7n5i6RqLkPVuaz5M1H4Dom0AXhP8dyxC2FxR6u1LARf9A1khsR8Qf_zn2RQugjB2sKUZYRSNnFUvDb1iaRkLoOmya8tvENkqER8mmQz1kU_BZ4zNs0VTX1QhwnEAdG5eFwP9OfwA.jpg",
+      "posted_at": "2026-12-28T15:01:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T15:01:27.419Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:01:30.433Z",
+          "price": 3999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Flask Cep Matarası 0.23 Litre",
@@ -3408,23 +3425,6 @@
         {
           "at": "2026-12-26T21:27:14.550Z",
           "price": 215
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Bella Notte Pembe Yumuşak Pamuklu Fiyonk Detaylı Uzun…",
-      "url": "https://onual.com/urun/bella-notte-pembe-yumusak-pamuklu-fiyonk-detayli-uzun-pijama-takimi-p-3784934",
-      "price": 216,
-      "image_url": "https://cdn.dsmcdn.com/ty1000452/product/media/images/prod/PIM/20260924/15/7b8b01b7-3e6f-488b-8565-96a46336c8d0/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-26T21:27:14.550Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T21:27:14.550Z",
-          "price": 216
         }
       ]
     }
