@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T17:21:20.812Z",
+  "updated_at": "2026-12-28T17:26:18.744Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Bebe Bisküvi",
+      "url": "https://www.amazon.com.tr/dp/B07M7S1QL4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 143.27,
+      "image_url": "https://cdn4.telesco.pe/file/mbxfEYnga2QR_mQuo27bmDMEh9vGg0lTYezT6X6uqn4nMRSsd9gSPhU9NR-gFIWZaJO7soohHSJTyNUtCwEUCJWxAmp22E4dOKgst2kebyilSG4y_hjIS99KNDq35l-h-QJkxW52CdvB3KpNozwmLimlAC-GL6sjXJkznH-HifudQbuo1Fcb1mt2EyscDG_BEfMOM-0rRKiuTfKCih9rfHx7jKMvvqUIVIXMeBTLPTaYVSsn1YD8u0teIIR5FINajdQZNp7vzqHX6CEL7N4T2TuJ9ukbmyRZpPYd93Vx6X2zgkmYOFa9Sw1aJNUgEkbfnxFdIIlaW-N1-ONTgEdrlw.jpg",
+      "posted_at": "2026-12-28T17:21:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T17:26:15.727Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T17:26:18.738Z",
+          "price": 143.27
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Streamline Blow 26 Prç Kahvaltı Seti Rnd",
@@ -3407,23 +3424,6 @@
         {
           "at": "2026-12-27T08:35:55.665Z",
           "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pepsi Kola Pet 4 x 1 L",
-      "url": "https://www.amazon.com.tr/dp/B07MY6SYTZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 178.67,
-      "image_url": "https://cdn4.telesco.pe/file/R1CIRmF7YufCrWKCBEh--WzMuUNW_I963trg1tvmsSsDhkol--LBB5pYruDHItTb4Zz66W7ThtG6hLVJrOj6ScOiVqER1xGG4baZLTIP1GLreK56pELnEIA1af4fDzLGUiEUIjr3MjsVJrZgrK41Td4x5OlggEM4PIli6psZREZtUfyZEoesG67bZoQVHmW9WVEE026Q3Gt1WeTeaggKOc5HL9chlfiZmN13soKKj3wxYXIm6MXxWOW2jX7lw9dmWL-zEUUPzMLSIYYlaMSDoLxmdMC5hdQqrvE3QPHKTbh96TsUfNxGJOIlN4rZxmazOsCXloztZwk_WdaYVkKugA.jpg",
-      "posted_at": "2026-12-27T08:25:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T08:31:01.950Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T08:31:04.967Z",
-          "price": 178.67
         }
       ]
     }
