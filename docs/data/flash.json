@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-28T10:46:22.621Z",
+  "updated_at": "2026-12-28T10:51:04.226Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hummel Ayakkabılarda 2 Al 1 Öde Kampanyası Tekrar Aktif",
+      "url": "https://yakaladin.com/firsat.php?id=20261228134923-c8b29c30",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228134923-c8b29c30-k.jpg",
+      "posted_at": "2026-12-28T13:49:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-28T10:50:53.723Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
@@ -3420,23 +3432,6 @@
           "price": 2046.55
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "dockers Kısa kollu logolu tişört Şort SLEEVE LOGO TEE…",
-      "url": "https://www.amazon.com.tr/dp/B0C7WFBY8N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 415.05,
-      "image_url": "https://cdn4.telesco.pe/file/k2AuU0TUxzzfqRD3hkbn2QNg7HWUU5pjnWcuEIQoBlbVQQ2icIF8zHiw2uoE7u6iIlVDsngqd_E_dspx1gdlCnAUxC_rTLt5sJrX77k0NJ76gqpyt9k-Pa8kHToLZHNKy9mFlZ4ZfXz86ji3BscqiW59h5dKZeRXBhhpEBzFpY8Feq3LUfxwpJo8BAQh_Mg084ckzXBZPdPiVAZKmP1h-psd5a_gPGRQGQNK6i86-QisFadL__aOJGhW7ozclwgNrNidjWSNAWuByZgoNxXO1HjyGTQoBmViPJuRCw4LFniiOfny2hs5COUrFzbaE_q0GZnXSXaS2mX0EMagYfOgNw.jpg",
-      "posted_at": "2026-12-26T16:28:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T16:31:02.249Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T16:31:05.265Z",
-          "price": 415.05
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3457,7 @@
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/JP0l87bx665A",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-28T10:46:19.604Z"
+      "added_at": "2026-12-28T10:51:01.209Z"
     }
   ]
 }
