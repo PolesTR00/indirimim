@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T15:25:45.607Z",
+  "updated_at": "2026-12-28T15:29:55.046Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Ice Tea Mango Ve Egzotik Meyveler İçecek 330 ml…",
+      "url": "https://www.amazon.com.tr/dp/B0F6W28WWH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 69.33,
+      "image_url": "https://cdn4.telesco.pe/file/oqUvRkmnuxWjc7Vs32iT1IDdrPo7FMNYgFxh6Hznawqo4Ggd-CVvzT8hDLht4WaZOHkvbgP50Q4RC_ZoNkEeMJhohaAv_VW2eNlUkNggcvK8ytkXDAc02HqUNJ8ElzeP1DqmMsf9LCFP8GtRtskF8sauNxMAXYKXo4jWUDD47kgH__TbemqyC9ocVSsV8XZzC5kbZuJ020m6SFq3u7kn8vvDzPWLRQhUCzYBRVo2ifwS7XUi8CAtydvkllUMV5snNAhKQqMu0s1ZwEe9eVsWPGFejW7tvoQVC3uDumDto0JmHg-EOk-xxGPRiujlTY1JWzuT0725CAHTZLeLsJ6P1A.jpg",
+      "posted_at": "2026-12-28T15:27:01+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T15:29:52.029Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T15:29:55.040Z",
+          "price": 69.33
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Slazenger Pıero I Erkek Siyah / Beyaz Günlük Spor…",
@@ -3411,27 +3428,6 @@
         {
           "at": "2026-12-27T04:45:54.990Z",
           "price": 2474.1
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Freşa İnişdibi Maden Suyu 24'lü Paket",
-      "url": "https://www.amazon.com.tr/dp/B08TWW3SBY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 281.4,
-      "image_url": "https://cdn4.telesco.pe/file/dsaBHt7B1VtXJxIpXaQhyxnHPEML3D0khBPg0RFc801KhhXmLDkQXC20S1BzF2s2eCRRdQRNGkT9HUSenqxxj567rEpX0SJNWawq-qitbriKtRJvr0_Knw5NQJIEcIe7_YGl-Nchx3xxBoR3aGC0PT1QsXlUDhV-v_8mh1t9Sm2Te-h47vUPv2do0fUhBB__5gowNtP2tDPjCmhYbjONIgvG1f3x_V4fVklwSfX1KTGkUV3SJAe82_PVXCcpKsmacnGx8nugosSNn7xxLomx0TjSUE5WuSfEsXOwnK7CrQS_W8Tw9corQgnXO8abDa-9v7rxViNnwim3lZ2-UQO7mQ.jpg",
-      "posted_at": "2026-12-28T12:19:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T04:45:51.973Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T04:45:54.990Z",
-          "price": 316.58
-        },
-        {
-          "at": "2026-12-28T12:20:55.686Z",
-          "price": 281.4
         }
       ]
     }
