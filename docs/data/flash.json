@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-28T08:55:47.605Z",
+  "updated_at": "2026-12-28T09:00:42.115Z",
   "deals": [
+    {
+      "store": "VATAN",
+      "title": "Thrustmaster Eswap x R Pro Controller Forza Horızon 5…",
+      "url": "https://app.hb.biz/hS4r6N8c54Eg",
+      "price": 5609,
+      "image_url": "https://cdn4.telesco.pe/file/MqNE4U4uDrkqbW4Oog3IeEGRU7ioOPonMb1kedUfeNDndVRgOIwFftD0QPgiBWW1Plwv0qOI10gMLm6prp50DSQlUjI5LzVLbwc9SbWsPWG1rPqcRcKWhPHtkNMo96Tv12u7d-iifcaSGPVLuF05db1tjNsbpuGSb0m9STtPpYQAX5DVBWJ4MT-BBvrSiGzEFgI2C8WCQ2Tvf08Cj4PIz2rTUy5FMvtDkQ4BZRaC6d5734KTtlYBSCsgyoFk4p-9dfy4MCb8XqZNmRsXmeR5ohC_4mmoQpebNSRoAph618VSL7wi4fzsdGENyWvNzcGZXR-vbuKbIQO3q7rQ4eNCIQ.jpg",
+      "posted_at": "2026-12-28T08:58:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-28T09:00:39.100Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-28T09:00:42.110Z",
+          "price": 5609
+        }
+      ]
+    },
     {
       "store": "firsatz",
       "title": "THRUSTMASTER T128-X SIMTASK PACK EU",
@@ -3403,23 +3420,6 @@
         {
           "at": "2026-12-26T15:40:58.208Z",
           "price": 14657
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Limon Pet 1 L 2li paket",
-      "url": "https://www.amazon.com.tr/dp/B0F4Y2WRC6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 79.93,
-      "image_url": "https://cdn4.telesco.pe/file/KKye5q2gUxWfthkiqWjomTo2BUeMI0fZa0PUDTSyqZU-fSQ8DWy0lhvmuOfgZW1VZwR9YF5WD-tZy6QHgnKSYfIbJQKWL1BVe77VKeLZHvy6boaUo9vTmyUTBzRhyICbOlyTs1tTU30PHTNdqccVBXgZERJC9_OBD7uDLtq6Khvq7GH-T-KLvLtD_Wi-3MIKw4w6iJqcQ0N0osQZqjhbe4r0vH_pb22u4_EUrHFUiOMg-_RZJ3wBj2FIrIaya4L-sRrQJ5d3lZjxeX7-W1dfB1fgO2xSiC1X5NX8NI6PzvinLOhH9lFZvN4OkJz24riXS9w5_39HOFGoiGYomW2MxA.jpg",
-      "posted_at": "2026-12-26T15:39:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-26T15:40:55.197Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-26T15:40:58.208Z",
-          "price": 79.93
         }
       ]
     }
