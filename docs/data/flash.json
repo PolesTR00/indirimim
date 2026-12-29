@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T05:46:06.286Z",
+  "updated_at": "2026-12-29T05:50:49.268Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "YUI M-108 Easy Chef 1300 W Stand Mikser Kırmızı",
+      "url": "https://www.amazon.com.tr/dp/B0C3HWF39L?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 2331.23,
+      "image_url": "https://cdn4.telesco.pe/file/k7Im2BybQUpmb44aQDc3vh9qGeJOKJiDUxvU2umUsHwiAUC0pexeo3RFNYjs32TPnvupYFrFTbeNcFIpTOETQQJv-jdZiy1hrrfSeTQ1PlVkcN3OobgO11wN0BqtavZGXmVWka6xObw7WC7EdqRKRmXV71GM32csnSxK71Hlkids9jnytMXqIteGnh90pYgouT6nkYwJWA3zDXJQLdF6VAJfFfrN7Xd8rMFjAKDgu25_Txm69v7Y_laMxR44k53G_5cqYfhx9T5r9pj7dabzcABHNrmYfF-rOGUmVIasN6bFVLhTXS5_7a1SPdyExq1xiHzbrarL5OMW_ndrJtS6uA.jpg",
+      "posted_at": "2026-12-29T05:47:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T05:50:46.249Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T05:50:49.262Z",
+          "price": 2331.23
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-27T10:05:47.858Z",
           "price": 2781
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Acar Bera 3'lü Saklama Kabı Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261227130228-9b0c0ede",
-      "price": 148,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227130228-9b0c0ede-k.jpg",
-      "posted_at": "2026-12-27T13:02:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T10:03:19.880Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:03:30.043Z",
-          "price": 148
         }
       ]
     }
