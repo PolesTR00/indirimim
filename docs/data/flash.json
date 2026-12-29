@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-29T10:15:56.260Z",
+  "updated_at": "2026-12-29T10:21:19.361Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kral Socks 12 Çift Erkek Lambswool Termal Kışlık Çorap",
+      "url": "https://app.hb.biz/BwvWAMYkGTFR",
+      "price": 414,
+      "image_url": "https://cdn4.telesco.pe/file/QRsp6NVaDEMdXV1xx3xC3yBcO5vqshXVVZq4O9BLgSHNAG8bVMkAz6l8LTnZx5aOihDXiAQENjhk4sW8zVvsB_kiEf4L-NBeJi6RWbVtdP1p12UYsn1Qsk7m3WFCWKDFXpTCbcQDZQr6JOXgBEDt1Nj3VNPn3afirJWucdH9q-meOvNXQ7L9vUitgYQtpmiPG_icXg9QvZ6ubcRrTL10ajF-wd_SHxWp4RmvJVbeDMKu-NgfcU5CIt6pRzRh8n0qB_Xmd9oB4eNXA6YwGzmxVs3PeqehaAo0rH_xM4KJi5gKUwL6DAU9EbjT0towqwN-bWc6zujqaq3Q0oowUMOznQ.jpg",
+      "posted_at": "2026-12-29T10:20:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T10:21:16.343Z",
+      "coupon": {
+        "code": "KRAL200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-29T10:21:19.355Z",
+          "price": 414
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Learning Fun Uzaktan Kumandalı Şarjlı Excavator 1:12…",
@@ -3426,27 +3446,6 @@
         {
           "at": "2026-12-27T13:11:27.318Z",
           "price": 3499
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Emsan Közde Türk Kahve Makinesi Shiny Black",
-      "url": "https://www.amazon.com.tr/dp/B0GNN6JYSC?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 954.25,
-      "image_url": "https://cdn4.telesco.pe/file/k5RGRhhBm2KYIVIfMracwzbdwIIMkweCSC828sgxy3ny309E9pFCaAGv2fL-Xf85kQYPWYHmeDNLIFERj4xlFGgqnhWxp8Lco1pVf7k9HUkPRpnwVeszzPIDZUU0JAf6W5OwiSSRgcXccOD1kL5-8Y6wBY_EYm8crn8NT0g7j1Z5vjv0Hs1SrqaRidpRIDI6GitZdRPKI3A38shf-pdKThjFYjgGUNKgy0couZJoS6m1xQAOzfiM5tcuhNyOd4ORUgi7Y2UH2tNzl-jxvfxzq2aIRyAvuWUi3BqbicKBBoqAkiWzunZXVfoCUvRm7SGcG_PMhnljPHBJShj2xkpryg.jpg",
-      "posted_at": "2026-12-29T08:30:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T13:01:11.982Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T13:01:15.000Z",
-          "price": 899.63
-        },
-        {
-          "at": "2026-12-29T08:35:45.589Z",
-          "price": 954.25
         }
       ]
     }
