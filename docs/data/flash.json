@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T11:31:08.239Z",
+  "updated_at": "2026-12-29T11:35:47.469Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "PUMA Skyrocket Lite 2 Spor Ayakkabı",
+      "url": "https://www.amazon.com.tr/dp/B0G75WS8FZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1483.76,
+      "image_url": "https://cdn4.telesco.pe/file/XhPlr2JZ30IhE5xTqfwZYj1exA_N6TbUK7kUXixuGI9muZWJYiy1WJhaIbd8uafdWaEIyEVbDkkgNI8JM_rOiHGCwrh5kpfYfj-2aMboPhqcaYWnH-HkhP90cP_--xJ36PNImg_zk3cnjIWqCYflpy1zB796SYmf-a1IFGMsFZvY3ALgZSnR-u10TYJD_V4dV54JRFbyJSrfkKy3MEFn_oeMUJqdbK2MBWRwcJqF1JpINNmxWmNxqlS_L79rsAAPuod9TD7hO5UwPUto44Su1nhue83aKKN1p68mLwC41YQqYSpT0R-nlxwe_76PC_kMr753WX3LTDa6H6vQ40qkTQ.jpg",
+      "posted_at": "2026-12-29T11:33:03+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T11:35:44.447Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T11:35:47.462Z",
+          "price": 1483.76
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
@@ -3424,23 +3441,6 @@
         {
           "at": "2026-12-27T14:31:07.388Z",
           "price": 537
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Miabella Home Çift Kişilik Lastikli Çarşaf %100 Pamuk…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227172157-d8ecc3a1",
-      "price": 262,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227172157-d8ecc3a1-k.jpg",
-      "posted_at": "2026-12-27T17:21:57+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T14:30:56.729Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T14:31:07.388Z",
-          "price": 262
         }
       ]
     }
