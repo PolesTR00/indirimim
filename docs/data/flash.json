@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T17:45:54.183Z",
+  "updated_at": "2026-12-29T17:50:53.998Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Earl Grey Bergamot Aromalı Demlik Poşet Çay…",
+      "url": "https://www.amazon.com.tr/dp/B08R5SWSP8?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 75.92,
+      "image_url": "https://cdn4.telesco.pe/file/UW4RMa8bvXUVeJWe3ZA0Df7MwlvAqosDtbbEf-BIlc0NysJseRNsyn7wuKZCZFwwqkR49oeBtWwHCaQT3RpODXs18mVu9L8Wi5Z_Jkpb9_Imoq590-168iCOhtk3Q4SPtAv88jMJreM3h9WzlpXQVRk5I_mpsRpiCfZSrlFDGt1wPo1iRsmGgPeQ_9sHtGi4Tm8Mhc-zjQvI6aP2q8SJMS2IVd24Kwgg0CjeQvAOjbnKufktr-BascBQf8d6y9ixT7uHbUDE0wx9RPv_OPVnqd_-FluE9WY68rPSwUqq1aO0nZ20WEcFKmNK0dbCjqYDPWLaJbTtyrQfKo4Try8OGw.jpg",
+      "posted_at": "2026-12-29T17:47:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T17:50:50.979Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T17:50:53.992Z",
+          "price": 75.92
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Coca-Cola Orijinal Tat Kutu 6x250 ml",
@@ -3420,23 +3437,6 @@
           "price": 173
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Under Armour UA W Charged Bandit TR 3 SneakerKadın",
-      "url": "https://www.amazon.com.tr/dp/B0DH57S5B3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1490,
-      "image_url": "https://cdn4.telesco.pe/file/c4tImRogk79g3p8vceH9tM4g6wp6sHNsraVo4dTFWBvnCD-9RydepU8KgbAydvQN73QHQ7jbwO0mJ1trUNRtwahgM9n9Ejv6y0rHX7JGQRjESPWIv-QPL0BOCsAeEIju9Kn5JqkLjPgMsKQ3DopkIB-U4WfpfO11Iv-DfnZa2hb9jljLCqkQWafro9avVCARDN55Oo2RRE0xR9pLwk6rPzXLr_Zl81RhKJ_iIUePhr5ewJ2yRQLMKD4vFtO6F1swrpQayCaw7lRems8jXmgdm0PVg-HBZD5T8lzi7xvoC10B2zMLmQub89cCn_00WNwcwPj8eWUiPcEaORj9NwqWJQ.jpg",
-      "posted_at": "2026-12-26T11:29:23+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-28T07:25:41.984Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T07:25:48.253Z",
-          "price": 1490
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:45:51.156Z"
+      "added_at": "2026-12-29T17:50:50.979Z"
     }
   ]
 }
