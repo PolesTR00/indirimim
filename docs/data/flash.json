@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T08:15:52.527Z",
+  "updated_at": "2026-12-29T08:20:59.773Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple A16 çipli iPad: 11 inç Liquid Retina Ekran",
+      "url": "https://www.amazon.com.tr/dp/B0DZ75RS96?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 28695.23,
+      "image_url": "https://cdn4.telesco.pe/file/tuT727PSHvsYMxRr1EHXPrwjOAETdqwifdYOnPrPi483EJCljCp1LS1Mw8CIEGLGAr-viYwjiEbkIvQaqCpdDTAE-6gwRnJCSzPdpwOCAfxGGdOQw9RCY3vP-JxGVy7Nc8V9glQwDTYE4gYFbBdVUBZTTUmYme9HrGRbdk3xSDv44xiBghcaXQJEHI2c53qdEky3DNDXRYD3oDCbt4H3XeTMAedFdi_C6lIrHHUszI1KK4Ki-8tT3j63sQQ4Q4NEjlNv8WAfEd4JZ3jrW8sBhvXi1EPhUf3nEcieKxvyD1qOsQORpTdbJA5SPB0IM8WPF5By4hzzsRQAAgJm-Nj5ag.jpg",
+      "posted_at": "2026-12-29T08:17:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T08:20:56.751Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:20:59.766Z",
+          "price": 28695.23
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 5000 Serisi Izgara Ve Tost Makinesi",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-27T11:32:48.827Z",
           "price": 249
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "MANGO WALLET CAPULETO",
-      "url": "https://yakaladin.com/firsat.php?id=20261227142832-a1245d8e",
-      "price": 349,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227142832-a1245d8e-k.jpg",
-      "posted_at": "2026-12-27T14:28:32+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T11:31:01.923Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T11:31:12.348Z",
-          "price": 349
         }
       ]
     }
