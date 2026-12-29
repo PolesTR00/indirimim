@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T12:40:55.047Z",
+  "updated_at": "2026-12-29T12:45:55.865Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dreame H12 Pro FlexReach Islak ve Kuru Süpürge",
+      "url": "https://yakaladin.com/firsat.php?id=20261229154231-dc83f87b",
+      "price": 13499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229154231-dc83f87b-k.jpg",
+      "posted_at": "2026-12-29T15:42:32+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T12:45:45.632Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T12:45:55.859Z",
+          "price": 13499
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Özdilek Floretta Tinta Pamuklu Battaniye 130x170 Cm",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-27T15:17:48.357Z",
           "price": 229
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hascevher Profex Plus 28 cm Tava Kapaksız İndüksiyonlu",
-      "url": "https://yakaladin.com/firsat.php?id=20261227174657-456358f8",
-      "price": 586,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227174657-456358f8-k.jpg",
-      "posted_at": "2026-12-27T17:46:57+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T14:50:39.426Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T14:50:49.612Z",
-          "price": 586
         }
       ]
     }
