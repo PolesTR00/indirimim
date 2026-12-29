@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T08:08:10.206Z",
+  "updated_at": "2026-12-29T08:10:54.815Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 16",
+      "url": "https://www.amazon.com.tr/dp/B0DGJ19MQH?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 75049.05,
+      "image_url": "https://cdn4.telesco.pe/file/GqnSYw6l1wLcMZd4QS0DJqT8VUgVcSFNKwGIQOGRYywz6MeriFMdIsO-kwz3y7u_2ynbD8EhqyYSTuMQJ8_w0-1uCIWldw_ghV9fzTsDj5aStyhhHjidtn7H5tF2QGqBihk1p51TDg86scqVFfcJF1vetu8Jbp-YqPOpyadnUUYtxiVqm3x1Yzk75OAtGYTUUy6tN9FU6Gk1MBNQ16uONhdcA1KajJ1rNbWK_MfGoYgXmUnKXPqjWnLC_fjvfWraWLyoIATqs8XlmQoRVHYOSCL3A5B44F94ysuKeekzd1sl6Nj58v6ULkddDQA-pWws8ZdrT5KAV4pFGHsAEPCyNg.jpg",
+      "posted_at": "2026-12-29T08:09:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T08:10:51.791Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:10:54.807Z",
+          "price": 75049.05
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-27T11:20:52.571Z",
           "price": 1177.4
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Calvin Klein SS 30S MICRO MONOLOGO GRAPHIC TE T-shirt…",
-      "url": "https://www.amazon.com.tr/dp/B0FBT1BLF1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 627.43,
-      "image_url": "https://cdn4.telesco.pe/file/fQD9ZVT8cPLv_bW7-CLWJV5wf1ccvHuDO9-Qilz-aSQk3WlgxkZPr7n7ncin2YocA7wWEUnSVVgjS3bCsQ-FOB71DK1In8JLsWdZme589ZymZv4pY2YbUDQ_mVUMd9ZugzUj18TML31iAq9LFQDtRDpUFnGBEtf0_1PUXTB_wdeKi8-pUonFdTjOP1JuVXMjGrL4Bzd4o_mylL71w4e2sMXzr974NnYCbkMF3Z6w05FRZ5R3oLDMRCQrQqy5-3MeV_3VbKYfaKL0JsLzqUiRQrMBcJBAHzTbDx60QVdUU-K4aEE69rFmUZPkR9S1THFiYf8t_kcerJv7I82y8cQIhA.jpg",
-      "posted_at": "2026-12-27T11:14:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T11:15:57.984Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T11:16:01.000Z",
-          "price": 627.43
         }
       ]
     }
