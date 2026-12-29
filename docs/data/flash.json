@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-29T20:20:49.761Z",
+  "updated_at": "2026-12-29T20:25:46.328Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fellas Vegan Protein Bar",
+      "url": "https://www.amazon.com.tr/dp/B0C1P7RYN5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/lssFcVu6rXtMEGgSn4q4vklLLoWKGPvIT8a4Jyt0TVcQtx8Ur66OoWLTS3yddTu5CL1zxXeFXIP6mGyUBjDltFvVc2xc5CBQ8SCrmk2HMtyo89aqxv-LBa1aw2H5GEYHCSP7xrDj3IHfBhhL_CpZZ4_AeX9OAH1xqYeAciEbOUR0rkp-gUihZwzm9rkQ8y8Y70L5VwVoNximUTdFMtRcQC6__ipCY77VFXcE7Zv4QJ_V4nvzRqbVpaXCQklBfzp2QeQyljBr3hCjH4tcAxx3UwH_f8r84fYjUMuBM20aZm4Wn9xkIWrl2R_W-5x2VEEAA1wNk_OM-7xNgRUCnjcRLA.jpg",
+      "posted_at": "2026-12-29T20:24:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T20:25:43.307Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Fellas Nohut Cipsi",
@@ -3417,23 +3429,6 @@
           "price": 433
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Wefood Organik Hindistan Cevizi Yağı 150 ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261228113458-fa9128ea",
-      "price": 179,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228113458-fa9128ea-k.jpg",
-      "posted_at": "2026-12-28T11:34:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T08:45:44.438Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:45:54.484Z",
-          "price": 179
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3459,7 +3454,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T20:20:46.747Z"
+      "added_at": "2026-12-29T20:25:43.307Z"
     }
   ]
 }
