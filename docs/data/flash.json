@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T17:31:07.191Z",
+  "updated_at": "2026-12-29T17:35:46.727Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Baby Me Bebek Çamaşır Leke Çıkarıcı 1500 ml",
+      "url": "https://yakaladin.com/firsat.php?id=20261229203129-e1557fb6",
+      "price": 101,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229203129-e1557fb6-k.jpg",
+      "posted_at": "2026-12-29T20:31:29+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T17:35:36.693Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T17:35:46.721Z",
+          "price": 101
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips Baristina Espresso Makinesi",
@@ -3420,23 +3437,6 @@
           "price": 45363.53
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Toshiba GR-RT624WE-PMT Gri Çift Kapılı No Frost…",
-      "url": "https://app.hb.biz/B6e1E1KNQhuE",
-      "price": 32999,
-      "image_url": "https://cdn4.telesco.pe/file/rqDBImvjwFpjC2ZVxuybZ-dgsmOaHsXpN-aDF9L_lmLSBy48eQA82xrZ9xHNsnuSpHChx3ObIgMJqRLxMaT793TLqDPI9oyqh78A3KRFpu-b-nqaS7ttyzwqhYl5jAL1g0uTMvTuPs8s0EgYffpmp54yrmHcBrCIeAiAw-HklTLwPCp4nBaQFmTQXa9_QC7qIxygRfaTH_v3XQnPzCTOqZJ_CUz48ZHlsxZuECWWdVr7wRnDCwQ2LreeFKQb8y5znl2W4wJsBadbJomqU7vVVmP4l14XtBm0nwhuHdr4tdcb-P-gCSPeUFRQmFb4S-iXOg_Qvl4arrdCkSifZ4rk5A.jpg",
-      "posted_at": "2026-12-28T06:52:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T06:55:43.627Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T06:55:46.642Z",
-          "price": 32999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:31:04.174Z"
+      "added_at": "2026-12-29T17:35:43.709Z"
     }
   ]
 }
