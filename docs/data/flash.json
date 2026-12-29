@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T13:11:17.006Z",
+  "updated_at": "2026-12-29T13:15:54.594Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo Ideapad Slim 3 Ryzen 5 40 8GB 512GB SSD 15.6\"…",
+      "url": "https://www.amazon.com.tr/dp/B0GY178RM5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 22557.63,
+      "image_url": "https://cdn4.telesco.pe/file/tq_TVTHXbyhgj_tLfN0SVR1wQ3nP1S8KhW6WlxnK7xbf5hLcun7k2ptyaWmY5aFZAMfuWUZwRo5Z9mrvHec1hisun1LSsSmPfQbnH6sreoq-TFxFnQG39_uTlWiXgLo3KWvBoAQTmwlRH52yNvNSeWN1rnVlK-yYtljX8MkjghBqVTaA09NLzZ7BBSE0TrXzijrH5Fk4zqbgSIRj3XMEnT3OdbCbouEYru1tbWdfNGiFgiIRCIgyMr6uobo7yVd2ZraS2OD1-YU5h5pTTnWWisA5LZ1ohNx_VfDyqAEz9_H_7lPCNEjv030VA5eAdicbNwW08audBYTw8c37KYtumA.jpg",
+      "posted_at": "2026-12-29T13:12:31+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T13:15:51.575Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T13:15:54.588Z",
+          "price": 22557.63
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dreame H12 Pro FlexReach Islak ve Kuru Süpürge",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-27T15:20:52.107Z",
           "price": 1249
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Elart Rainbow Havlu Seti Pamuklu 4 Adet Mavi",
-      "url": "https://onual.com/urun/elart-rainbow-havlu-seti-pamuklu-4-adet-50x90-cm-mavi-p-2863868",
-      "price": 229,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110002920035763.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T15:17:48.357Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T15:17:48.357Z",
-          "price": 229
         }
       ]
     }
