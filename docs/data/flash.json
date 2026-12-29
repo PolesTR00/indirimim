@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T20:15:52.498Z",
+  "updated_at": "2026-12-29T20:20:49.761Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fellas Nohut Cipsi",
+      "url": "https://www.amazon.com.tr/dp/B0GM16B636?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 465.07,
+      "image_url": "https://cdn4.telesco.pe/file/T41rc70HUrGdB4LxUNXQN_ffcyjn-c4vzrhmEEFF1xpm6UqrxCANULSza5dWhlNiO3Pdfm1To6mbyL1QMVkkW8-MtMAabrbq8k6HE6o_VD1FztqUMwV3HDLf3DOtZRHVRu-_njcYTpf_2qHUMzCvwp53T0vgSKPvqvwfIzeLN9vSB6oN2oKQ501ravIQaskdV21HhwFVORcwa7ZhvvSSuNpfN06w45KrVTe5LrVhSBGKhXTfzJq0q2K9fwmz9Z0edSAwkGesgpzYddAk1nPExsd_Xr1JeXt0ewZKpxu0YQt1IOCeFdG2XR_qYyMSysGtd_QGds7_Lcw0W5cix4XmXA.jpg",
+      "posted_at": "2026-12-29T20:18:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T20:20:46.747Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T20:20:49.756Z",
+          "price": 465.07
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Wohler Üst Koldan Ölçer Dijital Tansiyon Aleti Nabız…",
@@ -3417,26 +3434,6 @@
           "price": 179
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Pierre Cardin Erkek Lacivert Slim Fit Çizgili Takım…",
-      "url": "https://app.hb.biz/zLd6e2hVpJb1",
-      "price": 2899,
-      "image_url": "https://cdn4.telesco.pe/file/M0IEroXr0xXG3RVGxC1kAov9KvkLLC0XqLRwMPIpHWzDSnVSJ9r9iZ1GFz6MvCyrdTbaeO0MhJLf4PhB8EnroSdASqT-uauDaE-53EbmfARBn6N6MLWDiXhhr1ct-cMM1NzHDRLXdvMJinv6J0VjmMvkr6bmXrTiXSN9KmGe9LoEwE7rxLsruwIyTsLKyF7FVF1NU25kboVoZkBfVpZX44Gfo3wMogd020q7bRDtY0BJgkk39kSSwKnLH-VxqXTKl3yfmX6ru2Iw4raBohm7EO5UGjug602qgn7VmCwklFmcQYRp9wwkbDoXIDsjCmTMexM0M7NRGKbYUI1Cd_Zanw.jpg",
-      "posted_at": "2026-12-28T08:34:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T08:36:21.743Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-28T08:36:24.755Z",
-          "price": 2899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3459,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T20:15:49.482Z"
+      "added_at": "2026-12-29T20:20:46.747Z"
     }
   ]
 }
