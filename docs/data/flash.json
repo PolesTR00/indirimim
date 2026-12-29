@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T08:20:59.773Z",
+  "updated_at": "2026-12-29T08:25:45.548Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips DST8070/80 Azur 8000 Serisi Buharlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B0H4133887?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 5977.3,
+      "image_url": "https://cdn4.telesco.pe/file/htTQ--gR64QMuMmQ7Oo7spsyTy5iEOrZ1I8_Z1tKhJcGjUueGleKA1Q2Hs1ZjSGraBm_x4BqEevzFcw-6PHo2Uf5kRT3pyItuTDY0VKLXgo-fy2qbjf60iqHbJ48qsM1bh1CnrN5nQm-g1GFsXl4IQSTbna9VFdwnTNnNxE5N3PI9hBu7yypB-VPmaFRe6owIIWFN3eyYxcFuwpMygsWJWlsGWiuEwE6H3296kgP_Fy_5HZZC6GfmfajIVuh2qa5Dso2X9ZxWrNdSbIcyct58pkho1VLUDVGL5Vi7ANjygz2ubKOGETeMUuqaBw7AQo44sXtHxjmUXFlMMdKL3dRbg.jpg",
+      "posted_at": "2026-12-29T08:24:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T08:25:42.530Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:25:45.543Z",
+          "price": 5977.3
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple A16 çipli iPad: 11 inç Liquid Retina Ekran",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-27T11:35:44.441Z",
           "price": 50782.17
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Blisson Dokunmatik Masa Lambası Şarjlı Gold 3 Renk…",
-      "url": "https://onual.com/urun/blisson-dokunmatik-masa-lambasi-sarjli-gold-3-renk-ayarlanabilir-isik-siddetdi-mantar-lamba-calisma-p-3785893",
-      "price": 249,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003138717881.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T11:32:48.827Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T11:32:48.827Z",
-          "price": 249
         }
       ]
     }
