@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T07:25:43.818Z",
+  "updated_at": "2026-12-29T07:31:06.215Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "komili 1878 Rich Aroma Nourish ve Relax Kalıcı Parfüm…",
+      "url": "https://www.amazon.com.tr/dp/B0D547VW4J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 72,
+      "image_url": "https://cdn4.telesco.pe/file/kOilG12lt2L0tfOlod5y3GwVb6g5HOb8Uffm69WEUPooRLpp1pW3h1pIjFqFmS8I1flZsqBX5AxAjgcCcCCqo-QFPDvf9OHSHk8PuXrlW0Em-yeuTzVYrR-63m1ccUK6D5KyUawTMEx-QcG5HH0WfQS9hDJvebmq48IQ73xlncqS1xfRTEPzurPVPELYlg0zl-zofwTrQNiAKeuVSaVhOWCykwWs9IPSQ7UeaYE2SCiXtQVg0Fwixmse-KOZmQ58wf5d9CNpeybCUUflDOCVbprtYo32QDnIH8Vs1WzjFVDdzGcg5hF2T5Z4XYRQmavNP4aoRvVh-FsvucD1wX_j7Q.jpg",
+      "posted_at": "2026-12-29T07:30:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T07:31:03.202Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T07:31:06.210Z",
+          "price": 72
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "YILIN EN SEVİLEN AKTİF BEAUTY KODLARI",
@@ -3418,26 +3435,6 @@
       "history": [
         {
           "at": "2026-12-27T10:22:48.745Z",
-          "price": 133
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
-      "url": "https://app.hb.biz/su8K7E00m2li",
-      "price": 133,
-      "image_url": "https://cdn4.telesco.pe/file/vEq8s67p-oyyulxfVcRerDCSEysEZ4zH3vgqH1K5wmrxoh1GgRns30p9svo1O_uLKpo7HOtts9jUJgtK6H7fJlXm4UIB6aGG2fXyTasMKvlUQXT9kMIOGwRwikbYhWmyLIO7TUuQHhZb8sv-ZQ5LJM-lgijUT7YlEyNZbPCpdrQBP03pO8QfNKKv5KN36QWEV27v9Ci1xp9g01Ki3WzqKtyN0M5Uy_GktXlF39yTjMKmc0cFPZG5qStmvPFqyDTVORZasgFeo3xXs0xTftoBLj5BOf_quOsqP7OiC59HVljd_10Q2hyTGnO1qVoXpJrlXTbKDCvv6oO0wH24CYcerQ.jpg",
-      "posted_at": "2026-12-27T10:19:07+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-27T10:20:55.694Z",
-      "coupon": {
-        "code": "SUPER75",
-        "text": "ile 66 TL/adet"
-      },
-      "history": [
-        {
-          "at": "2026-12-27T10:21:02.173Z",
           "price": 133
         }
       ]
