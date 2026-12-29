@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T19:11:20.512Z",
+  "updated_at": "2026-12-29T19:15:55.902Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Wohler Üst Koldan Ölçer Dijital Tansiyon Aleti Nabız…",
+      "url": "https://yakaladin.com/firsat.php?id=20261229221406-2ca45468",
+      "price": 410,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229221406-2ca45468-k.jpg",
+      "posted_at": "2026-12-29T22:14:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T19:15:45.873Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T19:15:55.896Z",
+          "price": 410
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Robeve Auhma AMF13 Elektrikli Diş Fırçası",
@@ -3420,23 +3437,6 @@
           "price": 2899
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bozkırlı Çavuşoğlu Tahin 930G x 2",
-      "url": "https://yakaladin.com/firsat.php?id=20261228113007-d6787698",
-      "price": 342,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228113007-d6787698-k.jpg",
-      "posted_at": "2026-12-28T11:30:07+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T08:31:03.243Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:31:13.553Z",
-          "price": 342
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T19:11:17.494Z"
+      "added_at": "2026-12-29T19:15:52.884Z"
     }
   ]
 }
