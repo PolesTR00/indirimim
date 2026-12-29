@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T15:55:48.010Z",
+  "updated_at": "2026-12-29T16:01:17.222Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Emsan Emirgan XL 13 Parça Saklama Kaplı Çelik Tencere…",
+      "url": "https://www.amazon.com.tr/dp/B0GMX4NR7R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4999,
+      "image_url": "https://cdn4.telesco.pe/file/J30gsZ_10eWdpfOXIn_w065svLbfmJ2poSxmscEn4UKxs_TVabvLQGxJz4pGcpVDdV6rXj_6Jo41m0RWiDRljoEaCct92isdkEq6wkzrpnFdSpPen3GfeM7nwCtS1jH-bJg0U4GPdKfvgX4M58dSu8DDN188H4RHfdH3VNC3Icw0VwbSRUBbD8Ohf64BZt3j-WNuV9LcyixF5LRGKMqnIw2f2AqP8CVIBZEGEovs2pOKrGxqNWQILX05FwQSZZ_U1oa4U-VUe_bDSurX8FAG2iOm63F804zBT9XJy0GAO0eJwmgA82bPyiXRzb4rLdCQGAM-898wCkzxLQZGzRl7lA.jpg",
+      "posted_at": "2026-12-29T15:57:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T16:01:14.201Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:01:17.216Z",
+          "price": 4999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
@@ -3423,26 +3440,6 @@
           "price": 84
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Julius Meinl Trend Collection Coffee Crema Intenso…",
-      "url": "https://www.amazon.com.tr/dp/B0BDLLD2G9?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 899,
-      "image_url": "https://cdn4.telesco.pe/file/TZBMn1V1foh_oIrJ2R-HDzURHLzyf0yuo9Uxu8hFRSsLdm3GPYyfGJ6qev7Rq5dW-N3GqcDwcQo9c7v_cOwxjC_7xEUomVNrx2LgbrknHYu4FqV8j35jjpyTuM63pLsYYhHJo1IbpYwllHibHqCRlcsqLV8s4rYzfkq7DNQz9WTeVyV8GfcfrzTQj5dTF3iaenREd_rsGlT-ptsYXE3nzWKpafy_H595jXoeqhZzJE0zM0kplxW-DW3VkbgtJUdJm6osyeDKGAOcDe0S6kAziDyrpINqw3TbZNtGirxOk_DT4AVwhSLFOHgWiS3hPvRtRoBuTdcB5reMibMwWBqBCg.jpg",
-      "posted_at": "2026-12-26T09:53:35+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-27T21:15:51.763Z",
-      "coupon": {
-        "code": "KAHVE200",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-27T21:15:58.115Z",
-          "price": 899
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3468,7 +3465,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T15:55:44.989Z"
+      "added_at": "2026-12-29T16:01:14.201Z"
     }
   ]
 }
