@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-29T16:46:16.260Z",
+  "updated_at": "2026-12-29T16:50:59.826Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Emsan Safe Cut Koruyucu Kılıflı 3 Parça Bıçak Seti",
+      "url": "https://yakaladin.com/firsat.php?id=20261229195023-444fa3ab",
+      "price": 399,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229195023-444fa3ab-k.jpg",
+      "posted_at": "2026-12-29T19:50:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T16:50:49.294Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:50:59.819Z",
+          "price": 399
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca New Latin Cam Yağlık ve Sirkelik 220 ml…",
+      "url": "https://yakaladin.com/firsat.php?id=20261229194915-1d80f363",
+      "price": 349,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229194915-1d80f363-k.jpg",
+      "posted_at": "2026-12-29T19:49:16+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T16:50:49.294Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T16:50:59.819Z",
+          "price": 349
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Emsan Emirgan XL 13 Parça Saklama Kaplı Çelik Tencere…",
@@ -3403,43 +3437,6 @@
           "price": 7318.9
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228003009-8d9dc5a6",
-      "price": 214,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228003009-8d9dc5a6-k.jpg",
-      "posted_at": "2026-12-28T00:30:09+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T21:30:55.435Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T21:31:05.940Z",
-          "price": 214
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Perwoll Hassas Siyahlar Ve Renkliler İçin Hızlı Yıkama…",
-      "url": "https://www.amazon.com.tr/dp/B0GPDGTDPY?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84,
-      "image_url": "https://cdn4.telesco.pe/file/j2THmtBw_cvh3YU7Jq7qdzbCyDBijMUg1xUGT9LvociqTiaxJ_Hf1EWr7WRrxNQeT-5zfF4eZSknZ13vXGNKXOvxv4Zg11a-wbl3RVvhpSNzecq2IifB0-h-ENleB3ALKRGbFyIue8UkxysVpegyWJXrajAXk01-cN1n_NDNPOpa3TcgaT5rwTgyai_yji32SQyeFeAMpvAkf3vcAuA9usbVVcceXVV28Opi7ATfiuD2IdxU25cjmoz3Y0Ut1jjAwoOc1PTIr0NUIKM-3rEQaiNWFvv7VWEgrW9bRF5cx-pVzKiiKCwPB7D_IF1YDvAGmG1MeiVzqqaY2EDwXUlJdA.jpg",
-      "posted_at": "2026-12-26T10:04:13+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-27T21:20:45.065Z",
-      "coupon": {
-        "code": "EV150",
-        "text": "sepette kullanın."
-      },
-      "history": [
-        {
-          "at": "2026-12-27T21:20:51.337Z",
-          "price": 84
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3465,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T16:46:13.241Z"
+      "added_at": "2026-12-29T16:50:56.803Z"
     }
   ]
 }
