@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T14:52:05.571Z",
+ "updated_at": "2026-12-29T15:51:17.892Z",
  "pp_at": null,
  "steam_at": "2026-12-29T06:27:26.617Z",
- "live_at": "2026-12-29T12:55:44.286Z",
+ "live_at": "2026-12-29T15:51:10.175Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -165,12 +165,27 @@
    ]
   },
   {
-   "id": "epic-free-6530149f2d574e2a923fe059027e1473",
+   "id": "epic-free-the-survivalists-a43bfc",
+   "store": "Epic Games",
+   "kind": "free",
+   "title": "Ücretsiz: The Survivalists",
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
+   "url": "https://store.epicgames.com/tr/p/the-survivalists-a43bfc",
+   "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+   "src": "live",
+   "regions": [
+    "ALL"
+   ]
+  },
+  {
+   "id": "epic-free-59e442a7230d4f5ea04d51c79d4eda1e",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-29",
-   "end": "2026-12-30",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -184,7 +199,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
