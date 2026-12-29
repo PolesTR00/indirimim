@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T17:46:43.884Z",
+ "updated_at": "2026-12-29T18:53:08.667Z",
  "pp_at": null,
- "steam_at": "2026-12-29T06:27:26.617Z",
- "live_at": "2026-12-29T15:51:10.175Z",
+ "steam_at": "2026-12-29T18:53:04.551Z",
+ "live_at": "2026-12-29T18:53:05.125Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -145,21 +145,6 @@
    "url": null,
    "news_url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
    "src": "blog",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "epic-free-alien-isolation",
-   "store": "Epic Games",
-   "kind": "free",
-   "title": "Ücretsiz: Alien: Isolation",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/alien-isolation",
-   "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
-   "src": "live",
    "regions": [
     "ALL"
    ]
