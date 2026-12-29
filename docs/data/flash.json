@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-29T07:36:14.790Z",
+  "updated_at": "2026-12-29T07:40:54.470Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung ViewFinity S6 S60UD",
+      "url": "https://www.amazon.com.tr/dp/B0D3VH28TP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 12549,
+      "image_url": "https://cdn4.telesco.pe/file/VaTXqWN6gPi3-CY0dIHzyK4MBAkEoh13MEuoFrEjJaVFNDeraPs28XXX9C5nmN6xWGx8rmh-qlvPHYqOnfPlbAyE7D5aw29doMV_J2blcboC8m_IxO62B5BOzOdfo-CW3dLGgzF-ESPUGT8yyaANSkcmK2pzV4JiFjd9ENjMU_HZffQb9sI059oQjYGr9-pE6BAyJYiSGd-9sCwaUkokXlYgFd1rFFX9e3Btmr9Etx9ozB6BS9NEHAOf5EhIsb0hwH-7UxEWXlYx6d0HMrBJzNFnR0LwnphkPsdxKu984GFIlOMsnNhaysanlW6XbDf9r9olWCcMDF1EpuYMHqudgw.jpg",
+      "posted_at": "2026-12-29T07:37:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T07:40:51.446Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T07:40:54.463Z",
+          "price": 12549
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Anti-pilling Standart Fit…",
+      "url": "https://yakaladin.com/firsat.php?id=20261229103859-ffc2232c",
+      "price": 278,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229103859-ffc2232c-k.jpg",
+      "posted_at": "2026-12-29T10:38:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T07:40:44.415Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T07:40:54.463Z",
+          "price": 278
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
@@ -3405,40 +3439,6 @@
         {
           "at": "2026-12-27T10:31:07.250Z",
           "price": 1172.52
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Damak Antep Fıstıklı Sütlü Kare Çikolata 60 g",
-      "url": "https://www.amazon.com.tr/dp/B08C3Z2PGH?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 59.18,
-      "image_url": "https://cdn4.telesco.pe/file/NRpqtYLGFrGpBxUATgyCquvxovtybCOVZ3wul3FdF1pk9oF58HAs1_X2u4hpKQAOIrxbzYWCVGCXfG_9ieDMSEMF27M5LNOvQo1lx74X0o2xokPUCkextOYPnF5-rAsEJoxJEA0-w0wVX-hc0UFF41fXhsQ9Vyul8hKfY7XoUGstRAK30ZtGqi2ZrMn-A_EOKWXic9KwiWksI89ypxpackw-Dl_yOjbTfdrA3WwhFk1fDWolciMvx8tQUpWs5E44nqDVeW3xxcuiEvzfZX6KEopzZVLgld-cLBieNfdRqLm6BUvIT2kq-KSspCarj1dKgSrjM4pfaqqHpWVJxqF5Yw.jpg",
-      "posted_at": "2026-12-27T10:26:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T10:31:04.234Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:31:07.250Z",
-          "price": 59.18
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 5000 Serisi Buharlı Ütü",
-      "url": "https://yakaladin.com/firsat.php?id=20261227132321-7a23c8be",
-      "price": 1561,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227132321-7a23c8be-k.jpg",
-      "posted_at": "2026-12-27T13:23:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T10:25:35.553Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:25:45.679Z",
-          "price": 1561
         }
       ]
     }
