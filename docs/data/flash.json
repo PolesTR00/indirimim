@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-29T08:01:15.090Z",
+  "updated_at": "2026-12-29T08:05:44.068Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koza Iç Giyim Erkek Pamuklu 2'li Tek Alt Pijama",
+      "url": "https://yakaladin.com/firsat.php?id=20261229110253-bf6fb3ca",
+      "price": 483,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229110253-bf6fb3ca-k.jpg",
+      "posted_at": "2026-12-29T11:02:53+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T08:05:33.686Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:05:44.063Z",
+          "price": 483
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Koza Iç Giyim Erkek Pamuklu Uzun Kollu EkoseDesenli…",
+      "url": "https://yakaladin.com/firsat.php?id=20261229110144-47a24bba",
+      "price": 453,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229110144-47a24bba-k.jpg",
+      "posted_at": "2026-12-29T11:01:44+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T08:05:33.686Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:05:44.063Z",
+          "price": 453
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Koza İç Giyim Erkek Pamuklu Uzun Kollu Üst Astronot…",
@@ -3401,44 +3435,6 @@
         {
           "at": "2026-12-27T11:01:13.654Z",
           "price": 3535.91
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 13679.75,
-      "image_url": "https://cdn4.telesco.pe/file/Ou_KkAt_tvC60fTjcZ1BZRaadwfK42enjmhsNKsXuzVpB1NHQeQ8naLUW9ROfyj34ArncOoNQlHsMMnqFwyb8B_-5scNwvHCc5jwdu6ZtyOHk1hs3GAzoSqckAYfzlhZgWPYNx1ID3wloukr5tgz8i5EwX4t1uw_4dJ4EbFkm9k_nS7IrZGlFtEkxChprwqrZidSd8dJLrg9gqfo5yrqPDpHOAlUrGz6fzKyAY3IHMlbueQxItD12UXv4vtJCPW2JF5VAXzWL9NWWZGgUwOTp99IVTk68x0gelha8OOqykdBet7yOsJrfnKt8pJS-hZjaWtxAEA6cO0WbFwoaAEpJw.jpg",
-      "posted_at": "2026-12-29T05:26:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T11:01:10.643Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T11:01:13.654Z",
-          "price": 26.33
-        },
-        {
-          "at": "2026-12-29T05:31:05.271Z",
-          "price": 13679.75
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Blisson Dokunmatik Masa Lambası Şarjlı Gold 3 Renk…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227134853-21b543cb",
-      "price": 249,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227134853-21b543cb-k.jpg",
-      "posted_at": "2026-12-27T13:48:53+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T10:50:42.752Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:50:53.297Z",
-          "price": 249
         }
       ]
     }
