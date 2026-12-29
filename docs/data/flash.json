@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T06:40:53.578Z",
+  "updated_at": "2026-12-29T06:45:57.415Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aussie Sos Repair & Revive Kuru",
+      "url": "https://app.hb.biz/smOjL516n6lS",
+      "price": 162,
+      "image_url": "https://cdn4.telesco.pe/file/WuZL_6mCCdXlueehwJAbNhKigSok2lAaXHqkbhzkQ5BFPFID-eisyTnG7Xq6EiIkuue9M9dudYjvPKd7-jVsaE8C9sH96NCCe77I45PxMHD25aYZ-bxpbPGdqFXMwkB3O_cuwsRKcf4pO-hS5pRRF3GRb7g0OQm3qpFKF0M5QPVEouwG9HYPW5pWCYa5bO9BaDZwn7IAct7LFUYOc-_PkCQdhQIQQYcXKLy7iuWsqbUAfSOY2cx65i-VVwny-n_slbMXc57VUCw84uaMfKGeE7e4mRDD6EogVNxW81fzcHhTplSpzBQpxYOEOits3TP4ngZkq7nfjrhMIUvHBBpCtQ.jpg",
+      "posted_at": "2026-12-29T06:42:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T06:45:54.396Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T06:45:57.409Z",
+          "price": 162
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KARACA Talia Fine Cream 60 Parça 12 Kişilik Yemek…",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-27T10:21:02.173Z",
           "price": 133
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Elvan Tanışma Paketi",
-      "url": "https://onual.com/urun/elvan-tanisma-paketi-p-2103906",
-      "price": 236,
-      "image_url": "https://cdn.dsmcdn.com/ty1000517/product/media/images/prod/PIM/20261209/11/1619c43a-ceb5-440a-9167-ee27be236b10/1_org_zoom.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T10:17:49.050Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:17:49.050Z",
-          "price": 236
         }
       ]
     }
