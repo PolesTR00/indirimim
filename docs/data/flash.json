@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T11:01:17.808Z",
+  "updated_at": "2026-12-29T11:05:48.441Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hepsiburada İndirim Kodu Geldi",
+      "url": "https://yakaladin.com/firsat.php?id=20261229140343-823cd959",
+      "price": 100,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229140343-823cd959-k.jpg",
+      "posted_at": "2026-12-29T14:03:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T11:05:37.641Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T11:05:48.436Z",
+          "price": 100
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Outlet Kitaplarda ₺400'ye ₺300 Kupon",
@@ -3424,23 +3441,6 @@
         {
           "at": "2026-12-27T14:20:56.943Z",
           "price": 188
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "English Home Softy Ultrasonic 2'Li Yastık 50 X 70 Cm…",
-      "url": "https://onual.com/urun/english-home-softy-ultrasonic-2-li-yastik-50-x-70-cm-beyaz-p-2638917",
-      "price": 277,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110001135213472.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T14:12:48.310Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T14:12:48.310Z",
-          "price": 277
         }
       ]
     }
