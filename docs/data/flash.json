@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-29T18:36:26.444Z",
+  "updated_at": "2026-12-29T18:41:06.956Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Robeve Auhma AMF13 Elektrikli Diş Fırçası",
+      "url": "https://yakaladin.com/firsat.php?id=20261229212850-9adfef3d",
+      "price": 513,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229212850-9adfef3d-k.jpg",
+      "posted_at": "2026-12-29T21:28:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T18:40:56.364Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T18:41:06.950Z",
+          "price": 513
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Robeve Auhma AMF14 Ultrasonik Diş Temizleme Cihazı…",
+      "url": "https://yakaladin.com/firsat.php?id=20261229212749-8c1efb13",
+      "price": 513,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229212749-8c1efb13-k.jpg",
+      "posted_at": "2026-12-29T21:27:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T18:40:56.364Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T18:41:06.950Z",
+          "price": 513
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips 9000 Serisi Marathon Ultra Torbasiz Elektrikli…",
@@ -3403,40 +3437,6 @@
           "price": 342
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Gri Anti-pilling Tüylenme…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228112810-63e79bef",
-      "price": 331,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228112810-63e79bef-k.jpg",
-      "posted_at": "2026-12-28T11:28:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T08:31:03.243Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:31:13.553Z",
-          "price": 331
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Çaykur Çay 1000 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261228111812-23f8dd55",
-      "price": 330,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228111812-23f8dd55-k.jpg",
-      "posted_at": "2026-12-28T11:18:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T08:20:50.364Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:21:00.421Z",
-          "price": 330
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T18:36:23.426Z"
+      "added_at": "2026-12-29T18:41:03.939Z"
     }
   ]
 }
