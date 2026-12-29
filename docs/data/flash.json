@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T11:45:56.177Z",
+  "updated_at": "2026-12-29T11:50:55.313Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Yves Rocher Siyah Nokta Karşıtı Kömür Maske / Kil Maske",
+      "url": "https://yakaladin.com/firsat.php?id=20261229144721-f06ec618",
+      "price": 379,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229144721-f06ec618-k.jpg",
+      "posted_at": "2026-12-29T14:47:21+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T11:50:45.124Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T11:50:55.307Z",
+          "price": 379
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA Skyrocket Lite 2 Spor Ayakkabı",
@@ -3424,23 +3441,6 @@
         {
           "at": "2026-12-27T14:37:48.435Z",
           "price": 1317
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261227172438-22630292",
-      "price": 537,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227172438-22630292-k.jpg",
-      "posted_at": "2026-12-27T17:24:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T14:30:56.729Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T14:31:07.388Z",
-          "price": 537
         }
       ]
     }
