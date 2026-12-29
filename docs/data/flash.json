@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-29T12:21:23.770Z",
+  "updated_at": "2026-12-29T12:25:50.466Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Özdilek Floretta Tinta Pamuklu Battaniye 130x170 Cm",
+      "url": "https://yakaladin.com/firsat.php?id=20261229152035-91fb8809",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229152035-91fb8809-k.jpg",
+      "posted_at": "2026-12-29T15:20:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T12:25:39.895Z",
+      "coupon": null,
+      "history": []
+    },
+    {
+      "store": "Trendyol",
+      "title": "kb köyceğiz yöresel Karadut Özü 1000 G",
+      "url": "https://yakaladin.com/firsat.php?id=20261229151928-c3615d03",
+      "price": 183,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229151928-c3615d03-k.jpg",
+      "posted_at": "2026-12-29T15:19:28+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T12:25:39.895Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T12:25:50.458Z",
+          "price": 183
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Yves Rocher Siyah Nokta Karşıtı Kömür Maske / Kil Maske",
@@ -3407,40 +3436,6 @@
         {
           "at": "2026-12-27T14:50:49.612Z",
           "price": 586
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
-      "url": "https://onual.com/urun/amboss-prime-6-parca-paslanmaz-celik-saklama-kabi-seti-p-2497412",
-      "price": 537,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000837231520.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T14:42:48.763Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T14:42:48.763Z",
-          "price": 537
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 5000 Serisi Buharlı Ütü",
-      "url": "https://onual.com/urun/philips-5000-serisi-buharli-utu-2400w-160-g-sok-buhar-steamglide-plus-taban-dst5010-10-p-46253",
-      "price": 1317,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110000976030761.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T14:37:48.435Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T14:37:48.435Z",
-          "price": 1317
         }
       ]
     }
