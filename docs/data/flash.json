@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-29T08:35:45.597Z",
+  "updated_at": "2026-12-29T08:40:49.606Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
+      "url": "https://www.amazon.com.tr/dp/B01GD0KZSC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 249,
+      "image_url": "https://cdn4.telesco.pe/file/Cf0wEl1XJdlCag7KC3ZCsmg0SKolLFLRbqdZ9xuTg-UDOe62-0OUTbF7EoZcZn_yGt5b2_fbYTtvO0oL3XH4RI63oDO1nCtrjTG4Appf7lHNVGezGGmkvA7L_tpTpGJafUeZ_bwgwKaDBilDoeNjAlunIFMgWwmU_Rzn6rEF7XRHzm_nCqH6xiWYthl09_pVEHJhN5Lm2ANqiZ9vhWZ51eVrluZKm6kfrypkIjK5hx1W9gC0wJxAWynsu5Xl8jhdZfbN6x_Xw1kUv0hj1ndUbSsAdxUTT7aHG6O7-4TwhVZGY6hp8T7UZr8zODLkFyOBQ273HDLeylWTX8JnEAtqOA.jpg",
+      "posted_at": "2026-12-26T08:26:02+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T08:40:43.331Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:40:49.600Z",
+          "price": 249
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altnyıldız Boxer Çeşitleri",
+      "url": "https://yakaladin.com/firsat.php?id=20261229113947-52399b70",
+      "price": 80,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229113947-52399b70-k.jpg",
+      "posted_at": "2026-12-29T11:39:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T08:40:39.543Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:40:49.600Z",
+          "price": 80
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Erkek Antrasit Anti-pilling…",
@@ -3410,40 +3444,6 @@
         {
           "at": "2026-12-27T12:47:49.213Z",
           "price": 607
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227152846-7ff94490",
-      "price": 188,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227152846-7ff94490-k.jpg",
-      "posted_at": "2026-12-27T15:28:46+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T12:30:51.163Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T12:31:01.431Z",
-          "price": 188
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 5400 Serisi LatteGo Tam Otomatik Espresso…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227152739-b35846f2",
-      "price": 16199,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227152739-b35846f2-k.jpg",
-      "posted_at": "2026-12-27T15:27:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T12:30:51.163Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T12:31:01.431Z",
-          "price": 16199
         }
       ]
     }
