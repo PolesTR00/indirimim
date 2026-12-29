@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-29T13:45:51.796Z",
+  "updated_at": "2026-12-29T13:50:54.210Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Aksüt İncir Kuru Incir Lerida Dizim 2500G",
+      "url": "https://app.hb.biz/r5kVIQng2Bot",
+      "price": 100,
+      "image_url": "https://cdn4.telesco.pe/file/lyWyux7sX4xXNagqUJQHh4Layw5gJoqAFKT0UrbFHuFlWWluLdU2ebu0noiBtO5hhuSUnos398q2jUEpIiFjHhtmoWZjRRRXfymMA0_sIznbDARFQtc2MpE7KHN0pIlc1iCV4wHsf-6viqhqMKXvofko1QJ4bP9E4rgnmI1NdKELlGcmNsrmhUUakR_eobVGktd7p4KNwmxW6ex9h1n2PFKWSD4o4ZcgDTCelEAzujAwK3blhrdr1qYd8ANq7OLJx_GgTRnzZsXt1dQ2mAdCYdI1WkN02TR6zL3Ku_FrK_HxgsqlGwAm5DLPy_jvutAqR1DGe9uGWnqJ_trn4Ktlzg.jpg",
+      "posted_at": "2026-12-27T19:13:08+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T13:50:47.973Z",
+      "coupon": {
+        "code": null,
+        "text": "581 TL 100AKSUT Kodunu sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-29T13:50:54.203Z",
+          "price": 100
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HP Omen NVIDIA GeForce RTX 5060 8GB",
@@ -307,7 +327,7 @@
       "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
       "url": "https://www.amazon.com.tr/dp/B0DT9VRHPT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 188,
-      "image_url": "https://cdn4.telesco.pe/file/MgXPBVYewFOYqWpFQCa8Z1n0oNCiU2B4sVUEcRwZzLxZZeSg-_gD-lAEVpRXPHTnCbfsXqqymOOzCRj413O4RMXA1xzwgHqPKfLbvpabJo7RF29fylDcD5nu5FfpSny_4FORJVnmF2Ry9gkIOqI-ZDpOBA-vH7RON79wRXXcZnfke7rQcO2lZeDxD3yBNnvxsmoIhpjLajD-4XI2uoczL9EAcBe4JiRfAP-6ChA6Bp7J2sz8p2sBne6MNpLjGBJdoyqy3kyIAsLWJe5l6vQLyagxZTRzq0kFJ0nS2Fh__o7SvHxkrK5kePrEt5XJzAlx_TgpvkLXwEfsDCTDULK2WA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/ZhQlGWiQt4f1HsEDFe3-pqlEJGKyLdXOTOrhi9opLXNs0C759QW4aA6UJrXLHGszp5up9oxCOHAvx1rvVNYHeW08O-PfNhFPRMm5SHzvZXC_L5bt7yOe9ZzGl-8OREFOj9MB20di6GXaHQciqATZP11S3Wb1_WyDolE9WifOFs1YBggo5r1kLYIKtpSAytb5iE1uoDIX0JseQTtp_HkLQuquA5tWXEtSf_le7kPlcD3_AUdxbvsfSNWxFEqrcYcpTkIFEUmmlvOhbviMM-DovxU5xxa9rxvb3T1ZiZsTweYkgojrZyMi0olBA3RMrQXyYvADfYoT-x0WBhsBPpDsUA.jpg",
       "posted_at": "2026-12-27T14:18:12+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-29T11:15:50.760Z",
@@ -3423,18 +3443,6 @@
           "price": 499
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Linkteki Penti Ürünlerinde Net %50 İndirim Kampanyası…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227225839-c361125b",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227225839-c361125b-k.jpg",
-      "posted_at": "2026-12-27T22:58:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T20:00:59.679Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
