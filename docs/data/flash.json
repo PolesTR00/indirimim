@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T13:35:47.737Z",
+  "updated_at": "2026-12-29T13:36:51.857Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo IdeaPad Slim 3 15AMN8 AMD Ryzen 3 7320U 15.6…",
+      "url": "https://www.amazon.com.tr/dp/B0DW93RHH8?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 18999.05,
+      "image_url": "https://cdn4.telesco.pe/file/QBkijyKmp3LvTSTrLyMwLErIRGbDFtvsPMsNrTbAH0_DxnY2p4nvO8LHlOvVg9mDJ-YNPldrHqOiUyDdXQaL_g0mhHp0NFjtSIEoizhrxttBbeGMsO1hu_kaKuUSyc1YdSdc0sUiK6Op-pVQ--U_gO2pYRVNCOYLxKtxReQhChkUc389P8LSCnJwj23VrWlCH6rFNh4Iduo1Q7igETHpYtqKefGTbQYkuBUskBkKa5ODJTrlK6VDJvVBP4e18b130VTsCSbv-CnOrkbWRtvPh3uByKC30Lejnf1bd_tNZEBcuu0C1xB0VxNDXZ3vVpH8ODFe7nvE94erNwMedwu5YQ.jpg",
+      "posted_at": "2026-12-29T13:36:09+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T13:36:48.838Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T13:36:51.851Z",
+          "price": 18999.05
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Merrell PACE M Haki Erkek Polo Tshirt Haki L",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-27T18:52:48.934Z",
           "price": 581
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Perwoll Hızlı Yıkama Renkliler ve Siyahlar Için…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227212202-240c4595",
-      "price": 135,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227212202-240c4595-k.jpg",
-      "posted_at": "2026-12-27T21:22:02+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T18:25:32.081Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T18:25:42.210Z",
-          "price": 135
         }
       ]
     }
