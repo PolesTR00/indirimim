@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-29T17:50:53.998Z",
+  "updated_at": "2026-12-29T17:55:48.281Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Under Armour UA W Charged Bandit TR 3 SneakerKadın",
+      "url": "https://www.amazon.com.tr/dp/B0DH57S5B3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1490,
+      "image_url": "https://cdn4.telesco.pe/file/c4tImRogk79g3p8vceH9tM4g6wp6sHNsraVo4dTFWBvnCD-9RydepU8KgbAydvQN73QHQ7jbwO0mJ1trUNRtwahgM9n9Ejv6y0rHX7JGQRjESPWIv-QPL0BOCsAeEIju9Kn5JqkLjPgMsKQ3DopkIB-U4WfpfO11Iv-DfnZa2hb9jljLCqkQWafro9avVCARDN55Oo2RRE0xR9pLwk6rPzXLr_Zl81RhKJ_iIUePhr5ewJ2yRQLMKD4vFtO6F1swrpQayCaw7lRems8jXmgdm0PVg-HBZD5T8lzi7xvoC10B2zMLmQub89cCn_00WNwcwPj8eWUiPcEaORj9NwqWJQ.jpg",
+      "posted_at": "2026-12-26T11:29:23+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T17:55:41.939Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T17:55:48.276Z",
+          "price": 1490
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Okey Klasık 40'lı Paket",
+      "url": "https://yakaladin.com/firsat.php?id=20261229205155-fc69de1d",
+      "price": 279,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229205155-fc69de1d-k.jpg",
+      "posted_at": "2026-12-29T20:51:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T17:55:37.813Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T17:55:48.276Z",
+          "price": 279
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Earl Grey Bergamot Aromalı Demlik Poşet Çay…",
@@ -3403,40 +3437,6 @@
           "price": 349.95
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Prima Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261228110929-9a26d52a",
-      "price": 400,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228110929-9a26d52a-k.jpg",
-      "posted_at": "2026-12-28T11:09:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T08:10:42.601Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:10:53.213Z",
-          "price": 400
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kahve Dünyası Nello Fındıklı Çikolata 250 gr",
-      "url": "https://yakaladin.com/firsat.php?id=20261228110429-c820f683",
-      "price": 173,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228110429-c820f683-k.jpg",
-      "posted_at": "2026-12-28T11:04:30+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T08:05:34.702Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:05:44.926Z",
-          "price": 173
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:50:50.979Z"
+      "added_at": "2026-12-29T17:55:45.266Z"
     }
   ]
 }
