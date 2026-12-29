@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T07:55:47.715Z",
+  "updated_at": "2026-12-29T08:01:15.090Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koza İç Giyim Erkek Pamuklu Uzun Kollu Üst Astronot…",
+      "url": "https://yakaladin.com/firsat.php?id=20261229110024-7972b0ee",
+      "price": 453,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229110024-7972b0ee-k.jpg",
+      "posted_at": "2026-12-29T11:00:24+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-29T08:01:04.875Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:01:15.083Z",
+          "price": 453
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung ViewFinity S6 S60UD",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-27T10:50:53.297Z",
           "price": 249
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY IceFlow Aerolight Flip Straw 2.0 36oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0H4VYP697?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1172.52,
-      "image_url": "https://cdn4.telesco.pe/file/rMA4-yLAW08eN090YgqyO0hBHC0-B6Bfi7YvwdDeE_FKf9BpFeD2FBaG5o9VE0G5gvTRh_ur1Rn_NR6DD6j4FCuwyAn2NQGT1fHpKouJR44ebAZAar8FQtnay67bEPkk_NujhjWSAK7clh4VkS-o9n1esqDeffwllVTYloIlZpuPI7pZrhP7mwJr-4sUnAGuePAI79hp8Yy_vYKJlXnqRpLHf5ePA79RlUZTO5FH62D6exi7BtqgipQpm_FHUPxmhGpEL2EIBljYe_c4ZcOLFWIJcv6hzAqTdrjYUSfGnYrurnWgPPfsAccxkYzrx1NgfBsxs6Qv6ZZ_EJEmDeLomg.jpg",
-      "posted_at": "2026-12-27T10:25:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T10:31:04.234Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:31:07.250Z",
-          "price": 1172.52
         }
       ]
     }
