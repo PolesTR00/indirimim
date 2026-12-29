@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-29T07:31:06.215Z",
+  "updated_at": "2026-12-29T07:36:14.790Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
+      "url": "https://app.hb.biz/su8K7E00m2li",
+      "price": 133,
+      "image_url": "https://cdn4.telesco.pe/file/vEq8s67p-oyyulxfVcRerDCSEysEZ4zH3vgqH1K5wmrxoh1GgRns30p9svo1O_uLKpo7HOtts9jUJgtK6H7fJlXm4UIB6aGG2fXyTasMKvlUQXT9kMIOGwRwikbYhWmyLIO7TUuQHhZb8sv-ZQ5LJM-lgijUT7YlEyNZbPCpdrQBP03pO8QfNKKv5KN36QWEV27v9Ci1xp9g01Ki3WzqKtyN0M5Uy_GktXlF39yTjMKmc0cFPZG5qStmvPFqyDTVORZasgFeo3xXs0xTftoBLj5BOf_quOsqP7OiC59HVljd_10Q2hyTGnO1qVoXpJrlXTbKDCvv6oO0wH24CYcerQ.jpg",
+      "posted_at": "2026-12-27T10:19:07+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T07:36:08.455Z",
+      "coupon": {
+        "code": "SUPER75",
+        "text": "ile 66 TL/adet"
+      },
+      "history": [
+        {
+          "at": "2026-12-29T07:36:14.784Z",
+          "price": 133
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "komili 1878 Rich Aroma Nourish ve Relax Kalıcı Parfüm…",
@@ -3419,23 +3439,6 @@
         {
           "at": "2026-12-27T10:25:45.679Z",
           "price": 1561
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
-      "url": "https://onual.com/urun/bingo-akilli-yuzey-temizleme-havlusu-beyaz-sabun-lavanta-48-adetx2-96-adet-p-3585452",
-      "price": 133,
-      "image_url": "https://productimages.hepsiburada.net/s/777/424-600/110003597820815.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T10:22:48.745Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:22:48.745Z",
-          "price": 133
         }
       ]
     }
