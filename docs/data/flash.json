@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-29T11:11:18.399Z",
+  "updated_at": "2026-12-29T11:15:57.174Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
+      "url": "https://www.amazon.com.tr/dp/B0DT9VRHPT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 188,
+      "image_url": "https://cdn4.telesco.pe/file/MgXPBVYewFOYqWpFQCa8Z1n0oNCiU2B4sVUEcRwZzLxZZeSg-_gD-lAEVpRXPHTnCbfsXqqymOOzCRj413O4RMXA1xzwgHqPKfLbvpabJo7RF29fylDcD5nu5FfpSny_4FORJVnmF2Ry9gkIOqI-ZDpOBA-vH7RON79wRXXcZnfke7rQcO2lZeDxD3yBNnvxsmoIhpjLajD-4XI2uoczL9EAcBe4JiRfAP-6ChA6Bp7J2sz8p2sBne6MNpLjGBJdoyqy3kyIAsLWJe5l6vQLyagxZTRzq0kFJ0nS2Fh__o7SvHxkrK5kePrEt5XJzAlx_TgpvkLXwEfsDCTDULK2WA.jpg",
+      "posted_at": "2026-12-27T14:18:12+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T11:15:50.760Z",
+      "coupon": {
+        "code": "FRESH200",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-29T11:15:57.169Z",
+          "price": 188
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kahve Dünyası Bonte Bitter Çikolatalı 200g",
@@ -3421,23 +3441,6 @@
         {
           "at": "2026-12-27T14:31:07.388Z",
           "price": 262
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Amboss Prime 6 Parça Paslanmaz Çelik Saklama Kabı Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261227172133-9e698e1a",
-      "price": 537,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227172133-9e698e1a-k.jpg",
-      "posted_at": "2026-12-27T17:21:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T14:30:56.729Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T14:31:07.388Z",
-          "price": 537
         }
       ]
     }
