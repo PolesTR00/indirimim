@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-29T09:50:58.587Z",
+  "updated_at": "2026-12-29T09:55:44.722Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Learning Fun Uzaktan Kumandalı Şarjlı Excavator 1:12…",
+      "url": "https://app.hb.biz/8V5UjgGwcObY",
+      "price": 1229,
+      "image_url": "https://cdn4.telesco.pe/file/s7aj9wTq8AFpviTBvnTuFc-AldtZ5QnOnGKzg7cSgaqOVaUijaBfjxEOLFKA01FjREwggzENNVeeLBVclu8mSPJAKGH50UqZC92suimSaFoIkFoHAQeFS5DG026dhJzhKGGaOZsT_PX9bZj5GJTN-zgbwnVk3O95kg-dpmHr3CdU7wQf9xjtUC7ew8QAe92LRAgenVtoshGYbl2DR9pvxmU2LJZJAj92FCruGDHBqxpSrwQKGlCq5rZj0CR-z_bRrayNHmMdwG1ixbwNd_OIPcYpk36OVDwHJQV8eVOA3nLrH4kezB__qmLW6x4j-MJYBo_ied4b_CYFiA2RkyrYqw.jpg",
+      "posted_at": "2026-12-29T09:53:13+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T09:55:38.452Z",
+      "coupon": {
+        "code": "OYUNCAK300",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-29T09:55:44.715Z",
+          "price": 1229
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
@@ -3427,23 +3447,6 @@
         {
           "at": "2026-12-29T08:35:45.589Z",
           "price": 954.25
-        }
-      ]
-    },
-    {
-      "store": "n11",
-      "title": "U.s. Polo Assn. Erkek Gri Melanj Hırka Triko…",
-      "url": "https://onual.com/urun/u-s-polo-assn-erkek-gri-melanj-hirka-triko-50313702-vr086-gri-melanj-p-2968045",
-      "price": 607,
-      "image_url": "https://n11scdn3.akamaized.net/a1/org/08/30/45/60/IMG-4745042787126463194.jpg",
-      "posted_at": null,
-      "source": "onual",
-      "added_at": "2026-12-27T12:47:49.213Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T12:47:49.213Z",
-          "price": 607
         }
       ]
     }
