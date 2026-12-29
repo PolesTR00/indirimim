@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T17:40:54.328Z",
+  "updated_at": "2026-12-29T17:45:54.183Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Coca-Cola Orijinal Tat Kutu 6x250 ml",
+      "url": "https://www.amazon.com.tr/dp/B08YBP79H3?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 29,
+      "image_url": "https://cdn4.telesco.pe/file/dm-2yPT-3_tabSujyh1tGSaRewsptQPATSTmf6dQn4a8E0dKyufVWLKob2jq1Rp06KuSf16nnH4giFS5_0Lx6MzSJGJmzjzzBMgTDFYTWFtzEeCh59kLcwOEeigEA3XWosTEzgpZxI46rqCFm3i7ZBU_0L8rZdk3hd4Lzt7yz-LSU_K6dLa-P_f41b0qYDaA91Voyt4wLBZaQ_v__5XuWu-B9Og_UFpS9jaI2ihyNMzzyEWL_OnWqSGSesL5MEZUrt8YxS0FWKRchaUNGScj_CnyJbyl2dEyYdPom5nkAu9CWNoXDfxXDMp5Ntk-SDJSWp9RiUcsbLIvrejYjXg8Mg.jpg",
+      "posted_at": "2026-12-26T10:55:58+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T17:45:47.894Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T17:45:54.175Z",
+          "price": 29
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Karaca Leda 36 Parça 6 Kişilik Çatal Kaşık Bıçak…",
@@ -3420,26 +3437,6 @@
           "price": 1490
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kütahya Porselen Moderna 14 Parça 6 Kişilik Kahvaltı…",
-      "url": "https://app.hb.biz/EdnuMoU0wWgU",
-      "price": 1094,
-      "image_url": "https://cdn4.telesco.pe/file/EstL3rK9QS77S6cS4U5-ck7xyr3O2SeGbgdj0Xl-R60xF3YvdEzxvCV5AHC-Kgzs7W1Yije-HrTazeKpGaEPhkN6t3J9Ih8NFXcgS2jLPBlZgKll7SfSmEGn1_UAAJXhTy95p8aDolEYE-0NclvsuWd3rCAMxIchP2qxOVlGyl17qSSZ9j6Wl_RxtzK_2Lh1EGiZMXERWjjkJlXlZ0BvosC_yaIzDOwCTNktD8hDiaC3_Y5WIdGrMwqXev95S3ue7NZv0oSaym8V2eShlbAPZkQZ4Mni9Tp1Xy1E9FyVCzMun36YsAX3xDSQh0R5M9jLaEwEs_bB-ptE-j8vHHB0Wg.jpg",
-      "posted_at": "2026-12-28T07:19:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T07:20:55.638Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-28T07:20:58.649Z",
-          "price": 1094
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3465,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:40:51.305Z"
+      "added_at": "2026-12-29T17:45:51.156Z"
     }
   ]
 }
