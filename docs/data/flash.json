@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T08:10:54.815Z",
+  "updated_at": "2026-12-29T08:15:52.527Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 5000 Serisi Izgara Ve Tost Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CZ9SHW6W?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 4628.35,
+      "image_url": "https://cdn4.telesco.pe/file/ZkqwzLTFs0B9AMruI0X1QBQKEXW-PR3GO-tX4UVnwsWCvDLUM3tl0AzcxOtnI9ztKHibA8F6D6AkDq_iBEcjfVcTOoTJOevN7ap7cdCovcPsCwKBfISV4a5igwyEGQm-Ox3A18gIvmB7xadCbGhhmxXCPAgjsgaqn0TF9KCSvJiQa9bJjgl3hMo4lT70WpHEP4wPcCgUXmM8Jb-p9hnUXeM31ZfctjGpyw_qXMmdrTBknLIZqw2UcJiigk6LDJTTY20xBSRhXS3eVuQNpunyQPK-LmqN8sMuN4ZZpPQsPOIEzNetWmM-7AqA_B-MOs-flLVqpA1XI9ozk_VPE7wwCQ.jpg",
+      "posted_at": "2026-12-29T08:14:57+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T08:15:49.512Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T08:15:52.522Z",
+          "price": 4628.35
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 16",
@@ -3418,23 +3435,6 @@
         {
           "at": "2026-12-27T11:31:12.348Z",
           "price": 349
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY The Aerolight Transit Mug 16oz Termos 0.47…",
-      "url": "https://www.amazon.com.tr/dp/B0FQPS56QK?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1177.4,
-      "image_url": "https://cdn4.telesco.pe/file/jtoCyBMYFFY9kpm0CWY1dr_KfsApFNXe2lHHW58kH9UnFl-yHtHUJsdR3Y9XlFqavE_InBLPBLgyxK30FcdQKLIOOdUJdz36hOxTT3FR6z8keg-ZnizqmG1zrDRq4wXYEAEcVQ1o9GnbB2Wmqe_Upt0Kj5jBZHYDFk5muBsh9rBEU-VzaFuHMmedIELkJIKEVJMssU0k3n4F9EqO-Kq_l8IPRjXYYh409ne3l0OIRhzYG2rfCtOSngKi3RkqHnqx81o58WpBXWOJaf4GFojRU-QbXGhRDBCCnk7Mk_ZME-Pp_bn1qwY8pyVEPodc-pbSR-oR8ef3TfM8InHbWaBoZQ.jpg",
-      "posted_at": "2026-12-27T11:16:13+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-27T11:20:49.559Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T11:20:52.571Z",
-          "price": 1177.4
         }
       ]
     }
