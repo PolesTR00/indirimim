@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T17:11:21.157Z",
+  "updated_at": "2026-12-29T17:12:57.733Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Baristina Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 7300.65,
+      "image_url": "https://cdn4.telesco.pe/file/TUg5FWO24rrrsd8GXLX-O-ZpX46kwJiqP6xkXvDBXcsYqmjHWOOvvAilS7v6Um-TrhYRukLWBUYEMqAy-kivV23rAnxUnBtvTC5vGsV2yRlLQwvmFUJXs_OCwvktBogbCm2e77i6GAYeTiqdcPrSaR7kZhdP0sHRFcYS135fFEt7pXzgKuh-rk5N4xCYmIo6cX4KS03QEPTI4syLjnLeYU3Hmm-P15RFA-gV0vLpR9MUi_eiSjTi8DZlFr8qd0-zq4ZlII5DzfldS2Z868LnO46gOnSZYeG3DSICbu_RwrDjqb8YVh8lKtnCO-SqUAwqFWHkYePxrZlKbH2iEBSKjQ.jpg",
+      "posted_at": "2026-12-29T17:12:02+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T17:12:54.714Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T17:12:57.728Z",
+          "price": 7300.65
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Baby Me Bebek Çamaşır Leke Çıkarıcı 1500 ml",
@@ -3420,23 +3437,6 @@
           "price": 32999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Badem Ezmeli Hi Protein Bar 45gr X 12 Adet",
-      "url": "https://www.amazon.com.tr/dp/B0BR6472JC?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 259,
-      "image_url": "https://cdn4.telesco.pe/file/WcsruD1i7-jRAIieLOWQl-YT3wQ7tIHHhhegL10n32nqIsDP_NFrJGbvY2GXn3CLxiFJ2MkNUUnNcPXCqBkEvE-8WAFaOtN9M5CkNBvO9iJM3b66yVzCBSFb_p9UONmvbz57WQiKBp87XSJRUgT-dfeKDOX4wXE37I535ZTd4sFjlcq1JaHFI3Kf7fzvLSmhDZr3Rg7Fzg5xyZDG74-YvqxUoOYi1A6v0I9z99-GHpsAtuZzjJN8ltiDXcE8ZMD_NHy_KTJ2p6-dzZYbEruHJgbeb22IXAwJTnRCapfXnu8Nqh-Lsb9JuZFKGw4_C1f9WExt5uUTwsNLHk4eniAQ_g.jpg",
-      "posted_at": "2026-12-26T10:40:57+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-28T06:50:44.560Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T06:50:50.911Z",
-          "price": 259
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:11:18.139Z"
+      "added_at": "2026-12-29T17:12:54.714Z"
     }
   ]
 }
