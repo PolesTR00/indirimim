@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T06:35:45.812Z",
+  "updated_at": "2026-12-29T06:40:53.578Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KARACA Talia Fine Cream 60 Parça 12 Kişilik Yemek…",
+      "url": "https://www.amazon.com.tr/dp/B07PXFK79K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 17999,
+      "image_url": "https://cdn4.telesco.pe/file/UPP2RpK2S4KA4-vn80zW_1xQJwzKULF0Q2vJlCloPhztZLmWeP2L2imC1KIp2zl3rwe3p7zChvIYtB-faypiEFdNgq6urdQeSsZ7JL_3ybNbVu-0RDscfpAanm7k6Sx8iySDJX-Zgx1SLkWXCN9m-tsNaJUBkz4skvzND1l0u-I2E6kp57V6WMg2tmuCF-9ltq29245jndlhXFCNUlcOH4WlxvG5_EfDni3B4nTZY03tRTv_ep-VBtVElQOWcH_Hg7X0fFWvnOjI6l119LCH46v-GzFFfbsbmg5qYUJGkWjgIoPIoexrOeJtDERdygRG2reWfXQPsHEovjAbOy9Asw.jpg",
+      "posted_at": "2026-12-29T06:39:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T06:40:50.561Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T06:40:53.573Z",
+          "price": 17999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung 65 inç OLED S90F 4K Vision AI Smart TV",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-27T10:17:49.050Z",
           "price": 236
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 66W USB-A to USB Type-C Silikon Hızlı Şarj ve Data…",
-      "url": "https://www.amazon.com.tr/dp/B0DQQBPFRT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 115,
-      "image_url": "https://cdn4.telesco.pe/file/Q59h-mTVwvThVyGJAXXYP90AbpHu19J0OaoWZjcLJ2EOnFT8Fr0dxiTXYUnH6n8uQlGKnFtj3d8CSOLeufae55S2A0yIHVc3FVW7gbcgdeWS1R1zj1dSWTFXcvTnKMORZPw6Z9uzOjoaWxGAPmePpcp4YNW7JaxbWXDSV4STjI2pXKHC8Lp4G7EBZgyunZKPX-U5oFAE1rETYiJP5-h0vPnd-b4iNoq_HhrOMk1WLXiPVQ6vtPOgfL0xsRxsr6_QXET1c4ibHo8E3CDjiVYBzgh5ISLKUMCxeDU_9r082zNUrKMmVBRsDw8lLRuaLNN2hBgFdxen9QSptkgMVKQ6zQ.jpg",
-      "posted_at": "2026-12-25T22:36:55+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-27T10:05:41.449Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:05:47.858Z",
-          "price": 115
         }
       ]
     }
