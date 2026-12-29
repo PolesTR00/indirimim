@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T20:28:03.028Z",
+  "updated_at": "2026-12-29T20:31:10.663Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Seçili Fellaslarda ₺500'ye 20% İndirim",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2NMO6Y5O0MMXL?tag=ozelfirsat-38063-21",
+      "price": 500,
+      "image_url": "https://cdn4.telesco.pe/file/uKKZjAVtKqDxu3HJtciBLWQTVqhbnBkpsBA4RkkxCsxDvDU3YNXYAt3DA9zXc6X_xAAprQzlC8mj2eE2L7gZeeMG3oCgYLKYb9jw35vpB_Cel-apriwxNCFt6VZ2e-3pp2z_pStE43wxBTQhRVPxpVa0bC4tLHYKvRFhI7kUP2EMi6XNuvlIyHV2iyxQN4LDunnPYAAcjsg0d2RXKIDHLbrdkhAmM6gcj0TDgctTZcsea3CS1Szugk8me1tYmxSsc9lBJ2jLfnHb6IOXlPVA_mx9uFemU9WTIzYnKBt336UGygj-SDUden7QurMW8XLHu1YX8GORP5jkDfc70gsnYw.jpg",
+      "posted_at": "2026-12-29T20:29:00+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T20:31:04.381Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T20:31:10.655Z",
+          "price": 500
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fellas Vegan Protein Bar",
@@ -3412,23 +3429,6 @@
           "price": 11219
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Antebella Badem 200 g + Kaju 200 g + Fındık Kreması…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228114303-8f36f98d",
-      "price": 433,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228114303-8f36f98d-k.jpg",
-      "posted_at": "2026-12-28T11:43:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T08:45:44.438Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:45:54.484Z",
-          "price": 433
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3454,7 +3454,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T20:28:00.005Z"
+      "added_at": "2026-12-29T20:31:07.642Z"
     }
   ]
 }
