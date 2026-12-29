@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T21:05:55.698Z",
+  "updated_at": "2026-12-29T21:10:55.413Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Under Armour W Court 96 Kadın Sneaker Ayakkabı…",
+      "url": "https://www.amazon.com.tr/dp/B0DKKJ395L?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1272,
+      "image_url": "https://cdn4.telesco.pe/file/EruI4WY_fW6a8TeY29qOy36LxW465Te8nk-rL4MXJe-Ig93K8QScRTNeVhbcLWuBpb7sLmc6j1zH-AIgy8FOvluT_MSargbVUtJC_LTbfnuGZBMndYFsK10rr6svR8T5LLVwf3p1rVUGQMfwQQcioFlqe07-n4KOzSdDd4nl9Jzuffylok_ebsapMhA4xlLelMzxzrlS79KeSuq5YolsnO4pDJAyFVIyufTsrNOF_8OPSvUofZGW8jYGJikmgLDg0S3OixK3ByLTY7Xqb8QWoOOYrhsmI_U3gyS-J3pG7yy7M95_OQ_cDdYJVe63bvKbm6AhkNqAS9S8uNY8bY173A.jpg",
+      "posted_at": "2026-12-29T21:08:52+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-29T21:10:49.126Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T21:10:55.405Z",
+          "price": 1272
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour Kadın UA Rogue 5 Koşu Ayakkabıları kadın…",
@@ -3412,23 +3429,6 @@
           "price": 5609
         }
       ]
-    },
-    {
-      "store": "firsatz",
-      "title": "THRUSTMASTER T128-X SIMTASK PACK EU",
-      "url": "https://www.vatanbilgisayar.com/thrustmaster-t128-x-simtask-pack-eu.html",
-      "price": 11219,
-      "image_url": "https://cdn4.telesco.pe/file/vnFh3y_AFNVCfnbaVcJ-k8OfTbB7Xlla3tvLhYOGW3p9AC7jN9kNNajvmVFmyKpTLa3SL0pWgG-OhB0TbX3wiBhZjQ-z8I8F-Miozvnvx-dj0ODccfxmdyJ_y-lOZjFyl-GD19wGnC8znfWTpjlv0n_GA3RhfoG1YhPJSKNuuDnmv77R6Z3q_bB2f4GMRx9PyFAE23Kgpb2H-7NWIi2vM4yns31e_o3oeekzBrLow_ZSoxGcAdhe-UtAErvTzbi2PMGyd7M8LYgAgfJoXK4JV1p3pGPwIOqnF6bj8qbI9o_Q2h2nGI3badiQy05hV4I_GfVqZeXXN5BSsMRCtpODZg.jpg",
-      "posted_at": "2026-12-28T08:42:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T08:45:51.469Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T08:45:54.484Z",
-          "price": 11219
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3454,7 +3454,7 @@
       "text": "Amazon'da 2.000 TL'ye 400 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-29T21:05:52.681Z"
+      "added_at": "2026-12-29T21:10:52.389Z"
     }
   ]
 }
