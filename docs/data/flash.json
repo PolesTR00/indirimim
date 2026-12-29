@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T05:31:05.276Z",
+  "updated_at": "2026-12-29T05:33:14.366Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Çokokrem Kakaolu Fındık Kreması",
+      "url": "https://www.amazon.com.tr/dp/B0827D976N?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 207.87,
+      "image_url": "https://cdn4.telesco.pe/file/OgUtm1koQ4yTMg-SFErIf_SNnpCnCItXimAp0TRFoXAffiaYTk1opXO74S_Ohc-Nv0q_SmbuuexkjxY-mxMmbLDIiR0Yw_rX-W6JAL_80W7twhA7eclNy3weCBVu6Mo31qNtqAzB7s6lQFrkVCdvHdUVcMifUWRjiWRyrW5I5-hl95P1vF73YxPoqqJNzw5zgZhLfLn4Lb8XmACmlXOUxlXWnMaPAAJrC9NdFaLhWxuwErcVYytFVMkefnI0rihCYwmXOkGGUZFJ8uAThs1aReE0b1ZbcFtc5Xcf3XMTOlHpj3PGQp4RW250b8MLmPq4QnCG0QYaAZoeiEBi9JArug.jpg",
+      "posted_at": "2026-12-29T05:30:53+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T05:33:11.348Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T05:33:14.360Z",
+          "price": 207.87
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lion Monroe Saf Bambu 4 Mevsim 6'lı Çorap Premium",
@@ -3422,23 +3439,6 @@
         {
           "at": "2026-12-27T10:03:30.043Z",
           "price": 148
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bargello 50 Ml Edp Parfüm",
-      "url": "https://yakaladin.com/firsat.php?id=20261227130009-8545a3b9",
-      "price": 200,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227130009-8545a3b9-k.jpg",
-      "posted_at": "2026-12-27T13:00:09+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T10:03:19.880Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T10:03:30.043Z",
-          "price": 200
         }
       ]
     }
