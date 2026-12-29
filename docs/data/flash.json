@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-29T13:20:52.723Z",
+  "updated_at": "2026-12-29T13:25:44.228Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Merrell PACE M Haki Erkek Polo Tshirt Haki L",
+      "url": "https://www.amazon.com.tr/dp/B0DJ44GQ8H?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 450,
+      "image_url": "https://cdn4.telesco.pe/file/h3x4lKCQdalAVz6dYD_jgO-aWsgKCEW0ryP4BFTzYWqfhZxwsxD-QL4psXjeGOyuSB9FoallAn2Kn0TDaYg0yzVmv4WY3fyEmYxiSUVc1c_s0diVF5k9GegPaoZcXI2lP_uHtU58iu89mSJkqJ9Aa6jLO-5Uc70u6dfNxFa2lmvdS_MdSNp25VIqzmb3n5riGkQT2jblVizNf_Bn_Nd_xIqBBctmr5CbK1vnk6XPoBubJFxGVDOWEN1iKMYJVMzq-zf5c4I_qbs5qMkXXH2T8kFaJ9CF3vUniXo4XqUG476RBYBdWorvFz7ZL0pF7Z-WH0I_npBBHxicL-t9mwHUXA.jpg",
+      "posted_at": "2026-12-29T13:21:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-29T13:25:41.210Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-29T13:25:44.222Z",
+          "price": 450
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MERRELL SENSE Sweatshirt Kadın",
@@ -3419,23 +3436,6 @@
         {
           "at": "2026-12-27T18:25:42.210Z",
           "price": 135
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Home 100'lü Esnek Lastikli Yemek Koruma Bonesi Gıda…",
-      "url": "https://yakaladin.com/firsat.php?id=20261227212124-ce4761cb",
-      "price": 29,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261227212124-ce4761cb-k.jpg",
-      "posted_at": "2026-12-27T21:21:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-27T18:25:32.081Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-27T18:25:42.210Z",
-          "price": 29
         }
       ]
     }
