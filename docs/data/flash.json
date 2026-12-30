@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T09:45:55.255Z",
+  "updated_at": "2026-12-30T09:50:53.837Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Okey Keşfet 45'Li Prezervatif",
+      "url": "https://yakaladin.com/firsat.php?id=20261230124838-6c6f2ac2",
+      "price": 327,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230124838-6c6f2ac2-k.jpg",
+      "posted_at": "2026-12-30T12:48:38+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T09:50:43.582Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T09:50:53.829Z",
+          "price": 327
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
@@ -3411,23 +3428,6 @@
           "price": 1178.58
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Bella Maison Grace Dekoratif Yastık Kılıfı Yeşil",
-      "url": "https://ty.gl/2504ar1900h5q",
-      "price": 199.99,
-      "image_url": "https://cdn4.telesco.pe/file/bm9-1POV_2V31H8so9lZ7Gwxg6TGpLj7wAiTQyGuF4OIgkm2AeYJeEIiX93wlnSV9iu_gaRXV6uqYGYHaI38b9eUQyYf96xYzut8IIFVasE8K8pdEq9iTtTw5E7LaUKxxjUPsjtKoUHaAUw3Fel3rZF4gRvxLgYRgKiq6QpQh5PclJ4m2pAalhxX8RGiEi11J9JPQojWgh48ReqboFMaV6ue3BuQOLdkrxrdswKd4j7js-iiV_o6mDr-3kR3gzssmzOD8IGYQ3eVab1fnjmijvruu_Mw0WeIUrmJJQDxWiuYHKpAYCpTYTq7DpPX3-7cCNCuhJzpQkWJR46O1_PG7Q.jpg",
-      "posted_at": "2026-12-28T13:32:36+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T13:35:42.879Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T13:35:45.894Z",
-          "price": 199.99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T09:45:48.972Z"
+      "added_at": "2026-12-30T09:50:47.518Z"
     }
   ]
 }
