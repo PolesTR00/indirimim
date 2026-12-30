@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-30T18:05:43.638Z",
+  "updated_at": "2026-12-30T18:10:56.845Z",
   "deals": [
+    {
+      "store": "Teknosa",
+      "title": "Dyson HushJet Kompakt Hava Temizleyici HJ10",
+      "url": "https://app.hb.biz/EYFQDt7ltHan",
+      "price": 12999,
+      "image_url": "https://cdn4.telesco.pe/file/DZ26_SKPx9-Wc3EfuCzgIkuINGH8s4rZ6i0ympL34vRhbrYlMNIu_NLLjjVW0RIMV3TLsVHi0HBwgODMsYu-PHANN_THIptK14RVuXcWKR6MAfxS4N5SJj67QTT_4EwHWjhhZ06CsEuK1fhaYXZz-JtHEQkzsj6itaYQUMPWnLfmqFgDLdQxxlU7eNNtk-HXPbXTCDcaP6NHNr6kdzwwrz0tJ-SIpwwdS-UvLiDfoTbeVtz4456AZRfQBOv-Oovcf40td2WZL4cbzYmWtn_jr0fbJxgDbreXvJt7-WIr7VkpDpV4Qq2mMQzs1GEw5H429FDEwreVt_enmJazzJihsQ.jpg",
+      "posted_at": "2026-12-30T18:05:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T18:10:53.823Z",
+      "coupon": {
+        "code": "DYSON2000",
+        "text": "kullanın Hepsiburada (Satıcı : Dyson Türkiye) Tanıtım"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T18:10:56.837Z",
+          "price": 12999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson V8 Cyclone Kablosuz Süpürge",
+      "url": "https://app.hb.biz/2rK9LmXs3Q6r",
+      "price": 11999,
+      "image_url": "https://cdn4.telesco.pe/file/MkuplMtKxfu-3MjUhaVoAb30QHxE-lHGsPgMRIbO2umnE5xJFQf478l8pfXYlhfvfxXD5UJPMpzY1K22VRCD8wkpjmuqLcoh0dsTWCdl8sw-9es3DeElI5grQe4Lz9yHRM4dqBmcEgE27jRGV2B7IY9PcMX17cgp1K--jnwmuo7LJPEjwErNG-1-i_Nifk5p71M-263Rhr57pJWE0JNlXY20jH4cOG5FHjXGO2ZCWognzZpxP-wkhF0sf3fCsHxRomDv8eSE9uVpT-5ruE75DC0-SblWdaeF9f3txy6weJF8YPCgvQtdOdafKeU5EXjsmcaJMjr0P60L0oEyRdnaKA.jpg",
+      "posted_at": "2026-12-30T18:07:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T18:10:53.823Z",
+      "coupon": {
+        "code": "DYSON2000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T18:10:56.837Z",
+          "price": 11999
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Dyson Airsmooth Saç Şekillendirme Fırçası",
+      "url": "https://app.hb.biz/IAXx7uUMZHQO",
+      "price": 10999,
+      "image_url": "https://cdn4.telesco.pe/file/iEkxO_m7PhUmjVVplqgqpY53xDR6pw8-Ct8C9Y3wQg5TCbgX01VKqjVz3WI0BUEG_wZHAPH72Q0oa0U0PPNn3mtUu8b5b0qADm4w_tPf6MvCCLEl6HwXwVA00P0T1_udLQPxQudsKYnPANqr3QUucJDvvNu3Ya0ViJoHETWeHdjw7iIUcKD9oaW6KPx7agWCvQPveuTMmJ2cTRoGUbr8MjVGK6XyDCqKZMrrZ4l9JpDTkXJiwF1kGtGw7-_Eo7CIxOfkET4PucjsPpmQpDDZY08pz-U00tBDCUlWsWhIJ1HbwrSzrO9wrnJXjf_zXF8UJc7al52nUo_9vM2L9vLz7w.jpg",
+      "posted_at": "2026-12-30T18:08:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T18:10:53.823Z",
+      "coupon": {
+        "code": "DYSON2000",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T18:10:56.837Z",
+          "price": 10999
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Anker PowerPort III Hızlı Şarj Cihazı",
@@ -2507,9 +2567,9 @@
       "store": "Amazon",
       "title": "Philips Baristina Espresso Makinesi",
       "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 7300.65,
-      "image_url": "https://cdn4.telesco.pe/file/TUg5FWO24rrrsd8GXLX-O-ZpX46kwJiqP6xkXvDBXcsYqmjHWOOvvAilS7v6Um-TrhYRukLWBUYEMqAy-kivV23rAnxUnBtvTC5vGsV2yRlLQwvmFUJXs_OCwvktBogbCm2e77i6GAYeTiqdcPrSaR7kZhdP0sHRFcYS135fFEt7pXzgKuh-rk5N4xCYmIo6cX4KS03QEPTI4syLjnLeYU3Hmm-P15RFA-gV0vLpR9MUi_eiSjTi8DZlFr8qd0-zq4ZlII5DzfldS2Z868LnO46gOnSZYeG3DSICbu_RwrDjqb8YVh8lKtnCO-SqUAwqFWHkYePxrZlKbH2iEBSKjQ.jpg",
-      "posted_at": "2026-12-29T17:12:02+00:00",
+      "price": 7258.15,
+      "image_url": "https://cdn4.telesco.pe/file/LdOJoEu1kbCPYsPNb4YRYk1bHrV5qAwh1opvZEzzVfiMBlpOoCpM-HMYUGVPrFej1JrKFPr_gWaWfvS2e0YDSHYpCvHHltr_TDLr-dexk7-NVJ1R7sL4NVRyhK2hcOkjr-zp7FaKC2BPZPaSKM7imb0m5W9B5Y5nOWB7NAxN-4sSDxQsqYGz2AT6X-A5qSl-O8FznN1ZYKczf3cJiZRDgtl_2_OUVSm0uljMyXaekQah68E9OA_qMcY-zd3brr5gNvVOwPtLQJK6p0AIF1T9xgjafnnkEV_RbGJcbR2LR7AlXQWpdc5QH2DD6SNz6HHNSvYJ3vyZkWxXlrXLHMuqWg.jpg",
+      "posted_at": "2026-12-30T18:06:17+00:00",
       "source": "telegram:firsatz",
       "added_at": "2026-12-29T17:12:54.714Z",
       "coupon": null,
@@ -2517,6 +2577,10 @@
         {
           "at": "2026-12-29T17:12:57.728Z",
           "price": 7300.65
+        },
+        {
+          "at": "2026-12-30T18:10:56.837Z",
+          "price": 7258.15
         }
       ]
     },
@@ -3366,60 +3430,6 @@
           "price": 607.11
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Sparkling Tropikal Aromalı Gazlı İçecek…",
-      "url": "https://www.amazon.com.tr/dp/B0H41R7BL1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 33.33,
-      "image_url": "https://cdn4.telesco.pe/file/BI1HAjrFlsn6QQmkP20ORjqA9SqGePjUMObjggm0pLwVQVDXzVg3bsMAWtOhq7EyJPVAh1XhRXwBiDpWMk_LQzc9vXzOVoZHYUv97EPyPdVH7M3vATt3P6JxaTc10MtRfHhHE4OxnbkXJEvanRmauyAGdDGtdEi1l3Q6Cvwt8uCbQuo4deZFaa2bcMs04hoSMgKBV-7AxR-P239modU7Jdvdt8v_sdedH0z_RLWtBSwnRF0ay9ERIXqiiwziZiVVp405dYZZBZy_dFLe4JpDpOYil1-zbL73jWiGBkTiLoFP14-NBFlGd_8L68nGvnZXTQHtLyUBWZSMufBm-N1M7Q.jpg",
-      "posted_at": "2026-12-29T08:29:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:35:42.573Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:35:45.589Z",
-          "price": 33.33
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
-      "url": "https://app.hb.biz/F4JQ2U2JiBnl",
-      "price": 240,
-      "image_url": "https://cdn4.telesco.pe/file/g-p6LsXV8ECgjCmZqeJ6amkmQd3khylfSh934aXGzbHjQwk-me-sySVupkh6F-t4pjOLwMNA5fVeDb76yAB81rmY4ob23C2b4bK3_Kr6AJFtnR31wCy6YhFaLAlRCmya3LvidyTBUWsJDCc-5WU6S5BHD3Zfcp-Wny2x7_Gpk804ZhIaYAeKSczbLc5QuwxeytImNgbfLsoCuxtvIHl6_EUNaWCLjhMoGeKwFqpY1HG2frr_Ji3u6F6UWm_Vk3zXBm6N_lyMsHBwNr4_AkytGw2w5CEvOxaauBhYVvHFAUly6jgRRQZbJRe2Wkkn13lPbSXUfVA5RWI1006MD-aiKQ.jpg",
-      "posted_at": "2026-12-29T08:34:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:35:42.573Z",
-      "coupon": {
-        "code": "YILDIZ350",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-29T08:35:45.589Z",
-          "price": 240
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Rüzgar Geçirmez Taşınabilir…",
-      "url": "https://yakaladin.com/firsat.php?id=20261229112840-978f3928",
-      "price": 528,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229112840-978f3928-k.jpg",
-      "posted_at": "2026-12-29T11:28:40+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T08:35:35.505Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:35:45.589Z",
-          "price": 528
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3445,7 +3455,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:05:37.370Z"
+      "added_at": "2026-12-30T18:10:50.583Z"
     },
     {
       "store": "Amazon",
@@ -3469,7 +3479,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:05:37.370Z"
+      "added_at": "2026-12-30T18:10:50.583Z"
     },
     {
       "store": "amazonozel",
@@ -3477,7 +3487,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:05:37.370Z"
+      "added_at": "2026-12-30T18:10:50.583Z"
     }
   ]
 }
