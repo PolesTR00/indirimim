@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T07:15:51.764Z",
+  "updated_at": "2026-12-30T07:20:55.658Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Özkan 0702 10'lu Paket Erkek Çocuk %100 Pamuklu Süprem…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230102039-bc841c9b",
+      "price": 66,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230102039-bc841c9b-k.jpg",
+      "posted_at": "2026-12-30T10:20:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T07:20:45.433Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T07:20:55.650Z",
+          "price": 66
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Philips OneUp 3000 Serisi Elektrikli Mop",
+      "url": "https://yakaladin.com/firsat.php?id=20261230101610-2ca8da93",
+      "price": 3099,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230101610-2ca8da93-k.jpg",
+      "posted_at": "2026-12-30T10:16:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T07:20:45.433Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T07:20:55.650Z",
+          "price": 3099
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "MODA ÜRÜNLERİNDE DEVAM EDEN KODLAR",
@@ -3403,40 +3437,6 @@
           "price": 91.06
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nish Filtre Kahve El Salvador 250 Gr",
-      "url": "https://www.amazon.com.tr/dp/B0BT25PW4X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 231.48,
-      "image_url": "https://cdn4.telesco.pe/file/JPAik240JaNU-Pj5cyUBJRPj2NL6L-U-Lo8SScifea_6L57qtVXVInxkVEjzzvSzYjnwsPRNR83DLvURWCgkzKbd0PRP-qGVLPEBhEU1aT0Zt7TpAlV8TKSjOkH_wdyFAs6fzN5YZ3MJjkfWHCW5qMJGWeDU-AEUHMI68j-H6rwFKb_U1OX4rOmisxGuDeiloetExCXDFLwplWCJXynb6lYZUBqfgZJceDqlu84VfVLig5RO5_ZB4RTOI1CpWte9dpiar7kzqLvSmiwi-C_xF2kbVNahg23WIMZJg6DPdPJEZltAbBwKxzdEuhKxtWZxMyCE14jDoEG_bnm8UfTEAw.jpg",
-      "posted_at": "2026-12-28T12:03:24+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T12:05:47.379Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T12:05:50.394Z",
-          "price": 231.48
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung Galaxy Tab S10 Lite",
-      "url": "https://www.amazon.com.tr/dp/B0FQJ5FKW6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 12007.52,
-      "image_url": "https://cdn4.telesco.pe/file/Og6uSSkDFr5MRGg0OB1Lk6TZpUSkbdU6GONGqIl0Bk1VmmfmEIkPgFQFL8y0Ryn4iORT4bt8mM0viFuMBWx-egDuk1GyefOB638ZjcTc7vV1BjORFq5EInkVGaPxqSzijrELVv0tdDWQIsf_rkXbZ6kSWTdEUGmVEvZ7Wz9FNrLM6QxHXMyNZCra3PSv1NCXxnYKMZf4IWUhBSg1ZRmHoeoBX4VgbdXuBYalplcal2QjFJrWX2O_kFA7QDwnVYLiHc9b_hqVNGpdZ519TlH9jVyQA3uK4nOSCabDnr9ZQd6Vo9SPVmZdkG0ePjvnQDWhAjhkouc5d0hQOkEv4uablA.jpg",
-      "posted_at": "2026-12-28T12:04:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T12:05:47.379Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T12:05:50.394Z",
-          "price": 12007.52
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T07:15:45.513Z"
+      "added_at": "2026-12-30T07:20:49.371Z"
     }
   ]
 }
