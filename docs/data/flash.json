@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T10:05:43.540Z",
+  "updated_at": "2026-12-30T10:11:01.512Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pure Baby Pure Wipes Islak Havlu 24x50",
+      "url": "https://yakaladin.com/firsat.php?id=20261230130917-d5cac785",
+      "price": 324,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230130917-d5cac785-k.jpg",
+      "posted_at": "2026-12-30T13:09:17+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T10:10:51.565Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T10:11:01.506Z",
+          "price": 324
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Premiere EDP Kalıcı Koku…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230130647-91b5940a",
+      "price": 609,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230130647-91b5940a-k.jpg",
+      "posted_at": "2026-12-30T13:06:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T10:10:51.565Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T10:11:01.506Z",
+          "price": 609
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Juo 60W USB Type-C to Type-C Silikon Hızlı Şarj ve…",
@@ -3394,40 +3428,6 @@
           "price": 898.58
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dimes Cool Ekşi Yeşil Elma 0.31L",
-      "url": "https://www.amazon.com.tr/dp/B0H517JNJQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 37.5,
-      "image_url": "https://cdn4.telesco.pe/file/WEjB5HJGsfpfgAki-8ZBvWGZ220P9tKgktdPJOYz_-_744rlCso36trdegZh77KGQFjMi5-h3faFMhrq5pZA4ZWfS1QJ1hfUQAT2GPKF02QVwD8U_nebPijkPcKNbsv5odqvJ6D3B41WuDzKVuSriPsiYhStdQl3gnMaAfDFIh2Qo4FOD_LlbKHaAUF94OppPL0jBjqVEntid_hcHP8JKiMhbyQF4CrbLhZ1-AcCvK4OlQJHmqHrful6l3Tf12S6kEr_d8noVNswkzSOk8OiRSY-yuul6Gi2Fe2KRqTqi-290HXeqFp_KT_XH77yd0yxvX3SHrTJiSfFyaJ4A4Q32w.jpg",
-      "posted_at": "2026-12-28T14:35:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T14:35:41.781Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T14:35:44.792Z",
-          "price": 37.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 12W 2.4A USB-A to Lightning iPhone iPad ile Uyumlu…",
-      "url": "https://www.amazon.com.tr/dp/B0DQQ8BHK4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 104,
-      "image_url": "https://cdn4.telesco.pe/file/N-aaXHrU6ySioMuy7uWeNU3KKvHnjKm0XkGWubJt1AQ29j8He_A1GWCm1Vdlw8AAiyAcVzzTSYM6ebjHPMnDf5sIzhkpwimlLCX189epvovskZP2IUF-7dO8GVrwQaFXlylWLXksARgtF1s81Iml4fEzfS5LCAjct81RHKPxzQWlW8BQ_wYL2hbsvnX1gDDUTdvuk4KYxp74XGVxqv-5IHabWjC8wf0hDtEsL3AMfBBM2KbNTCQ-Tm1xmqknFK4BaOiJcu1ydjfXcvP0LzW7uhqqVcY-Nyx6sE2qjJ5mQs50O8uCyieIkT_CEk9-QZ8-c2RJLd6ZO0KeqcB0ne_AOg.jpg",
-      "posted_at": "2026-12-28T14:26:00+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T14:31:13.344Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T14:31:16.357Z",
-          "price": 104
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T10:05:37.319Z"
+      "added_at": "2026-12-30T10:10:55.253Z"
     }
   ]
 }
