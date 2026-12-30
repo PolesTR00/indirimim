@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T09:25:44.531Z",
+  "updated_at": "2026-12-30T09:31:08.136Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2QT Vakumlu Termos 1.9 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0DKFNVVB5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1539.3,
+      "image_url": "https://cdn4.telesco.pe/file/eZwc-vJWyLj8glvoyTugodcZ0kh4_hAeEx1ZXY6Czv6RUy_ZwO5A4rRS0nup4AzpDaQobBor0E9vNUVER4Gy9VpfSF3aOtHc4F_EdwTXExCyhR08i9J_DEKzbtiQPHIoIKBqizncGZe3YQq0OAGF9fV4tAYvzgUpU-cjaifp4KuCWL7x-f-TjWePGH7V2A5zOxPN82e8WKd0S8zmGVA6Y3yk0K8di-t3DUxdhuS2vlGuQMHlUSnuEEqRQom0FXe97FXcx4MylN_jv5Cu5yCQNR9q2YQTCKoi3NjcPQy1bumeHYuhA1l-NxYBFjAnF0G8bF8uYev5DIKF1bRaz5oUVw.jpg",
+      "posted_at": "2026-12-30T09:27:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T09:31:05.114Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T09:31:08.128Z",
+          "price": 1539.3
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé Nesquik Duo Sütlü Kakaolu Tahıl Gevreği 310g",
@@ -3411,23 +3428,6 @@
           "price": 199.99
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "SteelSeries Arctis Nova 1",
-      "url": "https://www.amazon.com.tr/dp/B0B7X8392G?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1424.05,
-      "image_url": "https://cdn4.telesco.pe/file/t1ufB00bQ3VnsOMmMKxezo7EVOYNuvoUruzu6jLlban5y6tbMomnQDPJMe-tBbm-fAyhQuNHo0mtqDMuBKfNdhcAewlPRQEQ3BA5oq9U3rrRqQ1BIEPCK9-9ou2vuSJbOecWUbYYVtd03ME4nq4noWOtk86fXdZVjjshxDxJ-dbxAEkj3QeR2Aj05GquFui_EhhLPPiIiWLdygia0NqNpOpif6hSrSwpx8x4pSDIwcva4abdHvdRlaQjdAoRh_zx9TEEc1QSI9DH7Iqc_56u3YTFgARANjYxBslB1MShJOKo2OEDX1Oz4PyT6WSxcY_5wwx1CSlSQpKuJYZN-D4Qww.jpg",
-      "posted_at": "2026-12-28T13:33:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T13:35:42.879Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T13:35:45.894Z",
-          "price": 1424.05
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T09:25:38.301Z"
+      "added_at": "2026-12-30T09:31:01.869Z"
     }
   ]
 }
