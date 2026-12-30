@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T14:20:53.987Z",
+  "updated_at": "2026-12-30T14:25:47.582Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Yui WINC24 Pro Plus Cam Silme Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0DX3L99G5?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1149.52,
+      "image_url": "https://cdn4.telesco.pe/file/e2UAMnwU38MGCcWRfykrFZowLMAUDX0se-92H6dmyt7F2-r7Ub85zS720YCw73sW9dOA01VIl2srlE_b8SRxJgsWN2Jn651-7OsCGKy8bFpWExuTjWUcyaeqrMYcXpEICMucflxJ0yMzfJNkuSKCZl6p7Qf-qIDwZubOH25R3nIEwhwykFgdKe6LHgh2_l1w_6J-bo3nRk3EGIGMjLc2bwlTFkC6CimKP4yJ7ZNEEKcREqfVYTd4XoF1WUv5IMnji8mam3jOxzA35S7sSrIhVoOdh4DWJKV6nL18cs-0YJOtQJ2zoOY71id-qWcXBojY2YCDJAd32mzlYPnxEXDwWg.jpg",
+      "posted_at": "2026-12-30T14:24:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T14:25:44.566Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T14:25:47.577Z",
+          "price": 1149.52
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HyperX Cloud III Oyuncu Kulaklığı",
@@ -3405,23 +3422,6 @@
           "price": 3907.32
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Familia Natural Tuvalet Kağıdı 32 Rulo",
-      "url": "https://yakaladin.com/firsat.php?id=20261228224002-0f852116",
-      "price": 214,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228224002-0f852116-k.jpg",
-      "posted_at": "2026-12-28T22:40:02+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T19:43:59.832Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T19:44:13.052Z",
-          "price": 214
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T14:20:47.705Z"
+      "added_at": "2026-12-30T14:25:41.287Z"
     },
     {
       "store": "Amazon",
@@ -3471,7 +3471,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T14:20:50.969Z"
+      "added_at": "2026-12-30T14:25:44.566Z"
     },
     {
       "store": "amazonozel",
@@ -3479,7 +3479,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T14:20:47.705Z"
+      "added_at": "2026-12-30T14:25:41.287Z"
     }
   ]
 }
