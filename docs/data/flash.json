@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T13:15:55.253Z",
+  "updated_at": "2026-12-30T13:20:55.463Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Aula SC580X Lightweight PAW3311 Sensor 10000 DPI…",
+      "url": "https://www.amazon.com.tr/dp/B0FJ8J8WVX?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 709.47,
+      "image_url": "https://cdn4.telesco.pe/file/a-DaxpgSRd1vDXpGSa9Hz_7T0Ncd6dbhA5mzLASEh9Z_Es6TuL4AuGKp8pvkwfV8GWQEoWwYaJvG-p6YJU5agxPM9xwFYvXIxmtjogPNKTTaSH9EaSdCBGemdxHaLcU5hT5mI_vjtdwujFS_RIR2qOIaGHHaV52RBHEfw-yD7Ip5rxXBV6kBQbDiaPUtHfqmcqGb55uo8bYDp8ky8yjDHzYjuzc606vQsRtK26kx7l776jQxK_bmssEjIC8m_dwjr4p1v7kwTe4RoCE3i2As6d0cywazyt4OsmMepEW2-tgfwet-y2qDLdNVgclSiVDwAHTAfdgdqOUNmczuyHIakg.jpg",
+      "posted_at": "2026-12-30T13:19:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:20:52.447Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:20:55.457Z",
+          "price": 709.47
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "4Berry Ss119 900 MI Çelik Termos Bardak Pipetli Kulplu…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230161800-875f6ae4",
+      "price": 499,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230161800-875f6ae4-k.jpg",
+      "posted_at": "2026-12-30T16:18:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T13:20:45.453Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:20:55.457Z",
+          "price": 499
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Gökyüzü Işığı Profesyonel Çizim ve Boyama Için Keçeli…",
@@ -3387,40 +3421,6 @@
           "price": 244
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altinyıldız Classics Unisex 2' li Paket Standart Fit…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228211903-0d859aba",
-      "price": 313,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228211903-0d859aba-k.jpg",
-      "posted_at": "2026-12-28T21:19:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T18:20:45.583Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T18:20:56.210Z",
-          "price": 313
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Bebe Bisküvi",
-      "url": "https://www.amazon.com.tr/dp/B07M7S1QL4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 143.27,
-      "image_url": "https://cdn4.telesco.pe/file/mbxfEYnga2QR_mQuo27bmDMEh9vGg0lTYezT6X6uqn4nMRSsd9gSPhU9NR-gFIWZaJO7soohHSJTyNUtCwEUCJWxAmp22E4dOKgst2kebyilSG4y_hjIS99KNDq35l-h-QJkxW52CdvB3KpNozwmLimlAC-GL6sjXJkznH-HifudQbuo1Fcb1mt2EyscDG_BEfMOM-0rRKiuTfKCih9rfHx7jKMvvqUIVIXMeBTLPTaYVSsn1YD8u0teIIR5FINajdQZNp7vzqHX6CEL7N4T2TuJ9ukbmyRZpPYd93Vx6X2zgkmYOFa9Sw1aJNUgEkbfnxFdIIlaW-N1-ONTgEdrlw.jpg",
-      "posted_at": "2026-12-28T17:21:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T17:26:15.727Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T17:26:18.738Z",
-          "price": 143.27
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3446,7 +3446,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:15:48.940Z"
+      "added_at": "2026-12-30T13:20:49.221Z"
     },
     {
       "store": "Amazon",
@@ -3462,7 +3462,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:15:52.236Z"
+      "added_at": "2026-12-30T13:20:52.447Z"
     }
   ]
 }
