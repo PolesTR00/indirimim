@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T17:16:35.560Z",
+  "updated_at": "2026-12-30T17:20:50.150Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JACK & JONES JPSTKANE JJWASHED CARPENTER DEK LN…",
+      "url": "https://www.amazon.com.tr/dp/B0BRNNX863?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1109,
+      "image_url": "https://cdn4.telesco.pe/file/rYbKqgnKFXJ9UvpMd0kYpBipCKWb8qqu58r1KsLc-TOl8hmlfOKy3qPbq1yptUN8DCTFJLhQq4Z-6FG5PF2lWYlAsMTHTrN8zqCqMoqFJ_VJxymjitoilLWi_hd72E8R4xWC1_l9wgXRh7KrpwFnoK4C8okfQe-jtW_0IIJSZvYccywiF1_9x2XUjsdX-i8_bs7NdxjGoo9kQbsY90FZdV6DLrvc4n8NKwMhpn3fbXnUi-YJ6T3F8Etg6m0mRA0OqCaUVrjsC89uBPJClAGXz_wJWp8-KCPtD50xeuqoQ_NIvow_Dsxz-wAVdlPwa88X5R3atWhkPnaeirgbFCmi9Q.jpg",
+      "posted_at": "2026-12-30T17:18:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T17:20:47.137Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T17:20:50.145Z",
+          "price": 1109
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "HEPSİBURADA TIKLA KAZAN BAŞLADI",
@@ -3403,23 +3420,6 @@
           "price": 206
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips DST8070/80 Azur 8000 Serisi Buharlı Ütü",
-      "url": "https://www.amazon.com.tr/dp/B0H4133887?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 5977.3,
-      "image_url": "https://cdn4.telesco.pe/file/htTQ--gR64QMuMmQ7Oo7spsyTy5iEOrZ1I8_Z1tKhJcGjUueGleKA1Q2Hs1ZjSGraBm_x4BqEevzFcw-6PHo2Uf5kRT3pyItuTDY0VKLXgo-fy2qbjf60iqHbJ48qsM1bh1CnrN5nQm-g1GFsXl4IQSTbna9VFdwnTNnNxE5N3PI9hBu7yypB-VPmaFRe6owIIWFN3eyYxcFuwpMygsWJWlsGWiuEwE6H3296kgP_Fy_5HZZC6GfmfajIVuh2qa5Dso2X9ZxWrNdSbIcyct58pkho1VLUDVGL5Vi7ANjygz2ubKOGETeMUuqaBw7AQo44sXtHxjmUXFlMMdKL3dRbg.jpg",
-      "posted_at": "2026-12-29T08:24:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:25:42.530Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:25:45.543Z",
-          "price": 5977.3
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3445,7 +3445,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T17:16:29.272Z"
+      "added_at": "2026-12-30T17:20:43.816Z"
     },
     {
       "store": "Amazon",
@@ -3469,7 +3469,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T17:16:29.272Z"
+      "added_at": "2026-12-30T17:20:43.816Z"
     },
     {
       "store": "amazonozel",
@@ -3477,7 +3477,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T17:16:29.272Z"
+      "added_at": "2026-12-30T17:20:43.816Z"
     }
   ]
 }
