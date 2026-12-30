@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-30T16:05:46.074Z",
+  "updated_at": "2026-12-30T16:11:16.586Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Tadıbu Yumm Kakaolu Fındık Ezmesi 300 g X 4 Adet",
+      "url": "https://publicis.link/pazarama-38063-a24qish",
+      "price": 442,
+      "image_url": "https://cdn4.telesco.pe/file/nEio-7_EWwICQu69vlzgOJqFdH7t-khY8iKWqwlqeBSGDVCtuGuDE5R7I1X3RFXbVZfa5GVeN1IcEpE8V8XCXeLMAuudAbrr8a-hWCar5IFNVI5J6lfZZBv4gJHLhRJAu9ep7bmkQAFdjNkTdJL4GikH7DakWLTDJjpRbHTIODA-4-7NhnIJW-i-LwcirMpF87dzjJabx2f5rYvO9I8_jXTzHLAANQqk3vYyOMW1ssgEeqidTNpB5iGVntdY94ODlgjkND9AwcZIyredXyLgCyiFtNUJo1zR0rmPOwE4dKJh0tec30K8CQHRcUpaeDSe68ueE6OjeWqzUEdkO3c77w.jpg",
+      "posted_at": "2026-12-30T16:09:43+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T16:11:10.247Z",
+      "coupon": {
+        "code": "SON125",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T16:11:16.581Z",
+          "price": 442
+        }
+      ]
+    },
     {
       "store": "firsatz",
       "title": "Abdurrahman Tatlıcı Tadıbu Parçacıklı Fındık Ezmesi…",
@@ -3405,23 +3425,6 @@
           "price": 453
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Koza İç Giyim Erkek Pamuklu Uzun Kollu Üst Astronot…",
-      "url": "https://yakaladin.com/firsat.php?id=20261229110024-7972b0ee",
-      "price": 453,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229110024-7972b0ee-k.jpg",
-      "posted_at": "2026-12-29T11:00:24+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T08:01:04.875Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:01:15.083Z",
-          "price": 453
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3450,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:05:39.789Z"
+      "added_at": "2026-12-30T16:11:10.247Z"
     },
     {
       "store": "Amazon",
@@ -3471,7 +3474,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T16:05:43.057Z"
+      "added_at": "2026-12-30T16:11:13.570Z"
     },
     {
       "store": "amazonozel",
@@ -3479,7 +3482,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:05:39.789Z"
+      "added_at": "2026-12-30T16:11:10.247Z"
     }
   ]
 }
