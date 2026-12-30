@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-30T13:01:57.822Z",
+  "updated_at": "2026-12-30T13:05:44.091Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KIOXIA EXCERIA PRO G2 1TB NVMe SSD",
+      "url": "https://www.amazon.com.tr/dp/B0GD694BJP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 11356.12,
+      "image_url": "https://cdn4.telesco.pe/file/ZIP901UscBBCT7w9B0XJE4wQ_S5hAw8HaxAhjGNCPHKLMmtGwF5L3o7ljy4c4yobUkaZM26EJ4U_2ia9Tyvfxm3rCYUfsEAhceNk_iZ6SB1hTGVeisI1fqZThitPVVK08f9mSd58yuWQh2-UtJ128NnLre8cYnAIHiAbVIj_Av3Y66WbZP2ByBoWHdB34-hJI78aa2tHyMQcLF5bxdz7aQOeNztnF8gphmvAx5lO333vUX8XAh3ZHZopS4XxRxNcZuRkuF2z_1YksEPaWegAkM6WMr4S0DpViLeKxHiKk0HyLGGC1qNofWgSYFB-ES-7fAgwegUx9VYXt81WXCH4zw.jpg",
+      "posted_at": "2026-12-30T13:02:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:05:41.074Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:05:44.086Z",
+          "price": 11356.12
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS Prime Radeon RX 9070 GRE OC Edition Oyun Grafik…",
+      "url": "https://www.amazon.com.tr/dp/B09BLBG46B?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 40848.96,
+      "image_url": "https://cdn4.telesco.pe/file/kwLE1exU9Jsfq2nI92v8ITZYIqwtOJlfqiw2XMblDtTz_AXQJhfFtn8SdYZYYGIrY4TxNw1cV2Jf6u7KojFDN8wPgdmDBav2RFrHxCPlHNGU0KoYRVzlqWXN3vH7_y0-bnxJM-1OZLe1D8bMYe-jsat4sakMz-qKLkjhfRpL4c7yP3blwH_2xa6xoRYQhXzSxGcM-erGawT2ycfqTDowGToMcFMEAd8om0tU7pdI9i4yaIm7zt55rCeNINE0i_TiZFaNeudT-nu-dGLMfN1l1hhoYF5K2AQMcS7-GL4_3cEILZsfRjuQhq5XMnpU9OiNjl2WiYl54p6Xf3Tu5PVF9w.jpg",
+      "posted_at": "2026-12-30T13:02:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:05:41.074Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:05:44.086Z",
+          "price": 40848.96
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "KIOXIA EXCERIA G3 2 TB NVMe SSD",
+      "url": "https://www.amazon.com.tr/dp/B0G8R1Y2K9?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 14537.85,
+      "image_url": "https://cdn4.telesco.pe/file/LSPyOTnZuyj8sIaaCNgpDyA4HNF3AwoCzQdK22uHtlaCKmjUZTx3F3OVNeZrgdA4EnGMSgjYAJwRAosqfbLYU15b0q5rM7HWqNBGnrWtIGcuVSuDVq4kRv8iF0aipRBJWiWqb0C3V3SSTzW9uM7HEFL_XOEdCTXS0lLPjGMTiAHJ8o-YDGcNHZD9yZ8fS0idwl5blPsjMfJxIHIR5nnjFiVZGmEvJPkECax-wQm_dtoV-m0QTLgEZ0YwROKXjC9lczfpBlu7Ps89N74cn__i7iDJ1xZlPnVLpwK5xmgQhRLtyjKK7up-FKOTlvRjIKhw6Wv5EGOpDcj2Qf33jhkc_g.jpg",
+      "posted_at": "2026-12-30T13:03:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:05:41.074Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:05:44.086Z",
+          "price": 14537.85
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Duracell BASIC AA Alkalin Kalem Pil",
@@ -2153,7 +2204,7 @@
       "title": "MERRELL Pro POLO T-SHIRT Erkek",
       "url": "https://www.amazon.com.tr/dp/B0BZZPPW79?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 570,
-      "image_url": "https://cdn4.telesco.pe/file/qhVQiRK6_0pLtETohNtB5FMeGqFnwZsosEyS-rOV8YUgCZbiuR0yNyyxCnIrT3VNDtkQTnJ5M4ccX2gGMxTrdwmM75l5PFwJx8NfA8LezfhRH-lIvErdWjGcHfjJmcArw1Pytp4HCzJ3ML1p0qsnnOBPnVQGGj36fS0lDo9cMZJh1JzqPhy3bp0LNj0pDZ52ruzAbpZSKR-SKeHie1Mdfj7ubapndFLEPnTqybjL_3j3NUWYKn8J32cTumskN-oB5HC1SSkWjEpY6S4yqD_E80W-de0cW5PILtoCWzsqurhdFHpk1oTj2oAe5wUe3WYHJfd7ywRcf9EAZvymyQZN6w.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Um-kpWjyvn0kqtqXx6LZBQ2MkTcEMdutFhsvGVJEceAGl0_FHtY3C7m1uiQiYhh-nfuZUdAXF90zXF-vJibRh6em3GCBjQuRpvuW9Chc261MZ6IPwyZ5QOKK85f0W_OkCI-qE8j_XUUBPZm90rCrw1WMEc89s_tTbr9U1gw-5Mji3Go4pENiNPRUe6HJQwf8R6P134kJJCHMC8XFgsF0cG64YWV8QSUZymf4Qu8YAmxoPsvUcs9ocFwLV6UI53PliWglJcuGXlJ6qkI6dPynyWTG0pdPDGJoS3GAxsflKeVcd1BOg-Yuz51NYbKvpedc1MePD3kOvb57F60AcGE6Qg.jpg",
       "posted_at": "2026-12-29T13:17:16+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-29T13:20:46.448Z",
@@ -3370,61 +3421,6 @@
           "price": 385
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson Cyclone V10 Submarine Islak ve Kuru Temizleme…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228194239-95c81b7f",
-      "price": 16899,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228194239-95c81b7f-k.jpg",
-      "posted_at": "2026-12-28T19:42:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T16:45:51.684Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T16:46:01.674Z",
-          "price": 16899
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kınık Doğal Maden Suyu 6 x 200 ml",
-      "url": "https://www.amazon.com.tr/dp/B0G25T2H3C?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 38,
-      "image_url": "https://cdn4.telesco.pe/file/C64EvRvmp_aQvhnPoCMHNbYI_SxvyWE72x0ZgeNVVrTDo3KzmcH39KgrveJcVJwM1e1eqLC6KNwxbm6Js7ZKpRXwBQLTwzY694j3GIawbKy5CJbYmXbfgRyQSELVDIQMPZGQbpKuAiEOK_7br05g8wq6ajwuy9PSv9N6tpc6mmgALwb8x6VVfnhBDppKwzOyw-785lPo4nDNIcXTp_DNW_BElC7uDQ6sjQ_0D-cXQFr-r01yHTGP53lj_yHVhm5CgyU31mJpkStuV5d7_HsItIcgfNih2mEG1sKhvMfy_VXfDYafZLwrtD05aURUIuUR-Gf46xbad6U8b8-Z6ilYJA.jpg",
-      "posted_at": "2026-12-28T16:06:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T16:10:53.079Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T16:10:56.093Z",
-          "price": 38
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kınık Doğal Maden Suyu 6 x 200 ml",
-      "url": "https://www.amazon.com.tr/dp/B0G25T2H3C?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39,
-      "image_url": "https://cdn4.telesco.pe/file/pyMzGO8nwhDKN29-1aV8pLRLfxa4kx44ud9igAOR8vuZ1rCMtjGwd7reyuFjrtICS_rGvuARKcRQVdiIsN7c7DbYV4ucii4QEwbKlrb8L6byZGWOaWMTXR2fcnnEdHFtJjklMgrFTOpDOi1eS6yfN8PP6GtoLsYaeawVUs4H11pkNqaLzunF46DuQI5ET-OWJYQ68UhWTwyH5CYZFBKIRPYsneh91pTexpekkxK0u19Sed_2dxmNk-Jp548g5w618dfMn5tlr9KaYmp1Jm08isDIMJWwQPk8zHSqq_JDp0jYyitHH3bU-MaYxg7aK0wkxX0g84QuFPCdYyledqKSVQ.jpg",
-      "posted_at": "2026-12-28T16:00:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-28T16:01:18.021Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T16:01:24.327Z",
-          "price": 38
-        },
-        {
-          "at": "2026-12-28T16:05:49.102Z",
-          "price": 39
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3450,7 +3446,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:01:51.472Z"
+      "added_at": "2026-12-30T13:05:37.806Z"
     },
     {
       "store": "Amazon",
@@ -3458,7 +3454,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:01:54.804Z"
+      "added_at": "2026-12-30T13:05:41.074Z"
     },
     {
       "store": "Hepsiburada",
@@ -3466,7 +3462,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:01:54.804Z"
+      "added_at": "2026-12-30T13:05:41.074Z"
     }
   ]
 }
