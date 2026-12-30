@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-30T14:55:47.475Z",
+  "updated_at": "2026-12-30T15:01:48.964Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé 1927 Çifte Kavrulmuş Fındıklı Gofret",
+      "url": "https://www.amazon.com.tr/dp/B0BYDKQ3DS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 224.17,
+      "image_url": "https://cdn4.telesco.pe/file/cgcZ27V_nT7iHRrskxlCl6Zm9Azukh9w6i5MGEaJXk7Y2h00n4RdJxJRO6Br1O1ELKfjMwxIaFtoGHEerWgEtVk0W9vaFgcaFoPGH0wDEPhRV95z1urakVk_udxLU5L_Ycbjlk8r5yKFYh-85KGQw6wkWOy9jldjQCR1uSF4uG5MWQEULNtibyAsS0zfrKZcnohXhXfvpPFyJ0iHO0J2eU-km8vk0XQRD1Nuz0cKzYKP1fLlFtHBWWhG73jQjpVyeWxnl8-eC8nFwpUMBHeWbN8EO9AYe3KJZTkTjzCOJ5SQLAaycC7nCZrvqo-SxDQhp8nr5qmYlIwD0ldQVYxliQ.jpg",
+      "posted_at": "2026-12-30T14:58:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T15:01:45.946Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T15:01:48.959Z",
+          "price": 224.17
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Damak Ezme Antep Fıstığı Parçalı ve Ezmeli…",
+      "url": "https://www.amazon.com.tr/dp/B0DRGR1MSB?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 87.68,
+      "image_url": "https://cdn4.telesco.pe/file/JtjwY2pmJbjGfTMTI0JcipejLFf9dxwI3hXSKGgdtVFJ5yNW6oNCTEXgpDVXhyHw7-pQrYd3COpQjdpkdgMbJHad-9zQvPJD2DpnGNgFuclTDgD_CgI7eezbJgsVJStOl-lWf8ZOupGPcm3YdphT9iN3PxDbmlWEcQfpuXsTkN7DMFSfPSC25HFzjR11oNWYqqW1raJzZg62GqkO5fDa1v2_lHA9ReVO0f2khSJ4WrcN9fW9P7bPSldLlAD14rcGTTjTKEOjMsoNUmKCv1_4egt3cvUA8gQWsvA_LvJbi1VZPincMnzDPRfeDt7VYGuYHLDNR7FnjOwlqqgY9G_Tfg.jpg",
+      "posted_at": "2026-12-30T14:58:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T15:01:45.946Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T15:01:48.959Z",
+          "price": 87.68
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Nestlé Nesfit Tam Tahıllı Karışık Meyveli Mısır Gevreği",
+      "url": "https://www.amazon.com.tr/dp/B00VE3DUOU?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 134.18,
+      "image_url": "https://cdn4.telesco.pe/file/RuPi-UYqXvmKSos9ZM8kl9-rM2DxaCZFSxvJhihfUai5KBZa-zwbjx0GabMIp7FT5tpSfT8Jr8PqOn89dNXz6d7a4BrDgIDBliz8xEPwBno6x2f21ciQLNUtuN8anhFI0wUoCPWHo0jNauinJn9HPJ7DKcM2mz_Anz5tkwzLilbaNY1hxoFl2LbBUYF6Pw0-E7cxEBHDbSkzAdGYJDW89yAwbzdLNF7quXdlEjLnpR-dGi0OKbGPK6hwnVdki2J1PjCWO2BVLjBiIlpMqYvD3c43QYoQvbABVyJIx5XS-S4_mWcYjT9CBSYXheQE--NG6Cm4W0XdYdmuuQeaTS_PBQ.jpg",
+      "posted_at": "2026-12-30T14:59:49+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T15:01:45.946Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T15:01:48.959Z",
+          "price": 134.18
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Hummel Gregor Kadın Koşu Ayakkabısı Çok Renkli",
@@ -3371,57 +3422,6 @@
           "price": 100
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Aussie Sos Repair & Revive Kuru",
-      "url": "https://app.hb.biz/smOjL516n6lS",
-      "price": 162,
-      "image_url": "https://cdn4.telesco.pe/file/WuZL_6mCCdXlueehwJAbNhKigSok2lAaXHqkbhzkQ5BFPFID-eisyTnG7Xq6EiIkuue9M9dudYjvPKd7-jVsaE8C9sH96NCCe77I45PxMHD25aYZ-bxpbPGdqFXMwkB3O_cuwsRKcf4pO-hS5pRRF3GRb7g0OQm3qpFKF0M5QPVEouwG9HYPW5pWCYa5bO9BaDZwn7IAct7LFUYOc-_PkCQdhQIQQYcXKLy7iuWsqbUAfSOY2cx65i-VVwny-n_slbMXc57VUCw84uaMfKGeE7e4mRDD6EogVNxW81fzcHhTplSpzBQpxYOEOits3TP4ngZkq7nfjrhMIUvHBBpCtQ.jpg",
-      "posted_at": "2026-12-29T06:42:45+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T06:45:54.396Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T06:45:57.409Z",
-          "price": 162
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KARACA Talia Fine Cream 60 Parça 12 Kişilik Yemek…",
-      "url": "https://www.amazon.com.tr/dp/B07PXFK79K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 17999,
-      "image_url": "https://cdn4.telesco.pe/file/UPP2RpK2S4KA4-vn80zW_1xQJwzKULF0Q2vJlCloPhztZLmWeP2L2imC1KIp2zl3rwe3p7zChvIYtB-faypiEFdNgq6urdQeSsZ7JL_3ybNbVu-0RDscfpAanm7k6Sx8iySDJX-Zgx1SLkWXCN9m-tsNaJUBkz4skvzND1l0u-I2E6kp57V6WMg2tmuCF-9ltq29245jndlhXFCNUlcOH4WlxvG5_EfDni3B4nTZY03tRTv_ep-VBtVElQOWcH_Hg7X0fFWvnOjI6l119LCH46v-GzFFfbsbmg5qYUJGkWjgIoPIoexrOeJtDERdygRG2reWfXQPsHEovjAbOy9Asw.jpg",
-      "posted_at": "2026-12-29T06:39:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T06:40:50.561Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T06:40:53.573Z",
-          "price": 17999
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 65 inç OLED S90F 4K Vision AI Smart TV",
-      "url": "https://www.amazon.com.tr/dp/B0FB9763LG?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
-      "price": 93465.14,
-      "image_url": "https://cdn4.telesco.pe/file/lrxnrIyOO6IV0jrLvlIOQ6XkJwsZyLlAoNRi5l4I8HCN-8aIk_XYs9y4ZizOFh4L26heF-wqyjdG1TN6-8DOBCO6AGnqlrHDVLKVdliZpEy2cuEle1H7JhNmnhoqcDDredoynVzWCAhfhYNGC92LC69E2pLKFvbkM1LlpnyEoxjIAEU9d0BfeFDdbdc8LgvAhs9w1iIY8xTKYlQA7Sgcf_wvHDyE0ch9zcWH-Z2JQQ8Dr_Ri-wbGPZPD5j27bDTxpTLJy4auQ7mXxcWtYucBvVqQekfReQUtOs0-UZoOQpyMgme5DUVvpdN5YIwAPOP665Uv67DoHPoi4G5R1rQROw.jpg",
-      "posted_at": "2026-12-29T06:08:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T06:10:49.790Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T06:10:52.801Z",
-          "price": 93465.14
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T14:55:41.206Z"
+      "added_at": "2026-12-30T15:01:42.724Z"
     },
     {
       "store": "Amazon",
@@ -3471,7 +3471,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T14:55:44.452Z"
+      "added_at": "2026-12-30T15:01:45.946Z"
     },
     {
       "store": "amazonozel",
@@ -3479,7 +3479,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T14:55:41.206Z"
+      "added_at": "2026-12-30T15:01:42.724Z"
     }
   ]
 }
