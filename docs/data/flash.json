@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T21:40:50.405Z",
+  "updated_at": "2026-12-30T21:45:49.868Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Omron C101 Essential Nebulizatör",
+      "url": "https://yakaladin.com/firsat.php?id=20261231004310-89287018",
+      "price": 997,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231004310-89287018-k.jpg",
+      "posted_at": "2026-12-31T00:43:10+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T21:45:39.736Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T21:45:49.863Z",
+          "price": 997
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ÜLKER Pastil Zencefil Zerdeçal Propolis",
@@ -3406,26 +3423,6 @@
           "price": 1483.76
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Head & Shoulders Klasik Bakım Kepeğe Karşı Etkili…",
-      "url": "https://www.amazon.com.tr/dp/B0DT9VRHPT?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 188,
-      "image_url": "https://cdn4.telesco.pe/file/ZhQlGWiQt4f1HsEDFe3-pqlEJGKyLdXOTOrhi9opLXNs0C759QW4aA6UJrXLHGszp5up9oxCOHAvx1rvVNYHeW08O-PfNhFPRMm5SHzvZXC_L5bt7yOe9ZzGl-8OREFOj9MB20di6GXaHQciqATZP11S3Wb1_WyDolE9WifOFs1YBggo5r1kLYIKtpSAytb5iE1uoDIX0JseQTtp_HkLQuquA5tWXEtSf_le7kPlcD3_AUdxbvsfSNWxFEqrcYcpTkIFEUmmlvOhbviMM-DovxU5xxa9rxvb3T1ZiZsTweYkgojrZyMi0olBA3RMrQXyYvADfYoT-x0WBhsBPpDsUA.jpg",
-      "posted_at": "2026-12-27T14:18:12+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-29T11:15:50.760Z",
-      "coupon": {
-        "code": "FRESH200",
-        "text": "sepette kullanın"
-      },
-      "history": [
-        {
-          "at": "2026-12-29T11:15:57.169Z",
-          "price": 188
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3448,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T21:40:44.149Z"
+      "added_at": "2026-12-30T21:45:43.600Z"
     },
     {
       "store": "Amazon",
@@ -3475,7 +3472,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T21:40:44.149Z"
+      "added_at": "2026-12-30T21:45:43.600Z"
     },
     {
       "store": "amazonozel",
@@ -3483,7 +3480,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T21:40:44.149Z"
+      "added_at": "2026-12-30T21:45:43.600Z"
     }
   ]
 }
