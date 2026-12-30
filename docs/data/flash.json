@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T11:50:51.288Z",
+  "updated_at": "2026-12-30T11:55:45.441Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Sırma Karma Portakal Çiçeği ve Misket Limonu Aromalı…",
+      "url": "https://www.amazon.com.tr/dp/B0D3ZJRQ35?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66.73,
+      "image_url": "https://cdn4.telesco.pe/file/JHwJitNgJjrjFUQjKkkTqemVjdQxEJu57z68MMHPvHFvrDQzHBhf7ZbnkFDCxa2QPhjp8lZdAea4gWV5aQTNx8ABF3xmHMwwf6zTK7SaHrQW53nO51tn4GHk8yTHb7r2hyzWX1ulgKvpaM_zt8icYUjImX1KWUloGdKk_hTn8zju3dlOOtW1fmRXz2K1E80n9hdYLJhdccWQrSIVSjtYm9pWbqYmG1vl_lrmgYZjUIamCnI8eAYxJFgzEt12zbmHP1HWdb_MrfQw3vYPlrVx_8Otbx1d8-TN1hUKmzG1cNMeKfnaOKs2GfIVdRBWLqlsAeoTKPmWkqzyfaR6h_w_Cw.jpg",
+      "posted_at": "2026-12-30T11:54:47+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T11:55:42.419Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T11:55:45.434Z",
+          "price": 66.73
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Sırma Karma Portakal Çiçeği ve Misket Limonu Aromalı…",
+      "url": "https://www.amazon.com.tr/dp/B0D3ZJRQ35?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 66,
+      "image_url": "https://cdn4.telesco.pe/file/cgMY_ZgvVJ4Y3Ly-yCIxYebjprkOQKUNKWPR1EIAaf9fY6-sAeE0ympQS8N-k1pNc1amTq2igZSt-gIJL-4loINJQjddzMlbmsaeIRdSoXcAgak0pczxHUpwQ_AfCjLfINmsoeKJFulRHE6S72kQ0Ie367gsGWi8McfQn9wes4kYM-Jf8A5FlSTnCrK7K0Hqy9qq62kpTQMPweTweO65qwcI5gJBf8paegcO8OHPifzk5oiC0MjwUpnMs7RL4qdI-G9Cc2We9-E2P5ttbaLb4SkMBuxK957COUPH2bIA_QBqLgqiRIcofALUqIBleUCE4RHt16-8tvWvwn1MG8iGPA.jpg",
+      "posted_at": "2026-12-30T11:55:02+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T11:55:39.175Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T11:55:45.434Z",
+          "price": 66
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Bosch GBH 18V-22 X Akülü Kırıcı-Delici",
@@ -3389,40 +3423,6 @@
           "price": 69.33
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Slazenger Pıero I Erkek Siyah / Beyaz Günlük Spor…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228182434-88e34bcf",
-      "price": 617,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228182434-88e34bcf-k.jpg",
-      "posted_at": "2026-12-28T18:24:34+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T15:25:35.489Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T15:25:45.602Z",
-          "price": 617
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "adidas Galaxy 7 Koşu Ayakkabısı",
-      "url": "https://yakaladin.com/firsat.php?id=20261228182321-a63a1b8b",
-      "price": 1954,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228182321-a63a1b8b-k.jpg",
-      "posted_at": "2026-12-28T18:23:22+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T15:25:35.489Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T15:25:45.602Z",
-          "price": 1954
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3448,7 +3448,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T11:50:45.006Z"
+      "added_at": "2026-12-30T11:55:39.175Z"
     },
     {
       "store": "Amazon",
@@ -3456,7 +3456,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:50:48.274Z"
+      "added_at": "2026-12-30T11:55:42.419Z"
     },
     {
       "store": "Hepsiburada",
@@ -3464,7 +3464,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:50:48.274Z"
+      "added_at": "2026-12-30T11:55:42.419Z"
     }
   ]
 }
