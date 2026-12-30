@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T06:35:54.244Z",
+  "updated_at": "2026-12-30T06:41:00.051Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
+      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1623.99,
+      "image_url": "https://cdn4.telesco.pe/file/PYQgv6yZ0pDfSepjD4_hqkFMPUkBgcjSPGvZByLvaicUs8VKUFml6Z3xot0e9HfvtAQ0iFE_xH2y5CVYDTupc8QGs2oMLio5cZtrvvPUP_zihmA9_lDwkaymlkDhRMOtsCnbszVRKLDftDSfhxxODLIPILbgNbg7vvlffffj-fB0cRtTb2Q4g4cLvuLuXhYxUsWuDw2_HtAZ25piyaj0b8lQCuosGpOqPqZPWZ_T_Xvc1zyk87jspcZss-27HH_9lHtsJV5SMFEFJ7lia1yorPRjcwhONcwQTO9EHFiEIaDK3S3DjEthXLS-fru4mGby9ZnuHGlw-oV4l8cWKX78Gg.jpg",
+      "posted_at": "2026-12-30T06:38:04+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T06:40:57.035Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T06:41:00.045Z",
+          "price": 1623.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KARACA ZENITH GRİ SU BARDAĞI",
@@ -3415,18 +3432,6 @@
           "price": 29990
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Gül Mayası Tonik",
-      "url": "https://www.amazon.com.tr/dp/B0FHB9LK4Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/OaGCl2jlPy_iCx2YlzwATJL1mbcziwsc26hbDBFwtHsfaC1KxxGwXjopeBKG8kh4H1F3bYy3G00YYIo4_o9h1N6hiNoFm5AtHBQ3b2UPFtC9jdArXVKuirXmr53Jv-Wzd32TtLnXw3khRnle8-Z6pWlbv1ny8GnQq4hGOzNV0ldMfz_v6O38rSoYpaHv2L_vfg0vvElQvHAw-ryoYKpC2NbZzCEIQNKmiqLIzWsJZzKK5rAOWOnorytHZ74b4ZpGj10eULij5hYTLfkLlvnR0iqi3TgaRjh9qTZ19eSic03P601Hrk7SN1A6NYVthFwhxBasPPLFnrGlkLYlyrHXnQ.jpg",
-      "posted_at": "2026-12-28T11:11:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T11:15:57.680Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3452,7 +3457,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T06:35:47.894Z"
+      "added_at": "2026-12-30T06:40:53.788Z"
     }
   ]
 }
