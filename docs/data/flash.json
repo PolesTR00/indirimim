@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-30T13:45:54.809Z",
+  "updated_at": "2026-12-30T13:48:55.716Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LİPTON Yellow Label Dökme Çay 1000 gr.",
+      "url": "https://www.amazon.com.tr/dp/B07K8YDLT1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 239,
+      "image_url": "https://cdn4.telesco.pe/file/Gjk5EhKLCTcoLizdeJLahEEtGzAC9orzcTb9nRrl7ok2qRy3xhrBTrjfznyaYaGpu9qagS6ZAonK9lEUk9mTjx_I9OzkGP4bDzywlTQ9TNosuhg6YWMbXv10lZr50VKMy6QelhNZYsfVrVfOD-funznfsglXccv5hwCGtpG-kbRnBD7iDjEoE9vIgHImOWTe3A1xhHzSD3-3_P9l4T3Xr6Jt2tkd-iu8R2mmzINAwrziX1LKoIyqVh6hzy2uzSYQIgMKGhMo6BxWXY2_43eMra0xt7JbZ9rZ-wTEtMErym9CtDKRCG9E4wRnETQZKbAZZ_N-bZGgcbshpYdnjhESzQ.jpg",
+      "posted_at": "2026-12-30T13:47:11+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T13:48:49.416Z",
+      "coupon": {
+        "code": "HADI100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T13:48:55.710Z",
+          "price": 239
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
@@ -3409,23 +3429,6 @@
           "price": 103
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Beyaz %100 Pamuk Bisiklet…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228212337-43374774",
-      "price": 196,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228212337-43374774-k.jpg",
-      "posted_at": "2026-12-28T21:23:37+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T18:25:38.621Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T18:25:48.707Z",
-          "price": 196
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3454,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:45:48.556Z"
+      "added_at": "2026-12-30T13:48:49.416Z"
     },
     {
       "store": "Amazon",
@@ -3472,10 +3475,10 @@
     {
       "store": "Amazon",
       "code": "HADI100",
-      "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
-      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:45:48.556Z"
+      "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
+      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:48:52.697Z"
     }
   ]
 }
