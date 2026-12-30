@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T16:55:48.427Z",
+  "updated_at": "2026-12-30T17:01:13.717Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "HIKSEMI HS-USB-E327C 32G U3 Silver Flash Bellek",
+      "url": "https://www.amazon.com.tr/dp/B0CY2QCVKD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 369,
+      "image_url": "https://cdn4.telesco.pe/file/otHJbq0Jto4RaJBHbQUYI9dNzPc-ozu-2VSylSlT-NSINmkXfVPKOR467ZcpxFUoE2PkZsB98PCjUw3knDl_5J8lc70ArL9RoVPsTwF4DwLUdn-U4_0F3Ak6T8g5GciZ474uxZIKUsJROwOc8hlWhSSqBijx0lSVap4vkoGIUwzb39PU9AS1TMi5tGfM2V_uBvzSKvE2jm6H0tKbHw4FavvvCo_xBY3nZ4QBSarkw-bTNOcwhm3srJeZB-o-hOlCoflGbpKTvx6pMN6fnbhpTkzgc8WlRk3ETGoB3qzXS4cezksDPkpsicv_5QtlFzPSDcjqYkCl_AnobGrgEr5lfg.jpg",
+      "posted_at": "2026-12-30T16:56:12+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T17:01:10.705Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T17:01:13.712Z",
+          "price": 369
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Ice Tea Şeftali Aromalı Soğuk Çay Pet 4 x 1 L",
@@ -3403,23 +3420,6 @@
           "price": 28695.23
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5000 Serisi Izgara Ve Tost Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0CZ9SHW6W?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 4628.35,
-      "image_url": "https://cdn4.telesco.pe/file/ZkqwzLTFs0B9AMruI0X1QBQKEXW-PR3GO-tX4UVnwsWCvDLUM3tl0AzcxOtnI9ztKHibA8F6D6AkDq_iBEcjfVcTOoTJOevN7ap7cdCovcPsCwKBfISV4a5igwyEGQm-Ox3A18gIvmB7xadCbGhhmxXCPAgjsgaqn0TF9KCSvJiQa9bJjgl3hMo4lT70WpHEP4wPcCgUXmM8Jb-p9hnUXeM31ZfctjGpyw_qXMmdrTBknLIZqw2UcJiigk6LDJTTY20xBSRhXS3eVuQNpunyQPK-LmqN8sMuN4ZZpPQsPOIEzNetWmM-7AqA_B-MOs-flLVqpA1XI9ozk_VPE7wwCQ.jpg",
-      "posted_at": "2026-12-29T08:14:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:15:49.512Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:15:52.522Z",
-          "price": 4628.35
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3445,7 +3445,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:55:42.192Z"
+      "added_at": "2026-12-30T17:01:07.446Z"
     },
     {
       "store": "Amazon",
@@ -3466,10 +3466,10 @@
     {
       "store": "Amazon",
       "code": "HADI100",
-      "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T16:55:45.406Z"
+      "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T17:01:07.446Z"
     },
     {
       "store": "amazonozel",
@@ -3477,7 +3477,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:55:42.192Z"
+      "added_at": "2026-12-30T17:01:07.446Z"
     }
   ]
 }
