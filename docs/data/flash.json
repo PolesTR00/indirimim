@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-30T13:48:55.716Z",
+  "updated_at": "2026-12-30T13:50:56.486Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LİPTON Yellow Label Dökme Çay 1000 gr.",
+      "url": "https://www.amazon.com.tr/dp/B07K8YDLT1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 239,
+      "image_url": "https://cdn4.telesco.pe/file/rXUakC9Wnt6os8K57UshV1OfBPQDSg_-61XJT74dXkPsv_sgTX2WyJIOUuPR8J1i9UvqfB6rNTxDcWeC-NrLM7uZy6MR2ZDNUGbK21pHTVq7IcFMDG1G6OwyQndMDS4Nr0cujMgCdBiohfzGcTnQWG0KFICmPFMLdyo0htOks9PoNDlNcIfvznAD00mJTG4cTtQ5RqD0Bu9Z_W3zJnaCJehqvzzIhC6GV9RFNlVWUY5ezilj08-v8GtnXFPe0UUkxnOmLUpEQ2u-C4iNHu5TQ1u14Mq4sgwbQXpLXKLf7gM8assgGKvx8Wvp2YUR-9bVDb-h8bz0bwdK0alndQZw8g.jpg",
+      "posted_at": "2026-12-30T13:48:25+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:50:53.464Z",
+      "coupon": {
+        "code": "HADI100",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T13:50:56.478Z",
+          "price": 239
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/e094LKQPtIrOlatn9N2IiMt9gZXQ82TJn36UJeU-WggkR-eQOlYVeQQyYt7C-vbH62OGgN0Ub2wszG1W_CIlY5g75gjPK6TtsTKoWO6jb_bPtqzyiWlsBvmcmC5Eq5DHolp-YTTl7hTCcbUyEba6Lz_aXDpWjl5m1umS28eQD9WdPbYp_ZgsmGguytLAaFgk4NSnVGRzHZWvsV7h_pzYVSkr4L67yMBMAPv0Ihdp9QLlzn4U3ZQWIvbFjr-TTZUTKFK8CkVDYZdYyqMjVf8kGMNDA78IbxlwK5LY_08ukXFj-qTCMxg3uITKOkyxuqZw_Gvc2_qkHJMxn3aB3crSxg.jpg",
+      "posted_at": "2026-12-30T13:48:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:50:53.464Z",
+      "coupon": {
+        "code": "HADI100",
+        "text": "Kupon"
+      },
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
+      "url": "https://www.amazon.com.tr/dp/B0H4NXRYT6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/ZHKgqiWr_HbywNS31eyxEOWgSbfw_FARZrz8PvWLZpdcFLeMtqhpo1KXmS8j5_dqkZLKGWrhAxjHV_zRhTatOq8Sw8ktAy07rOmZKZFlv1vRKp3tqHMTEYXIxljoQq4Iw1i5CypRtHeQw32CNtrOPqNshK5kDVLteEeIC_WJZyL7oIwOQtO4efAOYFZ_aueto6IwjpLHbGg2_uorPITzCqtHdp1eg3O77RiW6UgMMraoJyPGZPeEFAw0xrEtcau2PSAHjAKQFz6DvIFvrl0DwzgyXcCV_lC6Zg-oWtv7eJ_RRz-7NgcOFv5bMM7OT0wYSE5EcGYJVd8BNNIkJuzCtA.jpg",
+      "posted_at": "2026-12-30T13:49:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:50:53.464Z",
+      "coupon": {
+        "code": "HADI100",
+        "text": "Kupon"
+      },
+      "history": []
+    },
+    {
+      "store": "Amazon",
+      "title": "Lipton Doğu Karadeniz Dökme Çay",
+      "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 230,
+      "image_url": "https://cdn4.telesco.pe/file/iE21yxYZXDkpedZsTUVlamexV1xS0mJO_jnDauBka8fvR--5VhVANb_80eEV1rupjowImANemI1qelvUKcV9uXrU9SIi77c5ZnQ9K5fkTOKPUolSX_inWMY3BP7V_8oy5f-yPpjLNFl789qn8l3mDO7PKyicIEHtgJB0L_L4nvpYUCQQ5i8wULJ56HnTDlkc41iGWQ-jEVe8hSAQup38fKJ32ul3SCmfJWNyjRylrWA5bgnlLqO2_yp38UDisp2E2BBfRAIceJj6sYBxYYztcIxj29k4-AJwqC7F6XCCo961cgJggp9dnQZHfhV-e_vlusmbPoIYUCl9B91u73gs8w.jpg",
+      "posted_at": "2026-12-30T13:47:48+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T13:50:50.236Z",
+      "coupon": {
+        "code": "HADI100",
+        "text": "ile"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T13:50:56.478Z",
+          "price": 230
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LİPTON Yellow Label Dökme Çay 1000 gr.",
@@ -3357,78 +3427,6 @@
           "price": 869
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kitaplarda İkinciye Sepette %70 İndirim",
-      "url": "https://www.amazon.com.tr/promotion/psp/A1OMHKYYH9WKC0?tag=ozelfirsat-38063-21",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/pn2f_IsjEMB7CLSqJAISDdcItQ3FS50Iuas-wb9aGSO0j8pBvT3I2ukttHTpWchpO2qs7R7cwhJXsuXWgMBQNLC9QLgBnp6irfoEIWLz1RoEtpKoqFN804Iy34wwrysEEy8xRmjBao4shchKZFjb6fiWJdG8b5Ks6NVa3gyLHY3ovbnhZQO5WfjOOgz4X30LFooaZixEftNG-_zZsWckuZWAo8OndJXI4Zc48NgjPjkL7W6vJgmF-vNoPd7Thr-YRFG-do38eVBtHVAcon2Iz7mgEutr6DxJMbWcGPUwqUZ8qJV6zg6KHCjJld6wW7O-Wa1ARloNQesFwdoG7eQXEw.jpg",
-      "posted_at": "2026-12-28T19:01:41+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-28T19:05:41.839Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
-      "url": "https://app.hb.biz/xEJOb8wf8I2d",
-      "price": 214,
-      "image_url": "https://cdn4.telesco.pe/file/RmSvE3ur2RFZsAz3Ae4K8xblFc9Khujw_L6fJ4f6xCmL7b7M3Fy-RjipBOe5RBg2lH_LBrAnQQgt21YgTQxzdyoLw5-xd6eF9pwRmmjsEdjTO_wzUBVOHbF-JHX68UXWrQ5XK5fzkj_Po5LQ0N53Sa-sjAPngsDpMcpX0ACVERiZDsvqwVp3xJUzIzeUYoAfpwYhpI-WgZGvl4a5uCLlUUV_bVSfv9JuoUW07-S5-wVupHR2_eWlSnBpbHfCk-SzpxrL-QAId3e2NHVfaA7C4L3ZaYYanFR5Uw1bjQ6nRHsYhwRFyPz68T4nA4Wjmj42rs_omOVsyOTTXnuSWVJKSQ.jpg",
-      "posted_at": "2026-12-28T18:55:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T19:01:59.543Z",
-      "coupon": {
-        "code": null,
-        "text": "EKLE - ÖDEMEDE KUPON KULLANIMIYLA"
-      },
-      "history": [
-        {
-          "at": "2026-12-28T19:02:02.553Z",
-          "price": 214
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
-      "url": "https://app.hb.biz/jCjizzvzSPyQ",
-      "price": 240,
-      "image_url": "https://cdn4.telesco.pe/file/eDDgrqNj96OB5s2XAmhGMwz97jWx3xeiFRFZqvqhOz0vAm4OBZuR2Z2DRMRizsaYHh3hx_HZS47GRURe34o3mHu1nNP1IyzyY-1tQ337vnP5tYFeN5lQgheuW0tKMlwdMY1Fq8H8IqnQlZYjMkGd1sn5OQbMV1Cv0qpteg0pjV8ZQEUIIJgb7NIIOYYRtAFG4aj1b-tdGUTR3pnwcl_oJAIMd1MDI9xbSWaKLNOPfSsL9Allm_f3dMfGwy3P8v3dRH8lYVk8SKN-lSROH0hM-6fp0hjpZdMnnGS0urE6wrfEQNz-Pjhb-HAjrg_OXqZ4DoBChrtWdCwbq4vChY0TRQ.jpg",
-      "posted_at": "2026-12-28T18:41:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T18:46:33.565Z",
-      "coupon": {
-        "code": null,
-        "text": "TL'ye 350 TL kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-28T18:46:36.576Z",
-          "price": 240
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gurme Serisi Sütlü Çikolata Sos Kremsi Dokusu ile…",
-      "url": "https://app.hb.biz/mr3oFT99OfQ2",
-      "price": 103,
-      "image_url": "https://cdn4.telesco.pe/file/A637nw3MiPQBGE3HRg5aLuHkVuyHkea_TAAwjxKudajuALV_05fdQMf_0uFEqR-H21FsdrqhfNIhSgNNlxA128o6s4_rTH6J_qAssgaPlYm02eaMZ_u-etrOoZfuroWobSEwvKCuKXIFWEGGGmywcLUhHFjPj5zKJWlutffZu74ku3r_ONtS30XerrHJZSDQFTh6MXQS3z5gVl_Rfn-eTJnRIzyk9Hvs2efrlg1fX17TZfJeyRHEYAv1-bYjKVOKGCREIJeLJRXHwPexJdGux7V7LzoqGn_4-B_R457KHXjnM5qdIi79pAJRWvnFDGm-i2OZFxN51LG7jwbvjyOE9w.jpg",
-      "posted_at": "2026-12-28T18:29:33+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-28T18:31:04.690Z",
-      "coupon": {
-        "code": "SOS200",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-28T18:31:11.066Z",
-          "price": 103
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3454,7 +3452,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:48:49.416Z"
+      "added_at": "2026-12-30T13:50:50.236Z"
     },
     {
       "store": "Amazon",
@@ -3478,7 +3476,15 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:48:52.697Z"
+      "added_at": "2026-12-30T13:50:53.464Z"
+    },
+    {
+      "store": "amazonozel",
+      "code": "tükendi",
+      "text": ".",
+      "url": null,
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T13:50:50.236Z"
     }
   ]
 }
