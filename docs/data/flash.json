@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T06:25:44.853Z",
+  "updated_at": "2026-12-30T06:28:11.712Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "KARACA ZENITH GRİ SU BARDAĞI",
+      "url": "https://www.amazon.com.tr/dp/B0DB1YMQD3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 100,
+      "image_url": "https://cdn4.telesco.pe/file/luO-RLEqzGSZpcaSZnNsEFWPEBWodDlvbnGckE8c4-gSQ4IMuTemG3S8Q9VV06U2SCa3ycf5ZINoIEq92XKOZUXBEE6g0nlfUIXdfarHkvpK83qelm440w-yooZlUGnjd5BzsIYziGve9ZlOzazg7yoleFk7u70fOkjU2yMwCB-GiafwagC5dKphNykGHxx9GBIbTPq7_Nw0Widzrgwreeit4yDf253ZCrRIUY8ruUjw6VJz3lPYFXL_1sT4td3UOB_WJgDy6Oin6sGM__rTh6xSWWasPYcw6_LdrqYz8FZ8BjAX937x4RqN02QLLGwFXLbZJ6ogbnGW3R86CCgGUA.jpg",
+      "posted_at": "2026-12-30T06:27:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T06:28:08.690Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T06:28:11.704Z",
+          "price": 100
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 17 Pro 512 GB: 120 Hz’e kadar ProMotion…",
@@ -3410,23 +3427,6 @@
       "added_at": "2026-12-28T11:15:57.680Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Granola Bar Kakaolu",
-      "url": "https://www.amazon.com.tr/dp/B0FP5MLHK6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 332.06,
-      "image_url": "https://cdn4.telesco.pe/file/QmoNUtPbH61zdMw4D9DZHMY_FTVvIzqMOl537U0Tkj0WM2AQMuK6VIwsvxStTBDXnIdc7S12m0BtgbCLdA-cci8CANawUYgdUm41Ep57okVor1QRv5zwgCC0_MisZ1TmEYGPX-pxBMRs04pLUs1u201icklVKKci65VFlU4-yV9vC_MZ-NqL6dF1L6nFOGyP6hiAJggXXfZRuYiipPIytqGXocPp0x51W5v5KFQ2qLoHFgTIudOoVScfeH3TJveYQXUjwuKQc3cmxsRpzDJr6NSyi48s5gQRsuPyscJdlEABwq01pU-zUTydspi8zVZXNxmQCZmJV1d0aciZ_Q3VDA.jpg",
-      "posted_at": "2026-12-28T10:59:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T11:01:19.184Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T11:01:22.199Z",
-          "price": 332.06
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3452,7 +3452,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T06:25:38.526Z"
+      "added_at": "2026-12-30T06:28:05.450Z"
     }
   ]
 }
