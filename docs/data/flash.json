@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-30T16:01:19.600Z",
+  "updated_at": "2026-12-30T16:05:46.074Z",
   "deals": [
+    {
+      "store": "firsatz",
+      "title": "Abdurrahman Tatlıcı Tadıbu Parçacıklı Fındık Ezmesi…",
+      "url": "https://publicis.link/pazarama-4290-xj99446",
+      "price": 299,
+      "image_url": "https://cdn4.telesco.pe/file/E0qQIi3Luaok--Fl0_ObJy7pq1_AB1t1UiwioY9knJp0BUw999lOGd-LgQwvRhdQJXxv8ZO4raGrja9BPgLt2OpsnYeL868ppsVpLk4B0ywqQhuY9Tqpj-CzIa67zS1BqGANqgv9zKWcFkPnPg9g4O_oFfNohE9iev3WhA24PHY7Hz3Y5zziye04hQodk7cFUaRIgcyM9pgJN764eH646BqjjphwItldMhNkJd9T59GNCNzDlJyCQWfwh8FiBpVp2X2sWoujRktUlzcygf5YAmfJ0Bp775Xsn25oqhUUqaSJu2rc45pm1dt5-1bfPStpfXJ_h6XLEqSnZU1bHrrNTQ.jpg",
+      "posted_at": "2026-12-30T16:00:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T16:05:43.057Z",
+      "coupon": {
+        "code": "SON125",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T16:05:46.069Z",
+          "price": 299
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KingCamp BamAura HillRock P8046G Kamp Masası",
@@ -3402,23 +3422,6 @@
           "price": 453
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung ViewFinity S6 S60UD",
-      "url": "https://www.amazon.com.tr/dp/B0D3VH28TP?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 12549,
-      "image_url": "https://cdn4.telesco.pe/file/VaTXqWN6gPi3-CY0dIHzyK4MBAkEoh13MEuoFrEjJaVFNDeraPs28XXX9C5nmN6xWGx8rmh-qlvPHYqOnfPlbAyE7D5aw29doMV_J2blcboC8m_IxO62B5BOzOdfo-CW3dLGgzF-ESPUGT8yyaANSkcmK2pzV4JiFjd9ENjMU_HZffQb9sI059oQjYGr9-pE6BAyJYiSGd-9sCwaUkokXlYgFd1rFFX9e3Btmr9Etx9ozB6BS9NEHAOf5EhIsb0hwH-7UxEWXlYx6d0HMrBJzNFnR0LwnphkPsdxKu984GFIlOMsnNhaysanlW6XbDf9r9olWCcMDF1EpuYMHqudgw.jpg",
-      "posted_at": "2026-12-29T07:37:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T07:40:51.446Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T07:40:54.463Z",
-          "price": 12549
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3444,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:01:13.309Z"
+      "added_at": "2026-12-30T16:05:39.789Z"
     },
     {
       "store": "Amazon",
@@ -3468,7 +3471,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T16:01:16.580Z"
+      "added_at": "2026-12-30T16:05:43.057Z"
     },
     {
       "store": "amazonozel",
@@ -3476,7 +3479,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:01:13.309Z"
+      "added_at": "2026-12-30T16:05:39.789Z"
     }
   ]
 }
