@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T15:10:53.920Z",
+  "updated_at": "2026-12-30T15:15:53.499Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Molped Kalın Hijyenik Ped Uzun Ekonomik 16 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261230181348-9d482971",
+      "price": 2,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230181348-9d482971-k.jpg",
+      "posted_at": "2026-12-30T18:13:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T15:15:43.261Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T15:15:53.493Z",
+          "price": 2
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nestlé 1927 Çifte Kavrulmuş Fındıklı Gofret",
@@ -3405,23 +3422,6 @@
           "price": 72
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "YILIN EN SEVİLEN AKTİF BEAUTY KODLARI",
-      "url": "https://yakaladin.com/firsat.php?id=20261229102343-268a50fd",
-      "price": 100,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229102343-268a50fd-k.jpg",
-      "posted_at": "2026-12-29T10:23:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T07:25:33.879Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T07:25:43.813Z",
-          "price": 100
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T15:10:47.668Z"
+      "added_at": "2026-12-30T15:15:47.208Z"
     },
     {
       "store": "Amazon",
@@ -3471,7 +3471,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T15:10:50.904Z"
+      "added_at": "2026-12-30T15:15:50.483Z"
     },
     {
       "store": "amazonozel",
@@ -3479,7 +3479,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T15:10:47.668Z"
+      "added_at": "2026-12-30T15:15:47.208Z"
     }
   ]
 }
