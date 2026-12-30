@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-30T16:20:58.453Z",
+  "updated_at": "2026-12-30T16:25:37.458Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mert Helva Bayram Mert Şeker İlavesiz Kakaolu Helva",
+      "url": "https://yakaladin.com/firsat.php?id=20261230192440-4641f64c",
+      "price": 176,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230192440-4641f64c-k.jpg",
+      "posted_at": "2026-12-30T19:24:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T16:25:27.263Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T16:25:37.450Z",
+          "price": 176
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Kb Köyceğiz Yöresel Köyceğiz Cevizi 2kg",
+      "url": "https://yakaladin.com/firsat.php?id=20261230192225-f2e67af4",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230192225-f2e67af4-k.jpg",
+      "posted_at": "2026-12-30T19:22:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T16:25:27.263Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Xiaomi TV A Pro 75 2026 75 İnç 189 cm 4K UHD QLED…",
@@ -3391,40 +3420,6 @@
           "price": 13679.75
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple M5 çipli 15 inç MacBook Air Laptop: 15.3 inç…",
-      "url": "https://www.amazon.com.tr/dp/B0GR173FHM?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 76288.77,
-      "image_url": "https://cdn4.telesco.pe/file/t6pjg9-6byn2f2J4osskqmRSyZJMJde73Klq5LXgH9WgZhsrJeHdEcYQW-4UgSVeJYLOdvmLoSc4KfzyzC2qbT6q-XIbgA7pKCFsVpLQv4ApIwd0B5IT-4c2Qqiux2c5f-7XQpru4IgB_7YVWG-50xQUOPe_k5jFbDTO2QnE1eGHaRel9CkEIuJ6nrtouVe7wclW4Fo8b9RXTQGdBCugy509eN5uK3FZeB1Us35Hb287GmmIVqaih7QLDE_5qnjWuewjVk52B8BcW69vZ6ptMML2e0vJdtNAV9cDTEt0ILjfpkUW066PQgJw-NJO3vxzi_uVhMbGInqLEKoNDY7LWQ.jpg",
-      "posted_at": "2026-12-29T08:07:30+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:08:07.182Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:08:10.198Z",
-          "price": 76288.77
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Koza Iç Giyim Erkek Pamuklu 2'li Tek Alt Pijama",
-      "url": "https://yakaladin.com/firsat.php?id=20261229110253-bf6fb3ca",
-      "price": 483,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229110253-bf6fb3ca-k.jpg",
-      "posted_at": "2026-12-29T11:02:53+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T08:05:33.686Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:05:44.063Z",
-          "price": 483
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3450,7 +3445,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:20:52.203Z"
+      "added_at": "2026-12-30T16:25:31.174Z"
     },
     {
       "store": "Amazon",
@@ -3474,7 +3469,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T16:20:55.433Z"
+      "added_at": "2026-12-30T16:25:34.435Z"
     },
     {
       "store": "amazonozel",
@@ -3482,7 +3477,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T16:20:52.203Z"
+      "added_at": "2026-12-30T16:25:31.174Z"
     }
   ]
 }
