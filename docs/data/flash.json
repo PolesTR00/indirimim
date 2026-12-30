@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T08:20:49.213Z",
+  "updated_at": "2026-12-30T08:25:46.615Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Quick and Safe İndüksiyon Tabanlı Düdüklü…",
+      "url": "https://www.amazon.com.tr/dp/B0C7ZRP5D7?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 4281.07,
+      "image_url": "https://cdn4.telesco.pe/file/f_LMiLgGr5q4wO5jR9KMs9EwmA0ybjtQKfy2tjX5sxVhJUYuDy84DACBxm65KjhfAg2X0DhkocsOIXQSEixcML0OaKLQcCNArT67pK7KF0FEn2gw37ll3d-nG2DbfELnttprqCOXIxkGLm47gW54nhnfCmAojReOtdHzhfSj4-pksz4NsdKKwqBco_GLxwjPm2873nF03lQcADvPH3ncmNuHCMQgt0dYWv4ft2JvrpoEIzM8mBIisUKfGLW1l53t_aEoswsFMS8Uo2MQgfbxSmjwCESh1-byOW1ACnZIyeElH10DkgUkv8LS1teTkxTKIPHscB-6K6JbzdKMA4PTqg.jpg",
+      "posted_at": "2026-12-30T08:20:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T08:25:43.593Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T08:25:46.607Z",
+          "price": 4281.07
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Pure Baby Organik Pamuklu Islak Havlu 24×90",
+      "url": "https://yakaladin.com/firsat.php?id=20261230112227-772fb6a1",
+      "price": 551,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230112227-772fb6a1-k.jpg",
+      "posted_at": "2026-12-30T11:22:27+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T08:25:36.566Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T08:25:46.607Z",
+          "price": 551
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Çaysever Robotea Pro Connect 4 in 1 Konuşan Cam…",
@@ -3394,40 +3428,6 @@
           "price": 191.18
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Eti Petito Bol Sütlü Kremalı Sade Kakaolu Gofret 26 g…",
-      "url": "https://www.amazon.com.tr/dp/B093L7B341?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 200,
-      "image_url": "https://cdn4.telesco.pe/file/hQNfYJxT8cGhybzqV8vqkxXT9yjRXoikEUw4_tCnTvmRG8Z8g64cr6bgyGxcYJhS7meYof-lKDbtwh5eX26r9nVr5qwoxlt0g09GT0K8DzRvfQcytmMolh4mEC79UwJNYjfSBqerKgPPR35AwMy_Jo39xkd0jGWIH2xt_jj0KgNAU31ha-sq2J8zH5bCiDpCssGvT5cJ_piVGrbq2RMjQmDLBD9O1qK19uonSSVFNq0MFSsADiJhq7DzH-vJsTr29n5ReP9pxQWFB1K2HdvOaA91vuzn-RfxwlgNJPKD5DXJsc101l84duRuaagfR5IAOfmjLFP8lknFhKxcksevmQ.jpg",
-      "posted_at": "2026-12-26T17:43:09+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-28T13:01:12.924Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T13:01:19.371Z",
-          "price": 200
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Viko Anahtarlı Siyah 5 m Kablolu 3'lü Priz Çocuk…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228155220-458f05ac",
-      "price": 549,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228155220-458f05ac-k.jpg",
-      "posted_at": "2026-12-28T15:52:20+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T12:55:34.984Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T12:55:45.081Z",
-          "price": 549
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T08:20:42.989Z"
+      "added_at": "2026-12-30T08:25:40.343Z"
     }
   ]
 }
