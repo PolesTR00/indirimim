@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T13:35:44.692Z",
+  "updated_at": "2026-12-30T13:40:56.529Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
+      "url": "https://www.amazon.com.tr/dp/B0FHWX9V39?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 19400,
+      "image_url": "https://cdn4.telesco.pe/file/aPI905SYNd5qw7TmHLqI7zHS4F37YlzvcsfRyjtO4hkADoPFAQiSKIWpqEjYSYHghhBQ6-l01c9W3ROQyZSIa8R6-3nzov7SM9TtOAJdNLDao6r7Y4WfNFknbosa3E066EKDhy6fRzcvGW11J_Boo59HIu_YSfR2Ug0uQSwHAXKDXigqcmS2nu1HiCQJeolUUkfGoQxamBVDvEEqXyKtECmIzvWa03yrZIbvflalKwzsw0YQQatwtNrXsfsFTbCbRhxZ1k-w0h1o1oYkhRWw7JZrecnwqoggKXyI2JWTd-mqQgDQ3e0O9RFnTcZKpplj8HqTquldzEDLvV7eSe6j_Q.jpg",
+      "posted_at": "2026-12-30T13:35:24+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T13:40:50.233Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:40:56.523Z",
+          "price": 19400
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Pritt Parmak Boyaları",
@@ -3409,18 +3426,6 @@
           "price": 350
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Lenovo B210 Toploader GX40Q17225 15.6\" Notebook Sırt…",
-      "url": "https://sl.n11.com/n/vF7EpqM",
-      "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/uCKBAAL7nmzBaWmhUTwCf8il-VZlkJ7vh57ay37GFCuVIk07cfdcQRX0Lq6iuW0NwngRdCJf6Txi2iRCCuCmabfS_njUSMz28YnLwgTG5Ia_9tuuqQDmeplSHkcQzHmZJ1xC8yN0TqaxZu5MZiSOXsKHc48etbnWmj4D7pZtBSutE4cmN-faVQknSggZgNlco-Ujyt9bQfj0jLmohOwC0XiEAWzUb55lDkPxmWRx1VU0baOue8n9zp7crW10PGN_dET_B_m__KJki9goyCgryp_hw7sxG7ryAbIGqgdy1nBe0kPG_vIf-W5VJWxMbTGWK5ABccJ1m_d98ef6LTvyEw.jpg",
-      "posted_at": "2026-12-28T18:16:55+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T18:20:53.201Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3446,7 +3451,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:35:38.434Z"
+      "added_at": "2026-12-30T13:40:50.233Z"
     },
     {
       "store": "Amazon",
@@ -3462,7 +3467,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:35:41.680Z"
+      "added_at": "2026-12-30T13:40:53.512Z"
     }
   ]
 }
