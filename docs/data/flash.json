@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T13:05:44.091Z",
+  "updated_at": "2026-12-30T13:10:56.623Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 18 Pro",
+      "url": "https://www.amazon.com.tr/dp/B0HJB3BTD5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 105646,
+      "image_url": "https://cdn4.telesco.pe/file/TSP5sfUdkunX56h9BgvJ13_MnNP6SaRQcyo2DyG58U0jFUwUvCv_Ct0mppOjSjA3xfxvJLsQDpHsUSR2488YN1QubzOCNOeza9shb9lfb7YTz2F6_vcz-qPIaglFGNqa-Dbzjqolv8z4vnyQbCTUdC73HTI3Vj_bMxqcFwMvske-irl8SY0Mnn9Pxske2V7pecLE6VNWzfd-vR6_Ly3aZrLjHIpmacxhTS6qDb2HCi4IITcNevnhTT3DDO8JWgB4nBDT-8i3tSlUTaNpSaczqcGGH6IQ_ecr_3VU8WHu3QoastLXc8IUDq2N7cRxSYQqKhvYR3ENLxwOUI61-iwlHg.jpg",
+      "posted_at": "2026-12-30T13:06:44+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T13:10:53.603Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:10:56.616Z",
+          "price": 105646
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Kınık Doğal Maden Suyu 6 x 200 ml",
+      "url": "https://www.amazon.com.tr/dp/B0G25T2H3C?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 39,
+      "image_url": "https://cdn4.telesco.pe/file/pyMzGO8nwhDKN29-1aV8pLRLfxa4kx44ud9igAOR8vuZ1rCMtjGwd7reyuFjrtICS_rGvuARKcRQVdiIsN7c7DbYV4ucii4QEwbKlrb8L6byZGWOaWMTXR2fcnnEdHFtJjklMgrFTOpDOi1eS6yfN8PP6GtoLsYaeawVUs4H11pkNqaLzunF46DuQI5ET-OWJYQ68UhWTwyH5CYZFBKIRPYsneh91pTexpekkxK0u19Sed_2dxmNk-Jp548g5w618dfMn5tlr9KaYmp1Jm08isDIMJWwQPk8zHSqq_JDp0jYyitHH3bU-MaYxg7aK0wkxX0g84QuFPCdYyledqKSVQ.jpg",
+      "posted_at": "2026-12-28T16:00:10+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T13:10:50.292Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:10:56.616Z",
+          "price": 39
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "KIOXIA EXCERIA PRO G2 1TB NVMe SSD",
@@ -3387,40 +3421,6 @@
           "price": 1593.51
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas BARREDA Erkek Spor Ayakkabı Düşük Bilekli…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228195412-73c7db86",
-      "price": 1833,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228195412-73c7db86-k.jpg",
-      "posted_at": "2026-12-28T19:54:12+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T16:55:34.492Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T16:55:44.959Z",
-          "price": 1833
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Anti-Pilling Tüylenme Yapmayan…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228194533-63f83948",
-      "price": 385,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228194533-63f83948-k.jpg",
-      "posted_at": "2026-12-28T19:45:33+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T16:45:51.684Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T16:46:01.674Z",
-          "price": 385
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3446,7 +3446,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:05:37.806Z"
+      "added_at": "2026-12-30T13:10:50.292Z"
     },
     {
       "store": "Amazon",
@@ -3454,7 +3454,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:05:41.074Z"
+      "added_at": "2026-12-30T13:10:53.603Z"
     },
     {
       "store": "Hepsiburada",
@@ -3462,7 +3462,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:05:41.074Z"
+      "added_at": "2026-12-30T13:10:53.603Z"
     }
   ]
 }
