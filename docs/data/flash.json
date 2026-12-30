@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T11:26:28.382Z",
+  "updated_at": "2026-12-30T11:31:09.555Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips Daily Collection Promix El Blender Seti 700 W",
+      "url": "https://www.amazon.com.tr/dp/B08CVWC4X5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4399,
+      "image_url": "https://cdn4.telesco.pe/file/dh_E8Klt88EQeScLKLQvz4FDRXjoEix9MWk9kZltOheJPRso9jQO3DHuBrmwovqQo86Tis2lWw_6skZIeUN2G272dHRDr_N6ILJp3TZHdWqXoBIPrleIFLQWhFkd4rYKCvtzwrAuGnAQlteDXBgSn6tirD4KiAmbRqDbvo-vunWcuUAXUUhsMUwj0nUyd47GobSNt_KcxZNOMvqRpS549PGd2goHckh4NKLPX4JHEr9txS04l_TOW2IreMKtVsT7KY2YQoizPnhYelcYY4MdDCumBiUykRRxRp1vdbMtSDQ7LOC7zF5ZgAa2lLupayvAqCtgUsILl2F8eaGvBAgEPw.jpg",
+      "posted_at": "2026-12-30T11:27:35+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T11:31:06.534Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T11:31:09.548Z",
+          "price": 4399
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Wohler Değiştirilebilir Başlıklı Şarj Edilebilir…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230142258-cce2131e",
+      "price": 648,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230142258-cce2131e-k.jpg",
+      "posted_at": "2026-12-30T14:22:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T11:30:59.132Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T11:31:09.548Z",
+          "price": 648
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung 85 inç Neo QLED 8K QN990F Vision AI Smart TV",
@@ -3397,40 +3431,6 @@
           "price": 617
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Puma GSK Home Jersey Replica w Kırmızı Unisex Forma",
-      "url": "https://yakaladin.com/firsat.php?id=20261228180600-9245b19b",
-      "price": 699,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228180600-9245b19b-k.jpg",
-      "posted_at": "2026-12-28T18:06:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T15:10:48.729Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T15:10:59.176Z",
-          "price": 699
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Adventure Stacking Pint Vakumlu Soğuk İçecek…",
-      "url": "https://www.amazon.com.tr/dp/B0HDTD4QMQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 839.51,
-      "image_url": "https://cdn4.telesco.pe/file/oNBucDrOBpEaaZkmE216lOJc5qc20sI3nVCuEpSFL0egnjSOPQjpSNHLNSr2lVJHB64CqNcxchYgj9VTo-gxdxmkc3ICAkgAk18fZTvlVMlnuuTkq_TIbcIG0-1eErmnJ0c0naAnctYY7CqSVR-h1hHJzfiRiOmc7gmTep7VV0Yu8WS9f92KTTa3-KHNXouest7ZUdQIdTMSVIMShvDC3Nz2o8LIm4pphXJfZgakGOSppghUPJTQkhz35fiBTgIq9IYlyVzKQ8bJANhUcoj7R4HZb_asctMY1ihfnZuVJqm3kEEnFbk5CXV9j-lvoVsiOpMKqrqqaziVriqq5oL-YQ.jpg",
-      "posted_at": "2026-12-28T15:04:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T15:05:45.122Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T15:05:48.137Z",
-          "price": 839.51
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3456,7 +3456,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T11:26:22.027Z"
+      "added_at": "2026-12-30T11:31:03.205Z"
     },
     {
       "store": "Amazon",
@@ -3464,7 +3464,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:26:25.364Z"
+      "added_at": "2026-12-30T11:31:06.534Z"
     },
     {
       "store": "Hepsiburada",
@@ -3472,7 +3472,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:26:25.364Z"
+      "added_at": "2026-12-30T11:31:06.534Z"
     }
   ]
 }
