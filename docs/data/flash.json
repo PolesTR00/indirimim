@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T06:55:43.816Z",
+  "updated_at": "2026-12-30T07:01:43.977Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas YB CAMO BP Unisex Yetişkin Sırt Çantası OLISTR…",
+      "url": "https://www.amazon.com.tr/dp/B0FVMM92SM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1104.08,
+      "image_url": "https://cdn4.telesco.pe/file/G2Yf6-Ook9tFdosBphHR5PBOpJG11SgteNnlVU9eEe9yWUt3rA8BEgHVOJpjB65yLpQoS-RPI1uOZ--yE-N2bYq25VBo0e8kDy0xejwIs2-Zs00qHCvcfK0tk1QzO01AmOsj1bjel3bW-H24ssOoExbYweLYvGUpW_GSglg95k4rafCAspmkccgbARilepIwegtVmJG_0zX9VfC2gvtuaEQNGm2M54M9h3g0v_th7ZxwA34nGpVt67vF5knz6Lb-eUOnhEJJ_Nxt7mXB2fEEANXQKiy3mpAiSFXWzpc3u7JOQIK9nmwHLPwBYk1aL0xzh70hR5WITOXn4WOUaX7cTg.jpg",
+      "posted_at": "2026-12-30T06:57:56+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T07:01:40.960Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T07:01:43.971Z",
+          "price": 1104.08
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "adidas COURT PLATFORM SUEDE Kadın Spor Ayakkabı…",
@@ -3420,23 +3437,6 @@
           "price": 199.66
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Under Armour UA W Phade RN 3 Spor AyakkabıKadın",
-      "url": "https://www.amazon.com.tr/dp/B0DPSMQJHV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1570.5,
-      "image_url": "https://cdn4.telesco.pe/file/FqVsTTwYGbHXdpCChVfh9jTSyk7Hx-BtThPRqaHOU03Sp_wGXnCKteD4pYUfDi_CijAes8V_9cuiNcjqi-oBllEi2mhUbOondVbvC7DQZzy1vRyYBfBMRb15sHUJjiHkR67n71cV0VPS3bSsS-nf2QnF2Rw4PBJHiePkxE8WYsEuK7t86RCdp1BcYtEPybO3SUqRfe0lXFeF9bsl215KN0jFkj4gvFXj5E5AvgebN4BhwtEPczhWuEBzhWfz7Dv95YNnX-doRE7oxgabDgYl4yPHA1TIq8sXJxRzCDUXsFJPE35ijtiTNQiLti-mOsmaTYnk-b1TDBHc59W5sxSTag.jpg",
-      "posted_at": "2026-12-28T11:55:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T12:01:40.284Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T12:01:43.296Z",
-          "price": 1570.5
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T06:55:37.494Z"
+      "added_at": "2026-12-30T07:01:37.623Z"
     }
   ]
 }
