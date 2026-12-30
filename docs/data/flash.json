@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T13:40:56.529Z",
+  "updated_at": "2026-12-30T13:45:54.809Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230164200-b0458eba",
+      "price": 19400,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230164200-b0458eba-k.jpg",
+      "posted_at": "2026-12-30T16:42:00+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T13:45:44.848Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:45:54.801Z",
+          "price": 19400
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
@@ -3409,23 +3426,6 @@
           "price": 196
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Ürünlerinde 900 TL ve Üzerine Sepette 350…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228212217-69276968",
-      "price": 350,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228212217-69276968-k.jpg",
-      "posted_at": "2026-12-28T21:22:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T18:25:38.621Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T18:25:48.707Z",
-          "price": 350
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3451,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:40:50.233Z"
+      "added_at": "2026-12-30T13:45:48.556Z"
     },
     {
       "store": "Amazon",
@@ -3467,7 +3467,15 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:40:53.512Z"
+      "added_at": "2026-12-30T13:45:51.787Z"
+    },
+    {
+      "store": "Amazon",
+      "code": "HADI100",
+      "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
+      "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T13:45:48.556Z"
     }
   ]
 }
