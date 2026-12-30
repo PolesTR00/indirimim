@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-30T11:35:47.227Z",
+  "updated_at": "2026-12-30T11:40:57.479Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hopfrög Kids Çocuk Botlarda Tüm İndirimlere Ek Sepette…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230143848-3650bbfe",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230143848-3650bbfe-k.jpg",
+      "posted_at": "2026-12-30T14:38:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T11:40:47.388Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Beypazarı Vişneli Maden Suyu",
@@ -3411,26 +3423,6 @@
           "price": 649
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Puma GSK Home Jersey Replica w Kırmızı Unisex Forma",
-      "url": "https://app.hb.biz/Y6oPtL56jaep",
-      "price": 699,
-      "image_url": "https://cdn4.telesco.pe/file/g5nzmIZb7ge2NFwa7ryLsKIWXDDOPwgUpFtrR-tuONj9ekaJ1ELzksJz2cc0zjPe1EuiMuEsxsphjxbGQKgDSOn7aBK9kvOXKdxoN0T_kom0GXlJp8kvtoYZXXirsXGDaHztSIRJyNcSgEr6fiE3QdV3MNzXfY7FvWsGeinNxuCnSMjtvwVh5mqewkfkCAZFiMeeH7viI8I-zM67eXaZ3Jw-vUuzm2CnO1rRKZVKMVrjEV_NE3XR8qlvOi8c_ArorXcPVxeHhzaYWw3MpTL_g3zh2-eB3F-qD3Vw3T0xH5LP_byQDnq411Hj3c52UAiJXv7M3mkJFELCIAojeZ0whw.jpg",
-      "posted_at": "2026-12-28T15:13:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T15:15:58.976Z",
-      "coupon": {
-        "code": "BESTSPOR300",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-28T15:16:01.987Z",
-          "price": 699
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3456,7 +3448,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T11:35:40.888Z"
+      "added_at": "2026-12-30T11:40:51.198Z"
     },
     {
       "store": "Amazon",
@@ -3464,7 +3456,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:35:44.200Z"
+      "added_at": "2026-12-30T11:40:54.455Z"
     },
     {
       "store": "Hepsiburada",
@@ -3472,7 +3464,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:35:44.200Z"
+      "added_at": "2026-12-30T11:40:54.455Z"
     }
   ]
 }
