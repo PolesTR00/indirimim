@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T18:35:46.713Z",
+  "updated_at": "2026-12-30T18:40:53.709Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo LOQ 15ARP10E Notebook",
+      "url": "https://www.amazon.com.tr/dp/B0GLNWZR7G?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 41761.67,
+      "image_url": "https://cdn4.telesco.pe/file/O9hM0a_kbh_oH-W64BisIDH6aj74YwixLpQh6zVErgVgES78Og6XVdEOb7nNU4ZuKapQ8GFCYXG7ge0KkORjHvTK9VIsXIp1hezVNtc8TBhcO9GJ3qwc85ZXV9BodVgn_G0XsGHfeW5Vx8VC8AaB4WRcztShKylIRAXlIXOsdMVMeCksx63Av8V1ksILKik2eH3PfZN6Mp7u-6CAOm15t3e2rrgqRtkQwBwRAi28-kdaoYr7WLCyF2VcbtkEz_s5CN9xvO5u4RNPjLOI4kHTKJzDFkV9j9WffnS9H9Po_F1Qir6a1BHgLCzY4VlU8G-NrICBLMVOkhhY6DqI55-3tw.jpg",
+      "posted_at": "2026-12-30T18:37:06+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T18:40:50.687Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T18:40:53.701Z",
+          "price": 41761.67
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dyson Big Ball Turbine Kablolu Süpürge Turbo Başlık…",
@@ -3407,26 +3424,6 @@
           "price": 206
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Koyu Gri Standart Fit Içi…",
-      "url": "https://app.hb.biz/k3o6MsaYXjzJ",
-      "price": 327,
-      "image_url": "https://cdn4.telesco.pe/file/kzilGBJOvW5bVvybaOjRAfxRcKNW0fyYos2O9cPEQ3PCxtQ-0zn4RhpHQozsq39H0ahUJbVO-a3nD9zZulea8UDYoGxnjGVKnUjEunZKXuTPcMjbSbvPzqowj5ZyB53e5dRj4dChMd-65OCd0kZtKpYh2bkmefGXfUjsqtFkUZbpWANtR2p91Z92uxZ2yilbCWRpCz9QCAxjwPksJ-0VWp6zpHu2cBHiG6ig8R5QtMa2Qj3sUJuyboMkWyvIGskTce_hSgs_PqYJEIqcUaVb5XK3Y6e_9RWUOTDn0RO2olfJp3Fl0t1b1Mc4szhVq3kKQCHtl8Coy423d5Rp2lUsfw.jpg",
-      "posted_at": "2026-12-29T08:26:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:35:42.573Z",
-      "coupon": {
-        "code": "YILDIZ350",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-29T08:35:45.589Z",
-          "price": 327
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3452,7 +3449,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:35:40.450Z"
+      "added_at": "2026-12-30T18:40:47.377Z"
     },
     {
       "store": "Amazon",
@@ -3476,7 +3473,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:35:40.450Z"
+      "added_at": "2026-12-30T18:40:47.377Z"
     },
     {
       "store": "amazonozel",
@@ -3484,7 +3481,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:35:40.450Z"
+      "added_at": "2026-12-30T18:40:47.377Z"
     }
   ]
 }
