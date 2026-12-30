@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T08:16:32.972Z",
+  "updated_at": "2026-12-30T08:20:49.213Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Çaysever Robotea Pro Connect 4 in 1 Konuşan Cam…",
+      "url": "https://www.amazon.com.tr/dp/B0BZJKX3CZ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 5601.64,
+      "image_url": "https://cdn4.telesco.pe/file/JSatSiz1QxFhSjLaCOoE-t-V7hAhQRbs-fiHBAcq9SxvTOJg5P6oXEhsrcfasZhECwNGaGAguCvcZRWPt7N-r_s2uhhPVJFsL3C5ZgJJvqFLmckHW0MlHfqTSycknYNNrT7kdOc03_4tCTw8IhlToUqMpvGbEt72jq2-Q4uxBvAvi-3wu7x4rQIdoy6qkdhgR3mNbJMW-dx8ndgnKW7P8QflijOwkrcWNrG9i2KzkFZJowMwBultciudfWSj2J82N7hh4iWwJ3H9f2vTVicfwm8pHtht73QglSg_JF55sQBWNcGg8XkYFGB_MbQo6nkpOlHgSRwixKXTNODQ4uyLww.jpg",
+      "posted_at": "2026-12-30T08:19:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T08:20:46.200Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T08:20:49.208Z",
+          "price": 5601.64
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Earfun Earbuds Air Life Bluetooth Kulakiçi Kulaklık",
@@ -3411,23 +3428,6 @@
           "price": 549
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Acefast J3 Seyahat Tipi Çok Fonksiyonlu Şarj ve Data…",
-      "url": "https://yakaladin.com/firsat.php?id=20261228155038-f6697c39",
-      "price": 399,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228155038-f6697c39-k.jpg",
-      "posted_at": "2026-12-28T15:50:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T12:50:45.910Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T12:50:56.419Z",
-          "price": 399
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T08:16:26.644Z"
+      "added_at": "2026-12-30T08:20:42.989Z"
     }
   ]
 }
