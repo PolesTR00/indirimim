@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T19:15:51.176Z",
+  "updated_at": "2026-12-30T19:21:10.896Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple Watch Ultra 3 GPS + Cellular 49 mm Koşu ve Çoklu…",
+      "url": "https://www.amazon.com.tr/dp/B0FQFJ2J2K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 49900,
+      "image_url": "https://cdn4.telesco.pe/file/Hp7edGZzR-USkYAR4lrduM-URx_dEios4qqb7FCLFY0I27uHl-jnY5vLuT2IGc4nK7IkLr4r6fX18B9bqt8r5bKsi0O0Vkblcn8Pr4_aMGTZMKnxJjUmtfPGRibntoGPoV2Nk1_jIa-G5OFx8pL_wKlyQ_vlHRwoAnzUwsS3o_lmPtgYv-X0TW0Qo-IqJlWmatmxZ9aTbQlGkcLY3M7MzhKTqYNH-2uY4wp_aww1qJklsVEt8nvug94evEQXaXh163SkNyzO4jsPHeZgP_O27AKof4fFXdwairrR2WerGQmhK-VsVTBWfKadHp9BUZJXuDQDcsWfHmVfSx8m4O0vdQ.jpg",
+      "posted_at": "2026-12-30T19:19:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T19:21:07.880Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T19:21:10.891Z",
+          "price": 49900
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Slow Juicer Yavaş Sıkım Katı Meyve Sıkacağı",
@@ -3401,26 +3418,6 @@
           "price": 414
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Learning Fun Uzaktan Kumandalı Şarjlı Excavator 1:12…",
-      "url": "https://app.hb.biz/8V5UjgGwcObY",
-      "price": 1229,
-      "image_url": "https://cdn4.telesco.pe/file/jAVVli_6HLwxygmrHSCMnuxbSrCc3s3f7-B0H54f-hTqQiy0N1aVNlXJc3aJkTwYsOHJwGy2zi2rjMa8hilkDE4TLl-NlmalwXkH_aw2u3UyFSV5uaJFgTBIqJe41Gperk_fJgYvJHZGWupYWoHNq76gwnkhEudfOqodN9_ZkmuR452uo-I0bOC567My0bfqGr6N7ON4F2PCieAAd20-Z1RhOlP6G6_y4KKIm5crvOP8Jp-cK3CyRmQM3QXX2fXiRgZO43zfgnGtoHf4FNeT3-iSfXFvfx4XQaSjNcYXFkw_IQC58fWwP77fiOi99TomS0MmD2vdLPnNA-4X_VkLtQ.jpg",
-      "posted_at": "2026-12-29T09:53:13+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-29T09:55:38.452Z",
-      "coupon": {
-        "code": "OYUNCAK300",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-29T09:55:44.715Z",
-          "price": 1229
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3446,7 +3443,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T19:15:44.925Z"
+      "added_at": "2026-12-30T19:21:04.547Z"
     },
     {
       "store": "Amazon",
@@ -3470,7 +3467,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T19:15:44.925Z"
+      "added_at": "2026-12-30T19:21:04.547Z"
     },
     {
       "store": "amazonozel",
@@ -3478,7 +3475,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T19:15:44.925Z"
+      "added_at": "2026-12-30T19:21:04.547Z"
     }
   ]
 }
