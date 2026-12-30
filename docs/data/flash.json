@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T10:56:31.876Z",
+  "updated_at": "2026-12-30T11:01:19.375Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung 85 inç Neo QLED 8K QN990F Vision AI Smart TV",
+      "url": "https://www.amazon.com.tr/dp/B0FB97KJRD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 289909,
+      "image_url": "https://cdn4.telesco.pe/file/FVrQ90laUPTbB_P6Bijq9yMIg2ejiLT-iSc9pjNU_7iXTxzUKcMWoybsvYMUCkUxQZA83I7Sb6KBual4sv10rCzgAs0DUonnW7X4nZElqPSGmfL0EpoiPsDZ9hzDZ6HRQhAtbTo0fPJdSDpz5utJVvPDCJFqVpAJ_9V4cCPAs8iuvz5Is7uzkmg4lzs3yo4Mibfe_htk49Yu1kmeKUuVIpXV6C2ETGHkEMZOHy3BqV2q0ZzPKydZpJtM4qYBwvcFKyGUjhH4qE0Pxrm98-cXkKWEhbiasjpKo5cPJIASJBlSO5uD0pbZBtaMTfXr8eLk2CWFTI1SpMjvSpUs8PlWIw.jpg",
+      "posted_at": "2026-12-30T10:59:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T11:01:16.352Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T11:01:19.367Z",
+          "price": 289909
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Jack & Jones Erkek Siyah Mont & Kaban",
+      "url": "https://yakaladin.com/firsat.php?id=20261230135923-ad11e03c",
+      "price": 1160,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230135923-ad11e03c-k.jpg",
+      "posted_at": "2026-12-30T13:59:24+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T11:01:09.405Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T11:01:19.367Z",
+          "price": 1160
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Wohler Değiştirilebilir Başlıklı Şarj Edilebilir…",
@@ -3397,40 +3431,6 @@
           "price": 839.51
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hepsiburada Güncel İndirim Kodu",
-      "url": "https://yakaladin.com/firsat.php?id=20261228180518-e4b3d2bb",
-      "price": 300,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228180518-e4b3d2bb-k.jpg",
-      "posted_at": "2026-12-28T18:05:18+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T15:05:37.783Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T15:05:48.137Z",
-          "price": 300
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Küçük Ev Aletleri Ürünlerinde Tüm İndirimlere Ek",
-      "url": "https://yakaladin.com/firsat.php?id=20261228180410-03cb7640",
-      "price": 250,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228180410-03cb7640-k.jpg",
-      "posted_at": "2026-12-28T18:04:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T15:05:37.783Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T15:05:48.137Z",
-          "price": 250
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3456,7 +3456,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T10:56:25.520Z"
+      "added_at": "2026-12-30T11:01:13.117Z"
     },
     {
       "store": "Amazon",
@@ -3464,7 +3464,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T10:56:28.858Z"
+      "added_at": "2026-12-30T11:01:16.352Z"
     }
   ]
 }
