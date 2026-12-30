@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T15:15:53.499Z",
+  "updated_at": "2026-12-30T15:20:56.309Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Stanley Paslanmaz Çelik Termos 1,9 lt Klasik",
+      "url": "https://yakaladin.com/firsat.php?id=20261230181853-ba4f6b24",
+      "price": 1740,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230181853-ba4f6b24-k.jpg",
+      "posted_at": "2026-12-30T18:18:53+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T15:20:46.233Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T15:20:56.302Z",
+          "price": 1740
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Molped Kalın Hijyenik Ped Uzun Ekonomik 16 Adet",
@@ -3405,23 +3422,6 @@
           "price": 133
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "komili 1878 Rich Aroma Nourish ve Relax Kalıcı Parfüm…",
-      "url": "https://www.amazon.com.tr/dp/B0D547VW4J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 72,
-      "image_url": "https://cdn4.telesco.pe/file/kOilG12lt2L0tfOlod5y3GwVb6g5HOb8Uffm69WEUPooRLpp1pW3h1pIjFqFmS8I1flZsqBX5AxAjgcCcCCqo-QFPDvf9OHSHk8PuXrlW0Em-yeuTzVYrR-63m1ccUK6D5KyUawTMEx-QcG5HH0WfQS9hDJvebmq48IQ73xlncqS1xfRTEPzurPVPELYlg0zl-zofwTrQNiAKeuVSaVhOWCykwWs9IPSQ7UeaYE2SCiXtQVg0Fwixmse-KOZmQ58wf5d9CNpeybCUUflDOCVbprtYo32QDnIH8Vs1WzjFVDdzGcg5hF2T5Z4XYRQmavNP4aoRvVh-FsvucD1wX_j7Q.jpg",
-      "posted_at": "2026-12-29T07:30:40+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T07:31:03.202Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T07:31:06.210Z",
-          "price": 72
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3447,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T15:15:47.208Z"
+      "added_at": "2026-12-30T15:20:50.054Z"
     },
     {
       "store": "Amazon",
@@ -3471,7 +3471,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T15:15:50.483Z"
+      "added_at": "2026-12-30T15:20:53.289Z"
     },
     {
       "store": "amazonozel",
@@ -3479,7 +3479,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T15:15:47.208Z"
+      "added_at": "2026-12-30T15:20:50.054Z"
     }
   ]
 }
