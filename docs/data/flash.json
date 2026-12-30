@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T07:11:11.727Z",
+  "updated_at": "2026-12-30T07:15:51.764Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "MODA ÜRÜNLERİNDE DEVAM EDEN KODLAR",
+      "url": "https://yakaladin.com/firsat.php?id=20261230101247-d7552e6d",
+      "price": 150,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230101247-d7552e6d-k.jpg",
+      "posted_at": "2026-12-30T10:12:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T07:15:41.758Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T07:15:51.758Z",
+          "price": 150
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas YB CAMO BP Unisex Yetişkin Sırt Çantası OLISTR…",
@@ -3420,23 +3437,6 @@
           "price": 12007.52
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nish Filtre Kahve Sumatra 250 Gr",
-      "url": "https://www.amazon.com.tr/dp/B07QZ2DV35?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 199.66,
-      "image_url": "https://cdn4.telesco.pe/file/bvTjtZKIiWqwW4QZ4SbVSEc092B_8PC-On44E2KDYx5hIFT1Ieje0QkpvHJstuRmQuT3OvXZ51IH206PZvNYUjoN9H5G_M_Sr25_5DEPEHxgHyQOdwE82XPvYc7R651HT5-WuLJSUQvE8fOgv4g7JrnDazQcMkeiXChM9maBmfiCzCWOsNpp1TBE1KP6pnyM_uriKhOSDPYX2-DN7hO0tVPmumbn9tCb-uKURwxhGswQDk6iDu1JrxasPvoXJjEl9OQ8Fm85HzjaS-TT8Bd4zgoxNjAZlcSOX_9A7jCK0FmxrBh36QC_Aq4GiKp8PgLcR28UWEIYATiB9p45jtxBfQ.jpg",
-      "posted_at": "2026-12-28T12:05:15+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T12:05:47.379Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T12:05:50.394Z",
-          "price": 199.66
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3462,7 +3462,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T07:11:05.489Z"
+      "added_at": "2026-12-30T07:15:45.513Z"
     }
   ]
 }
