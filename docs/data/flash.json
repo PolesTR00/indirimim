@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T17:01:13.717Z",
+  "updated_at": "2026-12-30T17:05:45.284Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "HEPSİBURADA TIKLA KAZAN BAŞLADI",
+      "url": "https://yakaladin.com/firsat.php?id=20261230200534-e183089c",
+      "price": 1,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230200534-e183089c-k.jpg",
+      "posted_at": "2026-12-30T20:05:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T17:05:35.316Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T17:05:45.277Z",
+          "price": 1
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "HIKSEMI HS-USB-E327C 32G U3 Silver Flash Bellek",
@@ -3403,23 +3420,6 @@
           "price": 5977.3
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple A16 çipli iPad: 11 inç Liquid Retina Ekran",
-      "url": "https://www.amazon.com.tr/dp/B0DZ75RS96?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 28695.23,
-      "image_url": "https://cdn4.telesco.pe/file/uuDWrJg09lozYtd8Txrarw38gnll0BmwLfuML-2GIX-Pr639XIOsyHxeeWnDU0pHrtjCKqAOBNxSCsEEKfoSV9bSmHCW5BLnakchEVQequR8HoSeD-kz9yNjDqKgHspWicj9SeTe0pwqFRE8V6jDeN97wZv2fStI4nslrpQGRhJ-DWbPiBqc8o4_rFAonZAbG713hwh8R60odHNjHOUIZ7V3a6H0ZJasQOAOSp7hi6R2MYkXzQHvp62jgzelHEWldh2iVcx3J5Linoi9tINyXV_-AEznQVrn4pbyrpwGFQ8of12dI1uTD1Zesmvo7FPLgsGwcF2yOaTF9xR0Qp4r3Q.jpg",
-      "posted_at": "2026-12-29T08:17:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:20:56.751Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:20:59.766Z",
-          "price": 28695.23
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3445,7 +3445,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T17:01:07.446Z"
+      "added_at": "2026-12-30T17:05:39.047Z"
     },
     {
       "store": "Amazon",
@@ -3469,7 +3469,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T17:01:07.446Z"
+      "added_at": "2026-12-30T17:05:39.047Z"
     },
     {
       "store": "amazonozel",
@@ -3477,7 +3477,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T17:01:07.446Z"
+      "added_at": "2026-12-30T17:05:39.047Z"
     }
   ]
 }
