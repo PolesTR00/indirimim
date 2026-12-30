@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T15:20:56.309Z",
+  "updated_at": "2026-12-30T15:26:01.138Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "FİKA PAETA TERMOS 1300 ML ANTRASİT",
+      "url": "https://www.amazon.com.tr/dp/B0HKT1LGZQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1699,
+      "image_url": "https://cdn4.telesco.pe/file/YvVNIpVhfgVTc8ZZNusr76dmRxKFaiCiCV8uCKAfUVsDJJS9TdCHLl3d09lMGQ2hEJWXr_ug4cTGOYEwCoMjSFBQoKFF_T6ZHct7-_yhutLrArnPqIyKZorwgsBbSvFGnmoJvXGDKSoZAGJhNlH3dT-IjJlibM1n3yYRqg7sDKxyKSLpMtOa8Aqjl3YVQuFWi7tBdKIyi19INLNK6MsarN7vIdmR2fqO3IktMWFR-QwQi6iqQ9pgmpZhWREyIynWg628tN6F4DgxmTikU5DF8EgaFf-eUCd8MQ5jlef9DilyWqMlTLGOyqzpNgm6oN2alByejNxu-Ly5skEREF4vBg.jpg",
+      "posted_at": "2026-12-30T15:24:33+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T15:25:58.122Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T15:26:01.133Z",
+          "price": 1699
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Stanley Paslanmaz Çelik Termos 1,9 lt Klasik",
@@ -3402,26 +3419,6 @@
           "price": 278
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Bingo Akıllı Yüzey Temizleme Havlusu Beyaz…",
-      "url": "https://app.hb.biz/su8K7E00m2li",
-      "price": 133,
-      "image_url": "https://cdn4.telesco.pe/file/f05yFd90IgTQxOHGjj9FUj5yCGjBw2AGhKtYaN4Ki0xo-euBzd5SedjLQaQChAKokvgAfb-1U_rVgCMBWd1uzimeF0ljIXcrN1YybbbKREOHtjI9fIFTsq7mGZ5xET7E2TGAKkonJ6eMZcfMwS_boRcnnbtKRC1SPZW8_w_3ch-Cz1In39fqOR8vzqGpKgyNNhJIs6uFh7_fVS3lJXTPrMAG4L3YqNyqXiMWMtJ_A1CyAKH8DWVkX2gSp2uXYiRjclLQCZngJDF9y240wJvwIFMtJlu7-HuEem2fLtBrX70AH2h8EfgDAiGj4Ew--OTY_vdXHCdXuBDpNF-Zm1llYA.jpg",
-      "posted_at": "2026-12-27T10:19:07+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-29T07:36:08.455Z",
-      "coupon": {
-        "code": "SUPER75",
-        "text": "ile 66 TL/adet"
-      },
-      "history": [
-        {
-          "at": "2026-12-29T07:36:14.784Z",
-          "price": 133
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3447,7 +3444,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T15:20:50.054Z"
+      "added_at": "2026-12-30T15:25:54.817Z"
     },
     {
       "store": "Amazon",
@@ -3471,7 +3468,7 @@
       "text": "Amazon'da 300 TL'ye 100 TL indirim kodu",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T15:20:53.289Z"
+      "added_at": "2026-12-30T15:25:58.122Z"
     },
     {
       "store": "amazonozel",
@@ -3479,7 +3476,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T15:20:50.054Z"
+      "added_at": "2026-12-30T15:25:54.817Z"
     }
   ]
 }
