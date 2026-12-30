@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-30T06:21:22.655Z",
+  "updated_at": "2026-12-30T06:25:44.853Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple iPhone 17 Pro 512 GB: 120 Hz’e kadar ProMotion…",
+      "url": "https://www.amazon.com.tr/dp/B0FQG1CTVT?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 108455.82,
+      "image_url": "https://cdn4.telesco.pe/file/KLDrccmoUjsgtPUlfEj1l_xm5wtLpGjQyoSiiORsy1Gfil2GoHjrM5DMoWpiha00IikDxX2riodMm9PSnK9vB5hQzY8Glusj0t1aseOd1Uo4KKi8qqf52R9uL1lw7gVXKYdD9kPPhqmt3dtCzVdfkcTZdmCTZPNMBVQsbyRoX_fMd3OR6ajQnqyzZWcSoqdu0GpxikRyGBFsTgS8Fmw5OCPVtl_IZ4parOolB43XGnbvDh1Cyol4uhRgYvigJwCndi8d9CovBxmICQ4Ow9KOV3SYjBb3-aMQfIEvHtJer9gpyZceUBkW2DgbugDtswqTdMmh5jo5-BYElOGeOvv4Sg.jpg",
+      "posted_at": "2026-12-30T06:21:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T06:25:41.835Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T06:25:44.846Z",
+          "price": 108455.82
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ÜLKER Metro Çikolata Kaplı Bar",
+      "url": "https://www.amazon.com.tr/dp/B0827CK3QF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 51.93,
+      "image_url": "https://cdn4.telesco.pe/file/UPYRSNyWtkYTB7YPFkXAhTABTWLlgDndeC459xtUpQNENPlcTEAx6HIf4UUSUidMfoaA87d1ggffGVBvX10luTzVdDcckMRe6xOdmeixwwbatljXK0eFk2SCEZp_-YodETwgZMVhxGKr4W93lrbLjFAMpfiNXj-Tjs2cNrcV-HhkKLodGVRMrE1SSfSapVuF_x1RUbVW0iMupmVRGFcecexWqSRr0F31TjadPSdoTK6cv4oKxAqQIU1ItdOAoFY8VLv6LJehjWMtaXgP_874ZLKfLQgRQJiuItWcyHDI2nPWj_XQ6Vx1WT1CgAV2Ao_IZy5yjKm2TcctlG7iKrTU3Q.jpg",
+      "posted_at": "2026-12-30T06:24:14+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T06:25:41.835Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T06:25:44.846Z",
+          "price": 51.93
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Fast-Flow Water Jug Jug 7.5 Litre",
@@ -3393,35 +3427,6 @@
           "price": 332.06
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Markus Satırlı",
-      "url": "https://yakaladin.com/firsat.php?id=20261228135335-0c611525",
-      "price": 459,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228135335-0c611525-k.jpg",
-      "posted_at": "2026-12-28T13:53:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T10:55:35.457Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T10:55:45.506Z",
-          "price": 459
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Ayakkabılarda 2 Al 1 Öde Kampanyası Tekrar Aktif",
-      "url": "https://yakaladin.com/firsat.php?id=20261228134923-c8b29c30",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228134923-c8b29c30-k.jpg",
-      "posted_at": "2026-12-28T13:49:23+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T10:50:53.723Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3447,7 +3452,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T06:21:16.421Z"
+      "added_at": "2026-12-30T06:25:38.526Z"
     }
   ]
 }
