@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T07:31:18.578Z",
+  "updated_at": "2026-12-30T07:35:46.313Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Koza İç Giyim Erkek Pamuklu Mavi Baskılı Cepli Şort…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230103319-1550ce10",
+      "price": 373,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230103319-1550ce10-k.jpg",
+      "posted_at": "2026-12-30T10:33:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T07:35:35.875Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T07:35:46.306Z",
+          "price": 373
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY The IceFlow Twist & Flip16oz Termos Su Şişesi…",
@@ -3411,23 +3428,6 @@
           "price": 65.45
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Palmolive Moments Lavanta Yağları ve Böğürtlen ile…",
-      "url": "https://www.amazon.com.tr/dp/B0C4Q9DXF9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 277,
-      "image_url": "https://cdn4.telesco.pe/file/PxMsb7ho9PckcFUpMCQDMDvHy9XM7EeDZMna3k4pRGllkuvBBOl3OJEnRFwDzZjgqL0LLnYJR41WR9xL8DLIONhjbn1z2_Q9SAdOBbfQZoqn2JUC2fzEbSwFWCq7ux1GooS8_ScTL2rYjPQ5kUere6lALNq63RP_U_LJOUOlp0hVk2sMFK06tfeE2IzSmkzvFijGdw6qGJETy5Tvq_lz_E1CO48YU2RkXu3Nk3ewngCJAhDBIVGs_suUFLyF_yWjl53X4ozwH-zCKUYHqC8mwxg6MDsN4UvNEBHn69nPL6v7QYgmhsdUwLYXboXLcwPOM2LeEJlCtPaKEIs_QQ05nw.jpg",
-      "posted_at": "2026-12-28T12:34:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T12:35:42.370Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T12:35:45.383Z",
-          "price": 277
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T07:31:11.806Z"
+      "added_at": "2026-12-30T07:35:39.975Z"
     }
   ]
 }
