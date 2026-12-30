@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T13:10:56.623Z",
+  "updated_at": "2026-12-30T13:15:55.253Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Gökyüzü Işığı Profesyonel Çizim ve Boyama Için Keçeli…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230161443-e9531682",
+      "price": 370,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230161443-e9531682-k.jpg",
+      "posted_at": "2026-12-30T16:14:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T13:15:44.930Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T13:15:55.247Z",
+          "price": 370
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPhone 18 Pro",
@@ -3404,23 +3421,6 @@
           "price": 143.27
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Streamline Blow 26 Prç Kahvaltı Seti Rnd",
-      "url": "https://www.amazon.com.tr/dp/B0CCMKQCP6?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1593.51,
-      "image_url": "https://cdn4.telesco.pe/file/rDiNsCZUq_P92uBSFHE3rjhhhvYD4EL7NIpgJJKy9k-eb5_rsyBVMseE6N1cduSS1LB_oHygEbfM8v8xsS6htvG6AIBEujqz0yWZuz7yD3e1nP1BcY61RWVLlYDRWLHkbQ_WLR_NCV35hJnr0S98mk1YCzfY4biLV7mdphdkCfmoIttRHxBr2ScTZvU57p-EXbtQ6f4c1GrpeM-zhZFZKPHq39Nb41OSNN6l7ej8GUjdXt0qZiSgEEvsk6C-LrdiClJZQ6UIZSRyS45gnA5vzqYpydDnXMYdGkNjsbYPaMgDZN2GuzHaS9WQ0WjpNrQj4m16NbXa6926UyYhViMleQ.jpg",
-      "posted_at": "2026-12-28T16:52:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T16:55:41.947Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T16:55:44.959Z",
-          "price": 1593.51
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3446,7 +3446,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:10:50.292Z"
+      "added_at": "2026-12-30T13:15:48.940Z"
     },
     {
       "store": "Amazon",
@@ -3454,7 +3454,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:10:53.603Z"
+      "added_at": "2026-12-30T13:15:52.236Z"
     },
     {
       "store": "Hepsiburada",
@@ -3462,7 +3462,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:10:53.603Z"
+      "added_at": "2026-12-30T13:15:52.236Z"
     }
   ]
 }
