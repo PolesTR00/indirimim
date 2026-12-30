@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T19:31:05.722Z",
+  "updated_at": "2026-12-30T19:35:42.901Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "4Berry Y376 10000MAH 22.5W Süper Hızlı Şarj Type-C ve…",
+      "url": "https://app.hb.biz/nu72Fi4bBGi4",
+      "price": 541,
+      "image_url": "https://cdn4.telesco.pe/file/tQMJXmRycJzL58L39z89ay6ZPQhFhHRSztGeZmNDi0FSZ5yrMoOsuHGynNs-YMAfwL39-DBQQRJJ4-uvHJkoY771_-tvoB4l1jE7PGWSCGADa6gmBPD-4mHcz4PbfaSEiDQRrsRoAWxrDuQ3ZT-LyAkiJb8yXRFHUIA2WsvQm2NSxF-kanN7Ei491f5FxxXjG2Al0F-iUbkaP2_d7VzY2BhDbMXrijfAiLleT_2-MsMFe6LxLRqiyKTVYUXRxGd-FCz-PyKwhVt15BSzMRhlDZxYLIsBOg-PUULvBEmflc2F9B1RcG_z3prSePNHcYyWFlabtUON33NyCt9AkvMhOA.jpg",
+      "posted_at": "2026-12-30T19:32:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T19:35:39.884Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T19:35:42.895Z",
+          "price": 541
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Milka Spread Fındıklı Sürülebilir Çikolata Kreması 350…",
@@ -3409,18 +3426,6 @@
           "price": 400
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Momordica Seçili Ürünlerde",
-      "url": "https://yakaladin.com/firsat.php?id=20261229140005-6450ebd9",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229140005-6450ebd9-k.jpg",
-      "posted_at": "2026-12-29T14:00:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T11:01:07.184Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3446,7 +3451,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T19:30:59.467Z"
+      "added_at": "2026-12-30T19:35:36.653Z"
     },
     {
       "store": "Amazon",
@@ -3470,7 +3475,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T19:30:59.467Z"
+      "added_at": "2026-12-30T19:35:36.653Z"
     },
     {
       "store": "amazonozel",
@@ -3478,7 +3483,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T19:30:59.467Z"
+      "added_at": "2026-12-30T19:35:36.653Z"
     }
   ]
 }
