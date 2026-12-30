@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T08:39:49.839Z",
+  "updated_at": "2026-12-30T08:40:58.566Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nestlé Nesquik Duo Sütlü Kakaolu Tahıl Gevreği 310g",
+      "url": "https://www.amazon.com.tr/dp/B08G1TVFJ7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 97.46,
+      "image_url": "https://cdn4.telesco.pe/file/mdjf7VeJXgqGnpExUSMGphKoMpK-7tS7FKEyQryscUIUu4pSp3ouPftp9m6gJMkNnKZvZdnHYOHsjz-nhDq12Mqgy61Nz1DXw6WjI5-qdym4ebxhLMCYZ1Y5tXahZI0qVhi9ZRU2Qv1yTEsZ8_2zKGvG5zmvD0nL9aivGRXaxs6jcF7ludJrZRn3ulFwpFNb-dwKSCKxO8YwHoSSNuUX39zumqDhJ8rPl6Q0nf4NBt3-Dv6p6RskRTJUYUH8UzJu-NjQpPzSoMYzdsbrIYncrNLa1lquZgu-2MmCmVHGywYS7OUIvjz6XJPse7YICnc4CuxiL44vhqPkL5ayv9krAQ.jpg",
+      "posted_at": "2026-12-30T08:39:26+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T08:40:55.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T08:40:58.560Z",
+          "price": 97.46
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Vanish Kosla Tül Beyazlatıcı",
@@ -3411,23 +3428,6 @@
           "price": 1424.05
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Oral-B CrossAction fırça başlığı",
-      "url": "https://www.amazon.com.tr/dp/B07HHBF923?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 699,
-      "image_url": "https://cdn4.telesco.pe/file/gdPiGjksFMb7mpjG3kXStseI1HSOv5S91ZM7HmYNngYXumlC_RSj1qwqY9k9G7nQUJ1xmOe-OrrH47NB_vJtqUXG9-iBLYZAZm2DAIlkdYUbtxfyIPO2qst3yp3jDI_m8PMimAZmlDRFye2kWF9LD7cDQWKbJFXLoWZE9A_U1wlLml6fAkUqhp1oyxPerAxE6z6mUD7X-MmYe-hxQtHBtkJjJfDp9PriBdxBs_n49eWar-ZoUSDnFnZimv2cAlMhVt86eKblWZkyzKSb4kOESt0_GD1rZw1o2VS9w4SkfqvtOCe-QJkPynnIuqq9ts4wA5qTlTQX2GXjJRtLzOlwyg.jpg",
-      "posted_at": "2026-12-28T13:33:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T13:35:42.879Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T13:35:45.894Z",
-          "price": 699
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T08:39:43.491Z"
+      "added_at": "2026-12-30T08:40:52.314Z"
     }
   ]
 }
