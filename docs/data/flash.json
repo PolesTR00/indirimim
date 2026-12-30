@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T18:10:56.845Z",
+  "updated_at": "2026-12-30T18:15:58.548Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch EasyGrassCut 18V-230 akülü çim biçme makinesi",
+      "url": "https://www.amazon.com.tr/dp/B09LM6WK5M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2800,
+      "image_url": "https://cdn4.telesco.pe/file/TZQgnaQ7dGcUpgf5f1avg6E_gWxPFhALIQdCFxIkKX_KZNe_SuZtfQlcLvkFvC6EvO6-GEvKvHUbbHGy79qOIAWdkiPjm3_DY0-Uz4rCuDT40bQ8g-b25q9fHDz4Cf7-TE53Vrw7etG6r9jC50TT99ejsisw3F8fedShpBgmh3XUcSPY3Y7rw09-hueu16apkeuxwn8Qaf7aSWTnzcC6Jg4N8i92XzcJVD17W8zDYnUBkR9awt7nWOhehHrbUGDPDX78Gix53o4zLjFz2eNyY0MEcXPU-NsNeCr3AnkrpCdJm5iSmAQ00W9ClaX_YgyG8GH7H1SUIklmiFi2e03jRw.jpg",
+      "posted_at": "2026-12-30T18:11:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-30T18:15:55.525Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T18:15:58.540Z",
+          "price": 2800
+        }
+      ]
+    },
     {
       "store": "Teknosa",
       "title": "Dyson HushJet Kompakt Hava Temizleyici HJ10",
@@ -3413,23 +3430,6 @@
           "price": 528
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal Titanyum 1X SimpleCook 28 Cm Difüzyon Tabanlı…",
-      "url": "https://www.amazon.com.tr/dp/B09K44B9MW?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 607.11,
-      "image_url": "https://cdn4.telesco.pe/file/k9sb_iws42ZE2y49yfjzD9t5hHMO69bui07mr8alUnV1THPFUbWnSsi0rOK22DNBSr1n4Vt8ti_L3vlGChtP09JCsiU4JTyhgqY_VerE-cKtGI0Jm1PY54ONz9Ec9I_igsQyf0Zi8pXx-E11wOnjNug5AHt6M1SkRBkp8x3gM1GTfjmrGzDQpDgcV3EeBK3ZDmneY4fWcYxinkgpVRO1IUAjMjSC1c6owYBr4TfqpN3Pe8Vya8aHf0X3QIeYbpxOhConvNKQfBv-oD2QqSVAT3QRw6mdXPsLxJBWc1N0z-huJpeejN4yVj1EGfnmr9vgYXzzM9T9a-Fry8TmbNiOwg.jpg",
-      "posted_at": "2026-12-29T08:28:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T08:35:42.573Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T08:35:45.589Z",
-          "price": 607.11
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3455,7 +3455,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:10:50.583Z"
+      "added_at": "2026-12-30T18:15:52.177Z"
     },
     {
       "store": "Amazon",
@@ -3479,7 +3479,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:10:50.583Z"
+      "added_at": "2026-12-30T18:15:52.177Z"
     },
     {
       "store": "amazonozel",
@@ -3487,7 +3487,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T18:10:50.583Z"
+      "added_at": "2026-12-30T18:15:52.177Z"
     }
   ]
 }
