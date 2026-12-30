@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T12:01:14.239Z",
+  "updated_at": "2026-12-30T12:05:48.922Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Enterogermina Kids 30 Flakon 2 Milyar Bacillus Clausii…",
+      "url": "https://yakaladin.com/firsat.php?id=20261230150401-b9e340d3",
+      "price": 684,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230150401-b9e340d3-k.jpg",
+      "posted_at": "2026-12-30T15:04:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T12:05:38.876Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T12:05:48.914Z",
+          "price": 684
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Ateşler Kuruyemiş Kokteyl Karışık 170 gr",
@@ -3406,23 +3423,6 @@
       "added_at": "2026-12-28T15:35:41.407Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Reebok Unıc Run I Kırık Beyaz Kadın Sneaker",
-      "url": "https://yakaladin.com/firsat.php?id=20261228183203-0c462d3b",
-      "price": 889,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261228183203-0c462d3b-k.jpg",
-      "posted_at": "2026-12-28T18:32:03+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-28T15:35:41.407Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-28T15:35:51.843Z",
-          "price": 889
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3448,7 +3448,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T12:01:07.913Z"
+      "added_at": "2026-12-30T12:05:42.669Z"
     },
     {
       "store": "Amazon",
@@ -3456,7 +3456,7 @@
       "text": "Amazon'da 800 TL'ye 300 TL indirim kodu (İlk alışverişe özel)",
       "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T12:01:11.224Z"
+      "added_at": "2026-12-30T12:05:45.900Z"
     },
     {
       "store": "Hepsiburada",
@@ -3464,7 +3464,7 @@
       "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
       "url": "https://app.hb.biz/KKePeMlQ5eq3",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-30T12:01:11.224Z"
+      "added_at": "2026-12-30T12:05:45.900Z"
     }
   ]
 }
