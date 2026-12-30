@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-30T16:24:21.286Z",
+ "updated_at": "2026-12-30T17:22:18.147Z",
  "pp_at": null,
  "steam_at": "2026-12-30T07:04:59.038Z",
- "live_at": "2026-12-30T14:29:53.506Z",
+ "live_at": "2026-12-30T17:21:53.504Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -150,27 +150,27 @@
    ]
   },
   {
-   "id": "epic-free-the-survivalists-a43bfc",
+   "id": "epic-free-another-crabs-treasure-643c46",
    "store": "Epic Games",
    "kind": "free",
-   "title": "Ücretsiz: The Survivalists",
-   "start": "2026-12-29",
-   "end": "2026-12-30",
+   "title": "Ücretsiz: Another Crab's Treasure",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
    "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/the-survivalists-a43bfc",
-   "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+   "url": "https://store.epicgames.com/tr/p/another-crabs-treasure-643c46",
+   "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
    "src": "live",
    "regions": [
     "ALL"
    ]
   },
   {
-   "id": "epic-free-59e442a7230d4f5ea04d51c79d4eda1e",
+   "id": "epic-free-bc46e442de0b4d2aaf317a947e1c0ce1",
    "store": "Epic Games",
    "kind": "free",
    "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
-   "start": "2026-12-30",
-   "end": "2026-12-31",
+   "start": "2026-12-31",
+   "end": "2027-01-07",
    "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
    "url": "https://store.epicgames.com/tr/free-games",
    "image": null,
@@ -184,7 +184,7 @@
    "store": "Epic Games",
    "kind": "sale",
    "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-30",
+   "start": "2026-12-31",
    "end": null,
    "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
    "url": "https://store.epicgames.com/tr/",
