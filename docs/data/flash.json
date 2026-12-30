@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-30T20:01:10.247Z",
+  "updated_at": "2026-12-30T20:06:25.708Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Outlet Kitaplarda ₺400'ye ₺300 Kupon",
+      "url": "https://www.amazon.com.tr/promotion/psp/AUO25YD3XGT0D?tag=ozelfirsat-38063-21",
+      "price": 400,
+      "image_url": "https://cdn4.telesco.pe/file/EKoV_kBeBjxE5chEcpF0qakg9ubPl6NpUzQBISD_xSTjs73-M1VNgmzdjhAe_HGYs7ZaGO_ADxx29XdJc1LrO2GyG5L8TRDRbxOBMt11yiS-pG0957gx-lS2c-_WIIDh-hhdoU7LYL6u7DBKdmNergU6TMHkIXLxlBTvXUvIY-iItYVsM6i84UHaDOUJ2Nn1ErNeOlz5YdwH8rvrYbmvUH3hG82VZFOWHYN1VbY9_jWXwG8gnjwc0U40AxSLfi_a01maJNZ--8rziIWyq-3xJ62QmSs6ouXR9FC58TXxRpzAqzTgUdrr74nPoX697F8W74VqutpDfILgK1Oaipa1TQ.jpg",
+      "posted_at": "2026-12-29T10:55:14+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-30T20:06:19.330Z",
+      "coupon": {
+        "code": null,
+        "text": "Kitaplarda ₺400'ye ₺300 Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-30T20:06:25.703Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Merrell Mtl Long Sky 2 Matryx Erkek Patika Koşusu…",
@@ -3406,23 +3426,6 @@
           "price": 1504.58
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli…",
-      "url": "https://www.amazon.com.tr/dp/B0HCCQFN5Q?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1288.35,
-      "image_url": "https://cdn4.telesco.pe/file/lfQoA2WvV55SOGJKHvVpUzBDmTnlYYq367QPM7jrFT6Zesg2lfTgmR-KtiVYOK9GpWv8XodaieeHwq75w1D2RRqNLoRILyQFL-S37YSLpCmQzYG7YaS6xo2qJb26NI0o7Rm0UM5jrmuGXq5xaryn9pD-XtP-xx1MRNbOuemDQDpr4s3mEHmFu9hBhri7fPeROUJ7ywcxq12tzCU1y1KCMpzK2lql4xPoU4zy2u62XIif7ddoZbh8MHbyHu8yEhiIa0tfGtbbzDpzVeYcsOt2HGOKFBpoF5HEiEm4dE4D1Eigs7gB6PdLlORfFrT9X9b7PywtKhtPasp1Z2pSUUXXWg.jpg",
-      "posted_at": "2026-12-29T11:10:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T11:11:15.382Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T11:11:18.393Z",
-          "price": 1288.35
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3448,7 +3451,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T20:01:03.984Z"
+      "added_at": "2026-12-30T20:06:19.330Z"
     },
     {
       "store": "Amazon",
@@ -3472,7 +3475,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T20:01:03.984Z"
+      "added_at": "2026-12-30T20:06:19.330Z"
     },
     {
       "store": "amazonozel",
@@ -3480,7 +3483,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T20:01:03.984Z"
+      "added_at": "2026-12-30T20:06:19.330Z"
     }
   ]
 }
