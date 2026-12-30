@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-30T20:06:25.708Z",
+  "updated_at": "2026-12-30T20:10:50.584Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Hayfene 2'li Kabak Çekirdeği İçi",
+      "url": "https://yakaladin.com/firsat.php?id=20261230230224-e5358281",
+      "price": 525,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230230224-e5358281-k.jpg",
+      "posted_at": "2026-12-30T23:02:24+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-30T20:10:40.555Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-30T20:10:50.578Z",
+          "price": 525
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Outlet Kitaplarda ₺400'ye ₺300 Kupon",
@@ -3409,23 +3426,6 @@
           "price": 138.9
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tefal Titanyum 1X SimpleCook Difüzyon Tabanlı 20/26 Cm…",
-      "url": "https://www.amazon.com.tr/dp/B0C2J799CM?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1504.58,
-      "image_url": "https://cdn4.telesco.pe/file/IX41oWkEo_okvNmhoVYpV3qazbehu9tY328qMtsxp_gNyBQzqjxoPZSlNIcNxRFonD9PC_z4wVFcnzREQJ_A1C_GNtFUo7tCEECXH6C5dC-MQ0LKD3Tru0jDZLJKl-ldT4Zar9SnP4VG2pyZVz-qQP0wwQG_V1kyBU73LsMZJRCYddtLexd45ZAYjb-mMn2RAS4aozn8QBiuYXrhsqk_4NSBdt8jXGl-WvDh_qQvrDIFlLMVIQ8aoT2p0WBYDT1c_o7d-W1nzDpAwIbAtkBqXNNT_f-P0HWr-2sPr4AhRvEfXN1U9-S0OIeTZNXtKGSxZlUWk2s235ERXDN4fEPQ2Q.jpg",
-      "posted_at": "2026-12-29T11:08:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T11:11:15.382Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T11:11:18.393Z",
-          "price": 1504.58
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3451,7 +3451,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T20:06:19.330Z"
+      "added_at": "2026-12-30T20:10:44.330Z"
     },
     {
       "store": "Amazon",
@@ -3475,7 +3475,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T20:06:19.330Z"
+      "added_at": "2026-12-30T20:10:44.330Z"
     },
     {
       "store": "amazonozel",
@@ -3483,7 +3483,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T20:06:19.330Z"
+      "added_at": "2026-12-30T20:10:44.330Z"
     }
   ]
 }
