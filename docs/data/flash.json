@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-31T13:31:09.772Z",
+  "updated_at": "2026-12-31T13:35:43.907Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Erkek Premium Pamuklu…",
+      "url": "https://app.hb.biz/YScQCBfeLFRg",
+      "price": 214,
+      "image_url": "https://cdn4.telesco.pe/file/jdRonC0EeG0gl0wIJeX9Y0p3DTHJ9fNwSY4vX5mU1fw9voBO4QG0E6a8bldXLDktSgXG0MYRudhRqxyGsqYFFQw5tHL3kFN3wiJRc6Gv6_JLcLpBc8Kf62ai_Ho_IDeVyKH8CFQQYzZ_eekiKLcrr3Bp0UuKpEVfgjqKvqU2E26bHjCEFrivMBwnKgV7XBbwZl1sXZRiHwVkS7AWWEMTNWP0g4BGX65COw57Np3tzrbSyMXG4Vx32y1icaDpzeZMENEdbU2k4tyOmC14L2fgurCofrrjfzfZqukPq3LXc6jqYTRuyXJ7PFGpaYozXVBLFFzwVOQkG4gw1zx1qlODyg.jpg",
+      "posted_at": "2026-12-31T13:31:28+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T13:35:40.890Z",
+      "coupon": {
+        "code": "YILDIZ300",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-31T13:35:43.902Z",
+          "price": 214
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour Storm Coldgear Infrared Shield 2.0 Jacket…",
@@ -120,14 +140,6 @@
         "text": "sepette kullanın."
       },
       "history": [
-        {
-          "at": "2026-12-31T10:50:57.316Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T11:05:43.133Z",
-          "price": 417
-        },
         {
           "at": "2026-12-31T11:10:51.503Z",
           "price": 442
@@ -358,6 +370,14 @@
         },
         {
           "at": "2026-12-31T13:31:09.765Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T13:35:43.901Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T13:35:43.902Z",
           "price": 417
         }
       ]
@@ -1756,7 +1776,7 @@
       "title": "Lipton Doğu Karadeniz Dökme Çay",
       "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 230,
-      "image_url": "https://cdn4.telesco.pe/file/iE21yxYZXDkpedZsTUVlamexV1xS0mJO_jnDauBka8fvR--5VhVANb_80eEV1rupjowImANemI1qelvUKcV9uXrU9SIi77c5ZnQ9K5fkTOKPUolSX_inWMY3BP7V_8oy5f-yPpjLNFl789qn8l3mDO7PKyicIEHtgJB0L_L4nvpYUCQQ5i8wULJ56HnTDlkc41iGWQ-jEVe8hSAQup38fKJ32ul3SCmfJWNyjRylrWA5bgnlLqO2_yp38UDisp2E2BBfRAIceJj6sYBxYYztcIxj29k4-AJwqC7F6XCCo961cgJggp9dnQZHfhV-e_vlusmbPoIYUCl9B91u73gs8w.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Z75UsWnKo03EtAt05zLdwSAf20v386MHFW5TtuL8dP-FtsFvVZCwR7vHERmyTuQk7PYrr8qusGJQNt8IkPgctrA1dz5UmonAYdb5urxAa9GYkr6SrR-LJnjDFoZl7BAguSAKyKiSvs0Ek8Q8EXHJqkZR71cXOiBeRfbBSKD4ZPjvz8ZASdZAU9lpfwYR44gyMPGkmp71yNoAJOHFP1QA9FRK8Gphod6FA-xJ8IfwkVjtsRT86kH3tqfqKA7hmbo8gPhWjGZ7qOCeHuli5R9c8wv6yQ3qEy-rOD2NigUKn2xJujZBVyYCfIj3BL64a5Cv_DtRzGY_TPD2ViwKNvSSSA.jpg",
       "posted_at": "2026-12-30T13:47:48+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T13:50:50.236Z",
@@ -1776,7 +1796,7 @@
       "title": "LİPTON Yellow Label Dökme Çay 1000 gr.",
       "url": "https://www.amazon.com.tr/dp/B07K8YDLT1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 239,
-      "image_url": "https://cdn4.telesco.pe/file/Gjk5EhKLCTcoLizdeJLahEEtGzAC9orzcTb9nRrl7ok2qRy3xhrBTrjfznyaYaGpu9qagS6ZAonK9lEUk9mTjx_I9OzkGP4bDzywlTQ9TNosuhg6YWMbXv10lZr50VKMy6QelhNZYsfVrVfOD-funznfsglXccv5hwCGtpG-kbRnBD7iDjEoE9vIgHImOWTe3A1xhHzSD3-3_P9l4T3Xr6Jt2tkd-iu8R2mmzINAwrziX1LKoIyqVh6hzy2uzSYQIgMKGhMo6BxWXY2_43eMra0xt7JbZ9rZ-wTEtMErym9CtDKRCG9E4wRnETQZKbAZZ_N-bZGgcbshpYdnjhESzQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Qt5lG7xk9oxWB6o383QcXpDiXy9JOSMlPFJYNr2Y10B_YFK3KgeKhYAuAW3kIYTl2LnNyUqyp_0e5VI79fiknKSMwobkKMSM7NI9oSedQ_ywxfjvW70PIwhixw_nVjdsEBgPoJKdVYMRErDoYAF1e1eEPdeDk7Q8VG9veaZSELVSrpybUw0CShyzKmD5g12Ff12GwXVe8m72-MsFKh61gcSAPtNfHCvxwbClf1dApZWkFRQDtgPlsUaySrf7PN3UhammN9mQxRIuNa9lLGNnk0dM3Ja0OiuVvisg6ZcGfmZ26ZPTN6b4YBKRXYJkD9VSyjdRBdsr0Ul3-oWL5mfKJA.jpg",
       "posted_at": "2026-12-30T13:47:11+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T13:48:49.416Z",
@@ -3659,26 +3679,6 @@
           "price": 29
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Leda 36 Parça 6 Kişilik Çatal Kaşık Bıçak…",
-      "url": "https://app.hb.biz/SHCvxhBYobBd",
-      "price": 1398,
-      "image_url": "https://cdn4.telesco.pe/file/cZCvoKzkeQLG0NrvB8ftKMmyClS1mfYD1P_yjLxVEr6RJZ6jysKby7XJn9E9jnWLLxoIi711tZR4YqFISROiGxCgXUeDlSluDUE4_6TPtgqURxsF7XAuHIdVnTADKk_EbpMOmZtPD9x4IFBS62Jf1KzVFoRS2NHdyg4mNVRmUBlJ90XbehYb97dRINOtq73ZU0DxM3pkQ07Gpg2G2hG18rjqvdCxDmqRLRn6ZI795kuouzIv4zYGZT4iF_IP2pSIwC_PuQn0ruqPNEkjKhviJfBZ2c1sMTS2AbXk08J171Qv3jPYYkSwtY3lhw0Lj1qA4okPgjvaRXYn9FQXn0c_yA.jpg",
-      "posted_at": "2026-12-29T17:35:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:40:51.305Z",
-      "coupon": {
-        "code": "VITRIN100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-29T17:40:54.321Z",
-          "price": 1398
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3688,7 +3688,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:31:03.489Z"
+      "added_at": "2026-12-31T13:35:37.622Z"
     },
     {
       "store": "Amazon",
@@ -3712,7 +3712,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:31:03.489Z"
+      "added_at": "2026-12-31T13:35:37.622Z"
     },
     {
       "store": "amazonozel",
@@ -3720,7 +3720,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:31:03.489Z"
+      "added_at": "2026-12-31T13:35:37.622Z"
     },
     {
       "store": "Hepsiburada",
@@ -3728,7 +3728,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T13:31:06.752Z"
+      "added_at": "2026-12-31T13:35:40.890Z"
     },
     {
       "store": "amazonozel",
@@ -3736,7 +3736,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:31:03.489Z"
+      "added_at": "2026-12-31T13:35:37.622Z"
     }
   ]
 }
