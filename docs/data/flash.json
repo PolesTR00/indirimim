@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-31T05:20:55.892Z",
+  "updated_at": "2026-12-31T05:25:47.276Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
+      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 9902,
+      "image_url": "https://cdn4.telesco.pe/file/hvrXzSkSDFKImPSnQQu560IyPSMD6-HJ0BIslbRbOQKUvLF9NDzmdL31C8UoLj8hccFjH3Hf0eKpds5awPEbCaclCroG9kP-8FHK38JKMfo0ie_tzcd12Dh23bsiuuXrL0SiAy0ncTjIl2tH8GVZRFCynbte-laCN3XZJvoIire7hJ5pBvAuTZ_nvgQ_g0YAq1RajebwSgS_ShdQYt7Ocy43CHtdtedpeGEUojKNlKMFV9xguDLKATkuInFYqBdUf9cP72oGc6y2e-LPg9YT5PYXvVCFvhe6yRxldHe1rj7sg5Q7gNB6KCZvmJd_MowUKb0vQ4aFRp4rRcvLywy9Tw.jpg",
+      "posted_at": "2026-12-31T05:23:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T05:25:44.254Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T05:25:47.268Z",
+          "price": 9902
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "STANLEY Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 5250.88,
+      "image_url": "https://cdn4.telesco.pe/file/LZ9qo6YiaseRlx1ZQONREYbpuKbRIFpCUPoBAAGae2uSfkVWQ2zgsahZK0gFFwsPgmM5XYMTV48PP_x3LQQoQBAAIWTcfqKqGP9Wm9NYWUnAhh2vgwLS5SMfThCx01d-ozK4rFKKnE-_6v4vElW1UffxNaTuIWdNE4NbMoCiD1Ue8h0rQaTApzUEIE6M_bgP0NioxFIWKUTmzlKPBLpbOnA_pqHFysjXjObWbBAsTW8GHMa7E_bjQ33I4nRdD9QjS6F7vkvjAq-McMWSAoXU4I-_LavswQNpPh4QGEY9ftIaVHD52_CmSe1ikp1DErh1wLvXiDNqoj0mHBNMLTZetA.jpg",
+      "posted_at": "2026-12-31T05:24:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T05:25:44.254Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T05:25:47.268Z",
+          "price": 5250.88
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Kappa PAPAKS Spor AyakkabıUnisex Yetişkin",
@@ -3394,35 +3428,6 @@
           "price": 13499
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Özdilek Floretta Tinta Pamuklu Battaniye 130x170 Cm",
-      "url": "https://yakaladin.com/firsat.php?id=20261229152035-91fb8809",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229152035-91fb8809-k.jpg",
-      "posted_at": "2026-12-29T15:20:35+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T12:25:39.895Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Trendyol",
-      "title": "kb köyceğiz yöresel Karadut Özü 1000 G",
-      "url": "https://yakaladin.com/firsat.php?id=20261229151928-c3615d03",
-      "price": 183,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229151928-c3615d03-k.jpg",
-      "posted_at": "2026-12-29T15:19:28+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T12:25:39.895Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T12:25:50.458Z",
-          "price": 183
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3448,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:20:49.644Z"
+      "added_at": "2026-12-31T05:25:40.935Z"
     },
     {
       "store": "Amazon",
@@ -3472,7 +3477,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:20:49.644Z"
+      "added_at": "2026-12-31T05:25:40.935Z"
     },
     {
       "store": "amazonozel",
@@ -3480,7 +3485,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:20:49.644Z"
+      "added_at": "2026-12-31T05:25:40.935Z"
     }
   ]
 }
