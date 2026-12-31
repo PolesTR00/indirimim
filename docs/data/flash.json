@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-31T21:10:54.084Z",
+  "updated_at": "2026-12-31T21:15:48.484Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "ASUS TUF Gaming A16 FA608UMI-TU293",
+      "url": "https://www.amazon.com.tr/dp/B0H2J4PPRL?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/t9bQxuDqElV4sv-EnUacyGljRWgKWJCRXjrzQ-SwKnORLtboIHCkL5ljRmpIsHHPFcbdQ-tZt_rVXOCO13VS3GobYA3K9AJZ0um_4GfWzyVLkGMg3sStlNHbyuf79U2E1Oqvk81fa9wkOtWqUnew5pKIzPgVvp2FU5F-XNgKAZkU_F5v8sPn-JyVQwPHT__-fI_hbnMkYCxCXC11hiDS53LQhiul-NlqdpUkRBHltMAKtNwY8jlUjXdNtzOvNTvq3lrKtx_-09s25BqreeA851kz88w9m_iyIpPZ3BVhiUu92STDQ0Jz9tzWCHSEqv_oJ9jhVN4GuVOnEnow4OnOvw.jpg",
+      "posted_at": "2026-12-31T21:11:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T21:15:45.460Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Bosch AdvancedImpact 18V-80 Akülü Darbeli Matkap",
@@ -584,14 +596,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T18:45:55.338Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T18:45:55.338Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T18:50:48.019Z",
           "price": 442
         },
@@ -821,6 +825,14 @@
         },
         {
           "at": "2026-12-31T21:10:54.079Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T21:15:48.476Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T21:15:48.476Z",
           "price": 417
         }
       ]
@@ -3665,23 +3677,6 @@
           "price": 100
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone 17 Pro 512 GB: 120 Hz’e kadar ProMotion…",
-      "url": "https://www.amazon.com.tr/dp/B0FQG1CTVT?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 108455.82,
-      "image_url": "https://cdn4.telesco.pe/file/KLDrccmoUjsgtPUlfEj1l_xm5wtLpGjQyoSiiORsy1Gfil2GoHjrM5DMoWpiha00IikDxX2riodMm9PSnK9vB5hQzY8Glusj0t1aseOd1Uo4KKi8qqf52R9uL1lw7gVXKYdD9kPPhqmt3dtCzVdfkcTZdmCTZPNMBVQsbyRoX_fMd3OR6ajQnqyzZWcSoqdu0GpxikRyGBFsTgS8Fmw5OCPVtl_IZ4parOolB43XGnbvDh1Cyol4uhRgYvigJwCndi8d9CovBxmICQ4Ow9KOV3SYjBb3-aMQfIEvHtJer9gpyZceUBkW2DgbugDtswqTdMmh5jo5-BYElOGeOvv4Sg.jpg",
-      "posted_at": "2026-12-30T06:21:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:25:41.835Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:25:44.846Z",
-          "price": 108455.82
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3715,7 +3710,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:10:47.788Z"
+      "added_at": "2026-12-31T21:15:42.158Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3718,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:10:47.788Z"
+      "added_at": "2026-12-31T21:15:42.158Z"
     },
     {
       "store": "Hepsiburada",
@@ -3739,7 +3734,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:10:47.788Z"
+      "added_at": "2026-12-31T21:15:42.158Z"
     },
     {
       "store": "amazonozel",
@@ -3747,7 +3742,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:10:47.788Z"
+      "added_at": "2026-12-31T21:15:42.158Z"
     }
   ]
 }
