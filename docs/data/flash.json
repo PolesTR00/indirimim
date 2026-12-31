@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T09:55:46.658Z",
+  "updated_at": "2026-12-31T10:01:11.305Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Ofçay Tiryakisine Dökme Çay 1 kg x 6 Adet",
+      "url": "https://yakaladin.com/firsat.php?id=20261231130018-72ba58e4",
+      "price": 760,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231130018-72ba58e4-k.jpg",
+      "posted_at": "2026-12-31T13:00:18+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T10:01:01.332Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T10:01:11.299Z",
+          "price": 760
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips 3000 Serisi Leke Temizleyici",
@@ -3411,23 +3428,6 @@
           "price": 450
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "MERRELL SENSE Sweatshirt Kadın",
-      "url": "https://www.amazon.com.tr/dp/B0BHCBTC98?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1020,
-      "image_url": "https://cdn4.telesco.pe/file/itVKlOjyjeqG1Q1HuiIOUIET_FaGNBiDGfm7ftsw7I1UiDkFKPHqM9gFNHjGeHqycGqlzB9lp9aIOWc-lBWR4OGBGmbM1Qni880Yf1MVR0wkEGpndjL2UCN0AJ_FXsC--yanZLmRljAqcPMnieLQneHFPNt8C3uVXbiAFk7LnYtnghmcrblTu92y8cP-UiIAnnqlfMM2BER2Ob-K88sBPXCfgqVtskHy939u3RIZznncImxJ1fx-J26wA5vHadGWV9exv8VSWe_IYmHHlGegWZFV9RsRO5oRuhqmGCZ9Ma0Frw2159tEs9FbkPhu4uABsGcFwJ-ZeG45b1XR6Cch7w.jpg",
-      "posted_at": "2026-12-29T13:17:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:20:49.705Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:20:52.717Z",
-          "price": 1020
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3445,7 +3445,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T09:55:40.412Z"
+      "added_at": "2026-12-31T10:01:05.069Z"
     },
     {
       "store": "Amazon",
@@ -3469,7 +3469,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T09:55:40.412Z"
+      "added_at": "2026-12-31T10:01:05.069Z"
     },
     {
       "store": "amazonozel",
@@ -3477,7 +3477,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T09:55:40.412Z"
+      "added_at": "2026-12-31T10:01:05.069Z"
     }
   ]
 }
