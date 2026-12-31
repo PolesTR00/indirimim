@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-31T12:50:49.369Z",
+  "updated_at": "2026-12-31T12:56:25.028Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Under Armour Storm Coldgear Infrared Shield 2.0 Jacket…",
+      "url": "https://www.amazon.com.tr/dp/B0CJVNYNZW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2512.8,
+      "image_url": "https://cdn4.telesco.pe/file/m1j85s9DyVVrNVRIFqdE5bgOJMn1CE9Os9fiuVXQXJeaP0yJmGUdz24ToBeKNqic5hPy11mMbPCiOQPpYWtfWMDHNZQMye8ZHU5GQSFN-KPUQpIykQjU-3LHDlcKZHkv2LQ2U_LQkkDAak7kPTyeBD-ieSjoau0kEUGxaFALOHA4cDRrtz9V7yXQRqWDAvMSXvHEZpPWmio-MJSvENZc8ASuB_BJwr6sXnTO8nXkzzzhoTdND3ed2dFAiiW3Dj65Qtfz9J27wgVZDHQdtOpi9A4fLtL1R883RB5vFWIrZ6L2QGwJzidNL6QQvpY7-4aI_owX-WQW0bjAnyDGF7ewIg.jpg",
+      "posted_at": "2026-12-31T12:52:05+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T12:56:22.012Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T12:56:25.022Z",
+          "price": 2512.8
+        }
+      ]
+    },
+    {
+      "store": "VATAN",
+      "title": "Braun Snackmaker 5 SM5006 Tost Makinesi Gümüş",
+      "url": "https://app.hb.biz/Rc4ykgbkczOH",
+      "price": 3799,
+      "image_url": "https://cdn4.telesco.pe/file/uzY4QCSAOlQA7VIamqZ4r2qw7w2iIcHBFUHENaUb1J_P8W1oUA0oew_tYWKY2ulheLMmA612swtI8BovwXy732A9EAL1bWK5F5yoB4-TAGKKZ01MmX6Ld_WfleDHQOsGO_wlv_GR0MZCg2Kc-f2nGGlUakZ1mSNjjwKPdqQRO69RDifRD6LCw9l8JQbRkUrtoknFc1dhPRA7kE6D26bkDcBwDI6qN_wm_2xqlJtgmTuJUW-5-s7pp70b_Hznmrj-YDQ9O2qcsqhzJYFz0is6aD220cB2iOAW4cRKwvj0Lq0chjDEGZ1-u0eUfMikWoggNeosS0Z9yNU_P2gYj9gZGg.jpg",
+      "posted_at": "2026-12-31T12:53:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T12:56:22.012Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T12:56:25.022Z",
+          "price": 3799
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "WD My Passport harici sabit disk 5 TB siyah",
@@ -260,6 +294,14 @@
         },
         {
           "at": "2026-12-31T12:50:49.364Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T12:56:25.022Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T12:56:25.022Z",
           "price": 417
         }
       ]
@@ -3581,40 +3623,6 @@
           "price": 1398
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca Leda 36 Parça 6 Kişilik Çatal Kaşık Bıçak Takımı",
-      "url": "https://yakaladin.com/firsat.php?id=20261229203808-005c7cee",
-      "price": 1398,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229203808-005c7cee-k.jpg",
-      "posted_at": "2026-12-29T20:38:08+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T17:40:44.329Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T17:40:54.321Z",
-          "price": 1398
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baby Me Bebek Çamaşır Leke Çıkarıcı 1500 ml",
-      "url": "https://yakaladin.com/firsat.php?id=20261229203129-e1557fb6",
-      "price": 101,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229203129-e1557fb6-k.jpg",
-      "posted_at": "2026-12-29T20:31:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T17:35:36.693Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T17:35:46.721Z",
-          "price": 101
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3624,7 +3632,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:50:43.134Z"
+      "added_at": "2026-12-31T12:56:18.668Z"
     },
     {
       "store": "Amazon",
@@ -3648,7 +3656,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:50:43.134Z"
+      "added_at": "2026-12-31T12:56:18.668Z"
     },
     {
       "store": "amazonozel",
@@ -3656,7 +3664,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:50:43.134Z"
+      "added_at": "2026-12-31T12:56:18.668Z"
     },
     {
       "store": "Hepsiburada",
@@ -3664,7 +3672,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T12:50:46.350Z"
+      "added_at": "2026-12-31T12:56:22.012Z"
     },
     {
       "store": "amazonozel",
@@ -3672,7 +3680,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:50:43.134Z"
+      "added_at": "2026-12-31T12:56:18.668Z"
     }
   ]
 }
