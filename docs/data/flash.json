@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T19:25:40.752Z",
+  "updated_at": "2026-12-31T19:31:05.693Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Katia & Bony 12’li Unisex Çorap",
+      "url": "https://yakaladin.com/firsat.php?id=20261231222645-1f8f3263",
+      "price": 146,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231222645-1f8f3263-k.jpg",
+      "posted_at": "2026-12-31T22:26:45+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T19:30:55.687Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T19:31:05.685Z",
+          "price": 146
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung 55 inç Neo QLED QN85F 4K Vision AI Smart TV",
@@ -516,14 +533,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T17:05:44.210Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T17:05:44.210Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T17:06:25.370Z",
           "price": 442
         },
@@ -753,6 +762,14 @@
         },
         {
           "at": "2026-12-31T19:25:40.744Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T19:31:05.686Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T19:31:05.686Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 374.16
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "WORX WX339 800Watt 2.5J Profesyonel SDS-Plus…",
-      "url": "https://www.amazon.com.tr/dp/B07DD9K3RW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 5179.74,
-      "image_url": "https://cdn4.telesco.pe/file/MWW1jqPMSvhnFDvq_kZnVQ8DKFzr4S0vPvedJPvGH_1CcwBsbiAKAo7XaiZ5xtDeFfuZFH6ZyZ63AAixTrF0QQFuzHD2ENS1EOBazyrtGbPv5e6B447ZK4st89nOPaA-Gvsgcm-1CL-VeaFx16qc-Ju9Q6lTtKK999jvp73kv3lcB5cENKd2qyEobFPXCsGiubKcbtSrvZKebYizQ6v6XKj03ML9UXQakUprx0mCvXvN7ep4STsjcPKwrkwTzetkYrS-IoeTO-xVk0YSG92mIM1TKWebSjDiellCIbld8aWqfehPCwnG32YeEgS7QrJ7twvdHuKxpyXGwMrkdgXOCw.jpg",
-      "posted_at": "2026-12-30T05:42:02+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T05:45:51.077Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T05:45:54.089Z",
-          "price": 5179.74
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:25:34.498Z"
+      "added_at": "2026-12-31T19:30:59.441Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:25:34.498Z"
+      "added_at": "2026-12-31T19:30:59.441Z"
     },
     {
       "store": "Hepsiburada",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:25:34.498Z"
+      "added_at": "2026-12-31T19:30:59.441Z"
     },
     {
       "store": "amazonozel",
@@ -3747,7 +3747,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:25:34.498Z"
+      "added_at": "2026-12-31T19:30:59.441Z"
     }
   ]
 }
