@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T15:11:36.822Z",
+  "updated_at": "2026-12-31T15:20:48.750Z",
   "deals": [
+    {
+      "store": "Pazarama",
+      "title": "METALİC 3'lü Eşofman Altı Paketi",
+      "url": "https://yakaladin.com/firsat.php?id=20261231180908-72b8684c",
+      "price": 183,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231180908-72b8684c-k.jpg",
+      "posted_at": "2026-12-31T18:09:08+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T15:20:38.592Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T15:20:48.745Z",
+          "price": 183
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lipton Yellow Label 500'lü Bardak Poşet Çay",
@@ -263,14 +280,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T12:45:52.655Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T12:45:52.655Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T12:50:49.363Z",
           "price": 442
         },
@@ -500,6 +509,14 @@
         },
         {
           "at": "2026-12-31T15:11:36.816Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T15:20:48.745Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T15:20:48.745Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 513
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robeve Auhma AMF14 Ultrasonik Diş Temizleme Cihazı…",
-      "url": "https://yakaladin.com/firsat.php?id=20261229212749-8c1efb13",
-      "price": 513,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229212749-8c1efb13-k.jpg",
-      "posted_at": "2026-12-29T21:27:49+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T18:40:56.364Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T18:41:06.950Z",
-          "price": 513
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3691,7 +3691,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:11:30.487Z"
+      "added_at": "2026-12-31T15:20:42.471Z"
     },
     {
       "store": "Amazon",
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:11:30.487Z"
+      "added_at": "2026-12-31T15:20:42.471Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:11:30.487Z"
+      "added_at": "2026-12-31T15:20:42.471Z"
     },
     {
       "store": "Hepsiburada",
@@ -3731,7 +3731,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T15:11:33.805Z"
+      "added_at": "2026-12-31T15:20:45.735Z"
     },
     {
       "store": "amazonozel",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:11:30.487Z"
+      "added_at": "2026-12-31T15:20:42.471Z"
     }
   ]
 }
