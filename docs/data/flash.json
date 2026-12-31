@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T11:55:48.602Z",
+  "updated_at": "2026-12-31T12:01:14.249Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Nespresso F541 Gran Lattissima Siyah ve Kireç Çözme…",
+      "url": "https://www.amazon.com.tr/dp/B0HJWSJC2Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 15959.24,
+      "image_url": "https://cdn4.telesco.pe/file/aJ2G1kIgIpjZbYutp0RxwV-n5DIKPl3jP_OoencBxRavRrJeJNab9jXkCEo1yiLcBL_obhg4iMzyXmnzZt5qVqEN54Vc98-knh_k2XcNIHW_S8m9BlTe29Zd9cr0x3nVPhB_mjJUo-n1X_pHD5UGoT5cwcAfgoL6meQOoUrrhKsxFC4iKaNPKYFVmz_fuMkRkTAO8Obe-kArnhNjaLUwQWVJZRfC7PIDWzxRP-b-BDyM9fcgDUX5eGf_tB140MM4vFUwuA0EFQsYM8L9obD9khdsaATUvJ9uv5ljykHUoYuzCr5FcF2Vt4OF4jVqjY3iTCikWLn0C6gHcEcfxPZ-tA.jpg",
+      "posted_at": "2026-12-31T11:57:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T12:01:11.233Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T12:01:14.244Z",
+          "price": 15959.24
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Stanley Quencher Pipetli Termos Bardak",
@@ -138,6 +155,14 @@
         },
         {
           "at": "2026-12-31T11:55:48.595Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T12:01:14.244Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T12:01:14.244Z",
           "price": 417
         }
       ]
@@ -3514,23 +3539,6 @@
           "price": 7258.15
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baby Me Bebek Çamaşır Leke Çıkarıcı 1500 ml",
-      "url": "https://app.hb.biz/jz8AWlKXaNaY",
-      "price": 101,
-      "image_url": "https://cdn4.telesco.pe/file/RuHpEaZGgyeKgyYFt_YHpBtKxlSz2aY98siZY_3kwN4nymT7Bm8d7Oek0Ay7UTzCRdhE1egRlmlSwXeR7_Rc_Ir35m8kYJw3OtrzszRqYjpHg3obVi3Rme0VXSjwCRaWRTXrSOpqvT-9gwNNM8ZRliwdw4wcBPa58xq79j3D_hFTUZJVTZ8IC9-9_Zztv8U71w5AG0VSn9AN0f4uttgKChqfgZ58uuTTqykXlrbpp7ejn3wtlkrnFySPmiSkbyWVhvCx5Ew-npbIKv0TlMHUkdVrqu_7wYjrV7Q2xZdOOuzVRGhHq5o3T4BrLBg2xIGj2c2NJMyKSHYPlZ4jVHONVA.jpg",
-      "posted_at": "2026-12-29T17:08:42+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:11:18.139Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T17:11:21.151Z",
-          "price": 101
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3548,7 +3556,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:55:42.321Z"
+      "added_at": "2026-12-31T12:01:08.014Z"
     },
     {
       "store": "Amazon",
@@ -3572,7 +3580,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:55:42.321Z"
+      "added_at": "2026-12-31T12:01:08.014Z"
     },
     {
       "store": "amazonozel",
@@ -3580,7 +3588,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:55:42.321Z"
+      "added_at": "2026-12-31T12:01:08.014Z"
     },
     {
       "store": "Hepsiburada",
@@ -3588,7 +3596,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T11:55:45.581Z"
+      "added_at": "2026-12-31T12:01:11.233Z"
     },
     {
       "store": "amazonozel",
@@ -3596,7 +3604,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:55:42.321Z"
+      "added_at": "2026-12-31T12:01:08.014Z"
     }
   ]
 }
