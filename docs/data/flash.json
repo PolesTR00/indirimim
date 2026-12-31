@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:15:50.603Z",
+  "updated_at": "2026-12-31T11:21:08.535Z",
   "deals": [
     {
       "store": "firsatz",
@@ -57,6 +57,14 @@
         },
         {
           "at": "2026-12-31T11:15:50.599Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T11:21:08.531Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T11:21:08.531Z",
           "price": 417
         }
       ]
@@ -1986,7 +1994,7 @@
       "title": "Beypazarı Vişneli Maden Suyu",
       "url": "https://www.amazon.com.tr/dp/B0DV9RNXPD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 205,
-      "image_url": "https://cdn4.telesco.pe/file/pLKVqxDSQGeHwRNZoRUAS2l2NbNKUCfagRE_qbEdz-vclgO1FBFmHMXuoJZJ6YvZ26jSYHWIOHOo2p4lz21ZqMMd0LUSiAAeYXWBjsG5JiSE_5Sty1thP-9Gz0qyyMSKrVZ0LbfRi4wfTMpDdcp2_N6zcShg1djyHehB3gomCm_LSGXiveJBbAz4e6ZWx1iNRNGrZhJC1bnBSFUdoAtJOZZCnFSlbNhL1BHNsqYvmTwSiLiE9PD7jcAMbsgsFh-VuUJDXCYZKY-6BgMSAwaElx4hgmpKaNypvEk4bLbLGDySQS3taNghC6UXL3hUWjRkyCqgsEl6CRSz1jDJTGyZ5g.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/iGNKjhRpaIP2mJKpKfdiH4lCj-avqfi09LXgZvFf6BSI_J0WKs-dX_IVYLxShaLMeS_Ykj6lJks_-6J7AWJj7CX0dmgY7CsqJJRb-bd4FrTJ9Hi7jgnan__Vv8DYsWpfKp9GyVAo5YN6LSMW11JqbN5Mo_37-PtzxF0sRd66U2EPi7euB52yLGh74f-PiTiyH_CZKBUDf55ab6kZFJfe6jFu_02-FxDIOu8czfU8fpgQc3M8-PdWUUI48uuMnC21pyuO3OEZTMHyamiKmSoZbBRPWMTlQTTp4whkFissjRS9RkO6hnXVjay4MKqDxtoEIdbzsPOY0gOe0lcmYmrQ1Q.jpg",
       "posted_at": "2026-12-30T11:33:54+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T11:35:40.888Z",
@@ -3484,7 +3492,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:15:44.341Z"
+      "added_at": "2026-12-31T11:21:02.288Z"
     },
     {
       "store": "Amazon",
@@ -3508,7 +3516,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:15:44.341Z"
+      "added_at": "2026-12-31T11:21:02.288Z"
     },
     {
       "store": "amazonozel",
@@ -3516,7 +3524,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:15:44.341Z"
+      "added_at": "2026-12-31T11:21:02.288Z"
     },
     {
       "store": "Hepsiburada",
@@ -3524,7 +3532,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T11:15:47.589Z"
+      "added_at": "2026-12-31T11:21:05.522Z"
     },
     {
       "store": "amazonozel",
@@ -3532,7 +3540,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:15:44.341Z"
+      "added_at": "2026-12-31T11:21:02.288Z"
     }
   ]
 }
