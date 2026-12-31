@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T14:25:45.493Z",
+  "updated_at": "2026-12-31T14:31:06.838Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lipton Yellow Label 500'lü Bardak Poşet Çay",
+      "url": "https://www.amazon.com.tr/dp/B0D5HYS5KM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 618,
+      "image_url": "https://cdn4.telesco.pe/file/WS21n-btL-I6519KSx1YpwkDrXjwi_MyYitom_mMlgSlvlNuJX-zaDZdGcfOHgDnerYPKaU3clolYhhRgLQsmUgo7PfYTP-dNLC1VU47X8i0AlT6FpqBTbXtMLUZK4r7Tn-rMTp7sQsd4xRfLM7fJkij-yAi_x8ZW4pC-Nr16iYSeFnlhpsb02Wi09zZzPPnQSODfiyhvKMj5JTD53vudmD4ReBEreQlAWDALgpOq5307M7M_GKE6T4aawsvkwNWnNplNfaxwyUz_o4Q_MrUmszXR_xEuXwZM1zmVillPW8qpJdeU2cTvwp32ta1PL82MbX0FRlmD-WE7loJx66SMw.jpg",
+      "posted_at": "2026-12-29T18:11:22+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-31T14:31:00.565Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T14:31:06.832Z",
+          "price": 618
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lay’s Yoğurt ve Mevsim Yeşillikli Patates Cipsi Süper…",
@@ -246,14 +263,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T12:01:14.244Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T12:01:14.244Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T12:05:49.216Z",
           "price": 442
         },
@@ -483,6 +492,14 @@
         },
         {
           "at": "2026-12-31T14:25:45.485Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T14:31:06.832Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T14:31:06.832Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 513
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips 9000 Serisi Marathon Ultra Torbasiz Elektrikli…",
-      "url": "https://yakaladin.com/firsat.php?id=20261229210941-dda19725",
-      "price": 12799,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229210941-dda19725-k.jpg",
-      "posted_at": "2026-12-29T21:09:41+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T18:20:50.826Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T18:21:01.256Z",
-          "price": 12799
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3691,7 +3691,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:25:39.239Z"
+      "added_at": "2026-12-31T14:31:00.565Z"
     },
     {
       "store": "Amazon",
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:25:39.239Z"
+      "added_at": "2026-12-31T14:31:00.565Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:25:39.239Z"
+      "added_at": "2026-12-31T14:31:00.565Z"
     },
     {
       "store": "Hepsiburada",
@@ -3731,7 +3731,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T14:25:42.470Z"
+      "added_at": "2026-12-31T14:31:03.820Z"
     },
     {
       "store": "amazonozel",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:25:39.239Z"
+      "added_at": "2026-12-31T14:31:00.565Z"
     }
   ]
 }
