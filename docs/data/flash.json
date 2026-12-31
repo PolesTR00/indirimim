@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:35:43.907Z",
+  "updated_at": "2026-12-31T13:40:45.385Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -140,14 +140,6 @@
         "text": "sepette kullanın."
       },
       "history": [
-        {
-          "at": "2026-12-31T11:10:51.503Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T11:10:51.503Z",
-          "price": 417
-        },
         {
           "at": "2026-12-31T11:15:50.599Z",
           "price": 442
@@ -378,6 +370,14 @@
         },
         {
           "at": "2026-12-31T13:35:43.902Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T13:40:45.380Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T13:40:45.380Z",
           "price": 417
         }
       ]
@@ -3688,7 +3688,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:35:37.622Z"
+      "added_at": "2026-12-31T13:40:39.159Z"
     },
     {
       "store": "Amazon",
@@ -3712,7 +3712,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:35:37.622Z"
+      "added_at": "2026-12-31T13:40:39.159Z"
     },
     {
       "store": "amazonozel",
@@ -3720,7 +3720,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:35:37.622Z"
+      "added_at": "2026-12-31T13:40:39.159Z"
     },
     {
       "store": "Hepsiburada",
@@ -3728,7 +3728,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T13:35:40.890Z"
+      "added_at": "2026-12-31T13:40:42.371Z"
     },
     {
       "store": "amazonozel",
@@ -3736,7 +3736,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T13:35:37.622Z"
+      "added_at": "2026-12-31T13:40:39.159Z"
     }
   ]
 }
