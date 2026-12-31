@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T15:45:54.413Z",
+  "updated_at": "2026-12-31T15:50:58.966Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Calve Taneli Hardal 345 g",
+      "url": "https://www.amazon.com.tr/dp/B0BLSZ242W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 166.99,
+      "image_url": "https://cdn4.telesco.pe/file/bjTKNbhF0KTIJrF05nIRV3ajq3b6gXemgpg23a2KDms-dFANnVtwfQPoq7WjWxuZ-iqLwZnBPFuMkI9inA1w1UhhN9uwR6KwG90v2_X65HiRZXVhiVw-jZcmq7lcsh057-f6MN-f2rjf1zahyfoS5AVe-cqVmR3LhEiE7wB9GCoQG6R9KWFMXHw6B-_MZ05-eWarzusihPP-8sZOcBwPMsEbO5K3Jn8CFsYcpRLjo5-7OnaH6owMnoUYYZctUIq7X11_0DhW00-anWvGPQNHXbyd4Is81yIlFja6rIS3Wqxy8RJ06-CZk8FGb7JHZzMPlpnBaSmiIpWx-u67H7grNw.jpg",
+      "posted_at": "2026-12-31T15:48:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T15:50:55.944Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T15:50:58.959Z",
+          "price": 166.99
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "GNC Amp Pure Isolate Chocola Protein Tozu",
@@ -297,14 +314,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T13:16:37.929Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T13:16:37.929Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T13:20:53.680Z",
           "price": 442
         },
@@ -534,6 +543,14 @@
         },
         {
           "at": "2026-12-31T15:45:54.407Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T15:50:58.959Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T15:50:58.959Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 465.07
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Wohler Üst Koldan Ölçer Dijital Tansiyon Aleti Nabız…",
-      "url": "https://yakaladin.com/firsat.php?id=20261229221406-2ca45468",
-      "price": 410,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229221406-2ca45468-k.jpg",
-      "posted_at": "2026-12-29T22:14:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T19:15:45.873Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T19:15:55.896Z",
-          "price": 410
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3691,7 +3691,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:45:48.156Z"
+      "added_at": "2026-12-31T15:50:52.640Z"
     },
     {
       "store": "Amazon",
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:45:48.156Z"
+      "added_at": "2026-12-31T15:50:52.640Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:45:48.156Z"
+      "added_at": "2026-12-31T15:50:52.640Z"
     },
     {
       "store": "Hepsiburada",
@@ -3731,7 +3731,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T15:45:51.396Z"
+      "added_at": "2026-12-31T15:50:55.944Z"
     },
     {
       "store": "amazonozel",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:45:48.156Z"
+      "added_at": "2026-12-31T15:50:52.640Z"
     }
   ]
 }
