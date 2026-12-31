@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:40:53.100Z",
+  "updated_at": "2026-12-31T08:45:59.186Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -3432,14 +3432,6 @@
   ],
   "coupons": [
     {
-      "store": "Amazon",
-      "code": "FRESH200",
-      "text": "Amazon'da Head & Shoulders, Pantene ve Old Spice kategorisinde 600 TL'ye 200 TL indirim kodu",
-      "url": "https://www.amazon.com.tr/?tag=firsatztg-21",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-28T08:41:20.579Z"
-    },
-    {
       "store": "Hepsiburada",
       "code": "BESTMARKET100",
       "text": "Hepsiburada'da 400 TL'ye 100 TL indirim kodu",
@@ -3453,7 +3445,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:40:46.811Z"
+      "added_at": "2026-12-31T08:45:52.871Z"
     },
     {
       "store": "Amazon",
@@ -3477,7 +3469,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:40:46.811Z"
+      "added_at": "2026-12-31T08:45:52.871Z"
     },
     {
       "store": "amazonozel",
@@ -3485,7 +3477,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:40:46.811Z"
+      "added_at": "2026-12-31T08:45:52.871Z"
     }
   ]
 }
