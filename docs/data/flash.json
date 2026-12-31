@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T21:15:48.484Z",
+  "updated_at": "2026-12-31T21:20:52.466Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD…",
+      "url": "https://www.amazon.com.tr/dp/B0HCYVGLS3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 36998,
+      "image_url": "https://cdn4.telesco.pe/file/Doa_dCnROYz7qnj-r0XQCw4jLGd-AG_O2NUyqFijahVp8tjgLjhEh4Gjo37iqF2nFkTRFxxY9CKQJHzZFl1vee2KESFAPet-T5ieksENj5HjXBLhxEg3D3f2SRA5u1f9XrhJYGXmisS_awpIB6PTHnu31OqazzIhUlT6pUXWgaXS6ZszThiPoHdjaplYYzJ9bcP7oSl9sPjpeqUfZSKeSp-KH2cuhHqpriFapIhoJ5Ssmt-wtzOU1Oo9tgLSybm4d2-IyCneBOYQ0ZAXgjxcs34RR62suhsR_blqUqcxxoN3K4fHoERx5qklcqM39h0lOZEKnoN_WI5JuoXR07oa4g.jpg",
+      "posted_at": "2026-12-31T21:19:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T21:20:49.443Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T21:20:52.458Z",
+          "price": 36998
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "ASUS TUF Gaming A16 FA608UMI-TU293",
@@ -596,14 +613,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T18:50:48.019Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T18:50:48.019Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T18:55:45.625Z",
           "price": 442
         },
@@ -833,6 +842,14 @@
         },
         {
           "at": "2026-12-31T21:15:48.476Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T21:20:52.458Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T21:20:52.458Z",
           "price": 417
         }
       ]
@@ -3660,23 +3677,6 @@
           "price": 1623.99
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KARACA ZENITH GRİ SU BARDAĞI",
-      "url": "https://www.amazon.com.tr/dp/B0DB1YMQD3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 100,
-      "image_url": "https://cdn4.telesco.pe/file/luO-RLEqzGSZpcaSZnNsEFWPEBWodDlvbnGckE8c4-gSQ4IMuTemG3S8Q9VV06U2SCa3ycf5ZINoIEq92XKOZUXBEE6g0nlfUIXdfarHkvpK83qelm440w-yooZlUGnjd5BzsIYziGve9ZlOzazg7yoleFk7u70fOkjU2yMwCB-GiafwagC5dKphNykGHxx9GBIbTPq7_Nw0Widzrgwreeit4yDf253ZCrRIUY8ruUjw6VJz3lPYFXL_1sT4td3UOB_WJgDy6Oin6sGM__rTh6xSWWasPYcw6_LdrqYz8FZ8BjAX937x4RqN02QLLGwFXLbZJ6ogbnGW3R86CCgGUA.jpg",
-      "posted_at": "2026-12-30T06:27:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:28:08.690Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:28:11.704Z",
-          "price": 100
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3710,7 +3710,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:15:42.158Z"
+      "added_at": "2026-12-31T21:20:46.212Z"
     },
     {
       "store": "amazonozel",
@@ -3718,7 +3718,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:15:42.158Z"
+      "added_at": "2026-12-31T21:20:46.212Z"
     },
     {
       "store": "Hepsiburada",
@@ -3734,7 +3734,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:15:42.158Z"
+      "added_at": "2026-12-31T21:20:46.212Z"
     },
     {
       "store": "amazonozel",
@@ -3742,7 +3742,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:15:42.158Z"
+      "added_at": "2026-12-31T21:20:46.212Z"
     }
   ]
 }
