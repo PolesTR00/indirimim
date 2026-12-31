@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T19:20:51.261Z",
+  "updated_at": "2026-12-31T19:25:40.752Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Samsung 55 inç Neo QLED QN85F 4K Vision AI Smart TV",
+      "url": "https://www.amazon.com.tr/dp/B0DFVGLLS5?smid=A215JX4S9CANSO&th=1&psc=1&th=1&psc=1&tag=firsatztg-21",
+      "price": 50916.69,
+      "image_url": "https://cdn4.telesco.pe/file/JHpZLhaDzT58u0dDkSc0nPMt8Kr0KqvN-U995Q3lKEpIvltSt-tM9XMl4CttlTJSbdlETrVPYBkUYMVSridpykQ7XBcMAxev7fllUCm_6YREelGY5rbaUXsTtiHIa15nkBEgavW0egY0Oiia16cCW2wDY5DZRSdgxUqCi7mMDLdu1IiS6YAMvX2uBm2A9NRcDbhccVJ3-csR7VlOVijdXpqTd6b6P0RAsQPHG4_s8sShZ9Z2L9kH5Haz2C1bCjUpStXf2xY5YaZMxUWlglB0EA0o0_nuGNqdHnlNXnDG5jACuEBTuv_2eRUmjSjiX6enjtX5W3hEfQmI9Dz4QVzCGQ.jpg",
+      "posted_at": "2026-12-31T19:21:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T19:25:37.729Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T19:25:40.744Z",
+          "price": 50916.69
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Dip Fiyat",
@@ -499,14 +516,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T17:01:10.933Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T17:01:10.934Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T17:05:44.210Z",
           "price": 442
         },
@@ -736,6 +745,14 @@
         },
         {
           "at": "2026-12-31T19:20:51.254Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T19:25:40.744Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T19:25:40.744Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 5179.74
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY The IceFlow Twist & Flip16oz Termos Su Şişesi…",
-      "url": "https://www.amazon.com.tr/dp/B0FLDPB191?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1108.24,
-      "image_url": "https://cdn4.telesco.pe/file/enAU8DMJEVbDTFMaofut-Xux3jJaDZ_RLYkCIRbarzPKHYNFmaKth5Xr3iGT4or_wNjpWHZujoHEiR2Qx_lXAQnuleDeLkesGmwOhoCe_m3d7GAEWrTqvTZvORdn-ueyj9obD8fyJ805DuJOIEVoBXuH-KfeMUaNwI9mw3mtoXPDr0B38vppw2u6ebItyD76Srcdwv7yEIWIq4vrxdtM7I9t7AAoChsKv33XOGWyw8E0K2NOt7fgamh8L4r0aqpH_LwV_KWFHTH_dFRwWtGmpWxFIFIOOM5S13yPLzG2GPh6enRpwy-EezvMntGko7T5pXVA_kvDUl50IZWIQ9CUwQ.jpg",
-      "posted_at": "2026-12-30T05:42:51+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T05:45:51.077Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T05:45:54.089Z",
-          "price": 1108.24
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:20:44.945Z"
+      "added_at": "2026-12-31T19:25:34.498Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:20:44.945Z"
+      "added_at": "2026-12-31T19:25:34.498Z"
     },
     {
       "store": "Hepsiburada",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:20:44.945Z"
+      "added_at": "2026-12-31T19:25:34.498Z"
     },
     {
       "store": "amazonozel",
@@ -3747,7 +3747,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T19:20:44.945Z"
+      "added_at": "2026-12-31T19:25:34.498Z"
     }
   ]
 }
