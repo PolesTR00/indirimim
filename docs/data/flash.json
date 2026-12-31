@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T21:05:49.383Z",
+  "updated_at": "2026-12-31T21:10:54.084Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Bosch AdvancedImpact 18V-80 Akülü Darbeli Matkap",
+      "url": "https://www.amazon.com.tr/dp/B0CZXSM3YY?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 8807.87,
+      "image_url": "https://cdn4.telesco.pe/file/WfgvuFakfyl1w1P0f7_iCBGEey5yho5r1EGaZ9YgoPyqKc92TJehZIzXarq0ltTpb5uSedl6PfBQo1-gCUk_rAjuajDqn-lAPZCNzXjQlqATxAb1RJHhl4KGIXBe7kqdW5kRcii2ENYN875Z37Y7TdAF4Jj2Q5fIOIQtB0o_fylSQkGaesvAZrXgRYSTEViWi2wembpYrssxIAy_fLkKRO7tAhyHs72iXiTJuYHeSc6z0X6lt4pk8xnRQbs363y7PtW8NslFIYpTjmunqfRvL93s9QJarbW9L-SUPCLw89uF4WMPoJDOrQgeIKB3ADqUrx_cgJ0S3QIweyrjfwxBVg.jpg",
+      "posted_at": "2026-12-31T21:09:23+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T21:10:51.071Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T21:10:54.079Z",
+          "price": 8807.87
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "RAFFAELLO çikolata kutusu 150 gr",
@@ -567,14 +584,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T18:41:34.256Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T18:41:34.256Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T18:45:55.338Z",
           "price": 442
         },
@@ -804,6 +813,14 @@
         },
         {
           "at": "2026-12-31T21:05:49.378Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T21:10:54.079Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T21:10:54.079Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 108455.82
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Metro Çikolata Kaplı Bar",
-      "url": "https://www.amazon.com.tr/dp/B0827CK3QF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 51.93,
-      "image_url": "https://cdn4.telesco.pe/file/UPYRSNyWtkYTB7YPFkXAhTABTWLlgDndeC459xtUpQNENPlcTEAx6HIf4UUSUidMfoaA87d1ggffGVBvX10luTzVdDcckMRe6xOdmeixwwbatljXK0eFk2SCEZp_-YodETwgZMVhxGKr4W93lrbLjFAMpfiNXj-Tjs2cNrcV-HhkKLodGVRMrE1SSfSapVuF_x1RUbVW0iMupmVRGFcecexWqSRr0F31TjadPSdoTK6cv4oKxAqQIU1ItdOAoFY8VLv6LJehjWMtaXgP_874ZLKfLQgRQJiuItWcyHDI2nPWj_XQ6Vx1WT1CgAV2Ao_IZy5yjKm2TcctlG7iKrTU3Q.jpg",
-      "posted_at": "2026-12-30T06:24:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:25:41.835Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:25:44.846Z",
-          "price": 51.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:05:43.104Z"
+      "added_at": "2026-12-31T21:10:47.788Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:05:43.104Z"
+      "added_at": "2026-12-31T21:10:47.788Z"
     },
     {
       "store": "Hepsiburada",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:05:43.104Z"
+      "added_at": "2026-12-31T21:10:47.788Z"
     },
     {
       "store": "amazonozel",
@@ -3747,7 +3747,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T21:05:43.104Z"
+      "added_at": "2026-12-31T21:10:47.788Z"
     }
   ]
 }
