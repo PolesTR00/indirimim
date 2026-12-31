@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-31T17:16:27.599Z",
+  "updated_at": "2026-12-31T17:20:58.607Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Getir'de seçili Doritos cipsler ücretsiz",
+      "url": "https://publicis.link/get10-38063-vwu7qk2",
+      "price": null,
+      "image_url": "https://cdn4.telesco.pe/file/v9R6mSugGGpNHuXwVlQTPRTooqiN9Iqf9eVnSotsj5t-QfIZjeeO31D8rtAUZdDNZxozNqsV2YBb0pnGqfxUoeE3zXMAmiukO6d7j4aUUMeB2fygMKsSECz2ij-_7Tvhd_ENR1P5-22IKcJJJ4mw0_jD1kuwuRBgMat6lfnisRyFLln2NdRYCKEaoo1XzQXQTBEs_i2FHjvR39Wwtq0bMPoaMGGgSj7JHNBpSrRWqhjsMm1E6F2wb7YF0QIj-Qs2hhuhhYHPrTkdQei5Zphx580lR7_QxLoDo-U_fV1YNXWjIv8t1P-qDAyVA3x3-9gqUZ3SA_hlp6qUB4xCcPwr2Q.jpg",
+      "posted_at": "2026-12-31T17:18:25+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-31T17:20:52.236Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Jack & Jones JACK&JAONES Jacanthony Erkek Boxer 3 Lü…",
@@ -470,14 +482,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T14:50:47.436Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T14:50:47.436Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T14:55:41.724Z",
           "price": 442
         },
@@ -707,6 +711,14 @@
         },
         {
           "at": "2026-12-31T17:16:27.593Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T17:20:58.602Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T17:20:58.602Z",
           "price": 417
         }
       ]
@@ -3670,23 +3682,6 @@
           "price": 49363.72
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Worx WX709 2350Watt 230mm Profesyonel Dönebilir Tutma…",
-      "url": "https://www.amazon.com.tr/dp/B0CZ791P6Z?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 5613.58,
-      "image_url": "https://cdn4.telesco.pe/file/GiolnQAephoi-osUbJlxMhoTa1VPJ03gGs_i47bOAuYzMimIPGpZHQgq3qeOjChIcPs8uGWgpIfpD3WVzJ259wy7hUCaYib9Qr4PoZvWYXXtwYOJANuKbGGcUtzwheAsDEaeoLuB8XZcLwE1mT9ELGZePIBPk4WopjBee-wYQx0uTjjEQaTvuY8NrwhpRV5OUGl-kW3HMAO8TSA3H9xVrFU6mVfOSaLi-riMoK3YT_9YRLSXg3hsAovAMAgG6mf-YmFv519pbwjueRb0o3Up7mo8LbFkf8QvIF5BtQNp7Gk7VxW1nGpVQYDtnB-v28a7mTP_ztGMohsima6zCIaNNw.jpg",
-      "posted_at": "2026-12-30T05:45:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T05:45:51.077Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T05:45:54.089Z",
-          "price": 5613.58
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3720,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T17:16:21.220Z"
+      "added_at": "2026-12-31T17:20:52.236Z"
     },
     {
       "store": "amazonozel",
@@ -3728,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T17:16:21.220Z"
+      "added_at": "2026-12-31T17:20:52.236Z"
     },
     {
       "store": "Hepsiburada",
@@ -3744,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T17:16:21.220Z"
+      "added_at": "2026-12-31T17:20:52.236Z"
     },
     {
       "store": "amazonozel",
@@ -3752,7 +3747,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T17:16:21.220Z"
+      "added_at": "2026-12-31T17:20:52.236Z"
     }
   ]
 }
