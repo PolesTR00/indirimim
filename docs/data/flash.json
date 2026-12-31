@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T15:31:05.658Z",
+  "updated_at": "2026-12-31T15:36:12.488Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "GNC Amp Pure Isolate Chocola Protein Tozu",
+      "url": "https://www.amazon.com.tr/dp/B09ZGBZSH2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 6675,
+      "image_url": "https://cdn4.telesco.pe/file/F0ojsU63BfTFSWsu8Jdyjxs03mn7oReTpoBM3Nxkj0cIB0j_DoFPfhiRJza6w6nWNHIZkb2A6VUZ4lF8xy-efdkIMdlZYf2isKR1Hv0R8i8nHAA_1tCWAF-rUPCMKOyM5QhOBOcwXHvq0EAH6xVbI0XDKmxpAKx5GUCc3EooHhmegnNkoChjQOkqBHh09DT8-kQuG0xP6YKqAo0pNH8iZQrW95p6MjGA9PlGJ2uEtpjCJ2ESazN5r7shPVTZmKXUW6mCn6tJym4rMBjMeQ3LsjbuJpEkc-AG-YyKXQc5yF36--or0pPgdd46fmdLm-24sBAurhzkVf4-kpq41Wf5Wg.jpg",
+      "posted_at": "2026-12-31T15:34:54+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T15:36:09.470Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T15:36:12.482Z",
+          "price": 6675
+        }
+      ]
+    },
     {
       "store": "Pazarama",
       "title": "METALİC 3'lü Eşofman Altı Paketi",
@@ -280,14 +297,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T13:01:13.469Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T13:01:13.469Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T13:05:44.554Z",
           "price": 442
         },
@@ -517,6 +526,14 @@
         },
         {
           "at": "2026-12-31T15:31:05.653Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T15:36:12.482Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T15:36:12.482Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 410
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Robeve Auhma AMF13 Elektrikli Diş Fırçası",
-      "url": "https://yakaladin.com/firsat.php?id=20261229212850-9adfef3d",
-      "price": 513,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229212850-9adfef3d-k.jpg",
-      "posted_at": "2026-12-29T21:28:50+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T18:40:56.364Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T18:41:06.950Z",
-          "price": 513
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3691,7 +3691,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:30:59.427Z"
+      "added_at": "2026-12-31T15:36:06.152Z"
     },
     {
       "store": "Amazon",
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:30:59.427Z"
+      "added_at": "2026-12-31T15:36:06.152Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:30:59.427Z"
+      "added_at": "2026-12-31T15:36:06.152Z"
     },
     {
       "store": "Hepsiburada",
@@ -3731,7 +3731,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T15:31:02.642Z"
+      "added_at": "2026-12-31T15:36:09.470Z"
     },
     {
       "store": "amazonozel",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:30:59.427Z"
+      "added_at": "2026-12-31T15:36:06.152Z"
     }
   ]
 }
