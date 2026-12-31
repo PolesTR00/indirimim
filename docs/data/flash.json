@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T05:35:46.658Z",
+  "updated_at": "2026-12-31T05:40:47.119Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "MERRELL Pro POLO T-SHIRT Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0BZZPPW79?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 570,
+      "image_url": "https://cdn4.telesco.pe/file/Um-kpWjyvn0kqtqXx6LZBQ2MkTcEMdutFhsvGVJEceAGl0_FHtY3C7m1uiQiYhh-nfuZUdAXF90zXF-vJibRh6em3GCBjQuRpvuW9Chc261MZ6IPwyZ5QOKK85f0W_OkCI-qE8j_XUUBPZm90rCrw1WMEc89s_tTbr9U1gw-5Mji3Go4pENiNPRUe6HJQwf8R6P134kJJCHMC8XFgsF0cG64YWV8QSUZymf4Qu8YAmxoPsvUcs9ocFwLV6UI53PliWglJcuGXlJ6qkI6dPynyWTG0pdPDGJoS3GAxsflKeVcd1BOg-Yuz51NYbKvpedc1MePD3kOvb57F60AcGE6Qg.jpg",
+      "posted_at": "2026-12-29T13:17:16+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-31T05:40:40.877Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T05:40:47.111Z",
+          "price": 570
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Mastermaid Chef Stand Mikser Red 1500W 5 Lt",
@@ -3411,23 +3428,6 @@
           "price": 420
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS Zenbook S 14 UX5406AA-SW455W Dizüstü Bilgisayar",
-      "url": "https://www.amazon.com.tr/dp/B0HBCL4QTT?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 77424.05,
-      "image_url": "https://cdn4.telesco.pe/file/VLq64-mBb3xRJ7Xz9HhcwHFesO1Y84EQhfvXj1kP35mB8pYyZo9Rci9KGA0NRVIBjIRK98q1LH-MzcN_wQ2T8kxTt4GUiZ3-eNtitDR0hjXdy2MBQ1G17386pffbTThbc5YSbog-JUSeNwgcQqSQbF4fZdFH6QbvqOInC4ZIZpQKjPOf9XcxtifqYNrlMZ-yOqYpRvnCf9TGMT-ta04vF8d8EtidAmIbT7L3ZNO_fUojqbkPXywSMHfcsmldizkowKYgHoZ5FC6HrNpXc14lkwXTQ3OFkfXjhP3FbHFv44u0VvvJ9ioVnrYqbP5zMmjg-gutvq_ZhN0U8QzqBBiC_A.jpg",
-      "posted_at": "2026-12-29T13:19:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:20:49.705Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:20:52.717Z",
-          "price": 77424.05
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:35:40.434Z"
+      "added_at": "2026-12-31T05:40:40.877Z"
     },
     {
       "store": "Amazon",
@@ -3477,7 +3477,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:35:40.434Z"
+      "added_at": "2026-12-31T05:40:40.877Z"
     },
     {
       "store": "amazonozel",
@@ -3485,7 +3485,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:35:40.434Z"
+      "added_at": "2026-12-31T05:40:40.877Z"
     }
   ]
 }
