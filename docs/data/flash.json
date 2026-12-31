@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-31T14:20:52.028Z",
+  "updated_at": "2026-12-31T14:25:45.493Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lay’s Yoğurt ve Mevsim Yeşillikli Patates Cipsi Süper…",
+      "url": "https://www.amazon.com.tr/dp/B0DWFNHC2F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 59,
+      "image_url": "https://cdn4.telesco.pe/file/o5Do4Ef1INSpO0mu_gZXgfHK2u629Ovlfd6PfTnCYjG8180BN2ICJVLopWyXkuL2_cnQHvv73N5TwH1ILmfUB4mOUVQLbGPE-HQJrbVurr575W3Ms2xCS9EESUppSu3Bf4l303_xLQAhIafGBkUex7KIV-k7c20d5dyo-Ue8VMSW3BodBdrU1zOL3m-RtHUkOABM4P6SUdJ2iaGesGVvejgq4iC65gow-5RKeSHe4u2bwOkkAvzZ8O9Y1vY8_hS4g9XbJAigPxQhY78UxlGicz8j9YwZ0ykm_hnfjya4W4ku70QVvxKYWDdWKwkCtCfSaWZFZiOACzco8G22LYiaPA.jpg",
+      "posted_at": "2026-12-31T14:21:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T14:25:42.470Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T14:25:45.485Z",
+          "price": 59
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Selin Limon Kolonyası 1 Lt Sprey 80° Alkol İçeriği ile…",
+      "url": "https://yakaladin.com/firsat.php?id=20261231172419-f1109d98",
+      "price": 113,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231172419-f1109d98-k.jpg",
+      "posted_at": "2026-12-31T17:24:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T14:25:35.456Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T14:25:45.485Z",
+          "price": 113
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Sinrez Çocuk Unisex 3lü Set King Kirmizi Beyaz Yan…",
@@ -211,14 +245,6 @@
         "text": "sepette kullanın."
       },
       "history": [
-        {
-          "at": "2026-12-31T11:55:48.595Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T11:55:48.595Z",
-          "price": 417
-        },
         {
           "at": "2026-12-31T12:01:14.244Z",
           "price": 442
@@ -449,6 +475,14 @@
         },
         {
           "at": "2026-12-31T14:20:52.023Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T14:25:45.485Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T14:25:45.485Z",
           "price": 417
         }
       ]
@@ -1666,7 +1700,7 @@
       "title": "Hummel Henric Beyaz Koşu Ayakkabısı Beyaz1",
       "url": "https://sl.n11.com/n/vFisfRK",
       "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/bdpvJ1-maqjbQRFYeWpjXO7rt3nB_n1bPSJiyzWFMHez_nTSiF3jsG-KPXuaW6LYE3PfPxF8xHBRu36oR2r4NtsNlc4jA74MSaJEuTw6b2XUkp0DEjvhID4GGzcqGQ3lVqH55xzpbgw_rTyz5m__gdydhCcPM7-fLuJxXlVUIgLKZxdQ8ezEjDyn7WvHAaR1TBqvF8VB8gR9A-7rS83KFws06671mkPhiTQfhr1kEEDSTuprhuinVGRG5rhllGexNydX56pCaec9zN2rygIHyy14dZIGXj_OZkI9u3vwtcFdXyq107-guc7vVs1I0gJcG_4Uc3GcSjRbkF3VWhbvHw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/e9A8cW8IXe0Q7ndHRZwWIIdi3FxRzVRnoyvm34mkVDbbLbr3ORfonk3oj6ZlU9b_3VCamJ_W4ZEkfsWaDBAAiTr4RKtehxI2rCEb32RtR6hB_X7-37ClZtk6e9ca1hLsWIfNCqN53qIbBGdypcUm9pvtrvTa-DJ6Akqqfi97SiOPP_Er5RWqe8YbaFPOvc7WNcnXASkGm7mbAulsOZPIwObezKwJpa8rZ8lBfUkpNfv-tVMYGanfbDryGcA98jp46zOC9fursEJxQWu8A3rtMz2mg3byXPCZyEZNP8GUVuwBPSDnt2lc02R2M9c7iyGAqzQpIfuz9IGP5AhWRS8Big.jpg",
       "posted_at": "2026-12-30T14:37:53+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T14:39:20.814Z",
@@ -3648,40 +3682,6 @@
           "price": 12799
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label 500'lü Bardak Poşet Çay",
-      "url": "https://www.amazon.com.tr/dp/B0D5HYS5KM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 618.62,
-      "image_url": "https://cdn4.telesco.pe/file/eoLuMdQyskosOMg1tjeiIoiGgdepeodeZm08p4-2MnKXjfuMoycS_CUM3eFestFzBCZgdOozcUUledUDYY3nFgDFGOEwofwYnMWqkofEP5GzUmTW-Ef5OmyxZREElDyP5T9yTudkP-rsNxNDgtmrs5hbMBtjkRj9qHUlxxLmoH939-41RH5wCQbGtgPhrD_GtBfwhaiF_OluOR-1KaDrLtakhXT4cp2TnETp5WTXpzu08LoY8QB266YxZmOuVOQPSipGcPaWVO06f-XaxJ-D5Uizk5pDeEDMNenWBP8EY4tSOhmcUQ33jxPYLPaRG5Ae42aYDPXy0Md_33_LyppoUw.jpg",
-      "posted_at": "2026-12-29T18:11:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T18:16:37.840Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T18:16:40.853Z",
-          "price": 618.62
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Yellow Label 500'lü Bardak Poşet Çay",
-      "url": "https://www.amazon.com.tr/dp/B0D5HYS5KM?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 618,
-      "image_url": "https://cdn4.telesco.pe/file/WS21n-btL-I6519KSx1YpwkDrXjwi_MyYitom_mMlgSlvlNuJX-zaDZdGcfOHgDnerYPKaU3clolYhhRgLQsmUgo7PfYTP-dNLC1VU47X8i0AlT6FpqBTbXtMLUZK4r7Tn-rMTp7sQsd4xRfLM7fJkij-yAi_x8ZW4pC-Nr16iYSeFnlhpsb02Wi09zZzPPnQSODfiyhvKMj5JTD53vudmD4ReBEreQlAWDALgpOq5307M7M_GKE6T4aawsvkwNWnNplNfaxwyUz_o4Q_MrUmszXR_xEuXwZM1zmVillPW8qpJdeU2cTvwp32ta1PL82MbX0FRlmD-WE7loJx66SMw.jpg",
-      "posted_at": "2026-12-29T18:11:22+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-29T18:16:34.508Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T18:16:40.852Z",
-          "price": 618
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3691,7 +3691,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:20:45.715Z"
+      "added_at": "2026-12-31T14:25:39.239Z"
     },
     {
       "store": "Amazon",
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:20:45.715Z"
+      "added_at": "2026-12-31T14:25:39.239Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:20:45.715Z"
+      "added_at": "2026-12-31T14:25:39.239Z"
     },
     {
       "store": "Hepsiburada",
@@ -3731,7 +3731,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T14:20:49.013Z"
+      "added_at": "2026-12-31T14:25:42.470Z"
     },
     {
       "store": "amazonozel",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T14:20:45.715Z"
+      "added_at": "2026-12-31T14:25:39.239Z"
     }
   ]
 }
