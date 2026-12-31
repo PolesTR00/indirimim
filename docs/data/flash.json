@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-31T10:10:51.836Z",
+  "updated_at": "2026-12-31T10:15:51.560Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Bingo Akıllı Yüzey Temizlik Havlusu Beyaz Sabun &…",
+      "url": "https://app.hb.biz/eaToImBtVXLH",
+      "price": 242.99,
+      "image_url": "https://cdn4.telesco.pe/file/TZSWYgiTjJVtJOyV6OpcvizB3QeVApVLLtG5zARIPa24rQFaAb4rlawFtchTI1kGGD3SpLUk0tczCvykrB6p2Q14rculTH4NTp4S2-lnZzs-q7j4F3bEWatw_xd1gRuILDlG2ySHlC_YfSRuWtAa_iI0vVqTwOZ1aCJPRErYWrkKiiTHyf6UdOPL1BxBmeYKjZJY_X7UeBea2uaGuWDlaP-F8DAFZdxEtmKovasrDg7VtjUMp3qusbHayersN3wKuscUOo1U3pY5JphYOK7goUOMdpSeIVmNaGCNI0GYSkW4pS5l4FDaLLkaW_rY7Y0MLm8MfEXYdzQpoK3hWmR_6g.jpg",
+      "posted_at": "2026-12-31T10:14:13+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T10:15:48.544Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-31T10:15:51.555Z",
+          "price": 242.99
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Asperox Sparx Bulaşık Makinesi Tableti 60'lı",
+      "url": "https://yakaladin.com/firsat.php?id=20261231131426-b37117d0",
+      "price": 219,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231131426-b37117d0-k.jpg",
+      "posted_at": "2026-12-31T13:14:26+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T10:15:41.370Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T10:15:51.555Z",
+          "price": 219
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
+      "url": "https://yakaladin.com/firsat.php?id=20261231131138-d97e5029",
+      "price": 233,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231131138-d97e5029-k.jpg",
+      "posted_at": "2026-12-31T13:11:39+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T10:15:41.370Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T10:15:51.555Z",
+          "price": 233
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bingo Akıllı Yüzey Temizlik Havlusu Beyaz Sabun &…",
@@ -3375,57 +3429,6 @@
           "price": 100
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HP Omen NVIDIA GeForce RTX 5060 8GB",
-      "url": "https://www.amazon.com.tr/dp/B0G6ZMGTQ2?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 60947.82,
-      "image_url": "https://cdn4.telesco.pe/file/RCH2anWi-C1QCHD9j6hCt11td9YO0EP8_Y75XvetYYxtFHqMpMolKMBfjw3TiQJao8ZI2TCTQpXKdpNP7sjp0JUtYwHnczwm91fSUVRcSI-yJFkfznS44Og99bW0kn3vJjPTTXfz3SlqFk_YxXJjOp3LeSqptz2UV144uSy00EFfmHpIo1fHxuOYsh2tv5R2pSfU9aeC9RZgLf14vMw2F327ukslVDEjkeUQsKzdZc9BEKxCQ8BLaDmZcWmZ727g8gckqEU09RVrr0-vVDXNYfeC5nnJ6w96iI3W8jbrHs4183c3-Ri9DlKMvR0LD4Yg30t0hUdpsjCgKi2jHz-MdQ.jpg",
-      "posted_at": "2026-12-29T13:43:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:45:48.778Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:45:51.791Z",
-          "price": 60947.82
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "CAT DX3090 720Watt 125mm Profesyonel Avuç Taşlama +…",
-      "url": "https://www.amazon.com.tr/dp/B0G134M82B?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 1968.48,
-      "image_url": "https://cdn4.telesco.pe/file/NHmFNFubAutMR4ufD6IFrai5veDEhl3kLQUHPg5yhKjKw1HgTEoqiOM5tWs2R5JTjLomnpFBq9KfNX5I5gIjZ-usseF5bP5QBx34-zgAsp_CTO2Vp6A12QmVyYumiWInFjQNsSCw2wA5P1tK6MDlFNIYAPjSd7etQQLEHZ4ZtpVNHg5e4OqHSQcrkxXO20T4Ub2kKZwVM4xhWs9Ym2uMw49_hREJ5aAA-uTyIQO67oirhaJ7uCdW2gjCQqebtEBSe0HR6oHCq2R0GVYMvegq99lQ9fSgOZew6DYfyy5gJHcrQlPGRsnet0dPBCxTMk7MC2PNw3QuVUnrMrytU77giA.jpg",
-      "posted_at": "2026-12-29T13:44:18+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:45:48.778Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:45:51.791Z",
-          "price": 1968.48
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KARACA QUICK&SAFE 7 LT DÜDÜKLÜ TENCERE",
-      "url": "https://www.amazon.com.tr/dp/B0CM9BBNYR?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 4583.2,
-      "image_url": "https://cdn4.telesco.pe/file/dmnEuHc_MpyGj3ERWEjVMXHkivbQ5X9t3EMelfumSImsf2Olfi-51-Wn8Z95sNkDCKQ3sPoXKD6R2iAK1uVDK0XIGpD3rALneaa-9gyrDqt0yUoJLLnYU5L0xJiEqFaTH1PON7_NM26gFXPOdCczzJF1ZuAs4qgzlJCzD7YWFbRuNMejUgtBLhT6yoME3RZg5BIbQfC9dYsolSwBy8MKJG2Ud-vrNPM_axuwV7wg0vaUVTNKGE0z9rZAdtBH5Q3QWykf-KzMg0YxRAB1IB98I_Q077pqQi2707OuuGylmG0vqFBCSLpoms8ot6Mix-2OFUZt5Uyka3LrERCsiztpSg.jpg",
-      "posted_at": "2026-12-29T13:44:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:45:48.778Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:45:51.791Z",
-          "price": 4583.2
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3443,7 +3446,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:10:45.525Z"
+      "added_at": "2026-12-31T10:15:45.278Z"
     },
     {
       "store": "Amazon",
@@ -3467,7 +3470,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:10:45.525Z"
+      "added_at": "2026-12-31T10:15:45.278Z"
     },
     {
       "store": "amazonozel",
@@ -3475,7 +3478,15 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:10:45.525Z"
+      "added_at": "2026-12-31T10:15:45.278Z"
+    },
+    {
+      "store": "Hepsiburada",
+      "code": "YILBAŞI100",
+      "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
+      "url": "https://app.hb.biz/vixV4Sb5Y6cs",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T10:15:48.544Z"
     }
   ]
 }
