@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T12:20:48.208Z",
+  "updated_at": "2026-12-31T12:26:25.043Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "WD My Passport harici sabit disk 5 TB siyah",
+      "url": "https://www.amazon.com.tr/dp/B07VP5X239?tag=ozelfirsat-38063-21&smid=A215JX4S9CANSO&th=1&psc=1",
+      "price": 8699,
+      "image_url": "https://cdn4.telesco.pe/file/UEi___0BFp2O-CFLML2UiuxMQ7F11H3-CIF-oIQ88GZhlpa7R0DlVtXLF_BZLizKdWpR3gD9ea3SK9UjLv446NXSriEt69ABX2ULhkOLX6tSQ13jSWQ2KKHcjoSKjcvX0T2TamAd0nq5a1GXMvx08yu2fHKwu8piZRNYZaqkKaebgyIkK8ClEPEIPtmrImDun0U_sLdOf3mYb2pTx_CO-r3hOt6xFpBeBGJn_4yVDqd9gM3CNox3b6oxpCCR4xASPmfOWzIYGfsUAxItJs_KvqmyRdakoyrl2Aofsy9MIIj3NwvwRMCZa8ZjbgnueUIUkYiAKyyJucQoCpnpVvWzLQ.jpg",
+      "posted_at": "2026-12-31T12:24:34+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-31T12:26:18.807Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T12:26:25.037Z",
+          "price": 8699
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Nespresso F541 Gran Lattissima Siyah ve Kireç Çözme…",
@@ -195,6 +212,14 @@
         },
         {
           "at": "2026-12-31T12:20:48.200Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T12:26:25.037Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T12:26:25.037Z",
           "price": 417
         }
       ]
@@ -3550,27 +3575,6 @@
           "price": 101
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Baristina Espresso Makinesi",
-      "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 7258.15,
-      "image_url": "https://cdn4.telesco.pe/file/LdOJoEu1kbCPYsPNb4YRYk1bHrV5qAwh1opvZEzzVfiMBlpOoCpM-HMYUGVPrFej1JrKFPr_gWaWfvS2e0YDSHYpCvHHltr_TDLr-dexk7-NVJ1R7sL4NVRyhK2hcOkjr-zp7FaKC2BPZPaSKM7imb0m5W9B5Y5nOWB7NAxN-4sSDxQsqYGz2AT6X-A5qSl-O8FznN1ZYKczf3cJiZRDgtl_2_OUVSm0uljMyXaekQah68E9OA_qMcY-zd3brr5gNvVOwPtLQJK6p0AIF1T9xgjafnnkEV_RbGJcbR2LR7AlXQWpdc5QH2DD6SNz6HHNSvYJ3vyZkWxXlrXLHMuqWg.jpg",
-      "posted_at": "2026-12-30T18:06:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:12:54.714Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T17:12:57.728Z",
-          "price": 7300.65
-        },
-        {
-          "at": "2026-12-30T18:10:56.837Z",
-          "price": 7258.15
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3580,7 +3584,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:20:41.947Z"
+      "added_at": "2026-12-31T12:26:18.807Z"
     },
     {
       "store": "Amazon",
@@ -3604,7 +3608,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:20:41.947Z"
+      "added_at": "2026-12-31T12:26:18.807Z"
     },
     {
       "store": "amazonozel",
@@ -3612,7 +3616,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:20:41.947Z"
+      "added_at": "2026-12-31T12:26:18.807Z"
     },
     {
       "store": "Hepsiburada",
@@ -3620,7 +3624,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T12:20:45.186Z"
+      "added_at": "2026-12-31T12:26:22.026Z"
     },
     {
       "store": "amazonozel",
@@ -3628,7 +3632,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:20:41.947Z"
+      "added_at": "2026-12-31T12:26:18.807Z"
     }
   ]
 }
