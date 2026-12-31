@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-31T11:10:51.509Z",
+  "updated_at": "2026-12-31T11:15:50.603Z",
   "deals": [
+    {
+      "store": "firsatz",
+      "title": "Ürün adı bulunamadı",
+      "url": "https://publicis.link/pazarama-4290-wlqxt07",
+      "price": 450,
+      "image_url": "https://cdn4.telesco.pe/file/QV71gOFcuSVnKi2ogqjze1OuZECFnDSr7iPMne3BZk6sPRVFd9KYeb4rODg1hxNr9vHSEXxvM45qpvGUAeaYun48whPfF4OC9ZKHmSoT8Ftr-ASukhCUuOI_MGuChyHTTe9EtNbLqiFkVkbmDfNe5cJVbSNVHkIE2wVEMz7gRG_zdY_qLWhTJ3dcmb9GAQcIZlH5v2yZIb7cyKBGwfQ7-jKBK-m3a4Ya91CcBRyKxRhECkP651sAH-cyO13PjqwrwkLoqhm05WoRTRZiNiODwsZILrsNominXz5Shp_l85l3vF04S0CH3WfTg8krI0fplbLJUvlzXdyr268tewnL_w.jpg",
+      "posted_at": "2026-12-31T11:14:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T11:15:47.589Z",
+      "coupon": {
+        "code": "SONGUN150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2026-12-31T11:15:50.599Z",
+          "price": 450
+        }
+      ]
+    },
     {
       "store": "amazonozel",
       "title": "Tadıbu Yumm Kakaolu Fındık Ezmesi 300 g X 4 Adet",
@@ -29,6 +49,14 @@
         },
         {
           "at": "2026-12-31T11:10:51.503Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T11:15:50.599Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T11:15:50.599Z",
           "price": 417
         }
       ]
@@ -3439,23 +3467,6 @@
           "price": 123
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baby Me Çamaşır Leke Çıkarıcı 750 ml",
-      "url": "https://app.hb.biz/oyUnQ3aN5wmE",
-      "price": 64,
-      "image_url": "https://cdn4.telesco.pe/file/sc62RNPWosByCDTafJbJ1dRH2v7SfDQRZNIechCxskEdjc-M3D2cBk6tfwfG_QBYH1GXLYxTSyQnZ2HJjnfTVmlqTvKmX890UzdnKL8Kd2qRDtVwk5_wvh2b8ghRUSssAMwvp5lxIxF46PhHelz2jQe2BLg4Nr4G3A4d0dJ2bZmPsWhboQrRC_pjE60PWRcTEhymKgpJz2Q5sSJsx6t-yRorRMIMQKPuRj9Gqih85-AHaieFeFanimoduIqCtG7REwOl7bU3TbJGINHprd7ewmnXz3NAHM_HnUmA2SHrL20t78BhVTZT644m4Pk3aKaRWEGZGPyvW4zpAVuGETNS7w.jpg",
-      "posted_at": "2026-12-29T17:09:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:11:18.139Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T17:11:21.151Z",
-          "price": 64
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3473,7 +3484,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:10:45.273Z"
+      "added_at": "2026-12-31T11:15:44.341Z"
     },
     {
       "store": "Amazon",
@@ -3497,7 +3508,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:10:45.273Z"
+      "added_at": "2026-12-31T11:15:44.341Z"
     },
     {
       "store": "amazonozel",
@@ -3505,7 +3516,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:10:45.273Z"
+      "added_at": "2026-12-31T11:15:44.341Z"
     },
     {
       "store": "Hepsiburada",
@@ -3513,7 +3524,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T11:10:48.493Z"
+      "added_at": "2026-12-31T11:15:47.589Z"
     },
     {
       "store": "amazonozel",
@@ -3521,7 +3532,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:10:45.273Z"
+      "added_at": "2026-12-31T11:15:44.341Z"
     }
   ]
 }
