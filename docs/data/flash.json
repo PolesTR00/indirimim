@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T18:45:55.346Z",
+  "updated_at": "2026-12-31T18:50:48.027Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Dip Fiyat",
+      "url": "https://yakaladin.com/firsat.php?id=20261231214817-e82ce998",
+      "price": 541,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231214817-e82ce998-k.jpg",
+      "posted_at": "2026-12-31T21:48:17+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T18:50:37.775Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T18:50:48.019Z",
+          "price": 541
+        }
+      ]
+    },
     {
       "store": "amazonozel",
       "title": "Getir'de seçili Doritos cipsler ücretsiz",
@@ -482,14 +499,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T16:25:42.050Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T16:25:42.050Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T16:31:00.957Z",
           "price": 442
         },
@@ -719,6 +728,14 @@
         },
         {
           "at": "2026-12-31T18:45:55.338Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T18:50:48.019Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T18:50:48.019Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
           "price": 1108.24
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung Galaxy Tab S12+",
-      "url": "https://www.amazon.com.tr/dp/B0HLPHY5HS?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 49363.72,
-      "image_url": "https://cdn4.telesco.pe/file/TKKf02qbUxmDWh5xqXN98tR40oLe-en_FunAUp4xsR7FyxIkFnHlxbeuvbE6HDloseTJ0UF_8dqhwqMFkAPDAL9hReauudbfWs-pIJg32D5AOQktGVBmL58D2c57EewQxCQuu0F5hEapx--FTbBRJjkVlqthk_KYNUhd81GCYT9kQmqCgByqILAoPCXglzIok5HT6HJD3oNGf5P4LYD7JBvGNbyJg6N_LYbG8IOFwunONaWap1WgEh4CeNvct-eTjSsS-F39217LGjEPzWkPUuE48mwm1XNy3YmHWvB7rse96LCLrvAJkK4CkqkugnhczIYJbMIJeK-KoCviAlil7Q.jpg",
-      "posted_at": "2026-12-30T05:43:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T05:45:51.077Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T05:45:54.089Z",
-          "price": 49363.72
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T18:45:49.009Z"
+      "added_at": "2026-12-31T18:50:41.747Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T18:45:49.009Z"
+      "added_at": "2026-12-31T18:50:41.747Z"
     },
     {
       "store": "Hepsiburada",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T18:45:49.009Z"
+      "added_at": "2026-12-31T18:50:41.747Z"
     },
     {
       "store": "amazonozel",
@@ -3747,7 +3747,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T18:45:49.009Z"
+      "added_at": "2026-12-31T18:50:41.747Z"
     }
   ]
 }
