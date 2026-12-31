@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T11:25:42.059Z",
+  "updated_at": "2026-12-31T11:31:05.180Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Quencher Pipetli Termos Bardak",
+      "url": "https://www.amazon.com.tr/dp/B0DPXPS2F4?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 995,
+      "image_url": "https://cdn4.telesco.pe/file/Lfr45KZk_Z9y1gHsDZ-yIAq0yqfYSgp_2isYA1ioE-KiOor3GOC08Ylszo3xol2FSN1fprCtv5s4NP6Vl7LeQyATo_ycgZqgCUXfCfLF_KbsTKvndJXaOo99-mwbTv70MeJCaerrtNQg1l3yz1iGV162NtosPv3SB7RzUR36QXNKQsochduwevLjLxqWrXMkKZGjHeOv8kTL7KBzuPyGZ4JDS6pyTISfRmWCMl3bfkPKqXbIiZKOXihQMaWhQ5a1YPEu0pLvKO_-cvc0hxbI6fp0k3bxWk4irnkXpjjLvsCMc_A2NNjVd8vP6mBlbM98rpmg96lWVG53YV0Ari33IQ.jpg",
+      "posted_at": "2026-12-31T11:26:39+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T11:31:02.157Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T11:31:05.172Z",
+          "price": 995
+        }
+      ]
+    },
     {
       "store": "firsatz",
       "title": "Ürün adı bulunamadı",
@@ -73,6 +90,14 @@
         },
         {
           "at": "2026-12-31T11:25:42.051Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T11:31:05.172Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T11:31:05.172Z",
           "price": 417
         }
       ]
@@ -3466,23 +3491,6 @@
           "price": 101
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Baby Me Granül Matik Sabun 1000gr",
-      "url": "https://app.hb.biz/dLcpg7qNHzCs",
-      "price": 123,
-      "image_url": "https://cdn4.telesco.pe/file/QrcN7hYkbyUmddQxGWiAbuhA2znbIhcKoad4y2w4sptRz3umaEQB24gk27aM_pGh1_SfFy8edlBQ7Ky3MiEmetcxO_MUz-vcYraC_Vd9JZLAtGq0EOHJQpHC9P5MCdKFueXiJYXAD_DOvxPkPs6N5C3H6PkRqMYJlfE0QAksmlWRgDwcqb0ojBjiw4BRsvGJJYLg7o7-sIi3obiRe51O7Fndt1ogFV-vfcw0yFbgDcJVLs3tU5Hudj3eqR-yjubE6oyd-Q4WcwQi92YRstkkNStAPjgzpn2kiqdve7AkpBP5Kmo-U3omCeD1ALcteBPc2xQEqgosr-IoJaDNh0ASow.jpg",
-      "posted_at": "2026-12-29T17:08:57+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:11:18.139Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T17:11:21.151Z",
-          "price": 123
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3500,7 +3508,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:25:35.732Z"
+      "added_at": "2026-12-31T11:30:58.905Z"
     },
     {
       "store": "Amazon",
@@ -3524,7 +3532,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:25:35.732Z"
+      "added_at": "2026-12-31T11:30:58.905Z"
     },
     {
       "store": "amazonozel",
@@ -3532,7 +3540,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:25:35.732Z"
+      "added_at": "2026-12-31T11:30:58.905Z"
     },
     {
       "store": "Hepsiburada",
@@ -3540,7 +3548,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T11:25:39.037Z"
+      "added_at": "2026-12-31T11:31:02.157Z"
     },
     {
       "store": "amazonozel",
@@ -3548,7 +3556,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T11:25:35.732Z"
+      "added_at": "2026-12-31T11:30:58.905Z"
     }
   ]
 }
