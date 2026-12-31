@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T08:35:42.973Z",
+  "updated_at": "2026-12-31T08:40:53.100Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Philips 6000 Serisi XC6453/10 Şarjlı Dikey Süpürge",
+      "url": "https://yakaladin.com/firsat.php?id=20261231113548-85da1379",
+      "price": 9749,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231113548-85da1379-k.jpg",
+      "posted_at": "2026-12-31T11:35:48+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T08:40:42.806Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T08:40:53.094Z",
+          "price": 9749
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Artisan Storm 18 Parça 6 Kişilik Tatlı Çatal Kaşık…",
@@ -3411,23 +3428,6 @@
           "price": 84431.25
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "TEND",
-      "url": "https://www.amazon.com.tr/dp/B0GYBYB86P?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 504,
-      "image_url": "https://cdn4.telesco.pe/file/Zx-yLfr4N1t023VtX53IE2XwtdoCHuFZQ6k_G0hOR7lOVbNhY98oSVCNvBCKnL-RqmBV93hTq6Lt9vFGkhz8sXnRcYvsOibW_STUWZMHbNWepDyIPiNGc5SvzFkZ0q7tv4AjjExqv18apNTG4MpcZNRMw6LAAJKOQXoY9Id05yN9H6iIi2YLzJHvO99hbmDhxa_Nw3ytEiCS7UysFxuAOeLzpTZIsz1ykSvVYfghK1GZ5hFkczjG0ALZ915PVMO1fcLjGEtScPLjhwYJp9xWtJdQ6uxuMQmXtxXSxzth5TLOETSnUr6sAx6ae5xUmgaP4lnAmJlxnFZXuzGIwziCQQ.jpg",
-      "posted_at": "2026-12-29T13:18:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:20:49.705Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:20:52.717Z",
-          "price": 504
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:35:36.735Z"
+      "added_at": "2026-12-31T08:40:46.811Z"
     },
     {
       "store": "Amazon",
@@ -3477,7 +3477,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:35:36.735Z"
+      "added_at": "2026-12-31T08:40:46.811Z"
     },
     {
       "store": "amazonozel",
@@ -3485,7 +3485,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:35:36.735Z"
+      "added_at": "2026-12-31T08:40:46.811Z"
     }
   ]
 }
