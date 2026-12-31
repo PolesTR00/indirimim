@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T05:40:47.119Z",
+  "updated_at": "2026-12-31T05:45:50.641Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "PUMA PUMA PHASE Backpack Unisex Yetişkin Sırt Çantası…",
+      "url": "https://www.amazon.com.tr/dp/B0H3KVMXJ4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 670.61,
+      "image_url": "https://cdn4.telesco.pe/file/OeCwkJHdw_QrEDbsECpo2iKNX0ozVULt0duHWKvVU6O2e5CWPZH9l-xQ3i9eoWBFZgik30m_1XockzS16A_4-SHhLkEpdXrBZTho6wdthn5hGz14m-HEc-B7D7vQc3WPZZ3t4e_NhfL1HATCesuJq5KYk_3QCEGZvKUKqHDyfuWdbLBY7ZF3_9jQNKdnCi3cGV385qVClV_dw3MKGI4bWt73NLbGNqseW-xzgmgJe60bpLoaW9d8UbDHd6j7zLyogGWvjBhi5Puz0Z-4zW8iusOxfnwtuFCwIQQuABdsIkwdKnv23UTA3ezFaVbxE7Dz1uBz-XXms4zodxWM2uByhA.jpg",
+      "posted_at": "2026-12-31T05:39:58+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T05:45:47.627Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T05:45:50.636Z",
+          "price": 670.61
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "MERRELL Pro POLO T-SHIRT Erkek",
@@ -3411,23 +3428,6 @@
           "price": 71331.29
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Merrell Text Erkek Mavi Tişört",
-      "url": "https://www.amazon.com.tr/dp/B0GY5S6SVC?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 420,
-      "image_url": "https://cdn4.telesco.pe/file/tR-IqRjUbIqPKz8nYG0KgTc9_IC2ws4v8FuSPkdsIwuwbd0zN2DJtD8tlFr0Ol5Ou5RttJro6x_TNddl3Fv2iaFjdiEZ9Qvq2bP_4Z9MDc9givwMl7EhezBLspzLjh4zAerisBLepdSSIMoJ_MQpxINb6eElN-gQ9xNESke7letvcO1bUGFAp9FKseG08VGkThtRidXd3cBqxGNrR0P9g1NEobqPv4qxAfIcoftqvB-MBTxt9ENrWA6UAxnn3axZWxfchQF2xQxolJyAMMXfvm3gY-Z10E2b91TDXvGluf_G_un8M8PlyQZRZ-2WvxuxZk8mUlJZaKthYTmnHKakTg.jpg",
-      "posted_at": "2026-12-29T13:19:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:20:49.705Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:20:52.717Z",
-          "price": 420
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:40:40.877Z"
+      "added_at": "2026-12-31T05:45:44.380Z"
     },
     {
       "store": "Amazon",
@@ -3477,7 +3477,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:40:40.877Z"
+      "added_at": "2026-12-31T05:45:44.380Z"
     },
     {
       "store": "amazonozel",
@@ -3485,7 +3485,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:40:40.877Z"
+      "added_at": "2026-12-31T05:45:44.380Z"
     }
   ]
 }
