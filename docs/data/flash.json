@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-31T10:45:50.347Z",
+  "updated_at": "2026-12-31T10:50:57.323Z",
   "deals": [
+    {
+      "store": "amazonozel",
+      "title": "Tadıbu Yumm Kakaolu Fındık Ezmesi 300 g X 4 Adet",
+      "url": "https://fenom.io/pazarama-bh0j9",
+      "price": 442,
+      "image_url": "https://cdn4.telesco.pe/file/nEio-7_EWwICQu69vlzgOJqFdH7t-khY8iKWqwlqeBSGDVCtuGuDE5R7I1X3RFXbVZfa5GVeN1IcEpE8V8XCXeLMAuudAbrr8a-hWCar5IFNVI5J6lfZZBv4gJHLhRJAu9ep7bmkQAFdjNkTdJL4GikH7DakWLTDJjpRbHTIODA-4-7NhnIJW-i-LwcirMpF87dzjJabx2f5rYvO9I8_jXTzHLAANQqk3vYyOMW1ssgEeqidTNpB5iGVntdY94ODlgjkND9AwcZIyredXyLgCyiFtNUJo1zR0rmPOwE4dKJh0tec30K8CQHRcUpaeDSe68ueE6OjeWqzUEdkO3c77w.jpg",
+      "posted_at": "2026-12-30T16:09:43+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2026-12-31T10:50:50.991Z",
+      "coupon": {
+        "code": "SON125",
+        "text": "sepette kullanın"
+      },
+      "history": [
+        {
+          "at": "2026-12-31T10:50:57.316Z",
+          "price": 442
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pure Baby Organik Pamuklu Cırtlı Bez 5 Numara Junior…",
@@ -3424,23 +3444,6 @@
           "price": 64
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mothercare Organik Bebek Temizleme Pamuğu 6X60 Adet",
-      "url": "https://app.hb.biz/BuzDfKZdZouu",
-      "price": 385,
-      "image_url": "https://cdn4.telesco.pe/file/pXrvH2YZsa_MUUmBF3KDM8cYeorMmGHcgQDKndu2lMdJVeoldIq6SxXM2wmIKfoJoKlux7BSZX71xGsBOHPpvNgpRu-OqSsrP75BhT5DlK8O3at3Rbs_tJziuP4uj7--8YHjqW0OD-g65Nif5i8rPc7jMZOKq3Mt-f4LN5ttvX5b3zx-6nuM23uMbHddZYY0SrGoXZa_m4EI8fbqTJJveSKy9cfXLrgQHlH2O-dEreqfgTUf78hTIGPh5BRH97N2vZhvvHIZwY6tPHqe86oxyQnWf3ASSKxyyoEU5AhPV_PsEEYBX08urN0q4LPA3fr34Jm4zvvkoYPUlb6XgdIhog.jpg",
-      "posted_at": "2026-12-29T17:09:23+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T17:11:18.139Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T17:11:21.151Z",
-          "price": 385
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3458,7 +3461,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:45:43.928Z"
+      "added_at": "2026-12-31T10:50:50.991Z"
     },
     {
       "store": "Amazon",
@@ -3482,7 +3485,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:45:43.928Z"
+      "added_at": "2026-12-31T10:50:50.991Z"
     },
     {
       "store": "amazonozel",
@@ -3490,7 +3493,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:45:43.928Z"
+      "added_at": "2026-12-31T10:50:50.991Z"
     },
     {
       "store": "Hepsiburada",
@@ -3498,7 +3501,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T10:45:47.324Z"
+      "added_at": "2026-12-31T10:50:54.301Z"
     }
   ]
 }
