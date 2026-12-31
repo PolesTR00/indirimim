@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T16:16:28.869Z",
+  "updated_at": "2026-12-31T16:20:49.070Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Jack & Jones JACK&JAONES Jacanthony Erkek Boxer 3 Lü…",
+      "url": "https://yakaladin.com/firsat.php?id=20261231191314-2f2ec783",
+      "price": 388,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231191314-2f2ec783-k.jpg",
+      "posted_at": "2026-12-31T19:13:14+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T16:20:38.372Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T16:20:49.063Z",
+          "price": 388
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Under Armour W Court 96 Kadın Sneaker Ayakkabı…",
@@ -453,14 +470,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T13:46:17.286Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T13:46:17.286Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T13:51:09.115Z",
           "price": 442
         },
@@ -690,6 +699,14 @@
         },
         {
           "at": "2026-12-31T16:16:28.863Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T16:20:49.063Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T16:20:49.063Z",
           "price": 417
         }
       ]
@@ -3670,26 +3687,6 @@
           "price": 5613.58
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch Tornavida Güdük Seti 4 Parça",
-      "url": "https://www.amazon.com.tr/dp/B0DGGBN4BK?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 242,
-      "image_url": "https://cdn4.telesco.pe/file/W3VjLxdxvgbFlVRcDjsrr-Zzhi5MKKDGlvlWAbq-IsP28imY6LUdnPjMuRrkkIId32VgVj79ordinKaB9xOuTkQlBZLthp_Ttf3dqdG8xSnISwSp_kau9aCGPxoGdJJk-LuKe8BpdD4N0znWghczt1D4E1zG6oGimrCXe2RbpNkzZc--sjlNJ-vuIXUgoWOB41j-jHCarqYlP2A2NQjs_uP3AgGiRBp3ZpqvcFCe6yxLS6htujxKW0Kfv6cuFniQPrZaDpmnXdzBbhTpqKSSQaK3YmG5F3UZ200B3xRScgzA7QYIT3J7h1wAwkxoMtGySs7R89XnLa7mjJTTjpCjvA.jpg",
-      "posted_at": "2026-12-28T09:00:58+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T05:45:47.781Z",
-      "coupon": {
-        "code": null,
-        "text": "Yüksek Tork; Renk Kodlu"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T05:45:54.089Z",
-          "price": 242
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3699,7 +3696,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T16:16:22.468Z"
+      "added_at": "2026-12-31T16:20:42.695Z"
     },
     {
       "store": "Amazon",
@@ -3723,7 +3720,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T16:16:22.468Z"
+      "added_at": "2026-12-31T16:20:42.695Z"
     },
     {
       "store": "amazonozel",
@@ -3731,7 +3728,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T16:16:22.468Z"
+      "added_at": "2026-12-31T16:20:42.695Z"
     },
     {
       "store": "Hepsiburada",
@@ -3747,7 +3744,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T16:16:22.468Z"
+      "added_at": "2026-12-31T16:20:42.695Z"
     }
   ]
 }
