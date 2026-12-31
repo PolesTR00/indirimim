@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T15:50:58.966Z",
+  "updated_at": "2026-12-31T15:56:16.551Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Apple Watch Ultra 2 GPS + Cellular 49 mm Akıllı Saat",
+      "url": "https://www.amazon.com.tr/dp/B0DGJPTGLV?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 37723.82,
+      "image_url": "https://cdn4.telesco.pe/file/rmsA9GtvJGk0qg5e9mUxdc7rLgFnLigp2UnSxLuDdNrMPeodHR0WA3yPTLso67pe8Wd7BhfUAatZUF8Bu-zx14T6_NenvGarnzmgYz3-6G1kG1NC_5cJWxDeOqtlm3ewvysN8U_LqQwvM2YaAbo04BH21CSjEBk6uLkz9OC9-7w_GcEGOKRhwqj70ypBRiUQ7DJ8GbA-emu2g4Ik4LNpW99MQUn9Pn6aGZazt-uZYiyhpbF6CO_gJxMM5gsoPnb7nGluMJxlCtNCkxgmhUUnJPNoLxat7pU4rjW1Kk5WvEsT56Zt1JivSH6o0Vy2VHMcJBS57LhrS2wuEYh6U3OAlw.jpg",
+      "posted_at": "2026-12-31T15:52:30+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T15:56:13.535Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T15:56:16.545Z",
+          "price": 37723.82
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Calve Taneli Hardal 345 g",
@@ -314,14 +331,6 @@
       },
       "history": [
         {
-          "at": "2026-12-31T13:20:53.680Z",
-          "price": 442
-        },
-        {
-          "at": "2026-12-31T13:20:53.680Z",
-          "price": 417
-        },
-        {
           "at": "2026-12-31T13:25:43.002Z",
           "price": 442
         },
@@ -551,6 +560,14 @@
         },
         {
           "at": "2026-12-31T15:50:58.959Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T15:56:16.545Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T15:56:16.545Z",
           "price": 417
         }
       ]
@@ -3665,23 +3682,6 @@
       "added_at": "2026-12-29T20:25:43.307Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Fellas Nohut Cipsi",
-      "url": "https://www.amazon.com.tr/dp/B0GM16B636?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 465.07,
-      "image_url": "https://cdn4.telesco.pe/file/T41rc70HUrGdB4LxUNXQN_ffcyjn-c4vzrhmEEFF1xpm6UqrxCANULSza5dWhlNiO3Pdfm1To6mbyL1QMVkkW8-MtMAabrbq8k6HE6o_VD1FztqUMwV3HDLf3DOtZRHVRu-_njcYTpf_2qHUMzCvwp53T0vgSKPvqvwfIzeLN9vSB6oN2oKQ501ravIQaskdV21HhwFVORcwa7ZhvvSSuNpfN06w45KrVTe5LrVhSBGKhXTfzJq0q2K9fwmz9Z0edSAwkGesgpzYddAk1nPExsd_Xr1JeXt0ewZKpxu0YQt1IOCeFdG2XR_qYyMSysGtd_QGds7_Lcw0W5cix4XmXA.jpg",
-      "posted_at": "2026-12-29T20:18:53+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T20:20:46.747Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T20:20:49.756Z",
-          "price": 465.07
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3691,7 +3691,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:50:52.640Z"
+      "added_at": "2026-12-31T15:56:10.208Z"
     },
     {
       "store": "Amazon",
@@ -3715,7 +3715,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:50:52.640Z"
+      "added_at": "2026-12-31T15:56:10.208Z"
     },
     {
       "store": "amazonozel",
@@ -3723,7 +3723,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:50:52.640Z"
+      "added_at": "2026-12-31T15:56:10.208Z"
     },
     {
       "store": "Hepsiburada",
@@ -3731,7 +3731,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T15:50:55.944Z"
+      "added_at": "2026-12-31T15:56:13.535Z"
     },
     {
       "store": "amazonozel",
@@ -3739,7 +3739,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T15:50:52.640Z"
+      "added_at": "2026-12-31T15:56:10.208Z"
     }
   ]
 }
