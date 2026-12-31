@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T05:15:52.072Z",
+  "updated_at": "2026-12-31T05:20:55.892Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Kappa PAPAKS Spor AyakkabıUnisex Yetişkin",
+      "url": "https://www.amazon.com.tr/dp/B0CDQFFS5F?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1459,
+      "image_url": "https://cdn4.telesco.pe/file/okyVXgf8kbUuRJWbZ_gM95JJlyS03RSUN5ww842fwuRplQmAt9Tz6TTfCtFmSzQZqqkM3K0sp64moz6f_bKMhgJBHyzkHesKjwGPDH67fwtBhWgMBT8jw7YXVJYR24WNRoL76drfDbFj7QorfkzZ6PWDlklZBMufxz5NbZ7xKyzPXT9VDabSkJ8H23ZCP5v7NRkx3QVODbElPXMbw1oK9EQWYrZWrsY7D4eSxn5WZ8LSUo1CKrfMVJlqLAUzqqDqIwxl8b4f-PE9w-WYnSUwxaJTjFu5z1hkxqWKnAOK0mUh5-1lViEhvR23jtLQDHc7k3JFSC-DhIh09APS2boJXA.jpg",
+      "posted_at": "2026-12-31T05:16:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T05:20:52.871Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T05:20:55.885Z",
+          "price": 1459
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
@@ -3406,23 +3423,6 @@
           "price": 183
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Yves Rocher Siyah Nokta Karşıtı Kömür Maske / Kil Maske",
-      "url": "https://yakaladin.com/firsat.php?id=20261229144721-f06ec618",
-      "price": 379,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229144721-f06ec618-k.jpg",
-      "posted_at": "2026-12-29T14:47:21+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T11:50:45.124Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T11:50:55.307Z",
-          "price": 379
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3448,7 +3448,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:15:45.825Z"
+      "added_at": "2026-12-31T05:20:49.644Z"
     },
     {
       "store": "Amazon",
@@ -3472,7 +3472,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:15:45.825Z"
+      "added_at": "2026-12-31T05:20:49.644Z"
     },
     {
       "store": "amazonozel",
@@ -3480,7 +3480,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:15:45.825Z"
+      "added_at": "2026-12-31T05:20:49.644Z"
     }
   ]
 }
