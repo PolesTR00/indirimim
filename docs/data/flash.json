@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-31T10:26:16.432Z",
+  "updated_at": "2026-12-31T10:31:38.804Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Selpak Tuvalet Kağıdı 32li",
+      "url": "https://app.hb.biz/qNOUZl6fOaKY",
+      "price": 262,
+      "image_url": "https://cdn4.telesco.pe/file/BX55pjZJ9ItPhw2G9xN-RP52d67_14EzvQuT3BOXlbj2UTViWh6pvmjqNpWnfp9zr32-GIA7yAk3fXLHtFQSiQwZBsvoozR4ObKiDrML8q6tt9fw7njuVMGteI5Z-W68KUy5lWcnOx4A8aj5Q7r1W0JcULHmN5CmIs8QkgziBjM_84q0k53WnTROdqqITi1-AoUvS5wg00YbrrikSeqedLR3gjS9dZmk4i69mcHYRDyiLlpirRiqRv36ag60664W-ocIh5y8rKZ9VnUl_rqt0O_7CDjRdvOCxkLz6E749g8sr8G_EwrftxK0HUa-BTmzEwz-Yovpg6cFtJAAfDHRHg.jpg",
+      "posted_at": "2026-12-31T10:27:22+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T10:31:35.786Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2026-12-31T10:31:38.798Z",
+          "price": 262
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Solo Ultra Tuvalet Kağıdı 40'lı",
@@ -3421,23 +3441,6 @@
           "price": 399
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Karaca New Latin Cam Yağlık ve Sirkelik 220 ml…",
-      "url": "https://yakaladin.com/firsat.php?id=20261229194915-1d80f363",
-      "price": 349,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229194915-1d80f363-k.jpg",
-      "posted_at": "2026-12-29T19:49:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T16:50:49.294Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T16:50:59.819Z",
-          "price": 349
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3455,7 +3458,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:26:10.159Z"
+      "added_at": "2026-12-31T10:31:32.465Z"
     },
     {
       "store": "Amazon",
@@ -3479,7 +3482,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:26:10.159Z"
+      "added_at": "2026-12-31T10:31:32.465Z"
     },
     {
       "store": "amazonozel",
@@ -3487,7 +3490,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:26:10.159Z"
+      "added_at": "2026-12-31T10:31:32.465Z"
     },
     {
       "store": "Hepsiburada",
@@ -3495,7 +3498,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T10:26:13.415Z"
+      "added_at": "2026-12-31T10:31:35.786Z"
     }
   ]
 }
