@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-31T09:18:12.227Z",
+ "updated_at": "2026-12-31T17:28:56.497Z",
  "pp_at": null,
  "steam_at": "2026-12-31T09:18:08.975Z",
- "live_at": "2026-12-31T09:18:09.433Z",
+ "live_at": "2026-12-31T17:28:50.508Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -150,44 +150,15 @@
    ]
   },
   {
-   "id": "epic-free-another-crabs-treasure-643c46",
+   "id": "epic-free-payday-3",
    "store": "Epic Games",
    "kind": "free",
-   "title": "Ücretsiz: Another Crab's Treasure",
-   "start": "2026-12-30",
-   "end": "2026-12-31",
-   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/p/another-crabs-treasure-643c46",
-   "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "epic-free-bc46e442de0b4d2aaf317a947e1c0ce1",
-   "store": "Epic Games",
-   "kind": "free",
-   "title": "Gizemli ücretsiz oyun (Holiday Sale 2026)",
+   "title": "Ücretsiz: PAYDAY 3",
    "start": "2026-12-31",
    "end": "2027-01-07",
-   "note": "Epic hangi oyun olduğunu açılış saatinde gösterir; süresi içinde alan kütüphanesinde tutar",
-   "url": "https://store.epicgames.com/tr/free-games",
-   "image": null,
-   "src": "live",
-   "regions": [
-    "ALL"
-   ]
-  },
-  {
-   "id": "epic-holiday-sale-2026",
-   "store": "Epic Games",
-   "kind": "sale",
-   "title": "Epic Games Holiday Sale 2026",
-   "start": "2026-12-31",
-   "end": null,
-   "note": "Epic ücretsiz oyun listesinde bu indirim dönemini duyurdu; bitiş tarihi henüz açıklanmadı",
-   "url": "https://store.epicgames.com/tr/",
+   "note": "Süresi içinde alan oyunu kalıcı olarak kütüphanesinde tutar",
+   "url": "https://store.epicgames.com/tr/p/payday-3",
+   "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
    "src": "live",
    "regions": [
     "ALL"
