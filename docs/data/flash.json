@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T08:31:05.909Z",
+  "updated_at": "2026-12-31T08:35:42.973Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Artisan Storm 18 Parça 6 Kişilik Tatlı Çatal Kaşık…",
+      "url": "https://yakaladin.com/firsat.php?id=20261231113416-4969bbb1",
+      "price": 472,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231113416-4969bbb1-k.jpg",
+      "posted_at": "2026-12-31T11:34:16+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T08:35:32.925Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T08:35:42.968Z",
+          "price": 472
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "PUMA PUMA PHASE Backpack Unisex Yetişkin Sırt Çantası…",
@@ -3411,23 +3428,6 @@
           "price": 504
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo LOQ 15AHP10",
-      "url": "https://www.amazon.com.tr/dp/B0GXZXSNQM?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 71331.29,
-      "image_url": "https://cdn4.telesco.pe/file/mBfH-zkpoW_qKuDNtQkCYEsgK2WhO2PbCbLEIEvpLmCaxEwkm69xkzY5tE7TniY_dfEHKM9lrYrtB4NeVj73BxLgq9CRutf6tjUVRPvZesFeVoVQO5UdAmAvCQ50DqMFXPDa9riT4QC0NwtJQvnO_iuh4Ig48Ul5ioBxF6aLI2xaS0JWF0Ee-39E4ooORm5sVm2icT7X4tfeEZ962Kc7EmDuE7elN8UV2HWk4sysiOjqNhNPb_51k6BCAzvFfVTD7yv_0aoulVoBFjZ5tIW_lNV4j4acMAVOYENpokEZF8qQbw29c8_jjN07_YAaPTUATD4gJxT2Brs5buNAuh34Vg.jpg",
-      "posted_at": "2026-12-29T13:18:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T13:20:49.705Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T13:20:52.717Z",
-          "price": 71331.29
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3453,7 +3453,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:30:59.641Z"
+      "added_at": "2026-12-31T08:35:36.735Z"
     },
     {
       "store": "Amazon",
@@ -3477,7 +3477,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:30:59.641Z"
+      "added_at": "2026-12-31T08:35:36.735Z"
     },
     {
       "store": "amazonozel",
@@ -3485,7 +3485,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T08:30:59.641Z"
+      "added_at": "2026-12-31T08:35:36.735Z"
     }
   ]
 }
