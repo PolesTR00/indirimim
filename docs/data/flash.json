@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:56:25.028Z",
+  "updated_at": "2026-12-31T13:01:13.475Z",
   "deals": [
     {
       "store": "Amazon",
@@ -302,6 +302,14 @@
         },
         {
           "at": "2026-12-31T12:56:25.022Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T13:01:13.469Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T13:01:13.469Z",
           "price": 417
         }
       ]
@@ -3632,7 +3640,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:56:18.668Z"
+      "added_at": "2026-12-31T13:01:07.141Z"
     },
     {
       "store": "Amazon",
@@ -3656,7 +3664,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:56:18.668Z"
+      "added_at": "2026-12-31T13:01:07.141Z"
     },
     {
       "store": "amazonozel",
@@ -3664,7 +3672,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:56:18.668Z"
+      "added_at": "2026-12-31T13:01:07.141Z"
     },
     {
       "store": "Hepsiburada",
@@ -3672,7 +3680,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T12:56:22.012Z"
+      "added_at": "2026-12-31T13:01:10.458Z"
     },
     {
       "store": "amazonozel",
@@ -3680,7 +3688,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:56:18.668Z"
+      "added_at": "2026-12-31T13:01:07.141Z"
     }
   ]
 }
