@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-31T10:31:38.804Z",
+  "updated_at": "2026-12-31T10:35:44.624Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pure Baby Organik Pamuklu Cırtlı Bez 5 Numara Junior…",
+      "url": "https://yakaladin.com/firsat.php?id=20261231132749-dd0ead25",
+      "price": 299,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231132749-dd0ead25-k.jpg",
+      "posted_at": "2026-12-31T13:27:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T10:35:34.597Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T10:35:44.616Z",
+          "price": 299
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Sleepy Easy Clean Süperstar Yüzey Temizlik Havlusu…",
+      "url": "https://yakaladin.com/firsat.php?id=20261231132358-b4c10d48",
+      "price": 282,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20261231132358-b4c10d48-k.jpg",
+      "posted_at": "2026-12-31T13:23:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2026-12-31T10:35:34.597Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T10:35:44.617Z",
+          "price": 282
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Selpak Tuvalet Kağıdı 32li",
@@ -3407,40 +3441,6 @@
           "price": 385
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips Avent Alıştırma Bardağı",
-      "url": "https://yakaladin.com/firsat.php?id=20261229195050-c7b1f6a8",
-      "price": 348,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229195050-c7b1f6a8-k.jpg",
-      "posted_at": "2026-12-29T19:50:51+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T16:55:33.082Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T16:55:43.078Z",
-          "price": 348
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Emsan Safe Cut Koruyucu Kılıflı 3 Parça Bıçak Seti",
-      "url": "https://yakaladin.com/firsat.php?id=20261229195023-444fa3ab",
-      "price": 399,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261229195023-444fa3ab-k.jpg",
-      "posted_at": "2026-12-29T19:50:23+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-29T16:50:49.294Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T16:50:59.819Z",
-          "price": 399
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3458,7 +3458,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:31:32.465Z"
+      "added_at": "2026-12-31T10:35:38.318Z"
     },
     {
       "store": "Amazon",
@@ -3482,7 +3482,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:31:32.465Z"
+      "added_at": "2026-12-31T10:35:38.318Z"
     },
     {
       "store": "amazonozel",
@@ -3490,7 +3490,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T10:31:32.465Z"
+      "added_at": "2026-12-31T10:35:38.318Z"
     },
     {
       "store": "Hepsiburada",
@@ -3498,7 +3498,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T10:31:35.786Z"
+      "added_at": "2026-12-31T10:35:41.601Z"
     }
   ]
 }
