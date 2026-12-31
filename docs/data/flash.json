@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:45:52.660Z",
+  "updated_at": "2026-12-31T12:50:49.369Z",
   "deals": [
     {
       "store": "Amazon",
@@ -252,6 +252,14 @@
         },
         {
           "at": "2026-12-31T12:45:52.655Z",
+          "price": 417
+        },
+        {
+          "at": "2026-12-31T12:50:49.363Z",
+          "price": 442
+        },
+        {
+          "at": "2026-12-31T12:50:49.364Z",
           "price": 417
         }
       ]
@@ -617,7 +625,7 @@
       "title": "MERRELL Pro POLO T-SHIRT Erkek",
       "url": "https://www.amazon.com.tr/dp/B0BZZPPW79?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 570,
-      "image_url": "https://cdn4.telesco.pe/file/Um-kpWjyvn0kqtqXx6LZBQ2MkTcEMdutFhsvGVJEceAGl0_FHtY3C7m1uiQiYhh-nfuZUdAXF90zXF-vJibRh6em3GCBjQuRpvuW9Chc261MZ6IPwyZ5QOKK85f0W_OkCI-qE8j_XUUBPZm90rCrw1WMEc89s_tTbr9U1gw-5Mji3Go4pENiNPRUe6HJQwf8R6P134kJJCHMC8XFgsF0cG64YWV8QSUZymf4Qu8YAmxoPsvUcs9ocFwLV6UI53PliWglJcuGXlJ6qkI6dPynyWTG0pdPDGJoS3GAxsflKeVcd1BOg-Yuz51NYbKvpedc1MePD3kOvb57F60AcGE6Qg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/RlPTrOpMBYcrFkfajRNJ1jw0XQepO_Js9BsZbAUTEfRR5DVaEslmMBb0wrIMRYPSkwILJpT2ACVxZ5x80oSim5k2aWNCjE9vY6bszcfg_Yd8_TI36VheV1Ivr6VSzOYIjBKe7bFM7z9eeo1sp6rFP1rjFC2ZsiP0kvqc2e6HZij4V03cuWZuBPc59AxjZra3P5jOkPE0X4Ik4dP4c6EooFgdoQo2e0Ztj9W1lXZuI8MezaxYQ4oR8Asabc7UF7M94--ZAM9gEH51UHlfFeJGmYdgkysUStA5hs11Nay0VNRvAMIL7NOdex1pXko97UVdoV5UgFKdTE4IQrlsKHDpMQ.jpg",
       "posted_at": "2026-12-29T13:17:16+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-31T05:40:40.877Z",
@@ -3616,7 +3624,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:45:46.315Z"
+      "added_at": "2026-12-31T12:50:43.134Z"
     },
     {
       "store": "Amazon",
@@ -3640,7 +3648,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:45:46.315Z"
+      "added_at": "2026-12-31T12:50:43.134Z"
     },
     {
       "store": "amazonozel",
@@ -3648,7 +3656,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:45:46.315Z"
+      "added_at": "2026-12-31T12:50:43.134Z"
     },
     {
       "store": "Hepsiburada",
@@ -3656,7 +3664,7 @@
       "text": "Gıda & İçecek ve Temel Tüketim için 300 TL'ye 100 TL indirim kodu",
       "url": "https://app.hb.biz/vixV4Sb5Y6cs",
       "source": "telegram:firsatz",
-      "added_at": "2026-12-31T12:45:49.645Z"
+      "added_at": "2026-12-31T12:50:46.350Z"
     },
     {
       "store": "amazonozel",
@@ -3664,7 +3672,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T12:45:46.315Z"
+      "added_at": "2026-12-31T12:50:43.134Z"
     }
   ]
 }
