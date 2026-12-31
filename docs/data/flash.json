@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-31T05:10:52.766Z",
+  "updated_at": "2026-12-31T05:15:52.072Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 3300 Serisi Tam Otomatik Espresso Makinesi",
+      "url": "https://www.amazon.com.tr/dp/B0CZY1V3XP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 14899,
+      "image_url": "https://cdn4.telesco.pe/file/AeOxYM92frFnyOOPVPXkr-3puls809zXI-Hjv-K_4nrTzBrVxn-KsjAR_7X1wjVS2wme_UzqzcLtGsjodNV2wO-aqBRGoE0Px98MCUlOVpjMHjqavF_mlKYrBqvKHdF1Vt_c3G9EkSmBbb4c79_Bt2GM3xblBT3kI0o_nQYsEVG4gG5dfh6FqMFsOZCmKFM67fvR1iuh7WDocuxqOlcOA8VnGQX_0MhNsjm7FiOKgP9jmP-HmPn0KWjzpDIrE023AObvwLN0IGVfaCB3i_wHztFrzRZijGZ1UUPgp-r0Uvt5a7lnl8t79sSulnQkGVI430eSMfZRu236tkK1hVNqwQ.jpg",
+      "posted_at": "2026-12-31T05:12:08+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2026-12-31T05:15:49.051Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2026-12-31T05:15:52.065Z",
+          "price": 14899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Omron C101 Essential Nebulizatör",
@@ -3406,23 +3423,6 @@
           "price": 379
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "PUMA Skyrocket Lite 2 Spor Ayakkabı",
-      "url": "https://www.amazon.com.tr/dp/B0G75WS8FZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1483.76,
-      "image_url": "https://cdn4.telesco.pe/file/dywYf5_DH3h3Jx_jEUwIlkvOcuikqlgpSmKddOFHqUX5HXwwd8SubTelgO1S9GrSf1LWzfX9nnA4lydJycRKSNUTMPi3M59XDWDcoQJ4dmQea215iL3P9K1uI-O9PiLwSQsoLX2_FwlloOg8TBce3kuhegXj0HyiMuJJ_Zepv9ortMbkQDVmCGnaihHoKuL-u1En1t6NsV27MK_6oi--8evAEQFb_eCrJPA0jVRWXZPjw-Bz62aIxs3QOAaGoptxZ6HeZPCPLIVAYLumAzs1rWsGhvla4OMe1szK0Cbyp-WmiLBsAHcI-C9O4GL12ygJzm2agm_oblgK5ci4yf_vAw.jpg",
-      "posted_at": "2026-12-29T11:33:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-29T11:35:44.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-29T11:35:47.462Z",
-          "price": 1483.76
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3448,7 +3448,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:10:46.398Z"
+      "added_at": "2026-12-31T05:15:45.825Z"
     },
     {
       "store": "Amazon",
@@ -3472,7 +3472,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:10:46.398Z"
+      "added_at": "2026-12-31T05:15:45.825Z"
     },
     {
       "store": "amazonozel",
@@ -3480,7 +3480,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2026-12-31T05:10:46.398Z"
+      "added_at": "2026-12-31T05:15:45.825Z"
     }
   ]
 }
