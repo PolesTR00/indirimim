@@ -1,6 +1,108 @@
 {
-  "updated_at": "2027-01-01T10:45:48.829Z",
+  "updated_at": "2027-01-01T10:51:22.097Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Asus Vivobook 16 X1607QA-MB174W Dizüstü Bilgisayar",
+      "url": "https://www.amazon.com.tr/dp/B0H8CZD5C5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 31999,
+      "image_url": "https://cdn4.telesco.pe/file/eo-VMP_-LDL0jwSC5jc6_rRusc6QxeBKjYIJlPNjAvygAXgvo6rAcXK_rOKl3WMjnMlMPM6xDg2XNHe0qi4fowHY0qRGz3ANXiOTuaQLj7XuGPMopA3BoGF46hAET1jUFvI_Ud-cK_kgSkqcugcgkZEeHSkhVU8I5HRqHjCPK_iYNfGY3zYbQJo1BsPw8FtCWT6QtCmbLMgVsGWmIaQyR3roWtrlaPnHzTZtBCWAy8ZMGfbL6ygJsjSx-Ey4sJ6NRweelvPVHVrakvSJnPQ5go8JlTUza5TBT5VY8z6zr7S1h8l78r8W2u7buZ2wZd395J4dULwsI0emj1fMA2Q8ZQ.jpg",
+      "posted_at": "2027-01-01T10:45:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T10:51:19.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:51:22.092Z",
+          "price": 31999
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "ASUS ROG Strix SCAR 18 G835LXG-TQ545",
+      "url": "https://www.amazon.com.tr/dp/B0H3V17TYK?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 450000,
+      "image_url": "https://cdn4.telesco.pe/file/I_bvp7J9Yoi_FMxtGrZd-pjufqumDzjm4uPUglY0bdyz6H83-2Q6xZCincN5XzaLA0OxQmGpR0KpYZ5LNdYnvslsIYEDRaBJauLiiWnx4XknsILwFWdNUBfZ1RZMlggAtOkJj3KBnKtWMcCkWHM6xr3cIbZwHYIuo6sF6_zup1TsqtbC4PFi-MuLdtZKkfArkriP4T62xQgTgVzOGrMtlhPVYTu9r4LtqNuZHMJGQqdqOI53c5FtQRULK6DZxSOQImiarPN4HcPCz2RWoQ5O1w1ixSSLPglCjCIO-dJazxl9ieDTzof_gn8CCz7c2d9S23M0gAw1YQkLyEkIOMShsg.jpg",
+      "posted_at": "2027-01-01T10:46:00+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T10:51:19.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:51:22.092Z",
+          "price": 450000
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Carrera Erkek Güneş Gözlüğü Carrera 367/S,Siyah",
+      "url": "https://www.amazon.com.tr/dp/B0FN876VWW?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2768.58,
+      "image_url": "https://cdn4.telesco.pe/file/rP0zsVfIoj0NyIWSdB6klnooz366aYJHtHjqqkOFo6R9UNOG2hMkpGnlmmpgH3Xzb9DhF-IU2k8wX2DIuMAsX5mG1OuXKhe_oGcSOGupUttHFWiGBHmE-aq2tnPOeyeGZXQoWlHfoil7fZYeDs8e4FCmNILOUX2R1QSvr900Ofbe1iXkQoWlIGwCIDty_RCe4MRMMpfcPq8V0cpVLfutmUkFebpUOeffhsNQggLqnDlF2YdgnO6O-1C-cZDvp4M36Cz45g7P5UcA3-H8Rw4GD4XPnKNjGe6Xcw_aIWD_9J6bcP0ru5Y2SvVzsTP3VnGnRBxZ2WN1IFln8PbtvFov4Q.jpg",
+      "posted_at": "2027-01-01T10:46:19+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T10:51:19.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:51:22.092Z",
+          "price": 2768.58
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Puma Flyer Lite 3 Unisex Koşu Ayakkabısı",
+      "url": "https://www.amazon.com.tr/dp/B0F9Y5BR33?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1718.35,
+      "image_url": "https://cdn4.telesco.pe/file/o1P1ugn9eThVibn7e3GiZt_xlC0t760fRhXSfTs6_gm_Tb6tnIXa_3Y6jK3KEWfzqmFD1Q4q1VFcxa26YZJuA3zh9_vXzc4kKebhNfzKzoS5P8COLoq0LiFWAMb0lqAQzm5yTfUAvdtbF5uGq0XyZnjKsXOonktkhJaw7jZyHl7JOajol60O-Ym04Z2iH-6XgpZQ1ayksbMnCM7h0dfZVDAl6nuT69uDSPvdWvs79VpXmFyQZucHpMmxmkHWtwVy00HMFf2TvQ4eUZ-Rgrwt4XG1rXYxDA9bkIkW4qoPC2RbZh78VDs5rJ8UlTgAm_54WTagr-PIN5SNuqdcaK_Cmw.jpg",
+      "posted_at": "2027-01-01T10:46:32+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T10:51:19.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:51:22.092Z",
+          "price": 1718.35
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Under Armour UA Unstoppable Jacket LC Mont Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0D94YQYM9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2134.71,
+      "image_url": "https://cdn4.telesco.pe/file/mkWUiQYak__dpRYjcAc876BHHMy06IoVuDRrqordhRzNSejIaCzHT7t7ZHSeA2R2XHeVA7UrbhrjR08QLdhKRVIgJW4Fn4qPyEeEyGW6b5UjzGj339d2Fv3SQwlvITPD5KOOSX-il_92lRfoSDvWFRw5Y_4VnMTmjt1LrAG4kSNkD7-04lzMscouMIUQqpQtrOzmqnFx-44TYQ9grzxvPk2U-VlcZcGe7vGIR5mtN5otTzOv7KZeT8bKBzBY2G1Zfkf8pvej0_iJwe_C__P9geh4N3ms0K4ELVg01M56eAbcHm1IBURkLER5IvYcDvRQIq-LDmMICsrKAc_bKInv4g.jpg",
+      "posted_at": "2027-01-01T10:48:21+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T10:51:19.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:51:22.092Z",
+          "price": 2134.71
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "JACK & JONES JPSTMARCO SUNNY CHINO SN Pantolon Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0CBSQMZ4R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1198.29,
+      "image_url": "https://cdn4.telesco.pe/file/Iuzvy4OF3IaoL-TSaECthQyv6cCy8LSAikewvkxWoZFrI4MyL3A5HJe557Z-H3BVttm7Pk_5uskrXw4Xg5k2sbr6y-zNjXgRVMpGHDn8xkIyWixiWQXfg0M5DW3zXj_uS7Ha_5u0V0yCd8Ogce3nZdkPtuwylTr81bSVq6WcwfPqrt5KdZh5kg0GpKkmJiDqNEghsc1yitlbaJwg_z80eIimHbWHEAbN30gNeU3hg7gxHlpo6CVz9m_95qL0zx1QrHgfp_wgI4pBhTBtlglakig6KLAcAHVbEpmBNxUEpgsoGKoYpjKlywP_wNeYObVYdbdrzMqucW51uqrsTlZIEQ.jpg",
+      "posted_at": "2027-01-01T10:48:41+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T10:51:19.080Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:51:22.092Z",
+          "price": 1198.29
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Grimelange Marshall Erkek Pamuklu Eşofman Takımı İçi…",
@@ -796,7 +898,7 @@
       "title": "Tadıbu Yumm Kakaolu Fındık Ezmesi 300 g X 4 Adet",
       "url": "https://fenom.io/pazarama-bh0j9",
       "price": 417,
-      "image_url": "https://cdn4.telesco.pe/file/m-45SbO8QP6l4s0UCYIHsqxucIfPe92QIwekzJPF7lznQqCQkg00PouBXoI6KJHTqE6CQKNll10f_qpMFI0x8-8Whpz7ZDyEx0X2j32U17jAThqNA0pchn2lEbx6FXQ56DkE2ucLDRMT_IwKbJlTypaZDiT2Rj6eanKsnKDufKtlQFDx_ZcGWh-5FJ_iFTaLJcY-Xi-obZTnzDCxU5pFmJ66f1FGpkPSjvz72qHwl9X_BdcArXgP3apiNdJ2DEfUoIkOMMHq7jM-kJC7yi0wMW6gKEQlcxl_oaH0sFcaQb4zng3spB_ZKfN7A3e-RqXJYfwm7SPwHfQFluiIyrSwtQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/jHGp6lmAgQ4St5EzOy2YFMrEXflgYX7UQPrcgs0o5ykjaLZ7FQKamrj08QaIFlBuNeoZ100-9D3qQkoEMQ2yDAZzjTVG2LoBN5tLPwTQJt49MAkvD85lUS138LhyVi6Cl0zSxwXxezetaBaMd5lZDGMVAencidyKiFCeH1Fzx-tMuUOg1oWBCmRbJn8zo3SFM1dZV2TjHr1dfe6B6Osyd9vz1lYkZkhEnwHfG-tPWfaDxhX-9u3v8yrH1kXqwsQOt_H8Nn1e5TpnluLFGP3rCc9aJ6giEHJXalS9qtwKPe4rFDrQYITTec0kz9hkd4R8lNsgtW0rxWyAF7Jciwwv9g.jpg",
       "posted_at": "2026-12-31T11:02:03+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-31T10:50:50.991Z",
@@ -805,14 +907,6 @@
         "text": "sepette kullanın."
       },
       "history": [
-        {
-          "at": "2027-01-01T08:21:15.449Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T08:21:15.449Z",
-          "price": 417
-        },
         {
           "at": "2027-01-01T08:25:41.161Z",
           "price": 442
@@ -1043,6 +1137,14 @@
         },
         {
           "at": "2027-01-01T10:45:48.824Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T10:51:22.092Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T10:51:22.092Z",
           "price": 417
         }
       ]
@@ -3581,108 +3683,6 @@
           "price": 942.12
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Earfun Earbuds Air Life Bluetooth Kulakiçi Kulaklık",
-      "url": "https://app.hb.biz/9gdttMfwZl0a",
-      "price": 459,
-      "image_url": "https://cdn4.telesco.pe/file/KhU4taTwvzCeIUpLfGbZuLirnbMYSxWPm4ENTJ6xtdhTfdYQZnl0ZOhQ2TElEol9htsJrGxbHVW6eTu7e4PJatk2-50k0m0GLe3uPgjxaDL5GuhhSLJVK_21osZwjIEpH6vwS_biEFQIrVBlTK-MSmixg-KjQSqIV1vXvbCX80bubPJwqyTOhKqrRFnemxGaC3kvbtfADxbFARO7tjYyzZAw9qVOUlrTicNdJc8U1IJmjRFAOx-jHyNVgbKa1lrqRsFeHbrPczqGtlA2b7N6P7WYYg20ZHNXg9AomfewypZ9iauw9AI5WxCpsOO3s76Y63O3poFWrBtn8GzV0skMHQ.jpg",
-      "posted_at": "2026-12-30T07:22:19+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T07:25:40.508Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:25:43.523Z",
-          "price": 459
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "turco doğadan pratik temizlik Yer Havlusu Yeşil Sabun…",
-      "url": "https://www.amazon.com.tr/dp/B0D49QH4WJ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 84.5,
-      "image_url": "https://cdn4.telesco.pe/file/hVQNxiWTF3RqeT_XkRejslgd4To5_E5vGlGB6V93zeCTqu3WyK_oOZufX2ul2Mkfz7NMaVnSOcSHSSXBasgOoAwHwWWi_286qGM1cs1dLbqQ8hWCKD2NZ2Ks2kmfuZkPM-N82STiJA2EtFGO4aNkJeqTOhbWqUgjzCsBT4XJF_iJJ6ffOvaTbOM1YWZTb4wvSLB0Tw-X-23S5YizoZjS451mVm_Ekq8JdeBxJ9tnZSBTMvHg3AmsDKzxcYxSmFnUXrSjAF4MHvJvXuqfHSpxJhhog3xw2pbCpCLSK1fKsFZ2lrao4ekGD5Y7Vll1AY5UGprTz6idB8uO5qs--Zj_bg.jpg",
-      "posted_at": "2026-12-30T07:22:38+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T07:25:40.508Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:25:43.523Z",
-          "price": 84.5
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Homend Royaltea 1709H Dokunmatik Konuşan Çelik Çay…",
-      "url": "https://www.amazon.com.tr/dp/B091Z56713?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 3526.36,
-      "image_url": "https://cdn4.telesco.pe/file/ur-bVMN4Wo7FwGGDPTQYI9LRsoIoitE46R8Z2QE2UY635Fa5V42-DJEsLe_zGfsfugEkWzR_WIfBIrdkOi-ftjTt7njzHY0C9h4_WsDBuKnX2tXU4rHjKDdSFSMnhv8wYRsIheO1-HSCJHLGqeBh6JcbbPn-7q2VmlZWVL6OF7JzOS7c048nKG1P_HlF-i-dYxt-cU18jp219h5adrH80BWPtsUTDV3DCQo6iAdDWZAp5hTjQkaH2wvF3FtZPPNwI4E15y9CjIT4chwZWJOL4gYAXyWGLN9pgwtUFsu2TJprfGRdcOXjLYKiwFTUatk_dWY2iEFtfANdOnfwSx7A-A.jpg",
-      "posted_at": "2026-12-30T07:22:58+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T07:25:40.508Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:25:43.523Z",
-          "price": 3526.36
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Shark Neverchange Hava Temizleyici",
-      "url": "https://www.amazon.com.tr/dp/B0CX8Z2SCS?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 7806.55,
-      "image_url": "https://cdn4.telesco.pe/file/l4n85IlkEtn5mlZ0Bxg9SUO0ofBkOuo4_UHmM1xsDA6d5lOgJd8VXljcPLn0SsirSCBXQDNtD0bvs5XsszaME5OYia2yY2tZXMjxe0ig-NxowNuWa7Ur9ovfAJzKLbF_mTUjYjig9jcfwhTJlBMCHWRmJQAMfG_wy1Pd0mgJ2gX4qczxWHERodnBznoKTSQUeUbwNkKMi5lx2Y_pbyVUJ36_JaDQmEcQP89BHwiCWNTIOfooJ_Vk75UGn_a4sYIUZezfZNODr9qru7GrKXtPEWWQyMXGTv60hw-RbDRJmNXJM-TLF9U-n_IuLJjdFPl-86AlRAN37_jd6vonuHFxrg.jpg",
-      "posted_at": "2026-12-30T07:23:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T07:25:40.508Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:25:43.523Z",
-          "price": 7806.55
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Koza İç Giyim Kadın 7'li Likralı Ekstra Yüksek Bel…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230102406-1a6a02ae",
-      "price": 53,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230102406-1a6a02ae-k.jpg",
-      "posted_at": "2026-12-30T10:24:06+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T07:25:33.567Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:25:43.523Z",
-          "price": 53
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Özkan 0702 10'lu Paket Erkek Çocuk %100 Pamuklu Süprem…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230102039-bc841c9b",
-      "price": 66,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230102039-bc841c9b-k.jpg",
-      "posted_at": "2026-12-30T10:20:39+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T07:20:45.433Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:20:55.650Z",
-          "price": 66
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3716,7 +3716,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:45:42.500Z"
+      "added_at": "2027-01-01T10:51:15.731Z"
     },
     {
       "store": "amazonozel",
@@ -3724,7 +3724,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:45:42.500Z"
+      "added_at": "2027-01-01T10:51:15.731Z"
     },
     {
       "store": "Hepsiburada",
@@ -3740,7 +3740,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:45:42.500Z"
+      "added_at": "2027-01-01T10:51:15.731Z"
     },
     {
       "store": "amazonozel",
@@ -3748,7 +3748,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:45:42.500Z"
+      "added_at": "2027-01-01T10:51:15.731Z"
     }
   ]
 }
