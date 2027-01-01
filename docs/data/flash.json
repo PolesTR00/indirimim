@@ -1,6 +1,26 @@
 {
-  "updated_at": "2027-01-01T18:31:04.405Z",
+  "updated_at": "2027-01-01T18:35:45.415Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Lancôme La Vie Est Belle EDP Kadın Parfümü 100 ml",
+      "url": "https://www.amazon.com.tr/dp/B00I7PK3GQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4769.1,
+      "image_url": "https://cdn4.telesco.pe/file/Ahd3-wY2IS0j4sxMXv368qibriAYiJP0qblyHADvHOiGlLf4IenzalqyA7vHgbSsBO5eedI8xsY4dYSCRUZXFv9QWf1F2WBSvJ3Y5ixK93HMDQmeyKcGLg_goWLgmGT9Si_HxLeXqql8mo-J_ZwC3keQEfTh8Q_YgLNgZ1-H6DE4DXG_gXNGeTh5W3Du4zyxLnl6Vpz5pIS8Yk-_AHzy-SOoIZJvtRtEI7YpEY8FobDlKqpcI28n24EyIqXKykAnviuZzCJdY42mt9Jrv9mDFVo-dsPh8lCpSeYcOX3_R0M1N07acxP-lET50lFSNCC2KO_8-P1aLD_5pNrWqcnw8w.jpg",
+      "posted_at": "2027-01-01T18:34:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T18:35:42.397Z",
+      "coupon": {
+        "code": null,
+        "text": "kaldı. KAMPANYA: Kupon ile %10"
+      },
+      "history": [
+        {
+          "at": "2027-01-01T18:35:45.409Z",
+          "price": 4769.1
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "VERO MODA VMSINI SMART SS O-NECK 7/8 DRESS VMA Elbise…",
@@ -1289,14 +1309,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T16:05:56.040Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T16:05:56.040Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T16:10:48.009Z",
           "price": 442
         },
@@ -1526,6 +1538,14 @@
         },
         {
           "at": "2027-01-01T18:31:04.397Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T18:35:45.409Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T18:35:45.409Z",
           "price": 417
         }
       ]
@@ -3656,23 +3676,6 @@
           "price": 98
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Hanımeller Büyük Boy Asorti Kurabiye",
-      "url": "https://www.amazon.com.tr/dp/B0927PXJSD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 25,
-      "image_url": "https://cdn4.telesco.pe/file/cQaOmNYzskMb9pAF5bvoyGCZMMs5-WfEnMG68NMbyTwF3xEveFAoVupIYJDvVacXJ9H8WYGD0ucqI03Fx604XG39I6J8csEe0acmuJ_D4GsVPt4fBRwdW6SOcPdjjPg583o8I2u9q0qGLuoiRPMmZUYV2hhkmEbrzQlputsVJ32PzdFYGqHbNvebAx3T4WvCYuILXZKocd6QllM1rIUIgoVg1Vz9vP6GlwWCEpF7XYJDuX0CI-Y1MWrK0NcZ_jK7EG3288oSWMfACcyORqeNfVA4qrGTQzhuFiv5W3DSO96FVoGSmuFQbBmza_K_RKmz2RVKcUnMoLPYIrdy3dHemw.jpg",
-      "posted_at": "2026-12-28T14:25:15+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T10:05:37.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:05:43.535Z",
-          "price": 25
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3709,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:30:58.161Z"
+      "added_at": "2027-01-01T18:35:39.077Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3717,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:30:58.161Z"
+      "added_at": "2027-01-01T18:35:39.077Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3733,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:30:58.161Z"
+      "added_at": "2027-01-01T18:35:39.077Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3741,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:30:58.161Z"
+      "added_at": "2027-01-01T18:35:39.077Z"
     }
   ]
 }
