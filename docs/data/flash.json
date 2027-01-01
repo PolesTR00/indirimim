@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T12:01:07.465Z",
+  "updated_at": "2027-01-01T12:05:41.437Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Hunter Mavi Premium Koyu Gri Jean Pantolon…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101150346-7c548faf",
+      "price": 899,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101150346-7c548faf-k.jpg",
+      "posted_at": "2027-01-01T15:03:46+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T12:05:31.300Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T12:05:41.432Z",
+          "price": 899
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi MVJNS Logo Baskılı Fermuarlı Kapüşonlu Siyah…",
@@ -971,14 +988,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T09:40:45.854Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T09:40:45.854Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T09:45:49.947Z",
           "price": 442
         },
@@ -1208,6 +1217,14 @@
         },
         {
           "at": "2027-01-01T12:01:07.457Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T12:05:41.432Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T12:05:41.432Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 4281.07
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Pure Baby Organik Pamuklu Islak Havlu 24×90",
-      "url": "https://yakaladin.com/firsat.php?id=20261230112227-772fb6a1",
-      "price": 551,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230112227-772fb6a1-k.jpg",
-      "posted_at": "2026-12-30T11:22:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T08:25:36.566Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T08:25:46.607Z",
-          "price": 551
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:01:01.207Z"
+      "added_at": "2027-01-01T12:05:35.175Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:01:01.207Z"
+      "added_at": "2027-01-01T12:05:35.175Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:01:01.207Z"
+      "added_at": "2027-01-01T12:05:35.175Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:01:01.207Z"
+      "added_at": "2027-01-01T12:05:35.175Z"
     }
   ]
 }
