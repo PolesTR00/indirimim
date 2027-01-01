@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T12:20:46.552Z",
+  "updated_at": "2027-01-01T12:25:43.537Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Nutraxin Iron Max 17 Mg 30 Tablet",
+      "url": "https://yakaladin.com/firsat.php?id=20270101152345-a7b05bce",
+      "price": 243,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101152345-a7b05bce-k.jpg",
+      "posted_at": "2027-01-01T15:23:45+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T12:25:33.246Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T12:25:43.531Z",
+          "price": 243
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mavi Hunter Mavi Premium Koyu Gri Jean Pantolon…",
@@ -988,14 +1005,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T10:01:07.211Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T10:01:07.211Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T10:06:18.073Z",
           "price": 442
         },
@@ -1225,6 +1234,14 @@
         },
         {
           "at": "2027-01-01T12:20:46.544Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T12:25:43.531Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T12:25:43.531Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 39.93
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Quick and Safe İndüksiyon Tabanlı Düdüklü…",
-      "url": "https://www.amazon.com.tr/dp/B0C7ZRP5D7?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 4281.07,
-      "image_url": "https://cdn4.telesco.pe/file/f_LMiLgGr5q4wO5jR9KMs9EwmA0ybjtQKfy2tjX5sxVhJUYuDy84DACBxm65KjhfAg2X0DhkocsOIXQSEixcML0OaKLQcCNArT67pK7KF0FEn2gw37ll3d-nG2DbfELnttprqCOXIxkGLm47gW54nhnfCmAojReOtdHzhfSj4-pksz4NsdKKwqBco_GLxwjPm2873nF03lQcADvPH3ncmNuHCMQgt0dYWv4ft2JvrpoEIzM8mBIisUKfGLW1l53t_aEoswsFMS8Uo2MQgfbxSmjwCESh1-byOW1ACnZIyeElH10DkgUkv8LS1teTkxTKIPHscB-6K6JbzdKMA4PTqg.jpg",
-      "posted_at": "2026-12-30T08:20:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T08:25:43.593Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T08:25:46.607Z",
-          "price": 4281.07
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:20:40.297Z"
+      "added_at": "2027-01-01T12:25:37.241Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:20:40.297Z"
+      "added_at": "2027-01-01T12:25:37.241Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:20:40.297Z"
+      "added_at": "2027-01-01T12:25:37.241Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T12:20:40.297Z"
+      "added_at": "2027-01-01T12:25:37.241Z"
     }
   ]
 }
