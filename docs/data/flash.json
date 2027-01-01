@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T10:06:18.078Z",
+  "updated_at": "2027-01-01T10:10:44.545Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "U.S. Polo Assn. Erkek Basic Polar Hırka",
+      "url": "https://yakaladin.com/firsat.php?id=20270101130259-65e5af2b",
+      "price": 513,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101130259-65e5af2b-k.jpg",
+      "posted_at": "2027-01-01T13:02:59+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T10:10:34.333Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:10:44.540Z",
+          "price": 513
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Tutku 8’li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer",
@@ -772,14 +789,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T07:40:48.566Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T07:40:48.566Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T07:45:45.988Z",
           "price": 442
         },
@@ -1009,6 +1018,14 @@
         },
         {
           "at": "2027-01-01T10:06:18.073Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T10:10:44.540Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T10:10:44.540Z",
           "price": 417
         }
       ]
@@ -3666,23 +3683,6 @@
           "price": 3099
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "MODA ÜRÜNLERİNDE DEVAM EDEN KODLAR",
-      "url": "https://yakaladin.com/firsat.php?id=20261230101247-d7552e6d",
-      "price": 150,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230101247-d7552e6d-k.jpg",
-      "posted_at": "2026-12-30T10:12:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T07:15:41.758Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:15:51.758Z",
-          "price": 150
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3716,7 +3716,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:06:11.697Z"
+      "added_at": "2027-01-01T10:10:38.254Z"
     },
     {
       "store": "amazonozel",
@@ -3724,7 +3724,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:06:11.697Z"
+      "added_at": "2027-01-01T10:10:38.254Z"
     },
     {
       "store": "Hepsiburada",
@@ -3740,7 +3740,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:06:11.697Z"
+      "added_at": "2027-01-01T10:10:38.254Z"
     },
     {
       "store": "amazonozel",
@@ -3748,7 +3748,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:06:11.697Z"
+      "added_at": "2027-01-01T10:10:38.254Z"
     }
   ]
 }
