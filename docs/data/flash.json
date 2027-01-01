@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-01T11:01:11.668Z",
+  "updated_at": "2027-01-01T11:05:44.015Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Razer Pro Glide",
+      "url": "https://www.amazon.com.tr/dp/B08G55CMF7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 712,
+      "image_url": "https://cdn4.telesco.pe/file/ioVcqBveP27A8rzFBNvaS1qMldlDfYNVl1hNx_ikZbsazXCfDPZX0gXcSA0ascC2l9t_xRmoZpt9BfRhkgESbKJ-0Lisz4SwIQBqLuUR3PAsgBgxll2C1Rfou9Re-b5cdo_vXtBB2DIi54VE-fjx0YVWvH0vwU1S7hr5PX_XofIqZh26tmxeR4rdggVApLqa4HCV22T1DQ-KpokF2f_CUIX_ibO2uO2p-f6Ed5Lqbkbzj1r4JPZ96iayjDykO_NMg0aGj7srfbWUF7biAEFawexPFEHc8QuR4r9GnQX1Nin1278uovaS2S7zwCkWm45AOnVUxnQ6IAbzDLmDnz_bZA.jpg",
+      "posted_at": "2027-01-01T11:03:51+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T11:05:40.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T11:05:44.008Z",
+          "price": 712
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Calvin Klein SS 30S MICRO MONOLOGO GRAPHIC TE T-shirt…",
+      "url": "https://www.amazon.com.tr/dp/B0FBT1BLF1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 663.35,
+      "image_url": "https://cdn4.telesco.pe/file/lWnTumVWQNfskvp3eLCE62v6hTuWW60WeTgI3u_Z4wuPL36jbJwn_uVn06LUQe5d4PTpN5Ghq8r2kXNGbLMYx5dVARVFZEP3X1e3dFMKLMV2L4Pk0FbQ07kiQ7oJV7PbOGJfhbQeAPaxc2pknX9lwrm7EzEEECVFyh24yE33QPhd7utBx4un-bCwE6w8pECjl6nW-ogbW6mLFKRnHO2dkx8vxp7IlMpnmBCq-qzUqD4vO7zmVqcK1OUI-gery_Lb9411B5_u3HgeqxmORk7xMGTAVJEd2Z1XGZbyu_5mERhBI2FbCmGGThe_1pvWmf89nQSui-V4PBdyi5V7N2IGOw.jpg",
+      "posted_at": "2027-01-01T11:04:17+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T11:05:40.994Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T11:05:44.008Z",
+          "price": 663.35
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Asus Vivobook 16 X1607QA-MB174W Dizüstü Bilgisayar",
@@ -908,14 +942,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T08:35:57.662Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T08:35:57.662Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T08:40:45.629Z",
           "price": 442
         },
@@ -1145,6 +1171,14 @@
         },
         {
           "at": "2027-01-01T11:01:11.663Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T11:05:44.008Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T11:05:44.008Z",
           "price": 417
         }
       ]
@@ -3074,7 +3108,7 @@
       "title": "Beypazarı Vişneli Maden Suyu",
       "url": "https://www.amazon.com.tr/dp/B0DV9RNXPD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 205,
-      "image_url": "https://cdn4.telesco.pe/file/iGNKjhRpaIP2mJKpKfdiH4lCj-avqfi09LXgZvFf6BSI_J0WKs-dX_IVYLxShaLMeS_Ykj6lJks_-6J7AWJj7CX0dmgY7CsqJJRb-bd4FrTJ9Hi7jgnan__Vv8DYsWpfKp9GyVAo5YN6LSMW11JqbN5Mo_37-PtzxF0sRd66U2EPi7euB52yLGh74f-PiTiyH_CZKBUDf55ab6kZFJfe6jFu_02-FxDIOu8czfU8fpgQc3M8-PdWUUI48uuMnC21pyuO3OEZTMHyamiKmSoZbBRPWMTlQTTp4whkFissjRS9RkO6hnXVjay4MKqDxtoEIdbzsPOY0gOe0lcmYmrQ1Q.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/sUt7GAG5_A2tIW9q6EjaY3T7fnJRXlh4Sg4FO_kZLj79Zh2nkYWcHAEhLR7c13TeAeXs-RfLFnCWCnRfiTDf3JRbNbnvYvdUlAUIj7QLdbQUz365DzY1IXRbjZne_zstS_iAPx8m-eKddMqz739z6nWmny4PLsZl33yuxwUs0nh4yCiulOBVy_ffEQQsA00AGLjetIT5TVObesjLOCe9eTnTzghzIKe02rfolV3Ea2xmFIl6y5TN_8ODYj0FD7tLUAJTbj1QVUXmURncBcyzBniEzXtIlEeH6b40HZBmuvzy_NAX_U31ohwnWwLI_6GzAqvHwlR2GDkKFELCQMmFQw.jpg",
       "posted_at": "2026-12-30T11:33:54+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T11:35:40.888Z",
@@ -3649,40 +3683,6 @@
           "price": 459
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Koza İç Giyim Erkek Pamuklu Mavi Baskılı Cepli Şort…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230103319-1550ce10",
-      "price": 373,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230103319-1550ce10-k.jpg",
-      "posted_at": "2026-12-30T10:33:19+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T07:35:35.875Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:35:46.306Z",
-          "price": 373
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY The IceFlow Twist & Flip16oz Termos Su Şişesi…",
-      "url": "https://www.amazon.com.tr/dp/B0FM8PWLXT?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 942.12,
-      "image_url": "https://cdn4.telesco.pe/file/niY6weMMLsYKh1AT2JPGnCzJoF1elQpTD6yxMljE07bO9x6ZPSqWdofhBOEq1F3El_QKIeZO20pOzSG-GYCuoo3j8ZzlLT--VZQ3Gk3Wz2de1H0fW2j6EAMvYHJKnuwD5I85JU50byTzqyHKt0ZxLKXQDmHzP8Dz4kLpo9q3Fq-vp8HVSXVoCE-WQuA0G2MO2pumWUAf1gIMH7F9YlrzWYGzf05tyP3-VaIRpMaZmP9Za1YgRbhrpDfTsRjTyrKqREkCICXHF_cKOzCbJjfMCwB-2A7CYqqoHTG-a4iiaU1TH1tGaJx6uVT3kkKU3R4cCSMoAU5l3VemwzS4Adf0rw.jpg",
-      "posted_at": "2026-12-30T07:20:27+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T07:25:40.508Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:25:43.523Z",
-          "price": 942.12
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3716,7 +3716,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:01:05.383Z"
+      "added_at": "2027-01-01T11:05:37.737Z"
     },
     {
       "store": "amazonozel",
@@ -3724,7 +3724,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:01:05.383Z"
+      "added_at": "2027-01-01T11:05:37.737Z"
     },
     {
       "store": "Hepsiburada",
@@ -3740,7 +3740,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:01:05.383Z"
+      "added_at": "2027-01-01T11:05:37.737Z"
     },
     {
       "store": "amazonozel",
@@ -3748,7 +3748,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:01:05.383Z"
+      "added_at": "2027-01-01T11:05:37.737Z"
     }
   ]
 }
