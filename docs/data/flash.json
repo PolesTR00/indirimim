@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T22:41:29.312Z",
+  "updated_at": "2027-01-01T22:45:49.229Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Fusetea Şeftali Aromalı Soğuk Çay Kutu 6x330 ml",
+      "url": "https://www.amazon.com.tr/dp/B0CHJD8WMZ?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 31,
+      "image_url": "https://cdn4.telesco.pe/file/dC9IWkHlRklb_640L1pMqaVpl7eiEhbdn2F68SqSNmZNyWDoXQ_QgjIn4HykENOobqpchpSz7ooAoiiAdYmAf3e8JaGILT7F3Qvydha7swpjpZa8p6aWfTQXjFMmCR3amedD9CqDTdeIDM03S9dY4fVxTCeHUatNJnNwUsvP4jUVAGPRYRARe5pssmbmV7nWC1NTjs9Swb8cYkKj6N06zydaANyugMnQmu-3-HoOHtXxlGOKQ3OuhRLJi4anNVwRdP52P2UMY3fTpokHD7NPJBp0wA9H-4SLpSfl6N2-miqxUfUGO-vV0HQxRzFe1TsifJPPBvRVNinV2xOgNcnffA.jpg",
+      "posted_at": "2027-01-01T22:44:17+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2027-01-01T22:45:42.874Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T22:45:49.223Z",
+          "price": 31
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Telvesse 4 Adet Dijital Oda Termometresi",
@@ -1428,14 +1445,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T20:15:55.334Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T20:15:55.334Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T20:20:48.428Z",
           "price": 442
         },
@@ -1665,6 +1674,14 @@
         },
         {
           "at": "2027-01-01T22:41:29.306Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T22:45:49.223Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T22:45:49.223Z",
           "price": 417
         }
       ]
@@ -3656,23 +3673,6 @@
           "price": 648
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Samsung 85 inç Neo QLED 8K QN990F Vision AI Smart TV",
-      "url": "https://www.amazon.com.tr/dp/B0FB97KJRD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 289909,
-      "image_url": "https://cdn4.telesco.pe/file/FVrQ90laUPTbB_P6Bijq9yMIg2ejiLT-iSc9pjNU_7iXTxzUKcMWoybsvYMUCkUxQZA83I7Sb6KBual4sv10rCzgAs0DUonnW7X4nZElqPSGmfL0EpoiPsDZ9hzDZ6HRQhAtbTo0fPJdSDpz5utJVvPDCJFqVpAJ_9V4cCPAs8iuvz5Is7uzkmg4lzs3yo4Mibfe_htk49Yu1kmeKUuVIpXV6C2ETGHkEMZOHy3BqV2q0ZzPKydZpJtM4qYBwvcFKyGUjhH4qE0Pxrm98-cXkKWEhbiasjpKo5cPJIASJBlSO5uD0pbZBtaMTfXr8eLk2CWFTI1SpMjvSpUs8PlWIw.jpg",
-      "posted_at": "2026-12-30T10:59:16+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:01:16.352Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:01:19.367Z",
-          "price": 289909
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T22:41:22.965Z"
+      "added_at": "2027-01-01T22:45:42.874Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T22:41:22.965Z"
+      "added_at": "2027-01-01T22:45:42.874Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T22:41:22.965Z"
+      "added_at": "2027-01-01T22:45:42.874Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T22:41:22.965Z"
+      "added_at": "2027-01-01T22:45:42.874Z"
     }
   ]
 }
