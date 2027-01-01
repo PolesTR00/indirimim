@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-01T07:40:48.572Z",
+  "updated_at": "2027-01-01T07:45:45.992Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "DeFacto B8593ax Pantolon Kadın",
+      "url": "https://www.amazon.com.tr/dp/B0CQJSD8ZD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 175.21,
+      "image_url": "https://cdn4.telesco.pe/file/RS7aFM7WnH---DIfb83ytTLzaNNWDQge2ZorXDqTqeBnU7dy7tsfgzwNr9Yo3MYBMFCUGUg0MutYoyLfDEsHGSSDIdVHSjJL4yLA8XHFALwrkntgNrHhOnMfxoKxpyshCJ6nUfqgi3k9a8wzMBSUVLM8UH3szhLvGcMBUGh8doIQUguS4EyZhff-dojNOLuv5URS3XblWR5ulbuJnJSSFPJywJWAcZvGNf0HiV0RkBYiXmr5TYeGtu-3miLBLycUvfh6zWnMtX1MjRGGTKq6izRMgtnGmC6mbn-E3I1kSZ5Oy8D1wpP8c0xftjQdw15ayQHeMiKt9gcK12mcobbhJQ.jpg",
+      "posted_at": "2027-01-01T07:43:27+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T07:45:42.979Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T07:45:45.988Z",
+          "price": 175.21
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "High Peak Beaver 3 çadır",
+      "url": "https://www.amazon.com.tr/dp/B01L9DRMVQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2926.33,
+      "image_url": "https://cdn4.telesco.pe/file/SKw5xZzk8eaVNqbbCLskdWT_FFnIf6dKvz64Sg_KCUxi-3CmOfqz6YXYkQlR8ap0xOTqztW-HQT1SFRfWS_FWwy1vVIDlqjfDuw42fJvduQSeiBchkBiNasYfXCpFWKzUI4gsOPVE_YDr_vQIuTLdUzOh6lMws6lf7gBiK26Be-kbKa6c4_xeedH4lwqrtmYc5Fg0YYr9348i29SIaU9hzqtYZlZuzl4cDh16rn1g0u0OBhcYpP7J-kGB-O05TGxBDLXqUdLlOEUiHQ_jxeB_PYaiY7fmRnV5KwfTO5XgO8UhuYJd4wXgjrtt2QI8hPaO2Mc-XVwR6jRNgBbqNRwFQ.jpg",
+      "posted_at": "2027-01-01T07:43:59+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T07:45:42.979Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T07:45:45.988Z",
+          "price": 2926.33
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Lenovo IdeaPad Slim 3 Intel Core 5 320 16GB 512GB SSD…",
@@ -613,14 +647,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T05:15:50.604Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T05:15:50.604Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T05:20:50.991Z",
           "price": 442
         },
@@ -850,6 +876,14 @@
         },
         {
           "at": "2027-01-01T07:40:48.566Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T07:45:45.988Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T07:45:45.988Z",
           "price": 417
         }
       ]
@@ -3643,40 +3677,6 @@
           "price": 5799
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HEAD Erkek Sprint Pro 3.5 Clay Men Gryetenis ayakkabısı",
-      "url": "https://www.amazon.com.tr/dp/B09SWLQZD7?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2456.4,
-      "image_url": "https://cdn4.telesco.pe/file/QSpIXSBBPUThuRLHYAbBrRgcBJhCysMU54bX41P41xx0mda0RGHu2PalZe9mAGOxVWEsk3FWh27--7GBEadu3rcFaHBr5eXmYpj1mapbf5YHmLRYjwKaSmafkN5tA1ihNk4Dh9DedLyAC1CgMrMyTLrKdwmP5mXs3mB7Qr4OCLD_3StiXtt4J1RBS24LjNJv9CM7ilYgmtLj94rMPJGoCSAzdPvKIep6yREuSl9o4iwTm7WXx6XMpotzjWXjMjXqLUsM6N9kHJfplhjZqCb29sgGE8Yhk1tbGcL8a1cbiGWdQ5oANYJe6YR-1fJqYolzKDW3OxtY_PtYA2iTaG_9dQ.jpg",
-      "posted_at": "2026-12-30T06:49:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:50:48.716Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:50:51.729Z",
-          "price": 2456.4
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "STANLEY Classic Legendary 2.5QT Vakumlu Termos 2.3…",
-      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 1623.99,
-      "image_url": "https://cdn4.telesco.pe/file/PYQgv6yZ0pDfSepjD4_hqkFMPUkBgcjSPGvZByLvaicUs8VKUFml6Z3xot0e9HfvtAQ0iFE_xH2y5CVYDTupc8QGs2oMLio5cZtrvvPUP_zihmA9_lDwkaymlkDhRMOtsCnbszVRKLDftDSfhxxODLIPILbgNbg7vvlffffj-fB0cRtTb2Q4g4cLvuLuXhYxUsWuDw2_HtAZ25piyaj0b8lQCuosGpOqPqZPWZ_T_Xvc1zyk87jspcZss-27HH_9lHtsJV5SMFEFJ7lia1yorPRjcwhONcwQTO9EHFiEIaDK3S3DjEthXLS-fru4mGby9ZnuHGlw-oV4l8cWKX78Gg.jpg",
-      "posted_at": "2026-12-30T06:38:04+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:40:57.035Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:41:00.045Z",
-          "price": 1623.99
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3710,7 +3710,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T07:40:42.195Z"
+      "added_at": "2027-01-01T07:45:39.730Z"
     },
     {
       "store": "amazonozel",
@@ -3718,7 +3718,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T07:40:42.195Z"
+      "added_at": "2027-01-01T07:45:39.730Z"
     },
     {
       "store": "Hepsiburada",
@@ -3734,7 +3734,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T07:40:42.195Z"
+      "added_at": "2027-01-01T07:45:39.730Z"
     },
     {
       "store": "amazonozel",
@@ -3742,7 +3742,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T07:40:42.195Z"
+      "added_at": "2027-01-01T07:45:39.730Z"
     }
   ]
 }
