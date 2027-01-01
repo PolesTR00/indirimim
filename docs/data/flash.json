@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T19:05:43.151Z",
+  "updated_at": "2027-01-01T19:10:51.815Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Next YE-43020GG4 43\" 109 Ekran Full HD Google Android…",
+      "url": "https://www.amazon.com.tr/dp/B0CTMT7BVF?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 7599.05,
+      "image_url": "https://cdn4.telesco.pe/file/lfg5gU0qd4ceZsBRrx5EIrNpJLVHhQTkUw-yzk6kpftB_FwDY71KUswWC-GClHa6B1gfbhevuLkMhfJ9OVVibsoMIdjdaYvs7MKDzlNu844oJcM_H1irZjENObNQUjnSw5QIV1kd8fkGOJJojUvnHgzIzyfn3c4fnK5NfHnTRF8S7WTvDJeg3vztJXtf5OWbUsFaVHu1uuoPu2xdB0UyE4dEXaJeeJYaLM91zUDn1JmnqCSAhwuKfv4HSFpWNfjq5NU6mxEjZPNI8ckuC38yaQeRHJBJTkUr9O-_HWuHmFcgzUt-PDGYYfdL9AsPgodyTBiqZCz7B6esigzYw-HApw.jpg",
+      "posted_at": "2027-01-01T19:05:50+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T19:10:48.791Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:10:51.805Z",
+          "price": 7599.05
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Apple iPad mini",
@@ -1326,14 +1343,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T16:45:46.564Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T16:45:46.564Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T16:50:46.858Z",
           "price": 442
         },
@@ -1563,6 +1572,14 @@
         },
         {
           "at": "2027-01-01T19:05:43.145Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T19:10:51.805Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T19:10:51.805Z",
           "price": 417
         }
       ]
@@ -3659,23 +3676,6 @@
           "price": 324
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Altınyıldız Classics Erkek Premiere EDP Kalıcı Koku…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230130647-91b5940a",
-      "price": 609,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230130647-91b5940a-k.jpg",
-      "posted_at": "2026-12-30T13:06:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:10:51.565Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:11:01.506Z",
-          "price": 609
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3709,7 +3709,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:05:36.813Z"
+      "added_at": "2027-01-01T19:10:45.384Z"
     },
     {
       "store": "amazonozel",
@@ -3717,7 +3717,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:05:36.813Z"
+      "added_at": "2027-01-01T19:10:45.384Z"
     },
     {
       "store": "Hepsiburada",
@@ -3733,7 +3733,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:05:36.813Z"
+      "added_at": "2027-01-01T19:10:45.384Z"
     },
     {
       "store": "amazonozel",
@@ -3741,7 +3741,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:05:36.813Z"
+      "added_at": "2027-01-01T19:10:45.384Z"
     }
   ]
 }
