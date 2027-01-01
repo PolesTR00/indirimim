@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-01T19:15:52.844Z",
+  "updated_at": "2027-01-01T19:20:45.812Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Telvesse 4 Adet Dijital Oda Termometresi",
+      "url": "https://www.amazon.com.tr/dp/B0FB47S32Y?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 289,
+      "image_url": "https://cdn4.telesco.pe/file/HkFiRA1iMUcElIVknZO0vrlw5s_aZ8abgLhZGoH9gvIpZLtiZhz0S7M_4nGrdOFEOI6eVVWzj3TF2vrldKy74kLJfFfdt5notU3MpY3SlLMKgEIyiojYNbSfmiaNeD_gx9n6Ak2nL8NpZclNkSW96nTprOQoFy8W1bNfkYa5G6nH6FbMPXlgQxylaMoo6_0w8HaWRA-Awvp6oOHqXUzDErOXhnqFA3TpAWcfi3mFf8jAsLT5Dz3Y5HGVOXIZ9icEktmUvVGYhjJ08gMqGc-CNuIWHJQhu6jHxlMR6WDMbGNja4rsUmYb2Ne0w8wLZH06T0djxQW7KdxA1tv_rv0GiQ.jpg",
+      "posted_at": "2026-12-30T10:18:20+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2027-01-01T19:20:39.549Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:20:45.807Z",
+          "price": 289
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Listerine Cool Mint Ağız Bakım Suyu 500 ml + 250 ml",
+      "url": "https://yakaladin.com/firsat.php?id=20270101221623-5b0e0d0f",
+      "price": 179,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101221623-5b0e0d0f-k.jpg",
+      "posted_at": "2027-01-01T22:16:23+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T19:20:35.647Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:20:45.807Z",
+          "price": 179
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Listerine Cool Mint Ağız Bakım Suyu",
@@ -1394,14 +1428,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T16:55:44.443Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T16:55:44.443Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T17:01:23.666Z",
           "price": 442
         },
@@ -1631,6 +1657,14 @@
         },
         {
           "at": "2027-01-01T19:15:52.837Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T19:20:45.807Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T19:20:45.807Z",
           "price": 417
         }
       ]
@@ -3639,43 +3673,6 @@
           "price": 289909
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Jack & Jones Erkek Siyah Mont & Kaban",
-      "url": "https://yakaladin.com/firsat.php?id=20261230135923-ad11e03c",
-      "price": 1160,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230135923-ad11e03c-k.jpg",
-      "posted_at": "2026-12-30T13:59:24+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T11:01:09.405Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:01:19.367Z",
-          "price": 1160
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Wohler Değiştirilebilir Başlıklı Şarj Edilebilir…",
-      "url": "https://app.hb.biz/ORbma2DjFX22",
-      "price": 648,
-      "image_url": "https://cdn4.telesco.pe/file/JU2zbXaGA0ZCzzW_7wCNNMXThOMUNSw5OYZnm5FEY0VaMGilazIWqevBuWgLpGsn4QWAaxW4cyrIofO4l19WqCauc6877-QdBfwWuUowH8dsP-8517Z15z2fVQIN6VrHAtGy4IsXA4kEfFQHlu-MI4UIFTBaaJxTui58VWuKgbVTrQqIYOWiNZvqh0W7ZppiSX5-yxnrcE7oiYimQlaVS7PvkigApUDfp9zaGKfNyDZ0I19-Y2rSTI4FyJoP_XOdevzNgDSyPnQTlbRNd8xAgTMifE6iOvqHmpHipMAmqumDw34R3BD6T2tjKQTAoZCqXvtvKAz61LYN61MKjxOP3Q.jpg",
-      "posted_at": "2026-12-30T10:43:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T10:45:55.977Z",
-      "coupon": {
-        "code": "GÜZELLİK200",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T10:45:58.989Z",
-          "price": 648
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3709,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:15:46.595Z"
+      "added_at": "2027-01-01T19:20:39.549Z"
     },
     {
       "store": "amazonozel",
@@ -3717,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:15:46.595Z"
+      "added_at": "2027-01-01T19:20:39.549Z"
     },
     {
       "store": "Hepsiburada",
@@ -3733,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:15:46.595Z"
+      "added_at": "2027-01-01T19:20:39.549Z"
     },
     {
       "store": "amazonozel",
@@ -3741,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:15:46.595Z"
+      "added_at": "2027-01-01T19:20:39.549Z"
     }
   ]
 }
