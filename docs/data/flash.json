@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-01T14:20:45.906Z",
+  "updated_at": "2027-01-01T14:25:40.836Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Only Kadın Mont Kahve",
+      "url": "https://yakaladin.com/firsat.php?id=20270101172355-0ff94a0c",
+      "price": 1449,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101172355-0ff94a0c-k.jpg",
+      "posted_at": "2027-01-01T17:23:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T14:25:30.471Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T14:25:40.827Z",
+          "price": 1449
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "4Berry Y376 10000 mAh Hızlı Şarj Powerbank",
+      "url": "https://yakaladin.com/firsat.php?id=20270101172144-093eaa8d",
+      "price": 459,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101172144-093eaa8d-k.jpg",
+      "posted_at": "2027-01-01T17:21:44+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T14:25:30.471Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T14:25:40.827Z",
+          "price": 459
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
@@ -1136,14 +1170,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T11:55:40.383Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T11:55:40.383Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T12:01:07.457Z",
           "price": 442
         },
@@ -1373,6 +1399,14 @@
         },
         {
           "at": "2027-01-01T14:20:45.899Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T14:25:40.827Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T14:25:40.827Z",
           "price": 417
         }
       ]
@@ -3639,40 +3673,6 @@
           "price": 351
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Hummel MANAS AYAKKABI",
-      "url": "https://yakaladin.com/firsat.php?id=20261230125727-46d01ef1",
-      "price": 351,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230125727-46d01ef1-k.jpg",
-      "posted_at": "2026-12-30T12:57:27+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:01:04.398Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:01:14.814Z",
-          "price": 351
-        }
-      ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Hummel MANAS AYAKKABI",
-      "url": "https://yakaladin.com/firsat.php?id=20261230125626-d004b288",
-      "price": 351,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230125626-d004b288-k.jpg",
-      "posted_at": "2026-12-30T12:56:26+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:01:04.398Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:01:14.814Z",
-          "price": 351
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:20:39.652Z"
+      "added_at": "2027-01-01T14:25:34.524Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:20:39.652Z"
+      "added_at": "2027-01-01T14:25:34.524Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:20:39.652Z"
+      "added_at": "2027-01-01T14:25:34.524Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:20:39.652Z"
+      "added_at": "2027-01-01T14:25:34.524Z"
     }
   ]
 }
