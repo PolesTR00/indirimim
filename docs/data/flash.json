@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T16:10:48.017Z",
+  "updated_at": "2027-01-01T16:15:48.234Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "KÜÇÜK EV ALETLERİNDE EFSANE KODLAR DEVAM EDİYOR",
+      "url": "https://yakaladin.com/firsat.php?id=20270101191401-ec0edb50",
+      "price": 300,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101191401-ec0edb50-k.jpg",
+      "posted_at": "2027-01-01T19:14:02+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T16:15:38.238Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T16:15:48.225Z",
+          "price": 300
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pierre Cardin Gri Regular Fit Düz Yarım Fermuarlı…",
@@ -1187,14 +1204,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T13:45:52.151Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T13:45:52.151Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T13:50:46.180Z",
           "price": 442
         },
@@ -1424,6 +1433,14 @@
         },
         {
           "at": "2027-01-01T16:10:48.009Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T16:15:48.225Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T16:15:48.225Z",
           "price": 417
         }
       ]
@@ -3656,23 +3673,6 @@
           "price": 351
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Hummel DENVER AYAKKABI",
-      "url": "https://yakaladin.com/firsat.php?id=20261230125905-007ce2aa",
-      "price": 351,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230125905-007ce2aa-k.jpg",
-      "posted_at": "2026-12-30T12:59:05+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:01:04.398Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:01:14.814Z",
-          "price": 351
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T16:10:41.710Z"
+      "added_at": "2027-01-01T16:15:41.976Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T16:10:41.710Z"
+      "added_at": "2027-01-01T16:15:41.976Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T16:10:41.710Z"
+      "added_at": "2027-01-01T16:15:41.976Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T16:10:41.710Z"
+      "added_at": "2027-01-01T16:15:41.976Z"
     }
   ]
 }
