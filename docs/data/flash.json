@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T14:05:54.711Z",
+  "updated_at": "2027-01-01T14:10:45.587Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Uniqamp Quatro Çanta Tipi 4 Tabureli Katlanır Kamp…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101170906-dcc1cf79",
+      "price": 1448,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101170906-dcc1cf79-k.jpg",
+      "posted_at": "2027-01-01T17:09:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T14:10:35.622Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T14:10:45.581Z",
+          "price": 1448
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Stay-Hot Stacking Cup Termos Bardak 0.29 Litre",
@@ -1119,14 +1136,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T11:40:54.022Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T11:40:54.022Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T11:45:49.610Z",
           "price": 442
         },
@@ -1356,6 +1365,14 @@
         },
         {
           "at": "2027-01-01T14:05:54.706Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T14:10:45.581Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T14:10:45.581Z",
           "price": 417
         }
       ]
@@ -2573,7 +2590,7 @@
       "title": "Hummel Henric Beyaz Koşu Ayakkabısı Beyaz1",
       "url": "https://sl.n11.com/n/vFisfRK",
       "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/e9A8cW8IXe0Q7ndHRZwWIIdi3FxRzVRnoyvm34mkVDbbLbr3ORfonk3oj6ZlU9b_3VCamJ_W4ZEkfsWaDBAAiTr4RKtehxI2rCEb32RtR6hB_X7-37ClZtk6e9ca1hLsWIfNCqN53qIbBGdypcUm9pvtrvTa-DJ6Akqqfi97SiOPP_Er5RWqe8YbaFPOvc7WNcnXASkGm7mbAulsOZPIwObezKwJpa8rZ8lBfUkpNfv-tVMYGanfbDryGcA98jp46zOC9fursEJxQWu8A3rtMz2mg3byXPCZyEZNP8GUVuwBPSDnt2lc02R2M9c7iyGAqzQpIfuz9IGP5AhWRS8Big.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Wivrc_c-N2FXFKUeqglAEzpMFGoZvOHkIcXy5dP7UBBshg75CFXe9mPbqZOqFIWmjOIXgXaU0y-WhZlMuNQtESVn3moNr00Z9VYuUhBFAvwlfhN9ANkhBEgZvW9ZyciQatD5rWLIHilAuGbFHHSbUW1_tyEhEBhpqF_y83_VAAQTizlCf3P18ht0Q3K8hyswRqJ9wPEaj57TnYL4rMbVLsIYWpQppBQEakvAH35dhzDIeo4io-p4ahaaO7JygM9xC8jBxGFUkKLHTtU1f8Q7S4wNFvZLrAL25bJ1QDj_JxuXimC5KStWQdDN19QF0OPAVANeCeYd3gEDotdJv4U33A.jpg",
       "posted_at": "2026-12-30T14:37:53+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T14:39:20.814Z",
@@ -3656,23 +3673,6 @@
           "price": 351
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "Hummel MANAS AYAKKABI",
-      "url": "https://yakaladin.com/firsat.php?id=20261230125544-c76e91d3",
-      "price": 351,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230125544-c76e91d3-k.jpg",
-      "posted_at": "2026-12-30T12:55:44+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:01:04.398Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:01:14.814Z",
-          "price": 351
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:05:48.371Z"
+      "added_at": "2027-01-01T14:10:39.357Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:05:48.371Z"
+      "added_at": "2027-01-01T14:10:39.357Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:05:48.371Z"
+      "added_at": "2027-01-01T14:10:39.357Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T14:05:48.371Z"
+      "added_at": "2027-01-01T14:10:39.357Z"
     }
   ]
 }
