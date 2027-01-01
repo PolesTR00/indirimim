@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T18:10:47.335Z",
+  "updated_at": "2027-01-01T18:15:52.298Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "adidas ADVANTAGE 2.0 Spor AyakkabıKadın",
+      "url": "https://www.amazon.com.tr/dp/B0CKY1T735?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2199,
+      "image_url": "https://cdn4.telesco.pe/file/Qhr6TLWBnLStQwCESG2sFrLWHeB6d8iAWv9kpUuEKUPkmZQJz74Mdu5mDuGKU1AB_ykWo8Gh6YHrcNTYDQZ1ZC_otbkAmJwGqMEwzYMMdG8TzJDhz7jS1Renln_aT3bOpztkv6StV1kgPdFjorMszow-GxuGcDoNd2Jw02NYzGV4KtzzXMHgU9GWFdhv5nbeMDGcW5kp7YEMrl5f9kl-b1ADhdkT3FGVONG_GtPORY0lWrkcyZtck-OoLznAYc2Pkay_4889uUXGPmBMsCkpMhq-Gs6rcmesm61bYNuAvdb5sZR14YxkbDL2TAzRN8ogc6D0AWbNZJSNbD_QMC9yzA.jpg",
+      "posted_at": "2027-01-01T18:14:20+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T18:15:49.275Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T18:15:52.290Z",
+          "price": 2199
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Pierre Cardin Antrasit Melanj Slim Fit 3 İplik Düz…",
@@ -1255,14 +1272,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T15:46:24.699Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T15:46:24.699Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T15:50:47.678Z",
           "price": 442
         },
@@ -1492,6 +1501,14 @@
         },
         {
           "at": "2027-01-01T18:10:47.329Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T18:15:52.290Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T18:15:52.290Z",
           "price": 417
         }
       ]
@@ -3656,23 +3673,6 @@
           "price": 616
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 60W USB Type-C to Type-C Örgülü PD Hızlı Şarj ve…",
-      "url": "https://www.amazon.com.tr/dp/B0DQQC5589?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 150,
-      "image_url": "https://cdn4.telesco.pe/file/v5p5A3YFlo0yEgGDWA32sxYezBoL__TqU7ySkVpUiAzV-tzcLbwoktQGbRTAJG1HlQ7p5ocI641wk3zVvh8MU8HhbtGdsL9CID1GZjN4Yg49Ug-M6NwuElsaBkc1qUcB_JzSXPA7mUTqO3QXVa8yQclJhGfRK0cwP6zT4yAZCADOvKrXqTkj50sfWu3EtxTKN9-yLGS_BIwgvBTVhQcSqpqj0bp7WVQxN4ZOiFGRYX0m-eL38TfzACn13YVtzFxocFDfJc57HIQiL8CnklshZS1eJVSV5AU5Q9v_YAHICsV_r57IIWuP5ZgwTHnkEoflZsUmjM1Nezo7SAozQBMf8w.jpg",
-      "posted_at": "2026-12-28T14:26:36+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T10:05:37.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:05:43.535Z",
-          "price": 150
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:10:41.082Z"
+      "added_at": "2027-01-01T18:15:46.063Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:10:41.082Z"
+      "added_at": "2027-01-01T18:15:46.063Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:10:41.082Z"
+      "added_at": "2027-01-01T18:15:46.063Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T18:10:41.082Z"
+      "added_at": "2027-01-01T18:15:46.063Z"
     }
   ]
 }
