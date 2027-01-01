@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T10:26:22.383Z",
+  "updated_at": "2027-01-01T10:31:00.393Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Grimelange Marshall Erkek Pamuklu Eşofman Takımı İçi…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101132555-30e7e085",
+      "price": 650,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101132555-30e7e085-k.jpg",
+      "posted_at": "2027-01-01T13:25:55+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T10:30:50.442Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:31:00.386Z",
+          "price": 650
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "U.S. Polo Assn. Erkek Basic Polar Hırka",
@@ -789,14 +806,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T08:01:07.098Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T08:01:07.098Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T08:05:39.598Z",
           "price": 442
         },
@@ -1026,6 +1035,14 @@
         },
         {
           "at": "2027-01-01T10:26:22.378Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T10:31:00.386Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T10:31:00.386Z",
           "price": 417
         }
       ]
@@ -3666,23 +3683,6 @@
           "price": 66
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Philips OneUp 3000 Serisi Elektrikli Mop",
-      "url": "https://yakaladin.com/firsat.php?id=20261230101610-2ca8da93",
-      "price": 3099,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230101610-2ca8da93-k.jpg",
-      "posted_at": "2026-12-30T10:16:10+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T07:20:45.433Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:20:55.650Z",
-          "price": 3099
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3716,7 +3716,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:26:16.152Z"
+      "added_at": "2027-01-01T10:30:54.152Z"
     },
     {
       "store": "amazonozel",
@@ -3724,7 +3724,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:26:16.152Z"
+      "added_at": "2027-01-01T10:30:54.152Z"
     },
     {
       "store": "Hepsiburada",
@@ -3740,7 +3740,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:26:16.152Z"
+      "added_at": "2027-01-01T10:30:54.152Z"
     },
     {
       "store": "amazonozel",
@@ -3748,7 +3748,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T10:26:16.152Z"
+      "added_at": "2027-01-01T10:30:54.152Z"
     }
   ]
 }
