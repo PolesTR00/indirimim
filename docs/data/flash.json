@@ -1,6 +1,26 @@
 {
-  "updated_at": "2027-01-01T09:10:45.262Z",
+  "updated_at": "2027-01-01T09:15:47.023Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
+      "url": "https://app.hb.biz/zeTv2yBQYbQ6",
+      "price": 490,
+      "image_url": "https://cdn4.telesco.pe/file/d2Lydo2nfzgzqCTY0gdghRumV9Uu0LxSyI8Wv-5mhZrNSMiKszJzIf3sJkqHuOU7uqqgXgG0SleS0nYWy9Khcp3Ritj67RKGhus1R2uVI7WYtK7j65LOQwTpMg75IYw9xbxsl7UNb9Uequk3uqPhVVeowbhhGcv95XlqtekZqw-Ew-NoShWqhbifHJCLMrxUosMGcqkb3zOvMfiQmHgINEbqq8C7AZX9cb__APgQN4LXpJ3Wvj3COi-HvJtnhrI7LRqo6ogUI1ThTNaMRfuQwVc5rb0x6HNbgckbCZlWt4bKfL8SM411P6p3Oy2LgB9s1lhby-XkhdcWbqytnXrWhg.jpg",
+      "posted_at": "2027-01-01T09:11:15+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T09:15:44.009Z",
+      "coupon": {
+        "code": "TUTKU200",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2027-01-01T09:15:47.019Z",
+          "price": 490
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Grimelange Basıl Kadını Oversize %100 Organik Pamuk…",
@@ -701,14 +721,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T06:45:48.040Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T06:45:48.040Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T06:51:02.676Z",
           "price": 442
         },
@@ -938,6 +950,14 @@
         },
         {
           "at": "2027-01-01T09:10:45.255Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T09:15:47.019Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T09:15:47.019Z",
           "price": 417
         }
       ]
@@ -3663,23 +3683,6 @@
           "price": 2732.52
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Under Armour UA Rival Fleece Suit Eşofman Takımı Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0CC3317K4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2875.45,
-      "image_url": "https://cdn4.telesco.pe/file/ZE0bRTkjgM6RcBRT93ZzLZSle1hAYYvLTurlwma2jJm82FKtOEVoNURQAjNUNoV_cANBQn-qR1FmWhBbttxG1EXGCt0axlg75qtHIryAxM3M40Lz1RlRZq7NFVKFY0guMv_D5ozYfacOfua584wM0R0fhMQlJQu34G-apJ3FqWXpqu0tufqo1Jdh8Wy30XCxVTj7R81PmuBpGezuTfz5bT3GiiXcSex90lmDW8QnEA7Bxcrpq4bRhJoco9sMssg0fNdRZKVbl-r3d34GlewkIiTwWz7NtWqDcOjx7uvSSprenAyWfyY5r0l4NdBBN__m1SKPxaWg1zVOjTsfgkmG2Q.jpg",
-      "posted_at": "2026-12-30T06:51:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:55:40.799Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:55:43.810Z",
-          "price": 2875.45
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3713,7 +3716,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:10:38.958Z"
+      "added_at": "2027-01-01T09:15:40.707Z"
     },
     {
       "store": "amazonozel",
@@ -3721,7 +3724,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:10:38.958Z"
+      "added_at": "2027-01-01T09:15:40.707Z"
     },
     {
       "store": "Hepsiburada",
@@ -3737,7 +3740,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:10:38.958Z"
+      "added_at": "2027-01-01T09:15:40.707Z"
     },
     {
       "store": "amazonozel",
@@ -3745,7 +3748,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:10:38.958Z"
+      "added_at": "2027-01-01T09:15:40.707Z"
     }
   ]
 }
