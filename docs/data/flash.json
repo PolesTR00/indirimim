@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T17:45:49.323Z",
+  "updated_at": "2027-01-01T17:50:45.414Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pierre Cardin Antrasit Melanj Slim Fit 3 İplik Düz…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101204734-6f022568",
+      "price": 514,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101204734-6f022568-k.jpg",
+      "posted_at": "2027-01-01T20:47:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T17:50:35.195Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T17:50:45.409Z",
+          "price": 514
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Nerf Ner Loadout Arctıc Zerostrıker",
@@ -1238,14 +1255,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T15:20:51.321Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T15:20:51.321Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T15:25:38.581Z",
           "price": 442
         },
@@ -1475,6 +1484,14 @@
         },
         {
           "at": "2027-01-01T17:45:49.318Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T17:50:45.409Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T17:50:45.409Z",
           "price": 417
         }
       ]
@@ -3656,23 +3673,6 @@
           "price": 150
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Juo 60W USB Type-C to Type-C Silikon Hızlı Şarj ve…",
-      "url": "https://www.amazon.com.tr/dp/B0DQQBQM2S?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 102,
-      "image_url": "https://cdn4.telesco.pe/file/ar0vUpnYkFSRycLjoPHeVj2-jxn0G7TOTrWzXGxoCNPX6J6UwxtlvrE9WOb3FN0l0nzAX9UWCSUmIK-24SKIEoYgvfvZIugtOhsIllB7oxEA25BSjp9W7bODyHlnYnnMmaQW7eqgW4BAn1siOhuP_0OIHKNBGQ0DFzaibQux8fOOiy6oAnPV0Ov88WY_lzDNHTvAR7ZmazBasYwhuP46DFWEcQahkeZiQTn56BkGGxIUDwfPQ7-b9sN5j16ITtuK8ArI9cqM3dEzYI9s4HDzNcJsop60mc_qBcASsCXqKUBJm_Oztwlijp8YPBxQAHjX0jpxiKslOYoR1YWAivGpMw.jpg",
-      "posted_at": "2026-12-28T14:27:11+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T10:05:37.319Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:05:43.535Z",
-          "price": 102
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:45:43.015Z"
+      "added_at": "2027-01-01T17:50:39.153Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:45:43.015Z"
+      "added_at": "2027-01-01T17:50:39.153Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:45:43.015Z"
+      "added_at": "2027-01-01T17:50:39.153Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:45:43.015Z"
+      "added_at": "2027-01-01T17:50:39.153Z"
     }
   ]
 }
