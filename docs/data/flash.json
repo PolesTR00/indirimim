@@ -1,6 +1,18 @@
 {
-  "updated_at": "2027-01-01T13:01:10.658Z",
+  "updated_at": "2027-01-01T13:05:41.482Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Sleepy Bioped Hijyenik Ped 3'lü Süper Karma Paket…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101160201-093c8834",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101160201-093c8834-k.jpg",
+      "posted_at": "2027-01-01T16:02:01+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T13:05:30.836Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Hepsiburada",
       "title": "Nutraxin Iron Max 17 Mg 30 Tablet",
@@ -1005,14 +1017,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T10:40:44.666Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T10:40:44.666Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T10:45:48.824Z",
           "price": 442
         },
@@ -1242,6 +1246,14 @@
         },
         {
           "at": "2027-01-01T13:01:10.653Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T13:05:41.476Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T13:05:41.476Z",
           "price": 417
         }
       ]
@@ -2697,7 +2709,7 @@
       "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
       "url": "https://www.amazon.com.tr/dp/B0FHWX9V39?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 19400,
-      "image_url": "https://cdn4.telesco.pe/file/Yn8efqHECPRIWYvH_STpBTuXZWvETwtftBj1NtD7ossaVVkX-62h3_IYOLWXauvXzn1td19iMV-YiHvOn6lEiuJVAJu4EVA6gaopSvDaKEwFe9qDlZwHj6f5LceEaK8_xpPLx_wYhTlUnnMB4KlkTkwYuJm0Hv2uojZbon02XiDTwuA0sm_qI9rfpx59UfITgqeciexaySZYVs2Wl0u_o_dtNLTZFXJsFjHJbDoZttjXzIKSl90xq_2BlrHr02mAwrb6fmQe2EOPX898rSLgXfd_y6tMkgdJnSigY6xIUmraeS29XSmoLQH1NmGwflAUys02awo8Qkbbcq4U-jr4kg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/XMWCl89p_mlS6Do2Rwu-UjH6ZVQ0cvO-BL38gejsHpGHnAVpksNQL9KFIYc_aFeKDZi_wMYhs1r8G0PuVMU-3T6lnXL93ztuuwJzrAQ5KMqcVlyKw3HzuDAfvCDfu7SODJZLkXzhmjvh6W3-75rbLfCgKOMWJ_EQ9l33SD9QrEZnZGIxnzmA0H8wzdhutWGTjRoXZaEwiwMTIXrhBUgF4GAi-veBIS5bilNhIr9sZmsiw2S-BUQDcPL0fcnnRy6FoPo95cHSkbbm9D-6mKbuK7MQ2J48joob2HJk2nVmDfoZMxSI1_tgBV9K1W-NggfaLw_Z4GCghNqZKAgQI0d-lA.jpg",
       "posted_at": "2026-12-30T13:35:24+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T13:40:50.233Z",
@@ -3661,23 +3673,6 @@
           "price": 297.48
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ÜLKER Dankek Mini Çilekli Tart",
-      "url": "https://www.amazon.com.tr/dp/B0827D3XN2?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39.93,
-      "image_url": "https://cdn4.telesco.pe/file/dSsQ0hRnJx4klQkrtz6yBPXCs91gQmP-xjwwUN_aF9ZX3BGQqiUTtkQIwWziYfw7MephzpnrBlIUAJpO7GoAaIS9bKF6pqah-s7D61zVQpOagBzUiSCAw9QlZXEEKazkBjhNLyCDuTEP53KvCWD_RjXxt8BxyOrEcnY4RNYBt0GzRrD6RGGLP4q3ak8EBNyu5rAEAq_-l2n9o_SO8-_UzCHdJCJtXmZFuP9DsmqIkO_tlFGYjmCzrwcUUVK0f5kGp6MLGdepgZOVltroiBU9ZSm_S53dOVtk7MxgpmFzqSXvxnFkuT1yiefF8O1cfeoGm-R47CarGOwtLfnwy2k1nA.jpg",
-      "posted_at": "2026-12-30T08:28:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T08:31:05.228Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T08:31:08.246Z",
-          "price": 39.93
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:01:04.416Z"
+      "added_at": "2027-01-01T13:05:35.173Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:01:04.416Z"
+      "added_at": "2027-01-01T13:05:35.173Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:01:04.416Z"
+      "added_at": "2027-01-01T13:05:35.173Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:01:04.416Z"
+      "added_at": "2027-01-01T13:05:35.173Z"
     }
   ]
 }
