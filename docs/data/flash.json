@@ -1,6 +1,26 @@
 {
-  "updated_at": "2027-01-01T08:21:15.454Z",
+  "updated_at": "2027-01-01T08:25:41.166Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Grimelange Basıl Kadını Oversize %100 Organik Pamuk…",
+      "url": "https://app.hb.biz/dgMpfDToLQe9",
+      "price": 599,
+      "image_url": "https://cdn4.telesco.pe/file/F9Ooek4eVBdD8uz_Hy1Juo2ro5l1Z-tZLHfjYIJj9h5a3X-x2BUUH4DUdGenqDT_WIDFPS24H8mB31BqZoqUjnODoyUPMxI3RKQN5ZabnZgP1pnAXVYk1N0q6RXOWhz5eBmM8b4QeWt7jzlEyAlt2bZdP1gAzrM0Rz97z8qtW1GXFEGKrS_OsWw6S9ppP1NTKac38BsMFNCuUxSaNenNZw8ALf_q--gYQa-l7TzndbeGXf3JzrXKgnSssFND-kITrfBaUPu135VteLS_EIMMxmy49wUHaT3buCL5LRb3AZZLgiWta0KEkVEA-ZT7SgCXzPs1gMK77HbcCyCQ5i6_yw.jpg",
+      "posted_at": "2027-01-01T08:20:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T08:25:38.152Z",
+      "coupon": {
+        "code": null,
+        "text": "GİT!"
+      },
+      "history": [
+        {
+          "at": "2027-01-01T08:25:41.161Z",
+          "price": 599
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Dreame Hair Glory Combo Saç Kurutma Makinesi",
@@ -681,14 +701,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T05:55:43.956Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T05:55:43.956Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T06:01:10.452Z",
           "price": 442
         },
@@ -918,6 +930,14 @@
         },
         {
           "at": "2027-01-01T08:21:15.449Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T08:25:41.161Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T08:25:41.161Z",
           "price": 417
         }
       ]
@@ -3660,23 +3680,6 @@
           "price": 2875.45
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Calvin Klein SLIM HAMPTON JEAN Jeans Erkek",
-      "url": "https://www.amazon.com.tr/dp/B0FVXCNZ1W?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1587.21,
-      "image_url": "https://cdn4.telesco.pe/file/ksFpwC2_XKjFQJu8VmSP2OCHghcfkoJ6eYVKR0-qGQfk8ojMcGsYmLqbI8nCc8bHWXR8_yS-g9OBvWQu30gvRcRFHy3IOvA7yp-JeMdqU25_Is7JBoy6NCZ8b6JZiPIt_OmvtXocPSMA1Efdz-n1SGc3PsIRi4DTG-bzKWza-3-0LJMl7D-mzeaLCanDxqv0y6h2Q2ztdy_tofnW-KVtFZ05WFEIWQClHwAFNMf0LUcQpRsslSlnfRBr4ysKGBikmpsTHLGODG6LyiPUY5gGKmSbfqTjLH5a5NAQ8lhhOP5CDFAUXf5bPuFtYEqo33RAFqTs4Jyp68bZTYYOkxHZQw.jpg",
-      "posted_at": "2026-12-30T06:53:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:55:40.799Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:55:43.810Z",
-          "price": 1587.21
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3710,7 +3713,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T08:21:09.207Z"
+      "added_at": "2027-01-01T08:25:34.826Z"
     },
     {
       "store": "amazonozel",
@@ -3718,7 +3721,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T08:21:09.207Z"
+      "added_at": "2027-01-01T08:25:34.826Z"
     },
     {
       "store": "Hepsiburada",
@@ -3734,7 +3737,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T08:21:09.207Z"
+      "added_at": "2027-01-01T08:25:34.826Z"
     },
     {
       "store": "amazonozel",
@@ -3742,7 +3745,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T08:21:09.207Z"
+      "added_at": "2027-01-01T08:25:34.826Z"
     }
   ]
 }
