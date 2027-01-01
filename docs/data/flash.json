@@ -1,6 +1,57 @@
 {
-  "updated_at": "2027-01-01T19:10:51.815Z",
+  "updated_at": "2027-01-01T19:15:52.844Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Listerine Cool Mint Ağız Bakım Suyu",
+      "url": "https://www.amazon.com.tr/dp/B088HB2TK5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 179.9,
+      "image_url": "https://cdn4.telesco.pe/file/cEdnr7VGo7OwX9a9cztDGgGf60Y2HjfODLdTS3pBXpGP0EFXtEIXD1TSP6gokAJx4zYejncnmFfM8LYlQj7LyNxpYeUA4oEgJ6AM4XbppDnhVZgwlx2PvzHUK3SD3SKQ1O39r00G9VKfEk5FILnReVLHcPdiLcmn6hkFjb37vzTHXz-ePZxMRx28lRwaZ83IK97XWbq9c9YimQ3lT6eVFmw2BRSYf4IMxWQZryK7vYFFxTeol1WbzdnbzbPdYW0nGx7b_leoghMuxYq7NrZzgdY27x3ZkzyicGoX4tJ2RSsmBdM2xLrXFFaQXs353kFQeYJQp0Hfl0SAeOypR0R8-Q.jpg",
+      "posted_at": "2027-01-01T19:11:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T19:15:49.821Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:15:52.837Z",
+          "price": 179.9
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Listerine Cool Mint Ağız Bakım Suyu",
+      "url": "https://www.amazon.com.tr/dp/B088HB2TK5?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 179,
+      "image_url": "https://cdn4.telesco.pe/file/QQB-tuGQAtVWb5PxgE-HjZ5xXGBMyun0DRZznH9klh2dqtcQxbcwduc-RkIAdfQy4B4GRavqxsy1_wfhd5WwXgKL-h6-MUYKB00cd3Our09OevFkQazJuofkvlEY1vtqlnSNbVuaySDfx9YnmO2LClGWayLe9jQFlBuYoi9_JQqOKfJL44BZB_jxtWicg-xs3KnyxcpRgS7FOP_gzRNXW_Z5wEUFoLFpSSeDVLg8aRmujfT8ArfSHYHTRX1lug_MFFdhHV7VnT5bz2i1OB-_TVsI82IfYDhdNgC-w1ETqXyE7qLyx1XPFlOX3YhlCcaD3YonnBEGlxygULLWnWAwyw.jpg",
+      "posted_at": "2027-01-01T19:10:15+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2027-01-01T19:15:46.595Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:15:52.837Z",
+          "price": 179
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca Leda 36 Parça 6 Kişilik Çatal Kaşık Bıçak…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101221437-f8d611b6",
+      "price": 1384,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101221437-f8d611b6-k.jpg",
+      "posted_at": "2027-01-01T22:14:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T19:15:42.805Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T19:15:52.837Z",
+          "price": 1384
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Next YE-43020GG4 43\" 109 Ekran Full HD Google Android…",
@@ -1343,14 +1394,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T16:50:46.858Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T16:50:46.858Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T16:55:44.443Z",
           "price": 442
         },
@@ -1580,6 +1623,14 @@
         },
         {
           "at": "2027-01-01T19:10:51.805Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T19:15:52.837Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T19:15:52.837Z",
           "price": 417
         }
       ]
@@ -3625,57 +3676,6 @@
           "price": 648
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Telvesse 4 Adet Dijital Oda Termometresi",
-      "url": "https://www.amazon.com.tr/dp/B0FB47S32Y?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 289,
-      "image_url": "https://cdn4.telesco.pe/file/HkFiRA1iMUcElIVknZO0vrlw5s_aZ8abgLhZGoH9gvIpZLtiZhz0S7M_4nGrdOFEOI6eVVWzj3TF2vrldKy74kLJfFfdt5notU3MpY3SlLMKgEIyiojYNbSfmiaNeD_gx9n6Ak2nL8NpZclNkSW96nTprOQoFy8W1bNfkYa5G6nH6FbMPXlgQxylaMoo6_0w8HaWRA-Awvp6oOHqXUzDErOXhnqFA3TpAWcfi3mFf8jAsLT5Dz3Y5HGVOXIZ9icEktmUvVGYhjJ08gMqGc-CNuIWHJQhu6jHxlMR6WDMbGNja4rsUmYb2Ne0w8wLZH06T0djxQW7KdxA1tv_rv0GiQ.jpg",
-      "posted_at": "2026-12-30T10:18:20+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T10:20:46.840Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:20:53.070Z",
-          "price": 289
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hummel Ayakkabılar Tek Fiyat 484 TL ye Düştü . Her…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230131225-6ab6fa3e",
-      "price": 484,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230131225-6ab6fa3e-k.jpg",
-      "posted_at": "2026-12-30T13:12:26+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:20:43.110Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:20:53.070Z",
-          "price": 484
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Pure Baby Pure Wipes Islak Havlu 24x50",
-      "url": "https://yakaladin.com/firsat.php?id=20261230130917-d5cac785",
-      "price": 324,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230130917-d5cac785-k.jpg",
-      "posted_at": "2026-12-30T13:09:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:10:51.565Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:11:01.506Z",
-          "price": 324
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3709,7 +3709,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:10:45.384Z"
+      "added_at": "2027-01-01T19:15:46.595Z"
     },
     {
       "store": "amazonozel",
@@ -3717,7 +3717,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:10:45.384Z"
+      "added_at": "2027-01-01T19:15:46.595Z"
     },
     {
       "store": "Hepsiburada",
@@ -3733,7 +3733,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:10:45.384Z"
+      "added_at": "2027-01-01T19:15:46.595Z"
     },
     {
       "store": "amazonozel",
@@ -3741,7 +3741,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T19:10:45.384Z"
+      "added_at": "2027-01-01T19:15:46.595Z"
     }
   ]
 }
