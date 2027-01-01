@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T13:40:45.498Z",
+  "updated_at": "2027-01-01T13:45:52.158Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Raffaello çikolata kutusu 150 gr",
+      "url": "https://yakaladin.com/firsat.php?id=20270101164340-38db4c37",
+      "price": 125,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101164340-38db4c37-k.jpg",
+      "posted_at": "2027-01-01T16:43:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T13:45:41.744Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T13:45:52.150Z",
+          "price": 125
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Ömür Avize Elisa Pileli Krem Şapkalı Masa Lambası",
@@ -1068,14 +1085,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T11:20:49.895Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T11:20:49.895Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T11:26:07.493Z",
           "price": 442
         },
@@ -1305,6 +1314,14 @@
         },
         {
           "at": "2027-01-01T13:40:45.494Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T13:45:52.151Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T13:45:52.151Z",
           "price": 417
         }
       ]
@@ -3656,23 +3673,6 @@
           "price": 950
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Okey Keşfet 45'Li Prezervatif",
-      "url": "https://yakaladin.com/firsat.php?id=20261230124838-6c6f2ac2",
-      "price": 327,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230124838-6c6f2ac2-k.jpg",
-      "posted_at": "2026-12-30T12:48:38+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T09:50:43.582Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T09:50:53.829Z",
-          "price": 327
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:40:39.238Z"
+      "added_at": "2027-01-01T13:45:45.847Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:40:39.238Z"
+      "added_at": "2027-01-01T13:45:45.847Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:40:39.238Z"
+      "added_at": "2027-01-01T13:45:45.847Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:40:39.238Z"
+      "added_at": "2027-01-01T13:45:45.847Z"
     }
   ]
 }
