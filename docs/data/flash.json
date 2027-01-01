@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:01:23.674Z",
+  "updated_at": "2027-01-01T17:05:41.244Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -728,7 +728,7 @@
       "title": "Getir'de seçili Doritos cipsler ücretsiz",
       "url": "https://publicis.link/get10-38063-vwu7qk2",
       "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/v9R6mSugGGpNHuXwVlQTPRTooqiN9Iqf9eVnSotsj5t-QfIZjeeO31D8rtAUZdDNZxozNqsV2YBb0pnGqfxUoeE3zXMAmiukO6d7j4aUUMeB2fygMKsSECz2ij-_7Tvhd_ENR1P5-22IKcJJJ4mw0_jD1kuwuRBgMat6lfnisRyFLln2NdRYCKEaoo1XzQXQTBEs_i2FHjvR39Wwtq0bMPoaMGGgSj7JHNBpSrRWqhjsMm1E6F2wb7YF0QIj-Qs2hhuhhYHPrTkdQei5Zphx580lR7_QxLoDo-U_fV1YNXWjIv8t1P-qDAyVA3x3-9gqUZ3SA_hlp6qUB4xCcPwr2Q.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/DH_OcJ--H_5DVQJQTjrElpBoUcvzpSvB7UyZ84iUSCipQUTAWRUtKoLBuZfm19SKf4sdOAJikuFRAgRF7kvYX_JakNM0VcOCU3EOcJU0nLQszSXAZw7kkozo_p9TgfrkJKvhBCoO4YRz4cnR9dn7Ldr1ltJODFXd6sqBM8PkSqULx5F2mdAHBKtl15yyL59TXc5HO_8e5NUEvsVZEVefmknNCaBWqwaLb0i8FnbUD3A-yEaDfXLHzTmm8ugRkdakmqn1OaIPN2Zkdv9XB3duzpbQYkid8TiLV9IuKruJqB404I0lx_pkThhWQ18SHVt4FdeTiO8put0zYK5QvRY7Rg.jpg",
       "posted_at": "2026-12-31T17:18:25+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-31T17:20:52.236Z",
@@ -1204,14 +1204,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T14:35:40.861Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T14:35:40.861Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T14:40:50.939Z",
           "price": 442
         },
@@ -1441,6 +1433,14 @@
         },
         {
           "at": "2027-01-01T17:01:23.666Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T17:05:41.239Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T17:05:41.239Z",
           "price": 417
         }
       ]
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:01:17.306Z"
+      "added_at": "2027-01-01T17:05:34.926Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:01:17.306Z"
+      "added_at": "2027-01-01T17:05:34.926Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:01:17.306Z"
+      "added_at": "2027-01-01T17:05:34.926Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T17:01:17.306Z"
+      "added_at": "2027-01-01T17:05:34.926Z"
     }
   ]
 }
