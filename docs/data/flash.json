@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:35:40.511Z",
+  "updated_at": "2027-01-01T13:40:45.498Z",
   "deals": [
     {
       "store": "N11",
@@ -1068,14 +1068,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T11:15:46.945Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T11:15:46.945Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T11:20:49.895Z",
           "price": 442
         },
@@ -1305,6 +1297,14 @@
         },
         {
           "at": "2027-01-01T13:35:40.504Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T13:40:45.494Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T13:40:45.494Z",
           "price": 417
         }
       ]
@@ -3137,7 +3137,7 @@
       "title": "Sırma Karma Portakal Çiçeği ve Misket Limonu Aromalı…",
       "url": "https://www.amazon.com.tr/dp/B0D3ZJRQ35?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 66,
-      "image_url": "https://cdn4.telesco.pe/file/IqZN9U6iomCBL5gN_9tppaDF6Q7VPH5hD-Pkju_znbbHfcgL-IW626-9GyfGjxnWuIDDrsumT7STxhINENOeAogrXHh0N9EV3NbymdIwmZddBOmNarbNd9VC0Vu9rLTLKC3puBYJ9ySoGMnqgdbcVcoRZjNl1IA9lEcY6pyXF7a227KWcCI-nynLt1wRmdYd62VDhS6QCUEjd0UerSuJAUp98LwlZ9g9w32Wy-9TPIQY6vB7PvgUhN5lGckJHeFWXFlVBZVFP93lsOa9hTW8rhI0-IBqQwfiLDnFrtgEf-i4QPUoPvEpaV1Er0zvoiJiTScI1MWxnvpQdro9HpTr2w.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/ZlqQk8rvXHXZlScDdciCQ5qyzofSBZOs1XYElVEMTE56PHUYHsPHWAmKsBD0ZkDX0DjnztTr5PHNP5_xRpM-MTZQkEwSJ6Sel42Zdxjq1R9eRsQqxCNI91IAO1dW8HYE83sSYj9du0imVaqOA615Ku4nrfYDNi53KQkpxQLAxeRiNMcOxbgq36VbkRwDvITRV3RN-irjBP3x7V8elJLR5VUk1pK-bvYCx96r5W0rSTpt2O8SgLKvVKgEOiueoBc_dIrpMNWgQxZnwBJXY4h1nGpqr5PFzhIbge3P3OZdso5F2peRML73NfvEwajeZSmQiYQUW6GMwd-lw9t5XgiYgA.jpg",
       "posted_at": "2026-12-30T11:55:02+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T11:55:39.175Z",
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:35:34.218Z"
+      "added_at": "2027-01-01T13:40:39.238Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:35:34.218Z"
+      "added_at": "2027-01-01T13:40:39.238Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:35:34.218Z"
+      "added_at": "2027-01-01T13:40:39.238Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:35:34.218Z"
+      "added_at": "2027-01-01T13:40:39.238Z"
     }
   ]
 }
