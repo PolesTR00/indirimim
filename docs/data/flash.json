@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-01T09:55:40.464Z",
+  "updated_at": "2027-01-01T10:01:07.219Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku 8’li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer",
+      "url": "https://yakaladin.com/firsat.php?id=20270101125936-cb2622d4",
+      "price": 61,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101125936-cb2622d4-k.jpg",
+      "posted_at": "2027-01-01T12:59:36+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T10:00:56.971Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:01:07.211Z",
+          "price": 61
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "LTB Ürünlerinde Tüm İndirimlere Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20270101125605-b37f58f0",
+      "price": 400,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101125605-b37f58f0-k.jpg",
+      "posted_at": "2027-01-01T12:56:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T10:00:56.971Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T10:01:07.211Z",
+          "price": 400
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Mmetalic Erkek Düz Paça Rahat Kesim 3’lü Eşofman Altı…",
@@ -738,14 +772,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T07:31:34.762Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T07:31:34.762Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T07:35:38.032Z",
           "price": 442
         },
@@ -975,6 +1001,14 @@
         },
         {
           "at": "2027-01-01T09:55:40.456Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T10:01:07.211Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T10:01:07.211Z",
           "price": 417
         }
       ]
@@ -3649,40 +3683,6 @@
           "price": 150
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Adidas YB CAMO BP Unisex Yetişkin Sırt Çantası OLISTR…",
-      "url": "https://www.amazon.com.tr/dp/B0FVMM92SM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1104.08,
-      "image_url": "https://cdn4.telesco.pe/file/G2Yf6-Ook9tFdosBphHR5PBOpJG11SgteNnlVU9eEe9yWUt3rA8BEgHVOJpjB65yLpQoS-RPI1uOZ--yE-N2bYq25VBo0e8kDy0xejwIs2-Zs00qHCvcfK0tk1QzO01AmOsj1bjel3bW-H24ssOoExbYweLYvGUpW_GSglg95k4rafCAspmkccgbARilepIwegtVmJG_0zX9VfC2gvtuaEQNGm2M54M9h3g0v_th7ZxwA34nGpVt67vF5knz6Lb-eUOnhEJJ_Nxt7mXB2fEEANXQKiy3mpAiSFXWzpc3u7JOQIK9nmwHLPwBYk1aL0xzh70hR5WITOXn4WOUaX7cTg.jpg",
-      "posted_at": "2026-12-30T06:57:56+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T07:01:40.960Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:01:43.971Z",
-          "price": 1104.08
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "adidas COURT PLATFORM SUEDE Kadın Spor Ayakkabı…",
-      "url": "https://www.amazon.com.tr/dp/B0CYSF33X3?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1387.35,
-      "image_url": "https://cdn4.telesco.pe/file/dpUsioYiaF1DdIBE25Yd1EVcK3rBegOKlW-YC_ZG6p6pXsIEAt32FiF91oloSymh7u12qxcmbase9wH2F_Ea8j0fwokjjLYd6-AgZcE5EWiIuFB1NVhHNCuR9z9XrzHhq_RJO5m6u3usJSEZZ5b-KLYnYJMI3Uy9xHxMZ5ZgO_CFFEbQ2ZsHZeP7k6ZB4qd2Qbj_HBDiNaVljpBGxpr4qXTB38IWQcE2JidkbMX-E49Wsmfm9oeiFPz4EX-1Y6c9kGg17MEhawoEzi7nS6B_Vsh6h4yDTXZHHh5tFHqVjAAsaBn2-sI_5Jl5vbG7DvH0ZsQHYGb5qPWyUNvUlgh3aQ.jpg",
-      "posted_at": "2026-12-30T06:50:07+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T06:55:40.799Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T06:55:43.810Z",
-          "price": 1387.35
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3716,7 +3716,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:55:34.139Z"
+      "added_at": "2027-01-01T10:01:00.904Z"
     },
     {
       "store": "amazonozel",
@@ -3724,7 +3724,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:55:34.139Z"
+      "added_at": "2027-01-01T10:01:00.904Z"
     },
     {
       "store": "Hepsiburada",
@@ -3740,7 +3740,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:55:34.139Z"
+      "added_at": "2027-01-01T10:01:00.904Z"
     },
     {
       "store": "amazonozel",
@@ -3748,7 +3748,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T09:55:34.139Z"
+      "added_at": "2027-01-01T10:01:00.904Z"
     }
   ]
 }
