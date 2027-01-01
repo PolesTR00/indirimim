@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-01T13:15:50.290Z",
+  "updated_at": "2027-01-01T13:20:50.981Z",
   "deals": [
+    {
+      "store": "firsatz",
+      "title": "Nutraxin Collagen 30 Tablet 3 Al 2 Ode",
+      "url": "https://www.amazon.com.tr/dp/B0BX467FGQ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 488,
+      "image_url": "https://cdn4.telesco.pe/file/HJbuGrxkMl64BN1uXIcIxtbSZ0b0-pFnj9HYXifkZKYUN-_fxRuDb8lTOx6TR6n2FMlLm69-t6b3AVmcNzeVDM9zB3eHc_AScoXJ6UtoatSGYLViaBXH1KxJp42MHpb_-A1CGu8vddu8bj-F9RIBWCi9xcIwEbNfNrLxn8IcVLNlE1bgzEWDfhZ8bkDk-pK5PVqZSrUAwcN7xWWUd1hCXltBUy-G2KcKIhNi7P3hZJ_r7E2qPeMcPXyfISMs0PY7IuU2r-KzEUzbYstbCosLCxonWA-UGL5RkshAJBkWVojwy3kriAsczrcT-F6RV-1eILjg2GaqWGNEGRzAQx_xIQ.jpg",
+      "posted_at": "2027-01-01T13:18:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T13:20:47.958Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T13:20:50.973Z",
+          "price": 488
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Sleepy Bioped Hijyenik Ped 3'lü Süper Karma Paket…",
@@ -1017,14 +1034,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T10:55:38.257Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T10:55:38.257Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T11:01:11.663Z",
           "price": 442
         },
@@ -1254,6 +1263,14 @@
         },
         {
           "at": "2027-01-01T13:15:50.286Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T13:20:50.973Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T13:20:50.973Z",
           "price": 417
         }
       ]
@@ -2652,7 +2669,7 @@
       "title": "Lipton Doğu Karadeniz Dökme Çay",
       "url": "https://www.amazon.com.tr/dp/B07JDBSMVP?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 230,
-      "image_url": "https://cdn4.telesco.pe/file/Z75UsWnKo03EtAt05zLdwSAf20v386MHFW5TtuL8dP-FtsFvVZCwR7vHERmyTuQk7PYrr8qusGJQNt8IkPgctrA1dz5UmonAYdb5urxAa9GYkr6SrR-LJnjDFoZl7BAguSAKyKiSvs0Ek8Q8EXHJqkZR71cXOiBeRfbBSKD4ZPjvz8ZASdZAU9lpfwYR44gyMPGkmp71yNoAJOHFP1QA9FRK8Gphod6FA-xJ8IfwkVjtsRT86kH3tqfqKA7hmbo8gPhWjGZ7qOCeHuli5R9c8wv6yQ3qEy-rOD2NigUKn2xJujZBVyYCfIj3BL64a5Cv_DtRzGY_TPD2ViwKNvSSSA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/TLv8hAbbrYkWh1lNQIfsoGSgWpaOpLoe_8AlT6LNRbexsPV6Dp2qpsNM7lkpyb37ROi_XenIQ1GGpFGdsonFF1OFcszv5SzKIdFZQsK-57xB0ssx69bDNO18n4wES8A4JOWcex_y01wq41jV5fclyxfGdaJ1tl9nXnuNaj5ku7zJUXJLYNFXfTy0BEuVwDnJ-2C_wf-ktUiVfCOHiRcQzNYM1wmIE07WGuWh8BJ2AXlAZQURcP3cJ6TQ3VsKyVaOpFafER_utWURfDPal4HRLHClnZ8qh6yxK67UdFiTVtGQv3rNTnhraCs2ZNRpcnLENu8vN7qj7LckQfJFJiT0fg.jpg",
       "posted_at": "2026-12-30T13:47:48+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T13:50:50.236Z",
@@ -2672,7 +2689,7 @@
       "title": "LİPTON Yellow Label Dökme Çay 1000 gr.",
       "url": "https://www.amazon.com.tr/dp/B07K8YDLT1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 239,
-      "image_url": "https://cdn4.telesco.pe/file/Qt5lG7xk9oxWB6o383QcXpDiXy9JOSMlPFJYNr2Y10B_YFK3KgeKhYAuAW3kIYTl2LnNyUqyp_0e5VI79fiknKSMwobkKMSM7NI9oSedQ_ywxfjvW70PIwhixw_nVjdsEBgPoJKdVYMRErDoYAF1e1eEPdeDk7Q8VG9veaZSELVSrpybUw0CShyzKmD5g12Ff12GwXVe8m72-MsFKh61gcSAPtNfHCvxwbClf1dApZWkFRQDtgPlsUaySrf7PN3UhammN9mQxRIuNa9lLGNnk0dM3Ja0OiuVvisg6ZcGfmZ26ZPTN6b4YBKRXYJkD9VSyjdRBdsr0Ul3-oWL5mfKJA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/pnaZbf7GqT7akS5vuerpXfuS313XDHzA7TqQQRwhKRby6wneyiAhDAqM4X9dtS0EUchBnzJmhMejobdrHukvCcx_vCZ_rHPHwqoZf8QV_C36EG02hDJ8m3UmpFq_zmXP22CLzkAr0AaIRi6w21yFB9LirXjVGULPb8RJgW25VjbS7IwkDGd7IhjhmLfLyPlKPi6RHGG7thTXejYppA3kleg0U4XYGMoXtdP1G9YPTtz6PnuW7cyLWE9y9MJ6hojHh16_ZZfdUi5Kw58m2xFUtqUywEm1o8BDsxUKl6U9MHWC0ffG8kC0nHO3PgxZ4J2r1w88ilUcutytvnwx9on1tQ.jpg",
       "posted_at": "2026-12-30T13:47:11+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T13:48:49.416Z",
@@ -3656,23 +3673,6 @@
           "price": 97.46
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Vanish Kosla Tül Beyazlatıcı",
-      "url": "https://www.amazon.com.tr/dp/B07VBK44R9?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 297.48,
-      "image_url": "https://cdn4.telesco.pe/file/ZWBoaRJE2eVqVidDuDBjCUZ-u1E3EACxZG3o0XXBk_hXF-xG1FNCQF3n0k0-N3qg3v0XUv5G8Eme5S4vxwAcAIXqlXAYE2fic9K88JdjSmV6wQRpsdMqbta4Rizzv6sidrx3a_u8XwjZ6iAMtollQO6GY4lMVx1cqsjzznxhjPgQ0Hb3DDHC3uPQ4JA_EXl_DsxpznukccLlJm6s6fwtzQJ_w-3eVSyimENgVuAqXG0lJ0Si4WCOFBmv6R5AKdQdLInQzpqn2wdnGvehblO74YG4w2PGagoA92rcXsb6iyD7DnJMzoTvZ_RLLdquNrt5yMtFPkmJv3X7kgskhjQ8Hg.jpg",
-      "posted_at": "2026-12-30T08:26:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T08:31:05.228Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T08:31:08.246Z",
-          "price": 297.48
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:15:43.901Z"
+      "added_at": "2027-01-01T13:20:44.633Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:15:43.901Z"
+      "added_at": "2027-01-01T13:20:44.633Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:15:43.901Z"
+      "added_at": "2027-01-01T13:20:44.633Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:15:43.901Z"
+      "added_at": "2027-01-01T13:20:44.633Z"
     }
   ]
 }
