@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-01T13:56:24.557Z",
+  "updated_at": "2027-01-01T14:01:25.723Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Stay-Hot Stacking Cup Termos Bardak 0.29 Litre",
+      "url": "https://www.amazon.com.tr/dp/B0D9G469GD?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 940.83,
+      "image_url": "https://cdn4.telesco.pe/file/vGyNXa8hKICj0YUrnRvT-CK_Cz1SDrr9FFS1ZDJFEXg-EJJ0tRiJVdm7M8EXb7CB9Z-eIC_O3r9eKn0mSwRPP-rpeixho7kigbj70f7taXiQQJrVgwSaPms1uzyYx-7szdI_t9DZ6EhQjb3rIjGOGAxHBpipD6lj8HbI9_1muHI0uJjGUO_yw0PMWWgfFjqyLOc7kZXgTH6wi41sLtGsHnsaaghneUjKSELuHMMaUmv-adx4XnVA3RI4voDCKSOszG9LqY4aXHGucvZgJQD_H7NS3Amtj85cIvH2cQwZOVlBcqvROgRktyMYVX_MhKr4yrV6ZslhqyHbARWB4VAd5A.jpg",
+      "posted_at": "2027-01-01T13:57:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-01T14:01:22.708Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T14:01:25.718Z",
+          "price": 940.83
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Oral-B Şarjlı Diş Fırçası Yedek Başlığı Cross Action…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101165958-b45973e6",
+      "price": 532,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101165958-b45973e6-k.jpg",
+      "posted_at": "2027-01-01T16:59:58+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T14:01:14.653Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T14:01:25.717Z",
+          "price": 532
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Raffaello çikolata kutusu 150 gr",
@@ -1085,14 +1119,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T11:30:59.295Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T11:30:59.295Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T11:35:38.879Z",
           "price": 442
         },
@@ -1322,6 +1348,14 @@
         },
         {
           "at": "2027-01-01T13:56:24.552Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T14:01:25.718Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T14:01:25.718Z",
           "price": 417
         }
       ]
@@ -3639,40 +3673,6 @@
           "price": 351
         }
       ]
-    },
-    {
-      "store": "Trendyol",
-      "title": "hummel PATRICK Unisex Gri Spor Ayakkabı & Sneaker",
-      "url": "https://yakaladin.com/firsat.php?id=20261230125459-16efdf53",
-      "price": 351,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230125459-16efdf53-k.jpg",
-      "posted_at": "2026-12-30T12:55:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:01:04.398Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:01:14.814Z",
-          "price": 351
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kişisel Bakım Ürünlerinde Sepet İndirimi ve…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230125229-58d181c2",
-      "price": 950,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230125229-58d181c2-k.jpg",
-      "posted_at": "2026-12-30T12:52:29+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T10:01:04.398Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T10:01:14.814Z",
-          "price": 950
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:56:18.215Z"
+      "added_at": "2027-01-01T14:01:19.395Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:56:18.215Z"
+      "added_at": "2027-01-01T14:01:19.395Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:56:18.215Z"
+      "added_at": "2027-01-01T14:01:19.395Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T13:56:18.215Z"
+      "added_at": "2027-01-01T14:01:19.395Z"
     }
   ]
 }
