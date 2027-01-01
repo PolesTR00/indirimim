@@ -1,6 +1,35 @@
 {
-  "updated_at": "2027-01-01T11:45:49.618Z",
+  "updated_at": "2027-01-01T11:51:13.398Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi MVJNS Logo Baskılı Fermuarlı Kapüşonlu Siyah…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101144737-75a848ef",
+      "price": 639,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101144737-75a848ef-k.jpg",
+      "posted_at": "2027-01-01T14:47:37+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T11:51:02.950Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-01T11:51:13.393Z",
+          "price": 639
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Mavi Pantolonlarda HAVALI200 Kodu 800 TL ve Üzerine…",
+      "url": "https://yakaladin.com/firsat.php?id=20270101144634-59414751",
+      "price": null,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270101144634-59414751-k.jpg",
+      "posted_at": "2027-01-01T14:46:34+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-01T11:51:02.950Z",
+      "coupon": null,
+      "history": []
+    },
     {
       "store": "Amazon",
       "title": "Razer Pro Glide",
@@ -942,14 +971,6 @@
       },
       "history": [
         {
-          "at": "2027-01-01T09:25:41.219Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-01T09:25:41.219Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-01T09:31:17.519Z",
           "price": 442
         },
@@ -1179,6 +1200,14 @@
         },
         {
           "at": "2027-01-01T11:45:49.610Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-01T11:51:13.393Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-01T11:51:13.393Z",
           "price": 417
         }
       ]
@@ -3649,40 +3678,6 @@
           "price": 551
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Karaca Çaysever Robotea Pro Connect 4 in 1 Konuşan Cam…",
-      "url": "https://www.amazon.com.tr/dp/B0BZJKX3CZ?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 5601.64,
-      "image_url": "https://cdn4.telesco.pe/file/JSatSiz1QxFhSjLaCOoE-t-V7hAhQRbs-fiHBAcq9SxvTOJg5P6oXEhsrcfasZhECwNGaGAguCvcZRWPt7N-r_s2uhhPVJFsL3C5ZgJJvqFLmckHW0MlHfqTSycknYNNrT7kdOc03_4tCTw8IhlToUqMpvGbEt72jq2-Q4uxBvAvi-3wu7x4rQIdoy6qkdhgR3mNbJMW-dx8ndgnKW7P8QflijOwkrcWNrG9i2KzkFZJowMwBultciudfWSj2J82N7hh4iWwJ3H9f2vTVicfwm8pHtht73QglSg_JF55sQBWNcGg8XkYFGB_MbQo6nkpOlHgSRwixKXTNODQ4uyLww.jpg",
-      "posted_at": "2026-12-30T08:19:54+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T08:20:46.200Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T08:20:49.208Z",
-          "price": 5601.64
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Earfun Earbuds Air Life Bluetooth Kulakiçi Kulaklık",
-      "url": "https://yakaladin.com/firsat.php?id=20261230105416-322907d8",
-      "price": 459,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230105416-322907d8-k.jpg",
-      "posted_at": "2026-12-30T10:54:16+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T07:55:33.781Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T07:55:43.781Z",
-          "price": 459
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3716,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:45:43.280Z"
+      "added_at": "2027-01-01T11:51:07.068Z"
     },
     {
       "store": "amazonozel",
@@ -3724,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:45:43.280Z"
+      "added_at": "2027-01-01T11:51:07.068Z"
     },
     {
       "store": "Hepsiburada",
@@ -3740,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:45:43.280Z"
+      "added_at": "2027-01-01T11:51:07.068Z"
     },
     {
       "store": "amazonozel",
@@ -3748,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-01T11:45:43.280Z"
+      "added_at": "2027-01-01T11:51:07.068Z"
     }
   ]
 }
