@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:15:47.844Z",
+  "updated_at": "2027-01-02T18:20:49.240Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2509,14 +2509,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T15:50:49.309Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T15:50:49.309Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T15:55:38.496Z",
           "price": 442
         },
@@ -2746,6 +2738,14 @@
         },
         {
           "at": "2027-01-02T18:15:47.837Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T18:20:49.232Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T18:20:49.233Z",
           "price": 417
         }
       ]
@@ -3522,23 +3522,6 @@
           "price": 12999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch EasyGrassCut 18V-230 akülü çim biçme makinesi",
-      "url": "https://www.amazon.com.tr/dp/B09LM6WK5M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2800,
-      "image_url": "https://cdn4.telesco.pe/file/TZQgnaQ7dGcUpgf5f1avg6E_gWxPFhALIQdCFxIkKX_KZNe_SuZtfQlcLvkFvC6EvO6-GEvKvHUbbHGy79qOIAWdkiPjm3_DY0-Uz4rCuDT40bQ8g-b25q9fHDz4Cf7-TE53Vrw7etG6r9jC50TT99ejsisw3F8fedShpBgmh3XUcSPY3Y7rw09-hueu16apkeuxwn8Qaf7aSWTnzcC6Jg4N8i92XzcJVD17W8zDYnUBkR9awt7nWOhehHrbUGDPDX78Gix53o4zLjFz2eNyY0MEcXPU-NsNeCr3AnkrpCdJm5iSmAQ00W9ClaX_YgyG8GH7H1SUIklmiFi2e03jRw.jpg",
-      "posted_at": "2026-12-30T18:11:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T18:15:55.525Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T18:15:58.540Z",
-          "price": 2800
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3556,7 +3539,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:15:41.551Z"
+      "added_at": "2027-01-02T18:20:43.001Z"
     },
     {
       "store": "amazonozel",
@@ -3564,7 +3547,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:15:41.551Z"
+      "added_at": "2027-01-02T18:20:43.001Z"
     },
     {
       "store": "Hepsiburada",
@@ -3580,7 +3563,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:15:41.551Z"
+      "added_at": "2027-01-02T18:20:43.001Z"
     },
     {
       "store": "amazonozel",
@@ -3588,7 +3571,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:15:41.551Z"
+      "added_at": "2027-01-02T18:20:43.001Z"
     }
   ]
 }
