@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:55:38.955Z",
+  "updated_at": "2027-01-02T17:01:13.395Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -2441,14 +2441,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T14:35:39.125Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T14:35:39.125Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T14:38:23.222Z",
           "price": 442
         },
@@ -2678,6 +2670,14 @@
         },
         {
           "at": "2027-01-02T16:55:38.950Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T17:01:13.387Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T17:01:13.387Z",
           "price": 417
         }
       ]
@@ -3582,40 +3582,6 @@
           "price": 1
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "HIKSEMI HS-USB-E327C 32G U3 Silver Flash Bellek",
-      "url": "https://www.amazon.com.tr/dp/B0CY2QCVKD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 369,
-      "image_url": "https://cdn4.telesco.pe/file/otHJbq0Jto4RaJBHbQUYI9dNzPc-ozu-2VSylSlT-NSINmkXfVPKOR467ZcpxFUoE2PkZsB98PCjUw3knDl_5J8lc70ArL9RoVPsTwF4DwLUdn-U4_0F3Ak6T8g5GciZ474uxZIKUsJROwOc8hlWhSSqBijx0lSVap4vkoGIUwzb39PU9AS1TMi5tGfM2V_uBvzSKvE2jm6H0tKbHw4FavvvCo_xBY3nZ4QBSarkw-bTNOcwhm3srJeZB-o-hOlCoflGbpKTvx6pMN6fnbhpTkzgc8WlRk3ETGoB3qzXS4cezksDPkpsicv_5QtlFzPSDcjqYkCl_AnobGrgEr5lfg.jpg",
-      "posted_at": "2026-12-30T16:56:12+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T17:01:10.705Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T17:01:13.712Z",
-          "price": 369
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lipton Ice Tea Şeftali Aromalı Soğuk Çay Pet 4 x 1 L",
-      "url": "https://www.amazon.com.tr/dp/B08Q9CGBCS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 169.9,
-      "image_url": "https://cdn4.telesco.pe/file/Gb6MMf1XV40a-j_pbsCphqD61Xy_Xh-891DjmAgSShcXpEcjCjc9VAvmoZSwxgzaRz1I0TlmNYTUYF9S65um4yzi_-bmWe4j4WF4bt3lWpk3J2k7W6gko3KMaBdSr_UHXkgXm9w2_xuLI8IzwOZ7W3KCblDrRLBJPraS4A8uq25p_PAP6x1wnkrNjXqypqQHw0RpAH-4VYZolLUbzvXHjgNQIMs8FAIEfpmWcPCK-jeEOrPnAYVHEWGnQ84_DNBVtAuE3J7bwrb4wz0j0sW_JWA0W7HvGGNIsbyK2OBC0cD2gHzSgBEX_AwWaKGa7rcUMZYQQ5OSTXSXcHyW2-n3_Q.jpg",
-      "posted_at": "2026-12-30T16:50:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T16:55:45.406Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T16:55:48.420Z",
-          "price": 169.9
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3633,7 +3599,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:55:32.714Z"
+      "added_at": "2027-01-02T17:01:07.145Z"
     },
     {
       "store": "amazonozel",
@@ -3641,7 +3607,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:55:32.714Z"
+      "added_at": "2027-01-02T17:01:07.145Z"
     },
     {
       "store": "Hepsiburada",
@@ -3657,7 +3623,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:55:32.714Z"
+      "added_at": "2027-01-02T17:01:07.145Z"
     },
     {
       "store": "amazonozel",
@@ -3665,7 +3631,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:55:32.714Z"
+      "added_at": "2027-01-02T17:01:07.145Z"
     }
   ]
 }
