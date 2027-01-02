@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:20:47.806Z",
+  "updated_at": "2027-01-02T16:25:37.718Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2424,14 +2424,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T14:01:09.954Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T14:01:09.954Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T14:05:40.418Z",
           "price": 442
         },
@@ -2661,6 +2653,14 @@
         },
         {
           "at": "2027-01-02T16:20:47.800Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T16:25:37.712Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T16:25:37.712Z",
           "price": 417
         }
       ]
@@ -3616,52 +3616,6 @@
           "price": 56.7
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mert Helva Bayram Mert Şeker İlavesiz Kakaolu Helva",
-      "url": "https://yakaladin.com/firsat.php?id=20261230192440-4641f64c",
-      "price": 176,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230192440-4641f64c-k.jpg",
-      "posted_at": "2026-12-30T19:24:40+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T16:25:27.263Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T16:25:37.450Z",
-          "price": 176
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Kb Köyceğiz Yöresel Köyceğiz Cevizi 2kg",
-      "url": "https://yakaladin.com/firsat.php?id=20261230192225-f2e67af4",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230192225-f2e67af4-k.jpg",
-      "posted_at": "2026-12-30T19:22:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T16:25:27.263Z",
-      "coupon": null,
-      "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Xiaomi TV A Pro 75 2026 75 İnç 189 cm 4K UHD QLED…",
-      "url": "https://www.amazon.com.tr/dp/B0H5K3JM9D?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 40499,
-      "image_url": "https://cdn4.telesco.pe/file/vf2ck59tARcrQPFXl-A3WaI7tE4Wm1Db5ftVBgce7Wo9iLZv4f7BLJaGFyuv7kU7EV74cfsz8m8v6M2t9wAlI_fazbG7gtZ0vnWdc_yywctSZL5WXpMU3ODBz4v8r-CiqeyH6Upgmh67Ruf9Ae0492Won3LJYKINsuidmJ2vMJFoqiTGzIB8KBK2sGf3WyJjSEDELIUo3T-u5DWhxRW0gN4o9fGnRtREmP6FmbPxza4SqZ8DyMIKfnz7uViGz2zoeIzKYQVuMkKPA2uie9JQCznWPturL5Zfy5gnX-qFuCYaDZRH24sWmvjAQMFsM106FO_qjAkhUxiO2QsHg2z1uw.jpg",
-      "posted_at": "2026-12-30T16:16:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T16:20:55.433Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T16:20:58.447Z",
-          "price": 40499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3679,7 +3633,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:20:41.566Z"
+      "added_at": "2027-01-02T16:25:31.484Z"
     },
     {
       "store": "amazonozel",
@@ -3687,7 +3641,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:20:41.566Z"
+      "added_at": "2027-01-02T16:25:31.484Z"
     },
     {
       "store": "Hepsiburada",
@@ -3703,7 +3657,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:20:41.566Z"
+      "added_at": "2027-01-02T16:25:31.484Z"
     },
     {
       "store": "amazonozel",
@@ -3711,7 +3665,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:20:41.566Z"
+      "added_at": "2027-01-02T16:25:31.484Z"
     }
   ]
 }
