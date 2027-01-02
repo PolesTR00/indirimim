@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T11:35:46.311Z",
+  "updated_at": "2027-01-02T11:41:04.989Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Sleepy Bio Natural Premium Plus Airbag Comfort Avantaj…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102143904-1333d92f",
+      "price": 393,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102143904-1333d92f-k.jpg",
+      "posted_at": "2027-01-02T14:39:05+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T11:40:54.556Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T11:41:04.984Z",
+          "price": 393
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "OGX Kırılma Karşıtı Keratin Oil Saç Bakım Kremi 385 ml",
@@ -1873,14 +1890,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T09:10:47.343Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T09:10:47.343Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T09:15:53.517Z",
           "price": 442
         },
@@ -2110,6 +2119,14 @@
         },
         {
           "at": "2027-01-02T11:35:46.303Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T11:41:04.984Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T11:41:04.984Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 499
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Gökyüzü Işığı Profesyonel Çizim ve Boyama Için Keçeli…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230161443-e9531682",
-      "price": 370,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230161443-e9531682-k.jpg",
-      "posted_at": "2026-12-30T16:14:43+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T13:15:44.930Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:15:55.247Z",
-          "price": 370
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:35:39.994Z"
+      "added_at": "2027-01-02T11:40:58.669Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:35:39.994Z"
+      "added_at": "2027-01-02T11:40:58.669Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:35:39.994Z"
+      "added_at": "2027-01-02T11:40:58.669Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:35:39.994Z"
+      "added_at": "2027-01-02T11:40:58.669Z"
     }
   ]
 }
