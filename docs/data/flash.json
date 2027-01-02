@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T10:55:40.288Z",
+  "updated_at": "2027-01-02T11:01:15.061Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "OGX Kırılma Karşıtı Keratin Oil Saç Bakım Kremi 385 ml",
+      "url": "https://www.amazon.com.tr/dp/B01JGRBJV6?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 277.5,
+      "image_url": "https://cdn4.telesco.pe/file/K81fYtBdp_L__6s5Lj4koryE2bKiX6LlWeILzpCTnKC9ENMncQgtA1xt8cdiIgtQjUYYZVr9DI8YukiUn58knSXAyWwDZjQ5bremZYFdxU2eQTnrD7TFtEHBesyGNQNt1A91DctVVbU21TXM39bk9nIqjufRtEKaj9ym8ilhc__keYK4TvkWCPfHncKajVCiGJMn7AQJIb5dqzW5etE3iUNq87zDNMWpTREEf-9oIkspl4KXkP_pPIE0_NeC1ie4E1e3ijrlMu-a_Uyhl57JlVzs0aSsyEB298MiNUyNEkXyI32Kg1s8yAeMXIolkvSR4H80eOzdiCKHcwGBrORorA.jpg",
+      "posted_at": "2027-01-02T10:57:24+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T11:01:12.044Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T11:01:15.055Z",
+          "price": 277.5
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Collagen Forte Platinum Glukozamin Sülfat İçeren…",
@@ -1856,14 +1873,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T08:31:12.117Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T08:31:12.117Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T08:35:38.369Z",
           "price": 442
         },
@@ -2093,6 +2102,14 @@
         },
         {
           "at": "2027-01-02T10:55:40.280Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T11:01:15.055Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T11:01:15.055Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 370
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple iPhone 18 Pro",
-      "url": "https://www.amazon.com.tr/dp/B0HJB3BTD5?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 105646,
-      "image_url": "https://cdn4.telesco.pe/file/TSP5sfUdkunX56h9BgvJ13_MnNP6SaRQcyo2DyG58U0jFUwUvCv_Ct0mppOjSjA3xfxvJLsQDpHsUSR2488YN1QubzOCNOeza9shb9lfb7YTz2F6_vcz-qPIaglFGNqa-Dbzjqolv8z4vnyQbCTUdC73HTI3Vj_bMxqcFwMvske-irl8SY0Mnn9Pxske2V7pecLE6VNWzfd-vR6_Ly3aZrLjHIpmacxhTS6qDb2HCi4IITcNevnhTT3DDO8JWgB4nBDT-8i3tSlUTaNpSaczqcGGH6IQ_ecr_3VU8WHu3QoastLXc8IUDq2N7cRxSYQqKhvYR3ENLxwOUI61-iwlHg.jpg",
-      "posted_at": "2026-12-30T13:06:44+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:10:53.603Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:10:56.616Z",
-          "price": 105646
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:55:34.049Z"
+      "added_at": "2027-01-02T11:01:08.760Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:55:34.049Z"
+      "added_at": "2027-01-02T11:01:08.760Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:55:34.049Z"
+      "added_at": "2027-01-02T11:01:08.760Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:55:34.049Z"
+      "added_at": "2027-01-02T11:01:08.760Z"
     }
   ]
 }
