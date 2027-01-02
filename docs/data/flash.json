@@ -1,6 +1,26 @@
 {
-  "updated_at": "2027-01-02T08:41:10.923Z",
+  "updated_at": "2027-01-02T08:45:47.062Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Robeve Auhma AMF14 Ultrasonik Diş Temizleme Cihazı…",
+      "url": "https://app.hb.biz/Wgy8DpdUBeWg",
+      "price": 494,
+      "image_url": "https://cdn4.telesco.pe/file/dWZkGmESbkNCikPOUIsBZoh23JjVf9jSQ0NV-1ZzLLiOfFCPQ1zENBuVaU5hgPzAfAs1NxMMubrx-ArK_57ktTzqVNoTNLFdllAzWh9ncp_IebjGGq6YNqx3R6rE7jDihqgAppdSkUhjTBWhb3fmt6mtC-1SGMz11WdK_FmLvGhj_JcCDeEKZ7hd24J7825dH_DF8w2FXMqkFwWNJhSgPyOpacQghETJoPMOos1diUz21JqJU7wCcuRhg-Hb81IL5XR5KDmHfFHkuRMFJCFec8z6hYfsstdB4JYVJ2mQcvHQuAjrN8qqnO-i4770lC-7jxxF4h6_NzMvTVprwFtqtQ.jpg",
+      "posted_at": "2027-01-02T08:42:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2027-01-02T08:45:40.788Z",
+      "coupon": {
+        "code": "CARE100",
+        "text": "sepette kullanın."
+      },
+      "history": [
+        {
+          "at": "2027-01-02T08:45:47.054Z",
+          "price": 494
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "N11 HALA AKTİF OLAN KUPONLAR",
@@ -1581,14 +1601,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T06:20:46.450Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T06:20:46.450Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T06:25:39.135Z",
           "price": 442
         },
@@ -1818,6 +1830,14 @@
         },
         {
           "at": "2027-01-02T08:41:10.917Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T08:45:47.054Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T08:45:47.054Z",
           "price": 417
         }
       ]
@@ -3661,23 +3681,6 @@
           "price": 66
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Bosch GBH 18V-22 X Akülü Kırıcı-Delici",
-      "url": "https://www.amazon.com.tr/dp/B0F4DZX27Y?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 20900,
-      "image_url": "https://cdn4.telesco.pe/file/uawDs1ySQV5oVxRNp7mSHERdiSgZ-54sX_E9m_Fql_3Cp4sqlmmntKj2V1_hjwCVab7zh7V8MOxjMk_WyDCABorvA7eB6JnYXGGLxLgCEG7mhcl8YYYPCqJTVQ3raMunuv50uQWhzfLwJlhJrfgEcKOqzA7Q_OnSMuJwtINSrk4dapeTiGw0vDvhgo7UMD7xaoCjaQGCmDJ8JnuHVt3xjpz8o79vc5nwtAf2zn4xTIchdK9gj5CIMq-OZLiy7_FTboWOY5giFYfVgR1bA4fj5aRGhfew5wt94PiiW2iXMrhymxGej1xMCknX1tRayZIohOjIRw-sXUNxjmVqkGwBdA.jpg",
-      "posted_at": "2026-12-30T11:41:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:45:49.176Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:45:52.188Z",
-          "price": 20900
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3714,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T08:41:04.610Z"
+      "added_at": "2027-01-02T08:45:40.788Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3722,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T08:41:04.610Z"
+      "added_at": "2027-01-02T08:45:40.788Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T08:41:04.610Z"
+      "added_at": "2027-01-02T08:45:40.788Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3746,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T08:41:04.610Z"
+      "added_at": "2027-01-02T08:45:40.788Z"
     }
   ]
 }
