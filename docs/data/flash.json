@@ -1,6 +1,57 @@
 {
-  "updated_at": "2027-01-02T13:25:39.635Z",
+  "updated_at": "2027-01-02T13:30:57.792Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Editions McLaren Mastercard F1 Team Lando Norris…",
+      "url": "https://www.amazon.com.tr/dp/B0FPXFT73X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2862.56,
+      "image_url": "https://cdn4.telesco.pe/file/mrh4f8gvQvZfq9AEgXy8lzBt1EQ4zoY72GcvHwX3MqiUVzf8g2PxglMxtfHh8qQBWUaDsP9A7PliAGKsUyeQzHXbKA08X7la6EbagFLF1I5DNcWzJPiIPUhtjw50jOcFw0BwbBLiip_374DWLWj3SHdMHs_4dsF_RbjbYnZTOqjZPzwZIlZ2DzGr8AsgkKeGySvZAebeHF2cXns3xQB1XHGn3OI6Sdejl8vyU17lLWS-UaOrgOy9LOacxYOI6MqI8_B_jV663QUHBHR_NrRmnTLej5wRiWm6_YTrKOezz4KjgArT6GvdTlXdZPy6J-cgg1i4SIyTvVTXRY_NvNWbGA.jpg",
+      "posted_at": "2027-01-02T13:26:43+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T13:30:54.778Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T13:30:57.788Z",
+          "price": 2862.56
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "PHILIPS 5000 Serisi Buharlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B008VQ1BSA?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
+      "price": 1357.32,
+      "image_url": "https://cdn4.telesco.pe/file/pmV4pkB15yTN8PY-bGrxCDcdxnra0l0un6Q8hW-6WVFrlTyPgzJhV2VW5vAxK2VHlAVU3TgDod0nrVgrb0C3-bQF4iyEpr72keemZ28Syhaa663sEJys7155OV4eTh5etmrstTCH8u8yYG3K1Zv4l30CJKto1rrC_IKQqmpIy1DcwPwYhjC-Lvwpe7WUtMfD-IRPV2U7qh6CNtpiloIIlAFnfXYd9tefUWmoz3l4AUbokW8EvXihCRfnNNT2ZYp32kRjyauhNARU7iUvJSn7R1msOjPjaHdmKKtr3y2na1ykfFQfb-LEbTDsIxyiJBaQJZdVQwW-tHCe2RoW0ARtbA.jpg",
+      "posted_at": "2027-01-02T13:29:40+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T13:30:54.778Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T13:30:57.788Z",
+          "price": 1357.32
+        }
+      ]
+    },
+    {
+      "store": "N11",
+      "title": "Hummel Henric Beyaz Koşu Ayakkabısı Beyaz1",
+      "url": "https://sl.n11.com/n/vFisfRK",
+      "price": 499,
+      "image_url": "https://cdn4.telesco.pe/file/Wivrc_c-N2FXFKUeqglAEzpMFGoZvOHkIcXy5dP7UBBshg75CFXe9mPbqZOqFIWmjOIXgXaU0y-WhZlMuNQtESVn3moNr00Z9VYuUhBFAvwlfhN9ANkhBEgZvW9ZyciQatD5rWLIHilAuGbFHHSbUW1_tyEhEBhpqF_y83_VAAQTizlCf3P18ht0Q3K8hyswRqJ9wPEaj57TnYL4rMbVLsIYWpQppBQEakvAH35dhzDIeo4io-p4ahaaO7JygM9xC8jBxGFUkKLHTtU1f8Q7S4wNFvZLrAL25bJ1QDj_JxuXimC5KStWQdDN19QF0OPAVANeCeYd3gEDotdJv4U33A.jpg",
+      "posted_at": "2026-12-30T14:37:53+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2027-01-02T13:30:51.561Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T13:30:57.788Z",
+          "price": 499
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kiperin D3K2",
@@ -2271,14 +2322,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T11:01:15.055Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T11:01:15.055Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T11:05:44.455Z",
           "price": 442
         },
@@ -2508,6 +2551,14 @@
         },
         {
           "at": "2027-01-02T13:25:39.630Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T13:30:57.788Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T13:30:57.788Z",
           "price": 417
         }
       ]
@@ -3651,57 +3702,6 @@
           "price": 87.68
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé Nesfit Tam Tahıllı Karışık Meyveli Mısır Gevreği",
-      "url": "https://www.amazon.com.tr/dp/B00VE3DUOU?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 134.18,
-      "image_url": "https://cdn4.telesco.pe/file/RuPi-UYqXvmKSos9ZM8kl9-rM2DxaCZFSxvJhihfUai5KBZa-zwbjx0GabMIp7FT5tpSfT8Jr8PqOn89dNXz6d7a4BrDgIDBliz8xEPwBno6x2f21ciQLNUtuN8anhFI0wUoCPWHo0jNauinJn9HPJ7DKcM2mz_Anz5tkwzLilbaNY1hxoFl2LbBUYF6Pw0-E7cxEBHDbSkzAdGYJDW89yAwbzdLNF7quXdlEjLnpR-dGi0OKbGPK6hwnVdki2J1PjCWO2BVLjBiIlpMqYvD3c43QYoQvbABVyJIx5XS-S4_mWcYjT9CBSYXheQE--NG6Cm4W0XdYdmuuQeaTS_PBQ.jpg",
-      "posted_at": "2026-12-30T14:59:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T15:01:45.946Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T15:01:48.959Z",
-          "price": 134.18
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Hummel Gregor Kadın Koşu Ayakkabısı Çok Renkli",
-      "url": "https://sl.n11.com/n/vFiuNGn",
-      "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/J9R_Xvr0ncpciEvsj-l1ED0xTm8-i2jhsAyQNSzsrD01w-JC4X2MkkV-mmmFfG2j9lU6XY1BeDvr8o7eQrQC9vw5rB_DPzTRjVJeaBEL3tHS2PLPbpLEDVKlINEYnggx4i_iCL1ZUHlm-oqharZ7iXxGRu4zMYcUsp5IP2UM8WNX854WOJzlIzVd3eXwkzYCkqIGFkOAkIU6bLUzCqlpLiIGspIW58iNt_rlVtxohk7fh8KOw2SsHuLGObPdReFRbzrKN1qStKu8AJ2noL7ZVKbawvmjVYqMqtOvfek0RfWZ6cf03aanFWiBdIBnqBozo_-7NYK4m2wexqLPXIERKQ.jpg",
-      "posted_at": "2026-12-30T14:47:49+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T14:50:50.318Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T14:50:53.331Z",
-          "price": 499
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Jacobs Café Espresso Çekirdek Kahve 500 gram x 2 Adet",
-      "url": "https://app.hb.biz/X8VyAlAMsHJd",
-      "price": 738.65,
-      "image_url": "https://cdn4.telesco.pe/file/C9E642OmG7VuJ67QSyPd_Pie6w5AfxvtF1BerdDDdG-A6mIpNhmHks0cm8PIJH-Bl7NJ-cnvUbR5coNLK4BEc0lltbbJGl_hqVRRatb2lnFJYA78Css1NVtn7a5GL2fjXBP5z-9ujQXFHca3zjwoAhzxNOe_mV3T0q4L_0mJ9RsrEEAstNuGKbIsIn91CUtTFkbakAVQsx3EAUKvT3k7D_eSgRHCWj5U2DtzY_rax33nr0PQ_H8UlMKKO5LYnIkcF5LC6c6QE0P9_i0-gYYOWJSTZihM6y3745td3-PQ6Nv8LT3_SFIvOKHnzcRoVBFHmh4NekUhRticmmGd1JoZYA.jpg",
-      "posted_at": "2026-12-30T14:49:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T14:50:50.318Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T14:50:53.331Z",
-          "price": 738.65
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3727,7 +3727,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:25:33.360Z"
+      "added_at": "2027-01-02T13:30:51.561Z"
     },
     {
       "store": "amazonozel",
@@ -3735,7 +3735,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:25:33.360Z"
+      "added_at": "2027-01-02T13:30:51.561Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3751,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:25:33.360Z"
+      "added_at": "2027-01-02T13:30:51.561Z"
     },
     {
       "store": "amazonozel",
@@ -3759,7 +3759,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:25:33.360Z"
+      "added_at": "2027-01-02T13:30:51.561Z"
     }
   ]
 }
