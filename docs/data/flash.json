@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:50:46.519Z",
+  "updated_at": "2027-01-02T18:55:40.366Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -1189,7 +1189,7 @@
       "title": "Listerine Cool Mint Ağız Bakım Suyu",
       "url": "https://www.amazon.com.tr/dp/B088HB2TK5?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 179,
-      "image_url": "https://cdn4.telesco.pe/file/QQB-tuGQAtVWb5PxgE-HjZ5xXGBMyun0DRZznH9klh2dqtcQxbcwduc-RkIAdfQy4B4GRavqxsy1_wfhd5WwXgKL-h6-MUYKB00cd3Our09OevFkQazJuofkvlEY1vtqlnSNbVuaySDfx9YnmO2LClGWayLe9jQFlBuYoi9_JQqOKfJL44BZB_jxtWicg-xs3KnyxcpRgS7FOP_gzRNXW_Z5wEUFoLFpSSeDVLg8aRmujfT8ArfSHYHTRX1lug_MFFdhHV7VnT5bz2i1OB-_TVsI82IfYDhdNgC-w1ETqXyE7qLyx1XPFlOX3YhlCcaD3YonnBEGlxygULLWnWAwyw.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/Q2nykhiAZPfd8KQSGveFWBaGK31xu72LaaEBewRqvoM1VWSxF73Wdvjw4WDZjzIEHsXHzamuSKc3AVEsD_-WoxGLv9-WUajpfSVohCGD1FoG9OcaWI1-kA-bPPFLbJ3c8IsiNtKXgYoJGho5xh7leGbgbJzT4KX_llAKL29htviZyjePdGYBJwBDUS1Epk33PIisnnUjgFlJNF-SPvGwluMJn3VaWaqJ5xdYnsYQoVOL_tCuUTnb13KPLp-ZnQHkro_FWxCRrpGkAEZ1jbt0nu4sjUHQ3mnZoadCxqSpT9ZT4Wgz4LFdm9KHLaFIXMmlr604li7OOX43-JWO7tWHsA.jpg",
       "posted_at": "2027-01-01T19:10:15+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2027-01-01T19:15:46.595Z",
@@ -2560,14 +2560,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T16:25:37.712Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T16:25:37.712Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T16:31:00.346Z",
           "price": 442
         },
@@ -2797,6 +2789,14 @@
         },
         {
           "at": "2027-01-02T18:50:46.511Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T18:55:40.360Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T18:55:40.360Z",
           "price": 417
         }
       ]
@@ -3505,40 +3505,6 @@
           "price": 4999
         }
       ]
-    },
-    {
-      "store": "N11",
-      "title": "Philips 65PQS8501/62 65\" 4K UHD Smart TV QLED TV",
-      "url": "https://sl.n11.com/n/vFjuory",
-      "price": 39000,
-      "image_url": "https://cdn4.telesco.pe/file/dauEGvt3ZjbnADAdEI3FMlrUjOrdeRD_G_ClM6Jp_pdnjqxz75n-6jf57UaUO-5d6X3BXFRTVUw1HEhqW5g_LRypw8k_qmnJQVrYJu5nTBl3zmbcHQzmFMVXE7iH7FNyigoQ-ZaXbCUCaSKfm3bYhlA_2tKCjySIiPyLA6j_TgvBRDM_I8bovYaE0pnoNt0Kp9WgltGEu8gj9Plv2OiKBfcBD_lbcN3-aEmM3J5oMux1z-mq6u8Eo34nWstAU4R9GQ_rjQBlJrsMRXgf4g4J9RjJnERLYKfO6pF8WTFfs5vI-g3hWfhIPYKwDn_aJDzj19bU1bGpCmSaqKgfQ7hbIQ.jpg",
-      "posted_at": "2026-12-30T18:52:25+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T18:55:39.375Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T18:55:42.386Z",
-          "price": 39000
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Philips 65OLED760/12 65\" Ambilight OLED TV",
-      "url": "https://sl.n11.com/n/vFjustJ",
-      "price": 62400,
-      "image_url": "https://cdn4.telesco.pe/file/IxWEeXxwpVe9Q8Y9HvvsKqKsB_QSxji-SWutpwy0XJ-JsfxzgTV4r_hzEJAtiwlB05966DKfEngt1ueX3jcykD0nWMuS3NlSc5tyvZMlobF0In2otXUga7dZlrI5Ifu-UDsZyevpssVdU3xKYguAfTiS4b_ca3IrYX6z74yvYsvBkTj6pmjKvwA1hs6xZzC3aeJT0DfdLnfdL2kh19gv9JOniFjBU-yDQVI0FvI0ACRg52E8-74256c7Q8pij6t3Z2GBrpCmF9mj8EvkcBKX7jkeOIsSBfm7zT8RK66siCP7gowJYzfFq1421sOBbdp9NLTsc83jSY5-KTtkb6bdAg.jpg",
-      "posted_at": "2026-12-30T18:52:41+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T18:55:39.375Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T18:55:42.386Z",
-          "price": 62400
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3556,7 +3522,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:50:40.263Z"
+      "added_at": "2027-01-02T18:55:34.101Z"
     },
     {
       "store": "amazonozel",
@@ -3564,7 +3530,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:50:40.263Z"
+      "added_at": "2027-01-02T18:55:34.101Z"
     },
     {
       "store": "Hepsiburada",
@@ -3580,7 +3546,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:50:40.263Z"
+      "added_at": "2027-01-02T18:55:34.101Z"
     },
     {
       "store": "amazonozel",
@@ -3588,7 +3554,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:50:40.263Z"
+      "added_at": "2027-01-02T18:55:34.101Z"
     }
   ]
 }
