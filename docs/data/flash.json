@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T13:35:43.015Z",
+  "updated_at": "2027-01-02T13:40:48.994Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Puma Phase Ii Erkek Sırt Çantası",
+      "url": "https://yakaladin.com/firsat.php?id=20270102163645-a159f855",
+      "price": 659,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102163645-a159f855-k.jpg",
+      "posted_at": "2027-01-02T16:36:46+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T13:40:38.653Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T13:40:48.987Z",
+          "price": 659
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Philips 6000 Serisi XC6453/10 Şarjlı Dikey Süpürge",
@@ -2339,14 +2356,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T11:10:47.834Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T11:10:47.834Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T11:15:49.042Z",
           "price": 442
         },
@@ -2576,6 +2585,14 @@
         },
         {
           "at": "2027-01-02T13:35:43.008Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T13:40:48.987Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T13:40:48.987Z",
           "price": 417
         }
       ]
@@ -3685,23 +3702,6 @@
           "price": 2
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Nestlé 1927 Çifte Kavrulmuş Fındıklı Gofret",
-      "url": "https://www.amazon.com.tr/dp/B0BYDKQ3DS?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 224.17,
-      "image_url": "https://cdn4.telesco.pe/file/cgcZ27V_nT7iHRrskxlCl6Zm9Azukh9w6i5MGEaJXk7Y2h00n4RdJxJRO6Br1O1ELKfjMwxIaFtoGHEerWgEtVk0W9vaFgcaFoPGH0wDEPhRV95z1urakVk_udxLU5L_Ycbjlk8r5yKFYh-85KGQw6wkWOy9jldjQCR1uSF4uG5MWQEULNtibyAsS0zfrKZcnohXhXfvpPFyJ0iHO0J2eU-km8vk0XQRD1Nuz0cKzYKP1fLlFtHBWWhG73jQjpVyeWxnl8-eC8nFwpUMBHeWbN8EO9AYe3KJZTkTjzCOJ5SQLAaycC7nCZrvqo-SxDQhp8nr5qmYlIwD0ldQVYxliQ.jpg",
-      "posted_at": "2026-12-30T14:58:28+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T15:01:45.946Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T15:01:48.959Z",
-          "price": 224.17
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3727,7 +3727,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:35:36.697Z"
+      "added_at": "2027-01-02T13:40:42.677Z"
     },
     {
       "store": "amazonozel",
@@ -3735,7 +3735,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:35:36.697Z"
+      "added_at": "2027-01-02T13:40:42.677Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3751,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:35:36.697Z"
+      "added_at": "2027-01-02T13:40:42.677Z"
     },
     {
       "store": "amazonozel",
@@ -3759,7 +3759,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:35:36.697Z"
+      "added_at": "2027-01-02T13:40:42.677Z"
     }
   ]
 }
