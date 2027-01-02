@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:15:47.642Z",
+  "updated_at": "2027-01-02T19:20:51.263Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -2560,14 +2560,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T16:50:50.310Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T16:50:50.310Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T16:55:38.950Z",
           "price": 442
         },
@@ -2797,6 +2789,14 @@
         },
         {
           "at": "2027-01-02T19:15:47.634Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T19:20:51.257Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T19:20:51.257Z",
           "price": 417
         }
       ]
@@ -3505,7 +3505,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:15:41.396Z"
+      "added_at": "2027-01-02T19:20:44.976Z"
     },
     {
       "store": "amazonozel",
@@ -3513,7 +3513,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:15:41.396Z"
+      "added_at": "2027-01-02T19:20:44.976Z"
     },
     {
       "store": "Hepsiburada",
@@ -3529,7 +3529,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:15:41.396Z"
+      "added_at": "2027-01-02T19:20:44.976Z"
     },
     {
       "store": "amazonozel",
@@ -3537,7 +3537,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:15:41.396Z"
+      "added_at": "2027-01-02T19:20:44.976Z"
     }
   ]
 }
