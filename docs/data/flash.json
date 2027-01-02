@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:20:51.263Z",
+  "updated_at": "2027-01-02T19:25:39.656Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -2560,14 +2560,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T16:55:38.950Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T16:55:38.950Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T17:01:13.387Z",
           "price": 442
         },
@@ -2797,6 +2789,14 @@
         },
         {
           "at": "2027-01-02T19:20:51.257Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T19:25:39.650Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T19:25:39.650Z",
           "price": 417
         }
       ]
@@ -3471,23 +3471,6 @@
           "price": 1229
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Apple Watch Ultra 3 GPS + Cellular 49 mm Koşu ve Çoklu…",
-      "url": "https://www.amazon.com.tr/dp/B0FQFJ2J2K?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 49900,
-      "image_url": "https://cdn4.telesco.pe/file/Hp7edGZzR-USkYAR4lrduM-URx_dEios4qqb7FCLFY0I27uHl-jnY5vLuT2IGc4nK7IkLr4r6fX18B9bqt8r5bKsi0O0Vkblcn8Pr4_aMGTZMKnxJjUmtfPGRibntoGPoV2Nk1_jIa-G5OFx8pL_wKlyQ_vlHRwoAnzUwsS3o_lmPtgYv-X0TW0Qo-IqJlWmatmxZ9aTbQlGkcLY3M7MzhKTqYNH-2uY4wp_aww1qJklsVEt8nvug94evEQXaXh163SkNyzO4jsPHeZgP_O27AKof4fFXdwairrR2WerGQmhK-VsVTBWfKadHp9BUZJXuDQDcsWfHmVfSx8m4O0vdQ.jpg",
-      "posted_at": "2026-12-30T19:19:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T19:21:07.880Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T19:21:10.891Z",
-          "price": 49900
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3505,7 +3488,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:20:44.976Z"
+      "added_at": "2027-01-02T19:25:33.430Z"
     },
     {
       "store": "amazonozel",
@@ -3513,7 +3496,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:20:44.976Z"
+      "added_at": "2027-01-02T19:25:33.430Z"
     },
     {
       "store": "Hepsiburada",
@@ -3529,7 +3512,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:20:44.976Z"
+      "added_at": "2027-01-02T19:25:33.430Z"
     },
     {
       "store": "amazonozel",
@@ -3537,7 +3520,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:20:44.976Z"
+      "added_at": "2027-01-02T19:25:33.430Z"
     }
   ]
 }
