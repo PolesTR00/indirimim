@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T04:35:38.874Z",
+  "updated_at": "2027-01-02T04:40:50.131Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Philips 7500 Serisi Buharlı Ütü",
+      "url": "https://www.amazon.com.tr/dp/B0BXM27M5X?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2281,
+      "image_url": "https://cdn4.telesco.pe/file/q3gW7JPayCM0Qp_rbl0cjIsBptf1QSK3TFghudfsWg5XW48G0VQxwnKg1bepZeAafTGcciAIM-607Auef7Wj1UtVx-GJCZAQZZcrhFTUv3hQFuB-5U0QkTYY1wYuhVvM3VUeMfvw_vN_jA6Q8ynllxdd6My7dEz1qWaVFLnXoNF4RkGXoCd3Zkn0dU8VLYpUlQ_sn_siPuss6_woNqjdUfKxfyMpHGo5uNPkJjev5URqsa8lDxhIXV1iPlFnZsLtfl5BYA_6mDC84FdtUjsstnPRQYKQVWbBhWaIMJl8733rM0hXFwPAFogBBBIsnCJ7dE5mtB5DzwEz_oeAL8RRng.jpg",
+      "posted_at": "2027-01-02T04:39:10+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T04:40:47.106Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T04:40:50.122Z",
+          "price": 2281
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Fusetea Şeftali Aromalı Soğuk Çay Kutu 6x330 ml",
@@ -1445,14 +1462,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T02:10:47.241Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T02:10:47.241Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T02:15:49.637Z",
           "price": 442
         },
@@ -1682,6 +1691,14 @@
         },
         {
           "at": "2027-01-02T04:35:38.867Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T04:40:50.122Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T04:40:50.122Z",
           "price": 417
         }
       ]
@@ -3656,23 +3673,6 @@
           "price": 4399
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Wohler Değiştirilebilir Başlıklı Şarj Edilebilir…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230142258-cce2131e",
-      "price": 648,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230142258-cce2131e-k.jpg",
-      "posted_at": "2026-12-30T14:22:58+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T11:30:59.132Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:31:09.548Z",
-          "price": 648
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:35:32.626Z"
+      "added_at": "2027-01-02T04:40:43.772Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:35:32.626Z"
+      "added_at": "2027-01-02T04:40:43.772Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:35:32.626Z"
+      "added_at": "2027-01-02T04:40:43.772Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:35:32.626Z"
+      "added_at": "2027-01-02T04:40:43.772Z"
     }
   ]
 }
