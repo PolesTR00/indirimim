@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:30:59.714Z",
+  "updated_at": "2027-01-02T09:35:41.362Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -1788,14 +1788,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T07:11:10.462Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T07:11:10.462Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T07:12:08.864Z",
           "price": 442
         },
@@ -2025,6 +2017,14 @@
         },
         {
           "at": "2027-01-02T09:30:59.708Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T09:35:41.357Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T09:35:41.357Z",
           "price": 417
         }
       ]
@@ -2285,7 +2285,7 @@
       "title": "Asperox Sparx Bulaşık Makinesi Tableti 60'lı",
       "url": "https://app.hb.biz/w90KHk46vrUr",
       "price": 219,
-      "image_url": "https://cdn4.telesco.pe/file/m5kLfhBYNzRxgScI_tsVzOtLjEh2nepHYRGk7Bz2XbR0CV6PlDNv1yB2ksjb_DBs1ZOsa1NKDG1FtXtkimXA9lMFyzcOXCwv0oBuFSL1ByzMA5QC-vIi6amonJTCQ04C_CixAjUu0_ni2ea7IjM1A_3b0w1eDJcUDW5T6i62NIoPRmedHbzkduvKJLr5sUABvG6LzVr_SCLcklK7A4N5zs8gfiIKWDr-9YgLSOb2emhMOyGeDhjpo4KnvtWUw4Yedwn-976x5C8yVgVDInvEa36EYF_ClCAg96g4G5fbDsUMWmkcwMRbXFjMwY95tCs5j8EJ8g-GzreH3wFIhtv2pQ.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/M4w8zBaPyZzneql5lMBIOqCjqOWeoOQouHnrYg5BmCekV0gK5CghtVtyKaf6Z8Y9iEtL0ENXcrI4bgA6MxBeeekEq54o42BMEXVRNNXb-4SDA2IKZfCnaVGwFpuEN6feMYFkJ9GgHqSMvBLLXkfwZ51gJ4Y5EGuzZJJPEffJ59TLkTIKbM-0IABcVSn51YUVhKf4wAxyl_Rn8c4V8tDE2GTGgsDKLRJkHbymaltbU7R24fOorMT-hGBUg5PYRqbq-tYrzQiLE6QNTQbVT0WkqIwsUUHG8CGuNsIk95ZwYloh4Ze567FKIdJsrmPZZWY3A-bcbD6Vr9Z9GPv8__YoCA.jpg",
       "posted_at": "2026-12-31T10:02:27+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-31T10:06:18.118Z",
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:30:53.472Z"
+      "added_at": "2027-01-02T09:35:35.118Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:30:53.472Z"
+      "added_at": "2027-01-02T09:35:35.118Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:30:53.472Z"
+      "added_at": "2027-01-02T09:35:35.118Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:30:53.472Z"
+      "added_at": "2027-01-02T09:35:35.118Z"
     }
   ]
 }
