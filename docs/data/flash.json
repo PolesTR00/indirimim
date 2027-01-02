@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T17:30:58.884Z",
+  "updated_at": "2027-01-02T17:35:42.280Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "LEGO Mandalorian 75319 Gözleme Ütü",
+      "url": "https://www.amazon.com.tr/dp/B099MWGVT4?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 8499,
+      "image_url": "https://cdn4.telesco.pe/file/NlsNkjLclI-rd_g5hJFrabhvPj-X8GBJl-UkKqdZ4jRI6vKTHkvuMvuKsSCVnE6fvo1niZNe8GFmnKWiY__JdXiF4vF1wzcEFBWL7twekZfGx8h5gkd0vrzuoSwE0Ums9sXC4Xb9xGG31TCsjlTcY9dbWLXcIF2aeRX3pi9eCLvNgjDe7PPcrnCxLRLX1idpdIH2FjZL7wXlOc68CABEghpvN-O1bMm21ZgM65tkpYkqcL2szm0RR_rRpCQxwh8sAdFiaE9QXCxPN1UUp4n65It4-CKwVKHAh43MMS9FJz-dSYB6Qoi2QSZa1t61fnfjKZoX3t0vHfVpbrgRt2VC4A.jpg",
+      "posted_at": "2027-01-02T17:33:46+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T17:35:39.257Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T17:35:42.272Z",
+          "price": 8499
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Sleepy Extra Islak Bebek Havlusu",
@@ -2458,14 +2475,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T15:05:59.833Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T15:05:59.833Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T15:10:46.960Z",
           "price": 442
         },
@@ -2695,6 +2704,14 @@
         },
         {
           "at": "2027-01-02T17:30:58.878Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T17:35:42.272Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T17:35:42.272Z",
           "price": 417
         }
       ]
@@ -3582,7 +3599,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:30:52.647Z"
+      "added_at": "2027-01-02T17:35:35.974Z"
     },
     {
       "store": "amazonozel",
@@ -3590,7 +3607,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:30:52.647Z"
+      "added_at": "2027-01-02T17:35:35.974Z"
     },
     {
       "store": "Hepsiburada",
@@ -3606,7 +3623,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:30:52.647Z"
+      "added_at": "2027-01-02T17:35:35.974Z"
     },
     {
       "store": "amazonozel",
@@ -3614,7 +3631,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:30:52.647Z"
+      "added_at": "2027-01-02T17:35:35.974Z"
     }
   ]
 }
