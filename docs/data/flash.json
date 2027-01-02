@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T09:05:43.144Z",
+  "updated_at": "2027-01-02T09:10:47.350Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Kiperin Multivitamin",
+      "url": "https://yakaladin.com/firsat.php?id=20270102120840-767b81ed",
+      "price": 212,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102120840-767b81ed-k.jpg",
+      "posted_at": "2027-01-02T12:08:40+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T09:10:36.957Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T09:10:47.343Z",
+          "price": 212
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Robeve Auhma AMF14 Ultrasonik Diş Temizleme Cihazı…",
@@ -1720,14 +1737,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T06:45:44.657Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T06:45:44.657Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T06:50:44.119Z",
           "price": 442
         },
@@ -1957,6 +1966,14 @@
         },
         {
           "at": "2027-01-02T09:05:43.137Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T09:10:47.343Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T09:10:47.343Z",
           "price": 417
         }
       ]
@@ -3664,23 +3681,6 @@
           "price": 531.95
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Dockers Recycled Nylon Puffer Parka Parka Erkek",
-      "url": "https://www.amazon.com.tr/dp/B09MK6Y288?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 2885.65,
-      "image_url": "https://cdn4.telesco.pe/file/kMOxqFtSPXUm5ljUd_YMVkVOWA17vHNUg1DgkELACDnyYvdboEIWB2FoW35568lqmMc6HjuBXO373l4FAqK_40MjjGCzTTVUrd05Fg-stxy6k4jcHAuDo4_EjKJ3I01n1-ltR2mRixwqQfXCuOdBnCb3q2DqIW2XEcUWHNQgX6gj8ldMSbyyxvzkzWPpG_Dei036JiE_sGLSxb6L5HXMDVH1BYiSQKMhZVCxh5kWAB1m55dnLxxpYdken3Ik7df3k6Dx2DtO0DAiPAXT_vk1GRjdGufvSyVAjDSDXJrMFtKsxKexVRLHyZ23WHm_7Vu6qyHep5bWqWfGCChfQ5dsFQ.jpg",
-      "posted_at": "2026-12-30T12:50:20+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T12:50:48.985Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T12:50:51.996Z",
-          "price": 2885.65
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,7 +3714,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:05:36.845Z"
+      "added_at": "2027-01-02T09:10:41.047Z"
     },
     {
       "store": "amazonozel",
@@ -3722,7 +3722,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:05:36.845Z"
+      "added_at": "2027-01-02T09:10:41.047Z"
     },
     {
       "store": "Hepsiburada",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:05:36.845Z"
+      "added_at": "2027-01-02T09:10:41.047Z"
     },
     {
       "store": "amazonozel",
@@ -3746,7 +3746,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:05:36.845Z"
+      "added_at": "2027-01-02T09:10:41.047Z"
     }
   ]
 }
