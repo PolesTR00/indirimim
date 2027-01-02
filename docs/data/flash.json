@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:50:50.381Z",
+  "updated_at": "2027-01-02T11:55:43.555Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -1826,7 +1826,7 @@
       "title": "WD My Passport harici sabit disk 5 TB siyah",
       "url": "https://www.amazon.com.tr/dp/B07VP5X239?tag=ozelfirsat-38063-21&smid=A215JX4S9CANSO&th=1&psc=1",
       "price": 8699,
-      "image_url": "https://cdn4.telesco.pe/file/HabEgsH6Mt5pUkTz3JX1qGZTcuRvrEMvXGt4UHz2IxCP2twWqv4uAiv5dZu0jLMMQ5tm0Hzjg0m8xg8VTyCwGfxlyBe1Adp7DaU89qSDNR-akBxgFSek7SCrPlKlFSwIc-coktcyZk6b0HXWO5ePi1ZFJ-0XKYy0ZeSAMmMPex-5gbQW8b8GkN4wloPqpnI2PVFE5lVWSCF6wKdjcHamOVa6Nh3Liw5G6ervn0pE-xGDgn4dXR1by5MPOrryqwzKxe89JiPZLN8w6wR9fRMQGRdXXIS9Tge90tzD52ra386d6lgvBpqfpGiIRPwO-uIlgZ63MH2tW8qeqjEaov3y_A.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/ENs3h8Wr-V2sFJdORgJt527ajF2OZuJjU6OO12GbibuhteFmEDIyCzhxSqg1CCrqX2T7B5xnaOsbbe6uBIAwUffOduRX_CdEijFrQZWFGvXrvYe-gBaC5bKv2rkN16KqoUndyFSFgNjAFOmPHrJV6fATIduP_vVoNMaEqu63tdukbI3QPgmO1PXq9N9lq1N7BXg_r_3IlTGJRdSvpTKeSbetUNuG3EIrsqGQFPmAnke-GBWBWwKkcYR40YmPjA88D3spwfu9eOjRY3gtabk3u2s21v6IWH3-w95kS0J4e3S4bTUQk0R9WdeDyG8u42cO4VOhYwfb8hI43vE7syyqNw.jpg",
       "posted_at": "2026-12-31T12:24:34+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-31T12:26:18.807Z",
@@ -1906,14 +1906,6 @@
         "text": "sepette kullanın."
       },
       "history": [
-        {
-          "at": "2027-01-02T09:25:41.411Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T09:25:41.411Z",
-          "price": 417
-        },
         {
           "at": "2027-01-02T09:30:59.708Z",
           "price": 442
@@ -2144,6 +2136,14 @@
         },
         {
           "at": "2027-01-02T11:50:50.373Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T11:55:43.547Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T11:55:43.547Z",
           "price": 417
         }
       ]
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:50:44.044Z"
+      "added_at": "2027-01-02T11:55:37.308Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:50:44.044Z"
+      "added_at": "2027-01-02T11:55:37.308Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:50:44.044Z"
+      "added_at": "2027-01-02T11:55:37.308Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:50:44.044Z"
+      "added_at": "2027-01-02T11:55:37.308Z"
     }
   ]
 }
