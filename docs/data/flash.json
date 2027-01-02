@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T17:50:47.553Z",
+  "updated_at": "2027-01-02T17:55:39.121Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Tefal Travel Mug Compact 300 ml Termos Bardak",
+      "url": "https://yakaladin.com/firsat.php?id=20270102205525-10b27bc7",
+      "price": 669,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102205525-10b27bc7-k.jpg",
+      "posted_at": "2027-01-02T20:55:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T17:55:29.109Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T17:55:39.113Z",
+          "price": 669
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "LEGO Mandalorian 75319 Gözleme Ütü",
@@ -2475,14 +2492,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T15:25:53.306Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T15:25:53.306Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T15:31:18.802Z",
           "price": 442
         },
@@ -2712,6 +2721,14 @@
         },
         {
           "at": "2027-01-02T17:50:47.548Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T17:55:39.114Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T17:55:39.114Z",
           "price": 417
         }
       ]
@@ -3582,7 +3599,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:50:41.316Z"
+      "added_at": "2027-01-02T17:55:32.846Z"
     },
     {
       "store": "amazonozel",
@@ -3590,7 +3607,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:50:41.316Z"
+      "added_at": "2027-01-02T17:55:32.846Z"
     },
     {
       "store": "Hepsiburada",
@@ -3606,7 +3623,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:50:41.316Z"
+      "added_at": "2027-01-02T17:55:32.846Z"
     },
     {
       "store": "amazonozel",
@@ -3614,7 +3631,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:50:41.316Z"
+      "added_at": "2027-01-02T17:55:32.846Z"
     }
   ]
 }
