@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T09:20:47.442Z",
+  "updated_at": "2027-01-02T09:25:41.419Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Awox Caffeen Elektrikli Cezve 5 Fincan Kapasiteli…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102122215-116631f3",
+      "price": 325,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102122215-116631f3-k.jpg",
+      "posted_at": "2027-01-02T12:22:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T09:25:30.983Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T09:25:41.410Z",
+          "price": 325
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Tefal RG9177 Xplorer Serisi 140 Mop Akıllı Robot…",
@@ -1754,14 +1771,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T07:01:25.878Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T07:01:25.879Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T07:05:40.528Z",
           "price": 442
         },
@@ -1991,6 +2000,14 @@
         },
         {
           "at": "2027-01-02T09:20:47.435Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T09:25:41.411Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T09:25:41.411Z",
           "price": 417
         }
       ]
@@ -3664,23 +3681,6 @@
           "price": 289
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "VARTA 800mAh AAA Şarj Edilebilir 4’lü Pil",
-      "url": "https://yakaladin.com/firsat.php?id=20261230155417-dd5fdf0f",
-      "price": 257,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230155417-dd5fdf0f-k.jpg",
-      "posted_at": "2026-12-30T15:54:17+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T12:55:33.735Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T12:55:43.669Z",
-          "price": 257
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,7 +3714,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:20:41.176Z"
+      "added_at": "2027-01-02T09:25:35.089Z"
     },
     {
       "store": "amazonozel",
@@ -3722,7 +3722,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:20:41.176Z"
+      "added_at": "2027-01-02T09:25:35.089Z"
     },
     {
       "store": "Hepsiburada",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:20:41.176Z"
+      "added_at": "2027-01-02T09:25:35.089Z"
     },
     {
       "store": "amazonozel",
@@ -3746,7 +3746,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:20:41.176Z"
+      "added_at": "2027-01-02T09:25:35.089Z"
     }
   ]
 }
