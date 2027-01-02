@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T09:40:50.394Z",
+  "updated_at": "2027-01-02T09:45:46.999Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca Amore Borosilikat Cam Derin Tencere 16 Cm",
+      "url": "https://yakaladin.com/firsat.php?id=20270102124143-c8ab1d66",
+      "price": 599,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102124143-c8ab1d66-k.jpg",
+      "posted_at": "2027-01-02T12:41:43+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T09:45:37.020Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T09:45:46.991Z",
+          "price": 599
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Lumberjack 101011318 Finster 1fx Erkek Günlük Spor…",
@@ -1788,14 +1805,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T07:15:52.405Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T07:15:52.405Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T07:20:49.671Z",
           "price": 442
         },
@@ -2025,6 +2034,14 @@
         },
         {
           "at": "2027-01-02T09:40:50.386Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T09:45:46.991Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T09:45:46.991Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 40848.96
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KIOXIA EXCERIA G3 2 TB NVMe SSD",
-      "url": "https://www.amazon.com.tr/dp/B0G8R1Y2K9?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 14537.85,
-      "image_url": "https://cdn4.telesco.pe/file/LSPyOTnZuyj8sIaaCNgpDyA4HNF3AwoCzQdK22uHtlaCKmjUZTx3F3OVNeZrgdA4EnGMSgjYAJwRAosqfbLYU15b0q5rM7HWqNBGnrWtIGcuVSuDVq4kRv8iF0aipRBJWiWqb0C3V3SSTzW9uM7HEFL_XOEdCTXS0lLPjGMTiAHJ8o-YDGcNHZD9yZ8fS0idwl5blPsjMfJxIHIR5nnjFiVZGmEvJPkECax-wQm_dtoV-m0QTLgEZ0YwROKXjC9lczfpBlu7Ps89N74cn__i7iDJ1xZlPnVLpwK5xmgQhRLtyjKK7up-FKOTlvRjIKhw6Wv5EGOpDcj2Qf33jhkc_g.jpg",
-      "posted_at": "2026-12-30T13:03:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:05:41.074Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:05:44.086Z",
-          "price": 14537.85
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:40:44.062Z"
+      "added_at": "2027-01-02T09:45:40.752Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:40:44.062Z"
+      "added_at": "2027-01-02T09:45:40.752Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:40:44.062Z"
+      "added_at": "2027-01-02T09:45:40.752Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:40:44.062Z"
+      "added_at": "2027-01-02T09:45:40.752Z"
     }
   ]
 }
