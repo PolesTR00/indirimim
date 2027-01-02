@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T11:55:43.555Z",
+  "updated_at": "2027-01-02T12:01:11.567Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102150047-d11c62b5",
+      "price": 60,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102150047-d11c62b5-k.jpg",
+      "posted_at": "2027-01-02T15:00:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T12:01:01.028Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T12:01:11.561Z",
+          "price": 60
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Bargello Only One Erkek 50 ml Parfüm Edp",
@@ -1907,14 +1924,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T09:30:59.708Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T09:30:59.708Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T09:35:41.357Z",
           "price": 442
         },
@@ -2144,6 +2153,14 @@
         },
         {
           "at": "2027-01-02T11:55:43.547Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T12:01:11.561Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T12:01:11.561Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 499
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Aula SC580X Lightweight PAW3311 Sensor 10000 DPI…",
-      "url": "https://www.amazon.com.tr/dp/B0FJ8J8WVX?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 709.47,
-      "image_url": "https://cdn4.telesco.pe/file/a-DaxpgSRd1vDXpGSa9Hz_7T0Ncd6dbhA5mzLASEh9Z_Es6TuL4AuGKp8pvkwfV8GWQEoWwYaJvG-p6YJU5agxPM9xwFYvXIxmtjogPNKTTaSH9EaSdCBGemdxHaLcU5hT5mI_vjtdwujFS_RIR2qOIaGHHaV52RBHEfw-yD7Ip5rxXBV6kBQbDiaPUtHfqmcqGb55uo8bYDp8ky8yjDHzYjuzc606vQsRtK26kx7l776jQxK_bmssEjIC8m_dwjr4p1v7kwTe4RoCE3i2As6d0cywazyt4OsmMepEW2-tgfwet-y2qDLdNVgclSiVDwAHTAfdgdqOUNmczuyHIakg.jpg",
-      "posted_at": "2026-12-30T13:19:29+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:20:52.447Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:20:55.457Z",
-          "price": 709.47
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:55:37.308Z"
+      "added_at": "2027-01-02T12:01:05.231Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:55:37.308Z"
+      "added_at": "2027-01-02T12:01:05.231Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:55:37.308Z"
+      "added_at": "2027-01-02T12:01:05.231Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T11:55:37.308Z"
+      "added_at": "2027-01-02T12:01:05.231Z"
     }
   ]
 }
