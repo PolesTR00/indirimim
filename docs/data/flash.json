@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T09:25:41.419Z",
+  "updated_at": "2027-01-02T09:30:59.714Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Lumberjack 101011318 Finster 1fx Erkek Günlük Spor…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102123015-6298dbd0",
+      "price": 790,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102123015-6298dbd0-k.jpg",
+      "posted_at": "2027-01-02T12:30:15+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T09:30:49.778Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T09:30:59.708Z",
+          "price": 790
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Awox Caffeen Elektrikli Cezve 5 Fincan Kapasiteli…",
@@ -1771,14 +1788,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T07:05:40.528Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T07:05:40.528Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T07:11:10.462Z",
           "price": 442
         },
@@ -2008,6 +2017,14 @@
         },
         {
           "at": "2027-01-02T09:25:41.411Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T09:30:59.708Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T09:30:59.708Z",
           "price": 417
         }
       ]
@@ -3661,26 +3678,6 @@
           "price": 14537.85
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Duracell BASIC AA Alkalin Kalem Pil",
-      "url": "https://app.hb.biz/FtltpN6bIClr",
-      "price": 289,
-      "image_url": "https://cdn4.telesco.pe/file/QPVBUiiYPspxekNovqlKXC5eLMrLuBR5gyIYvh1dP7K5T_OYXsawyQJskMnij2SeouQlZpqBpkHEQM5N1xEj-c9omZt5DW8q24qDMJAFy2t4O9mbtH1jysDFrh6DybfS_Le50IRjndEJqShqoFTBx_jmLXZHVUfUYDziS9hHgvIbphsyazHV2gpbRlyzFuSkQFlThBG-TaxpNS3fNxQzyX8AKw8L2i4fHLJ1VW67knTwFvAssqStNCN7F2-PPlyf1rRwq5tUMZydD-Bkgv5hWnjLpVEEM4Wj-Pf-wQDvgSPcxxRleM-5ok3NQIa47_RNTH7uTEnNywmVFWrttBcJJA.jpg",
-      "posted_at": "2026-12-30T12:53:10+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T12:55:40.657Z",
-      "coupon": {
-        "code": "KİTAP100",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T12:55:43.669Z",
-          "price": 289
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:25:35.089Z"
+      "added_at": "2027-01-02T09:30:53.472Z"
     },
     {
       "store": "amazonozel",
@@ -3722,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:25:35.089Z"
+      "added_at": "2027-01-02T09:30:53.472Z"
     },
     {
       "store": "Hepsiburada",
@@ -3738,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:25:35.089Z"
+      "added_at": "2027-01-02T09:30:53.472Z"
     },
     {
       "store": "amazonozel",
@@ -3746,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:25:35.089Z"
+      "added_at": "2027-01-02T09:30:53.472Z"
     }
   ]
 }
