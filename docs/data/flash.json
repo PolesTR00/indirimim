@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T12:05:39.454Z",
+  "updated_at": "2027-01-02T12:10:49.032Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Yakut SF-400 Beyaz Hassas Mutfak Terazisi Dijital LCD…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102150824-4b949ebe",
+      "price": 113,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102150824-4b949ebe-k.jpg",
+      "posted_at": "2027-01-02T15:08:25+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T12:10:38.736Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T12:10:49.024Z",
+          "price": 113
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
@@ -1924,14 +1941,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T09:40:50.386Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T09:40:50.386Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T09:45:46.991Z",
           "price": 442
         },
@@ -2161,6 +2170,14 @@
         },
         {
           "at": "2027-01-02T12:05:39.449Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T12:10:49.024Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T12:10:49.024Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 1049
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "4Berry Ss119 900 mi Çelik Termos Bardak Pipetli Kulplu…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230163025-2ae1920e",
-      "price": 499,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230163025-2ae1920e-k.jpg",
-      "posted_at": "2026-12-30T16:30:25+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T13:31:14.731Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:31:25.205Z",
-          "price": 499
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:05:33.177Z"
+      "added_at": "2027-01-02T12:10:42.711Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:05:33.177Z"
+      "added_at": "2027-01-02T12:10:42.711Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:05:33.177Z"
+      "added_at": "2027-01-02T12:10:42.711Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:05:33.177Z"
+      "added_at": "2027-01-02T12:10:42.711Z"
     }
   ]
 }
