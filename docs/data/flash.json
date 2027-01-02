@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T12:31:00.113Z",
+  "updated_at": "2027-01-02T12:35:39.690Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Adidas Duf M Spor Çantası",
+      "url": "https://yakaladin.com/firsat.php?id=20270102153150-9a690eed",
+      "price": 1262,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102153150-9a690eed-k.jpg",
+      "posted_at": "2027-01-02T15:31:50+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T12:35:29.736Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T12:35:39.685Z",
+          "price": 1262
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35…",
@@ -1958,14 +1975,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T10:06:07.447Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T10:06:07.447Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T10:10:46.965Z",
           "price": 442
         },
@@ -2195,6 +2204,14 @@
         },
         {
           "at": "2027-01-02T12:31:00.105Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T12:35:39.685Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T12:35:39.685Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 19400
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Pritt Parmak Boyaları",
-      "url": "https://www.amazon.com.tr/dp/B07CP263K1?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 129,
-      "image_url": "https://cdn4.telesco.pe/file/hmr4MALXSuPt4s1n_xh10i9_JN8uRL57HslpXFDsuk-PmZySUTTfG83zGxOQ_8vJPTmirTHaRoARwdAj3BzrIjAkV16DUipylKzj-nJwwT477imulzkFhwAX2pDqmFsXlAHEQKb89syMkMPzqSBeaVZiKpzLCMpMiDN358A4ulYykGwsZq5T4cO_7uipLMdjTbfLMwWiqm4F3LyuuHmxPPGWZKnn8Qe2l0cWyHeFw5LexitUV1FM2FWo4PJrmfbJ9aIkPt_aE9I4JMCtoE3UYNF9WJDYy7XkcYa1dJfOk66imGmOLeOgARQ-dFpHtuGzbav3YqUtqB7vCwLPFuiv1w.jpg",
-      "posted_at": "2026-12-30T13:27:11+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:31:22.194Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:31:25.205Z",
-          "price": 129
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:30:53.860Z"
+      "added_at": "2027-01-02T12:35:33.447Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:30:53.860Z"
+      "added_at": "2027-01-02T12:35:33.447Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:30:53.860Z"
+      "added_at": "2027-01-02T12:35:33.447Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:30:53.860Z"
+      "added_at": "2027-01-02T12:35:33.447Z"
     }
   ]
 }
