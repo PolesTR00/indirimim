@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T10:16:19.617Z",
+  "updated_at": "2027-01-02T10:20:49.759Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Altınyıldız Classics Dark Oud Özel Seri Edp Parfüm…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102131806-14da48dd",
+      "price": 290,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102131806-14da48dd-k.jpg",
+      "posted_at": "2027-01-02T13:18:06+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T10:20:39.737Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T10:20:49.754Z",
+          "price": 290
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Karaca Amore Borosilikat Cam Derin Tencere 16 Cm",
@@ -1805,14 +1822,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T07:50:47.333Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T07:50:47.333Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T07:55:40.252Z",
           "price": 442
         },
@@ -2042,6 +2051,14 @@
         },
         {
           "at": "2027-01-02T10:16:19.611Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T10:20:49.754Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T10:20:49.754Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 11356.12
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "ASUS Prime Radeon RX 9070 GRE OC Edition Oyun Grafik…",
-      "url": "https://www.amazon.com.tr/dp/B09BLBG46B?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 40848.96,
-      "image_url": "https://cdn4.telesco.pe/file/kwLE1exU9Jsfq2nI92v8ITZYIqwtOJlfqiw2XMblDtTz_AXQJhfFtn8SdYZYYGIrY4TxNw1cV2Jf6u7KojFDN8wPgdmDBav2RFrHxCPlHNGU0KoYRVzlqWXN3vH7_y0-bnxJM-1OZLe1D8bMYe-jsat4sakMz-qKLkjhfRpL4c7yP3blwH_2xa6xoRYQhXzSxGcM-erGawT2ycfqTDowGToMcFMEAd8om0tU7pdI9i4yaIm7zt55rCeNINE0i_TiZFaNeudT-nu-dGLMfN1l1hhoYF5K2AQMcS7-GL4_3cEILZsfRjuQhq5XMnpU9OiNjl2WiYl54p6Xf3Tu5PVF9w.jpg",
-      "posted_at": "2026-12-30T13:02:59+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:05:41.074Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:05:44.086Z",
-          "price": 40848.96
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:16:13.380Z"
+      "added_at": "2027-01-02T10:20:43.525Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:16:13.380Z"
+      "added_at": "2027-01-02T10:20:43.525Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:16:13.380Z"
+      "added_at": "2027-01-02T10:20:43.525Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:16:13.380Z"
+      "added_at": "2027-01-02T10:20:43.525Z"
     }
   ]
 }
