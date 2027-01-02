@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:35:42.280Z",
+  "updated_at": "2027-01-02T17:40:47.064Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2475,14 +2475,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T15:10:46.960Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T15:10:46.960Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T15:15:50.465Z",
           "price": 442
         },
@@ -2712,6 +2704,14 @@
         },
         {
           "at": "2027-01-02T17:35:42.272Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T17:40:47.056Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T17:40:47.056Z",
           "price": 417
         }
       ]
@@ -3565,23 +3565,6 @@
           "price": 10999
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Anker PowerPort III Hızlı Şarj Cihazı",
-      "url": "https://yakaladin.com/firsat.php?id=20261230203324-3f325068",
-      "price": 1665,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230203324-3f325068-k.jpg",
-      "posted_at": "2026-12-30T20:33:24+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T17:35:57.697Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T17:36:08.171Z",
-          "price": 1665
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3599,7 +3582,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:35:35.974Z"
+      "added_at": "2027-01-02T17:40:40.786Z"
     },
     {
       "store": "amazonozel",
@@ -3607,7 +3590,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:35:35.974Z"
+      "added_at": "2027-01-02T17:40:40.786Z"
     },
     {
       "store": "Hepsiburada",
@@ -3623,7 +3606,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:35:35.974Z"
+      "added_at": "2027-01-02T17:40:40.786Z"
     },
     {
       "store": "amazonozel",
@@ -3631,7 +3614,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:35:35.974Z"
+      "added_at": "2027-01-02T17:40:40.786Z"
     }
   ]
 }
