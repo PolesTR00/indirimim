@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T13:45:47.042Z",
+  "updated_at": "2027-01-02T13:51:25.157Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Penti Sarı Hannah Dama Desenli Kısa Kollu Düğmeli…",
+      "url": "https://app.hb.biz/vxIxrFCzuVUG",
+      "price": 600,
+      "image_url": "https://cdn4.telesco.pe/file/KOW2Y2Axdjtj2rNmvDv-X_bgqJKuDZQbdzzGeMV68wjSOg0PnZw23xZzIasr5OYWGBypxrgGNWHST32IkcAc38rRdb_GzP5cvUIU5IOSdXoXAcULbOUESvC5-Q7ZeZjVtbCFi5IR4IBANDKTjS_dx1IKV0gtAmUjHUnc2pHYOoCRFxyvVwzHAKJen4uyGuz38ZOOGFi1spR4jMo5_FOLz8N_-bFc1p9ZORWZgaK7KdU1kp-tfY1fW2XqHCFg2qi5K06dHVwgc-xyoM_DEZAccEvIGF4OtnPTSOaw8nCV8x04o7vdpHKIOVTVGGjTRkYwlP6o8CW5EFl6EVe-kj0cTA.jpg",
+      "posted_at": "2027-01-02T13:49:29+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T13:51:22.140Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T13:51:25.152Z",
+          "price": 600
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Puma Phase Ii Erkek Sırt Çantası",
@@ -2356,14 +2373,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T11:20:53.800Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T11:20:53.800Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T11:25:39.556Z",
           "price": 442
         },
@@ -2593,6 +2602,14 @@
         },
         {
           "at": "2027-01-02T13:45:47.032Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T13:51:25.151Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T13:51:25.151Z",
           "price": 417
         }
       ]
@@ -3685,23 +3702,6 @@
           "price": 1740
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Molped Kalın Hijyenik Ped Uzun Ekonomik 16 Adet",
-      "url": "https://yakaladin.com/firsat.php?id=20261230181348-9d482971",
-      "price": 2,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230181348-9d482971-k.jpg",
-      "posted_at": "2026-12-30T18:13:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T15:15:43.261Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T15:15:53.493Z",
-          "price": 2
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,20 +3714,12 @@
       "added_at": "2026-12-31T17:16:21.220Z"
     },
     {
-      "store": "Hepsiburada",
-      "code": "OUTFİT200",
-      "text": "Hepsiburada'da Moda (giyim & ayakkabı & çanta) için 800 TL'ye 200 TL indirim kodu",
-      "url": "https://app.hb.biz/KKePeMlQ5eq3",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:45:51.787Z"
-    },
-    {
       "store": "Amazon",
       "code": "HADI100",
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:45:40.786Z"
+      "added_at": "2027-01-02T13:51:18.829Z"
     },
     {
       "store": "amazonozel",
@@ -3735,7 +3727,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:45:40.786Z"
+      "added_at": "2027-01-02T13:51:18.829Z"
     },
     {
       "store": "Hepsiburada",
@@ -3751,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:45:40.786Z"
+      "added_at": "2027-01-02T13:51:18.829Z"
     },
     {
       "store": "amazonozel",
@@ -3759,7 +3751,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:45:40.786Z"
+      "added_at": "2027-01-02T13:51:18.829Z"
     }
   ]
 }
