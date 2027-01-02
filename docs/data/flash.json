@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:45:49.471Z",
+  "updated_at": "2027-01-02T12:50:46.497Z",
   "deals": [
     {
       "store": "Amazon",
@@ -1975,14 +1975,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T10:20:49.754Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T10:20:49.754Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T10:25:38.916Z",
           "price": 442
         },
@@ -2212,6 +2204,14 @@
         },
         {
           "at": "2027-01-02T12:45:49.464Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T12:50:46.489Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T12:50:46.489Z",
           "price": 417
         }
       ]
@@ -3667,7 +3667,7 @@
       "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
       "url": "https://www.amazon.com.tr/dp/B0FHWX9V39?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
       "price": 19400,
-      "image_url": "https://cdn4.telesco.pe/file/XMWCl89p_mlS6Do2Rwu-UjH6ZVQ0cvO-BL38gejsHpGHnAVpksNQL9KFIYc_aFeKDZi_wMYhs1r8G0PuVMU-3T6lnXL93ztuuwJzrAQ5KMqcVlyKw3HzuDAfvCDfu7SODJZLkXzhmjvh6W3-75rbLfCgKOMWJ_EQ9l33SD9QrEZnZGIxnzmA0H8wzdhutWGTjRoXZaEwiwMTIXrhBUgF4GAi-veBIS5bilNhIr9sZmsiw2S-BUQDcPL0fcnnRy6FoPo95cHSkbbm9D-6mKbuK7MQ2J48joob2HJk2nVmDfoZMxSI1_tgBV9K1W-NggfaLw_Z4GCghNqZKAgQI0d-lA.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/tSsbuNSYkQm73Jtu0n9bU_Ax8F9g35L88DtGpKuehuXGOoSEEqUdfN53f8O0Je62UwIvWGfNopUcp7NE3Y1grofW8lfRFK7D2QUIs53iWdMD-xGe5USje3WNb7skkM7b2cJd6Xrz4zhnJuZ43JLmxGaM9kr1IncvTymsbqd51upIOnSL7_Pxfh1WEG062OR-U1xx4zsfRoCghdp2mGfkm1W4rM78oYKCPh2GhSBynQsxnXW8QzglnVggGomuiuuALr7BmNzb-f9ci3x6xo4YDChgMGXcLpu5GWI9g1ZypTJ_EZKBoMPsMVv4rttCYvCyihrjjpMGkCSPWKpFT9SMVQ.jpg",
       "posted_at": "2026-12-30T13:35:24+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-30T13:40:50.233Z",
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:45:43.073Z"
+      "added_at": "2027-01-02T12:50:40.218Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:45:43.073Z"
+      "added_at": "2027-01-02T12:50:40.218Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:45:43.073Z"
+      "added_at": "2027-01-02T12:50:40.218Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:45:43.073Z"
+      "added_at": "2027-01-02T12:50:40.218Z"
     }
   ]
 }
