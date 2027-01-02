@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-02T10:50:47.667Z",
+  "updated_at": "2027-01-02T10:55:40.288Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Collagen Forte Platinum Glukozamin Sülfat İçeren…",
+      "url": "https://www.amazon.com.tr/dp/B0D3BBJW2G?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 300,
+      "image_url": "https://cdn4.telesco.pe/file/mAOjuBiLSpyptdz_btsatTpEUaklR0GARfmuqZPj9caWV1ZwvsGG2E6-sXPs2RlfZVqu4w9BOcxaWUrjlYpz2L1kkCNvw9aV2r9WYEGLCBiTR5rnNYcO5TRh_fhcNwHd6P78P3xUsdKRC7ZmwqfT_OCEBCQKpXu0n1H2hzND5LK0fJ3wBsIfFo0pzNkPRLVlx0tK7NJbBQQebkD0VprDKOzPCR96Dy7-hSUPPS8f5eFQTrm04zyUE39tFTEM_eBl7v9Hk8sJ88whN-6Y_9X0S06MLPPxORcSyJmqTURq-FJ3HszNFaAoH-lbLbn_j_QjBW4DNnYMP2yHd9BJgNIkKA.jpg",
+      "posted_at": "2027-01-02T10:54:45+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T10:55:37.265Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T10:55:40.280Z",
+          "price": 300
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Under Armour UA W Charged Pursuit 3 BL Spor…",
+      "url": "https://www.amazon.com.tr/dp/B0BGQM4NS6?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1386,
+      "image_url": "https://cdn4.telesco.pe/file/Zh3tzHE4Zg5FNLNoiakAvQWBL8r8Ur-GSChcynQqj35aPz_Jm7ogWf_lsfdcuxHu3yJ_JdyUVLiCqn31JbsO1Twqg00mJnZIUq5kt8Je_KVqWDLNyjRnuppV755tL9j9YRCs9v-XOfxzeqoZS1TkYQtp3pgfUUilPUl2M2tzHagtLOP31DuB7ercaieFoou5BzA6DLJXdeOjdKYJ4KRG_mg2RBhg38fRH82TFcNvSotu7DBSMhiJUqmC0iqs1GJoq67_a0TKoWZoE2Z3xk0hPA4scCtLf4tHR6nk7otYfIRXKHATecAGuKyANZHVN_efhum6tavyJ6wk7_d_l_nW0g.jpg",
+      "posted_at": "2027-01-02T10:52:13+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2027-01-02T10:55:34.049Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T10:55:40.280Z",
+          "price": 1386
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Altınyıldız Classics Dark Oud Özel Seri Edp Parfüm…",
@@ -1822,14 +1856,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T08:25:39.782Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T08:25:39.782Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T08:31:12.117Z",
           "price": 442
         },
@@ -2059,6 +2085,14 @@
         },
         {
           "at": "2027-01-02T10:50:47.660Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T10:55:40.280Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T10:55:40.280Z",
           "price": 417
         }
       ]
@@ -3644,40 +3678,6 @@
           "price": 105646
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Kınık Doğal Maden Suyu 6 x 200 ml",
-      "url": "https://www.amazon.com.tr/dp/B0G25T2H3C?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 39,
-      "image_url": "https://cdn4.telesco.pe/file/EASTj9B4t6l8M_IpmjlyqSJoz1vJ-XQeJXdOS3HHXktuczsNBvqVau_5M8leutdCIzj_flEJkkIi0vPlf14OIQfS7vPZrsrfkYphR8Jy1HII_edaQFtO5_15Vg2yP1shL6XmugIEEEjdWhv_fe6x7IRsihGMu2PaeqXGoiO3mZMYcT8LwaiPql7T3GYYNdourIBR95y2TkQuHgD9s2qN60R9h9_rAMM0lClhLCvzWf3cpc5bdfF3cSktni6NYgBmO1r_WAUbInRHWmNyxQ8_DVrfKoh6CpqnPX14YKmuB64GdLE177B7FOEMOqQTtbrLypmtDc8JDZGk3Xfvc0nQfQ.jpg",
-      "posted_at": "2026-12-28T16:00:10+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:10:50.292Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:10:56.616Z",
-          "price": 39
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KIOXIA EXCERIA PRO G2 1TB NVMe SSD",
-      "url": "https://www.amazon.com.tr/dp/B0GD694BJP?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
-      "price": 11356.12,
-      "image_url": "https://cdn4.telesco.pe/file/ZIP901UscBBCT7w9B0XJE4wQ_S5hAw8HaxAhjGNCPHKLMmtGwF5L3o7ljy4c4yobUkaZM26EJ4U_2ia9Tyvfxm3rCYUfsEAhceNk_iZ6SB1hTGVeisI1fqZThitPVVK08f9mSd58yuWQh2-UtJ128NnLre8cYnAIHiAbVIj_Av3Y66WbZP2ByBoWHdB34-hJI78aa2tHyMQcLF5bxdz7aQOeNztnF8gphmvAx5lO333vUX8XAh3ZHZopS4XxRxNcZuRkuF2z_1YksEPaWegAkM6WMr4S0DpViLeKxHiKk0HyLGGC1qNofWgSYFB-ES-7fAgwegUx9VYXt81WXCH4zw.jpg",
-      "posted_at": "2026-12-30T13:02:44+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:05:41.074Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:05:44.086Z",
-          "price": 11356.12
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:50:41.380Z"
+      "added_at": "2027-01-02T10:55:34.049Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:50:41.380Z"
+      "added_at": "2027-01-02T10:55:34.049Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:50:41.380Z"
+      "added_at": "2027-01-02T10:55:34.049Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T10:50:41.380Z"
+      "added_at": "2027-01-02T10:55:34.049Z"
     }
   ]
 }
