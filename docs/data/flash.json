@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-02T04:50:45.563Z",
+  "updated_at": "2027-01-02T04:56:09.357Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "JACK & JONES JJIGLENN JJORIGINAL CB 231 BF Jean Erkek",
+      "url": "https://www.amazon.com.tr/dp/B0BXX6KQSX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 816,
+      "image_url": "https://cdn4.telesco.pe/file/KZYlT2Tmdum9_hElxSuhMGDMFSH914yxzU9kKZVbpkiIWsZqi3lFiEj9xbAKrPKLC-S4o_c0jDcWtaPvLdnZAhs-Tm0nkfHVsF_YChVZSqOqXd58B9JkyxHmuSUgPY0pDWzotVomlbALKBvIz7D9lp9pcD3OtUkCTkSOm3081hCt_-qhhZ52hNMRWjuu6oFqHmVAnBLQaTWNraEGakEKfMAFgMVgh3PI3iaJCkPDYGcSK9zlp28NFzleSwvSnfvCqExqGH7V7Z6UMk-9msLyEptmkGnY8iCzMcfM6T8LI-LGjGrlZXmgIFq3xdJekFifrGDFto1w4PtmMckJwTJvqw.jpg",
+      "posted_at": "2027-01-02T04:54:52+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T04:56:06.341Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T04:56:09.352Z",
+          "price": 816
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Only & Sons ONSLEO CROP LINEN MIX 0048 PANT Pantolon…",
+      "url": "https://www.amazon.com.tr/dp/B0BSTM9P7Q?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 865,
+      "image_url": "https://cdn4.telesco.pe/file/HTw8QFvSRBjqsSHXSKJVQffGrhIS7SbiE4O9HlQ-KOMkEpW0BdjMQqNq5_CdIyiqxfMDoMHafHITtYO4-22o3hwCud7e36SMSGdUmDeyYvysCYHMKkpEk1_QWR5SiR_Jj94S6oDKuwvBkXkiDZgxTsWcJwmJWvhzB6OiKFZwsp2z1qToM-RxdnnBY0w3XSYD7LH0zJcHxCfBnVbDLjPbktHO0VsaZvgyQe-HIomjzDgjhzBM-Vz8ZssTT7k5bn0qQQuVNXGKODOzZFFUYQWjm8pw031OaTrCsRRna8XjplWGKk2emuGQa8Ryr4OuwNF_qYBrk6aVDvEl53uzUF54WA.jpg",
+      "posted_at": "2027-01-02T04:55:34+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T04:56:06.341Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T04:56:09.352Z",
+          "price": 865
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Philips 7500 Serisi Buharlı Ütü",
@@ -1462,14 +1496,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T02:25:41.440Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T02:25:41.440Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T02:31:00.545Z",
           "price": 442
         },
@@ -1699,6 +1725,14 @@
         },
         {
           "at": "2027-01-02T04:50:45.556Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T04:56:09.352Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T04:56:09.352Z",
           "price": 417
         }
       ]
@@ -3639,40 +3673,6 @@
           "price": 205
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Mavi Marcus Gece Mavisi Comfort Jean Pantolon",
-      "url": "https://yakaladin.com/firsat.php?id=20261230143205-59699a40",
-      "price": 1099,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230143205-59699a40-k.jpg",
-      "posted_at": "2026-12-30T14:32:05+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T11:35:36.866Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:35:47.218Z",
-          "price": 1099
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips Daily Collection Promix El Blender Seti 700 W",
-      "url": "https://www.amazon.com.tr/dp/B08CVWC4X5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4399,
-      "image_url": "https://cdn4.telesco.pe/file/dh_E8Klt88EQeScLKLQvz4FDRXjoEix9MWk9kZltOheJPRso9jQO3DHuBrmwovqQo86Tis2lWw_6skZIeUN2G272dHRDr_N6ILJp3TZHdWqXoBIPrleIFLQWhFkd4rYKCvtzwrAuGnAQlteDXBgSn6tirD4KiAmbRqDbvo-vunWcuUAXUUhsMUwj0nUyd47GobSNt_KcxZNOMvqRpS549PGd2goHckh4NKLPX4JHEr9txS04l_TOW2IreMKtVsT7KY2YQoizPnhYelcYY4MdDCumBiUykRRxRp1vdbMtSDQ7LOC7zF5ZgAa2lLupayvAqCtgUsILl2F8eaGvBAgEPw.jpg",
-      "posted_at": "2026-12-30T11:27:35+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:31:06.534Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:31:09.548Z",
-          "price": 4399
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:50:39.324Z"
+      "added_at": "2027-01-02T04:56:03.044Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:50:39.324Z"
+      "added_at": "2027-01-02T04:56:03.044Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:50:39.324Z"
+      "added_at": "2027-01-02T04:56:03.044Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:50:39.324Z"
+      "added_at": "2027-01-02T04:56:03.044Z"
     }
   ]
 }
