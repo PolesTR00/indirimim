@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T07:31:23.320Z",
+  "updated_at": "2027-01-02T07:35:39.660Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Pierre Cardin Kahverengi Regular Fit Düz Yarım…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102103152-6876ddd7",
+      "price": 548,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102103152-6876ddd7-k.jpg",
+      "posted_at": "2027-01-02T10:31:52+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T07:35:29.723Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T07:35:39.652Z",
+          "price": 548
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Karaca Future Essential Tost Makinesi Matte Black 1800…",
@@ -1547,14 +1564,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T05:01:06.696Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T05:01:06.696Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T05:05:41.930Z",
           "price": 442
         },
@@ -1784,6 +1793,14 @@
         },
         {
           "at": "2027-01-02T07:31:23.315Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T07:35:39.652Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T07:35:39.652Z",
           "price": 417
         }
       ]
@@ -3661,18 +3678,6 @@
           "price": 1099
         }
       ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Hopfrög Kids Çocuk Botlarda Tüm İndirimlere Ek Sepette…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230143848-3650bbfe",
-      "price": null,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230143848-3650bbfe-k.jpg",
-      "posted_at": "2026-12-30T14:38:48+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T11:40:47.388Z",
-      "coupon": null,
-      "history": []
     }
   ],
   "coupons": [
@@ -3706,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T07:31:16.992Z"
+      "added_at": "2027-01-02T07:35:33.417Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T07:31:16.992Z"
+      "added_at": "2027-01-02T07:35:33.417Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T07:31:16.992Z"
+      "added_at": "2027-01-02T07:35:33.417Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T07:31:16.992Z"
+      "added_at": "2027-01-02T07:35:33.417Z"
     }
   ]
 }
