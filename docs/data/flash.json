@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T12:10:49.032Z",
+  "updated_at": "2027-01-02T12:15:45.712Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102151449-72c36fbf",
+      "price": 1075,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102151449-72c36fbf-k.jpg",
+      "posted_at": "2027-01-02T15:14:49+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T12:15:35.566Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T12:15:45.707Z",
+          "price": 1075
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Yakut SF-400 Beyaz Hassas Mutfak Terazisi Dijital LCD…",
@@ -1941,14 +1958,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T09:45:46.991Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T09:45:46.991Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T09:50:47.105Z",
           "price": 442
         },
@@ -2178,6 +2187,14 @@
         },
         {
           "at": "2027-01-02T12:10:49.024Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T12:15:45.707Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T12:15:45.707Z",
           "price": 417
         }
       ]
@@ -3661,23 +3678,6 @@
           "price": 129
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Tapo C202 1080P Full HD",
-      "url": "https://www.amazon.com.tr/dp/B0D9MGRB15?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1049,
-      "image_url": "https://cdn4.telesco.pe/file/MBUaM8TbWWRDBEcg_TkUtsl6-fmFaAHEskGSTMRxkXdRQZkZlqCgNtKffpZpyyiSD3qRaTz1tH9Ecgtx20FXspMB2Si5uhlaUDPywLCGZcZ-b-TdbqQApgteBS0JexLXhwRZkZG_GK7fJCyVSZSRDtCYgIdozq2dvU8jqZUUJO6clQUrUCYRmZ7fdDWr0EVxwbgIHsLl_D0brfRU1GZ-mz6CUdRtUVtYlRqnHldetfwxG_5IPiq6Q1BfqQv6jJiJttzwWGMbGTPATKgG7dvh0OrRUWPJQkWWnQnzn0UFBKJQBCnLIpVhJkU8pGSs-XpVZ2YCqkAcp_nPM_Z3f2hsMA.jpg",
-      "posted_at": "2026-12-30T13:27:21+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T13:31:22.194Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:31:25.205Z",
-          "price": 1049
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:10:42.711Z"
+      "added_at": "2027-01-02T12:15:39.449Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:10:42.711Z"
+      "added_at": "2027-01-02T12:15:39.449Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:10:42.711Z"
+      "added_at": "2027-01-02T12:15:39.449Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T12:10:42.711Z"
+      "added_at": "2027-01-02T12:15:39.449Z"
     }
   ]
 }
