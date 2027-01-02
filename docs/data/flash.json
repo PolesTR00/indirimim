@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T16:45:51.517Z",
+  "updated_at": "2027-01-02T16:50:50.316Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Adidas Ürünlerinde %45'e Varan İndirime Ek",
+      "url": "https://yakaladin.com/firsat.php?id=20270102194718-eec9b520",
+      "price": 200,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102194718-eec9b520-k.jpg",
+      "posted_at": "2027-01-02T19:47:18+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T16:50:39.862Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T16:50:50.310Z",
+          "price": 200
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "TCL 55 inç Akıllı TV 55T8C 4K QLED Renkli Quantum…",
@@ -1948,7 +1965,7 @@
       "title": "Getir'de seçili Doritos cipsler ücretsiz",
       "url": "https://publicis.link/get10-38063-vwu7qk2",
       "price": null,
-      "image_url": "https://cdn4.telesco.pe/file/DH_OcJ--H_5DVQJQTjrElpBoUcvzpSvB7UyZ84iUSCipQUTAWRUtKoLBuZfm19SKf4sdOAJikuFRAgRF7kvYX_JakNM0VcOCU3EOcJU0nLQszSXAZw7kkozo_p9TgfrkJKvhBCoO4YRz4cnR9dn7Ldr1ltJODFXd6sqBM8PkSqULx5F2mdAHBKtl15yyL59TXc5HO_8e5NUEvsVZEVefmknNCaBWqwaLb0i8FnbUD3A-yEaDfXLHzTmm8ugRkdakmqn1OaIPN2Zkdv9XB3duzpbQYkid8TiLV9IuKruJqB404I0lx_pkThhWQ18SHVt4FdeTiO8put0zYK5QvRY7Rg.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/lLM85bFCbwWOLt5A4QeR1OEF9No4vhmHqoZPTJdvUk_ZjQoGqpigEHv2Vvwq4OwTJ0x8TlNmMyCpEPLgTCm6vokzb3rCe9sHRN-tnNwYd_67eEka1EUIfwhVX43jUrwZhs1kpinP1-7knNKtdySImWAKGtBDiIYHsvgtoNm7zlueCcjWB8PtMu11CswgP4nMTbt5pLjQRTX8R63f-fj9xGW3x5uLzIJGU-jVvqAuS9SNlZamlT48m2rHvt5SxO4yRAb2HYf02XXzM1kqZwLZ1kFZwfnkhiQNBtlnukf7rmlCw_tTMhLnLkLfwmkib3xgSQjrAQEbg5fQ0taWBqYCMA.jpg",
       "posted_at": "2026-12-31T17:18:25+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2026-12-31T17:20:52.236Z",
@@ -2424,14 +2441,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T14:25:39.661Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T14:25:39.661Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T14:31:02.020Z",
           "price": 442
         },
@@ -2661,6 +2670,14 @@
         },
         {
           "at": "2027-01-02T16:45:51.506Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T16:50:50.310Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T16:50:50.310Z",
           "price": 417
         }
       ]
@@ -3633,7 +3650,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:45:45.195Z"
+      "added_at": "2027-01-02T16:50:44.006Z"
     },
     {
       "store": "amazonozel",
@@ -3641,7 +3658,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:45:45.195Z"
+      "added_at": "2027-01-02T16:50:44.006Z"
     },
     {
       "store": "Hepsiburada",
@@ -3657,7 +3674,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:45:45.195Z"
+      "added_at": "2027-01-02T16:50:44.006Z"
     },
     {
       "store": "amazonozel",
@@ -3665,7 +3682,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:45:45.195Z"
+      "added_at": "2027-01-02T16:50:44.006Z"
     }
   ]
 }
