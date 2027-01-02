@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-02T18:36:21.937Z",
+  "updated_at": "2027-01-02T18:40:58.104Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Okyanus Home Yapışkanlı Safir Beyaz 5'li Banyo",
+      "url": "https://yakaladin.com/firsat.php?id=20270102213551-5c9b2daf",
+      "price": 199,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102213551-5c9b2daf-k.jpg",
+      "posted_at": "2027-01-02T21:35:51+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T18:40:47.685Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T18:40:58.098Z",
+          "price": 199
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Karaca Funday Antrasit Çıkarılabilir Plakalı Waffle…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102213447-988e284e",
+      "price": 3099,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102213447-988e284e-k.jpg",
+      "posted_at": "2027-01-02T21:34:47+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T18:40:47.685Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T18:40:58.098Z",
+          "price": 3099
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Emsan Emirgan XL 13 Parça Saklama Kaplı Çelik Tencere…",
@@ -2526,14 +2560,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T16:10:54.139Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T16:10:54.139Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T16:15:49.122Z",
           "price": 442
         },
@@ -2763,6 +2789,14 @@
         },
         {
           "at": "2027-01-02T18:36:21.931Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T18:40:58.098Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T18:40:58.098Z",
           "price": 417
         }
       ]
@@ -3505,23 +3539,6 @@
           "price": 62400
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Lenovo LOQ 15ARP10E Notebook",
-      "url": "https://www.amazon.com.tr/dp/B0GLNWZR7G?smid=A215JX4S9CANSO&th=1&psc=1&tag=firsatztg-21",
-      "price": 41761.67,
-      "image_url": "https://cdn4.telesco.pe/file/O9hM0a_kbh_oH-W64BisIDH6aj74YwixLpQh6zVErgVgES78Og6XVdEOb7nNU4ZuKapQ8GFCYXG7ge0KkORjHvTK9VIsXIp1hezVNtc8TBhcO9GJ3qwc85ZXV9BodVgn_G0XsGHfeW5Vx8VC8AaB4WRcztShKylIRAXlIXOsdMVMeCksx63Av8V1ksILKik2eH3PfZN6Mp7u-6CAOm15t3e2rrgqRtkQwBwRAi28-kdaoYr7WLCyF2VcbtkEz_s5CN9xvO5u4RNPjLOI4kHTKJzDFkV9j9WffnS9H9Po_F1Qir6a1BHgLCzY4VlU8G-NrICBLMVOkhhY6DqI55-3tw.jpg",
-      "posted_at": "2026-12-30T18:37:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T18:40:50.687Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T18:40:53.701Z",
-          "price": 41761.67
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3539,7 +3556,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:36:15.592Z"
+      "added_at": "2027-01-02T18:40:51.788Z"
     },
     {
       "store": "amazonozel",
@@ -3547,7 +3564,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:36:15.592Z"
+      "added_at": "2027-01-02T18:40:51.788Z"
     },
     {
       "store": "Hepsiburada",
@@ -3563,7 +3580,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:36:15.592Z"
+      "added_at": "2027-01-02T18:40:51.788Z"
     },
     {
       "store": "amazonozel",
@@ -3571,7 +3588,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:36:15.592Z"
+      "added_at": "2027-01-02T18:40:51.788Z"
     }
   ]
 }
