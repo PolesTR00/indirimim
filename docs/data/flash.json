@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T18:20:49.240Z",
+  "updated_at": "2027-01-02T18:25:38.941Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Emsan Emirgan XL 13 Parça Saklama Kaplı Çelik Tencere…",
+      "url": "https://www.amazon.com.tr/dp/B0GMX4NR7R?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 4899,
+      "image_url": "https://cdn4.telesco.pe/file/D7SNu26bAh7s0wGrbWyLJ9XVG_A1To58RQDrOdqI4oQTOEKdXaXD-67z1QgGhvsCF5XV32bfJYABumQtPQtG-_5CX9z8zzWTn2Z59sdBgQD_8niSLwR7Yj-nHa8hzCqh7RX4eQgnP4WA9A5G3Dwk2qhPh4EIpxiqTuvQxnKaDgauJmZixSTdKhJjho0tbLWLWZ2mZ8IUBOHTnA6mhpFuI03ZBGY8bXalU2XesMG9EYYDg_ZuaF2dbwbjzfqgwUxxaDW4VyYLMDzFt0MnT_9IMLWMuU5H_vQAIXX0z-fk91bHv0x6xEs4di6kgdwJozW6xKs8opYYzgiXhi2pOWB4tQ.jpg",
+      "posted_at": "2027-01-02T18:20:11+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T18:25:35.923Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T18:25:38.935Z",
+          "price": 4899
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Samsung 85 İnç Crystal UHD U8000 Televizyon",
@@ -2509,14 +2526,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T15:55:38.496Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T15:55:38.496Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T16:01:08.954Z",
           "price": 442
         },
@@ -2746,6 +2755,14 @@
         },
         {
           "at": "2027-01-02T18:20:49.233Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T18:25:38.935Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T18:25:38.935Z",
           "price": 417
         }
       ]
@@ -3539,7 +3556,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:20:43.001Z"
+      "added_at": "2027-01-02T18:25:32.664Z"
     },
     {
       "store": "amazonozel",
@@ -3547,7 +3564,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:20:43.001Z"
+      "added_at": "2027-01-02T18:25:32.664Z"
     },
     {
       "store": "Hepsiburada",
@@ -3563,7 +3580,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:20:43.001Z"
+      "added_at": "2027-01-02T18:25:32.664Z"
     },
     {
       "store": "amazonozel",
@@ -3571,7 +3588,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:20:43.001Z"
+      "added_at": "2027-01-02T18:25:32.664Z"
     }
   ]
 }
