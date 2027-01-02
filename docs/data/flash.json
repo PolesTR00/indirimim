@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T09:01:33.069Z",
+  "updated_at": "2027-01-02T09:05:43.144Z",
   "deals": [
+    {
+      "store": "Hepsiburada",
+      "title": "Robeve Auhma AMF14 Ultrasonik Diş Temizleme Cihazı…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102120135-6576487c",
+      "price": 494,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102120135-6576487c-k.jpg",
+      "posted_at": "2027-01-02T12:01:35+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T09:05:32.830Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T09:05:43.137Z",
+          "price": 494
+        }
+      ]
+    },
     {
       "store": "N11",
       "title": "Defacto Baggy Fit Geniş Kalıp Normal Bel Geniş Paça…",
@@ -1703,14 +1720,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T06:40:48.455Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T06:40:48.455Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T06:45:44.657Z",
           "price": 442
         },
@@ -1940,6 +1949,14 @@
         },
         {
           "at": "2027-01-02T09:01:33.063Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T09:05:43.137Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T09:05:43.137Z",
           "price": 417
         }
       ]
@@ -3664,23 +3681,6 @@
           "price": 2885.65
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LEGO NINJAGO Kai’nin Ninja Tırmanma Robotu 71812",
-      "url": "https://www.amazon.com.tr/dp/B0CFVXJ72J?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 4100,
-      "image_url": "https://cdn4.telesco.pe/file/VboLN_aElzXpPYDTEVfviWtwbfkLMODqfqyMi-KaG-s2zyWSmz9Z6-t9JpLvXq3vbHyDelrb4JEmIhp-bRXcxXh4eXrol3Ei5JKkEyzPHFS-DZ4RAZgS4swLgc64aJbcMQEfv6riPhnCVcWvlzhZ2U1OTgBSlZLzPUGmnb5ypNfiK3rVnzA9_RivK8WfNAC0ZTEroBIJ74SmlKSqOm0uqkQ30n7iAQFTkn6GaDMZA5AFErtNediqHOO21BgSHJg7hI5NCdvLNVPMKv7Vpya8uxYanCGPXw_tnPoTMO9LbkM_sjbmcrmHIomOu8hbo1Zch6-tKpMqJkSKL1vd12zimw.jpg",
-      "posted_at": "2026-12-30T12:16:33+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T12:20:51.634Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T12:20:54.647Z",
-          "price": 4100
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,7 +3714,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:01:26.740Z"
+      "added_at": "2027-01-02T09:05:36.845Z"
     },
     {
       "store": "amazonozel",
@@ -3722,7 +3722,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:01:26.740Z"
+      "added_at": "2027-01-02T09:05:36.845Z"
     },
     {
       "store": "Hepsiburada",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:01:26.740Z"
+      "added_at": "2027-01-02T09:05:36.845Z"
     },
     {
       "store": "amazonozel",
@@ -3746,7 +3746,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:01:26.740Z"
+      "added_at": "2027-01-02T09:05:36.845Z"
     }
   ]
 }
