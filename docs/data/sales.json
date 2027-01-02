@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02T01:56:22.012Z",
+ "updated_at": "2027-01-02T09:00:35.735Z",
  "pp_at": null,
  "steam_at": "2027-01-02T01:56:18.042Z",
- "live_at": "2027-01-02T01:56:18.698Z",
+ "live_at": "2027-01-02T09:00:33.148Z",
  "events": [
   {
    "id": "gog-winter-sale",
@@ -65,21 +65,6 @@
    ]
   },
   {
-   "id": "nintendo-us-capcom",
-   "store": "Nintendo",
-   "kind": "sale",
-   "live": true,
-   "title": "Nintendo eShop: Capcom indirimi",
-   "start": null,
-   "end": null,
-   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
-   "url": "https://www.nintendo.com/us/store/sales-and-deals/capcom/",
-   "src": "live",
-   "regions": [
-    "US"
-   ]
-  },
-  {
    "id": "nintendo-us-devolver-digital",
    "store": "Nintendo",
    "kind": "sale",
@@ -89,6 +74,21 @@
    "end": null,
    "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
    "url": "https://www.nintendo.com/us/store/sales-and-deals/devolver-digital/",
+   "src": "live",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "nintendo-us-lost-pilgrims",
+   "store": "Nintendo",
+   "kind": "sale",
+   "live": true,
+   "title": "Nintendo eShop: Lost Pilgrims indirimi",
+   "start": null,
+   "end": null,
+   "note": "ABD Nintendo eShop'ta şu an listelenen indirim kampanyası",
+   "url": "https://www.nintendo.com/us/store/sales-and-deals/lost-pilgrims/",
    "src": "live",
    "regions": [
     "US"
