@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T09:15:53.525Z",
+  "updated_at": "2027-01-02T09:20:47.442Z",
   "deals": [
+    {
+      "store": "N11",
+      "title": "Tefal RG9177 Xplorer Serisi 140 Mop Akıllı Robot…",
+      "url": "https://yakaladin.com/firsat.php?id=20270102121619-bac641be",
+      "price": 11500,
+      "image_url": "https://yakaladin.com/uploads/firsatlar/20270102121619-bac641be-k.jpg",
+      "posted_at": "2027-01-02T12:16:19+03:00",
+      "source": "yakaladin",
+      "added_at": "2027-01-02T09:20:37.240Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T09:20:47.435Z",
+          "price": 11500
+        }
+      ]
+    },
     {
       "store": "Hepsiburada",
       "title": "Kiperin Multivitamin",
@@ -1737,14 +1754,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T06:55:40.238Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T06:55:40.238Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T07:01:25.878Z",
           "price": 442
         },
@@ -1974,6 +1983,14 @@
         },
         {
           "at": "2027-01-02T09:15:53.517Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T09:20:47.435Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T09:20:47.435Z",
           "price": 417
         }
       ]
@@ -3664,23 +3681,6 @@
           "price": 257
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Canon Pixma G3430 Wi-Fi + Tarayıcı + Fotokopi Renkli…",
-      "url": "https://www.amazon.com.tr/dp/B0C6F2M1NF?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 531.95,
-      "image_url": "https://cdn4.telesco.pe/file/CVbQy7eTqC_3jQJUS8oq9nrgWSg3vI17g8nNoe42QsEcPnbcTcs8HEyTWuu0NOUC3edeetwOXmIk0JQ_MjdgQSuZKGfAYY_PfHA6dUL2wgvM4PASZHmnSACTCiLU05nJ26UwqRm-nkH-CxoJBzleqx-5HDpFs27E3kOYI5rHNg8IM7KATLsn6h6mCes5s9M-n5E5pNPJvXizuovXarfRZlbe8W8mkokrpDlT4_9J5OdWXPdM6_Qdtl9OGDiYS91cnZixF7OjqwJbzhnjqHviQYGordrfNOBanxAW-cBrxxDOgATwZN0YblJm4nnpe5qz4vpAga8yMdQURZf8dLir2g.jpg",
-      "posted_at": "2026-12-30T12:48:06+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T12:50:48.985Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T12:50:51.996Z",
-          "price": 531.95
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3714,7 +3714,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:15:47.177Z"
+      "added_at": "2027-01-02T09:20:41.176Z"
     },
     {
       "store": "amazonozel",
@@ -3722,7 +3722,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:15:47.177Z"
+      "added_at": "2027-01-02T09:20:41.176Z"
     },
     {
       "store": "Hepsiburada",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:15:47.177Z"
+      "added_at": "2027-01-02T09:20:41.176Z"
     },
     {
       "store": "amazonozel",
@@ -3746,7 +3746,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T09:15:47.177Z"
+      "added_at": "2027-01-02T09:20:41.176Z"
     }
   ]
 }
