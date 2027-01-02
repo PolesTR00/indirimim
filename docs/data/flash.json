@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:05:40.016Z",
+  "updated_at": "2027-01-02T16:10:54.147Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2424,14 +2424,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T13:45:47.032Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T13:45:47.032Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T13:51:25.151Z",
           "price": 442
         },
@@ -2661,6 +2653,14 @@
         },
         {
           "at": "2027-01-02T16:05:40.010Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T16:10:54.139Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T16:10:54.139Z",
           "price": 417
         }
       ]
@@ -3682,26 +3682,6 @@
           "price": 442
         }
       ]
-    },
-    {
-      "store": "firsatz",
-      "title": "Abdurrahman Tatlıcı Tadıbu Parçacıklı Fındık Ezmesi…",
-      "url": "https://publicis.link/pazarama-4290-xj99446",
-      "price": 299,
-      "image_url": "https://cdn4.telesco.pe/file/E0qQIi3Luaok--Fl0_ObJy7pq1_AB1t1UiwioY9knJp0BUw999lOGd-LgQwvRhdQJXxv8ZO4raGrja9BPgLt2OpsnYeL868ppsVpLk4B0ywqQhuY9Tqpj-CzIa67zS1BqGANqgv9zKWcFkPnPg9g4O_oFfNohE9iev3WhA24PHY7Hz3Y5zziye04hQodk7cFUaRIgcyM9pgJN764eH646BqjjphwItldMhNkJd9T59GNCNzDlJyCQWfwh8FiBpVp2X2sWoujRktUlzcygf5YAmfJ0Bp775Xsn25oqhUUqaSJu2rc45pm1dt5-1bfPStpfXJ_h6XLEqSnZU1bHrrNTQ.jpg",
-      "posted_at": "2026-12-30T16:00:32+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T16:05:43.057Z",
-      "coupon": {
-        "code": "SON125",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T16:05:46.069Z",
-          "price": 299
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3719,7 +3699,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:05:33.753Z"
+      "added_at": "2027-01-02T16:10:47.804Z"
     },
     {
       "store": "amazonozel",
@@ -3727,7 +3707,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:05:33.753Z"
+      "added_at": "2027-01-02T16:10:47.804Z"
     },
     {
       "store": "Hepsiburada",
@@ -3743,7 +3723,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:05:33.753Z"
+      "added_at": "2027-01-02T16:10:47.804Z"
     },
     {
       "store": "amazonozel",
@@ -3751,7 +3731,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T16:05:33.753Z"
+      "added_at": "2027-01-02T16:10:47.804Z"
     }
   ]
 }
