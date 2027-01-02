@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:55:38.501Z",
+  "updated_at": "2027-01-02T16:01:08.960Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -2407,14 +2407,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T13:35:43.008Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T13:35:43.008Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T13:40:48.987Z",
           "price": 442
         },
@@ -2644,6 +2636,14 @@
         },
         {
           "at": "2027-01-02T15:55:38.496Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T16:01:08.954Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T16:01:08.954Z",
           "price": 417
         }
       ]
@@ -3685,23 +3685,6 @@
           "price": 299
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "KingCamp BamAura HillRock P8046G Kamp Masası",
-      "url": "https://www.amazon.com.tr/dp/B0BG86LXHX?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 5835.33,
-      "image_url": "https://cdn4.telesco.pe/file/fkBVdVoMT8x0gUrFrUVHy-bFzouGTmPFFttlsgjQxCeJHn0sti976W-waAjWbXmxbOQnSUKECJtNkpxYSMRq1cWSwrBAqtrHlN2ZLknDI1czUUXyOULMPM4nvyge7ojjFuQzKuDJ130zO7A5Ur50MqsJtDBAtRnFh2YMwQ0Pxw8cz5lthmkzIr3a5HbwXmjST6A-wXS2tg-w6tTyXntM6tBx8d33NpYSZ-15Vb5x_EE7Uv1shqj239BH49gU6-sRVInREZW0QEHJwJZEFw0ThFMNbm3Q_X11aO3JOV3-aUJbWwQ-BuyaoZ9fT0_-tRkeeQYS-L7jf3Fxzp5wFEAvTQ.jpg",
-      "posted_at": "2026-12-30T15:50:48+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T15:56:26.024Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T15:56:29.036Z",
-          "price": 5835.33
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3719,7 +3702,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T15:55:32.282Z"
+      "added_at": "2027-01-02T16:01:02.638Z"
     },
     {
       "store": "amazonozel",
@@ -3727,7 +3710,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T15:55:32.282Z"
+      "added_at": "2027-01-02T16:01:02.638Z"
     },
     {
       "store": "Hepsiburada",
@@ -3743,7 +3726,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T15:55:32.282Z"
+      "added_at": "2027-01-02T16:01:02.638Z"
     },
     {
       "store": "amazonozel",
@@ -3751,7 +3734,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T15:55:32.282Z"
+      "added_at": "2027-01-02T16:01:02.638Z"
     }
   ]
 }
