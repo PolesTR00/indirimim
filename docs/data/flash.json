@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:51:25.157Z",
+  "updated_at": "2027-01-02T13:55:40.162Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -91,7 +91,7 @@
       "title": "Hummel Henric Beyaz Koşu Ayakkabısı Beyaz1",
       "url": "https://sl.n11.com/n/vFisfRK",
       "price": 499,
-      "image_url": "https://cdn4.telesco.pe/file/Wivrc_c-N2FXFKUeqglAEzpMFGoZvOHkIcXy5dP7UBBshg75CFXe9mPbqZOqFIWmjOIXgXaU0y-WhZlMuNQtESVn3moNr00Z9VYuUhBFAvwlfhN9ANkhBEgZvW9ZyciQatD5rWLIHilAuGbFHHSbUW1_tyEhEBhpqF_y83_VAAQTizlCf3P18ht0Q3K8hyswRqJ9wPEaj57TnYL4rMbVLsIYWpQppBQEakvAH35dhzDIeo4io-p4ahaaO7JygM9xC8jBxGFUkKLHTtU1f8Q7S4wNFvZLrAL25bJ1QDj_JxuXimC5KStWQdDN19QF0OPAVANeCeYd3gEDotdJv4U33A.jpg",
+      "image_url": "https://cdn4.telesco.pe/file/JvNNT34kuQ8I5GGEty1uE4U7iTlYPRc_hZnVGck1MtizbbXUPk69H3xJyI0KYkvnQxajtEtf8jQ7kCR_UhlQ19XnaBikEqiJwLK0gpwx_ThscAD1b7id4Xaws3Fo4vJQMjsEwa1o6-fKPiHo45NpLbdTQPfPapjoUIPq-IFocu7GQdXF0jcvRk0ElWCfQiEEcb8kRcYsHWOoOWBeA4cnt8H1zgKq7lyKz1TQFbbJIVkod9S0qcHk6-0h1U6k0jzrN8cR3whrr4wzZYT0DRjcNqz-xCLa65pxUxgwZUPIFICnBOme3e-1vXdOcbBfFL3_gEGyprwpSryazjpBVTr64w.jpg",
       "posted_at": "2026-12-30T14:37:53+00:00",
       "source": "telegram:amazonozel",
       "added_at": "2027-01-02T13:30:51.561Z",
@@ -2373,14 +2373,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T11:25:39.556Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T11:25:39.556Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T11:31:12.327Z",
           "price": 442
         },
@@ -2610,6 +2602,14 @@
         },
         {
           "at": "2027-01-02T13:51:25.151Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T13:55:40.154Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T13:55:40.154Z",
           "price": 417
         }
       ]
@@ -3719,7 +3719,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:51:18.829Z"
+      "added_at": "2027-01-02T13:55:33.907Z"
     },
     {
       "store": "amazonozel",
@@ -3727,7 +3727,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:51:18.829Z"
+      "added_at": "2027-01-02T13:55:33.907Z"
     },
     {
       "store": "Hepsiburada",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:51:18.829Z"
+      "added_at": "2027-01-02T13:55:33.907Z"
     },
     {
       "store": "amazonozel",
@@ -3751,7 +3751,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:51:18.829Z"
+      "added_at": "2027-01-02T13:55:33.907Z"
     }
   ]
 }
