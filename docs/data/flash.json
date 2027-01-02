@@ -1,6 +1,40 @@
 {
-  "updated_at": "2027-01-02T05:01:06.701Z",
+  "updated_at": "2027-01-02T05:05:41.938Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Karaca Future Essential Tost Makinesi Matte Black 1800…",
+      "url": "https://www.amazon.com.tr/dp/B0BR9W7XBB?smid=A215JX4S9CANSO&th=1&tag=firsatztg-21",
+      "price": 1223.09,
+      "image_url": "https://cdn4.telesco.pe/file/c4RAzxf_YraOcvEw7xivoevJ3xyzF6aFguecuhdUOu6SuD7HrbFNkbwwLdcXYAoCdpEajpiYMRVeRsMKcD206OV-ZkfZKWn7oudbNIxe1a_ZFm9CWPSfXsR06VhZHivr-bFqu2Ny8clc5GiiADnQxvFvIO3PD37mnK_fx9z-319f0-uvs8IXc7IALszdavirmKtGHAbt5An4l7QHNylFp6iiA4PSh6QavcEOkLko937mijwJGeSVgv7FeGJWU414DVoo0U7U7Q4Pz-c3yvY-wY5aeXhpSt8jAvUTS4YDGezP18An8rw-gayapo8urUO__lC7XeMhj0d7qWFOaOqfUA.jpg",
+      "posted_at": "2027-01-02T05:02:48+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T05:05:38.915Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T05:05:41.930Z",
+          "price": 1223.09
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Beypazarı Vişneli Maden Suyu",
+      "url": "https://www.amazon.com.tr/dp/B0DV9RNXPD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 205,
+      "image_url": "https://cdn4.telesco.pe/file/sUt7GAG5_A2tIW9q6EjaY3T7fnJRXlh4Sg4FO_kZLj79Zh2nkYWcHAEhLR7c13TeAeXs-RfLFnCWCnRfiTDf3JRbNbnvYvdUlAUIj7QLdbQUz365DzY1IXRbjZne_zstS_iAPx8m-eKddMqz739z6nWmny4PLsZl33yuxwUs0nh4yCiulOBVy_ffEQQsA00AGLjetIT5TVObesjLOCe9eTnTzghzIKe02rfolV3Ea2xmFIl6y5TN_8ODYj0FD7tLUAJTbj1QVUXmURncBcyzBniEzXtIlEeH6b40HZBmuvzy_NAX_U31ohwnWwLI_6GzAqvHwlR2GDkKFELCQMmFQw.jpg",
+      "posted_at": "2026-12-30T11:33:54+00:00",
+      "source": "telegram:amazonozel",
+      "added_at": "2027-01-02T05:05:35.652Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T05:05:41.930Z",
+          "price": 205
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Only & Sons ONSLOOM SLIM ONE DMBD 6817 TAI DNM Jean…",
@@ -1513,14 +1547,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T02:35:46.109Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T02:35:46.109Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T02:40:45.141Z",
           "price": 442
         },
@@ -1750,6 +1776,14 @@
         },
         {
           "at": "2027-01-02T05:01:06.696Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T05:05:41.930Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T05:05:41.930Z",
           "price": 417
         }
       ]
@@ -3639,40 +3673,6 @@
       "added_at": "2026-12-30T11:40:47.388Z",
       "coupon": null,
       "history": []
-    },
-    {
-      "store": "Amazon",
-      "title": "Beypazarı Vişneli Maden Suyu",
-      "url": "https://www.amazon.com.tr/dp/B0DV9RNXPD?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 205.8,
-      "image_url": "https://cdn4.telesco.pe/file/vtsz_URnhGvaB_vvXwQ8N9_gLQ-NXyzlhZLP51_86iaXqCQE9_toXnpEiM5ApjPsKmgwYN8Ddno5xRHD1w6rt1p1L02HcjoUHwYEVtgAGc37NuFd_msFjaQHy6zzTtwqBOIsTh65QyJt8ffVDGcce3sQJKYRrH7Umre_j3ncpfpi4Xs9elOgp66JcmlbDaNkkQmAP92f1hXYUgeXuIBRqwLIATKYgIUUJgXAAmrAogApjLuEvdJp3nYqfbkwL67HOAp7YsipsU_oITN2aMRVjrheMHxRxQjR4pofXAvq9QE_c1arVJ77v0KQ9GtQe1D_zZvKwCyPXNfKdca7U4H3FQ.jpg",
-      "posted_at": "2026-12-30T11:32:03+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:35:44.200Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:35:47.218Z",
-          "price": 205.8
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Fanta Portakal Aromalı Pet 4x1 L",
-      "url": "https://www.amazon.com.tr/dp/B0767JCNY5?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 198.67,
-      "image_url": "https://cdn4.telesco.pe/file/E-fvT64HOEA5JM5uU4_IuAx9ajZPpfzxOHaDYaIsUWt5yFXrLhdteJKcfWKFFCh1VIZJJ7QBFaHauJdmh7IqAd_N10AuSSlirEzS58rRXUdPMkHXbFHkP90N7AsJPHGHqufpfV22cv-Q_TDeK_EQ9JeStweM3SPhYXmYYOKZVDWI7nE2k2Zhm3wn9kfA3ECnO3syFVxCrUwFTcgkOpyLggY6OKBRN-zAHhRHj_KvKbl83yoNO04paZkUdKES8KLVkNQuA8KtRal4UBooqRTWPEFc_399A0K-lg9HOE_m4n2TsTPHM8Lwyde92dotFPUQbypTJ4wEMZQDbA7pOrzbcg.jpg",
-      "posted_at": "2026-12-30T11:32:31+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T11:35:44.200Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:35:47.218Z",
-          "price": 198.67
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T05:01:00.397Z"
+      "added_at": "2027-01-02T05:05:35.652Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T05:01:00.397Z"
+      "added_at": "2027-01-02T05:05:35.652Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T05:01:00.397Z"
+      "added_at": "2027-01-02T05:05:35.652Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T05:01:00.397Z"
+      "added_at": "2027-01-02T05:05:35.652Z"
     }
   ]
 }
