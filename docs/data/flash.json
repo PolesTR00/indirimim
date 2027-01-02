@@ -1,6 +1,60 @@
 {
-  "updated_at": "2027-01-02T13:06:27.157Z",
+  "updated_at": "2027-01-02T13:11:16.366Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Stanley Quencher Pipetli Termos Bardak 1.18 Lt Lila",
+      "url": "https://www.amazon.com.tr/dp/B0DFWT82GM?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 1104,
+      "image_url": "https://cdn4.telesco.pe/file/X5hjbKJyTZKp-sJP-KHF7y9ihB5Uc7_LqXs2wDhdIo9HOsTEDiP-DjqVDXsVYTcB8tUI7ivRcmRap-k8RsDotOo1G1QfCj0vk-dvmM-UtO0lOv8mCAhPZ2c6Ijqz-Jkt0szg_-umcqAIvgRiJgBlnh0dIonYr2snwitEnbwqQEoKbM4Q51-0LdUWQBWrnndh8AsnKNpobsrzPFYN2Ip0zUhrgDPSH1V7MY6GQpvT2tPYXJ3CsOkShaqKc7B03spcctChpqaSIyQUTmNmlsxrbHzcNI8scvnA6FJLeD4DbrV-lyRn4EUU-9zetLzwo1YN2yVZysx4Z6mdID8a3X0gGA.jpg",
+      "posted_at": "2027-01-02T13:08:55+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T13:11:13.349Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T13:11:16.361Z",
+          "price": 1104
+        }
+      ]
+    },
+    {
+      "store": "Amazon",
+      "title": "Philips 3000 Serisi Blender",
+      "url": "https://www.amazon.com.tr/dp/B09GPL6H1M?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 2640,
+      "image_url": "https://cdn4.telesco.pe/file/NR6W1dkwMuaveJB3b_8zclno_v2i7k7-sy7Yu139gvdJOZPAcrv4AtG2dCeETORduRAOZCuAR54m8FJayQvFT_F0lmquYkgiVx5w-MTzeK0Ftb4XYnMly_aJ_ttZ5xzqmM2SKTdKHR8JMoByGklPuMTHFTbZ6K2U77_J6zN5vgtFtHqqDfLfb1E66ttZlyTK374JSPR2X3lRG7Cjfrpl0BuLLe5adjYvTe-dlSHwNU38EHIrR0ljT9tm-UO7AqtakIZipczXRcEgAAQuHy9EIsCamfANW6eblq0ooieWB9vefE6cxh3LY8vAKHPGIEx1uDdJWjNoogfMGl93vgrnFg.jpg",
+      "posted_at": "2027-01-02T13:09:16+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T13:11:13.349Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T13:11:16.361Z",
+          "price": 2640
+        }
+      ]
+    },
+    {
+      "store": "Hepsiburada",
+      "title": "Tutku 8'li Fırsat Ürünü! Erkek Penye Havlu Bel Boxer…",
+      "url": "https://app.hb.biz/D4gfiICcA2i5",
+      "price": 530,
+      "image_url": "https://cdn4.telesco.pe/file/PMg3J4Q0GtH3k20yuFAdvOFqySS35F8Dh27H5-4rFXJhd9dg54oS7o2z7zRfbZ7wpGLxE4ZnFQ0iyX2A_9G-phnhadtf2JWoya5_hvPdrN8RJTsv3rz17JIvgRSW7-D2vLTtEgtJgzgCVwb2SY5VHEcCxl_-BBJebNlxU9zbMbdTmOW1cubmSYVO0vU4uADbNc7oZIJC7qZwLUBwGxmOcW3adQzDmWPBXG3TPeGmVFzjek50I9AA3smuLeEolD1ThGPcPB2YCZUIAKkgtzQdfbAl806WYs3c0laVeb_n5qYCny-09madDjlW8DQ1IsEFIXtSOw1i1z3u048kUQNAzg.jpg",
+      "posted_at": "2027-01-02T13:09:37+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T13:11:13.349Z",
+      "coupon": {
+        "code": "FASHION150",
+        "text": "Kupon"
+      },
+      "history": [
+        {
+          "at": "2027-01-02T13:11:16.361Z",
+          "price": 530
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "Adidas Duf M Spor Çantası",
@@ -1975,14 +2029,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T10:40:49.839Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T10:40:49.839Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T10:45:49.946Z",
           "price": 442
         },
@@ -2212,6 +2258,14 @@
         },
         {
           "at": "2027-01-02T13:06:27.151Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T13:11:16.360Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T13:11:16.360Z",
           "price": 417
         }
       ]
@@ -3624,60 +3678,6 @@
           "price": 230
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "LİPTON Yellow Label Dökme Çay 1000 gr.",
-      "url": "https://www.amazon.com.tr/dp/B07K8YDLT1?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 239,
-      "image_url": "https://cdn4.telesco.pe/file/KMnGWiSaBZxfJ9e6Wcvt-3P3erO_MX6KRrI6AnFSt8Ll7A47cATEFmShIOGdf1_JLbryL2NkPIehHX6rEq8qHvj1J29MYnk3joM8M9Kx-yf5lYr1AuMpf9iHyfoiXRdPCU-Nj3RPkNEPgO0UcWWwNIXQch8E7rCm51jMJmFf6Rlp99SaWL611uBso09k7C2T07_L8Ua4c1vywzB7HJNYCjd9UTkPjfC15V1U2ypxs0WAjqfd7_40cIGRntic_br4onpT4-z8gXdLRc-Vu-ItWindqG_UNFnvsLoIBIAoyidi8tcy9aclLvacamgkOwWV5uKGx6p0ng84mxYUBraI0w.jpg",
-      "posted_at": "2026-12-30T13:47:11+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:48:49.416Z",
-      "coupon": {
-        "code": "HADI100",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T13:48:55.710Z",
-          "price": 239
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
-      "url": "https://yakaladin.com/firsat.php?id=20261230164200-b0458eba",
-      "price": 19400,
-      "image_url": "https://yakaladin.com/uploads/firsatlar/20261230164200-b0458eba-k.jpg",
-      "posted_at": "2026-12-30T16:42:00+03:00",
-      "source": "yakaladin",
-      "added_at": "2026-12-30T13:45:44.848Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:45:54.801Z",
-          "price": 19400
-        }
-      ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Philips 5500 Serisi LatteGo Tam Otomatik Espresso…",
-      "url": "https://www.amazon.com.tr/dp/B0FHWX9V39?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 19400,
-      "image_url": "https://cdn4.telesco.pe/file/tSsbuNSYkQm73Jtu0n9bU_Ax8F9g35L88DtGpKuehuXGOoSEEqUdfN53f8O0Je62UwIvWGfNopUcp7NE3Y1grofW8lfRFK7D2QUIs53iWdMD-xGe5USje3WNb7skkM7b2cJd6Xrz4zhnJuZ43JLmxGaM9kr1IncvTymsbqd51upIOnSL7_Pxfh1WEG062OR-U1xx4zsfRoCghdp2mGfkm1W4rM78oYKCPh2GhSBynQsxnXW8QzglnVggGomuiuuALr7BmNzb-f9ci3x6xo4YDChgMGXcLpu5GWI9g1ZypTJ_EZKBoMPsMVv4rttCYvCyihrjjpMGkCSPWKpFT9SMVQ.jpg",
-      "posted_at": "2026-12-30T13:35:24+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T13:40:50.233Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T13:40:56.523Z",
-          "price": 19400
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3711,7 +3711,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:06:20.911Z"
+      "added_at": "2027-01-02T13:11:10.045Z"
     },
     {
       "store": "amazonozel",
@@ -3719,7 +3719,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:06:20.911Z"
+      "added_at": "2027-01-02T13:11:10.045Z"
     },
     {
       "store": "Hepsiburada",
@@ -3735,7 +3735,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:06:20.911Z"
+      "added_at": "2027-01-02T13:11:10.045Z"
     },
     {
       "store": "amazonozel",
@@ -3743,7 +3743,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T13:06:20.911Z"
+      "added_at": "2027-01-02T13:11:10.045Z"
     }
   ]
 }
