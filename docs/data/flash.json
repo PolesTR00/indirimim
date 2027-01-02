@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T19:25:39.656Z",
+  "updated_at": "2027-01-02T19:31:02.668Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -2560,14 +2560,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T17:01:13.387Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T17:01:13.387Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T17:05:58.919Z",
           "price": 442
         },
@@ -2797,6 +2789,14 @@
         },
         {
           "at": "2027-01-02T19:25:39.650Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T19:31:02.662Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T19:31:02.662Z",
           "price": 417
         }
       ]
@@ -3414,63 +3414,6 @@
           "price": 541
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Milka Spread Fındıklı Sürülebilir Çikolata Kreması 350…",
-      "url": "https://www.amazon.com.tr/dp/B0DFMK28TV?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 179.91,
-      "image_url": "https://cdn4.telesco.pe/file/i5_JdqUYqm-pUL4QkfL-e8Nc1XSvTaQsh2GngZS9HJ97h8JSmFAP4Qs5MDUCzMSZCA0EkK5FM-fNJ0VY918tvZy8LwUTfswdEu1KCZaHZvY_hX43z8OE00c0LR7nLn4tzlHLBmt-dbqrMqGc3EXYku-qvP_0EMigaZN0teQM8_eJD7QDGD3E66Gz4pO5W5NCIc5qXre7Jzcp3etfMLjwe93GMRC1-0n006Ue0IMVOctDjXB2sTOJrwj4l2qcvpFvapYy8IAXmPg-lw9he3w-nZJPjcgE883rBxP-wWbUCRqqbL0uPZmZt-31kl4P99l78JaDLSoE4GsX6WoPqcV9LA.jpg",
-      "posted_at": "2026-12-30T19:20:43+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T19:25:46.747Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T19:25:49.762Z",
-          "price": 179.91
-        }
-      ]
-    },
-    {
-      "store": "N11",
-      "title": "Merrell Merrell Mtl Long Sky 2 Matryx Erkek Patika…",
-      "url": "https://sl.n11.com/n/vFjC16j",
-      "price": 3205,
-      "image_url": "https://cdn4.telesco.pe/file/QWHHiaWf69QBF04xnBkkapLzp25wfMsPDD5bqGCvp0k5lz6tk1qWxI71Jx0yYe7FcKXctE4bFu5fPziwcSERdtCexxwDg9SHFyLGdihv1u9xgTayNoWfpOH4YFChPbK1vNxdtVyR9DjfnHDv1cxSlnq2I1n7c918JgWw30XgY930gTn7vE4RY_tkPIdhpUCitGD76bJqKKinJZWoiHlhqOngjQWOO3EOjwqXuGG1qjMPW1zspPukFodK9RAixA1s2EivjXOjaGHkTTQaYm3VG0bi8zv48bs9MBXcISw8xVZmnVbVfGY3yS_vpdobFnJPsz8pPJ2rUO5VBQLNj-ncqg.jpg",
-      "posted_at": "2026-12-30T19:22:50+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T19:25:46.747Z",
-      "coupon": {
-        "code": null,
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T19:25:49.762Z",
-          "price": 3205
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Learning Fun Uzaktan Kumandalı Şarjlı Excavator 1:12…",
-      "url": "https://app.hb.biz/8V5UjgGwcObY",
-      "price": 1229,
-      "image_url": "https://cdn4.telesco.pe/file/kNpm4X2vx09ZGZxQ6ah0NWxk7ftYeoPAGZXhLER0l-89sxjnQqbLcOeeylZIS_hHse3ttWAkH5HwKH6mT7rnUevRbv7qcE-n2ecQDpFKRDDGHe_W5oQvnF8LwBJqMO8SMMfl_HYF0oAJk-OI_32WOTr3-Fu9-BxmRGkqVqHsvx1KHxZ98Pj_Hh28t6x0LPm7bjjPXDnqdcFRgcDaCpANcFT0rh-5JVbEXjdzusW5xWI8bQd_X1qCQbMALOoyW71tVHq8Er1HxnnhRxONiNHqeX38pmKj5HEikrxgR_ymMWDV8vhKdg_DYh_VWcuPi0-hjQVrX0G7OV0RJTXaA8dYTA.jpg",
-      "posted_at": "2026-12-29T09:53:13+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T19:25:43.487Z",
-      "coupon": {
-        "code": "OYUNCAK300",
-        "text": "ile"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T19:25:49.762Z",
-          "price": 1229
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3488,7 +3431,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:25:33.430Z"
+      "added_at": "2027-01-02T19:30:56.355Z"
     },
     {
       "store": "amazonozel",
@@ -3496,7 +3439,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:25:33.430Z"
+      "added_at": "2027-01-02T19:30:56.355Z"
     },
     {
       "store": "Hepsiburada",
@@ -3512,7 +3455,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:25:33.430Z"
+      "added_at": "2027-01-02T19:30:56.355Z"
     },
     {
       "store": "amazonozel",
@@ -3520,7 +3463,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T19:25:33.430Z"
+      "added_at": "2027-01-02T19:30:56.355Z"
     }
   ]
 }
