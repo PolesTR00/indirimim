@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:10:47.268Z",
+  "updated_at": "2027-01-02T18:15:47.844Z",
   "deals": [
     {
       "store": "Amazon",
@@ -2509,14 +2509,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T15:45:48.812Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T15:45:48.812Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T15:50:49.309Z",
           "price": 442
         },
@@ -2746,6 +2738,14 @@
         },
         {
           "at": "2027-01-02T18:10:47.260Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T18:15:47.837Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T18:15:47.837Z",
           "price": 417
         }
       ]
@@ -3539,66 +3539,6 @@
           "price": 2800
         }
       ]
-    },
-    {
-      "store": "Teknosa",
-      "title": "Dyson HushJet Kompakt Hava Temizleyici HJ10",
-      "url": "https://app.hb.biz/EYFQDt7ltHan",
-      "price": 12999,
-      "image_url": "https://cdn4.telesco.pe/file/DZ26_SKPx9-Wc3EfuCzgIkuINGH8s4rZ6i0ympL34vRhbrYlMNIu_NLLjjVW0RIMV3TLsVHi0HBwgODMsYu-PHANN_THIptK14RVuXcWKR6MAfxS4N5SJj67QTT_4EwHWjhhZ06CsEuK1fhaYXZz-JtHEQkzsj6itaYQUMPWnLfmqFgDLdQxxlU7eNNtk-HXPbXTCDcaP6NHNr6kdzwwrz0tJ-SIpwwdS-UvLiDfoTbeVtz4456AZRfQBOv-Oovcf40td2WZL4cbzYmWtn_jr0fbJxgDbreXvJt7-WIr7VkpDpV4Qq2mMQzs1GEw5H429FDEwreVt_enmJazzJihsQ.jpg",
-      "posted_at": "2026-12-30T18:05:17+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T18:10:53.823Z",
-      "coupon": {
-        "code": "DYSON2000",
-        "text": "kullanın Hepsiburada (Satıcı : Dyson Türkiye) Tanıtım"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T18:10:56.837Z",
-          "price": 12999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson V8 Cyclone Kablosuz Süpürge",
-      "url": "https://app.hb.biz/2rK9LmXs3Q6r",
-      "price": 11999,
-      "image_url": "https://cdn4.telesco.pe/file/MkuplMtKxfu-3MjUhaVoAb30QHxE-lHGsPgMRIbO2umnE5xJFQf478l8pfXYlhfvfxXD5UJPMpzY1K22VRCD8wkpjmuqLcoh0dsTWCdl8sw-9es3DeElI5grQe4Lz9yHRM4dqBmcEgE27jRGV2B7IY9PcMX17cgp1K--jnwmuo7LJPEjwErNG-1-i_Nifk5p71M-263Rhr57pJWE0JNlXY20jH4cOG5FHjXGO2ZCWognzZpxP-wkhF0sf3fCsHxRomDv8eSE9uVpT-5ruE75DC0-SblWdaeF9f3txy6weJF8YPCgvQtdOdafKeU5EXjsmcaJMjr0P60L0oEyRdnaKA.jpg",
-      "posted_at": "2026-12-30T18:07:34+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T18:10:53.823Z",
-      "coupon": {
-        "code": "DYSON2000",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T18:10:56.837Z",
-          "price": 11999
-        }
-      ]
-    },
-    {
-      "store": "Hepsiburada",
-      "title": "Dyson Airsmooth Saç Şekillendirme Fırçası",
-      "url": "https://app.hb.biz/IAXx7uUMZHQO",
-      "price": 10999,
-      "image_url": "https://cdn4.telesco.pe/file/iEkxO_m7PhUmjVVplqgqpY53xDR6pw8-Ct8C9Y3wQg5TCbgX01VKqjVz3WI0BUEG_wZHAPH72Q0oa0U0PPNn3mtUu8b5b0qADm4w_tPf6MvCCLEl6HwXwVA00P0T1_udLQPxQudsKYnPANqr3QUucJDvvNu3Ya0ViJoHETWeHdjw7iIUcKD9oaW6KPx7agWCvQPveuTMmJ2cTRoGUbr8MjVGK6XyDCqKZMrrZ4l9JpDTkXJiwF1kGtGw7-_Eo7CIxOfkET4PucjsPpmQpDDZY08pz-U00tBDCUlWsWhIJ1HbwrSzrO9wrnJXjf_zXF8UJc7al52nUo_9vM2L9vLz7w.jpg",
-      "posted_at": "2026-12-30T18:08:14+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T18:10:53.823Z",
-      "coupon": {
-        "code": "DYSON2000",
-        "text": "Kupon"
-      },
-      "history": [
-        {
-          "at": "2026-12-30T18:10:56.837Z",
-          "price": 10999
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3616,7 +3556,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:10:40.960Z"
+      "added_at": "2027-01-02T18:15:41.551Z"
     },
     {
       "store": "amazonozel",
@@ -3624,7 +3564,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:10:40.960Z"
+      "added_at": "2027-01-02T18:15:41.551Z"
     },
     {
       "store": "Hepsiburada",
@@ -3640,7 +3580,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:10:40.960Z"
+      "added_at": "2027-01-02T18:15:41.551Z"
     },
     {
       "store": "amazonozel",
@@ -3648,7 +3588,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T18:10:40.960Z"
+      "added_at": "2027-01-02T18:15:41.551Z"
     }
   ]
 }
