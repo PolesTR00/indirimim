@@ -1,6 +1,23 @@
 {
-  "updated_at": "2027-01-02T04:56:09.357Z",
+  "updated_at": "2027-01-02T05:01:06.701Z",
   "deals": [
+    {
+      "store": "Amazon",
+      "title": "Only & Sons ONSLOOM SLIM ONE DMBD 6817 TAI DNM Jean…",
+      "url": "https://www.amazon.com.tr/dp/B0CC5RMTLZ?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
+      "price": 861,
+      "image_url": "https://cdn4.telesco.pe/file/HOuacSyjR9cHvJHGQ20w4CiQPfwSaVMdWC7L97zq4huCOBVqDput4K-xKcq2uOnpGvZRbFePQ_s_qoOU-WHNIeq8242bLx0QmTL2WjaErUWVUSC_QS83gHF6TNNTO1NqsQpNMMHZ9SWJXAmy1Y30PiTUKNEi1LNpJXXXBus-w9YevcymYoF84sxXXObaK-mvCU4n8OWdSjcnlWYF478aw-7sObn3YiiVoeS2WdXfOmdvgyLutM6bwVJ2JtkyIXidQKraEtS7MYfawQVgpci5uaKJOZIuUfocYOidEnTxCf7LXjnjiF_MA9HaRnQgCH85osmif9gcbkgn-XaAMDZ2rA.jpg",
+      "posted_at": "2027-01-02T04:55:42+00:00",
+      "source": "telegram:firsatz",
+      "added_at": "2027-01-02T05:01:03.687Z",
+      "coupon": null,
+      "history": [
+        {
+          "at": "2027-01-02T05:01:06.696Z",
+          "price": 861
+        }
+      ]
+    },
     {
       "store": "Amazon",
       "title": "JACK & JONES JJIGLENN JJORIGINAL CB 231 BF Jean Erkek",
@@ -1496,14 +1513,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T02:31:00.545Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T02:31:00.545Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T02:35:46.109Z",
           "price": 442
         },
@@ -1733,6 +1742,14 @@
         },
         {
           "at": "2027-01-02T04:56:09.352Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T05:01:06.696Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T05:01:06.696Z",
           "price": 417
         }
       ]
@@ -3656,23 +3673,6 @@
           "price": 198.67
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "Beypazarı Vişneli Maden Suyu",
-      "url": "https://www.amazon.com.tr/dp/B0DV9RNXPD?tag=ozelfirsat-38063-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 205,
-      "image_url": "https://cdn4.telesco.pe/file/sUt7GAG5_A2tIW9q6EjaY3T7fnJRXlh4Sg4FO_kZLj79Zh2nkYWcHAEhLR7c13TeAeXs-RfLFnCWCnRfiTDf3JRbNbnvYvdUlAUIj7QLdbQUz365DzY1IXRbjZne_zstS_iAPx8m-eKddMqz739z6nWmny4PLsZl33yuxwUs0nh4yCiulOBVy_ffEQQsA00AGLjetIT5TVObesjLOCe9eTnTzghzIKe02rfolV3Ea2xmFIl6y5TN_8ODYj0FD7tLUAJTbj1QVUXmURncBcyzBniEzXtIlEeH6b40HZBmuvzy_NAX_U31ohwnWwLI_6GzAqvHwlR2GDkKFELCQMmFQw.jpg",
-      "posted_at": "2026-12-30T11:33:54+00:00",
-      "source": "telegram:amazonozel",
-      "added_at": "2026-12-30T11:35:40.888Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T11:35:47.218Z",
-          "price": 205
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3706,7 +3706,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:56:03.044Z"
+      "added_at": "2027-01-02T05:01:00.397Z"
     },
     {
       "store": "amazonozel",
@@ -3714,7 +3714,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:56:03.044Z"
+      "added_at": "2027-01-02T05:01:00.397Z"
     },
     {
       "store": "Hepsiburada",
@@ -3730,7 +3730,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:56:03.044Z"
+      "added_at": "2027-01-02T05:01:00.397Z"
     },
     {
       "store": "amazonozel",
@@ -3738,7 +3738,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T04:56:03.044Z"
+      "added_at": "2027-01-02T05:01:00.397Z"
     }
   ]
 }
