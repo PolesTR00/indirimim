@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:15:48.206Z",
+  "updated_at": "2027-01-02T17:21:32.878Z",
   "deals": [
     {
       "store": "Hepsiburada",
@@ -2441,14 +2441,6 @@
       },
       "history": [
         {
-          "at": "2027-01-02T14:50:47.760Z",
-          "price": 442
-        },
-        {
-          "at": "2027-01-02T14:50:47.760Z",
-          "price": 417
-        },
-        {
           "at": "2027-01-02T14:55:38.107Z",
           "price": 442
         },
@@ -2678,6 +2670,14 @@
         },
         {
           "at": "2027-01-02T17:15:48.201Z",
+          "price": 417
+        },
+        {
+          "at": "2027-01-02T17:21:32.873Z",
+          "price": 442
+        },
+        {
+          "at": "2027-01-02T17:21:32.873Z",
           "price": 417
         }
       ]
@@ -3548,23 +3548,6 @@
           "price": 1665
         }
       ]
-    },
-    {
-      "store": "Amazon",
-      "title": "JACK & JONES JPSTKANE JJWASHED CARPENTER DEK LN…",
-      "url": "https://www.amazon.com.tr/dp/B0BRNNX863?tag=firsatztg-21&smid=A1UNQM1SR2CHM&th=1&psc=1",
-      "price": 1109,
-      "image_url": "https://cdn4.telesco.pe/file/rYbKqgnKFXJ9UvpMd0kYpBipCKWb8qqu58r1KsLc-TOl8hmlfOKy3qPbq1yptUN8DCTFJLhQq4Z-6FG5PF2lWYlAsMTHTrN8zqCqMoqFJ_VJxymjitoilLWi_hd72E8R4xWC1_l9wgXRh7KrpwFnoK4C8okfQe-jtW_0IIJSZvYccywiF1_9x2XUjsdX-i8_bs7NdxjGoo9kQbsY90FZdV6DLrvc4n8NKwMhpn3fbXnUi-YJ6T3F8Etg6m0mRA0OqCaUVrjsC89uBPJClAGXz_wJWp8-KCPtD50xeuqoQ_NIvow_Dsxz-wAVdlPwa88X5R3atWhkPnaeirgbFCmi9Q.jpg",
-      "posted_at": "2026-12-30T17:18:37+00:00",
-      "source": "telegram:firsatz",
-      "added_at": "2026-12-30T17:20:47.137Z",
-      "coupon": null,
-      "history": [
-        {
-          "at": "2026-12-30T17:20:50.145Z",
-          "price": 1109
-        }
-      ]
     }
   ],
   "coupons": [
@@ -3582,7 +3565,7 @@
       "text": "Amazon Alışverişlerinizde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "url": "https://www.amazon.com.tr/?tag=ozelfirsat-38063-21",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:15:41.763Z"
+      "added_at": "2027-01-02T17:21:26.536Z"
     },
     {
       "store": "amazonozel",
@@ -3590,7 +3573,7 @@
       "text": ".",
       "url": null,
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:15:41.763Z"
+      "added_at": "2027-01-02T17:21:26.536Z"
     },
     {
       "store": "Hepsiburada",
@@ -3606,7 +3589,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 500 TL'ye 150 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-bh0j9",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:15:41.763Z"
+      "added_at": "2027-01-02T17:21:26.536Z"
     },
     {
       "store": "amazonozel",
@@ -3614,7 +3597,7 @@
       "text": "Pazarama Alışverişlerinizde Geçerli 1.000 TL'ye 300 TL İndirim Kodu",
       "url": "https://fenom.io/pazarama-wmxh7",
       "source": "telegram:amazonozel",
-      "added_at": "2027-01-02T17:15:41.763Z"
+      "added_at": "2027-01-02T17:21:26.536Z"
     }
   ]
 }
